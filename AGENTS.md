@@ -3,7 +3,7 @@
 ## Repository reality
 - Two independent npm projects, not an npm-workspaces monorepo.
 - Frontend: pokedex-frontend/ (React 19, Vite 6, TypeScript, React Router 7, Apollo Client 3, Zustand 5, SCSS Modules, motion/react, Tiptap).
-- Backend: pokedex-backend/ (Node.js, Express 4, Apollo Server 4, GraphQL 16, Prisma 5, PostgreSQL).
+- Backend: pokedex-backend/ (Node.js, Express 4, Apollo Server 5, GraphQL 16, Prisma 5, PostgreSQL).
 - Database contract: pokedex-backend/prisma/schema.prisma. GraphQL contract: pokedex-backend/src/graphql/typeDefs.ts and resolvers.ts.
 - Source of Pokemon data: PokeAPI. Binary Pokemon/item assets live under pokedex-backend/public/images; they are not interchangeable with database records.
 - Follow the versions and imports in each package.json and lockfile. The frontend uses SCSS Modules and the backend uses Apollo Server.
@@ -46,6 +46,8 @@ Frontend: cd pokedex-frontend && npm ci && npm run lint && npm run build
 Backend: cd pokedex-backend && npm ci && npx prisma generate && npm run build
 Both packages include an npm test script. Run it in the affected package and label integration gaps explicitly.
 Use DATABASE_URL only for operations that truly require a database. Do not issue prisma db push, prisma migrate, seed, sync, truncate or delete commands as a routine check.
+
+Run the real HTTP suite with `npm run test:integration` against a disposable loopback `pokedex_security_test` database. Follow [Security](docs/SECURITY.md), [Deployment](docs/DEPLOYMENT.md) and the [Release checklist](docs/RELEASE_CHECKLIST.md).
 
 ## Known risk areas to investigate before release
 - Maintain startup validation for JWT_SECRET and server-derived identity. CMS/sync mutations must continue to use requireAdmin.

@@ -46,3 +46,17 @@ test('getAllowedCorsOrigins defaults to local dev and deduplicates configured or
     ['https://a.example', 'https://b.example']
   );
 });
+
+test('tokens without an expiry or with another algorithm are rejected', () => {
+  const secret = security.getJwtSecret();
+  assert.equal(security.verifyAccessToken(jwt.sign({ userId: 7 }, secret), secret), null);
+  const otherAlgorithm = jwt.sign({ userId: 7 }, secret, { algorithm: 'HS384', expiresIn: '1h' });
+  assert.equal(security.verifyAccessToken(otherAlgorithm, secret), null);
+});
+
+test('port and trusted hop configuration require bounded integers', () => {
+  assert.equal(security.getServerPort('4177'), 4177);
+  assert.throws(() => security.getServerPort('0'), /PORT/);
+  assert.equal(security.getProxyHops('1'), 1);
+  assert.throws(() => security.getProxyHops('true'), /TRUST_PROXY_HOPS/);
+});

@@ -1,20 +1,21 @@
+import { invalidInput } from '../lib/input.js';
 import { prisma } from '../db/prisma.js';
 
 const evolutionChainCache = new Map<number, any>();
 
-async function getFullEvolutionChain(pokemonId: number) {
+async function getFullEvolutionChain(pokemonId: number, signal = AbortSignal.timeout(5000)) {
   if (evolutionChainCache.has(pokemonId)) {
     return evolutionChainCache.get(pokemonId);
   }
 
   try {
-    const speciesRes = await fetch(`https://pokeapi.co/api/v2/pokemon-species/${pokemonId}`);
+    const speciesRes = await fetch(`https://pokeapi.co/api/v2/pokemon-species/${pokemonId}`, { signal });
     if (!speciesRes.ok) return null;
     const speciesData = await speciesRes.json();
     const chainUrl = speciesData.evolution_chain?.url;
     if (!chainUrl) return null;
 
-    const chainRes = await fetch(chainUrl);
+    const chainRes = await fetch(chainUrl, { signal });
     if (!chainRes.ok) return null;
     const chainData = await chainRes.json();
 
@@ -34,9 +35,10 @@ async function getFullEvolutionChain(pokemonId: number) {
 
     traverse(chainData.chain);
 
-     const result = [];
+    const result = [];
     for (const item of chainList) {
-      let dbP = await prisma.pokemon.findFirst({
+      if (signal.aborted) break;
+      const dbP = await prisma.pokemon.findFirst({
         where: { name: { equals: item.name, mode: 'insensitive' } },
         include: { types: true }
       });
@@ -53,7 +55,7 @@ async function getFullEvolutionChain(pokemonId: number) {
         });
       } else {
         try {
-          const pokeRes = await fetch(`https://pokeapi.co/api/v2/pokemon/${item.name.toLowerCase()}`);
+          const pokeRes = await fetch(`https://pokeapi.co/api/v2/pokemon/${item.name.toLowerCase()}`, { signal });
           if (pokeRes.ok) {
             const pokeData = await pokeRes.json();
             result.push({
@@ -72,7 +74,7 @@ async function getFullEvolutionChain(pokemonId: number) {
       }
     }
     
-    evolutionChainCache.set(pokemonId, result);
+    if (!signal.aborted) evolutionChainCache.set(pokemonId, result);
     return result;
   } catch (err) {
     console.error("Error getting full evolution chain:", err);
@@ -82,13 +84,13 @@ async function getFullEvolutionChain(pokemonId: number) {
 
 const alternativeFormsCache = new Map<number, any[]>();
 
-async function getAlternativeForms(pokemonId: number): Promise<any[]> {
+async function getAlternativeForms(pokemonId: number, signal = AbortSignal.timeout(5000)): Promise<any[]> {
   if (alternativeFormsCache.has(pokemonId)) {
     return alternativeFormsCache.get(pokemonId) || [];
   }
 
   try {
-    const speciesRes = await fetch(`https://pokeapi.co/api/v2/pokemon-species/${pokemonId}`);
+    const speciesRes = await fetch(`https://pokeapi.co/api/v2/pokemon-species/${pokemonId}`, { signal });
     if (!speciesRes.ok) return [];
     const speciesData = await speciesRes.json();
     const varieties = speciesData.varieties || [];
@@ -96,8 +98,9 @@ async function getAlternativeForms(pokemonId: number): Promise<any[]> {
 
     const forms = [];
     for (const v of nonDefault) {
+      if (signal.aborted) break;
       try {
-        const detailRes = await fetch(v.pokemon.url);
+        const detailRes = await fetch(v.pokemon.url, { signal });
         if (!detailRes.ok) continue;
         const d = await detailRes.json();
 
@@ -139,7 +142,7 @@ async function getAlternativeForms(pokemonId: number): Promise<any[]> {
       }
     }
 
-    alternativeFormsCache.set(pokemonId, forms);
+    if (!signal.aborted) alternativeFormsCache.set(pokemonId, forms);
     return forms;
   } catch (err) {
     console.error(`Error fetching alternative forms for species ${pokemonId}:`, err);
@@ -152,6 +155,7 @@ export const pokemonService = {
   getAlternativeForms,
   
   pokemonList: async ({ limit = 20, offset = 0, search = '', type = '', gen = null, ids = null, region = null, game = null, maxGen = null }: any) => {
+    if (ids?.length > 10_000) throw invalidInput('Too many Pokémon identifiers');
     if (ids && Array.isArray(ids) && ids.length === 0) {
       return { results: [], totalCount: 0 };
     }
@@ -179,10 +183,11 @@ export const pokemonService = {
       where.pokedexNumber = { in: ids };
     }
     if (search) {
+      const number = Number(search);
+      const numericSearch = Number.isInteger(number) && number >= 0 && number <= 2147483647;
       const searchOR = [
         { name: { contains: search.toLowerCase() } },
-        ...(isNaN(Number(search)) ? [] : [{ pokedexNumber: Number(search) }]),
-        ...(isNaN(Number(search)) ? [] : [{ speciesId: Number(search) }])
+        ...(numericSearch ? [{ pokedexNumber: number }, { speciesId: number }] : []),
       ];
       if (where.AND) {
         where.AND.push({ OR: searchOR });
@@ -196,7 +201,10 @@ export const pokemonService = {
 
     const pokemons = await prisma.pokemon.findMany({
       where,
-      include: { types: true }
+      select: {
+        id: true, pokedexNumber: true, speciesId: true, isDefault: true, name: true,
+        imageUrl: true, shinyImageUrl: true, category: true, types: { select: { name: true } },
+      },
     });
 
     let results: any[] = [];
@@ -212,16 +220,19 @@ export const pokemonService = {
         entryMap.set(entry.pokemonId, entry.entryNumber);
       }
 
-      for (const p of pokemons) {
-        let baseDbId = p.id;
-        if (!p.isDefault && p.speciesId) {
-          const basePoke = await prisma.pokemon.findUnique({
-            where: { pokedexNumber: p.speciesId },
-            select: { id: true }
-          });
-          if (basePoke) baseDbId = basePoke.id;
-        }
+      const baseIds = new Map(pokemons.map((pokemon) => [pokemon.pokedexNumber, pokemon.id]));
+      const missingBaseNumbers = [...new Set(pokemons.flatMap((pokemon) =>
+        !pokemon.isDefault && pokemon.speciesId && !baseIds.has(pokemon.speciesId) ? [pokemon.speciesId] : []))];
+      if (missingBaseNumbers.length) {
+        const bases = await prisma.pokemon.findMany({
+          where: { pokedexNumber: { in: missingBaseNumbers } },
+          select: { pokedexNumber: true, id: true },
+        });
+        for (const base of bases) baseIds.set(base.pokedexNumber, base.id);
+      }
 
+      for (const p of pokemons) {
+        const baseDbId = !p.isDefault && p.speciesId ? (baseIds.get(p.speciesId) ?? p.id) : p.id;
         const regNum = entryMap.get(baseDbId) || null;
 
         results.push({
@@ -273,7 +284,9 @@ export const pokemonService = {
       results.map(r => r.regionalNumber !== null && r.regionalNumber !== undefined ? `R-${r.regionalNumber}` : `N-${r.speciesId}`)
     );
     const totalCount = uniqueKeys.size;
-    const paginatedResults = results.slice(offset, offset + limit);
+    const start = Math.max(0, offset ?? 0);
+    const size = Math.min(10_000, Math.max(0, limit ?? 20));
+    const paginatedResults = results.slice(start, start + size);
 
     return {
       results: paginatedResults,
@@ -282,6 +295,8 @@ export const pokemonService = {
   },
 
   pokemonDetail: async (id: number) => {
+    if (!Number.isInteger(id) || id <= 0) throw invalidInput('Invalid Pokémon identifier');
+    const signal = AbortSignal.timeout(5000);
     const p = await prisma.pokemon.findUnique({
       where: { pokedexNumber: id },
       include: { 
@@ -302,7 +317,7 @@ export const pokemonService = {
 
     if (!p) {
       try {
-        const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${id}`);
+        const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${id}`, { signal });
         if (!res.ok) return null;
         const d = await res.json();
 
@@ -318,7 +333,7 @@ export const pokemonService = {
         let alternativeForms: any[] = [];
 
         try {
-          const speciesRes = await fetch(`https://pokeapi.co/api/v2/pokemon-species/${speciesId}`);
+          const speciesRes = await fetch(`https://pokeapi.co/api/v2/pokemon-species/${speciesId}`, { signal });
           if (speciesRes.ok) {
             const speciesData = await speciesRes.json();
             const genusObj = speciesData.genera?.find((g: any) => g.language?.name === "en");
@@ -339,8 +354,10 @@ export const pokemonService = {
             const nonDefault = varieties.filter((v: any) => !v.is_default);
 
             for (const v of nonDefault) {
+
+              if (signal.aborted) break;
               try {
-                const detailRes = await fetch(v.pokemon.url);
+                const detailRes = await fetch(v.pokemon.url, { signal });
                 if (!detailRes.ok) continue;
                 const dVar = await detailRes.json();
 
@@ -389,7 +406,7 @@ export const pokemonService = {
           console.error("Error fetching fallback species:", e);
         }
 
-        const evolutions = (await getFullEvolutionChain(id)) || [];
+        const evolutions = (await getFullEvolutionChain(id, signal)) || [];
 
         const matchups = [
           { type: "fire", multiplier: 2.0 },
@@ -446,7 +463,7 @@ export const pokemonService = {
       }
     }
 
-    const evolutions = (await getFullEvolutionChain(p.pokedexNumber)) || [];
+    const evolutions = (await getFullEvolutionChain(p.pokedexNumber, signal)) || [];
 
     const matchups = [
       { type: "fire", multiplier: 2.0 },

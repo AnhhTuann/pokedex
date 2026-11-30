@@ -5,7 +5,7 @@ Bách khoa Pokémon với các trang tra cứu Pokémon, chiêu thức, đặc t
 ## Cấu trúc
 
 - [Frontend](pokedex-frontend) dùng React 19, React Router 7, Vite 6, TypeScript, SCSS Modules, Apollo Client, Zustand, Motion và Tiptap.
-- [Backend](pokedex-backend) dùng Express 4, Apollo Server 4, GraphQL, Prisma 5 và PostgreSQL. Artwork WebP được phục vụ từ `pokedex-backend/public/images`.
+- [Backend](pokedex-backend) dùng Express 4, Apollo Server 5, GraphQL, Prisma 5 và PostgreSQL. Artwork WebP được phục vụ từ `pokedex-backend/public/images`.
 - Hai thư mục có `package.json` và lockfile riêng. Cài đặt và chạy lệnh trong từng thư mục.
 
 ## Chạy cục bộ
@@ -39,3 +39,7 @@ Frontend chạy `npm run lint`, `npm test` và `npm run build`. Backend chạy `
 - [Design system](docs/DESIGN_SYSTEM.md)
 - [Quy ước UI và UX](docs/UI_UX_GUIDELINES.md)
 - [Redesign và kiểm tra phát hành](docs/REDESIGN_PLAN.md)
+
+- [Bảo mật](docs/SECURITY.md)
+- [Triển khai và rollback](docs/DEPLOYMENT.md)
+- [Danh sách kiểm tra phát hành](docs/RELEASE_CHECKLIST.md)

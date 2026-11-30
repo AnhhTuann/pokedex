@@ -1,93 +1,157 @@
 import 'dotenv/config';
+import { createServer } from 'node:http';
 import path from 'node:path';
-import express, { Request, Response } from 'express';
+import express, { type ErrorRequestHandler } from 'express';
 import { ApolloServer } from '@apollo/server';
-// @ts-ignore
-import { expressMiddleware } from '@apollo/server/express4';
+import { ApolloServerPluginDrainHttpServer } from '@apollo/server/plugin/drainHttpServer';
+import { ApolloServerPluginLandingPageDisabled } from '@apollo/server/plugin/disabled';
+import { expressMiddleware } from '@as-integrations/express4';
 import cors from 'cors';
+import helmet from 'helmet';
+import { ipKeyGenerator, rateLimit } from 'express-rate-limit';
 import { prisma } from './db/prisma.js';
 import { typeDefs } from './graphql/typeDefs.js';
 import { resolvers } from './graphql/resolvers.js';
 import { DownloadSessionStore } from './lib/downloadSessions.js';
+import { operationPolicy } from './lib/graphqlPolicy.js';
 import {
-  assertServerConfig,
-  getAllowedCorsOrigins,
-  getJwtSecret,
-  readBearerToken,
-  verifyAccessToken,
+  assertServerConfig, getAllowedCorsOrigins, getJwtSecret, getProxyHops,
+  getServerPort, readBearerToken, verifyAccessToken, type GraphQLContext,
 } from './lib/security.js';
 
-const downloadSessions = new DownloadSessionStore();
+const publicErrorCodes = new Set([
+  'BAD_USER_INPUT', 'UNAUTHENTICATED', 'FORBIDDEN', 'RATE_LIMITED', 'BAD_REQUEST',
+  'GRAPHQL_PARSE_FAILED', 'GRAPHQL_VALIDATION_FAILED', 'OPERATION_RESOLUTION_FAILURE',
+  'PERSISTED_QUERY_NOT_FOUND', 'PERSISTED_QUERY_NOT_SUPPORTED',
+]);
+
+const bodyErrorHandler: ErrorRequestHandler = (error, _req, res, next) => {
+  if (res.headersSent) { next(error); return; }
+  if (error.type === 'entity.too.large') {
+    res.status(413).json({ error: 'Request body too large' });
+  } else if (error.status === 400 || error.status === 415) {
+    res.status(error.status).json({ error: 'Invalid request body' });
+  } else {
+    res.status(500).json({ error: 'Internal server error' });
+  }
+};
 
 async function startServer() {
   assertServerConfig();
-
+  const port = getServerPort();
+  const jwtSecret = getJwtSecret();
+  const production = process.env.NODE_ENV === 'production';
   const app = express();
-  const PORT = Number(process.env.PORT) || 3000;
+  const server = createServer(app);
+  const downloadSessions = new DownloadSessionStore();
+  let stopping = false;
 
-  const apolloServer = new ApolloServer({
+  const apollo = new ApolloServer<GraphQLContext>({
     typeDefs,
     resolvers,
-    introspection: process.env.NODE_ENV !== 'production',
+    csrfPrevention: true,
+    allowBatchedHttpRequests: false,
+    parseOptions: { maxTokens: 5_000 },
+    introspection: !production,
+    includeStacktraceInErrorResponses: false,
+    stopOnTerminationSignals: false,
+    plugins: [
+      ApolloServerPluginDrainHttpServer({ httpServer: server }),
+      operationPolicy(),
+      ...(production ? [ApolloServerPluginLandingPageDisabled()] : []),
+    ],
+    formatError(error) {
+      const code = error.extensions?.code;
+      if (typeof code === 'string' && publicErrorCodes.has(code)) return error;
+      console.error('GraphQL request failed internally', { path: error.path });
+      return { message: 'Internal server error', extensions: { code: 'INTERNAL_SERVER_ERROR' } };
+    },
   });
 
-  await apolloServer.start();
-  console.log('Apollo Server started');
-
-  app.use((_req, res, next) => {
-    res.setHeader('X-Content-Type-Options', 'nosniff');
-    next();
-  });
-  app.use(express.json({ limit: '1mb' }));
+  await apollo.start();
+  app.disable('x-powered-by');
+  app.set('trust proxy', getProxyHops());
+  app.set('query parser', 'simple');
+  app.use(helmet({
+    contentSecurityPolicy: production ? undefined : false,
+    strictTransportSecurity: production ? undefined : false,
+    crossOriginResourcePolicy: { policy: 'cross-origin' },
+  }));
   app.use(cors({ origin: getAllowedCorsOrigins(), credentials: false }));
 
-  // Serve static images downloaded from PokeAPI
   app.use('/images', express.static(path.resolve(process.cwd(), 'public/images')));
+  app.get('/api/ping', (_req, res) => res.send('pong from Prisma backend!'));
 
-  app.get('/api/ping', (_req: Request, res: Response) =>
-    res.send('pong from Prisma backend!'),
+  app.post('/api/download-session',
+    rateLimit({ windowMs: 60_000, limit: 20, standardHeaders: 'draft-7', legacyHeaders: false }),
+    express.json({ limit: '3mb' }),
+    (req, res) => {
+      try {
+        res.set('Cache-Control', 'no-store').json({ token: downloadSessions.create(req.body ?? {}) });
+      } catch (err) {
+        res.status(400).json({ error: err instanceof Error ? err.message : 'Invalid download session' });
+      }
+    },
   );
-
-  app.post('/api/download-session', (req: Request, res: Response) => {
-    try {
-      const token = downloadSessions.create(req.body ?? {});
-      res.json({ token });
-    } catch (err) {
-      res.status(400).send(err instanceof Error ? err.message : 'Invalid download session');
-    }
-  });
-
-  app.get('/api/download', (req: Request, res: Response) => {
+  app.get('/api/download', (req, res) => {
     const { token } = req.query;
-    if (!token || typeof token !== 'string') {
-      return res.status(400).send('Missing download token');
+    if (typeof token !== 'string' || !/^[0-9a-f]{64}$/.test(token)) {
+      res.status(400).send('Missing download token');
+      return;
     }
-
     const session = downloadSessions.take(token);
     if (!session) {
-      return res.status(410).send('Download link expired or invalid');
+      res.status(410).send('Download link expired or invalid');
+      return;
     }
-
-    res.setHeader('Content-Type', session.mimeType);
-    res.setHeader('Content-Disposition', `attachment; filename="${session.filename}"`);
+    res.set('Cache-Control', 'no-store');
+    res.set('Content-Type', session.mimeType);
+    res.set('Content-Disposition', `attachment; filename="${session.filename}"`);
     res.send(session.data);
   });
 
-  app.use('/graphql', expressMiddleware(apolloServer, {
-    context: async ({ req }) => {
-      const token = readBearerToken(req.headers.authorization);
-      const user = token ? verifyAccessToken(token, getJwtSecret()) : null;
-      return { user };
-    },
-  }));
+  app.use('/graphql',
+    rateLimit({ windowMs: 60_000, limit: 180, standardHeaders: 'draft-7', legacyHeaders: false }),
+    express.json({ limit: '1mb' }),
+    (_req, res, next) => { res.set('Cache-Control', 'no-store'); next(); },
+    expressMiddleware(apollo, {
+      context: async ({ req }) => {
+        const token = readBearerToken(req.headers.authorization);
+        return {
+          user: token ? verifyAccessToken(token, jwtSecret) : null,
+          clientIp: req.ip ? ipKeyGenerator(req.ip) : undefined,
+        };
+      },
+    }),
+  );
+  app.use(bodyErrorHandler);
 
-  app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Backend Server running on port ${PORT}`);
-    console.log(`GraphQL endpoint: http://localhost:${PORT}/graphql`);
+  const shutdown = async () => {
+    if (stopping) return;
+    stopping = true;
+    try {
+      await apollo.stop();
+    } finally {
+      await prisma.$disconnect();
+    }
+  };
+
+  const shutdownOnSignal = () => {
+    void shutdown().catch(() => { process.exitCode = 1; });
+  };
+  process.once('SIGTERM', shutdownOnSignal);
+  process.once('SIGINT', shutdownOnSignal);
+  server.on('error', () => {
+    console.error('Backend listener failed');
+    process.exitCode = 1;
+    shutdownOnSignal();
   });
+  server.listen(port, process.env.BIND_HOST?.trim() || '0.0.0.0', () => console.log(`Pokédex backend listening on port ${port}`));
 }
 
-startServer().catch(e => {
-  console.error(e);
-  prisma.$disconnect();
+startServer().catch(async (error: unknown) => {
+  console.error(error instanceof Error && /^(JWT_SECRET|DATABASE_URL|PORT|TRUST_PROXY_HOPS|CORS_ORIGIN)/.test(error.message)
+    ? error.message : 'Backend startup failed');
+  process.exitCode = 1;
+  await prisma.$disconnect();
 });

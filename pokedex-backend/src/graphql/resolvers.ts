@@ -1,3 +1,4 @@
+import { invalidInput } from '../lib/input.js';
 import { prisma } from '../db/prisma.js';
 import { pokemonService } from '../services/pokemon.service.js';
 import { moveService } from '../services/move.service.js';
@@ -85,7 +86,10 @@ export const resolvers = {
       });
     },
 
-    checkUpdates: async () => updaterService.checkUpdates()
+    checkUpdates: async (_: unknown, __: unknown, context: GraphQLContext) => {
+      await requireAdmin(context);
+      return updaterService.checkUpdates();
+    }
   },
 
   Mutation: {
@@ -96,52 +100,32 @@ export const resolvers = {
     toggleFavorite: async (_: any, { pokemonId }: { pokemonId: number }, context: GraphQLContext) => {
       const userId = requireUser(context);
       if (!Number.isInteger(pokemonId) || pokemonId <= 0) {
-        throw new Error('Invalid Pokémon identifier');
+        throw invalidInput('Invalid Pokémon identifier');
       }
 
       const pokemon = await prisma.pokemon.findUnique({
         where: { pokedexNumber: pokemonId },
         select: { id: true }
       });
-      if (!pokemon) throw new Error('Unknown Pokémon');
+      if (!pokemon) throw invalidInput('Unknown Pokémon');
 
-      // Legacy rows used pokedexNumber as the FK to Pokemon.id. Accept both so
-      // users can clean up old favourites without losing their current list.
-      const whereCorrect = {
-        userId_pokemonId: { userId, pokemonId: pokemon.id }
-      };
-      const existing =
-        (await prisma.userPokemon.findUnique({ where: whereCorrect })) ??
-        (pokemon.id !== pokemonId
-          ? await prisma.userPokemon.findUnique({
-              where: { userId_pokemonId: { userId, pokemonId } }
-            })
-          : null);
-
-      if (existing) {
-        await prisma.userPokemon.delete({
-          where: {
-            userId_pokemonId: {
-              userId,
-              pokemonId: existing.pokemonId
-            }
-          }
-        });
-        return false;
-      }
-
-      await prisma.userPokemon.create({
-        data: { userId, pokemonId: pokemon.id }
+      return prisma.$transaction(async (tx) => {
+        // Serialize account writes on the same existing user row.
+        await tx.$queryRaw`SELECT id FROM "User" WHERE id = ${userId} FOR UPDATE`;
+        const key = { userId, pokemonId: pokemon.id };
+        const removed = await tx.userPokemon.deleteMany({ where: key });
+        if (removed.count > 0) return false;
+        await tx.userPokemon.create({ data: key });
+        return true;
       });
-      return true;
     },
 
     saveTeam: async (_: any, { pokemonIds }: { pokemonIds: number[] }, context: GraphQLContext) => {
       const userId = requireUser(context);
-      if (!Array.isArray(pokemonIds)) throw new Error('Invalid team');
-      if (pokemonIds.length > 6) throw new Error("Team cannot have more than 6 members");
+      if (!Array.isArray(pokemonIds)) throw invalidInput('Invalid team');
+      if (pokemonIds.length > 6) throw invalidInput("Team cannot have more than 6 members");
       if (pokemonIds.some((id) => !Number.isInteger(id) || id <= 0)) {
-        throw new Error('Invalid Pokémon identifier');
+        throw invalidInput('Invalid Pokémon identifier');
       }
 
       const ids = [...new Set(pokemonIds)];
@@ -149,34 +133,22 @@ export const resolvers = {
         where: { pokedexNumber: { in: ids } },
         select: { pokedexNumber: true }
       });
-      if (pokemons.length !== ids.length) throw new Error('Unknown Pokémon in team');
+      if (pokemons.length !== ids.length) throw invalidInput('Unknown Pokémon in team');
 
-      const team = await prisma.team.upsert({
-        where: { userId },
-        update: {},
-        create: { userId }
+      await prisma.$transaction(async (tx) => {
+        await tx.$queryRaw`SELECT id FROM "User" WHERE id = ${userId} FOR UPDATE`;
+        const team = await tx.team.upsert({ where: { userId }, update: {}, create: { userId } });
+        const slots = ids.map((pokemonId, index) => ({ teamId: team.id, pokemonId, slotOrder: index + 1 }));
+        await tx.teamSlot.deleteMany({ where: { teamId: team.id } });
+        if (slots.length) await tx.teamSlot.createMany({ data: slots });
       });
-
-      const slots = ids.map((id, idx) => ({
-        teamId: team.id,
-        pokemonId: id,
-        slotOrder: idx + 1
-      }));
-
-      await prisma.$transaction([
-        prisma.teamSlot.deleteMany({ where: { teamId: team.id } }),
-        ...(slots.length > 0
-          ? [prisma.teamSlot.createMany({ data: slots })]
-          : []),
-      ]);
-
       return true;
     },
 
     upsertWalkthrough: async (_: any, { id, gameVersion, chapterTitle, description, coverImage, content, order, language }: any, context: GraphQLContext) => {
       await requireAdmin(context);
       if (!gameVersion || !chapterTitle?.trim() || !content?.trim() || !Number.isInteger(order)) {
-        throw new Error('Invalid walkthrough payload');
+        throw invalidInput('Invalid walkthrough payload');
       }
 
       const data = {
@@ -203,7 +175,7 @@ export const resolvers = {
 
     deleteWalkthrough: async (_: any, { id }: { id: number }, context: GraphQLContext) => {
       await requireAdmin(context);
-      if (!Number.isInteger(id) || id <= 0) throw new Error('Invalid walkthrough id');
+      if (!Number.isInteger(id) || id <= 0) throw invalidInput('Invalid walkthrough id');
       await prisma.walkthrough.delete({
         where: { id }
       });
@@ -226,7 +198,7 @@ export const resolvers = {
       
       if (encounters.length === 0) {
         try {
-          const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${pId}/encounters`);
+          const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${pId}/encounters`, { signal: AbortSignal.timeout(5000) });
           if (res.ok) {
             const data = await res.json();
             const fetchedList = [];

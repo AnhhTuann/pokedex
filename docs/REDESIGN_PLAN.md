@@ -16,7 +16,9 @@
 - Kiểm các thao tác ghi với PostgreSQL riêng, dữ liệu mẫu nhỏ và tài khoản tạm. Xác minh host thực tế có định tuyến cho `/graphql`, `/api` và `/images`.
 - Xem phần phụ thuộc còn mở trong báo cáo audit. Lập kế hoạch riêng cho Apollo Server major và các phụ thuộc bắc cầu chưa thể cập nhật an toàn.
 
-## Audit phụ thuộc
+## Audit phụ thuộc ở mốc UI polish
+
+Xem [audit backend hiện hành](SECURITY.md) để biết phiên bản và advisory sau đợt hardening.
 
 `npm audit` đếm các gói bị ảnh hưởng, bao gồm cả gói phụ thuộc bắc cầu. Kết quả sau cập nhật còn phụ thuộc vào dữ liệu advisory tại thời điểm chạy.
 

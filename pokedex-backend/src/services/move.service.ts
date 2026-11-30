@@ -20,8 +20,8 @@ export const moveService = {
     const results = await prisma.move.findMany({
       where,
       orderBy: { name: 'asc' },
-      take: limit,
-      skip: offset
+      take: Math.min(10_000, Math.max(0, limit ?? 20)),
+      skip: Math.max(0, offset ?? 0)
     });
 
     return {
