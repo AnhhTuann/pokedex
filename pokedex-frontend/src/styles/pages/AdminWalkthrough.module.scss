@@ -1,14 +1,16 @@
-@import "../variables";
-@import "../mixins";
+@use "../surfaces";
+@use "../variables" as *;
+@use "../mixins" as *;
 
 .container {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 24px 20px;
+  padding: 0;
 }
 
 .header {
-  margin-bottom: 24px;
+  @include surfaces.page-intro;
+
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -16,21 +18,15 @@
   gap: 16px;
 
   .title {
-    font-size: 26px;
-    font-weight: 900;
-    letter-spacing: -1px;
-    color: var(--primary);
+    @include surfaces.page-title;
     display: flex;
     align-items: center;
-    gap: 10px;
-    margin: 0;
+    gap: var(--space-2);
+    margin-bottom: var(--space-1);
   }
 
   .desc {
-    font-size: 13px;
-    color: var(--text-secondary);
-    font-weight: 600;
-    margin-top: 4px;
+    @include surfaces.page-description;
   }
 }
 
@@ -38,8 +34,8 @@
   padding: 10px 20px;
   border-radius: var(--radius-md);
   border: none;
-  background: var(--primary);
-  color: #fff;
+  background: var(--primary-action);
+  color: var(--accent-ink);
   font-weight: 800;
   font-size: 13px;
   cursor: pointer;
@@ -163,7 +159,7 @@
   transition: var(--transition-fast);
 
   &:hover {
-    background: rgba(255, 255, 255, 0.03);
+    background: var(--surface-tint);
     color: var(--text-primary);
   }
 }
@@ -173,7 +169,7 @@
   padding: 9px;
   border-radius: var(--radius-md);
   border: none;
-  color: #fff;
+  color: var(--text-primary);
   font-weight: 800;
   font-size: 12px;
   cursor: pointer;
@@ -195,7 +191,7 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
-  @include custom-scrollbar($thumb-color: #475569);
+  @include custom-scrollbar($thumb-color: var(--border-hover));
 }
 
 .chapterRow {
@@ -209,7 +205,7 @@
   transition: all 0.2s;
 
   &:hover {
-    background: rgba(255, 255, 255, 0.02);
+    background: var(--surface-tint);
   }
 
   .chapterCover {
@@ -258,11 +254,11 @@
   }
 
   &.delete {
-    background: rgba(239, 68, 68, 0.12);
-    color: #ef4444;
+    background: color-mix(in srgb, var(--status-error) 12%, transparent);
+    color: var(--brand-soft);
 
     &:hover {
-      background: rgba(239, 68, 68, 0.2);
+      background: color-mix(in srgb, var(--status-error) 20%, transparent);
     }
   }
 }
@@ -281,7 +277,7 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  background: rgba(10, 10, 15, 0.4);
+  background: var(--bg-paper);
   min-height: 520px;
 }
 
@@ -291,7 +287,7 @@
   right: 28px;
   padding: 12px 20px;
   border-radius: var(--radius-md);
-  color: #fff;
+  color: var(--text-primary);
   font-weight: 800;
   font-size: 13px;
   display: flex;
@@ -312,3 +308,10 @@
     opacity: 1;
   }
 }
+
+.card { @include surfaces.panel; }
+
+.grid > * { min-width: 0; }
+
+.rightCol :global(.tiptap-editor-inner-input) { overflow-x: auto; }
+.viewBtn:hover { color: var(--accent-ink); }

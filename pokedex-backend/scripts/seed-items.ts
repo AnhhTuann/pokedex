@@ -1,4 +1,11 @@
+import 'dotenv/config';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
 import { PrismaClient } from "@prisma/client";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const prisma = new PrismaClient();
 
@@ -70,7 +77,10 @@ async function main() {
             }
 
             // 5. Sprite
-            const spriteUrl = data.sprites?.default || null;
+            const localPath = path.resolve(__dirname, `../public/images/items/${itemRef.name}.webp`);
+            const spriteUrl = fs.existsSync(localPath)
+              ? `/images/items/${itemRef.name}.webp`
+              : (data.sprites?.default || null);
 
             // 6. DB Upsert
             await prisma.item.upsert({

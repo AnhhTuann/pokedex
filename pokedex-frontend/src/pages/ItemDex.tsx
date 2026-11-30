@@ -1,9 +1,12 @@
+import { CollectionState, CollectionSkeleton } from '../components/common/CollectionState';
+import { Dialog } from '../components/common/Dialog';
 import { useState } from 'react';
 import { gql, useQuery } from '@apollo/client';
 import { ShoppingBag, Search, X, HelpCircle, ShieldAlert } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Item } from '../types';
 import { useDebounce } from '../hooks/useDebounce';
+import { assetUrl } from '../lib/apiConfig';
 import { capitalizeSlug } from '../lib/utils';
 import styles from '../styles/pages/ItemDex.module.scss';
 
@@ -16,26 +19,57 @@ const GET_ALL_ITEMS = gql`
   }
 `;
 
+const GET_ITEM_COUNT = gql`
+  query GetItemCount {
+    getAllItems(limit: 0) { totalCount }
+  }
+`;
+
+const GET_ITEM_CATEGORIES = gql`
+  query GetItemCategories($limit: Int!) {
+    getAllItems(limit: $limit) {
+      results { category }
+    }
+  }
+`;
+
 const fmt = capitalizeSlug;
 const disp = (v: any) => (v===null||v===undefined||v===0||v==='') ? '-' : v;
 
 export default function ItemDex() {
   const [searchTerm, setSearchTerm] = useState('');
+  const [category, setCategory] = useState('');
+  const [categoryLimit, setCategoryLimit] = useState(30);
   const debouncedSearch = useDebounce(searchTerm, 500);
   const [selectedItem, setSelectedItem] = useState<Item|null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
 
   const limit = 30;
+  const { data: countData } = useQuery<{ getAllItems: { totalCount: number } }>(GET_ITEM_COUNT);
+  const itemCount = countData?.getAllItems.totalCount ?? 0;
+  const { data: categoriesData } = useQuery<{ getAllItems: { results: Pick<Item, 'category'>[] } }>(GET_ITEM_CATEGORIES, {
+    skip: !itemCount,
+    variables: { limit: itemCount },
+  });
+  const categories = Array.from(new Set(
+    categoriesData?.getAllItems.results.flatMap(({ category: name }) => name ? [name] : []) ?? [],
+  )).sort();
   const { data, loading, error, fetchMore } = useQuery<{getAllItems:{results:Item[];totalCount:number}}>(GET_ALL_ITEMS, {
-    variables: { search:debouncedSearch, limit, offset:0 },
+    variables: { search: debouncedSearch, limit: category ? Math.max(itemCount, limit) : limit, offset: 0 },
   });
 
-  const list = data?.getAllItems?.results || [];
-  const total = data?.getAllItems?.totalCount || 0;
+  const results = data?.getAllItems?.results ?? [];
+  const categoryMatches = category ? results.filter((item) => item.category === category) : results;
+  const list = category ? categoryMatches.slice(0, categoryLimit) : categoryMatches;
+  const total = category ? categoryMatches.length : (data?.getAllItems.totalCount ?? 0);
   const hasMore = list.length > 0 && list.length < total;
 
   const loadMore = () => {
-    fetchMore({ variables:{ offset:list.length },
+    if (category) {
+      setCategoryLimit((visible) => visible + limit);
+      return;
+    }
+    fetchMore({ variables:{ offset:results.length },
       updateQuery:(prev,{fetchMoreResult})=>{
         if (!fetchMoreResult) return prev;
         return { getAllItems:{ ...prev.getAllItems, results:[...prev.getAllItems.results,...fetchMoreResult.getAllItems.results] } };
@@ -50,47 +84,50 @@ export default function ItemDex() {
         <p className={styles.desc}>Explore key objects, healing potions, held battle equipment, and bag categories.</p>
       </div>
 
-      <div className={styles.searchContainer}>
-        <Search className={styles.searchIcon} size={16}/>
-        <input className={styles.searchInput} type="text" placeholder="Search items..."
-          value={searchTerm} onChange={e=>setSearchTerm(e.target.value)}/>
+      <div className={styles.controls}>
+        <div className={styles.searchContainer}>
+          <Search className={styles.searchIcon} size={16} aria-hidden="true" />
+          <input className={styles.searchInput} type="search" aria-label="Search items" placeholder="Search items..."
+            value={searchTerm} onChange={(event) => { setSearchTerm(event.target.value); setCategoryLimit(limit); }} />
+        </div>
+        <label className={styles.categoryFilter}>
+          <span>Category</span>
+          <select value={category} onChange={(event) => { setCategory(event.target.value); setCategoryLimit(limit); }}>
+            <option value="">All categories</option>
+            {categories.map((name) => <option key={name} value={name}>{fmt(name)}</option>)}
+          </select>
+        </label>
       </div>
 
       {!loading && !error && <span className={styles.infoLabel}>{total} Items found</span>}
 
       {error ? (
-        <div style={{padding:20,borderRadius:12,background:'rgba(239,68,68,0.08)',border:'1px solid rgba(239,68,68,0.3)',color:'#ef4444',display:'flex',alignItems:'center',gap:12,fontWeight:700}}>
-          <ShieldAlert/> Backend offline — start the server on port 3000.
-        </div>
+        <CollectionState kind="error">Could not load items. Please try again.</CollectionState>
       ) : loading && list.length===0 ? (
         <div className={styles.grid}>
-          {[...Array(12)].map((_,i)=><div key={i} style={{height:90,borderRadius:16,background:'rgba(255,255,255,0.03)',border:'1px solid var(--border-main)'}}/>)}
+          <CollectionSkeleton />
         </div>
       ) : (
         <>
           <div className={styles.grid}>
             <AnimatePresence mode="popLayout">
-              {list.map((item,i)=>(
-                <motion.div key={item.id} className={styles.itemCard}
-                  initial={{opacity:0,y:15}} animate={{opacity:1,y:0}}
-                  transition={{duration:0.3,delay:Math.min(i*0.02,0.3)}}
+              {list.map((item)=>(
+                <motion.button type="button" aria-haspopup="dialog" key={item.id} className={styles.itemCard}
                   onClick={()=>{setSelectedItem(item);setDrawerOpen(true);}}>
-                  {item.spriteUrl
-                    ? <img className={styles.itemSprite} src={item.spriteUrl} alt={item.name}/>
-                    : <div className={styles.itemPlaceholder}><ShoppingBag size={20}/></div>}
-                  <div className={styles.itemInfo}>
-                    <div className={styles.itemName}>{fmt(item.name)}</div>
-                    <div className={styles.itemDesc}>{item.flavorText?.trim() || 'Data unavailable for this version.'}</div>
-                  </div>
-                </motion.div>
+                  <span className={styles.itemSpriteWrap}>
+                    {item.spriteUrl
+                      ? <img className={styles.itemSprite} src={assetUrl(item.spriteUrl)} alt="" loading="lazy"/>
+                      : <ShoppingBag size={20} className={styles.itemPlaceholderIcon}/>}
+                  </span>
+                  <span className={styles.itemInfo}>
+                    <span className={styles.itemName}>{fmt(item.name)}</span>
+                    <span className={styles.itemDesc}>{item.flavorText?.trim() || 'Data unavailable for this version.'}</span>
+                  </span>
+                </motion.button>
               ))}
             </AnimatePresence>
             {!loading && list.length===0 && (
-              <div style={{gridColumn:'1/-1',textAlign:'center',padding:'60px 0',color:'var(--text-muted)'}}>
-                <HelpCircle size={48} style={{opacity:0.4,marginBottom:12}}/>
-                <h3 style={{fontWeight:800,color:'var(--text-secondary)'}}>No Items found.</h3>
-                <p style={{fontSize:13,fontWeight:600,marginTop:4}}>Try typing a different name.</p>
-              </div>
+              <CollectionState kind="empty">No items match your search.</CollectionState>
             )}
           </div>
           {!loading && hasMore && (
@@ -104,7 +141,7 @@ export default function ItemDex() {
       {/* Detail Drawer */}
       <AnimatePresence>
         {drawerOpen && selectedItem && (
-          <>
+          <Dialog placement="viewport" label="Item details" onClose={() => setDrawerOpen(false)}>
             <motion.div className={styles.drawerOverlay} initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setDrawerOpen(false)}/>
             <motion.div className={styles.drawerSheet} initial={{x:'100%'}} animate={{x:0}} exit={{x:'100%'}} transition={{type:'spring',damping:26,stiffness:200}}>
               <div className={styles.drawerHeader}>
@@ -112,12 +149,12 @@ export default function ItemDex() {
                   <div className={styles.drawerTitle}>{fmt(selectedItem.name)}</div>
                   <div className={styles.drawerSub}>Item</div>
                 </div>
-                <button className={styles.closeBtn} onClick={()=>setDrawerOpen(false)}><X size={16}/></button>
+                <button type="button" aria-label="Close dialog" className={styles.closeBtn} onClick={()=>setDrawerOpen(false)}><X size={16}/></button>
               </div>
               <div className={styles.drawerBody}>
                 {selectedItem.spriteUrl && (
                   <div className={styles.spriteBlock}>
-                    <img src={selectedItem.spriteUrl} alt={selectedItem.name}/>
+                    <img src={assetUrl(selectedItem.spriteUrl)} alt={selectedItem.name}/>
                   </div>
                 )}
 
@@ -162,7 +199,7 @@ export default function ItemDex() {
                 )}
               </div>
             </motion.div>
-          </>
+          </Dialog>
         )}
       </AnimatePresence>
     </div>

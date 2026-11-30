@@ -81,7 +81,7 @@ export function MoveDex() {
       title="Move Dex"
       subtitle="Explore and search all learnable attacks, detailed power metrics, accuracy, and elemental effects."
       icon={<Zap size={45} />}
-      gradient="linear-gradient(135deg, #f59e0b 0%, #d97706 100%)"
+      gradient="linear-gradient(135deg, var(--status-warning), var(--secondary))"
     />
   );
 }
@@ -92,7 +92,7 @@ export function AbilityDex() {
       title="Ability Dex"
       subtitle="Examine unique battle passive traits, hidden capabilities, and competitive strategic effects."
       icon={<Brain size={45} />}
-      gradient="linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)"
+      gradient="linear-gradient(135deg, var(--status-info), var(--secondary))"
     />
   );
 }
@@ -103,7 +103,7 @@ export function ItemDex() {
       title="Item Dex"
       subtitle="Search holdable battle items, evolutionary stones, key items, and restoration resources."
       icon={<Backpack size={45} />}
-      gradient="linear-gradient(135deg, #10b981 0%, #047857 100%)"
+      gradient="linear-gradient(135deg, var(--status-success), var(--secondary))"
     />
   );
 }
@@ -114,7 +114,7 @@ export function LocationDex() {
       title="Location Dex"
       subtitle="Map out region habitats, wilderness encounter zones, routes, and wild Pokemon spawn rates."
       icon={<Map size={45} />}
-      gradient="linear-gradient(135deg, #ec4899 0%, #be185d 100%)"
+      gradient="linear-gradient(135deg, var(--status-active), var(--secondary))"
     />
   );
 }
@@ -125,7 +125,7 @@ export function TypeDex() {
       title="Type Dex"
       subtitle="Analyze elemental type-matchups, weakness charts, immunity rules, and STAB bonuses."
       icon={<Layers size={45} />}
-      gradient="linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%)"
+      gradient="linear-gradient(135deg, var(--status-selected), var(--secondary))"
     />
   );
 }
@@ -136,7 +136,7 @@ export function NatureDex() {
       title="Nature Dex"
       subtitle="Examine stat multiplier growth curves, positive/negative stat pairs, and flavor preferences."
       icon={<Compass size={45} />}
-      gradient="linear-gradient(135deg, #06b6d4 0%, #0891b2 100%)"
+      gradient="linear-gradient(135deg, var(--status-info), var(--secondary))"
     />
   );
 }

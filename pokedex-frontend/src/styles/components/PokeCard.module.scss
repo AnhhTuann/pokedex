@@ -1,265 +1,170 @@
-@import "../variables";
-@import "../mixins";
-
 .cardWrapper {
+  min-width: 0;
   height: 100%;
+  --card-border: color-mix(in srgb, var(--type-color) 24%, var(--border-main));
+  --card-border-hover: color-mix(in srgb, var(--type-color) 57%, var(--border-hover));
 }
 
-.pokeCard {
+.cardWrapper .pokeCard {
   position: relative;
+  display: grid;
+  grid-template-rows: auto auto 1fr;
   height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  cursor: pointer;
-  padding: 24px 16px 16px 16px;
-  overflow: hidden;
-  border-radius: $radius-lg;
-
-  @include glass;
-  @include holographic-sheen;
-
-  background: var(--card-bg, rgba(20, 20, 30, 0.6)) !important;
-  backdrop-filter: blur(12px) !important;
-  transition: all 0.35s cubic-bezier(0.25, 1, 0.5, 1);
-  border-width: 2px;
-  border-style: solid;
-  position: relative;
-
-  &::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: $radius-lg;
-    padding: 2px;
-    background: linear-gradient(
-      135deg,
-      var(--primary-color, #9ca3af) 40,
-      transparent
-    );
-    -webkit-mask:
-      linear-gradient(#fff 0 0) content-box,
-      linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-    opacity: 0;
-    transition: opacity 0.35s ease;
-    pointer-events: none;
-  }
-
-  &:hover {
-    transform: translateY(-16px) scale(1.05);
-    border-color: var(--primary-color, rgba(255, 255, 255, 0.4));
-    box-shadow:
-      0 0 40px var(--primary-color-glow, rgba(0, 0, 0, 0.3)),
-      0 30px 60px rgba(0, 0, 0, 0.4),
-      inset 0 2px 4px rgba(255, 255, 255, 0.2);
-
-    &::before {
-      opacity: 1;
-    }
-    
-    &::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(105deg, transparent 20%, rgba(255,255,255,0.3) 25%, transparent 30%);
-      background-size: 200% 200%;
-      animation: shine 1s ease-out forwards;
-      pointer-events: none;
-      z-index: 20;
-    }
-  }
+  min-height: 218px;
+  padding: var(--space-2) var(--space-3) var(--space-3);
+  background: var(--collectible-surface);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
 }
 
-// ─── Compare & Mega Card Modifiers ────────────────────────
-.selectedCompare {
-  box-shadow:
-    var(--glow-primary),
-    inset 0 1px 1px rgba(255, 255, 255, 0.1) !important;
-  border-color: var(--primary) !important;
-}
-
-
-.faded {
-  opacity: 0.45;
-  filter: grayscale(40%);
-
-  &:hover {
-    opacity: 1;
-    filter: grayscale(0%);
-  }
-}
-
-// ─── Favorite Button ──────────────────────────────────────
-.favoriteBtn {
+.cardAction {
   position: absolute;
-  top: 12px;
-  right: 12px;
-  z-index: 12;
-  padding: 8px;
-  border-radius: 50%;
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 1;
+  inset: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
   cursor: pointer;
+
+  &:focus-visible { outline-offset: -3px; }
+}
+
+.cardWrapper .selectedCompare {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 2px var(--brand);
+}
+
+.cardHeader {
   display: flex;
   align-items: center;
-  justify-content: center;
-  transition: all 0.2s ease;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-
-  &:active {
-    transform: scale(0.8);
-  }
-}
-
-.isFavorite {
-  color: #ff3355;
-  background-color: rgba(255, 46, 85, 0.18);
-  border-color: rgba(255, 46, 85, 0.3);
-
-  &:hover {
-    background-color: rgba(255, 46, 85, 0.25);
-    transform: scale(1.08);
-  }
-}
-
-.isNotFavorite {
-  color: var(--text-muted);
-  background-color: rgba(0, 0, 0, 0.2);
-
-  :global(.dark) & {
-    background-color: rgba(255, 255, 255, 0.05);
-  }
-
-  &:hover {
-    color: #ff3355;
-    background-color: rgba(255, 46, 85, 0.1);
-    border-color: rgba(255, 46, 85, 0.2);
-    transform: scale(1.08);
-  }
-}
-
-// ─── Image Frame Slot ─────────────────────────────────────
-@keyframes floatGentle {
-  0% {
-    transform: translateY(0) scale(1);
-  }
-  50% {
-    transform: translateY(-8px) scale(1);
-  }
-  100% {
-    transform: translateY(0) scale(1);
-  }
-}
-
-.imageContainer {
+  justify-content: space-between;
+  gap: var(--space-1);
   position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.idBadge {
+  color: var(--collectible-number);
+  font-size: var(--text-caption);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.compareCheck {
+  margin-inline-start: auto;
+  color: var(--collectible-title);
+}
+
+.favoriteBtn {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  height: 36px;
+  background: var(--collectible-raised);
+  color: var(--collectible-number);
+  border: 1px solid var(--collectible-border);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+
+  &:hover, &.isFavorite {
+    background: var(--status-error-bg);
+    color: var(--status-error);
+    border-color: var(--status-error-border);
+  }
+}
+
+.artworkArea {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 120px;
+  margin-block: var(--space-1) var(--space-2);
+  isolation: isolate;
+}
+
+.ambientHalo {
+  position: absolute;
+  width: min(104px, 90%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--type-color) 27%, var(--collectible-raised));
+  z-index: -1;
+}
+
+.pokemonArtwork {
+  max-width: 100%;
   width: 116px;
   height: 116px;
-  border-radius: 50%;
-  @include flex-center;
-  margin-bottom: 16px;
-  transition: all 0.35s cubic-bezier(0.25, 1, 0.5, 1);
-  border: 2px solid rgba(255, 255, 255, 0.1);
-  box-shadow:
-    inset 0 2px 8px rgba(0, 0, 0, 0.3),
-    0 0 16px rgba(0, 0, 0, 0.2);
-
-  .pokeCard:hover & {
-    transform: scale(1.12);
-    border-color: rgba(255, 255, 255, 0.25);
-    box-shadow:
-      inset 0 2px 12px rgba(0, 0, 0, 0.4),
-      0 0 24px var(--primary-color-glow, rgba(255, 255, 255, 0.2));
-  }
-}
-
-.pokemonImage {
-  width: 98px;
-  height: 98px;
   object-fit: contain;
-  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
-  transition: all 0.35s cubic-bezier(0.25, 1, 0.5, 1);
-
-  .pokeCard:hover & {
-    transform: scale(1.15);
-    animation: floatGentle 2s ease-in-out infinite;
-    filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.5));
-  }
+  transition: transform var(--transition-fast);
 }
 
-.megaBadge {
-  position: absolute;
-  bottom: -4px;
-  right: -4px;
-  background: linear-gradient(135deg, #f43f5e 0%, #a855f7 100%);
-  color: #000000;
-  font-size: 9px;
-  font-weight: 900;
-  padding: 3px 9px;
-  border-radius: 6px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow:
-    0 0 16px rgba(244, 63, 94, 0.7),
-    inset 0 1px 2px rgba(255, 255, 255, 0.4);
-  z-index: 10;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
-}
-
-// ─── Detail Info Tags ─────────────────────────────────────
-.info {
-  width: 100%;
+.artworkFallback {
+  font-size: 0.6875rem;
+  color: var(--collectible-title);
   text-align: center;
-  margin-top: auto;
+  padding-inline: var(--space-1);
 }
 
-.idText {
-  font-size: 11px;
-  font-weight: 800;
-  color: #a0afc8;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+.formBadge {
+  position: absolute;
+  bottom: 0;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  color: var(--collectible-mega-ink);
+  background: var(--pastel-lavender);
+  font-size: 0.6875rem;
+  font-weight: 750;
+}
+
+.gigantamaxBadge { color: var(--collectible-gmax-ink); background: var(--pastel-pink); }
+
+.cardFooter {
+  min-width: 0;
+  align-self: end;
+  text-align: center;
 }
 
 .nameText {
-  font-size: 18px;
-  font-weight: 900;
+  color: var(--collectible-title);
+  font-size: var(--text-card);
+  font-weight: 750;
   text-transform: capitalize;
-  margin: 4px 0;
-  color: #ffffff;
-  letter-spacing: -0.5px;
+  overflow-wrap: anywhere;
 }
 
-.categoryText {
-  font-size: 13px;
-  font-style: italic;
-  color: #c0c8d8;
-  margin-bottom: 8px;
-}
-
+.categoryText { color: var(--collectible-subtitle); font-size: var(--text-caption); }
 .typeGroup {
   display: flex;
   justify-content: center;
-  gap: 6px;
+  gap: var(--space-1);
   flex-wrap: wrap;
-  margin-top: 8px;
+  margin-top: var(--space-2);
 }
 
 .typeBadge {
-  font-size: 10px;
-  font-weight: 800;
-  color: white;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  padding: 2px 10px;
-  border-radius: 4px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: inline-flex;
+  align-items: center;
+  min-height: 20px;
+  padding-inline: var(--space-2);
+  border-radius: var(--radius-full);
+  color: var(--badge-ink);
+  background: var(--badge-color);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: capitalize;
 }
 
-@keyframes shine {
-  0% { background-position: 200% 0; }
-  100% { background-position: -200% 0; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .cardWrapper:hover .pokeCard {
+    transform: translateY(-3px);
+    border-color: var(--card-border-hover);
+  }
+
+  .cardWrapper:hover .pokemonArtwork { transform: scale(1.04); }
 }

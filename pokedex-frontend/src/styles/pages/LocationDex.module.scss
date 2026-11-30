@@ -1,71 +1,59 @@
-@import "../variables";
-@import "../mixins";
+@use "../surfaces";
+@use "../variables" as *;
+@use "../mixins" as *;
 
 .container {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 40px 24px;
+  padding: 0;
 
-  @media (max-width: $breakpoint-sm) {
-    padding: 24px 16px;
-  }
 }
 
 .header {
-  text-align: center;
-  margin-bottom: 40px;
+  @include surfaces.page-intro;
+
 
   .title {
-    font-size: 36px;
-    font-weight: 900;
-    letter-spacing: -0.02em;
-    color: var(--text-primary);
-    text-transform: uppercase;
+    @include surfaces.page-title;
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 8px;
-
-    .icon {
-      color: #ec4899;
-      font-size: 38px;
-    }
+    gap: var(--space-2);
+    margin-bottom: var(--space-1);
   }
 
   .subtitle {
-    font-size: 14px;
-    color: var(--text-secondary);
-    font-weight: 600;
-    max-width: 500px;
-    margin: 0 auto 24px auto;
+    @include surfaces.page-description;
   }
 }
 
 .versionBadgeBtn {
-  background: var(--bg-paper-glow);
-  color: #ffffff;
-  font-size: 12px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  padding: 10px 24px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--border-main);
-  cursor: pointer;
-  transition: var(--transition-normal);
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--space-2);
+  min-height: 40px;
+  margin-top: var(--space-3);
+  padding-inline: var(--space-3);
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-sm);
+  background: var(--bg-paper);
+  color: var(--text-primary);
+  font-size: var(--text-label);
+  font-weight: 650;
+  cursor: pointer;
 
-  &:hover {
-    transform: translateY(-2px);
-  }
+  &:hover { background: var(--bg-hover); }
+}
+
+.versionDot {
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--border-hover);
+  border-radius: 50%;
 }
 
 .searchWrapper {
   max-width: 480px;
-  margin: 0 auto 40px auto;
+  margin: 0 0 var(--space-4);
   position: relative;
 
   .searchIcon {
@@ -103,7 +91,7 @@
 
 .skeletonGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   gap: 16px;
 }
 
@@ -133,19 +121,11 @@
   100% { transform: translateX(100%); }
 }
 
-.alertBox {
-  padding: 16px 20px;
-  border-radius: var(--radius-lg);
-  background-color: rgba(239, 68, 68, 0.08);
-  border: 1px solid rgba(239, 68, 68, 0.15);
-  color: #f87171;
-  font-weight: 600;
-  font-size: 14px;
-}
+
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   gap: 16px;
 }
 
@@ -201,201 +181,11 @@
   }
 }
 
-.emptyState {
-  grid-column: 1 / -1;
-  text-align: center;
-  padding: 80px 24px;
-  color: var(--text-muted);
 
-  .emptyIcon {
-    font-size: 48px;
-    margin-bottom: 12px;
-  }
-
-  .emptyTitle {
-    font-size: 18px;
-    font-weight: 900;
-  }
-
-  .emptyDesc {
-    font-size: 13px;
-    font-weight: 500;
-    margin-top: 4px;
-  }
-}
-
-// Custom Modal styling for selecting versions
-.modalOverlay {
-  @include overlay-fixed;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.modalContent {
-  width: 90%;
-  max-width: 580px;
-  max-height: 80vh;
-  border-radius: var(--radius-2xl);
-  background-color: var(--bg-paper);
-  border: 1px solid var(--border-main);
-  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-
-.modalHeader {
-  padding: 20px 24px;
-  border-bottom: 1px solid var(--border-main);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  .modalTitle {
-    font-size: 18px;
-    font-weight: 900;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--text-primary);
-  }
-
-  .closeBtn {
-    background: transparent;
-    border: 0;
-    color: var(--text-secondary);
-    cursor: pointer;
-    padding: 4px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: var(--radius-full);
-    transition: var(--transition-fast);
-
-    &:hover {
-      background-color: rgba(255, 255, 255, 0.05);
-      color: var(--text-primary);
-    }
-  }
-}
-
-.modalBody {
-  padding: 24px;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-
-  @include custom-scrollbar($thumb-color: var(--border-main));
-}
-
-.genSection {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-
-  .genHeader {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-
-    .genTitle {
-      font-size: 11px;
-      font-weight: 800;
-      color: var(--text-secondary);
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-    }
-
-    .divider {
-      flex: 1;
-      height: 1px;
-      background-color: var(--border-main);
-    }
-  }
-}
-
-.gamesGrid {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.gamesRow {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-
-  &.single {
-    grid-template-columns: 1fr;
-  }
-}
-
-.gameBtn {
-  width: 100%;
-  height: 44px;
-  padding: 0 16px;
-  border-radius: var(--radius-full);
-  border: 1.5px solid var(--border-main);
-  background-color: rgba(255, 255, 255, 0.02);
-  color: var(--text-secondary);
-  font-size: 12px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  transition: var(--transition-fast);
-
-  &:hover {
-    transform: translateY(-2px);
-    border-color: var(--border-hover);
-    color: var(--text-primary);
-  }
-
-  .gameDot {
-    width: 10px;
-    height: 10px;
-    border-radius: var(--radius-full);
-    margin-right: 12px;
-    flex-shrink: 0;
-  }
-
-  .gameLabel {
-    flex: 1;
-    text-align: left;
-  }
-}
-
-.modalFooter {
-  padding: 16px 24px;
-  border-top: 1px solid var(--border-main);
-  display: flex;
-  justify-content: flex-end;
-
-  .cancelBtn {
-    background: transparent;
-    border: 0;
-    color: var(--text-secondary);
-    font-size: 13px;
-    font-weight: 800;
-    cursor: pointer;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    padding: 8px 16px;
-    border-radius: var(--radius-md);
-
-    &:hover {
-      color: var(--text-primary);
-    }
-  }
-}
 
 // Encounters Drawer side-panel (or bottom drawer)
 .drawerOverlay {
-  @include overlay-fixed(rgba(0, 0, 0, 0.5), 4px);
+  @include overlay-fixed;
   display: flex;
   justify-content: flex-end;
 
@@ -419,7 +209,7 @@
 
 .drawerHeader {
   padding: 24px;
-  color: #ffffff;
+  color: var(--text-primary);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -438,14 +228,14 @@
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.15em;
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--text-secondary);
     margin-top: 4px;
   }
 
   .closeBtn {
-    background: rgba(255, 255, 255, 0.15);
+    background: var(--surface-tint-hover);
     border: 0;
-    color: #ffffff;
+    color: var(--text-primary);
     cursor: pointer;
     width: 32px;
     height: 32px;
@@ -455,7 +245,7 @@
     justify-content: center;
 
     &:hover {
-      background-color: rgba(255, 255, 255, 0.25);
+      background-color: var(--surface-tint-hover);
     }
   }
 }
@@ -486,7 +276,7 @@
     width: 28px;
     height: 28px;
     border-radius: var(--radius-sm);
-    background-color: rgba(255, 255, 255, 0.04);
+    background-color: var(--surface-tint);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -559,7 +349,7 @@
     text-transform: uppercase;
     padding: 2px 6px;
     border-radius: var(--radius-sm);
-    color: #ffffff;
+    color: var(--text-primary);
     align-self: flex-start;
     margin-top: 2px;
   }
@@ -605,3 +395,7 @@
   transition: var(--transition-normal);
   pointer-events: none;
 }
+
+.locationCard { @include surfaces.collection-card; }
+
+:where(.searchContainer, .searchWrapper) .searchInput, .searchInput { @include surfaces.search-control; }

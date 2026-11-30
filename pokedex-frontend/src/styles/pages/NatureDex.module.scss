@@ -1,34 +1,27 @@
-@import "../variables";
+@use "../surfaces";
+@use "../variables" as *;
 
 .container {
   max-width: 1280px;
   margin: 0 auto;
-  padding: 40px 24px;
+  padding: 0;
 
-  @media (max-width: $breakpoint-sm) {
-    padding: 24px 16px;
-  }
 }
 
 .header {
-  text-align: center;
-  margin-bottom: 40px;
+  @include surfaces.page-intro;
+
 
   .title {
-    font-size: 36px;
-    font-weight: 900;
-    letter-spacing: -0.02em;
-    color: var(--text-primary);
-    text-transform: uppercase;
-    margin-bottom: 8px;
+    @include surfaces.page-title;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-1);
   }
 
   .subtitle {
-    font-size: 14px;
-    color: var(--text-secondary);
-    font-weight: 500;
-    max-width: 480px;
-    margin: 0 auto;
+    @include surfaces.page-description;
   }
 }
 
@@ -64,7 +57,7 @@
     padding: 12px 16px 12px 44px;
     border-radius: var(--radius-lg);
     border: 1px solid var(--border-main);
-    background-color: rgba(255, 255, 255, 0.03);
+    background-color: var(--surface-tint);
     color: var(--text-primary);
     font-size: 14px;
     font-weight: 600;
@@ -121,7 +114,7 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
   gap: 16px;
 }
 
@@ -134,7 +127,7 @@
   border-radius: var(--radius-xl);
   background-color: var(--bg-paper-glow);
   border: 1px solid var(--border-main);
-  backdrop-filter: blur(8px);
+  backdrop-filter: var(--panel-blur, blur(8px));
   transition: var(--transition-normal);
 
   &:hover {
@@ -165,7 +158,7 @@
 .neutralBadge {
   padding: 8px 12px;
   border-radius: var(--radius-md);
-  background-color: rgba(255, 255, 255, 0.03);
+  background-color: var(--surface-tint);
   text-align: center;
 
   .neutralText {
@@ -228,15 +221,15 @@
   border: 1px solid transparent;
 
   &.likes {
-    background-color: rgba(16, 185, 129, 0.06);
-    border-color: rgba(16, 185, 129, 0.12);
-    .flavorText { color: #34d399; }
+    background-color: color-mix(in srgb, var(--status-success) 6%, transparent);
+    border-color: color-mix(in srgb, var(--status-success) 12%, transparent);
+    .flavorText { color: var(--accent-green); }
   }
 
   &.hates {
-    background-color: rgba(239, 68, 68, 0.06);
-    border-color: rgba(239, 68, 68, 0.12);
-    .flavorText { color: #f87171; }
+    background-color: color-mix(in srgb, var(--status-error) 6%, transparent);
+    border-color: color-mix(in srgb, var(--status-error) 12%, transparent);
+    .flavorText { color: var(--brand-soft); }
   }
 
   .flavorText {
@@ -275,12 +268,12 @@
   gap: 4px;
   padding: 2px 8px;
   border-radius: var(--radius-md);
-  background-color: rgba(255, 255, 255, 0.02);
+  background-color: var(--surface-tint);
   border: 1px solid var(--border-main);
   transition: var(--transition-fast);
 
   &:hover {
-    background-color: rgba(255, 255, 255, 0.06);
+    background-color: var(--surface-tint);
     border-color: var(--border-hover);
   }
 
@@ -322,3 +315,18 @@
     margin-top: 4px;
   }
 }
+
+.card { @include surfaces.panel; }
+
+:where(.searchContainer, .searchWrapper) .searchInput, .searchInput { @include surfaces.search-control; }
+
+
+.countText, .neutralBadge .neutralText, .bestForSection .bestForTitle { color: var(--text-secondary); }
+.countText { text-align: start; letter-spacing: 0; text-transform: none; }
+.statBox .statLabel { color: var(--text-primary); }
+.statBox .statValue {
+  font-size: var(--text-caption);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.flavorPill.likes .flavorText, .flavorPill.hates .flavorText { color: var(--text-primary); }

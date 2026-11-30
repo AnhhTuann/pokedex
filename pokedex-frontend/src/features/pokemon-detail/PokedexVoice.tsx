@@ -114,8 +114,8 @@ export const PokedexVoice: React.FC<PokedexVoiceProps> = ({ description, accentC
           onClick={handleSpeak}
           className={styles.speakBtn}
           style={{ 
-            backgroundColor: isSpeaking && !isPaused ? '#f59e0b' : accentColor,
-            boxShadow: `0 8px 16px ${isSpeaking && !isPaused ? '#f59e0b44' : accentColor + '44'}`
+            backgroundColor: isSpeaking && !isPaused ? 'var(--pastel-yellow)' : accentColor,
+            boxShadow: 'var(--shadow-sm)'
           }}
         >
           {isSpeaking && !isPaused ? <Pause size={14} /> : <Play size={14} />}

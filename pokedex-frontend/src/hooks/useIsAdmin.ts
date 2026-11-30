@@ -12,21 +12,17 @@ export const ME_QUERY = gql`
   }
 `;
 
-/**
- * Privilege is always decided by the backend. The stored flag is only a
- * fallback while the fresh `me` query is in flight.
- */
 export function useIsAdmin() {
   const token = useAuthStore((state) => state.token);
-  const storedIsAdmin = useAuthStore((state) => state.user?.isAdmin ?? false);
-
+  const userId = useAuthStore((state) => state.user?.id);
   const { data, loading, error } = useQuery(ME_QUERY, {
     skip: !token,
-    fetchPolicy: 'network-only',
+    fetchPolicy: 'no-cache',
+    context: { queryDeduplication: false },
   });
 
   return {
-    isAdmin: data?.me?.isAdmin ?? storedIsAdmin,
+    isAdmin: Boolean(token && !loading && !error && data?.me?.id === userId && data?.me?.isAdmin === true),
     loading: Boolean(token) && loading,
     error,
   };

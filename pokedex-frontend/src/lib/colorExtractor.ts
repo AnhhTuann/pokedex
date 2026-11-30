@@ -1,4 +1,4 @@
-import { TYPE_COLORS } from './utils';
+import { getTypeBadgeColor } from './utils';
 
 // Local memory cache for extracted colors to prevent duplicate image processing
 const colorCache: Record<string, { r: number; g: number; b: number }> = {};
@@ -98,7 +98,7 @@ export function extractDominantColor(imageUrl: string, primaryType?: string): Pr
 
         let typeHue: number | null = null;
         if (primaryType && primaryType.toLowerCase() !== 'normal') {
-          const defaultColor = TYPE_COLORS[primaryType.toLowerCase()] || '#9ca3af';
+          const defaultColor = getTypeBadgeColor(primaryType);
           const typeHsl = hexToHsl(defaultColor);
           typeHue = typeHsl.h;
         }
@@ -170,32 +170,10 @@ export function getExtractedColors(
   primaryType: string,
   isDark: boolean
 ) {
-  const defaultColor = TYPE_COLORS[primaryType.toLowerCase()] || '#9ca3af';
+  const defaultColor = getTypeBadgeColor(primaryType);
 
   if (!rgb) {
-    // Fallback to type based colors
-    const typeLower = primaryType.toLowerCase();
-    let pastel = '#f5f5f7';
-    switch (typeLower) {
-      case "grass": pastel = "#c3deb0"; break;
-      case "fire": pastel = "#f2ad7c"; break;
-      case "water": pastel = "#6cbce5"; break;
-      case "bug": pastel = "#d2e59b"; break;
-      case "normal": pastel = "#e2e2df"; break;
-      case "poison": pastel = "#dbb5e7"; break;
-      case "electric": pastel = "#fdf0a6"; break;
-      case "ground": pastel = "#ecd0a1"; break;
-      case "fairy": pastel = "#f6c4d7"; break;
-      case "fighting": pastel = "#dfa1a1"; break;
-      case "psychic": pastel = "#f8b8cc"; break;
-      case "rock": pastel = "#dcd3bd"; break;
-      case "steel": pastel = "#cfd8dc"; break;
-      case "ice": pastel = "#b2ebf2"; break;
-      case "ghost": pastel = "#c2b7e0"; break;
-      case "dragon": pastel = "#9fa8da"; break;
-      case "dark": pastel = "#bcaaa4"; break;
-      case "flying": pastel = "#c5cae9"; break;
-    }
+    const pastel = defaultColor;
 
     if (isDark) {
       const { h, s } = hexToHsl(pastel);
@@ -217,9 +195,9 @@ export function getExtractedColors(
   const { h, s, l } = rgbToHsl(rgb.r, rgb.g, rgb.b);
 
   if (isDark) {
-    // Bright neon-cyber color for Dark Mode
-    const activeS = Math.max(s, 75); // make it highly saturated for glow
-    const activeL = Math.max(35, Math.min(l, 55)); // maintain brightness but keep details visible
+    // Keep artwork-derived accents soft against the dark surface.
+    const activeS = Math.min(s, 48);
+    const activeL = Math.max(55, Math.min(l, 72));
     const primary = `hsl(${h}, ${activeS}%, ${activeL}%)`;
     // Softer dark pastel color for background tint:
     // Saturation around 25%, Lightness around 14% to make it dark and premium.

@@ -9,9 +9,11 @@ export interface InputFieldProps extends React.InputHTMLAttributes<HTMLInputElem
 }
 
 export const InputField = React.forwardRef<HTMLInputElement, InputFieldProps>(
-  ({ className, label, error, icon, id, ...props }, ref) => {
+  ({ className, label, error, icon, id, "aria-describedby": describedBy, "aria-invalid": invalid, ...props }, ref) => {
     const generatedId = React.useId();
     const inputId = id || generatedId;
+    const errorId = `${inputId}-error`;
+    const descriptionIds = [describedBy, error ? errorId : undefined].filter(Boolean).join(" ");
 
     return (
       <div className={styles.wrapper}>
@@ -25,6 +27,8 @@ export const InputField = React.forwardRef<HTMLInputElement, InputFieldProps>(
           <input
             id={inputId}
             ref={ref}
+            aria-describedby={descriptionIds || undefined}
+            aria-invalid={error ? true : invalid}
             className={cn(
               styles.input,
               icon && styles.inputWithIcon,
@@ -34,7 +38,7 @@ export const InputField = React.forwardRef<HTMLInputElement, InputFieldProps>(
             {...props}
           />
         </div>
-        {error && <p className={styles.errorMessage}>{error}</p>}
+        {error && <p id={errorId} className={styles.errorMessage}>{error}</p>}
       </div>
     );
   }

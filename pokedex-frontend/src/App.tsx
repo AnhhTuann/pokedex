@@ -1,23 +1,23 @@
-import React from 'react';
+import React, { lazy, Suspense } from 'react';
 import { Navigate, Routes, Route, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion } from 'motion/react';
+import { MotionConfig } from 'motion/react';
 import { useIsAdmin } from './hooks/useIsAdmin';
 import MainLayout from './components/MainLayout';
-import PokemonDex from './pages/PokemonDex';
-import LocationDex from './pages/LocationDex';
-import TypeDex from './pages/TypeDex';
-import MoveDex from './pages/MoveDex';
-import AbilityDex from './pages/AbilityDex';
-import ItemDex from './pages/ItemDex';
-import NatureDex from './pages/NatureDex';
-import TeamBuilder from './pages/TeamBuilder';
-import CatchTracker from './pages/CatchTracker';
-import DamageCalculator from './pages/DamageCalculator';
-import Walkthrough from './pages/Walkthrough';
-import AdminWalkthrough from './pages/AdminWalkthrough';
-import Login from './pages/Login';
-import Register from './pages/Register';
-import UserDashboard from './pages/UserDashboard';
+const PokemonDex = lazy(() => import('./pages/PokemonDex'));
+const LocationDex = lazy(() => import('./pages/LocationDex'));
+const TypeDex = lazy(() => import('./pages/TypeDex'));
+const MoveDex = lazy(() => import('./pages/MoveDex'));
+const AbilityDex = lazy(() => import('./pages/AbilityDex'));
+const ItemDex = lazy(() => import('./pages/ItemDex'));
+const NatureDex = lazy(() => import('./pages/NatureDex'));
+const TeamBuilder = lazy(() => import('./pages/TeamBuilder'));
+const CatchTracker = lazy(() => import('./pages/CatchTracker'));
+const DamageCalculator = lazy(() => import('./pages/DamageCalculator'));
+const Walkthrough = lazy(() => import('./pages/Walkthrough'));
+const AdminWalkthrough = lazy(() => import('./pages/AdminWalkthrough'));
+const Login = lazy(() => import('./pages/Login'));
+const Register = lazy(() => import('./pages/Register'));
+const UserDashboard = lazy(() => import('./pages/UserDashboard'));
 
 export const VERSION_COLORS: Record<string, string> = {
   ALL: '#6b7280',
@@ -298,15 +298,9 @@ export function getVersionColorStyle(versionName: string) {
 }
 
 const PageWrapper = ({ children }: { children: React.ReactNode }) => (
-  <motion.div
-    initial={{ opacity: 0, y: 20 }}
-    animate={{ opacity: 1, y: 0 }}
-    exit={{ opacity: 0, y: -20 }}
-    transition={{ duration: 0.25, ease: "easeInOut" }}
-    style={{ width: '100%', height: '100%' }}
-  >
+  <Suspense fallback={<p className="route-loading" role="status">Loading page…</p>}>
     {children}
-  </motion.div>
+  </Suspense>
 );
 
 const RequireAdmin = ({ children }: { children: React.ReactNode }) => {
@@ -320,10 +314,9 @@ const RequireAdmin = ({ children }: { children: React.ReactNode }) => {
 };
 
 export default function App() {
-  const location = useLocation();
   return (
-    <AnimatePresence mode="wait">
-      <Routes location={location} key={location.pathname}>
+    <MotionConfig reducedMotion="user">
+      <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={<PageWrapper><PokemonDex /></PageWrapper>} />
           <Route path="/moves" element={<PageWrapper><MoveDex /></PageWrapper>} />
@@ -342,6 +335,6 @@ export default function App() {
           <Route path="/dashboard" element={<PageWrapper><UserDashboard /></PageWrapper>} />
         </Route>
       </Routes>
-    </AnimatePresence>
+    </MotionConfig>
   );
 }

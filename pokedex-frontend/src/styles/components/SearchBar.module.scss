@@ -1,203 +1,88 @@
-@import "../variables";
-@import "../mixins";
+@use "../variables" as *;
+@use "../mixins" as mixins;
 
 .container {
-  display: flex;
-  flex-direction: row;
-  gap: 12px;
-  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, .6fr);
+  gap: 10px;
   align-items: center;
-  
-  @include respond-to(sm) {
-    flex-direction: column;
-    gap: 16px;
+
+  @include mixins.respond-to(md) {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
-.inputWrapper {
+.container .searchInput,
+.dropdownWrapper select {
   width: 100%;
-  flex: 2;
-  min-width: 160px;
+  height: 44px;
+  border: 1px solid var(--dex-border);
+  border-radius: $radius-sm;
+  background: var(--dex-surface);
+  color: var(--dex-text);
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 200ms ease;
+
+  &:focus {
+    border-color: var(--dex-accent);
+    box-shadow: 0 0 0 2px var(--dex-tint);
+  }
+}
+
+.container .searchInput {
+  height: 48px;
+  font-size: 16px;
+
+  &::placeholder { color: var(--dex-muted); }
 }
 
 .dropdownGroup {
-  display: flex;
-  flex-direction: row;
-  gap: 12px;
-  width: 100%;
-  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
 }
 
 .dropdownWrapper {
-  width: 100%;
-  flex: 1;
-  min-width: 0;
-}
-
-/* ─── Custom Floating Dropdown Styles ─── */
-.customSelectContainer {
   position: relative;
-  width: 100%;
-}
 
-.customSelectTrigger {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  height: 44px;
-  width: 100%;
-  border-radius: $radius-sm; // 12px
-  border: 1px solid rgba(0, 0, 0, 0.06);
-  background-color: rgba(255, 255, 255, 0.65);
-  color: $text-primary;
-  padding: 8px 16px;
-  font-family: $font-sans;
-  font-size: 14px;
-  font-weight: 600; // Semi-bold for active selections
-  transition: all $transition-normal;
-  cursor: pointer;
-  outline: none;
-  text-align: left;
-  
-  :global(.dark) & {
-    background-color: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    color: #ffffff;
+  select {
+    appearance: none;
+    padding: 0 32px 0 12px;
+    text-overflow: ellipsis;
+    cursor: pointer;
   }
 
-  &.isPlaceholder {
-    color: rgba(0, 0, 0, 0.45);
-    font-weight: 500;
-    
-    :global(.dark) & {
-      color: rgba(255, 255, 255, 0.4);
+  svg {
+    position: absolute;
+    inset-inline-end: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--dex-muted);
+    pointer-events: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .container .searchInput,
+  .dropdownWrapper select { transition: none; }
+}
+
+:global(.dark) {
+  .container .searchInput,
+  .dropdownWrapper select {
+    background: var(--bg-paper-glow);
+
+    &:focus {
+      border-color: var(--focus-color);
+      box-shadow: 0 0 0 2px rgba(var(--secondary-rgb), 0.22);
     }
   }
 
-  &:hover {
-    border-color: rgba(var(--primary-rgb), 0.35);
-    background-color: rgba(255, 255, 255, 0.8);
-    
-    :global(.dark) & {
-      background-color: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.15);
-    }
-  }
+  .container .searchInput::placeholder { color: var(--text-muted); }
 
-  &:focus, &.active {
-    border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.2);
-    background-color: rgba(255, 255, 255, 0.9);
-    
-    :global(.dark) & {
-      background-color: rgba(255, 255, 255, 0.1); // Brightened to 0.1 as requested!
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.25);
-    }
-  }
-}
-
-.triggerText {
-  flex: 1;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.triggerActions {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
-}
-
-.clearButton {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  color: $text-muted;
-  transition: all 0.2s ease;
-  
-  &:hover {
-    background-color: rgba(0, 0, 0, 0.06);
-    color: #ff4a4a; // Premium red hover color
-    
-    :global(.dark) & {
-      background-color: rgba(255, 255, 255, 0.08);
-      color: #ff5c5c;
-    }
-  }
-}
-
-.arrowIcon {
-  color: $text-muted;
-  transition: transform 0.2s ease, color 0.2s ease; // Exactly 0.2s smooth ease transition
-  flex-shrink: 0;
-}
-
-.rotated {
-  transform: rotate(180deg);
-  color: var(--primary);
-}
-
-.customDropdown {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  margin-top: 8px; // Breathing space requested!
-  border-radius: $radius-sm; // 12px bo góc đồng bộ
-  background-color: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); // Premium floating shadow
-  z-index: 100;
-  max-height: 280px;
-  overflow-y: auto;
-  padding: 6px;
-  
-  @include custom-scrollbar(6px, rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.16));
-  
-  :global(.dark) & {
-    background-color: rgba(20, 24, 33, 0.95);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55);
-    
-    @include custom-scrollbar(6px, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.2));
-  }
-}
-
-.dropdownOption {
-  padding: 10px 16px; // Increased padding for comfort
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 500;
-  color: $text-primary;
-  cursor: pointer;
-  transition: all $transition-fast;
-  
-  &:hover {
-    background-color: rgba(26, 191, 255, 0.08);
+  .dropdownWrapper select:has(option:checked:not([value=""], [value="all"])) {
     color: var(--primary);
-    
-    :global(.dark) & {
-      background-color: rgba(255, 255, 255, 0.06);
-      color: #ffffff;
-    }
-  }
-}
-
-.selectedOption {
-  background-color: rgba(26, 191, 255, 0.12) !important;
-  color: var(--primary) !important;
-  font-weight: 700;
-  
-  :global(.dark) & {
-    background-color: rgba(0, 255, 255, 0.12) !important;
-    color: var(--primary) !important;
+    border-color: color-mix(in srgb, var(--primary) 36%, var(--border-main));
   }
 }

@@ -1,9 +1,10 @@
-@import "../../variables";
-@import "../../mixins";
+@use "../../variables" as *;
+@use "../../mixins" as *;
 
 .btn {
   display: inline-flex;
   align-items: center;
+  gap: var(--space-2);
   justify-content: center;
   font-family: $font-sans;
   font-weight: 500;
@@ -13,8 +14,8 @@
   cursor: pointer;
   white-space: nowrap;
   user-select: none;
-  transition: all $transition-fast;
-  outline: none;
+  transition: background-color $transition-fast, border-color $transition-fast, color $transition-fast, transform $transition-fast;
+  &:focus-visible { outline: 2px solid var(--focus-color); outline-offset: 2px; }
   
   &:disabled {
     pointer-events: none;
@@ -28,8 +29,8 @@
 
 // ─── Button Variants ──────────────────────────────────────
 .primary {
-  background: var(--primary-gradient);
-  color: white;
+  background: var(--primary-action);
+  color: var(--accent-ink);
   font-weight: 700;
   box-shadow: var(--shadow-sm), var(--glow-primary);
   border: none;
@@ -58,7 +59,7 @@
   border: 1px solid $border-main;
   
   &:hover {
-    background-color: rgba(255, 255, 255, 0.03);
+    background-color: var(--surface-tint);
     border-color: $text-primary;
   }
 }
@@ -74,12 +75,12 @@
 }
 
 .danger {
-  background-color: #ef4444;
-  color: white;
+  background-color: var(--status-error-bg);
+  color: var(--status-error);
   
   &:hover {
-    background-color: #dc2626;
-    box-shadow: 0 0 12px rgba(239, 68, 68, 0.35);
+    background-color: var(--status-error-bg);
+    box-shadow: 0 0 12px color-mix(in srgb, var(--status-error) 35%, transparent);
   }
 }
 
@@ -118,4 +119,19 @@
 @keyframes spin {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
+}
+
+:global(.dark) {
+  .btn:focus-visible { outline: 2px solid var(--focus-color); }
+  .btn:active { transform: none; }
+
+  .primary {
+    color: var(--accent-ink);
+    box-shadow: var(--shadow-sm);
+
+    &:hover {
+      box-shadow: var(--shadow-md);
+      transform: none;
+    }
+  }
 }

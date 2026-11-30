@@ -1,19 +1,21 @@
+import { CollectionSkeleton, CollectionState } from '../components/common/CollectionState';
+import GameVersionSelector from '../components/GameVersionSelector';
+import { Dialog } from '../components/common/Dialog';
 import React, { useState } from 'react';
 import { gql, useQuery } from '@apollo/client';
 import { motion, AnimatePresence } from 'motion/react';
 import {
   Map,
   Search,
-  Filter,
+  ChevronDown,
   ChevronRight,
   X,
-  HelpCircle,
   Footprints,
   Waves,
   Fish,
   MapPin
 } from 'lucide-react';
-import { GENERATION_VERSIONS, VERSION_COLORS } from '../App';
+import { getVersionDisplayName, VERSION_COLORS } from '../App';
 import { TYPE_COLORS } from '../lib/utils';
 import styles from '../styles/pages/LocationDex.module.scss';
 
@@ -133,9 +135,9 @@ export default function LocationDex() {
   }, {});
 
   const getRarityDetails = (chance: number) => {
-    if (chance <= 5) return { color: '#ef4444', label: 'Rare' };
-    if (chance <= 20) return { color: '#f97316', label: 'Uncommon' };
-    return { color: '#22c55e', label: 'Common' };
+    if (chance <= 5) return { status: 'error', label: 'Rare' };
+    if (chance <= 20) return { status: 'warning', label: 'Uncommon' };
+    return { status: 'success', label: 'Common' };
   };
 
   return (
@@ -151,18 +153,11 @@ export default function LocationDex() {
           Map out wilderness regions, routes, and cave systems to analyze encounter rates.
         </p>
 
-        {/* Current Selected Game Version Indicator */}
-        <button
-          className={styles.versionBadgeBtn}
-          onClick={() => setVersionModalOpen(true)}
-          style={{
-            borderColor: VERSION_COLORS[selectedVersion] || '#ec4899',
-            boxShadow: `0 8px 24px ${(VERSION_COLORS[selectedVersion] || '#ec4899')}44`,
-            backgroundColor: VERSION_COLORS[selectedVersion] || '#ec4899',
-          }}
-        >
-          <Filter size={14} />
-          Version: {selectedVersion.replace(/-/g, ' ')}
+        <button type="button" className={styles.versionBadgeBtn} aria-haspopup="dialog" aria-expanded={versionModalOpen}
+          onClick={() => setVersionModalOpen(true)}>
+          <span className={styles.versionDot} style={{ backgroundColor: VERSION_COLORS[selectedVersion] }} />
+          {getVersionDisplayName(selectedVersion)}
+          <ChevronDown size={14} aria-hidden="true" />
         </button>
       </div>
 
@@ -172,28 +167,22 @@ export default function LocationDex() {
           <Search size={16} />
         </span>
         <input
-          type="text"
+          type="search"
+          aria-label="Search routes or areas"
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           placeholder="Search routes or areas..."
           className={styles.searchInput}
-          style={{
-            '--primary': VERSION_COLORS[selectedVersion] || '#ec4899',
-          } as React.CSSProperties}
         />
       </div>
 
       {/* Content Area */}
       {locationsError ? (
-        <div className={styles.alertBox}>
-          Could not fetch locations from server. Please verify backend is running.
-        </div>
+        <CollectionState kind="error">Could not load locations. Please try again.</CollectionState>
       ) : locationsLoading && locationsList.length === 0 ? (
         /* Loading Skeletons */
         <div className={styles.skeletonGrid}>
-          {Array.from({ length: 16 }).map((_, idx) => (
-            <div className={styles.skeletonItem} key={idx} />
-          ))}
+          <CollectionSkeleton />
         </div>
       ) : (
         /* Routes List Grid */
@@ -209,274 +198,172 @@ export default function LocationDex() {
                 transition={{ duration: 0.3, delay: Math.min(index * 0.02, 0.3) }}
                 whileHover={{ y: -3 }}
               >
-                <div
+                <button type="button" aria-haspopup="dialog"
                   className={styles.locationCard}
                   onClick={() => handleOpenLocation(locName)}
-                  onMouseEnter={(e) => {
-                    const color = VERSION_COLORS[selectedVersion] || '#ec4899';
-                    e.currentTarget.style.borderColor = color;
-                    e.currentTarget.style.boxShadow = `0 8px 24px ${color}15`;
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '';
-                    e.currentTarget.style.boxShadow = '';
-                  }}
                 >
-                  <div className={styles.cardContent}>
-                    <div className={styles.infoBlock}>
-                      <div 
+                  <span className={styles.cardContent}>
+                    <span className={styles.infoBlock}>
+                      <span
                         className={styles.iconBg}
                         style={{
                           backgroundColor: `${(VERSION_COLORS[selectedVersion] || '#ec4899')}22`,
-                          color: VERSION_COLORS[selectedVersion] || '#ec4899',
+                          color: 'var(--text-primary)',
                         }}
                       >
                         <Map size={18} />
-                      </div>
+                      </span>
                       <span className={styles.locName}>
                         {formatLocationName(locName)}
                       </span>
-                    </div>
+                    </span>
                     <ChevronRight className={styles.chevron} size={18} />
-                  </div>
-                </div>
+                  </span>
+                </button>
               </motion.div>
             ))}
           </AnimatePresence>
 
           {/* Empty state */}
           {filteredLocations.length === 0 && (
-            <div className={styles.emptyState}>
-              <div className={styles.emptyIcon}>
-                <HelpCircle size={48} />
-              </div>
-              <h6 className={styles.emptyTitle}>No Locations found.</h6>
-              <p className={styles.emptyDesc}>Try adjusting your filters or game version.</p>
-            </div>
+            <CollectionState kind="empty">No locations match this search and game version.</CollectionState>
           )}
         </div>
       )}
 
-      {/* Version Selector Dialog */}
-      <AnimatePresence>
-        {versionModalOpen && (
-          <div className={styles.modalOverlay} onClick={() => setVersionModalOpen(false)}>
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95, y: 20 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.95, y: 20 }}
-              transition={{ duration: 0.2 }}
-              className={styles.modalContent}
-              onClick={(e) => e.stopPropagation()}
-            >
-              <div className={styles.modalHeader}>
-                <span className={styles.modalTitle}>Select Game Version</span>
-                <button className={styles.closeBtn} onClick={() => setVersionModalOpen(false)}>
-                  <X size={18} />
-                </button>
-              </div>
-              <div className={styles.modalBody}>
-                {GENERATION_VERSIONS.map((g) => (
-                  <div key={g.gen} className={styles.genSection}>
-                    <div className={styles.genHeader}>
-                      <span className={styles.genTitle}>{g.gen}</span>
-                      <div className={styles.divider} />
-                    </div>
-                    <div className={styles.gamesGrid}>
-                      {g.rows.map((row, rowIdx) => (
-                        <div 
-                          key={rowIdx} 
-                          className={`${styles.gamesRow} ${row.type === 'pair' ? '' : styles.single}`}
-                        >
-                          {row.games.map((game) => {
-                            const isSelected = selectedVersion.toLowerCase() === game.name.toLowerCase();
-                            let vColor = VERSION_COLORS[game.name] || '#6366f1';
-                            
-                            if (vColor.toLowerCase() === '#000000' || vColor === 'black' || vColor === '#000') {
-                              vColor = '#555555';
-                            }
-
-                            const getContrastColor = (color: string) => {
-                              const c = color.toLowerCase();
-                              if (c === '#eab308' || c === '#fbbf24' || c === '#a5f3fc' || c === '#e5e7eb' || c === '#ffffff') {
-                                  return '#0f172a';
-                              }
-                              return '#ffffff';
-                            };
-
-                            const contrastColor = getContrastColor(vColor);
-
-                            return (
-                              <button
-                                key={game.name}
-                                className={styles.gameBtn}
-                                onClick={() => handleSelectVersion(game.name)}
-                                style={isSelected ? {
-                                  backgroundColor: vColor,
-                                  borderColor: vColor,
-                                  color: contrastColor,
-                                  boxShadow: `0 8px 24px ${vColor}44`,
-                                } : {}}
-                              >
-                                <div 
-                                  className={styles.gameDot}
-                                  style={{
-                                    backgroundColor: isSelected ? contrastColor : vColor,
-                                    boxShadow: isSelected ? 'none' : `0 0 8px ${vColor}`,
-                                  }}
-                                />
-                                <span className={styles.gameLabel}>{game.label}</span>
-                              </button>
-                            );
-                          })}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <div className={styles.modalFooter}>
-                <button className={styles.cancelBtn} onClick={() => setVersionModalOpen(false)}>
-                  Cancel
-                </button>
-              </div>
-            </motion.div>
-          </div>
-        )}
-      </AnimatePresence>
+      {versionModalOpen && (
+        <GameVersionSelector version={selectedVersion} allowAll={false} label="Select location game"
+          onSelect={handleSelectVersion} onClose={() => setVersionModalOpen(false)} />
+      )}
 
       {/* Location Details Drawer */}
       <AnimatePresence>
         {drawerOpen && selectedLocation && (
-          <div className={styles.drawerOverlay} onClick={handleCloseLocation}>
-            <motion.div
-              initial={{ x: '100%' }}
-              animate={{ x: 0 }}
-              exit={{ x: '100%' }}
-              transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-              className={styles.drawerContent}
-              onClick={(e) => e.stopPropagation()}
-            >
-              {/* Header */}
-              <div
-                className={styles.drawerHeader}
-                style={{ backgroundColor: VERSION_COLORS[selectedVersion] || '#ec4899' }}
+          <Dialog placement="viewport" label="Location encounters" onClose={handleCloseLocation}>
+            <div className={styles.drawerOverlay} onClick={handleCloseLocation}>
+              <motion.div
+                initial={{ x: '100%' }}
+                animate={{ x: 0 }}
+                exit={{ x: '100%' }}
+                transition={{ type: 'spring', damping: 25, stiffness: 200 }}
+                className={styles.drawerContent}
+                onClick={(e) => e.stopPropagation()}
               >
-                <div>
-                  <h5 className={styles.drawerTitle}>
-                    {formatLocationName(selectedLocation)}
-                  </h5>
-                  <span className={styles.drawerSubtitle}>
-                    Wild Encounters · {selectedVersion.replace(/-/g, ' ')}
-                  </span>
+                {/* Header */}
+                <div
+                  className={styles.drawerHeader}
+                  style={{ backgroundColor: VERSION_COLORS[selectedVersion] || '#ec4899' }}
+                >
+                  <div>
+                    <h5 className={styles.drawerTitle}>
+                      {formatLocationName(selectedLocation)}
+                    </h5>
+                    <span className={styles.drawerSubtitle}>
+                      Wild Encounters · {selectedVersion.replace(/-/g, ' ')}
+                    </span>
+                  </div>
+                  <button type="button" aria-label="Close dialog" className={styles.closeBtn} onClick={handleCloseLocation}>
+                    <X size={18} />
+                  </button>
                 </div>
-                <button className={styles.closeBtn} onClick={handleCloseLocation}>
-                  <X size={18} />
-                </button>
-              </div>
 
-              {/* Scrollable Content */}
-              <div className={styles.drawerBody}>
-                {encountersError ? (
-                  <div className={styles.alertBox}>Failed to load encounter tables.</div>
-                ) : encountersLoading ? (
-                  /* Detail Loader Skeletons */
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-                    {Array.from({ length: 3 }).map((_, gIdx) => (
-                      <div key={gIdx} style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                        <div className={styles.skeletonItem} style={{ height: '20px', width: '120px' }} />
-                        <div className={styles.skeletonItem} style={{ height: '80px' }} />
-                        <div className={styles.skeletonItem} style={{ height: '80px' }} />
-                      </div>
-                    ))}
-                  </div>
-                ) : Object.keys(groupedEncounters).length === 0 ? (
-                  <div className={styles.emptyState}>
-                    <div className={styles.emptyIcon}>
-                      <HelpCircle size={48} />
-                    </div>
-                    <h6 className={styles.emptyTitle}>No encounter details found.</h6>
-                    <p className={styles.emptyDesc}>No Pokémon spawn recorded for this version.</p>
-                  </div>
-                ) : (
-                  /* Grouped Encounter List */
-                  Object.keys(groupedEncounters).map((method) => (
-                    <div key={method} className={styles.methodSection}>
-                      {/* Method Heading */}
-                      <div className={styles.methodHeader}>
-                        <div className={styles.methodIconBg}>
-                          {getMethodIcon(method)}
+                {/* Scrollable Content */}
+                <div className={styles.drawerBody}>
+                  {encountersError ? (
+                    <CollectionState kind="error">Could not load encounter tables. Please try again.</CollectionState>
+                  ) : encountersLoading ? (
+                    /* Detail Loader Skeletons */
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+                      {Array.from({ length: 3 }).map((_, gIdx) => (
+                        <div key={gIdx} style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                          <div className={styles.skeletonItem} style={{ height: '20px', width: '120px' }} />
+                          <div className={styles.skeletonItem} style={{ height: '80px' }} />
+                          <div className={styles.skeletonItem} style={{ height: '80px' }} />
                         </div>
-                        <span className={styles.methodTitle}>
-                          {method.replace(/-/g, ' ')}
-                        </span>
-                      </div>
-
-                      {/* Method encounter items */}
-                      <div className={styles.encountersGrid}>
-                        {groupedEncounters[method].map((enc: any) => {
-                          const primaryType = enc.pokemon?.types?.[0]?.toLowerCase() || 'normal';
-                          const typeColor = TYPE_COLORS[primaryType] || '#9ca3af';
-                          const rarity = getRarityDetails(enc.chance);
-
-                          return (
-                            <div
-                              key={enc.id}
-                              className={styles.encounterRow}
-                              style={{
-                                backgroundColor: `rgba(${hexToRgb(typeColor)}, 0.08)`,
-                                borderColor: `rgba(${hexToRgb(typeColor)}, 0.12)`,
-                              }}
-                            >
-                              {/* Left Box: Info, level, version */}
-                              <div className={styles.encounterInfo}>
-                                <h6 className={styles.pkName}>
-                                  {enc.pokemon?.name?.replace(/-/g, ' ')}
-                                </h6>
-                                <span className={styles.pkLevel}>
-                                  Lv. {enc.minLevel === enc.maxLevel ? enc.minLevel : `${enc.minLevel}-${enc.maxLevel}`}
-                                </span>
-                                <span 
-                                  className={styles.versionBadge}
-                                  style={{ backgroundColor: VERSION_COLORS[selectedVersion] || '#ec4899' }}
-                                >
-                                  {selectedVersion}
-                                </span>
-                              </div>
-
-                              {/* Middle Box: Rarity Percentage */}
-                              <div className={styles.rarityColumn}>
-                                <div
-                                  className={styles.rarityBadge}
-                                  style={{
-                                    backgroundColor: `${rarity.color}15`,
-                                    borderColor: `${rarity.color}33`,
-                                    color: rarity.color,
-                                  }}
-                                >
-                                  {enc.chance}%
-                                </div>
-                                <span className={styles.rarityLabel}>
-                                  {rarity.label}
-                                </span>
-                              </div>
-
-                              {/* Right Box: Floating Pokemon sprite */}
-                              <img
-                                src={enc.pokemon?.image}
-                                alt={enc.pokemon?.name}
-                                className={styles.pkSprite}
-                              />
-                            </div>
-                          );
-                        })}
-                      </div>
+                      ))}
                     </div>
-                  ))
-                )}
-              </div>
-            </motion.div>
-          </div>
+                  ) : Object.keys(groupedEncounters).length === 0 ? (
+                    <CollectionState kind="empty">No encounters are recorded for this version.</CollectionState>
+                  ) : (
+                    /* Grouped Encounter List */
+                    Object.keys(groupedEncounters).map((method) => (
+                      <div key={method} className={styles.methodSection}>
+                        {/* Method Heading */}
+                        <div className={styles.methodHeader}>
+                          <div className={styles.methodIconBg}>
+                            {getMethodIcon(method)}
+                          </div>
+                          <span className={styles.methodTitle}>
+                            {method.replace(/-/g, ' ')}
+                          </span>
+                        </div>
+
+                        {/* Method encounter items */}
+                        <div className={styles.encountersGrid}>
+                          {groupedEncounters[method].map((enc: any) => {
+                            const primaryType = enc.pokemon?.types?.[0]?.toLowerCase() || 'normal';
+                            const typeColor = TYPE_COLORS[primaryType] || '#9ca3af';
+                            const rarity = getRarityDetails(enc.chance);
+
+                            return (
+                              <div
+                                key={enc.id}
+                                className={styles.encounterRow}
+                                style={{
+                                  backgroundColor: `rgba(${hexToRgb(typeColor)}, 0.08)`,
+                                  borderColor: `rgba(${hexToRgb(typeColor)}, 0.12)`,
+                                }}
+                              >
+                                {/* Left Box: Info, level, version */}
+                                <div className={styles.encounterInfo}>
+                                  <h6 className={styles.pkName}>
+                                    {enc.pokemon?.name?.replace(/-/g, ' ')}
+                                  </h6>
+                                  <span className={styles.pkLevel}>
+                                    Lv. {enc.minLevel === enc.maxLevel ? enc.minLevel : `${enc.minLevel}-${enc.maxLevel}`}
+                                  </span>
+                                  <span
+                                    className={styles.versionBadge}
+                                    style={{ backgroundColor: VERSION_COLORS[selectedVersion] || '#ec4899' }}
+                                  >
+                                    {selectedVersion}
+                                  </span>
+                                </div>
+
+                                {/* Middle Box: Rarity Percentage */}
+                                <div className={styles.rarityColumn}>
+                                  <div
+                                    className={styles.rarityBadge}
+                                    style={{
+                                      backgroundColor: `var(--status-${rarity.status}-bg)`,
+                                      borderColor: `var(--status-${rarity.status}-border)`,
+                                      color: `var(--status-${rarity.status})`,
+                                    }}
+                                  >
+                                    {enc.chance}%
+                                  </div>
+                                  <span className={styles.rarityLabel}>
+                                    {rarity.label}
+                                  </span>
+                                </div>
+
+                                {/* Right Box: Floating Pokemon sprite */}
+                                <img
+                                  src={enc.pokemon?.image}
+                                  alt={enc.pokemon?.name}
+                                  className={styles.pkSprite}
+                                />
+                              </div>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    ))
+                  )}
+                </div>
+              </motion.div>
+            </div>
+          </Dialog>
         )}
       </AnimatePresence>
 

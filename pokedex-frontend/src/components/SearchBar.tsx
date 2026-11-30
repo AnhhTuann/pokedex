@@ -1,7 +1,6 @@
-import React, { useState, useEffect, useRef } from "react";
-import { Search, ChevronDown, X } from "lucide-react";
+import { useEffect, useRef } from "react";
+import { Search, ChevronDown } from "lucide-react";
 import { InputField } from "./common/InputField";
-import { cn } from "../lib/utils";
 import styles from "../styles/components/SearchBar.module.scss";
 
 interface SearchBarProps {
@@ -55,195 +54,53 @@ export default function SearchBar({
   genValue,
   onGenChange,
 }: SearchBarProps) {
-  const [isTypeOpen, setIsTypeOpen] = useState(false);
-  const [isGenOpen, setIsGenOpen] = useState(false);
-  
-  const typeRef = useRef<HTMLDivElement>(null);
-  const genRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
-      if (typeRef.current && !typeRef.current.contains(event.target as Node)) {
-        setIsTypeOpen(false);
-      }
-      if (genRef.current && !genRef.current.contains(event.target as Node)) {
-        setIsGenOpen(false);
+    function focusSearch(event: KeyboardEvent) {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+        // Leave keyboard shortcuts to an open dialog while it has focus.
+        if (document.activeElement?.closest('[role="dialog"], dialog')) return;
+        event.preventDefault();
+        inputRef.current?.focus();
       }
     }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
+    window.addEventListener("keydown", focusSearch);
+    return () => window.removeEventListener("keydown", focusSearch);
   }, []);
 
   return (
-    <div className={styles.container}>
-      <div className={styles.inputWrapper}>
-        <InputField
-          value={value}
-          onChange={(e) => onChange(e.target.value)}
-          placeholder="Search by name or #..."
-          icon={<Search size={18} />}
-        />
-      </div>
-
+    <div className={styles.container} role="search">
+      <InputField
+        ref={inputRef}
+        className={styles.searchInput}
+        type="search"
+        aria-label="Search Pokémon"
+        aria-keyshortcuts="Control+K Meta+K"
+        value={value}
+        onChange={(event) => onChange(event.target.value)}
+        placeholder="Name, number or keyword"
+        icon={<Search size={19} aria-hidden="true" />}
+      />
       <div className={styles.dropdownGroup}>
-        {/* Custom Type Filter */}
-        <div className={styles.dropdownWrapper} ref={typeRef}>
-          <div className={styles.customSelectContainer}>
-            <button
-              type="button"
-              className={cn(
-                styles.customSelectTrigger, 
-                isTypeOpen && styles.active,
-                !typeValue && styles.isPlaceholder
-              )}
-              onClick={() => {
-                setIsTypeOpen(!isTypeOpen);
-                setIsGenOpen(false);
-              }}
-              aria-label="Filter by Type"
-            >
-              <span className={styles.triggerText}>
-                {typeValue
-                  ? typeValue.charAt(0).toUpperCase() + typeValue.slice(1)
-                  : "All Types"}
-              </span>
-              <div className={styles.triggerActions}>
-                {typeValue && (
-                  <span
-                    role="button"
-                    tabIndex={0}
-                    className={styles.clearButton}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      onTypeChange("");
-                      setIsTypeOpen(false);
-                    }}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.stopPropagation();
-                        onTypeChange("");
-                        setIsTypeOpen(false);
-                      }
-                    }}
-                    aria-label="Clear Type Filter"
-                  >
-                    <X size={14} />
-                  </span>
-                )}
-                <ChevronDown
-                  size={16}
-                  className={cn(styles.arrowIcon, isTypeOpen && styles.rotated)}
-                />
-              </div>
-            </button>
-            
-            {isTypeOpen && (
-              <div className={styles.customDropdown}>
-                <div
-                  className={cn(
-                    styles.dropdownOption,
-                    !typeValue && styles.selectedOption
-                  )}
-                  onClick={() => {
-                    onTypeChange("");
-                    setIsTypeOpen(false);
-                  }}
-                >
-                  All Types
-                </div>
-                {POKEMON_TYPES.map((t) => (
-                  <div
-                    key={t}
-                    className={cn(
-                      styles.dropdownOption,
-                      typeValue === t.toLowerCase() && styles.selectedOption
-                    )}
-                    onClick={() => {
-                      onTypeChange(t.toLowerCase());
-                      setIsTypeOpen(false);
-                    }}
-                  >
-                    {t}
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
+        <div className={styles.dropdownWrapper}>
+          <select aria-label="Filter by Type" value={typeValue}
+            onChange={(event) => onTypeChange(event.target.value)}>
+            <option value="">All Types</option>
+            {POKEMON_TYPES.map((type) => (
+              <option key={type} value={type.toLowerCase()}>{type}</option>
+            ))}
+          </select>
+          <ChevronDown size={16} aria-hidden="true" />
         </div>
-
-        {/* Custom Gen Filter */}
-        <div className={styles.dropdownWrapper} ref={genRef}>
-          <div className={styles.customSelectContainer}>
-            <button
-              type="button"
-              className={cn(
-                styles.customSelectTrigger, 
-                isGenOpen && styles.active,
-                (genValue === null || genValue === undefined) && styles.isPlaceholder
-              )}
-              onClick={() => {
-                setIsGenOpen(!isGenOpen);
-                setIsTypeOpen(false);
-              }}
-              aria-label="Filter by Generation"
-            >
-              <span className={styles.triggerText}>
-                {genValue !== null && genValue !== undefined
-                  ? GENERATIONS.find((g) => g.value === genValue)?.label
-                  : "All Gens"}
-              </span>
-              <div className={styles.triggerActions}>
-                {genValue !== null && genValue !== undefined && (
-                  <span
-                    role="button"
-                    tabIndex={0}
-                    className={styles.clearButton}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      onGenChange?.(null);
-                      setIsGenOpen(false);
-                    }}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.stopPropagation();
-                        onGenChange?.(null);
-                        setIsGenOpen(false);
-                      }
-                    }}
-                    aria-label="Clear Generation Filter"
-                  >
-                    <X size={14} />
-                  </span>
-                )}
-                <ChevronDown
-                  size={16}
-                  className={cn(styles.arrowIcon, isGenOpen && styles.rotated)}
-                />
-              </div>
-            </button>
-            
-            {isGenOpen && (
-              <div className={styles.customDropdown}>
-                {GENERATIONS.map((g) => (
-                  <div
-                    key={g.value}
-                    className={cn(
-                      styles.dropdownOption,
-                      ((genValue === g.value) || (genValue === null && g.value === "all")) && styles.selectedOption
-                    )}
-                    onClick={() => {
-                      onGenChange?.(g.value === "all" ? null : Number(g.value));
-                      setIsGenOpen(false);
-                    }}
-                  >
-                    {g.label}
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
+        <div className={styles.dropdownWrapper}>
+          <select aria-label="Filter by Generation" value={genValue ?? "all"}
+            onChange={(event) => onGenChange?.(event.target.value === "all" ? null : Number(event.target.value))}>
+            {GENERATIONS.map(({ value, label }) => (
+              <option key={value} value={value}>{label}</option>
+            ))}
+          </select>
+          <ChevronDown size={16} aria-hidden="true" />
         </div>
       </div>
     </div>

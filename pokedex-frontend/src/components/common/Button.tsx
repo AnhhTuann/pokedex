@@ -15,6 +15,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       <button
         ref={ref}
         disabled={disabled || isLoading}
+        aria-busy={isLoading || undefined}
         className={cn(
           styles.btn,
           styles[variant],
@@ -23,7 +24,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         )}
         {...props}
       >
-        {isLoading && <Loader2 className={styles.spinner} size={16} />}
+        {isLoading && <Loader2 className={styles.spinner} size={16} aria-hidden="true" />}
         {children}
       </button>
     );

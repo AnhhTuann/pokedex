@@ -13,34 +13,57 @@ export function formatSpeciesId(speciesId?: number | null): string {
   return `#${speciesId.toString().padStart(4, "0")}`;
 }
 
-export const TYPE_COLORS: Record<string, string> = {
-  normal: '#9ca3af',
-  fire: '#ef4444',
-  water: '#3b82f6',
-  electric: '#eab308',
-  grass: '#22c55e',
-  ice: '#06b6d4',
-  fighting: '#f97316',
-  poison: '#a855f7',
-  ground: '#d97706',
-  flying: '#818cf8',
-  psychic: '#ec4899',
-  bug: '#84cc16',
-  rock: '#78716c',
-  ghost: '#7c3aed',
-  dragon: '#6366f1',
-  dark: '#374151',
-  steel: '#64748b',
-  fairy: '#f472b6',
-};
+const TYPE_PALETTE = {
+  normal: { fill: '#6B6D74', ink: '#FFFFFF' },
+  fire: { fill: '#C2412D', ink: '#FFFFFF' },
+  water: { fill: '#2F6F9F', ink: '#FFFFFF' },
+  electric: { fill: '#B8861E', ink: '#0F172A' },
+  grass: { fill: '#387654', ink: '#FFFFFF' },
+  ice: { fill: '#3A7E94', ink: '#FFFFFF' },
+  fighting: { fill: '#96382E', ink: '#FFFFFF' },
+  poison: { fill: '#6B3B82', ink: '#FFFFFF' },
+  ground: { fill: '#8A653E', ink: '#FFFFFF' },
+  flying: { fill: '#4D6D99', ink: '#FFFFFF' },
+  psychic: { fill: '#9B456C', ink: '#FFFFFF' },
+  bug: { fill: '#557A27', ink: '#FFFFFF' },
+  rock: { fill: '#6E665A', ink: '#FFFFFF' },
+  ghost: { fill: '#53476E', ink: '#FFFFFF' },
+  dragon: { fill: '#4F4385', ink: '#FFFFFF' },
+  dark: { fill: '#3F3C47', ink: '#FFFFFF' },
+  steel: { fill: '#526071', ink: '#FFFFFF' },
+  fairy: { fill: '#9E4D76', ink: '#FFFFFF' },
+} as const;
+
+export const TYPE_COLORS: Record<string, string> = Object.fromEntries(
+  Object.entries(TYPE_PALETTE).map(([type, colors]) => [type, colors.fill]),
+);
+
+function getTypePalette(type?: string) {
+  const key = type?.toLowerCase() as keyof typeof TYPE_PALETTE;
+  return Object.hasOwn(TYPE_PALETTE, key) ? TYPE_PALETTE[key] : TYPE_PALETTE.normal;
+}
+
+export function getTypeBadgeColor(type?: string) {
+  return getTypePalette(type).fill;
+}
+
+export function getTypeBadgeStyle(type?: string) {
+  const { fill, ink } = getTypePalette(type);
+  return { backgroundColor: fill, color: ink };
+}
+
+export function getTypeForeground(type?: string) {
+  const { fill } = getTypePalette(type);
+  return `light-dark(color-mix(in srgb, ${fill} 70%, #0F172A), color-mix(in srgb, ${fill} 50%, #F8FAFC))`;
+}
 
 export const STAT_COLORS = [
-  '#6366f1', // HP
-  '#ef4444', // ATK
-  '#3b82f6', // DEF
-  '#a855f7', // SP.ATK
-  '#22c55e', // SP.DEF
-  '#f59e0b', // SPEED
+  'var(--chart-hp)',
+  'var(--chart-attack)',
+  'var(--chart-defense)',
+  'var(--chart-special-attack)',
+  'var(--chart-special-defense)',
+  'var(--chart-speed)',
 ];
 
 /**

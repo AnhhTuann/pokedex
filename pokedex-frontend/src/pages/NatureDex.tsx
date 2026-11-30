@@ -1,5 +1,5 @@
+import { Flower2, Search } from 'lucide-react';
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
 import { cn } from '../lib/utils';
 import { assetUrl } from '../lib/apiConfig';
 import styles from '../styles/pages/NatureDex.module.scss';
@@ -15,15 +15,11 @@ interface NatureItem {
 }
 
 const STAT_STYLE: Record<string, { color: string; bg: string; label: string }> = {
-  'Attack':      { color: '#ef4444', bg: 'rgba(239,68,68,0.12)',    label: 'ATK' },
-  'Defense':     { color: '#3b82f6', bg: 'rgba(59,130,246,0.12)',   label: 'DEF' },
-  'Sp. Attack':  { color: '#a855f7', bg: 'rgba(168,85,247,0.12)',   label: 'SPA' },
-  'Sp. Defense': { color: '#22c55e', bg: 'rgba(34,197,94,0.12)',    label: 'SPD' },
-  'Speed':       { color: '#f59e0b', bg: 'rgba(245,158,11,0.12)',   label: 'SPE' },
-};
-
-const FLAVOR_EMOJI: Record<string, string> = {
-  Spicy: '🌶️', Sour: '🍋', Sweet: '🍬', Dry: '☕', Bitter: '🍵',
+  'Attack':      { color: 'var(--chart-attack)', bg: 'color-mix(in srgb, var(--chart-attack) 12%, var(--bg-paper))',    label: 'ATK' },
+  'Defense':     { color: 'var(--chart-defense)', bg: 'color-mix(in srgb, var(--chart-defense) 12%, var(--bg-paper))',   label: 'DEF' },
+  'Sp. Attack':  { color: 'var(--chart-special-attack)', bg: 'color-mix(in srgb, var(--chart-special-attack) 12%, var(--bg-paper))',   label: 'SPA' },
+  'Sp. Defense': { color: 'var(--chart-special-defense)', bg: 'color-mix(in srgb, var(--chart-special-defense) 12%, var(--bg-paper))',    label: 'SPD' },
+  'Speed':       { color: 'var(--chart-speed)', bg: 'color-mix(in srgb, var(--chart-speed) 12%, var(--bg-paper))',   label: 'SPE' },
 };
 
 const NATURES: NatureItem[] = [
@@ -75,7 +71,7 @@ export default function NatureDex() {
       {/* ── Header ── */}
       <div className={styles.header}>
         <h1 className={styles.title}>
-          🌸 Nature Dex
+          <Flower2 aria-hidden="true" /> Nature Dex
         </h1>
         <p className={styles.subtitle}>
           All 25 natures — stat multipliers, flavor preferences, and top Pokémon picks.
@@ -86,9 +82,9 @@ export default function NatureDex() {
       <div className={styles.controls}>
         {/* Search */}
         <div className={styles.searchWrapper}>
-          <span className={styles.searchIcon}>🔍</span>
+          <Search size={16} className={styles.searchIcon} aria-hidden="true" />
           <input
-            type="text"
+            type="search" aria-label="Search natures"
             value={search}
             onChange={e => setSearch(e.target.value)}
             placeholder="Search nature or stat..."
@@ -104,13 +100,13 @@ export default function NatureDex() {
             return (
               <button
                 key={f}
-                onClick={() => setFilter(f)}
+                aria-pressed={isActive} onClick={() => setFilter(f)}
                 className={styles.filterBtn}
                 style={isActive ? {
-                  backgroundColor: style?.color ?? (f === 'Neutral' ? '#64748b' : 'var(--primary)'),
+                  backgroundColor: style?.bg ?? 'var(--bg-active)',
                   borderColor: 'transparent',
-                  color: '#ffffff',
-                  boxShadow: `0 4px 14px ${style?.color ?? 'var(--primary)'}44`,
+                  color: style?.color ?? 'var(--text-primary)',
+                  boxShadow: 'var(--shadow-sm)',
                 } : {}}
               >
                 {f === 'Neutral' ? '— Neutral' : (style ? `${style.label} ↑` : f)}
@@ -127,124 +123,103 @@ export default function NatureDex() {
 
       {/* ── Grid ── */}
       <div className={styles.grid}>
-        <AnimatePresence mode="popLayout">
-          {filtered.map((nature, i) => {
-            const isNeutral = nature.up === null;
-            const upStyle = nature.up ? STAT_STYLE[nature.up] : null;
-            const downStyle = nature.down ? STAT_STYLE[nature.down] : null;
+        {filtered.map((nature) => {
+          const isNeutral = nature.up === null;
+          const upStyle = nature.up ? STAT_STYLE[nature.up] : null;
+          const downStyle = nature.down ? STAT_STYLE[nature.down] : null;
 
-            return (
-              <motion.div
-                key={nature.name}
-                layout
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, scale: 0.9 }}
-                transition={{ duration: 0.2, delay: Math.min(i * 0.02, 0.3) }}
-                whileHover={{ y: -4 }}
-              >
-                <div 
-                  className={styles.card}
-                  style={!isNeutral && upStyle ? {
-                    borderColor: `${upStyle.color}30`,
-                  } : {}}
-                  onMouseEnter={e => {
-                    if (!isNeutral && upStyle) {
-                      e.currentTarget.style.boxShadow = `0 8px 24px ${upStyle.color}20`;
-                    }
-                  }}
-                  onMouseLeave={e => {
-                    e.currentTarget.style.boxShadow = '';
-                  }}
-                >
-                  {/* Name */}
-                  <div className={styles.cardHeader}>
-                    <h3 className={styles.natureName}>
-                      {nature.name}
-                    </h3>
-                    <p className={styles.natureDesc}>
-                      {nature.desc}
-                    </p>
-                  </div>
+          return (
+            <article
+              key={nature.name}
+              className={styles.card}
+              style={!isNeutral && upStyle ? {
+                borderColor: `color-mix(in srgb, ${upStyle.color} 28%, var(--border-main))`,
+              } : {}}
+            >
+              {/* Name */}
+              <div className={styles.cardHeader}>
+                <h3 className={styles.natureName}>
+                  {nature.name}
+                </h3>
+                <p className={styles.natureDesc}>
+                  {nature.desc}
+                </p>
+              </div>
 
-                  {/* Stat bars */}
-                  {isNeutral ? (
-                    <div className={styles.neutralBadge}>
-                      <span className={styles.neutralText}>
-                        — Neutral —
-                      </span>
-                    </div>
-                  ) : (
-                    <div className={styles.statBars}>
-                      {/* UP */}
-                      <div
-                        className={styles.statBox}
-                        style={{ backgroundColor: upStyle?.bg }}
-                      >
-                        <span className={styles.statLabel} style={{ color: upStyle?.color }}>
-                          ▲ {upStyle?.label}
-                        </span>
-                        <span className={styles.statValue}>
-                          {nature.up}
-                        </span>
-                      </div>
-                      {/* DOWN */}
-                      <div
-                        className={styles.statBox}
-                        style={{ backgroundColor: downStyle?.bg, opacity: 0.7 }}
-                      >
-                        <span className={styles.statLabel} style={{ color: downStyle?.color }}>
-                          ▼ {downStyle?.label}
-                        </span>
-                        <span className={styles.statValue}>
-                          {nature.down}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Flavor */}
-                  {!isNeutral && nature.likes && (
-                    <div className={styles.flavorWrapper}>
-                      <div className={`${styles.flavorPill} ${styles.likes}`}>
-                        <span className="text-xs">{FLAVOR_EMOJI[nature.likes]}</span>
-                        <span className={styles.flavorText}>{nature.likes}</span>
-                      </div>
-                      <div className={`${styles.flavorPill} ${styles.hates}`}>
-                        <span className="text-xs">{FLAVOR_EMOJI[nature.hates!]}</span>
-                        <span className={styles.flavorText}>{nature.hates}</span>
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Best for Pokémon */}
-                  {nature.bestFor.length > 0 && (
-                    <div className={styles.bestForSection}>
-                      <p className={styles.bestForTitle}>
-                        Popular on
-                      </p>
-                      <div className={styles.bestForGrid}>
-                        {nature.bestFor.map(pk => (
-                          <div key={pk.id} className={styles.pokemonPill}>
-                            <img
-                              src={assetUrl(`/images/pokemon/normal/${pk.name.toLowerCase()}.webp`)}
-                              alt={pk.name}
-                              className={styles.sprite}
-                              loading="lazy"
-                            />
-                            <span className={styles.name}>
-                              {pk.name}
-                            </span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  )}
+              {/* Stat bars */}
+              {isNeutral ? (
+                <div className={styles.neutralBadge}>
+                  <span className={styles.neutralText}>
+                    Neutral
+                  </span>
                 </div>
-              </motion.div>
-            );
-          })}
-        </AnimatePresence>
+              ) : (
+                <div className={styles.statBars}>
+                  {/* UP */}
+                  <div
+                    className={styles.statBox}
+                    style={{ backgroundColor: upStyle?.bg }}
+                  >
+                    <span className={styles.statLabel}>
+                      Increases
+                    </span>
+                    <span className={styles.statValue}>
+                      {nature.up}
+                    </span>
+                  </div>
+                  {/* DOWN */}
+                  <div
+                    className={styles.statBox}
+                    style={{ backgroundColor: downStyle?.bg }}
+                  >
+                    <span className={styles.statLabel}>
+                      Decreases
+                    </span>
+                    <span className={styles.statValue}>
+                      {nature.down}
+                    </span>
+                  </div>
+                </div>
+              )}
+
+              {/* Flavor */}
+              {!isNeutral && nature.likes && (
+                <div className={styles.flavorWrapper}>
+                  <div className={`${styles.flavorPill} ${styles.likes}`}>
+                    <span className={styles.flavorText}>Likes {nature.likes}</span>
+                  </div>
+                  <div className={`${styles.flavorPill} ${styles.hates}`}>
+                    <span className={styles.flavorText}>Dislikes {nature.hates}</span>
+                  </div>
+                </div>
+              )}
+
+              {/* Best for Pokémon */}
+              {nature.bestFor.length > 0 && (
+                <div className={styles.bestForSection}>
+                  <p className={styles.bestForTitle}>
+                    Popular on
+                  </p>
+                  <div className={styles.bestForGrid}>
+                    {nature.bestFor.map(pk => (
+                      <div key={pk.id} className={styles.pokemonPill}>
+                        <img
+                          src={assetUrl(`/images/pokemon/normal/${pk.name.toLowerCase()}.webp`)}
+                          alt={pk.name}
+                          className={styles.sprite}
+                          loading="lazy"
+                        />
+                        <span className={styles.name}>
+                          {pk.name}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </article>
+          );
+        })}
       </div>
 
       {/* Empty state */}

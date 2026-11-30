@@ -1,271 +1,340 @@
-@import "../variables";
-@import "../mixins";
+@use "../variables" as *;
+@use "../mixins" as mixins;
 
 .container {
+  --dex-surface: var(--bg-paper);
+  --dex-panel: var(--bg-paper-glow);
+  --dex-border: var(--border-main);
+  --dex-text: var(--text-primary);
+  --dex-muted: var(--text-secondary);
+  --dex-accent: var(--primary);
+  --dex-fill: var(--brand);
+  --dex-tint: var(--accent-tint);
+  --dex-shadow: var(--shadow-sm);
+  --dex-shadow-hover: var(--shadow-md);
+  color-scheme: light;
   max-width: 1280px;
   margin: 0 auto;
-  padding: 32px 24px;
-  
-  @include respond-to(sm) {
-    padding: 24px 16px;
+  padding: 0;
+
+  :global(.dark) & { color-scheme: dark; }
+
+  button:focus-visible {
+    outline: 2px solid var(--focus-color, var(--dex-accent));
+    outline-offset: 2px;
   }
+
 }
 
-// ─── Search Bar Frame ─────────────────────────────────────
-.searchWrapper {
-  position: relative;
-  z-index: 10;
-  margin-bottom: 32px;
-  border-radius: $radius-lg;
-  padding: 16px 24px;
-  transition: all $transition-normal;
-  background: rgba(255, 255, 255, 0.45);
-  border: 1px solid rgba(0, 0, 0, 0.04);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.03);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  
-  :global(.dark) & {
-    background: rgba(1, 4, 9, 0.25);
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
-  }
-  
-  &:focus-within {
-    border-color: rgba(var(--primary-rgb), 0.35);
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08), 0 0 15px rgba(var(--primary-rgb), 0.1);
-    
-    :global(.dark) & {
-      border-color: rgba(var(--primary-rgb), 0.4);
-      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5), 0 0 20px rgba(var(--primary-rgb), 0.15);
-    }
-  }
-}
-
-// ───// Tab Switchers ────────────────────────────────────────
-.modeToggleWrapper {
+.hero {
   display: flex;
-  justify-content: center;
   align-items: center;
-  margin-bottom: 32px;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 98px;
+  padding: 16px 24px;
+  margin-bottom: 14px;
+  border: 1px solid var(--dex-border);
+  border-radius: var(--radius-xl);
+  background: var(--bg-paper);
+  color: var(--dex-text);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+
+  h1 {
+    margin: 0;
+    font-size: clamp(22px, 2.4vw, 28px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -.025em;
+  }
+
+  p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: var(--dex-muted);
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+  }
+
+  @include mixins.respond-to(sm) {
+    min-height: 0;
+    padding: 14px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    h1 { font-size: 20px; }
+  }
 }
 
-.modeToggle {
-  display: inline-flex;
-  border-radius: $radius-md;
-  padding: 5px;
-  background-color: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border-main);
-  backdrop-filter: blur(10px);
+.heroIntro {
+  flex: 1 1 auto;
 }
 
-.modeBtn {
+.heroRight {
   display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: none;
+
+  @include mixins.respond-to(sm) {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+.heroArtwork {
+  width: 90px;
+  height: 80px;
+  flex: none;
+  background: center / contain no-repeat;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
+  transition: transform 0.25s ease;
+
+  &:hover {
+    transform: scale(1.06);
+  }
+
+  @include mixins.respond-to(sm) {
+    display: none;
+  }
+}
+
+.randomButton {
+  display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 28px;
-  border-radius: $radius-sm;
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
-  border: 1px solid transparent;
-  background: transparent;
-  color: var(--text-secondary);
+  height: 38px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--dex-text);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 650;
   cursor: pointer;
-  transition: all $transition-fast;
-  
-  &:hover {
-    color: var(--text-primary);
-    background-color: rgba(255, 255, 255, 0.03);
+  transition: all 0.18s ease;
+
+  &:hover:not(:disabled) {
+    background: rgba(225, 29, 72, 0.14);
+    border-color: rgba(225, 29, 72, 0.38);
+    color: #F43F5E;
+    transform: translateY(-1px);
   }
-  
-  @include respond-to(xs) {
-    padding: 8px 12px;
-    font-size: 12px;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  @include mixins.respond-to(sm) {
+    height: 34px;
+    padding: 0 10px;
+    font-size: 11.5px;
   }
 }
 
-.activeBtnAll {
-  background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.25) 0%, rgba(var(--primary-rgb), 0.05) 100%) !important;
-  color: var(--primary) !important;
-  border-color: rgba(var(--primary-rgb), 0.4) !important;
-  box-shadow: var(--glow-primary);
-}
+.searchWrapper { margin-bottom: 12px; }
 
-.activeBtnFav {
-  background: linear-gradient(135deg, rgba(var(--secondary-rgb), 0.25) 0%, rgba(var(--secondary-rgb), 0.05) 100%) !important;
-  color: var(--secondary) !important;
-  border-color: rgba(var(--secondary-rgb), 0.4) !important;
-  box-shadow: var(--glow-secondary);
-}
+.modeToggleWrapper,
+.dexTabWrapper,
+.zaTabWrapper { margin-bottom: 10px; }
 
-.activeBtnComp {
-  background: linear-gradient(135deg, rgba(168, 85, 247, 0.25) 0%, rgba(168, 85, 247, 0.05) 100%) !important;
-  color: #c084fc !important;
-  border-color: rgba(168, 85, 247, 0.4) !important;
-  box-shadow: 0 0 18px rgba(168, 85, 247, 0.35);
-}
-
-// ─── Legends: Z-A Regional Tabs ───────────────────────────
-.zaTabWrapper {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 24px;
-}
-
+.modeToggle,
+.dexToggle,
 .zaToggle {
   display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-width: 100%;
+  padding: 3px;
   border-radius: $radius-md;
-  padding: 4px;
-  background-color: rgba(var(--primary-rgb), 0.04);
-  border: 1px solid $border-main;
+  background: var(--dex-panel);
+  border: 1px solid var(--dex-border);
 }
 
+.modeBtn,
+.dexTab,
 .zaTab {
-  padding: 8px 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 4px 10px;
   border-radius: $radius-sm;
-  font-size: 11px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  border: none;
+  border: 1px solid transparent;
   background: transparent;
-  color: $text-secondary;
+  color: var(--dex-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
   cursor: pointer;
-  transition: all $transition-fast;
-  
+  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease;
+
+  &:hover { color: var(--dex-text); }
+}
+
+.activeBtnAll,
+.activeBtnFav,
+.activeBtnComp,
+.activeDexTab,
+.activeZaTab {
+  &,
   &:hover {
-    color: $text-primary;
+    background: var(--dex-tint);
+    color: var(--dex-accent);
+    border-color: color-mix(in srgb, var(--dex-accent) 28%, var(--dex-border));
   }
 }
 
-.activeZaTab {
-  background: linear-gradient(135deg, $primary 0%, $secondary 100%);
-  color: white !important;
-  box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.25);
-}
-
-// ─── Text Informative Labels ──────────────────────────────
 .infoText {
-  text-align: center;
-  font-size: 11px;
-  font-weight: 800;
-  color: $text-muted;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  margin-bottom: 24px;
+  margin: 0 0 10px;
+  color: var(--dex-muted);
+  font-size: 12px;
+  font-weight: 650;
 }
 
-.compareBanner {
-  margin-bottom: 24px;
-  padding: 16px;
-  border-radius: $radius-md;
-  background-color: rgba(0, 229, 255, 0.08);
-  border: 1px solid rgba(0, 229, 255, 0.2);
-  color: $primary;
-  font-weight: 700;
-  text-align: center;
-  animation: pulseGlow 3s ease-in-out infinite;
+.compareBanner,
+.offlineBanner {
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--dex-border);
+  border-radius: $radius-sm;
+  background: var(--dex-tint);
+  color: var(--dex-accent);
+  font-size: 13px;
+  font-weight: 650;
 }
 
-// ─── Layout Fluid Grid ────────────────────────────────────
 .pokemonGrid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-  
-  @include respond-to(lg) {
-    grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fill, minmax(182px, 1fr));
+  gap: 16px;
+
+  @include mixins.respond-to(sm) {
+    grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+    gap: 10px;
   }
-  
-  @include respond-to(md) {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-  }
-  
-  @include respond-to(xs) {
-    grid-template-columns: 1fr;
-    gap: 16px;
+
+  @include mixins.respond-to(xs) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
   }
 }
 
-// ─── Loading Skeletons ─────────────────────────────────────
 .skeletonCard {
-  height: 288px;
-  background-color: var(--border-main);
-  border: 1px solid $border-main;
+  min-height: 240px;
+  padding: 16px 12px;
+  background: var(--dex-surface);
+  border: 1px solid var(--dex-border);
   border-radius: $radius-lg;
-  animation: pulsePulse 1.5s ease-in-out infinite;
-}
 
-@keyframes pulsePulse {
-  0%, 100% { opacity: 0.6; }
-  50% { opacity: 1; }
-}
+  &::before,
+  &::after {
+    content: "";
+    display: block;
+    margin-inline: auto;
+    background: var(--dex-panel);
+  }
 
-// ─── Error Notification Frame ──────────────────────────────
-.offlineBanner {
-  padding: 16px;
-  border-radius: $radius-md;
-  background-color: rgba(239, 68, 68, 0.08);
-  border: 1px solid rgba(239, 68, 68, 0.2);
-  color: #ef4444;
-  font-weight: 700;
-  text-align: center;
+  &::before {
+    width: min(128px, 100%);
+    height: 128px;
+    border-radius: 50%;
+  }
+
+  &::after {
+    width: 60%;
+    height: 16px;
+    margin-top: 28px;
+    border-radius: 999px;
+  }
 }
 
 .emptyText {
   text-align: center;
-  padding: 80px 0;
-  color: $text-muted;
-  font-weight: 800;
-  font-size: 18px;
+  padding: 48px 0;
+  color: var(--dex-muted);
+  font-weight: 700;
 }
 
 .loadMoreContainer {
   display: flex;
   justify-content: center;
-  margin-top: 48px;
-  margin-bottom: 80px;
+  margin: 24px 0 48px;
 }
 
-.dexTabWrapper {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 24px;
+@media (prefers-reduced-motion: reduce) {
+  .randomButton,
+  .modeBtn,
+  .dexTab,
+  .zaTab { transition: none; }
 }
 
-.dexToggle {
-  display: inline-flex;
-  border-radius: $radius-md;
-  padding: 5px;
-  background-color: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border-main);
-  backdrop-filter: blur(10px);
-}
+:global(.dark) {
+  .hero {
+    --hero-art-center: calc(100% - 18px - clamp(32px, 4.5vw, 53px));
+    --hero-art-highlight: radial-gradient(ellipse 88px 59px at var(--hero-art-center) 50%,
+      color-mix(in srgb, var(--accent-orange) 15%, transparent), transparent 100%);
 
-.dexTab {
-  padding: 10px 24px;
-  border-radius: $radius-sm;
-  font-size: 11px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  border: 1px solid transparent;
-  background: transparent;
-  color: var(--text-secondary);
-  cursor: pointer;
-  transition: all $transition-fast;
-  
-  &:hover {
+    border-color: var(--hero-border);
+    background:
+      var(--hero-art-highlight),
+      radial-gradient(ellipse at 92% 42%, color-mix(in srgb, var(--secondary) 13%, transparent), transparent 37%),
+      radial-gradient(ellipse at 5% 0%, color-mix(in srgb, var(--primary) 7%, transparent), transparent 57%),
+      linear-gradient(112deg, var(--hero-surface), var(--hero-background) 55%);
+    box-shadow: inset 0 1px 0 rgb(245 243 250 / 6%), var(--shadow-sm);
     color: var(--text-primary);
-  }
-}
 
-.activeDexTab {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%) !important;
-  color: white !important;
-  box-shadow: 0 4px 20px rgba(var(--primary-rgb), 0.45);
-  border-color: rgba(255, 255, 255, 0.1) !important;
+    h1 {
+      font-size: clamp(22px, 2.6vw, 30px);
+      font-weight: 700;
+    }
+
+    p { color: var(--hero-stat); }
+
+    @include mixins.respond-to(sm) {
+      --hero-art-highlight: none;
+
+      h1 { font-size: 21px; }
+    }
+  }
+
+  .randomButton {
+    border-color: var(--hero-action-border);
+    background: var(--hero-action-bg);
+    color: var(--primary);
+
+    svg { color: var(--secondary); }
+
+    &:hover:not(:disabled) {
+      border-color: color-mix(in srgb, var(--secondary) 65%, var(--hero-action-border));
+      background: color-mix(in srgb, var(--secondary) 11%, var(--hero-action-bg));
+    }
+
+    &:disabled {
+      color: var(--text-muted);
+
+      svg { color: inherit; }
+    }
+  }
+
+  .modeBtn:hover,
+  .dexTab:hover,
+  .zaTab:hover { background: var(--bg-hover); }
+
+  .activeBtnAll,
+  .activeBtnFav,
+  .activeBtnComp,
+  .activeDexTab,
+  .activeZaTab {
+    &,
+    &:hover {
+      color: var(--primary);
+      background: var(--accent-tint);
+    }
+  }
 }

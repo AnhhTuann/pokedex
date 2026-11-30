@@ -6,7 +6,7 @@ const configuredAssetBaseUrl = import.meta.env.VITE_API_BASE_URL?.trim();
 // otherwise VITE_GRAPHQL_API_URL must be set to the backend's public URL.
 export const GRAPHQL_ENDPOINT =
   configuredGraphqlUrl ||
-  (import.meta.env.DEV ? 'http://localhost:3000/graphql' : '/graphql');
+  '/graphql';
 
 const derivedAssetBaseUrl = (() => {
   if (configuredAssetBaseUrl) return configuredAssetBaseUrl.replace(/\/+$/, '');

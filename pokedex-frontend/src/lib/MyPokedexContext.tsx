@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useState } from "react";
+import React, { createContext, useContext, useEffect, useRef, useState } from "react";
 import { gql, useQuery, useMutation } from "@apollo/client";
 import { useAuthStore } from "./authStore";
 
@@ -47,44 +47,53 @@ const MyPokedexContext = createContext<MyPokedexContextType | undefined>(undefin
 
 export function MyPokedexProvider({ children }: { children: React.ReactNode }) {
   const token = useAuthStore((state) => state.token);
-  const [favorites, setFavorites] = useState<number[]>(() =>
-    token ? [] : readAnonymousFavorites()
-  );
+  const [anonymous, setAnonymous] = useState(readAnonymousFavorites);
+  const [session, setSession] = useState<{ token: string; ids: number[] }>();
+  const pending = useRef(new Map<string, Set<number>>());
+  const favorites = token ? (session?.token === token ? session.ids : []) : anonymous;
 
   const { data, loading } = useQuery(GET_MY_FAVORITES, {
     skip: !token,
-    fetchPolicy: 'cache-and-network',
+    fetchPolicy: 'no-cache',
+    context: { queryDeduplication: false },
   });
-
   const [toggleFavoriteMutation] = useMutation(TOGGLE_FAVORITE);
 
   useEffect(() => {
-    if (!token) {
-      setFavorites(readAnonymousFavorites());
-      return;
+    if (token && !loading && Array.isArray(data?.myFavorites)) {
+      setSession({ token, ids: data.myFavorites });
     }
-    if (Array.isArray(data?.myFavorites)) {
-      setFavorites(data.myFavorites);
-    }
-  }, [token, data]);
+  }, [token, loading, data]);
 
   const toggleFavorite = async (id: number) => {
-    const nextFavorites = favorites.includes(id)
-      ? favorites.filter((favoriteId) => favoriteId !== id)
-      : [...favorites, id];
-
-    setFavorites(nextFavorites);
-
     if (!token) {
-      saveAnonymousFavorites(nextFavorites);
+      const next = anonymous.includes(id) ? anonymous.filter((value) => value !== id) : [...anonymous, id];
+      setAnonymous(next);
+      saveAnonymousFavorites(next);
       return;
     }
 
+    const sessionPending = pending.current.get(token) ?? new Set<number>();
+    if (sessionPending.has(id) || session?.token !== token) return;
+    sessionPending.add(id);
+    pending.current.set(token, sessionPending);
+    const wasFavorite = favorites.includes(id);
+    const apply = (favorite: boolean) => {
+      setSession((current) => {
+        if (current?.token !== token || useAuthStore.getState().token !== token) return current;
+        const rest = current.ids.filter((value) => value !== id);
+        return { token, ids: favorite ? [...rest, id] : rest };
+      });
+    };
+    apply(!wasFavorite);
     try {
-      await toggleFavoriteMutation({ variables: { pokemonId: id } });
-    } catch (error) {
-      console.error("Failed to toggle favorite in database", error);
-      setFavorites(favorites);
+      const { data: result } = await toggleFavoriteMutation({ variables: { pokemonId: id } });
+      apply(result?.toggleFavorite === true);
+    } catch {
+      apply(wasFavorite);
+    } finally {
+      sessionPending.delete(id);
+      if (!sessionPending.size) pending.current.delete(token);
     }
   };
 

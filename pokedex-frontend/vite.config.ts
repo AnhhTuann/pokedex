@@ -16,15 +16,15 @@ export default defineConfig(() => {
       hmr: false,
       proxy: {
         '/graphql': {
-          target: 'http://localhost:3000',
+          target: process.env.VITE_API_BASE_URL || 'http://localhost:3000',
           changeOrigin: true,
         },
         '/api': {
-          target: 'http://localhost:3000',
+          target: process.env.VITE_API_BASE_URL || 'http://localhost:3000',
           changeOrigin: true,
         },
         '/images': {
-          target: 'http://localhost:3000',
+          target: process.env.VITE_API_BASE_URL || 'http://localhost:3000',
           changeOrigin: true,
         },
       },

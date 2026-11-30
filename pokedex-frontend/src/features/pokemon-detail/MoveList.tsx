@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { TYPE_COLORS } from '../../lib/utils';
+import { getTypeBadgeStyle } from '../../lib/utils';
 import { Swords, Sparkles, ShieldAlert } from 'lucide-react';
 import styles from '../../styles/features/PokemonDetailDialog.module.scss';
 
@@ -83,15 +83,15 @@ export const MoveList: React.FC<MoveListProps> = ({ moves }) => {
                   <td>
                     <span 
                       className={styles.moveTypeBadge}
-                      style={{ backgroundColor: TYPE_COLORS[move.type] }}
+                      style={getTypeBadgeStyle(move.type)}
                     >
                       {move.type}
                     </span>
                   </td>
                   <td>
-                    {move.damageClass === 'physical' && <Swords size={14} className="text-red-400" />}
-                    {move.damageClass === 'special' && <Sparkles size={14} className="text-blue-400" />}
-                    {move.damageClass === 'status' && <ShieldAlert size={14} className="text-slate-400" />}
+                    {move.damageClass === 'physical' && <Swords size={14} color="var(--status-error)" />}
+                    {move.damageClass === 'special' && <Sparkles size={14} color="var(--status-info)" />}
+                    {move.damageClass === 'status' && <ShieldAlert size={14} color="var(--text-muted)" />}
                   </td>
                   <td style={{ textAlign: 'right', fontWeight: 'bold' }}>
                     {move.power || '--'}

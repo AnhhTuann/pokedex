@@ -1,14 +1,16 @@
-@import "../variables";
-@import "../mixins";
+@use "../surfaces";
+@use "../variables" as *;
+@use "../mixins" as *;
 
 .container {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 24px 20px;
+  padding: 0;
 }
 
 .header {
-  margin-bottom: 28px;
+  @include surfaces.page-intro;
+
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -16,23 +18,15 @@
   gap: 16px;
 
   .title {
-    font-family: $font-display;
-    font-size: 28px;
-    font-weight: 900;
-    letter-spacing: -1px;
-    text-transform: uppercase;
-    color: var(--primary);
+    @include surfaces.page-title;
     display: flex;
     align-items: center;
-    gap: 10px;
-    margin: 0;
+    gap: var(--space-2);
+    margin-bottom: var(--space-1);
   }
 
   .desc {
-    font-size: 13px;
-    color: var(--text-secondary);
-    font-weight: 600;
-    margin-top: 4px;
+    @include surfaces.page-description;
   }
 }
 
@@ -47,7 +41,7 @@
   display: flex;
   gap: 2px;
   padding: 3px;
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface-tint);
   border: 1px solid var(--border-main);
   border-radius: var(--radius-md);
 }
@@ -65,8 +59,8 @@
   transition: all 0.2s;
 
   &.active {
-    background: rgba(255, 255, 255, 0.1);
-    color: #ffffff;
+    background: var(--surface-tint-hover);
+    color: var(--text-primary);
   }
 }
 
@@ -179,7 +173,7 @@
     top: 24px;
     bottom: 32px;
     width: 2px;
-    background: rgba(255, 255, 255, 0.06);
+    background: var(--surface-tint);
     z-index: 1;
     pointer-events: none;
   }
@@ -211,13 +205,13 @@
     height: 12px;
     border-radius: 50%;
     background: var(--text-muted);
-    border: 3px solid #141624;
+    border: 3px solid var(--bg-sidebar);
     box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.05);
     transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
     z-index: 3;
     
     :global(.light) & {
-      border-color: #ffffff;
+      border-color: var(--border-hover);
     }
   }
 
@@ -237,7 +231,7 @@
   }
 
   &:hover {
-    background: rgba(255, 255, 255, 0.02);
+    background: var(--surface-tint);
     color: var(--text-primary);
     transform: translateX(4px);
     
@@ -248,18 +242,18 @@
 
   &.active {
     color: var(--text-primary);
-    background: rgba(255, 255, 255, 0.03);
-    border-color: rgba(255, 255, 255, 0.05);
+    background: var(--surface-tint);
+    border-color: var(--border-main);
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 
     .chapterIndicator {
       width: 14px;
       height: 14px;
       left: 3px;
-      border-color: #1a1d30;
+      border-color: var(--bg-sidebar);
       
       :global(.light) & {
-        border-color: #ffffff;
+        border-color: var(--border-hover);
       }
     }
 
@@ -398,7 +392,7 @@
   padding: 12px 20px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-main);
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--surface-tint);
   color: var(--text-secondary);
   cursor: pointer;
   transition: all 0.2s;
@@ -412,7 +406,7 @@
   .navBtnSub {
     font-size: 11px;
     display: block;
-    opacity: 0.6;
+    color: var(--text-secondary);
     font-weight: 700;
     line-height: 1.2;
     text-transform: uppercase;
@@ -456,4 +450,20 @@
     color: var(--text-secondary);
     font-weight: 600;
   }
+}
+
+.leftPanel { @include surfaces.panel; }
+
+.rightPanel { @include surfaces.panel; }
+
+.grid > * { min-width: 0; }
+
+.rightPanel { overflow-wrap: anywhere; }
+
+.rightPanel :global(.walkthrough-content) {
+  max-width: 75ch;
+  line-height: 1.7;
+
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  img { max-width: 100%; height: auto; }
 }

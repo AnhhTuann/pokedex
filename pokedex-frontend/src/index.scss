@@ -1,5 +1,7 @@
-@import "./styles/variables";
-@import "./styles/mixins";
+@use "./styles/variables" as *;
+@use "./styles/mixins" as *;
+
+@include theme-tokens;
 
 // ─── Base Styles & Resets ─────────────────────────────────
 *, *::before, *::after {
@@ -10,7 +12,7 @@
 
 // Visible keyboard focus for custom controls that remove the native outline.
 :focus-visible {
-  outline: 2px solid var(--primary, #6366f1);
+  outline: 2px solid var(--focus-color);
   outline-offset: 2px;
 }
 
@@ -30,55 +32,43 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   transition: background-color $transition-normal, color $transition-normal;
-  overflow-x: hidden;
   min-height: 100vh;
-  
-  // Immersive Background effect
-  &::before {
-    content: '';
-    position: fixed;
-    top: -50%;
-    left: -50%;
-    width: 200%;
-    height: 200%;
-    background: radial-gradient(circle at 50% 50%, rgba(var(--primary-rgb), 0.05) 0%, transparent 60%),
-                radial-gradient(circle at 80% 20%, rgba(var(--secondary-rgb), 0.05) 0%, transparent 50%);
-    pointer-events: none;
-    z-index: -1;
-  }
+  line-height: 1.5;
+  font-size: var(--text-body);
 }
 
 // Global Custom Scrollbar on all scrollable elements
 * {
   @include custom-scrollbar(
     8px, 
-    rgba(15, 23, 42, 0.1), 
-    rgba(15, 23, 42, 0.25)
+    var(--border-main),
+    var(--border-hover)
   );
 }
 
-html.dark * {
-  @include custom-scrollbar(
-    8px, 
-    rgba(255, 255, 255, 0.05), 
-    rgba(255, 255, 255, 0.15)
-  );
-}
 
-// Dark Mode Form Elements Default Theme Overrides
+// Theme-native control colors and shared option surfaces
 html.dark {
+  :focus-visible { outline-color: var(--focus-color); }
   select, input, textarea, button {
     color-scheme: dark;
   }
   
-  select option {
-    background-color: #0f172a;
-    color: #f8fafc;
-  }
+}
+
+select option {
+  background-color: var(--bg-paper-glow);
+  color: var(--text-primary);
+}
+
+input[type="checkbox"],
+input[type="radio"],
+input[type="range"] {
+  accent-color: var(--status-selected);
 }
 
 a {
-  color: $primary;
+  color: var(--status-info);
   text-decoration: none;
   transition: color $transition-fast;
   
@@ -154,3 +144,11 @@ a {
 .glow-secondary {
   box-shadow: $glow-secondary;
 }
+
+
+html:has(dialog[open]) { overflow: hidden; }
+button, input, select, textarea { font-family: inherit; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; }
+.route-loading { padding-block: var(--space-8); color: var(--text-secondary); }
+
+html { scroll-padding-top: calc(var(--topbar-height) + var(--space-2)); }

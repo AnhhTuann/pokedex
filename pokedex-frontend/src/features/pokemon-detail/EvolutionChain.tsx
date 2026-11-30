@@ -1,3 +1,4 @@
+import { assetUrl } from '../../lib/apiConfig';
 import React from 'react';
 import { motion } from 'motion/react';
 import { ChevronRight } from 'lucide-react';
@@ -42,7 +43,7 @@ export const EvolutionChain: React.FC<EvolutionChainProps> = ({ evolutions, curr
                 style={{ backgroundColor: `${TYPE_COLORS[evo.types[0]]}22` }}
               >
                 <img 
-                  src={evo.image} 
+                  src={assetUrl(evo.image)} loading="lazy"
                   alt={evo.name}
                   className={styles.evoImage}
                 />

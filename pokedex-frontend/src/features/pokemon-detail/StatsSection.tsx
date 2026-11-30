@@ -56,7 +56,7 @@ export const StatsSection: React.FC<StatsSectionProps> = ({ stats }) => {
                   animate={{ width: `${percentage}%` }}
                   transition={{ duration: 0.8, delay: i * 0.1, ease: 'easeOut' }}
                   className={styles.statBarFill}
-                  style={{ backgroundColor: color, boxShadow: `0 0 8px ${color}44` }}
+                  style={{ backgroundColor: color, boxShadow: `0 2px 5px color-mix(in srgb, ${color} 28%, transparent)` }}
                 />
               </div>
             </div>

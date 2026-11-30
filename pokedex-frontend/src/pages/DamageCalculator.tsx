@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/apiConfig';
 import React, { useState, useEffect, useMemo, useCallback, useId } from 'react';
 import { gql, useQuery, useApolloClient } from '@apollo/client';
 import { motion } from 'motion/react';
@@ -8,7 +9,7 @@ import {
   calculateDamage, calculateActualHP, calculateActualOtherStat,
   getNatureModifier, getFinalEffectiveness, CalculatorPokemon, CalculatorMove, FieldState
 } from '../utils/damageCalc';
-import { TYPE_COLORS } from '../lib/utils';
+import { getTypeBadgeStyle } from '../lib/utils';
 import styles from '../styles/pages/DamageCalculator.module.scss';
 
 // GraphQL queries
@@ -60,16 +61,16 @@ const DEFAULT_STATS = {
 };
 
 function getDamageColor(maxPercent: number) {
-  if (maxPercent < 25) return '#10b981'; // Green
-  if (maxPercent < 50) return '#eab308'; // Yellow
-  if (maxPercent < 100) return '#f97316'; // Orange
-  return '#ef4444'; // Red
+  if (maxPercent < 25) return 'var(--status-success)'; // Green
+  if (maxPercent < 50) return 'var(--status-warning)'; // Yellow
+  if (maxPercent < 100) return 'var(--accent-orange)'; // Orange
+  return 'var(--status-error)'; // Red
 }
 
 function calcTypeColor(pct: number) {
-  if (pct > 50) return 'linear-gradient(90deg, #10b981 0%, #059669 100%)';
-  if (pct > 20) return 'linear-gradient(90deg, #f59e0b 0%, #d97706 100%)';
-  return 'linear-gradient(90deg, #ef4444 0%, #dc2626 100%)';
+  if (pct > 50) return 'var(--status-success)';
+  if (pct > 20) return 'var(--status-warning)';
+  return 'var(--status-error)';
 }
 
 /* ==========================================
@@ -162,7 +163,7 @@ function AutoSuggest({ label, value, options, onSearchChange, onSelect, placehol
               onMouseEnter={() => setActiveIndex(index)}
               onClick={() => choose(opt)}
             >
-              <img src={opt.image} className={styles.suggestAvatar} alt="" />
+              <img src={assetUrl(opt.image)} className={styles.suggestAvatar} alt="" />
               <span>{opt.name}</span>
             </li>
           ))}
@@ -218,10 +219,10 @@ const StatRowComponent: React.FC<StatRowProps> = ({
   if (statKey !== 'hp') {
     if (natureMod === 1.1) {
       natureIndicator = ' ▲';
-      natureColor = '#f43f5e';
+      natureColor = 'var(--status-error)';
     } else if (natureMod === 0.9) {
       natureIndicator = ' ▼';
-      natureColor = '#3b82f6';
+      natureColor = 'var(--status-info)';
     }
   }
 
@@ -236,6 +237,7 @@ const StatRowComponent: React.FC<StatRowProps> = ({
       <div className={styles.statEvInput}>
         <input
           type="number"
+          aria-label={`${label} EV`}
           value={localEv}
           onChange={e => {
             const val = parseInt(e.target.value) || 0;
@@ -249,6 +251,7 @@ const StatRowComponent: React.FC<StatRowProps> = ({
       <div className={styles.sliderWrapper}>
         <input
           type="range"
+          aria-label={`${label} EV slider`}
           min={0}
           max={252}
           step={4}
@@ -266,6 +269,7 @@ const StatRowComponent: React.FC<StatRowProps> = ({
       <div className={styles.statIvInput}>
         <input
           type="number"
+          aria-label={`${label} IV`}
           value={iv}
           onChange={e => onIvChange(statKey, parseInt(e.target.value) || 0)}
         />
@@ -332,7 +336,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
               <span
                 key={type}
                 className={styles.typeChip}
-                style={{ background: TYPE_COLORS[type] || '#ccc' }}
+                style={getTypeBadgeStyle(type)}
               >
                 {type}
               </span>
@@ -355,7 +359,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
         {/* Compact Avatar Box */}
         {currentPoke && (
           <div className={styles.avatarBox}>
-            <img src={currentPoke.image} className={styles.avatarImage} alt={currentPoke.name}/>
+            <img src={assetUrl(currentPoke.image)} className={styles.avatarImage} alt={currentPoke.name}/>
             <div className={styles.avatarInfo}>
               <span className={styles.avatarName}>{currentPoke.name}</span>
               <span className={styles.avatarTotal}>
@@ -372,6 +376,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
             <input
               className={styles.inputField}
               type="number"
+              aria-label="Level"
               value={level}
               onChange={e => onLevelChange(Math.min(100, Math.max(1, parseInt(e.target.value) || 1)))}
             />
@@ -381,6 +386,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
             <label className={styles.fieldLabel}>NATURE</label>
             <select
               className={styles.selectField}
+              aria-label="Nature"
               value={nature}
               onChange={e => onNatureChange(e.target.value)}
             >
@@ -394,6 +400,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
             <label className={styles.fieldLabel}>STATUS</label>
             <select
               className={styles.selectField}
+              aria-label="Status"
               value={status}
               onChange={e => onStatusChange(e.target.value)}
             >
@@ -407,6 +414,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
             <label className={styles.fieldLabel}>ABILITY</label>
             <select
               className={styles.selectField}
+              aria-label="Ability"
               value={ability}
               onChange={e => onAbilityChange(e.target.value)}
             >
@@ -420,6 +428,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
             <label className={styles.fieldLabel}>HELD ITEM</label>
             <select
               className={styles.selectField}
+              aria-label="Held item"
               value={item}
               onChange={e => onItemChange(e.target.value)}
             >
@@ -436,6 +445,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
             <label className={styles.fieldLabel}>SELECT ATTACK MOVE</label>
             <select
               className={styles.selectField}
+              aria-label="Attack move"
               value={selectedMove?.name || ''}
               onChange={e => {
                 const m = currentPoke.moves.find((mv: any) => mv.name === e.target.value);
@@ -461,7 +471,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
             <span className={styles.tableTitle}>📈 STATS EVS</span>
             <span
               className={styles.evLeftBadge}
-              style={{ background: remainingEvs > 0 ? '#10b981' : '#ef4444' }}
+              style={{ background: remainingEvs > 0 ? 'var(--status-success-bg)' : 'var(--status-error-bg)' }}
             >
               EV Left: {remainingEvs}
             </span>
@@ -481,7 +491,7 @@ const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
             {Object.keys(STAT_LABELS).map(stat => {
               const base = currentPoke?.baseStatsMap?.[stat] || 50;
               const iv = ivs[stat]; const ev = evs[stat];
-              const rowColor = stat === 'hp' ? '#ef4444' : isAtk ? 'var(--primary)' : '#14b8a6';
+              const rowColor = stat === 'hp' ? 'var(--status-error)' : isAtk ? 'var(--primary)' : 'var(--status-success)';
 
               return (
                 <StatRow
@@ -668,7 +678,7 @@ export default function DamageCalculator() {
     setTimeout(() => setCopied(false), 2000);
   }, [showdownOutput]);
 
-  const damageColor = calcResult ? getDamageColor(calcResult.maxPercent) : '#fbbf24';
+  const damageColor = calcResult ? getDamageColor(calcResult.maxPercent) : 'var(--status-warning)';
 
   return (
     <div className={styles.container}>
@@ -676,7 +686,7 @@ export default function DamageCalculator() {
       <div className={styles.headerRow}>
         <Swords className={styles.headerIcon} />
         <div>
-          <h1 className={styles.headerTitle}>BATTLE DAMAGE CALCULATOR</h1>
+          <h1 className={styles.headerTitle}>Battle Damage Calculator</h1>
           <p className={styles.headerSub}>
             Simulate competitive damage rolls, stats distributions, items, screens, and weather multipliers!
           </p>
@@ -686,7 +696,7 @@ export default function DamageCalculator() {
       {/* Weather & Terrains Card */}
       <div className={styles.fieldCard}>
         <span className={styles.fieldCardTitle}>
-          <Zap size={14} color="#f59e0b" /> FIELD WEATHER & TERRAINS
+          <Zap size={14} color="var(--status-warning)" /> FIELD WEATHER & TERRAINS
         </span>
 
         <div className={styles.fieldGrid}>
@@ -695,6 +705,7 @@ export default function DamageCalculator() {
             <label className={styles.fieldLabel}>WEATHER</label>
             <select
               className={styles.selectField}
+              aria-label="Weather"
               value={weather}
               onChange={e => setWeather(e.target.value as any)}
             >
@@ -710,6 +721,7 @@ export default function DamageCalculator() {
             <label className={styles.fieldLabel}>TERRAIN</label>
             <select
               className={styles.selectField}
+              aria-label="Terrain"
               value={terrain}
               onChange={e => setTerrain(e.target.value as any)}
             >
@@ -759,7 +771,7 @@ export default function DamageCalculator() {
                 onChange={e => setCritical(e.target.checked)}
               />
               <span className={styles.switchSlider}></span>
-              <span className={styles.labelText} style={{ color: critical ? '#f59e0b' : 'inherit' }}>
+              <span className={styles.labelText} style={{ color: critical ? 'var(--status-warning)' : 'inherit' }}>
                 FORCE CRIT ✨
               </span>
             </label>
@@ -797,12 +809,12 @@ export default function DamageCalculator() {
 
       {/* Prominent Outcome Card */}
       {calcResult && attackerPoke && defenderPoke && selectedMove && (
-        <div className={styles.outcomeCard} style={{ border: `1px solid ${damageColor}35`, boxShadow: `0 8px 32px ${damageColor}0f` }}>
-          <div className={styles.outcomeHeader} style={{ background: `${damageColor}0f`, borderBottom: `1px solid ${damageColor}22` }}>
+        <div className={styles.outcomeCard} style={{ border: `1px solid color-mix(in srgb, ${damageColor} 28%, var(--border-main))`, boxShadow: 'var(--shadow-md)' }}>
+          <div className={styles.outcomeHeader} style={{ background: `color-mix(in srgb, ${damageColor} 10%, var(--bg-paper))`, borderBottom: `1px solid color-mix(in srgb, ${damageColor} 18%, var(--border-main))` }}>
             <span className={styles.outcomeTitle} style={{ color: damageColor }}>
               <Scale size={16} /> BATTLE CALCULATION OUTCOME (SHOWDOWN FORMAT)
             </span>
-            <div className={styles.outcomeChip} style={{ background: damageColor }}>
+            <div className={styles.outcomeChip} style={{ background: `color-mix(in srgb, ${damageColor} 13%, var(--bg-paper))`, color: damageColor }}>
               {calcResult.koChanceText}
             </div>
           </div>
@@ -822,12 +834,12 @@ export default function DamageCalculator() {
             <div className={styles.hpBarWrapper}>
               <div className={styles.hpBarHeader}>
                 <span className={styles.hpBarTitle}>
-                  <Heart size={14} color="#ef4444" style={{ fill: '#ef4444' }} /> Defender Remaining HP
+                  <Heart size={14} color="var(--status-error)" style={{ fill: 'var(--status-error)' }} /> Defender Remaining HP
                 </span>
                 <span className={styles.hpBarMax}>Max HP: {calcResult.defHP}</span>
               </div>
 
-              <div className={styles.hpBar}>
+              <div className={styles.hpBar} aria-hidden="true">
                 <motion.div
                   initial={{ width: '100%' }}
                   animate={{ width: `${Math.max(0, 100 - calcResult.maxPercent)}%` }}
@@ -837,10 +849,10 @@ export default function DamageCalculator() {
                     background: calcTypeColor(100 - calcResult.maxPercent)
                   }}
                 />
-                <span className={styles.hpBarText}>
-                  Remaining: {Math.max(0, 100 - calcResult.maxPercent).toFixed(1)}% - {Math.max(0, 100 - calcResult.minPercent).toFixed(1)}%
-                </span>
               </div>
+              <span className={styles.hpBarText}>
+                Remaining: {Math.max(0, 100 - calcResult.maxPercent).toFixed(1)}% - {Math.max(0, 100 - calcResult.minPercent).toFixed(1)}%
+              </span>
 
               {calcResult.maxPercent >= 100 && (
                 <div className={styles.alertDanger}>
@@ -857,7 +869,7 @@ export default function DamageCalculator() {
               <span className={styles.showdownText}>{showdownOutput}</span>
               <button
                 className={styles.showdownCopyBtn} onClick={handleCopy}
-                style={{ background: copied ? '#22c55e' : 'var(--primary)' }}
+                style={{ background: copied ? 'var(--pastel-mint)' : 'var(--primary-action)' }}
               >
                 {copied ? 'Copied!' : 'Copy Showdown'}
               </button>

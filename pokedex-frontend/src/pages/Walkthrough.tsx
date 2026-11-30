@@ -54,6 +54,7 @@ export default function Walkthrough() {
   const activeChapter = chapters.find((c: any) => c.id === selectedChapterId);
   const cleanHTML = activeChapter ? DOMPurify.sanitize(activeChapter.content) : '';
   const gameColor = VERSION_COLORS[gameVersion] || '#6366f1';
+  const gameForeground = `color-mix(in srgb, var(--text-primary) 68%, ${gameColor})`;
 
   let toc: { id: string; text: string; level: number }[] = [];
   let processedHTML = cleanHTML;
@@ -93,7 +94,7 @@ export default function Walkthrough() {
           <div className={styles.langToggle}>
             {(['vi','en'] as const).map(l => (
               <button key={l} onClick={() => setLanguage(l)}
-                className={`${styles.langBtn} ${language === l ? styles.active : ''}`}>
+                aria-pressed={language === l} className={`${styles.langBtn} ${language === l ? styles.active : ''}`}>
                 {l==='vi'?'🇻🇳 VI':'🇬🇧 EN'}
               </button>
             ))}
@@ -112,8 +113,8 @@ export default function Walkthrough() {
           <div style={{ padding:'20px 20px 16px' }}>
             <span className={styles.panelTitle}>Select Version</span>
             <div className={styles.selectWrapper}>
-              <span className={styles.selectColorBadge} style={{ background:gameColor, boxShadow:`0 0 10px ${gameColor}` }}/>
-              <select value={gameVersion} onChange={e => setGameVersion(e.target.value)} className={styles.selectField}>
+              <span className={styles.selectColorBadge} style={{ background:gameColor }}/>
+              <select aria-label="Game version" value={gameVersion} onChange={e => setGameVersion(e.target.value)} className={styles.selectField}>
                 {GAME_OPTIONS.map(g => <option key={g.value} value={g.value}>{g.label}</option>)}
               </select>
             </div>
@@ -131,7 +132,7 @@ export default function Walkthrough() {
             </div>
           ) : error ? (
             <div role="alert" style={{ padding:'40px 20px',textAlign:'center' }}>
-              <AlertCircle size={36} style={{ marginBottom:8,color:'var(--error, #ef4444)' }}/>
+              <AlertCircle size={36} style={{ marginBottom:8,color:'var(--status-error)' }}/>
               <p style={{ fontSize:13,fontWeight:700,color:'var(--text-secondary)',margin:0 }}>Không tải được danh sách chương.</p>
               <p style={{ fontSize:11,color:'var(--text-muted)',marginTop:4 }}>Vui lòng thử lại sau.</p>
             </div>
@@ -147,11 +148,11 @@ export default function Walkthrough() {
                 const isActive = selectedChapterId === ch.id;
                 return (
                   <button key={ch.id} onClick={() => setSelectedChapterId(ch.id)}
-                    className={`${styles.chapterBtn} ${isActive ? styles.active : ''}`}
+                    aria-current={isActive ? 'true' : undefined} className={`${styles.chapterBtn} ${isActive ? styles.active : ''}`}
                     style={{ 
                       border: isActive ? `1px solid ${gameColor}50` : undefined, 
                       background: isActive ? `${gameColor}15` : undefined,
-                      color: isActive ? gameColor : undefined
+                      color: isActive ? gameForeground : undefined
                     }}>
                     <span className={styles.chapterIndicator} style={{ background: isActive ? gameColor : undefined }}/>
                     <span className={styles.chapterText}>{ch.chapterTitle}</span>
@@ -183,7 +184,7 @@ export default function Walkthrough() {
 
                 {/* Chapter Header */}
                 <div className={styles.chapterMeta}>
-                  <span className={styles.orderBadge} style={{ background:`${gameColor}20`, border:`1px solid ${gameColor}40`, color:gameColor }}>
+                  <span className={styles.orderBadge} style={{ background:`${gameColor}20`, border:`1px solid ${gameColor}40`, color:gameForeground }}>
                     Chapter {activeChapter.order}
                   </span>
                   <h2 className={styles.chapterTitle}>{activeChapter.chapterTitle}</h2>
@@ -198,13 +199,13 @@ export default function Walkthrough() {
                 {/* TOC */}
                 {toc.length > 0 && (
                   <div className={styles.toc} style={{ background:`${gameColor}08`, border:`1px solid ${gameColor}20` }}>
-                    <span className={styles.tocTitle} style={{ color:gameColor }}>Nội dung chính</span>
+                    <span className={styles.tocTitle} style={{ color:gameForeground }}>Nội dung chính</span>
                     <div className={styles.tocList}>
                       {toc.map(item => (
                         <button key={item.id} type="button" onClick={() => scrollTo(item.id)}
                           className={`${styles.tocItem} ${item.level === 3 ? styles.level3 : ''}`}
                           style={{ color: 'var(--text-secondary)' }}
-                          onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color=gameColor; }}
+                          onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color=gameForeground; }}
                           onMouseLeave={e => { (e.currentTarget as HTMLElement).style.color='var(--text-secondary)'; }}>
                           • {item.text}
                         </button>
@@ -226,7 +227,7 @@ export default function Walkthrough() {
                   {prevChapter ? (
                     <button onClick={() => setSelectedChapterId(prevChapter.id)}
                       className={`${styles.navBtn} ${styles.left}`}
-                      onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background=`${gameColor}15`; (e.currentTarget as HTMLElement).style.color=gameColor; }}
+                      onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background=`${gameColor}15`; (e.currentTarget as HTMLElement).style.color=gameForeground; }}
                       onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background='transparent'; (e.currentTarget as HTMLElement).style.color='var(--text-secondary)'; }}>
                       <ChevronLeft size={18}/>
                       <div>
@@ -238,7 +239,7 @@ export default function Walkthrough() {
                   {nextChapter ? (
                     <button onClick={() => setSelectedChapterId(nextChapter.id)}
                       className={`${styles.navBtn} ${styles.right}`}
-                      onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background=`${gameColor}15`; (e.currentTarget as HTMLElement).style.color=gameColor; }}
+                      onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background=`${gameColor}15`; (e.currentTarget as HTMLElement).style.color=gameForeground; }}
                       onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background='transparent'; (e.currentTarget as HTMLElement).style.color='var(--text-secondary)'; }}>
                       <div>
                         <span className={styles.navBtnSub}>Chương tiếp</span>
@@ -264,7 +265,7 @@ export default function Walkthrough() {
       <style>{`
         @keyframes spin { to { transform: rotate(360deg); } }
         .walkthrough-content h1 { display:none!important; }
-        .walkthrough-content h2 { color:${gameColor};font-size:1.6rem;font-weight:900;margin-top:3rem;margin-bottom:1.25rem;border-bottom:2px solid var(--border-main);padding-bottom:0.6rem;text-shadow: 0 0 12px ${gameColor}20; }
+        .walkthrough-content h2 { color:${gameForeground};font-size:1.6rem;font-weight:900;margin-top:3rem;margin-bottom:1.25rem;border-bottom:2px solid var(--border-main);padding-bottom:0.6rem;text-shadow: 0 0 12px ${gameColor}20; }
         .walkthrough-content h3 { font-size:1.2rem;font-weight:800;margin-top:2.2rem;margin-bottom:0.8rem;color:var(--text-primary); }
         .walkthrough-content p { font-size:0.98rem;line-height:1.85;color:var(--text-secondary);margin-bottom:1.35rem; }
         .walkthrough-content strong { color:var(--text-primary);font-weight:800; }
@@ -272,7 +273,7 @@ export default function Walkthrough() {
         .walkthrough-content li { margin-bottom:0.35rem; }
         
         /* Premium Card style tables */
-        .walkthrough-content table { width:100%;border-collapse:separate;border-spacing:0;margin:2rem 0;font-size:0.95rem;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);box-shadow:0 12px 36px rgba(0,0,0,0.2);backdrop-filter:blur(10px); }
+        .walkthrough-content table { width:100%;border-collapse:separate;border-spacing:0;margin:2rem 0;font-size:0.95rem;border-radius:14px;overflow:hidden;border:1px solid var(--border-main);background:var(--bg-paper);box-shadow:0 12px 36px rgba(0,0,0,0.2);backdrop-filter:var(--panel-blur); }
         .walkthrough-content th { background:${gameColor}18;color:var(--text-primary);font-weight:900;padding:16px 20px;text-align:left;text-transform:uppercase;font-size:0.8rem;letter-spacing:0.8px;border-bottom:2px solid ${gameColor}40; }
         .walkthrough-content td { padding:16px 20px;border-bottom:1px solid rgba(255,255,255,0.04);color:var(--text-secondary);vertical-align:middle;transition:all 0.2s; }
         .walkthrough-content tbody tr:last-child td { border-bottom: none; }

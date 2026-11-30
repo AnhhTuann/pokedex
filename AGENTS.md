@@ -6,7 +6,7 @@
 - Backend: pokedex-backend/ (Node.js, Express 4, Apollo Server 4, GraphQL 16, Prisma 5, PostgreSQL).
 - Database contract: pokedex-backend/prisma/schema.prisma. GraphQL contract: pokedex-backend/src/graphql/typeDefs.ts and resolvers.ts.
 - Source of Pokemon data: PokeAPI. Binary Pokemon/item assets live under pokedex-backend/public/images; they are not interchangeable with database records.
-- Follow actual package.json versions and imports. README contains historical claims (e.g. MUI/Tailwind/GraphQL Yoga); do not assume they are installed.
+- Follow the versions and imports in each package.json and lockfile. The frontend uses SCSS Modules and the backend uses Apollo Server.
 
 ## Project skills
 Load relevant OpenCode project skills from .opencode/skills:
@@ -15,6 +15,21 @@ Load relevant OpenCode project skills from .opencode/skills:
 - pokedex-data-sync: PokeAPI sync, model IDs, game-version correctness and WebP assets.
 - pokedex-quality-release: verification, risk-controlled changes and deploy readiness.
 Mention the skill ID explicitly if it is not auto-loaded.
+
+## Codex design skills
+
+Codex discovers repository skills under `.agents/skills/`. Use `$elite-pokedex-design-system` as mandatory context for all Elite Pokédex frontend design and visual work. The approved project guidance takes precedence over generic stylistic recommendations in the external skills.
+
+| Task | Skills |
+| --- | --- |
+| Build a new page | `$frontend-design`, `$elite-pokedex-design-system` |
+| Redesign an existing page | `$frontend-design`, `$ui-ux-pro-max`, `$elite-pokedex-design-system` |
+| UX review | `$ui-ux-pro-max`, `$elite-pokedex-design-system` |
+| Accessibility audit | `$ui-ux-pro-max`; include the project design skill for frontend changes or visual review |
+| Design token changes | `$elite-pokedex-design-system`, `$ui-ux-pro-max` |
+| Visual QA | Use the relevant design skills for the surface and checks under review |
+
+See [Design System](docs/DESIGN_SYSTEM.md), [UI/UX Guidelines](docs/UI_UX_GUIDELINES.md) and [Release checklist](docs/REDESIGN_PLAN.md). Use the implemented token names and check both themes at desktop, tablet and mobile widths.
 
 ## Working rules
 1. Inspect current code and git status before edits. Make a short risk-ranked plan, then implement in small coherent changes. No blind rewrite.
@@ -29,14 +44,13 @@ Mention the skill ID explicitly if it is not auto-loaded.
 ## Local verification (commands run within each package)
 Frontend: cd pokedex-frontend && npm ci && npm run lint && npm run build
 Backend: cd pokedex-backend && npm ci && npx prisma generate && npm run build
-No test scripts are currently declared in either package; add targeted tests where justified and label untested behavior clearly.
+Both packages include an npm test script. Run it in the affected package and label integration gaps explicitly.
 Use DATABASE_URL only for operations that truly require a database. Do not issue prisma db push, prisma migrate, seed, sync, truncate or delete commands as a routine check.
 
 ## Known risk areas to investigate before release
-- Backend auth currently has a fallback JWT signing secret.
-- Certain GraphQL resolvers default anonymous users to userId 1 and CMS/sync mutations lack explicit authorization in resolvers.
-- Backend download-session endpoint accepts large content in memory; inspect abuse limits and download token generation.
-- Frontend pokeApi.ts hardcodes localhost rather than deployment-aware API configuration.
+- Maintain startup validation for JWT_SECRET and server-derived identity. CMS/sync mutations must continue to use requireAdmin.
+- Verify download-session limits and production API/asset routing.
+- Keep Team Builder drafts on the device and Dashboard team data scoped to the authenticated account.
 - Updater uses row counts to infer new IDs and updates images during sync; counts are not stable IDs.
 - Confirm game/version-specific Pokemon availability, forms and damage formulas with tests rather than guesswork.
 These are investigation leads, not permission for mass rewrites.

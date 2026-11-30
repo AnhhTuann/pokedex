@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
-import { AnimatePresence } from 'motion/react';
-import { Sparkles, Heart, Scale } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { gql, useQuery } from '@apollo/client';
+import { Shuffle, Sparkles, Heart, Scale } from 'lucide-react';
 import PokeCard from '../components/PokeCard';
 import SearchBar from '../components/SearchBar';
 import { PokemonDetailDialog } from '../features/pokemon-detail/PokemonDetailDialog';
@@ -10,8 +10,21 @@ import { useTeamStore } from '../lib/teamStore';
 import { getRegionAndGame, getGameGeneration } from '../App';
 import { usePokemonList } from '../hooks/usePokemon';
 import { Button } from '../components/common/Button';
+import type { PokemonListItem } from '../types';
+import { assetUrl } from '../lib/apiConfig';
 import { cn } from '../lib/utils';
 import styles from '../styles/pages/PokemonDex.module.scss';
+
+// The list total counts species. Read the IDs of all records to count and sample forms.
+const GET_DEX_CATALOG = gql`
+  query GetDexCatalog {
+    pokemonList(limit: 2147483647) {
+      totalCount
+      results { id }
+    }
+  }
+`;
+const dexNumber = new Intl.NumberFormat('vi-VN');
 
 type ViewMode = 'all' | 'favorites' | 'compare';
 
@@ -76,6 +89,17 @@ export default function PokemonDex() {
     maxGen: queryMaxGen
   });
 
+  const { data: catalog, error: catalogError } = useQuery<{
+    pokemonList: { totalCount: number; results: { id: number }[] };
+  }>(GET_DEX_CATALOG, { fetchPolicy: 'no-cache' });
+  const entries = catalog?.pokemonList.results;
+
+  const openRandomPokemon = () => {
+    if (entries?.length) {
+      setSelectedId(entries[Math.floor(Math.random() * entries.length)].id);
+    }
+  };
+
   const hasMore = pokemonList.length > 0 && pokemonList.length < totalCount;
   const isInitialLoad = loading && pokemonList.length === 0;
 
@@ -85,7 +109,29 @@ export default function PokemonDex() {
 
   return (
     <div className={styles.container}>
-      
+      <header className={styles.hero}>
+        <div className={styles.heroIntro}>
+          <h1>Khám phá Pokémon</h1>
+          {catalog ? (
+            <p>{dexNumber.format(catalog.pokemonList.totalCount)} loài · {dexNumber.format(entries?.length ?? 0)} dạng</p>
+          ) : (
+            <p role="status">{catalogError ? 'Chưa tải được số liệu' : 'Đang tải danh mục…'}</p>
+          )}
+        </div>
+        <div className={styles.heroRight}>
+          <button type="button" className={styles.randomButton} onClick={openRandomPokemon}
+            disabled={!entries?.length}>
+            <Shuffle size={16} aria-hidden="true" />
+            Pokémon ngẫu nhiên
+          </button>
+          <div
+            className={styles.heroArtwork}
+            style={{ backgroundImage: `url(${assetUrl('/images/pokemon/normal/charizard.webp')})` }}
+            aria-hidden="true"
+          />
+        </div>
+      </header>
+
       {/* Search & Filter Section */}
       <div className={styles.searchWrapper}>
         <SearchBar
@@ -99,6 +145,7 @@ export default function PokemonDex() {
       <div className={styles.modeToggleWrapper}>
         <div className={styles.modeToggle}>
           <button
+            aria-pressed={viewMode === 'all'}
             onClick={() => { setViewMode('all'); setCompareIds([]); }}
             className={cn(
               styles.modeBtn,
@@ -110,6 +157,7 @@ export default function PokemonDex() {
           </button>
           
           <button
+            aria-pressed={viewMode === 'favorites'}
             onClick={() => { setViewMode('favorites'); setCompareIds([]); }}
             className={cn(
               styles.modeBtn,
@@ -121,6 +169,7 @@ export default function PokemonDex() {
           </button>
           
           <button
+            aria-pressed={viewMode === 'compare'}
             onClick={() => setViewMode('compare')}
             className={cn(
               styles.modeBtn,
@@ -138,6 +187,7 @@ export default function PokemonDex() {
         <div className={styles.dexTabWrapper}>
           <div className={styles.dexToggle}>
             <button
+              aria-pressed={dexMode === 'regional'}
               onClick={() => setDexMode('regional')}
               className={cn(
                 styles.dexTab,
@@ -158,6 +208,7 @@ export default function PokemonDex() {
               })()}
             </button>
             <button
+              aria-pressed={dexMode === 'national'}
               onClick={() => setDexMode('national')}
               className={cn(
                 styles.dexTab,
@@ -175,6 +226,7 @@ export default function PokemonDex() {
         <div className={styles.zaTabWrapper}>
           <div className={styles.zaToggle}>
             <button
+              aria-pressed={zaTab === 'lumiose'}
               onClick={() => setZaTab('lumiose')}
               className={cn(
                 styles.zaTab,
@@ -184,6 +236,7 @@ export default function PokemonDex() {
               Lumiose City Dex
             </button>
             <button
+              aria-pressed={zaTab === 'hyperspace'}
               onClick={() => setZaTab('hyperspace')}
               className={cn(
                 styles.zaTab,
@@ -208,35 +261,32 @@ export default function PokemonDex() {
         <div className={styles.compareBanner}>
           {compareIds.length === 0 && 'Select 2 Pokémon to compare.'}
           {compareIds.length === 1 && 'Select 1 more Pokémon.'}
-          {compareIds.length === 2 && 'Ready! Click a card to compare.'}
+          {compareIds.length === 2 && 'Comparing 2 Pokémon.'}
         </div>
       )}
 
       {/* Pokemon Grid */}
       {isInitialLoad ? (
-        <div className={styles.pokemonGrid}>
+        <div className={styles.pokemonGrid} aria-label="Loading Pokémon" role="status">
           {[...Array(12)].map((_, i) => (
             <div key={i} className={styles.skeletonCard} />
           ))}
         </div>
       ) : error ? (
-        <div className={styles.offlineBanner}>
-          Backend offline — start the server on port 3000.
+        <div className={styles.offlineBanner} role="alert">
+          Pokémon could not be loaded.
         </div>
       ) : (
         <div className={styles.pokemonGrid}>
-          <AnimatePresence mode="wait">
-            {pokemonList.map((p: any, idx: number) => (
-              <PokeCard
-                key={p.id}
-                pokemon={p}
-                index={idx % 12}
-                onClick={() => handleCardClick(p.id)}
-                isCompareMode={isCompareMode}
-                isSelectedForCompare={compareIds.includes(p.id)}
-              />
-            ))}
-          </AnimatePresence>
+          {pokemonList.map((p: PokemonListItem) => (
+            <PokeCard
+              key={p.id}
+              pokemon={p}
+              onClick={() => handleCardClick(p.id)}
+              isCompareMode={isCompareMode}
+              isSelectedForCompare={compareIds.includes(p.id)}
+            />
+          ))}
         </div>
       )}
 

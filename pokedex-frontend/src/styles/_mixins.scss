@@ -1,4 +1,4 @@
-@import "./variables";
+@use "./variables" as *;
 
 // ─── Layout Mixins ────────────────────────────────────────
 @mixin flex-center {
@@ -32,8 +32,8 @@
 // ─── Visual Effects Mixins ────────────────────────────────
 @mixin glass {
   background: var(--bg-paper);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: $glass-blur;
+  -webkit-backdrop-filter: $glass-blur;
   border: 1px solid var(--border-main);
   box-shadow: var(--shadow-md), inset 0 1px 1px var(--inset-glow);
 }
@@ -135,16 +135,9 @@
 }
 
 // ─── Modal and Drawer Layouts ──────────────────────────────
-@mixin overlay-fixed($bg: rgba(0, 0, 0, 0.7), $blur: 8px, $z-index: var(--z-modal)) {
+@mixin overlay-fixed {
   position: fixed;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background-color: $bg;
-  backdrop-filter: blur($blur);
-  -webkit-backdrop-filter: blur($blur);
-  z-index: $z-index;
+  inset: 0;
 }
 
 @mixin drawer-sheet-right($max-width: 520px, $bg: var(--bg-paper), $z-index: calc(var(--z-modal) + 1)) {

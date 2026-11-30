@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist } from 'zustand/middleware';
 
 export interface TeamMember {
   id: number;
@@ -12,6 +13,18 @@ export interface TeamMember {
   allMoves?: any[];
   stats?: Array<{ name: string; value: number }>;
   moves: any[];
+}
+
+export function isTeamMember(value: unknown): value is TeamMember {
+  if (!value || typeof value !== 'object') return false;
+  const member = value as Partial<TeamMember>;
+  const isText = (field: unknown) => typeof field === 'string';
+  const isOptionalText = (field: unknown) => field == null || isText(field);
+  return Number.isInteger(member.id) && (member.id ?? 0) > 0
+    && isText(member.name) && isText(member.image)
+    && Array.isArray(member.types) && member.types.length > 0 && member.types.every(isText)
+    && Array.isArray(member.moves) && member.moves.every((move) => move == null || isText(move.name))
+    && [member.selectedAbility, member.selectedItem, member.selectedNature].every(isOptionalText);
 }
 
 interface TeamState {
@@ -31,7 +44,7 @@ interface TeamState {
   setSelectedVersion: (version: string) => void;
 }
 
-export const useTeamStore = create<TeamState>((set) => ({
+export const useTeamStore = create<TeamState>()(persist((set) => ({
   team: [],
   isShinyMode: false,
   selectedVersion: "ALL",
@@ -75,4 +88,9 @@ export const useTeamStore = create<TeamState>((set) => ({
   })),
   toggleShinyMode: () => set((state) => ({ isShinyMode: !state.isShinyMode })),
   setSelectedVersion: (version) => set({ selectedVersion: version })
+}), {
+  name: 'pokedex-team-builder',
+  partialize: ({ team }) => ({
+    team: team.map(({ allAbilities, allMoves, stats, ...member }) => member),
+  }),
 }));

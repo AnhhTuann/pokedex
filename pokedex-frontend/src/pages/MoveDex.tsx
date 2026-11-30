@@ -1,19 +1,19 @@
+import { CollectionState } from '../components/common/CollectionState';
+import { Dialog } from '../components/common/Dialog';
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { gql, useQuery } from '@apollo/client';
 import {
   Zap,
   Search,
-  HelpCircle,
   X,
   ShieldAlert,
   ChevronDown
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Move } from '../types';
-import { TYPE_COLORS, capitalizeSlug, cn } from '../lib/utils';
+import { TYPE_COLORS, capitalizeSlug, cn, getTypeBadgeStyle, getTypeForeground } from '../lib/utils';
 import { useDebounce } from '../hooks/useDebounce';
 import { useColorMode } from '../main';
-import { getExtractedColors } from '../lib/colorExtractor';
 import styles from '../styles/pages/MoveDex.module.scss';
 
 // GraphQL query for all moves
@@ -38,9 +38,9 @@ const GET_ALL_MOVES = gql`
 
 // Damage Class Colors
 const DAMAGE_CLASS_COLORS: Record<string, string> = {
-  physical: '#e11d48', // Red / Rose
-  special: '#2563eb',  // Blue / Indigo
-  status: '#6b7280',   // Gray
+  physical: 'var(--status-error-bg)',
+  special: 'var(--status-info-bg)',
+  status: 'var(--bg-active)',
 };
 
 // Helper to format move names (e.g. swords-dance -> Swords Dance)
@@ -204,7 +204,7 @@ export default function MoveDex() {
         <Search className={styles.searchIcon} size={16} />
         <input
           type="text"
-          placeholder="Search moves..."
+          aria-label="Search moves" placeholder="Search moves..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           className={styles.searchInput}
@@ -452,20 +452,7 @@ export default function MoveDex() {
 
       {/* Content Area */}
       {error ? (
-        <div style={{
-          padding: 20,
-          borderRadius: 12,
-          backgroundColor: 'rgba(239, 68, 68, 0.08)',
-          border: '1px solid rgba(239, 68, 68, 0.3)',
-          color: '#ef4444',
-          display: 'flex',
-          alignItems: 'center',
-          gap: 12,
-          fontWeight: 700
-        }}>
-          <ShieldAlert />
-          Backend offline — start the server on port 3000 to fetch real Moves.
-        </div>
+        <CollectionState kind="error">Could not load moves. Please try again.</CollectionState>
       ) : loading && movesList.length === 0 ? (
         /* Loading skeletons */
         <div className={styles.grid}>
@@ -475,7 +462,7 @@ export default function MoveDex() {
               style={{
                 height: 110,
                 borderRadius: 16,
-                backgroundColor: 'rgba(255, 255, 255, 0.03)',
+                backgroundColor: 'var(--surface-tint)',
                 border: '1px solid var(--border-main)',
                 animation: 'pulse 1.5s infinite ease-in-out'
               }}
@@ -489,78 +476,65 @@ export default function MoveDex() {
             <AnimatePresence mode="popLayout">
               {movesList.map((move: Move, index: number) => {
                 const moveTypeColor = TYPE_COLORS[move.type.toLowerCase()] || '#9ca3af';
-                const moveCatColor = DAMAGE_CLASS_COLORS[move.damageClass.toLowerCase()] || '#6b7280';
+                const moveCatColor = DAMAGE_CLASS_COLORS[move.damageClass.toLowerCase()] || 'var(--bg-active)';
 
                 return (
-                  <motion.div
+                  <motion.button type="button" aria-haspopup="dialog"
                     key={`${move.name}-${index}`}
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.3, delay: Math.min(index * 0.03, 0.4) }}
                     className={styles.moveCard}
                     onClick={() => handleOpenDetail(move)}
-                    style={{
-                      borderColor: 'var(--border-main)',
-                      background: isDark
-                        ? `linear-gradient(150deg, rgba(${parseInt(moveTypeColor.slice(1,3), 16) || 150}, ${parseInt(moveTypeColor.slice(3,5), 16) || 150}, ${parseInt(moveTypeColor.slice(5,7), 16) || 150}, 0.08) 0%, var(--bg-paper-glow) 80%)`
-                        : `linear-gradient(135deg, ${getExtractedColors(null, move.type, false).pastelBgColor}f2 0%, ${getExtractedColors(null, move.type, false).pastelBgColor}c0 100%)`
-                    }}
                   >
                     {/* Top Row: Name and Stats */}
-                    <div className={styles.topRow}>
-                      <h3 className={styles.moveName}>
+                    <span className={styles.topRow}>
+                      <span className={styles.moveName}>
                         {formatMoveName(move.name)}
-                      </h3>
+                      </span>
 
                       {/* Stat parameters */}
-                      <div className={styles.statsRow}>
-                        <div className={styles.statItem}>
+                      <span className={styles.statsRow}>
+                        <span className={styles.statItem}>
                           <span className={styles.statLabel}>PWR</span>
                           <span className={`${styles.statValue} ${move.power ? styles.active : ''}`}>
                             {move.power || '-'}
                           </span>
-                        </div>
-                        <div className={styles.statItem}>
+                        </span>
+                        <span className={styles.statItem}>
                           <span className={styles.statLabel}>ACC</span>
                           <span className={`${styles.statValue} ${move.accuracy ? styles.active : ''}`}>
                             {move.accuracy ? `${move.accuracy}%` : '-'}
                           </span>
-                        </div>
-                        <div className={styles.statItem}>
+                        </span>
+                        <span className={styles.statItem}>
                           <span className={styles.statLabel}>PP</span>
                           <span className={`${styles.statValue} ${move.pp ? styles.active : ''}`}>
                             {move.pp || '-'}
                           </span>
-                        </div>
-                      </div>
-                    </div>
+                        </span>
+                      </span>
+                    </span>
 
                     {/* Badge chips row */}
-                    <div className={styles.chipsRow}>
+                    <span className={styles.chipsRow}>
                       <span
                         className={styles.badge}
-                        style={{ backgroundColor: moveTypeColor }}
+                        style={getTypeBadgeStyle(move.type)}
                       >
                         {move.type.charAt(0).toUpperCase() + move.type.slice(1)}
                       </span>
                       <span
                         className={styles.badge}
-                        style={{ backgroundColor: moveCatColor }}
+                        style={{ backgroundColor: `color-mix(in srgb, ${moveCatColor} 18%, var(--bg-paper))`, color: 'var(--text-primary)' }}
                       >
                         {move.damageClass.charAt(0).toUpperCase() + move.damageClass.slice(1)}
                       </span>
-                    </div>
-                  </motion.div>
+                    </span>
+                  </motion.button>
                 );
               })}
             </AnimatePresence>
 
             {movesList.length === 0 && (
-              <div style={{ gridColumn: '1 / -1', textAlign: 'center', padding: '80px 0', color: 'var(--text-muted)' }}>
-                <HelpCircle size={48} style={{ opacity: 0.4, marginBottom: 12 }} />
-                <h3 style={{ fontSize: 18, fontWeight: 800, color: 'var(--text-secondary)' }}>No Moves found.</h3>
-                <p style={{ fontSize: 13, fontWeight: 600, marginTop: 4 }}>Try adjusting your filters or search keywords.</p>
-              </div>
+              <CollectionState kind="empty">No moves match these filters.</CollectionState>
             )}
           </div>
 
@@ -578,7 +552,7 @@ export default function MoveDex() {
       {/* Slide Drawer detail overlays */}
       <AnimatePresence>
         {drawerOpen && selectedMove && (
-          <>
+          <Dialog placement="viewport" label="Move details" onClose={handleCloseDetail}>
             {/* Backdrop */}
             <motion.div
               className={styles.drawerOverlay}
@@ -599,10 +573,10 @@ export default function MoveDex() {
               {/* Header */}
               <div className={styles.drawerHeader}>
                 <h2 className={styles.drawerTitle}>
-                  <Zap size={22} style={{ color: TYPE_COLORS[selectedMove.type.toLowerCase()] || '#eab308', marginRight: 4 }} />
+                  <Zap size={22} style={{ color: getTypeForeground(selectedMove.type), marginRight: 4 }} />
                   {formatMoveName(selectedMove.name)}
                 </h2>
-                <button className={styles.closeBtn} onClick={handleCloseDetail}>
+                <button type="button" aria-label="Close dialog" className={styles.closeBtn} onClick={handleCloseDetail}>
                   <X size={18} />
                 </button>
               </div>
@@ -615,7 +589,7 @@ export default function MoveDex() {
                   <span
                     className={styles.drawerBadge}
                     style={{
-                      backgroundColor: TYPE_COLORS[selectedMove.type.toLowerCase()] || '#9ca3af',
+                      ...getTypeBadgeStyle(selectedMove.type),
                       boxShadow: `0 4px 12px rgba(0,0,0,0.15)`
                     }}
                   >
@@ -624,8 +598,8 @@ export default function MoveDex() {
                   <span
                     className={styles.drawerBadge}
                     style={{
-                      backgroundColor: DAMAGE_CLASS_COLORS[selectedMove.damageClass.toLowerCase()] || '#6b7280',
-                      boxShadow: `0 4px 12px rgba(0,0,0,0.15)`
+                      backgroundColor: `color-mix(in srgb, ${DAMAGE_CLASS_COLORS[selectedMove.damageClass.toLowerCase()] || 'var(--bg-active)'} 18%, var(--bg-paper))`,
+                      color: 'var(--text-primary)'
                     }}
                   >
                     {selectedMove.damageClass.charAt(0).toUpperCase() + selectedMove.damageClass.slice(1)}
@@ -681,7 +655,7 @@ export default function MoveDex() {
 
               </div>
             </motion.div>
-          </>
+          </Dialog>
         )}
       </AnimatePresence>
     </div>

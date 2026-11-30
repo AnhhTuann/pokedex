@@ -1,9 +1,11 @@
+import { CollectionState, CollectionSkeleton } from '../components/common/CollectionState';
+import { Dialog } from '../components/common/Dialog';
 import { useState } from 'react';
 import { gql, useQuery } from '@apollo/client';
 import { Brain, Search, X, HelpCircle, ShieldAlert } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Ability } from '../types';
-import { TYPE_COLORS, capitalizeSlug } from '../lib/utils';
+import { TYPE_COLORS, capitalizeSlug, getTypeBadgeStyle } from '../lib/utils';
 import { useDebounce } from '../hooks/useDebounce';
 import styles from '../styles/pages/AbilityDex.module.scss';
 
@@ -60,7 +62,7 @@ export default function AbilityDex() {
 
       <div className={styles.searchContainer}>
         <Search className={styles.searchIcon} size={16}/>
-        <input className={styles.searchInput} type="text" placeholder="Search abilities..."
+        <input className={styles.searchInput} type="search" aria-label="Search abilities" placeholder="Search abilities..."
           value={searchTerm} onChange={e=>setSearchTerm(e.target.value)}/>
       </div>
 
@@ -68,7 +70,7 @@ export default function AbilityDex() {
         <div className={styles.formGroup}>
           <span className={styles.inputLabel}>Generation</span>
           <div className={styles.selectWrapper}>
-            <select className={styles.selectField} value={genFilter} onChange={e=>setGenFilter(e.target.value)}>
+            <select aria-label="Generation" className={styles.selectField} value={genFilter} onChange={e=>setGenFilter(e.target.value)}>
               {genOptions.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}
             </select>
           </div>
@@ -78,31 +80,24 @@ export default function AbilityDex() {
       {!loading && !error && <span className={styles.infoLabel}>{total} Abilities{genFilter!=='ALL'?` · Gen ${genFilter}`:''}</span>}
 
       {error ? (
-        <div style={{padding:20,borderRadius:12,background:'rgba(239,68,68,0.08)',border:'1px solid rgba(239,68,68,0.3)',color:'#ef4444',display:'flex',alignItems:'center',gap:12,fontWeight:700}}>
-          <ShieldAlert/> Backend offline — start the server on port 3000.
-        </div>
+        <CollectionState kind="error">Could not load abilities. Please try again.</CollectionState>
       ) : loading && list.length===0 ? (
         <div className={styles.grid}>
-          {[...Array(12)].map((_,i)=><div key={i} style={{height:120,borderRadius:16,background:'rgba(255,255,255,0.03)',border:'1px solid var(--border-main)'}}/>)}
+          <CollectionSkeleton />
         </div>
       ) : (
         <div className={styles.grid}>
           <AnimatePresence mode="popLayout">
-            {list.map((ab,i)=>(
-              <motion.div key={ab.id} className={styles.abilityCard}
-                initial={{opacity:0,y:15}} animate={{opacity:1,y:0}}
-                transition={{duration:0.3,delay:Math.min(i*0.03,0.4)}}
+            {list.map((ab)=>(
+              <motion.button type="button" aria-haspopup="dialog" key={ab.id} className={styles.abilityCard}
                 onClick={()=>{setSelectedAbility(ab);setDrawerOpen(true);}}>
-                <div className={styles.abilityName}>{fmt(ab.name)}</div>
-                <div className={styles.abilityDesc}>{ab.shortEffect||'No effect description available.'}</div>
-              </motion.div>
+                <span className={styles.abilityName}>{fmt(ab.name)}</span>
+                <span className={styles.abilityDesc}>{ab.shortEffect||'No effect description available.'}</span>
+              </motion.button>
             ))}
           </AnimatePresence>
           {!loading && list.length===0 && (
-            <div style={{gridColumn:'1/-1',textAlign:'center',padding:'60px 0',color:'var(--text-muted)'}}>
-              <HelpCircle size={48} style={{opacity:0.4,marginBottom:12}}/>
-              <h3 style={{fontWeight:800,color:'var(--text-secondary)'}}>No Abilities found.</h3>
-            </div>
+            <CollectionState kind="empty">No abilities match your search.</CollectionState>
           )}
         </div>
       )}
@@ -116,7 +111,7 @@ export default function AbilityDex() {
       {/* Drawer */}
       <AnimatePresence>
         {drawerOpen && selectedAbility && (
-          <>
+          <Dialog placement="viewport" label="Ability details" onClose={() => setDrawerOpen(false)}>
             <motion.div className={styles.drawerOverlay} initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setDrawerOpen(false)}/>
             <motion.div className={styles.drawerSheet} initial={{x:'100%'}} animate={{x:0}} exit={{x:'100%'}} transition={{type:'spring',damping:26,stiffness:200}}>
               <div className={styles.drawerHeader}>
@@ -124,7 +119,7 @@ export default function AbilityDex() {
                   <div className={styles.drawerTitle}>{fmt(selectedAbility.name)}</div>
                   <div className={styles.drawerSub}>Ability</div>
                 </div>
-                <button className={styles.closeBtn} onClick={()=>setDrawerOpen(false)}><X size={16}/></button>
+                <button type="button" aria-label="Close dialog" className={styles.closeBtn} onClick={()=>setDrawerOpen(false)}><X size={16}/></button>
               </div>
               <div className={styles.drawerBody}>
                 {selectedAbility.generation && (
@@ -160,7 +155,7 @@ export default function AbilityDex() {
                               <span className={styles.id}>#{String(p.id).padStart(3,'0')}</span>
                               <span className={styles.name}>{p.name}</span>
                               <div className={styles.typesRow}>
-                                {p.types.map(t=><span key={t} className={styles.typeBadge} style={{background:TYPE_COLORS[t.toLowerCase()]||'#9ca3af'}}>{t}</span>)}
+                                {p.types.map(t=><span key={t} className={styles.typeBadge} style={getTypeBadgeStyle(t)}>{t}</span>)}
                               </div>
                             </div>
                             <img className={styles.sprite} src={p.image} alt={p.name}/>
@@ -172,7 +167,7 @@ export default function AbilityDex() {
                 )}
               </div>
             </motion.div>
-          </>
+          </Dialog>
         )}
       </AnimatePresence>
     </div>

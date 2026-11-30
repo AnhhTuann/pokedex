@@ -10,6 +10,7 @@ import { createRoot } from "react-dom/client";
 import { ApolloClient, InMemoryCache, ApolloProvider, createHttpLink } from "@apollo/client";
 import { setContext } from "@apollo/client/link/context";
 import { MyPokedexProvider } from "./lib/MyPokedexContext";
+import { useAuthStore } from "./lib/authStore";
 import { GRAPHQL_ENDPOINT } from "./lib/apiConfig";
 import App from "./App.tsx";
 import { BrowserRouter } from "react-router-dom";
@@ -21,7 +22,7 @@ const httpLink = createHttpLink({
 });
 
 const authLink = setContext((_, { headers }) => {
-  const token = localStorage.getItem('token');
+  const token = useAuthStore.getState().token;
   return {
     headers: {
       ...headers,
@@ -37,10 +38,10 @@ const client = new ApolloClient({
       Query: {
         fields: {
           pokemonList: {
-            keyArgs: ["search", "type", "gen", "ids", "region", "game", "maxGen"],
+            keyArgs: ["limit", "search", "type", "gen", "ids", "region", "game", "maxGen"],
             merge(existing, incoming, { args }) {
               const offset = args?.offset || 0;
-              const merged = existing ? existing.results.slice(0) : [];
+              const merged = offset > 0 && existing ? existing.results.slice() : [];
               for (let i = 0; i < incoming.results.length; ++i) {
                 merged[offset + i] = incoming.results[i];
               }

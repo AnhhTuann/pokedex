@@ -1,44 +1,28 @@
-@import "../variables";
-@import "../mixins";
+@use "../surfaces";
+@use "../variables" as *;
+@use "../mixins" as *;
 
 .container {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 40px 24px;
+  padding: 0;
 
-  @media (max-width: $breakpoint-sm) {
-    padding: 24px 16px;
-  }
 }
 
 .header {
-  text-align: center;
-  margin-bottom: 32px;
+  @include surfaces.page-intro;
+
 
   .title {
-    font-size: 32px;
-    font-weight: 900;
-    letter-spacing: -0.02em;
-    color: var(--text-primary);
-    text-transform: uppercase;
+    @include surfaces.page-title;
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 8px;
-
-    .icon {
-      color: #eab308;
-      font-size: 34px;
-    }
+    gap: var(--space-2);
+    margin-bottom: var(--space-1);
   }
 
   .desc {
-    font-size: 13px;
-    color: var(--text-secondary);
-    font-weight: 600;
-    max-width: 480px;
-    margin: 0 auto;
+    @include surfaces.page-description;
   }
 }
 
@@ -82,12 +66,11 @@
 .filterCard {
   position: relative;
   z-index: 10;
-  border-radius: var(--radius-2xl);
+  border-radius: var(--radius-lg);
   border: 1px solid var(--border-main);
-  background-color: var(--bg-paper-glow);
-  padding: 20px;
-  margin-bottom: 32px;
-  backdrop-filter: blur(10px);
+  background-color: var(--bg-paper);
+  padding: 16px 20px;
+  margin-bottom: 24px;
 }
 
 .filterRow {
@@ -106,22 +89,22 @@
   gap: 6px;
 
   .inputLabel {
-    font-size: 10px;
-    font-weight: 800;
+    font-size: 11px;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.05em;
     color: var(--text-secondary);
   }
 
   .selectField {
     width: 100%;
-    padding: 12px 16px;
-    border-radius: var(--radius-lg);
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
     border: 1px solid var(--border-main);
     background-color: var(--bg-default);
     color: var(--text-primary);
     font-size: 13px;
-    font-weight: 700;
+    font-weight: 600;
     text-transform: capitalize;
     cursor: pointer;
     appearance: none;
@@ -130,7 +113,6 @@
     &:focus {
       outline: none;
       border-color: var(--primary);
-      box-shadow: 0 0 10px rgba(var(--primary-rgb), 0.15);
     }
   }
 
@@ -141,7 +123,7 @@
     &::after {
       content: '▼';
       position: absolute;
-      right: 16px;
+      right: 14px;
       top: 50%;
       transform: translateY(-50%);
       font-size: 8px;
@@ -155,43 +137,44 @@
   font-size: 11px;
   color: var(--text-secondary);
   display: block;
-  margin-bottom: 28px;
+  margin-bottom: 20px;
   text-align: center;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
 }
 
 .moveCard {
-  border-radius: var(--radius-xl);
-  background-color: var(--bg-paper-glow);
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-paper);
   border: 1px solid var(--border-main);
-  padding: 24px;
+  padding: 16px 18px;
   cursor: pointer;
   position: relative;
-  transition: var(--transition-normal);
+  transition: transform 0.18s ease-out, border-color 0.18s ease-out, box-shadow 0.18s ease-out;
 
   &:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
   }
 
   .topRow {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 16px;
+    align-items: center;
+    margin-bottom: 12px;
   }
 
   .moveName {
-    font-size: 18px;
-    font-weight: 900;
+    font-size: 16px;
+    font-weight: 750;
     text-transform: capitalize;
     letter-spacing: -0.01em;
     color: var(--text-primary);
@@ -200,23 +183,31 @@
 
   .statsRow {
     display: flex;
-    gap: 12px;
+    align-items: center;
+    gap: 8px;
+    background: var(--bg-paper-glow);
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--border-subtle);
   }
 
   .statItem {
-    text-align: right;
+    text-align: center;
+    min-width: 32px;
 
     .statLabel {
       font-size: 8px;
-      font-weight: 800;
+      font-weight: 700;
       color: var(--text-muted);
       text-transform: uppercase;
       display: block;
+      margin-bottom: 1px;
     }
 
     .statValue {
-      font-size: 13px;
-      font-weight: 900;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
       color: var(--text-secondary);
 
       &.active {
@@ -227,18 +218,18 @@
 
   .chipsRow {
     display: flex;
-    gap: 8px;
+    gap: 6px;
   }
 
   .badge {
-    font-size: 9px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    padding: 3px 10px;
-    border-radius: var(--radius-sm);
-    color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: capitalize;
+    letter-spacing: 0.02em;
+    padding: 3px 8px;
+    border-radius: 5px;
+    color: #FFFFFF;
+    line-height: 1;
   }
 }
 
@@ -274,14 +265,14 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: rgba(255, 255, 255, 0.05);
+    background-color: var(--surface-tint);
     border: 1px solid var(--border-main);
     cursor: pointer;
     color: var(--text-secondary);
     transition: var(--transition-fast);
 
     &:hover {
-      background-color: rgba(255, 255, 255, 0.12);
+      background-color: var(--surface-tint-hover);
       color: var(--text-primary);
     }
   }
@@ -308,7 +299,7 @@
     letter-spacing: 0.15em;
     padding: 10px;
     border-radius: var(--radius-lg);
-    color: #ffffff;
+    color: var(--text-primary);
     text-align: center;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   }
@@ -320,7 +311,7 @@
   align-items: center;
   padding: 20px;
   border-radius: var(--radius-xl);
-  background-color: rgba(255, 255, 255, 0.02);
+  background-color: var(--surface-tint);
   border: 1px solid var(--border-main);
 
   .statCol {
@@ -359,11 +350,11 @@
   border-radius: var(--radius-xl);
   overflow: hidden;
   border: 1px solid var(--border-main);
-  background-color: rgba(30, 41, 59, 0.25);
+  background-color: var(--bg-paper-glow);
 
   .cardHead {
     padding: 10px 16px;
-    background-color: rgba(255, 255, 255, 0.03);
+    background-color: var(--surface-tint);
     border-bottom: 1px solid var(--border-main);
     font-size: 10px;
     font-weight: 900;
@@ -444,9 +435,9 @@
   text-align: left;
   
   :global(.dark) & {
-    background-color: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    color: #ffffff;
+    background-color: var(--surface-tint);
+    border: 1px solid var(--border-main);
+    color: var(--text-primary);
   }
 
   &.isPlaceholder {
@@ -454,27 +445,27 @@
     font-weight: 500;
     
     :global(.dark) & {
-      color: rgba(255, 255, 255, 0.4);
+      color: var(--text-muted);
     }
   }
 
   &:hover {
     border-color: rgba(var(--primary-rgb), 0.35);
-    background-color: rgba(255, 255, 255, 0.8);
+    background-color: var(--surface-tint-hover);
     
     :global(.dark) & {
-      background-color: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.15);
+      background-color: var(--surface-tint);
+      border-color: var(--border-hover);
     }
   }
 
   &:focus, &.active {
     border-color: var(--primary);
     box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.2);
-    background-color: rgba(255, 255, 255, 0.9);
+    background-color: var(--surface-tint-hover);
     
     :global(.dark) & {
-      background-color: rgba(255, 255, 255, 0.1);
+      background-color: var(--surface-tint-hover);
       border-color: var(--primary);
       box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.25);
     }
@@ -506,12 +497,12 @@
   transition: all 0.2s ease;
   
   &:hover {
-    background-color: rgba(0, 0, 0, 0.06);
-    color: #ff4a4a;
+    background-color: var(--surface-tint);
+    color: var(--status-error);
     
     :global(.dark) & {
-      background-color: rgba(255, 255, 255, 0.08);
-      color: #ff5c5c;
+      background-color: var(--surface-tint);
+      color: var(--status-error);
     }
   }
 }
@@ -534,9 +525,9 @@
   width: 100%;
   margin-top: 8px;
   border-radius: var(--radius-lg, 12px);
-  background-color: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background-color: var(--surface-tint-hover);
+  backdrop-filter: var(--panel-blur, blur(20px));
+  -webkit-backdrop-filter: var(--panel-blur, blur(20px));
   border: 1px solid rgba(0, 0, 0, 0.08);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
   z-index: 100;
@@ -547,8 +538,8 @@
   scrollbar-width: thin;
   
   :global(.dark) & {
-    background-color: rgba(20, 24, 33, 0.95);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: var(--bg-paper);
+    border: 1px solid var(--border-main);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55);
   }
 }
@@ -567,8 +558,8 @@
     color: var(--primary);
     
     :global(.dark) & {
-      background-color: rgba(255, 255, 255, 0.06);
-      color: #ffffff;
+      background-color: var(--surface-tint);
+      color: var(--text-primary);
     }
   }
 }
@@ -583,3 +574,18 @@
     color: var(--primary) !important;
   }
 }
+
+.moveCard { @include surfaces.collection-card; }
+
+.filterCard { @include surfaces.panel; }
+
+.searchContainer { max-width: 560px; margin-inline: 0; margin-bottom: var(--space-4); }
+.infoLabel { text-align: start; font-size: var(--text-label); letter-spacing: 0; text-transform: none; margin-bottom: var(--space-3); }
+
+:where(.searchContainer, .searchWrapper) .searchInput, .searchInput { @include surfaces.search-control; }
+
+.filterCard { margin-inline: 0; }
+
+
+.customSelectTrigger.isPlaceholder { color: var(--text-secondary); }
+.customSelectTrigger:focus-visible { outline: 2px solid var(--focus-color); outline-offset: 2px; }

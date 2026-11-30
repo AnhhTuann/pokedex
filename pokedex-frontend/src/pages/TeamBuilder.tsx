@@ -1,11 +1,12 @@
-import { useState } from 'react';
+import { Dialog } from '../components/common/Dialog';
+import { useRef, useState } from 'react';
 import { gql, useQuery } from '@apollo/client';
 import { motion, AnimatePresence } from 'motion/react';
 import { Plus, X, Zap, Shield, Brain, Star, Upload, Download, Copy, HelpCircle, AlertTriangle, CheckCircle, ChevronDown } from 'lucide-react';
-import html2canvas from 'html2canvas';
-import { useTeamStore, TeamMember } from '../lib/teamStore';
+import { assetUrl } from '../lib/apiConfig';
+import { useTeamStore, isTeamMember, type TeamMember } from '../lib/teamStore';
 import { TYPE_LIST, calculateDamageTaken } from '../utils/typeMatchups';
-import { TYPE_COLORS } from '../lib/utils';
+import { TYPE_COLORS, getTypeBadgeStyle } from '../lib/utils';
 import styles from '../styles/pages/TeamBuilder.module.scss';
 
 const GET_POKEMON_FOR_TEAM = gql`
@@ -119,17 +120,17 @@ function MemberSlot({ member, index }: { member: TeamMember; index: number }) {
 
   return (
     <div className={styles.memberCard}>
-      <button className={styles.removeBtn} onClick={() => removeMember(member.id)}><X size={12}/></button>
+      <button type="button" aria-label={`Remove ${member.name}`} className={styles.removeBtn} onClick={() => removeMember(member.id)}><X size={12}/></button>
       <div className={styles.memberHeader}>
         <div className={styles.avatarWrap} style={{ background: `${typeColor}22` }}>
-          <img src={member.image} alt={member.name}/>
+          <img src={assetUrl(member.image)} alt={member.name}/>
         </div>
         <div className={styles.memberMeta}>
           <span className={styles.slotNum}>SLOT #{index+1}</span>
           <div className={styles.memberName}>{member.name}</div>
           <div className={styles.typesRow}>
             {member.types.map(t=>(
-              <span key={t} className={styles.typeBadge} style={{background: TYPE_COLORS[t]||'#6b7280'}}>{t}</span>
+              <span key={t} className={styles.typeBadge} style={getTypeBadgeStyle(t)}>{t}</span>
             ))}
           </div>
         </div>
@@ -139,9 +140,9 @@ function MemberSlot({ member, index }: { member: TeamMember; index: number }) {
         {/* Ability */}
         <div className={styles.formRow}>
           <Star size={16} className={styles.formIcon}/>
-          <select className={styles.selectField} value={member.selectedAbility||''} onChange={e=>setAbility(member.id,e.target.value||null)}>
+          <select aria-label={`${member.name} Ability`} className={styles.selectField} value={member.selectedAbility||''} onChange={e=>setAbility(member.id,e.target.value||null)}>
             <option value="">— Ability —</option>
-            {recAbilities.length>0&&<optgroup label="⭐ Recommended">{recAbilities.map((a:string)=><option key={a} value={a}>{a.replace(/-/g,' ')}</option>)}</optgroup>}
+            {recAbilities.length>0&&<optgroup label="Recommended">{recAbilities.map((a:string)=><option key={a} value={a}>{a.replace(/-/g,' ')}</option>)}</optgroup>}
             <optgroup label="All Abilities">{allAbilities.filter((a:string)=>!recAbilities.includes(a)).map((a:string)=><option key={a} value={a}>{a.replace(/-/g,' ')}</option>)}</optgroup>
           </select>
         </div>
@@ -149,9 +150,9 @@ function MemberSlot({ member, index }: { member: TeamMember; index: number }) {
         {/* Item */}
         <div className={styles.formRow}>
           <Star size={16} className={styles.formIcon}/>
-          <select className={styles.selectField} value={member.selectedItem||''} onChange={e=>setItem(member.id,e.target.value||null)}>
+          <select aria-label={`${member.name} Held item`} className={styles.selectField} value={member.selectedItem||''} onChange={e=>setItem(member.id,e.target.value||null)}>
             <option value="">— Held Item —</option>
-            {recItems.length>0&&<optgroup label="⭐ Recommended">{recItems.map(i=><option key={i} value={i}>{i}</option>)}</optgroup>}
+            {recItems.length>0&&<optgroup label="Recommended">{recItems.map(i=><option key={i} value={i}>{i}</option>)}</optgroup>}
             <optgroup label="All Items">{COMPETITIVE_ITEMS.filter(i=>!recItems.includes(i)).map(i=><option key={i} value={i}>{i}</option>)}</optgroup>
           </select>
         </div>
@@ -159,9 +160,9 @@ function MemberSlot({ member, index }: { member: TeamMember; index: number }) {
         {/* Nature */}
         <div className={styles.formRow}>
           <Star size={16} className={styles.formIcon}/>
-          <select className={styles.selectField} value={member.selectedNature||''} onChange={e=>setNature(member.id,e.target.value||null)}>
+          <select aria-label={`${member.name} Nature`} className={styles.selectField} value={member.selectedNature||''} onChange={e=>setNature(member.id,e.target.value||null)}>
             <option value="">— Nature —</option>
-            {recNatures.length>0&&<optgroup label="⭐ Recommended">{recNatures.map(n=><option key={n} value={n}>{n}</option>)}</optgroup>}
+            {recNatures.length>0&&<optgroup label="Recommended">{recNatures.map(n=><option key={n} value={n}>{n}</option>)}</optgroup>}
             <optgroup label="All Natures">{NATURE_NAMES.filter(n=>!recNatures.includes(n)).map(n=><option key={n} value={n}>{n}</option>)}</optgroup>
           </select>
         </div>
@@ -173,7 +174,7 @@ function MemberSlot({ member, index }: { member: TeamMember; index: number }) {
             {Array.from({length:4}).map((_,mi)=>{
               const sel = member.moves[mi];
               return (
-                <select key={mi} className={styles.selectField}
+                <select key={mi} aria-label={`${member.name} move ${mi + 1}`} className={styles.selectField}
                   value={sel?.name||''}
                   onChange={e=>{
                     const mv = allMoves.find((m:any)=>m.name===e.target.value);
@@ -201,6 +202,8 @@ export default function TeamBuilder() {
   const [searchQuery, setSearchQuery] = useState('');
   const [modalOpen, setModalOpen] = useState(false);
   const [exportOpen, setExportOpen] = useState(false);
+  const importFile = useRef<HTMLInputElement>(null);
+  const exportTrigger = useRef<HTMLButtonElement>(null);
   const [toast, setToast] = useState<{msg:string;type:'success'|'error'|'info'}|null>(null);
 
   const showToast = (msg:string, type:'success'|'error'|'info'='success') => {
@@ -210,7 +213,7 @@ export default function TeamBuilder() {
 
   const { data: listData, loading: listLoading, error: listError } = useQuery(
     GET_POKEMON_FOR_TEAM,
-    { variables: { search: searchQuery } }
+    { variables: { search: searchQuery }, skip: !modalOpen }
   );
   const available = listData?.pokemonList?.results || [];
 
@@ -240,8 +243,13 @@ export default function TeamBuilder() {
     if (!team.length) { showToast('Team is empty!','error'); return; }
     const blob = new Blob([JSON.stringify(team,null,2)],{type:'application/json'});
     const url = URL.createObjectURL(blob);
-    const a = document.createElement('a'); a.href=url; a.download='my-pokemon-team.json'; a.click();
-    URL.revokeObjectURL(url);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'my-pokemon-team.json';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
     showToast('Saved as JSON!','success');
   };
 
@@ -251,11 +259,11 @@ export default function TeamBuilder() {
     reader.onload = ev => {
       try {
         const data = JSON.parse(ev.target?.result as string);
-        if (Array.isArray(data)) {
+        if (Array.isArray(data) && data.every(isTeamMember)) {
           const { setTeam } = useTeamStore.getState();
-          setTeam(data.slice(0,6));
+          setTeam(data.slice(0, 6).map(({ allAbilities, allMoves, stats, ...member }) => member));
           showToast('Team imported!','success');
-        } else showToast('Invalid JSON format','error');
+        } else showToast('This file does not contain a valid Pokémon team.','error');
       } catch { showToast('Failed to parse file','error'); }
     };
     reader.readAsText(file);
@@ -303,20 +311,26 @@ export default function TeamBuilder() {
       {/* Header */}
       <div className={styles.header}>
         <h1 className={styles.title}><Brain size={32}/> Team Builder</h1>
-        <p className={styles.desc}>Assemble your competitive squad of 6. Get real-time type analysis, AI move recommendations, and export to Showdown format.</p>
+        <p className={styles.desc}>Build a team of six, review type coverage, and export to Showdown. Your draft is saved on this device and stays separate from your account team.</p>
         <div className={styles.headerActions}>
-          <label className={styles.importBtn}>
-            <Upload size={14}/> Import JSON
-            <input type="file" accept=".json" hidden onChange={handleImport}/>
-          </label>
-          <div className={styles.exportDropdown}>
-            <button className={styles.exportBtn} onClick={()=>setExportOpen(!exportOpen)}>
+          <button type="button" className={styles.importBtn} onClick={() => importFile.current?.click()}>
+            <Upload size={14} aria-hidden="true" /> Import JSON
+          </button>
+          <input ref={importFile} type="file" accept=".json" hidden onChange={handleImport} />
+          <div className={styles.exportDropdown} onKeyDown={(event) => {
+            if (event.key === 'Escape' && exportOpen) {
+              event.preventDefault();
+              setExportOpen(false);
+              exportTrigger.current?.focus();
+            }
+          }}>
+            <button ref={exportTrigger} type="button" className={styles.exportBtn} aria-expanded={exportOpen} onClick={()=>setExportOpen(!exportOpen)}>
               <Zap size={14}/> Export Team <ChevronDown size={12}/>
             </button>
             {exportOpen && (
               <div className={styles.dropdownMenu}>
-                <div className={styles.dropdownItem} onClick={exportShowdown}><Copy size={14}/> Copy Showdown Text</div>
-                <div className={styles.dropdownItem} onClick={exportJSON}><Download size={14}/> Save as JSON</div>
+                <button type="button" className={styles.dropdownItem} onClick={exportShowdown}><Copy size={14}/> Copy Showdown Text</button>
+                <button type="button" className={styles.dropdownItem} onClick={exportJSON}><Download size={14}/> Save as JSON</button>
               </div>
             )}
           </div>
@@ -335,10 +349,10 @@ export default function TeamBuilder() {
                 </motion.div>
               ) : (
                 <motion.div key="empty" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}}>
-                  <div className={styles.emptySlot} onClick={()=>setModalOpen(true)}>
-                    <div className={styles.addIconWrap}><Plus size={24} className={styles.addIcon}/></div>
-                    <span className={styles.addLabel}>Add Pokémon #{idx+1}</span>
-                  </div>
+                  <button type="button" aria-haspopup="dialog" className={styles.emptySlot} onClick={() => setModalOpen(true)}>
+                    <span className={styles.addIconWrap}><Plus size={24} className={styles.addIcon} aria-hidden="true" /></span>
+                    <span className={styles.addLabel}>Add Pokémon #{idx + 1}</span>
+                  </button>
                 </motion.div>
               )}
             </AnimatePresence>
@@ -350,7 +364,7 @@ export default function TeamBuilder() {
       <div className={styles.analyticsGrid}>
         {/* Synergy */}
         <div className={styles.analyticPanel}>
-          <h2 className={styles.panelTitle}><Shield size={20} style={{color:'#10b981'}}/> Team Synergy</h2>
+          <h2 className={styles.panelTitle}><Shield size={20} style={{color:'var(--status-success)'}}/> Team Synergy</h2>
           <span className={styles.panelDesc}>Defensive coverage summary. Avoid multiple Pokémon sharing the same weakness.</span>
           {team.length>0 && warnings.length>0 && warnings.map((w,i)=>(
             <div key={i} className={styles.alertWarning}><AlertTriangle size={14}/>{w}</div>
@@ -363,10 +377,10 @@ export default function TeamBuilder() {
               const c = cov[type]||{weak:0,resist:0};
               return (
                 <div key={type} className={styles.typeTile}>
-                  <span className={styles.typeChip} style={{background:TYPE_COLORS[type]||'#6b7280'}}>{type}</span>
+                  <span className={styles.typeChip} style={getTypeBadgeStyle(type)}>{type}</span>
                   <div className={styles.tileStats}>
-                    <span className={styles.tileStat} style={{color:c.weak>0?'#ef4444':'var(--text-muted)'}}>▼{c.weak}</span>
-                    <span className={styles.tileStat} style={{color:c.resist>0?'#22c55e':'var(--text-muted)'}}>▲{c.resist}</span>
+                    <span className={styles.tileStat} style={{color:c.weak>0?'var(--status-error)':'var(--text-secondary)'}}>▼{c.weak}</span>
+                    <span className={styles.tileStat} style={{color:c.resist>0?'var(--status-success)':'var(--text-secondary)'}}>▲{c.resist}</span>
                   </div>
                 </div>
               );
@@ -376,7 +390,7 @@ export default function TeamBuilder() {
 
         {/* AI Coach */}
         <div className={styles.analyticPanel}>
-          <h2 className={styles.panelTitle}><Brain size={20} style={{color:'#ec4899'}}/> AI Coach</h2>
+          <h2 className={styles.panelTitle}><Brain size={20} style={{color:'var(--status-selected)'}}/> AI Coach</h2>
           <span className={styles.panelDesc}>Strategic insights, weather cores, speed-tier guidelines from our simulated coach.</span>
           <div className={styles.recCards}>
             {aiRecs.map((r,i)=>(
@@ -392,41 +406,43 @@ export default function TeamBuilder() {
       {/* Modal */}
       <AnimatePresence>
         {modalOpen && (
-          <motion.div className={styles.modalOverlay} initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setModalOpen(false)}>
-            <motion.div className={styles.modalCard} initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} exit={{y:20,opacity:0}} onClick={e=>e.stopPropagation()}>
-              <div className={styles.modalHeader}>
-                <span className={styles.modalTitle}>Select Pokémon</span>
-                <button className={styles.modalClose} onClick={()=>setModalOpen(false)}><X size={14}/></button>
-              </div>
-              <div className={styles.modalSearch}>
-                <input placeholder="Search Pokémon..." value={searchQuery} onChange={e=>setSearchQuery(e.target.value)}/>
-              </div>
-              <div className={styles.modalList}>
-                {available.map((p:any)=>(
-                  <div key={p.id} className={styles.pokemonRow} onClick={()=>handleAdd(p)}>
-                    <img src={p.image} alt={p.name}/>
-                    <div className={styles.rowMeta}>
-                      <div className={styles.rowName}>{p.name}</div>
-                      <div className={styles.rowTypes}>
-                        {p.types.map((t:string)=>(
-                          <span key={t} className={styles.rowType} style={{background:TYPE_COLORS[t]||'#6b7280'}}>{t}</span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                ))}
-                {listLoading && (
-                  <div className={styles.modalEmpty}><p className={styles.emptyText}>Đang tải Pokémon…</p></div>
-                )}
-                {!listLoading && listError && (
-                  <div className={styles.modalEmpty} role="alert"><AlertTriangle size={28} style={{opacity:0.6}}/><p className={styles.emptyText}>Không tải được danh sách Pokémon.</p></div>
-                )}
-                {!listLoading && !listError && !available.length && (
-                  <div className={styles.modalEmpty}><HelpCircle size={32} style={{opacity:0.4}}/><p className={styles.emptyText}>No Pokémon found</p></div>
-                )}
-              </div>
+          <Dialog placement="viewport" label="Select Pokémon" onClose={() => setModalOpen(false)}>
+            <motion.div className={styles.modalOverlay} initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setModalOpen(false)}>
+              <motion.div className={styles.modalCard} initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} exit={{y:20,opacity:0}} onClick={e=>e.stopPropagation()}>
+                <div className={styles.modalHeader}>
+                  <span className={styles.modalTitle}>Select Pokémon</span>
+                  <button type="button" aria-label="Close dialog" className={styles.modalClose} onClick={()=>setModalOpen(false)}><X size={14}/></button>
+                </div>
+                <div className={styles.modalSearch}>
+                  <input type="search" aria-label="Search Pokémon" data-dialog-focus placeholder="Search Pokémon..." value={searchQuery} onChange={e=>setSearchQuery(e.target.value)}/>
+                </div>
+                <div className={styles.modalList}>
+                  {available.map((p:any)=>(
+                    <button type="button" key={p.id} className={styles.pokemonRow} onClick={()=>handleAdd(p)}>
+                      <img src={assetUrl(p.image)} alt="" loading="lazy"/>
+                      <span className={styles.rowMeta}>
+                        <span className={styles.rowName}>{p.name}</span>
+                        <span className={styles.rowTypes}>
+                          {p.types.map((t:string)=>(
+                            <span key={t} className={styles.rowType} style={getTypeBadgeStyle(t)}>{t}</span>
+                          ))}
+                        </span>
+                      </span>
+                    </button>
+                  ))}
+                  {listLoading && (
+                    <div className={styles.modalEmpty}><p className={styles.emptyText}>Đang tải Pokémon…</p></div>
+                  )}
+                  {!listLoading && listError && (
+                    <div className={styles.modalEmpty} role="alert"><AlertTriangle size={28} style={{opacity:0.6}}/><p className={styles.emptyText}>Không tải được danh sách Pokémon.</p></div>
+                  )}
+                  {!listLoading && !listError && !available.length && (
+                    <div className={styles.modalEmpty}><HelpCircle size={32} style={{opacity:0.4}}/><p className={styles.emptyText}>No Pokémon found</p></div>
+                  )}
+                </div>
+              </motion.div>
             </motion.div>
-          </motion.div>
+          </Dialog>
         )}
       </AnimatePresence>
 

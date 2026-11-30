@@ -1,3 +1,4 @@
+import { Dialog } from '../components/common/Dialog';
 import React, { useState, useMemo, useCallback, useEffect, useRef } from 'react';
 import { gql, useQuery } from '@apollo/client';
 import {
@@ -6,22 +7,21 @@ import {
   RotateCcw,
   CheckSquare,
   Search,
-  HelpCircle,
   Eye,
   Settings,
   AlertTriangle,
   ChevronDown,
   X
 } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { CollectionState } from '../components/common/CollectionState';
 import { PokemonListItem } from '../types';
 import { useTeamStore } from '../lib/teamStore';
 import { useCatchStore } from '../lib/catchStore';
 import { VERSION_COLORS, GENERATION_VERSIONS, getRegionAndGame } from '../App';
 import PokeDetail from '../components/PokeDetail';
-import { formatSpeciesId, TYPE_COLORS, cn } from '../lib/utils';
+import { formatSpeciesId, TYPE_COLORS, cn, getTypeBadgeStyle } from '../lib/utils';
 import { useColorMode } from '../main';
-import { extractDominantColor, getExtractedColors, addOpacityToColor } from '../lib/colorExtractor';
+import { assetUrl } from '../lib/apiConfig';
 import styles from '../styles/pages/CatchTracker.module.scss';
 
 const GET_POKEMON_LIST = gql`
@@ -56,51 +56,14 @@ const TrackerCard = React.memo<TrackerCardProps>(({
   onToggleShiny,
   onViewDetails
 }) => {
-  const { mode } = useColorMode();
-  const isDark = mode === 'dark';
   const primaryType = pokemon.types[0] || 'normal';
   const isMarked = isCaught || isShiny;
-
-  const [extractedRgb, setExtractedRgb] = useState<{ r: number; g: number; b: number } | null>(null);
-
-  const imageUrl = (isShinyMode || isShiny) && pokemon.shinyImage ? pokemon.shinyImage : pokemon.image;
-
-  useEffect(() => {
-    let active = true;
-    extractDominantColor(imageUrl, primaryType).then((rgb) => {
-      if (active) {
-        setExtractedRgb(rgb);
-      }
-    });
-    return () => {
-      active = false;
-    };
-  }, [imageUrl]);
-
-  const { primaryColor, primaryColorGlow, pastelBgColor } = getExtractedColors(
-    extractedRgb,
-    primaryType,
-    isDark
-  );
+  const imageUrl = assetUrl((isShinyMode || isShiny) && pokemon.shinyImage ? pokemon.shinyImage : pokemon.image);
 
   return (
     <div
       className={`${styles.trackerCard} ${isShiny ? styles.shiny : isCaught ? styles.caught : ''}`}
-      style={{
-        borderColor: isShiny 
-          ? '#fbbf24'
-          : isCaught 
-            ? '#10b981' 
-            : !isDark
-              ? 'rgba(0, 0, 0, 0.05)'
-              : undefined,
-        cursor: 'pointer',
-        background: isDark
-          ? `linear-gradient(135deg, ${addOpacityToColor(pastelBgColor, 0.75)} 0%, ${addOpacityToColor(pastelBgColor, 0.45)} 100%)`
-          : `linear-gradient(135deg, ${pastelBgColor} 0%, ${addOpacityToColor(pastelBgColor, 0.85)} 100%)`,
-        ['--primary-color' as any]: primaryColor,
-        ['--primary-color-glow' as any]: primaryColorGlow,
-      }}
+      style={{ '--primary-color': TYPE_COLORS[primaryType], '--primary-color-glow': `color-mix(in srgb, ${TYPE_COLORS[primaryType]} 18%, transparent)` } as React.CSSProperties}
       onClick={() => {
         if (isCaught || isShiny) {
           onViewDetails(pokemon.id);
@@ -118,7 +81,7 @@ const TrackerCard = React.memo<TrackerCardProps>(({
             e.stopPropagation();
             onToggleShiny(pokemon.id);
           }}
-          title={isShiny ? 'Remove Shiny status' : 'Mark as Shiny ✨'}
+          aria-label={`Shiny ${pokemon.name}`} aria-pressed={isShiny}
         >
           <Sparkles size={14} />
         </button>
@@ -130,7 +93,7 @@ const TrackerCard = React.memo<TrackerCardProps>(({
             e.stopPropagation();
             onToggleCaught(pokemon.id);
           }}
-          title={isCaught ? 'Mark as Uncaught' : 'Mark as Caught'}
+          aria-label={`Caught ${pokemon.name}`} aria-pressed={isCaught}
         >
           <CheckCircle2 size={14} />
         </button>
@@ -139,7 +102,7 @@ const TrackerCard = React.memo<TrackerCardProps>(({
       {/* Pokémon Circle container */}
       <div className={`${styles.spriteCircle} ${isShiny ? styles.shiny : isCaught ? styles.caught : ''}`}>
         <img
-          src={(isShinyMode || isShiny) && pokemon.shinyImage ? pokemon.shinyImage : pokemon.image}
+          src={imageUrl || undefined} width={96} height={96}
           alt={pokemon.name}
           loading="lazy"
           decoding="async"
@@ -166,8 +129,7 @@ const TrackerCard = React.memo<TrackerCardProps>(({
             key={type}
             className={styles.typeChip}
             style={isMarked ? {
-              backgroundColor: TYPE_COLORS[type] || '#9ca3af',
-              color: '#ffffff',
+              ...getTypeBadgeStyle(type),
               borderColor: 'transparent'
             } : {}}
           >
@@ -177,20 +139,21 @@ const TrackerCard = React.memo<TrackerCardProps>(({
       </div>
 
       {/* Eye icon trigger */}
-      <div
+      <button type="button"
         className={styles.eyeIcon}
         onClick={(e) => {
           e.stopPropagation();
           onViewDetails(pokemon.id);
         }}
-        title="View Stats & Details"
+        aria-label={`View ${pokemon.name} details`}
       >
         <Eye size={16} />
-      </div>
+      </button>
     </div>
   );
 }, (prev, next) => {
-  return prev.isCaught === next.isCaught &&
+  return prev.pokemon === next.pokemon &&
+         prev.isCaught === next.isCaught &&
          prev.isShiny === next.isShiny &&
          prev.isShinyMode === next.isShinyMode;
 });
@@ -401,20 +364,20 @@ export default function CatchTracker() {
           
           {/* National Progress */}
           <div className={styles.progressGroup}>
-            <span className={styles.sectionTitle}>🌐 National Living Dex Progress</span>
+            <span className={styles.sectionTitle}>National Living Dex Progress</span>
 
             {/* Regular */}
             <div className={styles.progressItem}>
               <div className={styles.labelRow}>
                 <span className={styles.label}>
-                  <CheckCircle2 size={13} style={{ color: '#10b981' }} />
+                  <CheckCircle2 size={13} style={{ color: 'var(--status-success)' }} />
                   Regular Dex Progress
                 </span>
-                <span className={styles.value} style={{ color: 'var(--primary)' }}>
+                <span className={styles.value} style={{ color: 'var(--status-success)' }}>
                   Caught: {caughtPokemonIds.length} / {totalPokemon} ({nationalProgress}%)
                 </span>
               </div>
-              <div className={styles.barBg}>
+              <div className={styles.barBg} role="progressbar" aria-label="National caught Pokémon" aria-valuenow={nationalProgress}>
                 <div className={`${styles.barFill} ${styles.caught}`} style={{ width: `${nationalProgress}%` }} />
               </div>
             </div>
@@ -423,14 +386,14 @@ export default function CatchTracker() {
             <div className={styles.progressItem}>
               <div className={styles.labelRow}>
                 <span className={styles.label}>
-                  <Sparkles size={13} style={{ color: '#fbbf24' }} />
+                  <Sparkles size={13} style={{ color: 'var(--status-warning)' }} />
                   Shiny Dex Progress
                 </span>
-                <span className={styles.value} style={{ color: '#d97706' }}>
+                <span className={styles.value} style={{ color: 'var(--status-warning)' }}>
                   Shiny: {shinyPokemonIds.length} / {totalPokemon} ({nationalShinyProgress}%)
                 </span>
               </div>
-              <div className={styles.barBg}>
+              <div className={styles.barBg} role="progressbar" aria-label="National Shiny Pokémon" aria-valuenow={nationalShinyProgress}>
                 <div className={`${styles.barFill} ${styles.shiny}`} style={{ width: `${nationalShinyProgress}%` }} />
               </div>
             </div>
@@ -439,20 +402,20 @@ export default function CatchTracker() {
           {/* Regional Progress */}
           {selectedVersion !== 'ALL' && (
             <div className={styles.progressGroup}>
-              <span className={styles.sectionTitle}>⚡ {selectedVersion} Regional Progress</span>
+              <span className={styles.sectionTitle}>{selectedVersion} Regional Progress</span>
 
               {/* Regional Regular */}
               <div className={styles.progressItem}>
                 <div className={styles.labelRow}>
                   <span className={styles.label}>
-                    <CheckCircle2 size={13} style={{ color: '#10b981' }} />
+                    <CheckCircle2 size={13} style={{ color: 'var(--status-success)' }} />
                     Regional Regular Dex
                   </span>
-                  <span className={styles.value} style={{ color: '#06b6d4' }}>
+                  <span className={styles.value} style={{ color: 'var(--status-success)' }}>
                     Caught: {caughtInActiveFilter} / {localTotal} ({localProgress}%)
                   </span>
                 </div>
-                <div className={styles.barBg}>
+                <div className={styles.barBg} role="progressbar" aria-label="Regional caught Pokémon" aria-valuenow={localProgress}>
                   <div className={`${styles.barFill} ${styles.caught}`} style={{ width: `${localProgress}%` }} />
                 </div>
               </div>
@@ -461,14 +424,14 @@ export default function CatchTracker() {
               <div className={styles.progressItem}>
                 <div className={styles.labelRow}>
                   <span className={styles.label}>
-                    <Sparkles size={13} style={{ color: '#fbbf24' }} />
+                    <Sparkles size={13} style={{ color: 'var(--status-warning)' }} />
                     Regional Shiny Dex
                   </span>
-                  <span className={styles.value} style={{ color: '#d97706' }}>
+                  <span className={styles.value} style={{ color: 'var(--status-warning)' }}>
                     Shiny: {shinyInActiveFilter} / {localTotal} ({localShinyProgress}%)
                   </span>
                 </div>
-                <div className={styles.barBg}>
+                <div className={styles.barBg} role="progressbar" aria-label="Regional Shiny Pokémon" aria-valuenow={localShinyProgress}>
                   <div className={`${styles.barFill} ${styles.shiny}`} style={{ width: `${localShinyProgress}%` }} />
                 </div>
               </div>
@@ -672,13 +635,12 @@ export default function CatchTracker() {
 
           {/* Hide Caught Switch */}
           <div className={styles.switchContainer}>
-            <label className={`${styles.switchLabel} ${hideCaught ? styles.active : ''}`}>
-              <div
-                className={`${styles.switchTrack} ${hideCaught ? styles.checked : ''}`}
-                onClick={() => setHideCaught(!hideCaught)}
-              />
-              HIDE CAUGHT
-            </label>
+            <button type="button" role="switch" aria-checked={hideCaught}
+              className={`${styles.switchLabel} ${hideCaught ? styles.active : ''}`}
+              onClick={() => setHideCaught(!hideCaught)}>
+              <span aria-hidden="true" className={`${styles.switchTrack} ${hideCaught ? styles.checked : ''}`} />
+              Hide caught
+            </button>
           </div>
 
         </div>
@@ -708,53 +670,38 @@ export default function CatchTracker() {
           ))}
         </div>
       ) : error ? (
-        <div style={{
+        <div role="alert" style={{
           padding: 20,
           borderRadius: 12,
           backgroundColor: 'rgba(239, 68, 68, 0.08)',
           border: '1px solid rgba(239, 68, 68, 0.3)',
-          color: '#ef4444',
+          color: 'var(--status-error)',
           display: 'flex',
           alignItems: 'center',
           gap: 12,
           fontWeight: 700
         }}>
           <AlertTriangle />
-          Backend offline — please start the server on port 3000.
+          Could not load the collection. Please try again.
         </div>
       ) : (
         <>
           <div className={styles.grid}>
-            <AnimatePresence mode="popLayout">
-              {visibleList.map((p) => (
-                <motion.div
-                  key={p.id}
-                  layoutId={`pokemon-tracker-card-${p.id}`}
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.9 }}
-                  transition={{ type: 'spring', stiffness: 350, damping: 25 }}
-                  style={{ height: '100%' }}
-                >
-                  <TrackerCard
-                    pokemon={p}
-                    isCaught={caughtSet.has(p.id)}
-                    isShiny={shinySet.has(p.id)}
-                    isShinyMode={isShinyMode}
-                    onToggleCaught={handleToggleCaught}
-                    onToggleShiny={handleToggleShiny}
-                    onViewDetails={handleViewDetails}
-                  />
-                </motion.div>
-              ))}
-            </AnimatePresence>
+            {visibleList.map((pokemon) => (
+              <TrackerCard
+                key={pokemon.id}
+                pokemon={pokemon}
+                isCaught={caughtSet.has(pokemon.id)}
+                isShiny={shinySet.has(pokemon.id)}
+                isShinyMode={isShinyMode}
+                onToggleCaught={handleToggleCaught}
+                onToggleShiny={handleToggleShiny}
+                onViewDetails={handleViewDetails}
+              />
+            ))}
 
             {filteredList.length === 0 && (
-              <div style={{ gridColumn: '1 / -1', textAlign: 'center', padding: '80px 0', color: 'var(--text-muted)' }}>
-                <HelpCircle size={48} style={{ opacity: 0.4, marginBottom: 12 }} />
-                <h3 style={{ fontSize: 18, fontWeight: 800, color: 'var(--text-secondary)' }}>No Pokémon match this catch filter.</h3>
-                <p style={{ fontSize: 13, fontWeight: 600, marginTop: 4 }}>Try toggling "Hide Caught" off or using a different search query.</p>
-              </div>
+              <CollectionState kind="empty">No Pokémon match these catch filters.</CollectionState>
             )}
           </div>
 
@@ -774,48 +721,52 @@ export default function CatchTracker() {
 
       {/* Confirm Mark All Dialog Backdrop Overlay */}
       {confirmMarkAllOpen && (
-        <div className={styles.modalOverlay} onClick={() => setConfirmMarkAllOpen(false)}>
-          <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
-            <h2 className={styles.modalTitle}>
-              <CheckSquare style={{ color: 'var(--primary)' }} />
-              Mark All as Caught?
-            </h2>
-            <p className={styles.modalDesc}>
-              This will mark all <strong>{pokemonList.length} Pokémon</strong> currently matching your filters as <strong>caught</strong>. Do you want to proceed?
-            </p>
-            <div className={styles.modalActions}>
-              <button className={`${styles.modalBtn} ${styles.cancel}`} onClick={() => setConfirmMarkAllOpen(false)}>
-                Cancel
-              </button>
-              <button className={`${styles.modalBtn} ${styles.confirm}`} onClick={handleMarkAllConfirm}>
-                Yes, Mark All
-              </button>
+        <Dialog placement="viewport" label="Mark Pokémon as caught" onClose={() => setConfirmMarkAllOpen(false)}>
+          <div className={styles.modalOverlay} onClick={() => setConfirmMarkAllOpen(false)}>
+            <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
+              <h2 className={styles.modalTitle}>
+                <CheckSquare style={{ color: 'var(--primary)' }} />
+                Mark All as Caught?
+              </h2>
+              <p className={styles.modalDesc}>
+                This will mark all <strong>{pokemonList.length} Pokémon</strong> currently matching your filters as <strong>caught</strong>. Do you want to proceed?
+              </p>
+              <div className={styles.modalActions}>
+                <button data-dialog-focus className={`${styles.modalBtn} ${styles.cancel}`} onClick={() => setConfirmMarkAllOpen(false)}>
+                  Cancel
+                </button>
+                <button className={`${styles.modalBtn} ${styles.confirm}`} onClick={handleMarkAllConfirm}>
+                  Yes, Mark All
+                </button>
+              </div>
             </div>
           </div>
-        </div>
+        </Dialog>
       )}
 
       {/* Confirm Reset Dialog Backdrop Overlay */}
       {confirmResetOpen && (
-        <div className={styles.modalOverlay} onClick={() => setConfirmResetOpen(false)}>
-          <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
-            <h2 className={styles.modalTitle}>
-              <RotateCcw style={{ color: '#ef4444' }} />
-              Reset All Catching Progress?
-            </h2>
-            <p className={styles.modalDesc}>
-              Are you absolutely sure you want to reset your catching progress? This will revert all <strong>{caughtPokemonIds.length} caught Pokémon</strong> and <strong>{shinyPokemonIds.length} shiny Pokémon</strong> back to uncaught. This action cannot be undone.
-            </p>
-            <div className={styles.modalActions}>
-              <button className={`${styles.modalBtn} ${styles.cancel}`} onClick={() => setConfirmResetOpen(false)}>
-                Cancel
-              </button>
-              <button className={`${styles.modalBtn} ${styles.confirm} ${styles.danger}`} onClick={handleResetConfirm}>
-                Yes, Reset All
-              </button>
+        <Dialog placement="viewport" label="Reset Catch Tracker" onClose={() => setConfirmResetOpen(false)}>
+          <div className={styles.modalOverlay} onClick={() => setConfirmResetOpen(false)}>
+            <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
+              <h2 className={styles.modalTitle}>
+                <RotateCcw style={{ color: 'var(--status-error)' }} />
+                Reset All Catching Progress?
+              </h2>
+              <p className={styles.modalDesc}>
+                Are you absolutely sure you want to reset your catching progress? This will revert all <strong>{caughtPokemonIds.length} caught Pokémon</strong> and <strong>{shinyPokemonIds.length} shiny Pokémon</strong> back to uncaught. This action cannot be undone.
+              </p>
+              <div className={styles.modalActions}>
+                <button data-dialog-focus className={`${styles.modalBtn} ${styles.cancel}`} onClick={() => setConfirmResetOpen(false)}>
+                  Cancel
+                </button>
+                <button className={`${styles.modalBtn} ${styles.confirm} ${styles.danger}`} onClick={handleResetConfirm}>
+                  Yes, Reset All
+                </button>
+              </div>
             </div>
           </div>
-        </div>
+        </Dialog>
       )}
 
       {/* Stats Detail Modal drawer */}
