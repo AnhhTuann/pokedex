@@ -16,7 +16,9 @@
     "postinstall": "prisma generate",
     "test:integration": "node --import tsx --test tests/http.integration.ts",
     "data:audit": "tsx scripts/data-audit.ts",
-    "data:abilities": "tsx scripts/sync-ability-gaps.ts"
+    "data:abilities": "tsx scripts/sync-ability-gaps.ts",
+    "data:identities": "tsx scripts/repair-identities.ts",
+    "data:moves": "tsx scripts/sync-moves.ts"
   },
   "dependencies": {
     "@apollo/server": "^5.5.2",

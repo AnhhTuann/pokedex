@@ -51,3 +51,32 @@ Dùng tên plan mới so với Batch 1 để tạo checkpoint đúng phạm vi. 
 **Hoàn tác sau một đợt apply đã được phê duyệt:** giữ backup có kiểm thử khôi phục, plan có SHA và bản chụp tập quan hệ trước khi chạy. Hoàn tác theo từng ID, chỉ trả field về `before` nếu giá trị hiện hành còn khớp giá trị run đã ghi. Gỡ tập liên kết đã thêm sau khi so đối chiếu dữ liệu phát sinh. Xét riêng dòng Ability mới và các quan hệ phụ thuộc trước khi hoàn tác. Giữ nội dung do quản trị viên sửa sau đợt chạy. Dùng giao dịch mới, báo cáo xung đột để duyệt và chạy lại kiểm tra API. Quy trình trước khi ghi môi trường đang dùng vẫn yêu cầu backup, xác nhận của operator và một workflow sản xuất được phê duyệt.
 
 Test thực tế ở PostgreSQL dùng một lần đã điền 1.135 ô (giữ một hiệu ứng biên tập), tạo 30 Ability, nối 315 Pokémon và chạy lại với 0 thay đổi. Các trường phiên bản, slot và hidden cần bảng liên kết mới để API có thể phân biệt.
+
+## Batch 2 — sửa đích danh form và cạnh tiến hóa
+
+```sh
+npm run data:identities -- --dry-run /tmp/identity-plan.json
+npm run data:identities -- --apply /tmp/identity-plan.json <reviewed-sha256>
+node --import tsx --test tests/identity-repair.integration.ts
+```
+
+Dry-run lưu ID, ảnh, số quan hệ và dữ liệu trước/sau trong giao dịch chỉ đọc. Apply kiểm đích loopback dùng một lần và SHA của tệp, đọc lại dữ liệu trong giao dịch serializable, dừng khi có sai lệch. Regression dùng POKEDEX_TEST_DATABASE_URL trỏ đến database thử riêng vừa tạo schema vì fixture có ID cố định.
+
+Khi diễn tập hoàn tác, dùng một giao dịch. Đối chiếu cặp ID, tên, loài và cha hiện tại với plan đã lưu. Chuyển 10154 từ 154 về 777 và 10160 từ 160 về 25 chỉ khi trạng thái sau apply còn khớp. Khôi phục nguyên hàng Evolution (262,489,490) từ plan nếu cả khóa 262 và cặp 489→490 còn trống và hai Pokémon vẫn còn. Dừng khi có xung đột. Đối chiếu ảnh, favorite, team slot và các cạnh ngoài kế hoạch trước khi kết thúc. Giữ plan cùng backup ngoài Git.
+
+Trước khi chuẩn bị ghi lên database ứng dụng, cần duyệt chính sách hiển thị canonical/legacy, ảnh legacy và public ID mới của Togedemaru Totem/Pikachu World Cap. [Đề xuất migration](DATA_COVERAGE.md)
+
+## Batch 2B — nhập Move tăng dần
+
+Dùng Node.js 22 và snapshot đã ghim. Tool đối chiếu SHA-256 của năm CSV, đọc danh mục ứng dụng trong giao dịch chỉ đọc, phân loại toàn bộ ứng viên Batch 1 và kiểm trường dữ liệu theo ID nguồn trực tiếp. Báo cáo giữ số liệu snapshot, khác biệt với API, nhóm learnset nguồn và version group của mô tả. Nhóm learnset nguồn là bằng chứng đối chiếu, chưa phải danh sách khả dụng trong các game. Khi dữ liệu nguồn không có hiệu ứng tiếng Anh, giữ null.
+
+```sh
+npm run data:moves -- --dry-run /tmp/moves-plan.json /tmp/pokedex-reference ../docs/database-audit.json
+npm run data:moves -- --apply /tmp/moves-plan.json <reviewed-sha256>
+```
+
+Dry-run lưu checkpoint cùng thư mục, chạy tối đa tám truy vấn đồng thời, timeout 10 giây và thử tối đa ba lần. Dùng lại cùng đường dẫn để tiếp tục. Đổi tên plan để kiểm mới. Plan có lỗi truy vấn chưa giải quyết trên ứng viên đủ điều kiện sẽ chặn apply. Ứng viên có khác biệt được giữ để duyệt. Apply dành cho PostgreSQL loopback dùng một lần, xác nhận SHA và đích, rồi chỉ tạo slug còn thiếu trong giao dịch serializable. ID nội bộ do PostgreSQL cấp và ID nguồn giữ trong plan. Kết quả apply ghi ID mới để truy vết hoàn tác. Quan hệ Pokémon–Move chưa được backfill.
+
+Test với bản sao 798 hàng Move đã tạo 36 hàng và áp dụng lại với 0 ghi. Test bổ sung mô phỏng lỗi sau khi tạo và trước commit, kiểm rollback toàn giao dịch, và kiểm rằng mục biên tập có sẵn được giữ. Để lặp lại regression, chạy `node --import tsx --test tests/move-sync.integration.ts` với `POKEDEX_TEST_DATABASE_URL`, `POKEDEX_TEST_MOVE_PLAN` và `POKEDEX_TEST_MOVE_PLAN_SHA256` trỏ đến fixture, plan và SHA đã duyệt.
+
+Khi diễn tập hoàn tác sau commit, so danh sách ID từ kết quả apply với slug và nội dung plan, kiểm quan hệ phát sinh và dừng khi có xung đột. Khôi phục từ bản sao đã thử hoặc dùng giao dịch riêng giới hạn đúng các hàng được tạo bởi lượt đó và còn khớp plan. Mọi lượt ghi vào database ứng dụng cần duyệt riêng.

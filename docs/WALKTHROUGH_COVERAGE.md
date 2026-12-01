@@ -81,3 +81,22 @@ Xem [nguồn xác nhận bản phát hành](DATA_SOURCES.md) và [quy trình ki�
 | SoulSilver | 15 | 15 | Vị trí liên tục, còn đối chiếu điều kiện và Pokémon độc quyền. |
 
 Browser smoke test đã đổi game và ngôn ngữ, so thứ tự tất cả 12 danh sách với database và mở chương đầu ở từng phạm vi để kiểm HTML có bảng và ảnh hiện có. Tập này có 169 chương và 0 vị trí trùng. Trong Batch 2 chưa tạo file hướng dẫn đã duyệt hoặc plan nhập. Hai ưu tiên tiếp theo là hoàn thiện rà soát FireRed/LeafGreen theo từng mốc Kanto–Sevii, sau đó đối chiếu bù chín chương Emerald tiếng Anh. Pokémon và item được nhắc đến trong bài vẫn cần rà soát ID và liên kết theo từng chương.
+
+### Điểm tiếp tục
+
+Trong 169 chương đã kiểm kê, 89 chương vi và 80 chương en vẫn chờ xác minh. Tiếp tục từ FireRed/LeafGreen, Kanto mở đầu. Đối chiếu cùng một mốc ở bốn phạm vi game/ngôn ngữ theo ID và SHA trong manifest, rồi ghi kết quả kiểm từng dữ kiện trước khi chuyển mốc. Chưa có dry-run walkthrough mới trong lượt sửa định danh. Emerald en vẫn thiếu vị trí 3–11 so với danh sách vi.
+
+Chromium smoke test ngày 2026-12-01 xác nhận thứ tự toàn bộ 12 danh sách, đổi vi/en qua giao diện và mở chương đầu của từng phạm vi. Cả 12 chương đầu render nội dung và có thẻ ảnh. Mười chương có bảng. Bộ chọn link theo đường dẫn Pokémon/item không tìm thấy link thực thể trong 12 mẫu. Đối chiếu ngữ nghĩa và khóa thực thể cần thực hiện theo từng chương.
+
+## Batch 2C — Pallet Town đến Pewter Gym
+
+Đã đọc tám bài CMS vị trí 1–2 và viết lại đủ tám bản vi/en cho FireRed và LeafGreen. Hai chương gồm lộ trình có thể chơi theo, đối thủ, nơi bắt Pokémon, vật phẩm, trainer, Brock, phần thưởng và checklist đi tiếp. Bản sửa dùng Low Kick cấp 6 của Mankey, đúng đội và chiêu của Brock, hệ số 4× cho Cỏ/Nước trước Đá/Đất và tách tỷ lệ Kakuna/Metapod theo phiên bản. Điểm kết thúc là nhận Running Shoes ở lối Route 3. [Nguồn lộ trình Pallet](https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_1) · [Nguồn Pewter](https://www.serebii.net/fireredleafgreen/gyms.shtml) · [Learnset Mankey](https://pokemondb.net/pokedex/mankey/moves/3)
+
+| Game | Bản vi đã viết lại | Bản en đã viết lại | Vị trí CMS còn rà soát mỗi ngôn ngữ |
+| --- | --- | --- | --- |
+| FireRed | 2 | 2 | 3–15 |
+| LeafGreen | 2 | 2 | 3–15 |
+
+Bốn dry-run ứng dụng xác thực 45 thực thể cho mỗi phạm vi và ghi tám xung đột với ID CMS hiện có. Bản thảo đã qua xác minh dữ kiện và thử nhập. CMS ứng dụng vẫn chứa bản trước khi sửa. Trên fixture PostgreSQL, bốn dry-run tạo tám chương, lần chạy lại tạo 0 chương, và importer từ chối ghi sau khi mô phỏng chỉnh sửa của admin. Chromium kiểm đủ tám chương, chuyển vi/en, ảnh cục bộ, năm loại liên kết và điều hướng chương trên mobile.
+
+Tiếp tục với FireRed vị trí 3, từ Route 3, Mt. Moon đến Cerulean City, rồi phần cốt truyện còn lại và hậu truyện trước khi lập bản LeafGreen tương ứng. Emerald en 3–11 vẫn chờ đối chiếu với bản vi. [Manifest theo chương và SHA dry-run](batch-2-progress.json)

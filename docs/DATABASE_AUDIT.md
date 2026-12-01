@@ -56,3 +56,17 @@ Audit giải mã ảnh đang được tham chiếu cục bộ và WebP ứng vi�
 - **Định danh:** local Prisma ID 1024 (10154, species 154), 53 (10160, species 160) và 1352 (10500, species 500) đang đại diện ba Mega. Snapshot gán Mega Meganium 10282, Mega Feraligatr 10283 và Mega Emboar 10286. ID 10154 nguồn thuộc Togedemaru Totem, species 777; 10160 thuộc Pikachu World Cap, species 25. Cả ba Mega hiện có PokémonVariety tương ứng; truy vấn mục tiêu ghi nhận 0 favorite, team slot, learnset, encounter, DexEntry và Ability bên các dòng Pokémon này. Giữ quan hệ bằng Prisma ID và kiểm lại client đang lưu số legacy trước khi chuyển đường đọc. [PokéAPI CSV đã ghim](https://github.com/PokeAPI/pokeapi/blob/de6760be38b60a3024f1d9054330ff265f0dc619/data/v2/csv/pokemon.csv)
 - **Tiến hóa:** cạnh sai đã được định danh chính xác bằng bộ ba `id=262, fromPokemonId=489, toPokemonId=490`. Phione có thể sinh từ Manaphy trong game hỗ trợ sinh sản, nhưng không tiến hóa thành Manaphy. Đề xuất sửa đúng cạnh đó sau khi duyệt, có bản sao dòng gốc để hoàn tác, và test rằng hai Pokémon cùng quan hệ khác vẫn còn. [Serebii Pokédex](https://www.serebii.net/pokemon/phione/) · [Bulbapedia Phione](https://bulbapedia.bulbagarden.net/wiki/Phione)
 - **Artwork:** kiểm 24 URL ảnh theo revision cụ thể, 14 PNG hợp lệ và 10 phản hồi 404. Đã bổ sung 4 WebP thường và 4 WebP Shiny cho Koraidon Sprinting/Gliding và Miraidon Drive/Glide. Từng Shiny được lấy từ đường dẫn Shiny riêng và so pixel đã giải mã với ảnh thường. Sáu ảnh Mega đã tìm thấy nhưng hoãn ghép do xung đột định danh; còn thiếu tổng cộng 7 file thường và 9 file Shiny so với danh sách mục tiêu. [Nguồn sprite đã ghim](https://github.com/PokeAPI/sprites/tree/97d1af6e69e0ca7b988526c1722d4e7f63ab5790/sprites/pokemon/other/official-artwork)
+
+### Đối chiếu định danh ngày 2026-12-01
+
+Truy vấn chỉ đọc xác nhận 1.352 Pokémon và ba cặp Mega legacy/canonical. Cột speciesId của ba Mega legacy khớp loài. Lỗi liên kết trực tiếp nằm ở hai khóa cha PokemonVariety.pokemonId.
+
+| Form | Prisma legacy / public | Prisma canonical / ID nguồn | Form ID nguồn | National Dex | Cha variety legacy hiện tại → đề xuất |
+| --- | --- | --- | --- | --- | --- |
+| Mega Meganium | 1024 / 10154 | 242 / 10282 | 10507 | 154 | 777 → 154 |
+| Mega Feraligatr | 53 / 10160 | 250 / 10283 | 10508 | 160 | 25 → 160 |
+| Mega Emboar | 1352 / 10500 | 657 / 10286 | 10511 | 500 | 500 |
+
+Các URL ảnh lưu ở ba dòng legacy trỏ đến loài gốc. Ba dòng canonical dùng ID nguồn Mega. Sáu WebP theo slug Mega đã có trong Git và giải mã được. Pixel ảnh thường khác Shiny trong từng cặp. Sáu PNG tải từ revision đã ghim khớp SHA của manifest. Trong danh sách thiếu ban đầu còn 4 ảnh thường và 6 Shiny vắng ở revision nguồn đã kiểm, sau khi tính sáu WebP có sẵn.
+
+Fixture sửa 2 cha và xóa đúng cạnh 262, giữ favorite, team slot, URL đã sửa và cạnh đối chứng. Dry-run lần sau ghi 0 thay đổi. Truy vấn chỉ đọc còn xác nhận 284 Ability, 327 Pokémon chưa có liên kết Ability, 798 Move, 2.000 Item và 39.067 encounter thiếu cả bốn trường. [Cách lập kế hoạch và hoàn tác](DATA_SYNC.md)

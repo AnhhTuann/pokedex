@@ -28,9 +28,27 @@ Tạo bảng phụ nullable trên bản sao đã được phê duyệt. Backfill
 
 ## Batch 2 — thứ tự triển khai đề xuất
 
-1. Tạo crosswalk ngoại vi với namespace riêng (`species`, `pokemon`, `pokemon_form`), unique theo namespace + external ID, FK về khóa Prisma ổn định và provenance. Backfill các khóa khớp chính xác trước. Dành ánh xạ legacy 10154/10160/10500 cho ba Mega đã tồn tại và ánh xạ source 10282/10283/10286 về chính các Prisma ID này. Tạo bản ghi riêng cho Togedemaru Totem và Pikachu World Cap với khóa nội bộ mới sau khi thông qua chiến lược ID public để tránh va chạm. Duy trì fixture cho dữ liệu client lưu số legacy và kiểm favorite, team, artwork, search và detail.
+1. Tạo crosswalk ngoại vi với namespace riêng (`species`, `pokemon`, `pokemon_form`), unique theo namespace + external ID, FK về khóa Prisma ổn định và provenance. Backfill các khóa khớp chính xác trước. Giữ public ID legacy 10154/10160/10500. Ánh xạ ba ID Prisma legacy 1024/53/1352 sang ba dòng canonical 242/250/657 đã tồn tại. Dùng các dòng canonical cho source 10282/10283/10286. Tạo bản ghi riêng cho Togedemaru Totem và Pikachu World Cap với khóa nội bộ mới sau khi thông qua chiến lược ID public để tránh va chạm. Duy trì fixture cho dữ liệu client lưu số legacy và kiểm favorite, team, artwork, search và detail.
 2. Thêm assignment Ability theo Pokémon ID Prisma, Ability ID Prisma, version group, slot, hidden và source. Dùng snapshot hiện tại làm lớp provenance riêng; chỉ gán version cụ thể khi có bằng chứng. So kết quả tập Ability cũ với kết quả bảng mới trước khi chuyển đọc.
 3. Thêm learnset versioned, điều kiện tiến hóa và encounter slot bằng các bảng phụ. Giữ nguyên bản ghi thiếu method, level, chance ở trạng thái chưa xác minh. Không suy diễn xác suất. Xử lý cạnh 262 Phione–Manaphy bằng patch riêng giới hạn theo đúng ba giá trị trong báo cáo, có đối chiếu trước/sau và bản sao để phục hồi.
 4. Thêm logical chapter key và quan hệ bản dịch nullable. Backfill bằng bản đồ chương đã duyệt, không suy từ vị trí đang trùng. Giữ ID CMS, tựa và nội dung khi thực hiện backfill. Kiểm version/lang, thứ tự và chiến lược phục hồi trước khi thêm ràng buộc duy nhất.
 
 Các bảng phụ và ánh xạ dùng triển khai cộng thêm. Giai đoạn đầu thử rerun và rollback trên PostgreSQL cô lập, giữ đường đọc GraphQL hiện tại. Chuyển đường đọc từng nhóm chỉ sau khi so dữ liệu và hợp đồng. Khi hoàn tác, tắt đường đọc mới trước, giữ bảng cũ và dữ liệu phát sinh, sau đó xử lý bản sao và các dòng bất nhất.
+
+### Đề xuất SQL định danh đã thử trên PostgreSQL cô lập
+
+[SQL cộng thêm](../pokedex-backend/prisma/sql/proposals/batch-2-pokemon-identity.sql) tách ID ngoại vi theo namespace và ánh xạ alias nội bộ. Namespace species trỏ vào dòng Pokémon mặc định của loài, pokemon trỏ vào dòng canonical của Pokémon nguồn, còn pokemon_form cần đối chiếu form nguồn trước khi gán. Backfill từ dữ liệu đã đối chiếu, lưu revision và báo cáo khóa thiếu hoặc đụng. Hai form nguồn 10154 và 10160 cần chính sách cấp public ID mới vì namespace công khai cũ đã dùng hai số này.
+
+Sau backfill, đọc đối chiếu search/detail, danh sách Mega, team và favorite. Cần xử lý trùng hiển thị vì sửa cha sẽ đưa mỗi cặp canonical/legacy về cùng một loài. Tắt đường đọc mới khi hoàn tác, xuất dữ liệu của hai bảng phụ trước khi cân nhắc gỡ. [SQL rollback thử nghiệm](../pokedex-backend/prisma/sql/proposals/batch-2-pokemon-identity.rollback.sql) áp dụng lúc chưa có phụ thuộc và dữ liệu cần giữ. Các đề xuất Ability, learnset, evolution condition, encounter và chapter identity chưa có DDL được thử.
+
+## Batch 2B — độ phủ Move
+
+140 ứng viên đã được kiểm ID, slug, generation, type, damage class, power, accuracy và PP với API. 36 đủ điều kiện thử nhập, gồm 21 move main-series và 15 move có phạm vi game riêng. 104 ứng viên được giữ ngoài lượt nhập, gồm 53 Z-Move, 19 Max Move, 18 Shadow Move, 5 move chỉ dành cho NPC, 4 move phân phối qua sự kiện, 3 move cơ chế chiến đấu và 2 hành động partner chưa có bằng chứng learnset trong snapshot. Snapshot không có dòng G-Max. 10 trong 36 move đủ điều kiện thiếu effect tiếng Anh trong nguồn và giữ null. [Manifest theo ứng viên](batch-2-progress.json)
+
+Dữ liệu Move mới là catalog một bộ thông số. Cần bảng thuộc tính theo version group và kiểm khả dụng trước khi dùng thông số hoặc mô tả để kết luận cơ chế từng phiên bản. Sau Move, Item cần đối chiếu riêng phạm vi game, giá snapshot so với API, pocket và ảnh trước khi duyệt import.
+
+### Đề xuất Ability assignment đã thử trên PostgreSQL cô lập
+
+Bảng phụ lưu khóa Pokémon và Ability Prisma, ID Ability nguồn, slot, hidden, revision và version group tùy chọn. Unique index tách slot theo snapshot và theo version group. Giá trị version group trống giữ assignment cấp snapshot. Chỉ gán phạm vi game khi nguồn xác nhận. Fixture thêm đủ 527 assignment cho 315 Pokémon, gồm 397 slot thường và 130 hidden, chạy lại với 0 hàng mới. Thử rollback gỡ bảng phụ và giữ 315 Pokémon fixture. Quan hệ Ability legacy và mô tả biên tập giữ nguyên trong test. [DDL đề xuất](../pokedex-backend/prisma/sql/proposals/batch-2-ability-assignment.sql) · [Rollback](../pokedex-backend/prisma/sql/proposals/batch-2-ability-assignment.rollback.sql)
+
+Đối chiếu lại đủ 30 ứng viên Ability main-series. Ba alias Mega có bằng chứng nhất quán giữa PokéAPI live và snapshot qua ID canonical, gồm Mega Meganium với Mega Sol, Mega Feraligatr với Dragonize và Mega Emboar với Mold Breaker. Chín form còn lại trả assignment rỗng ở cả hai nguồn. Cần thử đường đọc alias canonical và đối chiếu dữ liệu theo phiên bản trước khi đổi GraphQL.

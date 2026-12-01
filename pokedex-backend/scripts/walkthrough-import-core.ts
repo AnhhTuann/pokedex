@@ -1,4 +1,5 @@
 import { slug } from './data-safety.js';
+import { guideArtwork, guideEntityUrl, parseGuideEntity, type GuideEntity } from './walkthrough-entities.js';
 
 type Chapter = { gameVersion: string; language: string; order: number; chapterTitle: string; description: string; content: string };
 const escape = (value: string) => value.replace(/[&<>"']/g, character =>
@@ -13,7 +14,7 @@ function referenceLink(value: string): string {
   return '<li><a href="' + escape(url.href) + '">' + escape(url.hostname + url.pathname) + '</a></li>';
 }
 
-export function parseChapters(data: unknown, gameVersion: string, language: string): Chapter[] {
+export function parseChapters(data: unknown, gameVersion: string, language: string, onEntity?: (entity: GuideEntity) => void): Chapter[] {
   if (!slug.test(gameVersion) || !['vi', 'en'].includes(language) || !Array.isArray(data) || !data.length) throw new Error('Invalid import scope');
   const positions = new Set<number>();
   const titles = new Set<string>();
@@ -28,8 +29,18 @@ export function parseChapters(data: unknown, gameVersion: string, language: stri
     if (positions.has(record.order) || titles.has(key)) throw new Error('Duplicate chapter in import');
     positions.add(record.order);
     titles.add(key);
-    const content = record.sections.map((section: {heading: unknown; text: unknown}) =>
-      '<h2>' + escape(required(section.heading, 200)) + '</h2><p>' + escape(required(section.text, 20000)).replace(/\r?\n/g, '<br>') + '</p>').join('');
+    const content = record.sections.map((section: { heading: unknown; text: unknown; entities?: unknown }) => {
+      const body = '<h2>' + escape(required(section.heading, 200)) + '</h2><p>' +
+        escape(required(section.text, 20000)).replace(/\r?\n/g, '<br>') + '</p>';
+      if (section.entities === undefined) return body;
+      if (!Array.isArray(section.entities) || section.entities.length > 30) throw new Error('Invalid guide entity list');
+      const entities = section.entities.map(parseGuideEntity);
+      entities.forEach(entity => onEntity?.(entity));
+      const links = entities.map(entity => '<a href="' + escape(guideEntityUrl(entity, gameVersion)) + '">' + escape(entity.label) + '</a>');
+      const images = entities.filter(entity => entity.artwork).map(entity =>
+        '<img src="' + escape(guideArtwork(entity)) + '" alt="' + escape(entity.label) + '" width="128" height="128">');
+      return body + images.join('') + (links.length ? '<p>' + links.join(' · ') + '</p>' : '');
+    }).join('');
     const references = record.references.map((ref: unknown) => referenceLink(required(ref, 2000))).join('');
     return { gameVersion, language, order: Number(record.order), chapterTitle, description: required(record.description, 1000),
       content: content + (language === 'vi' ? '<h2>Nguồn tham khảo</h2>' : '<h2>References</h2>') + '<ul>' + references + '</ul>' };

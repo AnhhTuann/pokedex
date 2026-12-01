@@ -1,4 +1,5 @@
 import { gql, useQuery } from '@apollo/client';
+import { useSearchParams } from 'react-router-dom';
 import { Flame, LayoutGrid, List, Shield, Sparkles, Swords } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { CollectionState } from '../components/common/CollectionState';
@@ -59,7 +60,8 @@ function MoveText({ name }: { name: string }) {
 }
 
 export default function MoveDex() {
-  const [search, setSearch] = useState('');
+  const [params] = useSearchParams();
+  const [search, setSearch] = useState(() => (params.get('q') ?? '').slice(0, 120));
   const [generation, setGeneration] = useState('');
   const [type, setType] = useState('');
   const [category, setCategory] = useState('');

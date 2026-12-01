@@ -1,0 +1,402 @@
+[
+  {
+    "gameVersion": "firered",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Pallet Town – Your Starter and Pokédex",
+    "description": "Choose your first Pokémon, face your rival, and deliver Oak’s Parcel to get the Pokédex.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Choose a level 5 partner, finish the first rival battle, and deliver Oak’s Parcel. Take the Pokédex and Poké Balls back to Viridian City before setting out north."
+      },
+      {
+        "heading": "1. Meet Oak in Pallet Town",
+        "text": "Before going downstairs, use the bedroom PC’s Withdraw Item menu if you want a Potion for your first battle. Leave home and approach the grass at the north edge of town. Oak stops you and takes you to his lab. Pick one level 5 partner: Bulbasaur (Grass/Poison), Charmander (Fire), or Squirtle (Water). Both versions offer the same three choices.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "bulbasaur",
+            "label": "Bulbasaur",
+            "id": 1,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "charmander",
+            "label": "Charmander",
+            "id": 4
+          },
+          {
+            "kind": "pokemon",
+            "key": "squirtle",
+            "label": "Squirtle",
+            "id": 7
+          },
+          {
+            "kind": "item",
+            "key": "potion",
+            "label": "Potion",
+            "id": 3
+          },
+          {
+            "kind": "location",
+            "key": "pallet-town-area",
+            "label": "Pallet Town"
+          }
+        ]
+      },
+      {
+        "heading": "2. Battle your rival in the lab",
+        "text": "Your rival challenges you as you try to leave. If you picked Bulbasaur, he brings Charmander. If you picked Charmander, he brings Squirtle. If you picked Squirtle, he brings Bulbasaur. His Pokémon is level 5. Bulbasaur uses Tackle and Growl, Charmander uses Scratch and Growl, and Squirtle uses Tackle and Tail Whip. Winning pays ₽80. The story continues if you lose.",
+        "entities": [
+          {
+            "kind": "ability",
+            "key": "overgrow",
+            "label": "Overgrow",
+            "id": 1
+          },
+          {
+            "kind": "ability",
+            "key": "blaze",
+            "label": "Blaze",
+            "id": 3
+          },
+          {
+            "kind": "ability",
+            "key": "torrent",
+            "label": "Torrent",
+            "id": 5
+          }
+        ]
+      },
+      {
+        "heading": "3. Walk to Viridian and collect the parcel",
+        "text": "Leave Pallet by Route 1 and work north around the grass and ledges. Route 1 grass has level 2–5 Pidgey and level 2–4 Rattata in both versions. On the first trip you have no Poké Balls to catch them. Talk to the shop employee near the sign on the southern part of the route for a free Potion. Heal at the Pokémon Center if needed, then collect Oak’s Parcel from the Poké Mart clerk.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pidgey",
+            "label": "Pidgey",
+            "id": 16
+          },
+          {
+            "kind": "pokemon",
+            "key": "rattata",
+            "label": "Rattata",
+            "id": 19
+          },
+          {
+            "kind": "item",
+            "key": "parcel",
+            "label": "Oak’s Parcel",
+            "id": 439
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-1-area",
+            "label": "Route 1"
+          },
+          {
+            "kind": "location",
+            "key": "viridian-city-area",
+            "label": "Viridian City"
+          }
+        ]
+      },
+      {
+        "heading": "4. Deliver the parcel and open the way north",
+        "text": "Return to Pallet by Route 1, using the southbound ledges as shortcuts. Give Oak his parcel in the lab to receive the Pokédex and five Poké Balls. Stop at your rival’s house if you want a Town Map from Daisy. Back in Viridian, the Mart now sells supplies. Speak to the old man near the north exit for a catching demonstration and the Teachy TV.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "poke-ball",
+            "label": "Poké Ball",
+            "id": 30
+          },
+          {
+            "kind": "item",
+            "key": "town-map",
+            "label": "Town Map",
+            "id": 426
+          },
+          {
+            "kind": "item",
+            "key": "teachy-tv",
+            "label": "Teachy TV",
+            "id": 565
+          }
+        ]
+      },
+      {
+        "heading": "Suggested strategy",
+        "text": "In the lab, lead with the damaging attack your starter already knows and use the Potion if needed. Once you have Poké Balls, weaken wild Pokémon before throwing one. Charmander players can consider catching a Mankey on Route 22 in the next chapter for a Fighting move against the first Gym."
+      },
+      {
+        "heading": "Before starting Chapter 2",
+        "text": "Confirm that you have a partner, delivered Oak’s Parcel, and received the Pokédex and Poké Balls. Heal in Viridian City. The next chapter covers the optional Route 22 detour and the path through Viridian Forest to Pewter Gym."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22"
+    ]
+  },
+  {
+    "gameVersion": "firered",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Viridian Forest – Pewter Gym and the Boulder Badge",
+    "description": "Cross Viridian Forest, prepare a team for Brock, and earn the Boulder Badge.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Travel from Viridian City through Route 2 and Viridian Forest to Pewter City. Win the Boulder Badge from Brock and collect the Running Shoes as you leave for Route 3."
+      },
+      {
+        "heading": "1. Optional detour west of Viridian",
+        "text": "Route 22 grass has level 2–5 Rattata and Mankey, plus Spearow at level 3 or 5, in both versions. After delivering the parcel, head through the first grass patch for the optional rival battle. It stays available until you battle him in Cerulean City. He leads with level 9 Pidgey, which knows Tackle, Sand-Attack and Gust, and follows with his level 9 starter from the pairing in Chapter 1. Winning pays ₽144. You can skip the detour and head up Route 2.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-22-area",
+            "label": "Route 22"
+          },
+          {
+            "kind": "pokemon",
+            "key": "mankey",
+            "label": "Mankey",
+            "id": 56
+          },
+          {
+            "kind": "pokemon",
+            "key": "spearow",
+            "label": "Spearow",
+            "id": 21
+          },
+          {
+            "kind": "pokemon",
+            "key": "pidgey",
+            "label": "Pidgey",
+            "id": 16
+          },
+          {
+            "kind": "move",
+            "key": "gust",
+            "label": "Gust",
+            "id": 265
+          },
+          {
+            "kind": "move",
+            "key": "sand-attack",
+            "label": "Sand Attack",
+            "id": 298
+          },
+          {
+            "kind": "ability",
+            "key": "keen-eye",
+            "label": "Keen Eye",
+            "id": 14
+          }
+        ]
+      },
+      {
+        "heading": "2. Take Route 2 through Viridian Forest",
+        "text": "Head north from Viridian City. The southern Route 2 grass has Pidgey, Rattata, Caterpie and Weedle in both games. Enter the forest at its south gate. From the entrance, follow the east side north, then wind west through the tree corridors. Beat Sammy near the north gate. After leaving the forest, continue north along Route 2 into Pewter City."
+      },
+      {
+        "heading": "Forest encounters and version differences",
+        "text": "In both versions, forest grass has level 3–5 Caterpie and Weedle (40% each), and Pikachu at level 3 or 5 (5%). In FireRed, level 4–6 Kakuna account for 10% and level 5 Metapod for 5%. In LeafGreen, Metapod is more common than Kakuna here.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-2-south-towards-viridian-city",
+            "label": "Route 2 (south)"
+          },
+          {
+            "kind": "location",
+            "key": "viridian-forest-area",
+            "label": "Viridian Forest"
+          },
+          {
+            "kind": "pokemon",
+            "key": "caterpie",
+            "label": "Caterpie",
+            "id": 10
+          },
+          {
+            "kind": "pokemon",
+            "key": "weedle",
+            "label": "Weedle",
+            "id": 13
+          },
+          {
+            "kind": "pokemon",
+            "key": "metapod",
+            "label": "Metapod",
+            "id": 11
+          },
+          {
+            "kind": "pokemon",
+            "key": "kakuna",
+            "label": "Kakuna",
+            "id": 14
+          },
+          {
+            "kind": "pokemon",
+            "key": "pikachu",
+            "label": "Pikachu",
+            "id": 25
+          }
+        ]
+      },
+      {
+        "heading": "Forest trainers",
+        "text": "Bug Catcher Rick has level 6 Weedle and level 6 Caterpie. Doug has Weedle, Kakuna and Weedle, all level 7. Anthony has two Caterpie at levels 7 and 8. Charlie has Metapod, Caterpie and Metapod, all level 7. Sammy guards the approach to the north gate with a level 9 Weedle."
+      },
+      {
+        "heading": "Items and optional stops",
+        "text": "A Poké Ball sits down the grassy dead end northwest of the south gate. There is a Potion in the grass east of the entrance, another down the dead end southeast of the north exit, and a hidden one just in front of Sammy. Find an Antidote past the Trainer Tips sign in the northeast or check the west side of the lone tree near the entrance for a hidden one. In Pewter, you can visit the museum’s main hall. Return when you can use Cut to get the Old Amber from the staff area.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "poke-ball",
+            "label": "Poké Ball",
+            "id": 30
+          },
+          {
+            "kind": "item",
+            "key": "potion",
+            "label": "Potion",
+            "id": 3
+          },
+          {
+            "kind": "item",
+            "key": "antidote",
+            "label": "Antidote",
+            "id": 20
+          },
+          {
+            "kind": "item",
+            "key": "old-amber",
+            "label": "Old Amber",
+            "id": 117
+          }
+        ]
+      },
+      {
+        "heading": "3. Pewter Gym",
+        "text": "Camper Liam uses level 10 Geodude and level 11 Sandshrew. Brock leads with level 12 Geodude (Tackle, Defense Curl) and follows with level 14 Onix (Tackle, Bind, Rock Tomb). Both of Brock’s Pokémon are Rock/Ground with Rock Head. Victory awards ₽1,400, the Boulder Badge and TM39 Rock Tomb. The badge lets you use Flash outside battle once a Pokémon knows it.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "label": "Geodude",
+            "id": 74
+          },
+          {
+            "kind": "pokemon",
+            "key": "sandshrew",
+            "label": "Sandshrew",
+            "id": 27
+          },
+          {
+            "kind": "item",
+            "key": "tm39",
+            "label": "TM39",
+            "id": 335
+          },
+          {
+            "kind": "move",
+            "key": "rock-tomb",
+            "label": "Rock Tomb",
+            "id": 124
+          },
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "tackle",
+            "label": "Tackle",
+            "id": 82
+          },
+          {
+            "kind": "move",
+            "key": "defense-curl",
+            "label": "Defense Curl",
+            "id": 63
+          },
+          {
+            "kind": "move",
+            "key": "bind",
+            "label": "Bind",
+            "id": 85
+          },
+          {
+            "kind": "ability",
+            "key": "rock-head",
+            "label": "Rock Head",
+            "id": 61
+          }
+        ]
+      },
+      {
+        "heading": "Suggested strategy",
+        "text": "Heal at the Pokémon Center before entering the Gym. Bulbasaur’s Vine Whip (level 10) and Squirtle’s Bubble (level 7) hit both of Brock’s Pokémon for 4× type effectiveness. With Charmander, Mankey learns Low Kick at level 6 and can take on Onix. Charmander learns Metal Claw at level 13 but should watch out for Rock Tomb, which hits it super effectively and lowers Speed. Keep Pikachu’s Electric attacks away from Geodude and Onix because of their Ground typing.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "vine-whip",
+            "label": "Vine Whip",
+            "id": 84
+          },
+          {
+            "kind": "move",
+            "key": "bubble",
+            "label": "Bubble",
+            "id": 217
+          },
+          {
+            "kind": "move",
+            "key": "low-kick",
+            "label": "Low Kick",
+            "id": 390
+          },
+          {
+            "kind": "move",
+            "key": "metal-claw",
+            "label": "Metal Claw",
+            "id": 134
+          }
+        ]
+      },
+      {
+        "heading": "Before starting Chapter 3",
+        "text": "Confirm you have left Viridian Forest, beaten Brock, and received the Boulder Badge and TM39. Heal and leave Pewter to the east. Oak’s aide gives you the Running Shoes at the Route 3 exit. Chapter 3 continues via Route 3 and Mt. Moon toward Cerulean City."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Viridian_Forest",
+      "https://bulbapedia.bulbagarden.net/wiki/Pewter_Gym",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://pokemondb.net/pokedex/mankey/moves/3",
+      "https://raw.githubusercontent.com/pret/pokefirered/master/src/data/pokemon/level_up_learnsets.h"
+    ]
+  }
+]

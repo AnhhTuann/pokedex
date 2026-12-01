@@ -1,0 +1,402 @@
+[
+  {
+    "gameVersion": "firered",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Pallet Town – Starter và Pokédex",
+    "description": "Chọn Pokémon đầu tiên, đấu đối thủ và giao Oak’s Parcel để nhận Pokédex.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Nhận starter cấp 5, hoàn thành trận đầu với đối thủ và giao Oak’s Parcel. Sau khi nhận Pokédex và Poké Ball, quay lại Viridian City để chuẩn bị đi về phía bắc."
+      },
+      {
+        "heading": "1. Gặp Oak ở Pallet Town",
+        "text": "Trước khi xuống tầng, mở PC trong phòng ngủ, chọn Withdraw Item và lấy Potion nếu muốn có đồ hồi HP cho trận đầu. Rời nhà và đi lên lối cỏ phía bắc. Khi Oak chặn đường, theo ông về phòng thí nghiệm. Chọn một trong ba Pokémon cấp 5: Bulbasaur (Cỏ/Độc), Charmander (Lửa) hoặc Squirtle (Nước). Ba lựa chọn giống nhau trong FireRed và LeafGreen.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "bulbasaur",
+            "label": "Bulbasaur",
+            "id": 1,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "charmander",
+            "label": "Charmander",
+            "id": 4
+          },
+          {
+            "kind": "pokemon",
+            "key": "squirtle",
+            "label": "Squirtle",
+            "id": 7
+          },
+          {
+            "kind": "item",
+            "key": "potion",
+            "label": "Potion",
+            "id": 3
+          },
+          {
+            "kind": "location",
+            "key": "pallet-town-area",
+            "label": "Pallet Town"
+          }
+        ]
+      },
+      {
+        "heading": "2. Đấu đối thủ tại phòng thí nghiệm",
+        "text": "Khi bạn định rời phòng, đối thủ thách đấu. Nếu bạn chọn Bulbasaur, đối thủ dùng Charmander. Nếu bạn chọn Charmander, đối thủ dùng Squirtle. Nếu bạn chọn Squirtle, đối thủ dùng Bulbasaur. Pokémon của đối thủ đều cấp 5. Bulbasaur dùng Tackle và Growl, Charmander dùng Scratch và Growl, Squirtle dùng Tackle và Tail Whip. Thắng được ₽80. Bạn vẫn tiếp tục cốt truyện nếu thua.",
+        "entities": [
+          {
+            "kind": "ability",
+            "key": "overgrow",
+            "label": "Overgrow",
+            "id": 1
+          },
+          {
+            "kind": "ability",
+            "key": "blaze",
+            "label": "Blaze",
+            "id": 3
+          },
+          {
+            "kind": "ability",
+            "key": "torrent",
+            "label": "Torrent",
+            "id": 5
+          }
+        ]
+      },
+      {
+        "heading": "3. Đến Viridian và nhận bưu kiện",
+        "text": "Rời Pallet theo Route 1. Luồn qua các bãi cỏ và men theo đường lên phía bắc để vào Viridian City. Cỏ trên Route 1 có Pidgey cấp 2–5 và Rattata cấp 2–4 ở cả hai bản. Lần đi đầu, bạn chưa có Poké Ball để bắt chúng. Nói chuyện với nhân viên cửa hàng cạnh biển ở phía nam tuyến đường để nhận một Potion miễn phí. Có thể hồi phục ở Pokémon Center. Vào Poké Mart để nhận Oak’s Parcel từ người bán.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pidgey",
+            "label": "Pidgey",
+            "id": 16
+          },
+          {
+            "kind": "pokemon",
+            "key": "rattata",
+            "label": "Rattata",
+            "id": 19
+          },
+          {
+            "kind": "item",
+            "key": "parcel",
+            "label": "Oak’s Parcel",
+            "id": 439
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-1-area",
+            "label": "Route 1"
+          },
+          {
+            "kind": "location",
+            "key": "viridian-city-area",
+            "label": "Viridian City"
+          }
+        ]
+      },
+      {
+        "heading": "4. Giao bưu kiện và mở đường lên phía bắc",
+        "text": "Quay về Pallet theo Route 1. Bạn có thể nhảy xuống các gờ một chiều để rút ngắn đường về. Giao bưu kiện cho Oak trong phòng thí nghiệm để nhận Pokédex và 5 Poké Ball. Nếu muốn có Town Map, ghé nhà đối thủ và nói chuyện với Daisy. Quay lại Viridian. Bạn có thể mua vật phẩm sau khi giao bưu kiện. Nói chuyện với ông lão gần lối bắc để xem cách bắt Pokémon và nhận Teachy TV.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "poke-ball",
+            "label": "Poké Ball",
+            "id": 30
+          },
+          {
+            "kind": "item",
+            "key": "town-map",
+            "label": "Town Map",
+            "id": 426
+          },
+          {
+            "kind": "item",
+            "key": "teachy-tv",
+            "label": "Teachy TV",
+            "id": 565
+          }
+        ]
+      },
+      {
+        "heading": "Chiến thuật đề xuất",
+        "text": "Trong trận ở phòng thí nghiệm, ưu tiên đòn gây sát thương có sẵn và dùng Potion nếu cần. Sau khi nhận Poké Ball, làm yếu Pokémon hoang dã trước khi ném bóng. Nếu chọn Charmander, cân nhắc bắt Mankey ở Route 22 trong chương sau để có đòn hệ Giác đấu cho Gym đầu tiên."
+      },
+      {
+        "heading": "Kiểm tra trước khi sang chương 2",
+        "text": "Đã nhận starter và giao Oak’s Parcel. Kiểm tra đã có Pokédex và Poké Ball. Hồi phục ở Viridian City. Chương tiếp theo có nhánh Route 22 tùy chọn, sau đó đi Route 2 qua Viridian Forest để đến Pewter Gym."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22"
+    ]
+  },
+  {
+    "gameVersion": "firered",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Viridian Forest – Pewter Gym và Boulder Badge",
+    "description": "Đi qua Viridian Forest, chọn đội để đối đầu Brock và giành Boulder Badge.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi từ Viridian City qua Route 2 và Viridian Forest tới Pewter City. Đánh bại Brock, nhận Boulder Badge và lấy Running Shoes khi rời thành phố theo Route 3."
+      },
+      {
+        "heading": "1. Nhánh tùy chọn phía tây Viridian",
+        "text": "Route 22 có Rattata và Mankey cấp 2–5 cùng Spearow cấp 3 hoặc 5 trong cả hai bản. Sau khi giao bưu kiện, đi sâu qua bãi cỏ đầu tiên để gặp đối thủ. Trận này còn mở cho đến khi bạn đấu với cậu ta ở Cerulean City. Cậu ta dùng Pidgey cấp 9 với Tackle, Sand-Attack và Gust, rồi dùng starter khắc hệ bạn ở cấp 9 theo cặp trong chương 1. Thắng được ₽144. Có thể bỏ qua toàn bộ nhánh này để lên Route 2.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-22-area",
+            "label": "Route 22"
+          },
+          {
+            "kind": "pokemon",
+            "key": "mankey",
+            "label": "Mankey",
+            "id": 56
+          },
+          {
+            "kind": "pokemon",
+            "key": "spearow",
+            "label": "Spearow",
+            "id": 21
+          },
+          {
+            "kind": "pokemon",
+            "key": "pidgey",
+            "label": "Pidgey",
+            "id": 16
+          },
+          {
+            "kind": "move",
+            "key": "gust",
+            "label": "Gust",
+            "id": 265
+          },
+          {
+            "kind": "move",
+            "key": "sand-attack",
+            "label": "Sand Attack",
+            "id": 298
+          },
+          {
+            "kind": "ability",
+            "key": "keen-eye",
+            "label": "Keen Eye",
+            "id": 14
+          }
+        ]
+      },
+      {
+        "heading": "2. Qua Route 2 và Viridian Forest",
+        "text": "Từ Viridian City đi bắc. Cỏ ở đoạn nam Route 2 có Pidgey, Rattata, Caterpie và Weedle ở cả hai bản. Đi vào nhà cổng phía nam của rừng. Từ cửa vào, men theo phía đông, rẽ lên bắc, rồi vòng sang tây qua các lối giữa hàng cây. Đánh bại Sammy ở gần cổng bắc, rời rừng và tiếp tục theo Route 2 lên Pewter City."
+      },
+      {
+        "heading": "Pokémon trong rừng và khác biệt phiên bản",
+        "text": "Cỏ trong rừng ở cả hai bản có Caterpie và Weedle cấp 3–5 (40% mỗi loài), Pikachu cấp 3 hoặc 5 (5%). Trong FireRed, Kakuna cấp 4–6 chiếm 10% và Metapod cấp 5 chiếm 5%. Trong LeafGreen, Metapod phổ biến hơn Kakuna ở đây.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-2-south-towards-viridian-city",
+            "label": "Route 2 (south)"
+          },
+          {
+            "kind": "location",
+            "key": "viridian-forest-area",
+            "label": "Viridian Forest"
+          },
+          {
+            "kind": "pokemon",
+            "key": "caterpie",
+            "label": "Caterpie",
+            "id": 10
+          },
+          {
+            "kind": "pokemon",
+            "key": "weedle",
+            "label": "Weedle",
+            "id": 13
+          },
+          {
+            "kind": "pokemon",
+            "key": "metapod",
+            "label": "Metapod",
+            "id": 11
+          },
+          {
+            "kind": "pokemon",
+            "key": "kakuna",
+            "label": "Kakuna",
+            "id": 14
+          },
+          {
+            "kind": "pokemon",
+            "key": "pikachu",
+            "label": "Pikachu",
+            "id": 25
+          }
+        ]
+      },
+      {
+        "heading": "Trainer trong rừng",
+        "text": "Bug Catcher Rick dùng Weedle cấp 6 và Caterpie cấp 6. Doug dùng Weedle, Kakuna, Weedle đều cấp 7. Anthony dùng hai Caterpie cấp 7 và 8. Charlie dùng Metapod, Caterpie, Metapod đều cấp 7. Sammy giữ lối gần cổng bắc với Weedle cấp 9."
+      },
+      {
+        "heading": "Vật phẩm và điểm dừng tùy chọn",
+        "text": "Từ cửa nam của rừng, ngõ cụt về phía tây bắc có Poké Ball. Một Potion nằm trong cỏ phía đông cửa vào, một Potion ở ngõ cụt phía đông nam lối ra bắc, và một Potion ẩn ngay trước Sammy. Tìm Antidote ở góc đông bắc sau biển Trainer Tips, hoặc kiểm tra phía tây cây đứng riêng gần lối vào để lấy một Antidote ẩn. Tại Pewter, bạn có thể tham quan sảnh chính của bảo tàng. Để lấy Old Amber ở khu nhân viên, quay lại sau khi dùng được Cut.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "poke-ball",
+            "label": "Poké Ball",
+            "id": 30
+          },
+          {
+            "kind": "item",
+            "key": "potion",
+            "label": "Potion",
+            "id": 3
+          },
+          {
+            "kind": "item",
+            "key": "antidote",
+            "label": "Antidote",
+            "id": 20
+          },
+          {
+            "kind": "item",
+            "key": "old-amber",
+            "label": "Old Amber",
+            "id": 117
+          }
+        ]
+      },
+      {
+        "heading": "3. Pewter Gym",
+        "text": "Camper Liam dùng Geodude cấp 10 và Sandshrew cấp 11. Brock mở trận với Geodude cấp 12 (Tackle, Defense Curl), rồi dùng Onix cấp 14 (Tackle, Bind, Rock Tomb). Hai Pokémon của Brock đều hệ Đá/Đất và có Rock Head. Khi thắng, bạn nhận ₽1.400, Boulder Badge và TM39 Rock Tomb. Huy hiệu cho phép dùng Flash ngoài trận khi đã có Pokémon biết chiêu đó.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "label": "Geodude",
+            "id": 74
+          },
+          {
+            "kind": "pokemon",
+            "key": "sandshrew",
+            "label": "Sandshrew",
+            "id": 27
+          },
+          {
+            "kind": "item",
+            "key": "tm39",
+            "label": "TM39",
+            "id": 335
+          },
+          {
+            "kind": "move",
+            "key": "rock-tomb",
+            "label": "Rock Tomb",
+            "id": 124
+          },
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "tackle",
+            "label": "Tackle",
+            "id": 82
+          },
+          {
+            "kind": "move",
+            "key": "defense-curl",
+            "label": "Defense Curl",
+            "id": 63
+          },
+          {
+            "kind": "move",
+            "key": "bind",
+            "label": "Bind",
+            "id": 85
+          },
+          {
+            "kind": "ability",
+            "key": "rock-head",
+            "label": "Rock Head",
+            "id": 61
+          }
+        ]
+      },
+      {
+        "heading": "Chiến thuật đề xuất",
+        "text": "Hồi phục ở Pokémon Center trước khi vào Gym. Vine Whip của Bulbasaur (cấp 10) và Bubble của Squirtle (cấp 7) đánh vào điểm yếu ×4 của cả hai Pokémon của Brock. Nếu chọn Charmander, Mankey học Low Kick ở cấp 6 và là phương án tốt trước Onix. Charmander học Metal Claw ở cấp 13 nhưng cần cẩn thận với Rock Tomb, chiêu vừa trúng điểm yếu của Charmander vừa hạ Speed. Pikachu nên tránh dùng đòn Điện lên Geodude và Onix vì chúng có hệ Đất.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "vine-whip",
+            "label": "Vine Whip",
+            "id": 84
+          },
+          {
+            "kind": "move",
+            "key": "bubble",
+            "label": "Bubble",
+            "id": 217
+          },
+          {
+            "kind": "move",
+            "key": "low-kick",
+            "label": "Low Kick",
+            "id": 390
+          },
+          {
+            "kind": "move",
+            "key": "metal-claw",
+            "label": "Metal Claw",
+            "id": 134
+          }
+        ]
+      },
+      {
+        "heading": "Kiểm tra và đi tiếp",
+        "text": "Đã ra khỏi Viridian Forest, thắng Brock và nhận Boulder Badge cùng TM39. Hồi phục rồi rời Pewter về phía đông. Trợ lý của Oak sẽ giao Running Shoes ở lối ra Route 3. Chương 3 tiếp tục theo Route 3 qua Mt. Moon về phía Cerulean City."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Viridian_Forest",
+      "https://bulbapedia.bulbagarden.net/wiki/Pewter_Gym",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://pokemondb.net/pokedex/mankey/moves/3",
+      "https://raw.githubusercontent.com/pret/pokefirered/master/src/data/pokemon/level_up_learnsets.h"
+    ]
+  }
+]

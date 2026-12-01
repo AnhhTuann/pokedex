@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { Sparkles, Heart, Scale } from 'lucide-react';
 import PokemonDexHero from '../components/PokemonDexHero';
 import PokeCard from '../components/PokeCard';
@@ -17,13 +18,25 @@ import styles from '../styles/pages/PokemonDex.module.scss';
 type ViewMode = 'all' | 'favorites' | 'compare';
 
 export default function PokemonDex() {
+  const [params, setParams] = useSearchParams();
   const { selectedVersion } = useTeamStore();
   const { favorites } = useMyPokedex();
 
   const [search, setSearch]           = useState('');
   const [typeFilter, setTypeFilter]   = useState('');
   const [genFilter, setGenFilter]     = useState<number | null>(null);
-  const [selectedId, setSelectedId]   = useState<number | null>(null);
+  const [selectedId, setSelectedId]   = useState<number | null>(() => {
+    const id = Number(params.get('pokemon'));
+    return Number.isInteger(id) && id > 0 && id <= 2147483647 ? id : null;
+  });
+  const closeDetail = () => {
+    setSelectedId(null);
+    if (params.has('pokemon')) {
+      const next = new URLSearchParams(params);
+      next.delete('pokemon');
+      setParams(next, { replace: true });
+    }
+  };
   const [viewMode, setViewMode]       = useState<ViewMode>('all');
   const [compareIds, setCompareIds]   = useState<number[]>([]);
   const [dexMode, setDexMode]         = useState<'regional' | 'national'>('regional');
@@ -262,7 +275,7 @@ export default function PokemonDex() {
       )}
 
       {/* Modals */}
-      <PokemonDetailDialog id={selectedId} onClose={() => setSelectedId(null)} onSelect={setSelectedId} />
+      <PokemonDetailDialog id={selectedId} onClose={closeDetail} onSelect={setSelectedId} />
       <CompareModal ids={compareIds} onClose={() => { setCompareIds([]); setViewMode('all'); }} />
     </div>
   );

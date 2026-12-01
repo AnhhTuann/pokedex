@@ -1,4 +1,5 @@
 import { gql, useQuery } from '@apollo/client';
+import { useSearchParams } from 'react-router-dom';
 import { Backpack, LayoutGrid, List, ShoppingBag } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { CollectionState } from '../components/common/CollectionState';
@@ -56,7 +57,8 @@ function ItemDetail({ item }: { item: Item }) {
 }
 
 export default function ItemDex() {
-  const [search, setSearch] = useState('');
+  const [params] = useSearchParams();
+  const [search, setSearch] = useState(() => (params.get('q') ?? '').slice(0, 120));
   const [category, setCategory] = useState('');
   const [mode, setMode] = useState<'grid' | 'list'>('grid');
   const [limit, setLimit] = useState(pageSize);

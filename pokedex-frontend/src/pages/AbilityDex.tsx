@@ -1,4 +1,5 @@
 import { gql, useQuery } from '@apollo/client';
+import { useSearchParams } from 'react-router-dom';
 import { Brain, Zap } from 'lucide-react';
 import { useState } from 'react';
 import { CollectionState } from '../components/common/CollectionState';
@@ -36,7 +37,8 @@ function AbilityText({ ability }: { ability: Ability }) {
 }
 
 export default function AbilityDex() {
-  const [search, setSearch] = useState('');
+  const [params] = useSearchParams();
+  const [search, setSearch] = useState(() => (params.get('q') ?? '').slice(0, 120));
   const [generation, setGeneration] = useState('');
   const [selected, setSelected] = useState<Ability>();
   const [pageFailure, setPageFailure] = useState('');

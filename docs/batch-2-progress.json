@@ -11562,6 +11562,185 @@
       "linkedPokemon": 315,
       "rerunWrites": 0,
       "curatedFieldsPreserved": 1
+    },
+    "batch2bReview": {
+      "checkedAt": "2026-12-01",
+      "verifiedMainSeriesCandidates": 30,
+      "candidateReviewSha256": "d914a8d748b51dbb06b25d881a201a124f9602fefb7d4d34b89f42a90471ae52",
+      "deferredRecheck": [
+        {
+          "id": 1024,
+          "pokedexNumber": 10154,
+          "name": "Meganium-Mega",
+          "speciesId": 154,
+          "reason": "unverified-pokemon-identity",
+          "sourceId": 10282,
+          "http": 200,
+          "sourceName": "meganium-mega",
+          "speciesIdFromApi": 154,
+          "apiAssignments": [
+            {
+              "slot": 1,
+              "hidden": false,
+              "name": "mega-sol"
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "pokedexNumber": 10160,
+          "name": "Feraligatr-Mega",
+          "speciesId": 160,
+          "reason": "unverified-pokemon-identity",
+          "sourceId": 10283,
+          "http": 200,
+          "sourceName": "feraligatr-mega",
+          "speciesIdFromApi": 160,
+          "apiAssignments": [
+            {
+              "slot": 1,
+              "hidden": false,
+              "name": "dragonize"
+            }
+          ]
+        },
+        {
+          "id": 933,
+          "pokedexNumber": 10301,
+          "name": "zygarde-mega",
+          "speciesId": 718,
+          "reason": "no-source-assignments",
+          "sourceId": 10301,
+          "http": 200,
+          "sourceName": "zygarde-mega",
+          "speciesIdFromApi": 718,
+          "apiAssignments": []
+        },
+        {
+          "id": 638,
+          "pokedexNumber": 10311,
+          "name": "heatran-mega",
+          "speciesId": 485,
+          "reason": "no-source-assignments",
+          "sourceId": 10311,
+          "http": 200,
+          "sourceName": "heatran-mega",
+          "speciesIdFromApi": 485,
+          "apiAssignments": []
+        },
+        {
+          "id": 646,
+          "pokedexNumber": 10312,
+          "name": "darkrai-mega",
+          "speciesId": 491,
+          "reason": "no-source-assignments",
+          "sourceId": 10312,
+          "http": 200,
+          "sourceName": "darkrai-mega",
+          "speciesIdFromApi": 491,
+          "apiAssignments": []
+        },
+        {
+          "id": 1058,
+          "pokedexNumber": 10317,
+          "name": "magearna-mega",
+          "speciesId": 801,
+          "reason": "no-source-assignments",
+          "sourceId": 10317,
+          "http": 200,
+          "sourceName": "magearna-mega",
+          "speciesIdFromApi": 801,
+          "apiAssignments": []
+        },
+        {
+          "id": 1059,
+          "pokedexNumber": 10318,
+          "name": "magearna-original-mega",
+          "speciesId": 801,
+          "reason": "no-source-assignments",
+          "sourceId": 10318,
+          "http": 200,
+          "sourceName": "magearna-original-mega",
+          "speciesIdFromApi": 801,
+          "apiAssignments": []
+        },
+        {
+          "id": 1066,
+          "pokedexNumber": 10319,
+          "name": "zeraora-mega",
+          "speciesId": 807,
+          "reason": "no-source-assignments",
+          "sourceId": 10319,
+          "http": 200,
+          "sourceName": "zeraora-mega",
+          "speciesIdFromApi": 807,
+          "apiAssignments": []
+        },
+        {
+          "id": 1286,
+          "pokedexNumber": 10322,
+          "name": "tatsugiri-curly-mega",
+          "speciesId": 978,
+          "reason": "no-source-assignments",
+          "sourceId": 10322,
+          "http": 200,
+          "sourceName": "tatsugiri-curly-mega",
+          "speciesIdFromApi": 978,
+          "apiAssignments": []
+        },
+        {
+          "id": 1287,
+          "pokedexNumber": 10323,
+          "name": "tatsugiri-droopy-mega",
+          "speciesId": 978,
+          "reason": "no-source-assignments",
+          "sourceId": 10323,
+          "http": 200,
+          "sourceName": "tatsugiri-droopy-mega",
+          "speciesIdFromApi": 978,
+          "apiAssignments": []
+        },
+        {
+          "id": 1288,
+          "pokedexNumber": 10324,
+          "name": "tatsugiri-stretchy-mega",
+          "speciesId": 978,
+          "reason": "no-source-assignments",
+          "sourceId": 10324,
+          "http": 200,
+          "sourceName": "tatsugiri-stretchy-mega",
+          "speciesIdFromApi": 978,
+          "apiAssignments": []
+        },
+        {
+          "id": 1352,
+          "pokedexNumber": 10500,
+          "name": "Emboar-Mega",
+          "speciesId": 500,
+          "reason": "unverified-pokemon-identity",
+          "sourceId": 10286,
+          "http": 200,
+          "sourceName": "emboar-mega",
+          "speciesIdFromApi": 500,
+          "apiAssignments": [
+            {
+              "slot": 1,
+              "hidden": false,
+              "name": "mold-breaker"
+            }
+          ]
+        }
+      ],
+      "assignmentProposal": "pokedex-backend/prisma/sql/proposals/batch-2-ability-assignment.sql",
+      "isolatedTest": {
+        "pokemon": 315,
+        "assignments": 527,
+        "normal": 397,
+        "hidden": 130,
+        "rerunInserted": 0,
+        "rollbackPassed": true
+      },
+      "appliedToApplication": false
     }
   },
   "identities": {
@@ -11813,7 +11992,68 @@
         "form_order": "2",
         "order": "686"
       }
-    ]
+    ],
+    "revalidation": {
+      "checkedAt": "2026-12-01",
+      "applicationDryRunSha256": "727a0788d1e2d71790ae17a4f8cb7ea5fbf2f3de48b9cb4f361f5b7c621ab659",
+      "appliedToApplication": false,
+      "varietyChanges": [
+        {
+          "id": 10160,
+          "name": "Feraligatr-Mega",
+          "before": 25,
+          "after": 160
+        },
+        {
+          "id": 10154,
+          "name": "Meganium-Mega",
+          "before": 777,
+          "after": 154
+        }
+      ],
+      "canonicalCrosswalkProposal": [
+        {
+          "legacyLocalId": 53,
+          "legacyId": 10160,
+          "canonicalLocalId": 250,
+          "sourceId": 10283,
+          "sourceFormId": 10508
+        },
+        {
+          "legacyLocalId": 1024,
+          "legacyId": 10154,
+          "canonicalLocalId": 242,
+          "sourceId": 10282,
+          "sourceFormId": 10507
+        },
+        {
+          "legacyLocalId": 1352,
+          "legacyId": 10500,
+          "canonicalLocalId": 657,
+          "sourceId": 10286,
+          "sourceFormId": 10511
+        }
+      ],
+      "isolatedTest": {
+        "varietiesUpdated": 2,
+        "evolutionEdgesRemoved": 1,
+        "rerunWrites": 0,
+        "preserved": [
+          "favorite",
+          "teamSlot",
+          "artworkUrl",
+          "unrelatedEvolution"
+        ]
+      },
+      "schemaProposal": "pokedex-backend/prisma/sql/proposals/batch-2-pokemon-identity.sql",
+      "schemaProposalIsolatedApplyAndRollback": true,
+      "pending": [
+        "public alias read path and duplicate handling",
+        "new public identifiers for Togedemaru Totem and Pikachu World Cap",
+        "legacy artwork URL policy",
+        "backfill preview"
+      ]
+    }
   },
   "artwork": {
     "revision": "97d1af6e69e0ca7b988526c1722d4e7f63ab5790",
@@ -11827,7 +12067,10 @@
         "status": "verified-png",
         "width": 475,
         "height": 475,
-        "sha256": "d8c5a4180f9757f96d509ae023c6942d0506ea844099d3dacbf53bfffe79f2fc"
+        "sha256": "d8c5a4180f9757f96d509ae023c6942d0506ea844099d3dacbf53bfffe79f2fc",
+        "existingWebp": "pokedex-backend/public/images/pokemon/normal/meganium-mega.webp",
+        "existingWebpSha256": "241cd8c03cab77bd605ad31fedf32baf2d234bec2efea3f7bb4b66568c92fd27",
+        "revalidatedAt": "2026-12-01"
       },
       {
         "kind": "normal",
@@ -11838,7 +12081,10 @@
         "status": "verified-png",
         "width": 475,
         "height": 475,
-        "sha256": "9b3f01f4e5b1a5c730f60db8c3d15c3596146d193e630957522fa8bc79ea4359"
+        "sha256": "9b3f01f4e5b1a5c730f60db8c3d15c3596146d193e630957522fa8bc79ea4359",
+        "existingWebp": "pokedex-backend/public/images/pokemon/normal/feraligatr-mega.webp",
+        "existingWebpSha256": "738d25d8b41a48c674a60ae5444b973971e269c399add82b701c336c844633a1",
+        "revalidatedAt": "2026-12-01"
       },
       {
         "kind": "normal",
@@ -11933,7 +12179,10 @@
         "status": "verified-png",
         "width": 475,
         "height": 475,
-        "sha256": "a6ced85e500dbefc44ff8f2281ff6cfd2803c9c4fcd29064debc9b596afdf7ad"
+        "sha256": "a6ced85e500dbefc44ff8f2281ff6cfd2803c9c4fcd29064debc9b596afdf7ad",
+        "existingWebp": "pokedex-backend/public/images/pokemon/normal/emboar-mega.webp",
+        "existingWebpSha256": "0d80fa400f8794c4fc94a3c47a644eb2a37bf7ae8ff1e1f2abce94ad716b8c71",
+        "revalidatedAt": "2026-12-01"
       },
       {
         "kind": "shiny",
@@ -11944,7 +12193,10 @@
         "status": "verified-png",
         "width": 475,
         "height": 475,
-        "sha256": "5a261d8c00b04e941693c0326d52bceae4a26d3242edd11a48ed8fb7bf9599e8"
+        "sha256": "5a261d8c00b04e941693c0326d52bceae4a26d3242edd11a48ed8fb7bf9599e8",
+        "existingWebp": "pokedex-backend/public/images/pokemon/shiny/meganium-mega.webp",
+        "existingWebpSha256": "87d5a1f7af7bf9b050291a25b2c8235fb96634b32924bbcdbf81169403b50400",
+        "revalidatedAt": "2026-12-01"
       },
       {
         "kind": "shiny",
@@ -11971,7 +12223,10 @@
         "status": "verified-png",
         "width": 475,
         "height": 475,
-        "sha256": "44c6fbf3e67b79aaa9f518e4c9480b4e183d319c51e7f11c6a9de261612fb1a7"
+        "sha256": "44c6fbf3e67b79aaa9f518e4c9480b4e183d319c51e7f11c6a9de261612fb1a7",
+        "existingWebp": "pokedex-backend/public/images/pokemon/shiny/feraligatr-mega.webp",
+        "existingWebpSha256": "f6c80c18f3a6f44f8d13f4b0142189f153ab023eb710b2adf0b6ed9e42d2036d",
+        "revalidatedAt": "2026-12-01"
       },
       {
         "kind": "shiny",
@@ -12066,9 +12321,30 @@
         "status": "verified-png",
         "width": 475,
         "height": 475,
-        "sha256": "3a87bd7e2ba50816a8e34c284b45dcc2c5e59180737e124f8c70fb78df141ade"
+        "sha256": "3a87bd7e2ba50816a8e34c284b45dcc2c5e59180737e124f8c70fb78df141ade",
+        "existingWebp": "pokedex-backend/public/images/pokemon/shiny/emboar-mega.webp",
+        "existingWebpSha256": "370900efec8de8e1f6c7bfe8c843cfb9cfc51accd7c7957725658f0d55d4e87d",
+        "revalidatedAt": "2026-12-01"
       }
-    ]
+    ],
+    "batch2bRecheck": {
+      "checkedAt": "2026-12-01",
+      "sourceBranch": "PokeAPI/sprites master",
+      "responses": {
+        "404": 10
+      },
+      "newVerifiedFiles": 0,
+      "partnerShinyLocked": [
+        10158,
+        10159
+      ],
+      "unresolvedRideArtworkSourceIds": [
+        10264,
+        10266,
+        10268,
+        10270
+      ]
+    }
   },
   "walkthrough": {
     "scopes": {
@@ -12383,12 +12659,46 @@
         "language": "en",
         "chapterTitle": "Chapter 1: The Journey Begins at Pallet Town",
         "order": 1,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "f337df4d1d01313a8f696540fdbbcbe326f2f9a8cfee56c3528b4cd55b5f047e",
         "headings": 3,
         "hasSummary": false,
         "hasCover": false,
-        "images": 3
+        "images": 3,
+        "batch2c": {
+          "existingRendered": true,
+          "reviewedOn": "2026-12-01",
+          "scopesChecked": [
+            "progression",
+            "encounters",
+            "trainers",
+            "items",
+            "linked-entities"
+          ],
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_1",
+            "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_2",
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22"
+          ],
+          "missingSections": [
+            "Route 1 encounters and supplies",
+            "Catching tutorial and Teachy TV",
+            "Checklist and source links"
+          ],
+          "proposedCorrections": [
+            "Exact rival starter matchups and reward",
+            "Explicit optional Town Map stop",
+            "Separate battle advice from facts"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftContentSha256": "850a1dd0313545beefc3d90c5261461a0986cce94d08d65afc8e37f89a195f04",
+          "draftStatus": "fact-checked-and-import-validated",
+          "importReady": true,
+          "sandboxImported": true,
+          "applicationImported": false,
+          "applicationState": "conflict",
+          "blocker": "CMS position occupied; review proposed update against existing chapter and SHA"
+        }
       },
       {
         "id": 199,
@@ -12396,12 +12706,52 @@
         "language": "en",
         "chapterTitle": "Chapter 2: Gym 1 - Boulder Badge",
         "order": 2,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "b73637a96e9e685e804a6ad319c72b221c53ed35c6507bb7f968abcfff3c5a5a",
         "headings": 2,
         "hasSummary": false,
         "hasCover": false,
-        "images": 2
+        "images": 2,
+        "batch2c": {
+          "existingRendered": true,
+          "reviewedOn": "2026-12-01",
+          "scopesChecked": [
+            "progression",
+            "encounters",
+            "trainers",
+            "items",
+            "linked-entities"
+          ],
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_3",
+            "https://bulbapedia.bulbagarden.net/wiki/Viridian_Forest",
+            "https://bulbapedia.bulbagarden.net/wiki/Pewter_Gym",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://pokemondb.net/pokedex/mankey/moves/3",
+            "https://raw.githubusercontent.com/pret/pokefirered/master/src/data/pokemon/level_up_learnsets.h"
+          ],
+          "missingSections": [
+            "Forest path, trainers and items",
+            "Version-specific forest encounter rates",
+            "Gym rewards and Route 3 exit",
+            "Checklist and source links"
+          ],
+          "proposedCorrections": [
+            "Mankey learns Low Kick at level 6",
+            "Brock move sets corrected",
+            "Water and Grass effectiveness against Rock/Ground is 4×",
+            "Route 22 battle remains open until the Cerulean rival battle"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftContentSha256": "12f70ff79887a3b52231d28886b90715110cf294cd33fb558c78fb14b4a8d46b",
+          "draftStatus": "fact-checked-and-import-validated",
+          "importReady": true,
+          "sandboxImported": true,
+          "applicationImported": false,
+          "applicationState": "conflict",
+          "blocker": "CMS position occupied; review proposed update against existing chapter and SHA"
+        }
       },
       {
         "id": 201,
@@ -12578,12 +12928,46 @@
         "language": "vi",
         "chapterTitle": "Phần 1: Khởi đầu tại Thị trấn Pallet",
         "order": 1,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "1200efea6805471e2da7ddd0290c20495080a93d1bb563e43402f21e2fad772e",
         "headings": 4,
         "hasSummary": false,
         "hasCover": false,
-        "images": 6
+        "images": 6,
+        "batch2c": {
+          "existingRendered": true,
+          "reviewedOn": "2026-12-01",
+          "scopesChecked": [
+            "progression",
+            "encounters",
+            "trainers",
+            "items",
+            "linked-entities"
+          ],
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_1",
+            "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_2",
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22"
+          ],
+          "missingSections": [
+            "Route 1 encounters and supplies",
+            "Catching tutorial and Teachy TV",
+            "Checklist and source links"
+          ],
+          "proposedCorrections": [
+            "Exact rival starter matchups and reward",
+            "Explicit optional Town Map stop",
+            "Separate battle advice from facts"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftContentSha256": "8e4deffc4043a3fde528ad1d87278fd20e742444b2419c2d53b36a6bfd91f3d2",
+          "draftStatus": "fact-checked-and-import-validated",
+          "importReady": true,
+          "sandboxImported": true,
+          "applicationImported": false,
+          "applicationState": "conflict",
+          "blocker": "CMS position occupied; review proposed update against existing chapter and SHA"
+        }
       },
       {
         "id": 200,
@@ -12591,12 +12975,52 @@
         "language": "vi",
         "chapterTitle": "Phần 2: Huy hiệu 1 - Boulder Badge",
         "order": 2,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "72fdaf6dc7ea7ee940d0e321b84314a56829daa5678903de0927d86e7d12f7be",
         "headings": 3,
         "hasSummary": false,
         "hasCover": false,
-        "images": 4
+        "images": 4,
+        "batch2c": {
+          "existingRendered": true,
+          "reviewedOn": "2026-12-01",
+          "scopesChecked": [
+            "progression",
+            "encounters",
+            "trainers",
+            "items",
+            "linked-entities"
+          ],
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_3",
+            "https://bulbapedia.bulbagarden.net/wiki/Viridian_Forest",
+            "https://bulbapedia.bulbagarden.net/wiki/Pewter_Gym",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://pokemondb.net/pokedex/mankey/moves/3",
+            "https://raw.githubusercontent.com/pret/pokefirered/master/src/data/pokemon/level_up_learnsets.h"
+          ],
+          "missingSections": [
+            "Forest path, trainers and items",
+            "Version-specific forest encounter rates",
+            "Gym rewards and Route 3 exit",
+            "Checklist and source links"
+          ],
+          "proposedCorrections": [
+            "Mankey learns Low Kick at level 6",
+            "Brock move sets corrected",
+            "Water and Grass effectiveness against Rock/Ground is 4×",
+            "Route 22 battle remains open until the Cerulean rival battle"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftContentSha256": "0f62a3ef37f8b683d8399574dcd37f15da16dc6c80e1231b0fc9217ff21f5b37",
+          "draftStatus": "fact-checked-and-import-validated",
+          "importReady": true,
+          "sandboxImported": true,
+          "applicationImported": false,
+          "applicationState": "conflict",
+          "blocker": "CMS position occupied; review proposed update against existing chapter and SHA"
+        }
       },
       {
         "id": 202,
@@ -13163,12 +13587,46 @@
         "language": "en",
         "chapterTitle": "Chapter 1: The Journey Begins at Pallet Town",
         "order": 1,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "f337df4d1d01313a8f696540fdbbcbe326f2f9a8cfee56c3528b4cd55b5f047e",
         "headings": 3,
         "hasSummary": false,
         "hasCover": false,
-        "images": 3
+        "images": 3,
+        "batch2c": {
+          "existingRendered": true,
+          "reviewedOn": "2026-12-01",
+          "scopesChecked": [
+            "progression",
+            "encounters",
+            "trainers",
+            "items",
+            "linked-entities"
+          ],
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_1",
+            "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_2",
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22"
+          ],
+          "missingSections": [
+            "Route 1 encounters and supplies",
+            "Catching tutorial and Teachy TV",
+            "Checklist and source links"
+          ],
+          "proposedCorrections": [
+            "Exact rival starter matchups and reward",
+            "Explicit optional Town Map stop",
+            "Separate battle advice from facts"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftContentSha256": "b0c6145aac3fe522f010305348dc09ad5d2c4986ebdf1c7019d4beab5428b95e",
+          "draftStatus": "fact-checked-and-import-validated",
+          "importReady": true,
+          "sandboxImported": true,
+          "applicationImported": false,
+          "applicationState": "conflict",
+          "blocker": "CMS position occupied; review proposed update against existing chapter and SHA"
+        }
       },
       {
         "id": 291,
@@ -13176,12 +13634,52 @@
         "language": "en",
         "chapterTitle": "Chapter 2: Gym 1 - Boulder Badge",
         "order": 2,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "b73637a96e9e685e804a6ad319c72b221c53ed35c6507bb7f968abcfff3c5a5a",
         "headings": 2,
         "hasSummary": false,
         "hasCover": false,
-        "images": 2
+        "images": 2,
+        "batch2c": {
+          "existingRendered": true,
+          "reviewedOn": "2026-12-01",
+          "scopesChecked": [
+            "progression",
+            "encounters",
+            "trainers",
+            "items",
+            "linked-entities"
+          ],
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_3",
+            "https://bulbapedia.bulbagarden.net/wiki/Viridian_Forest",
+            "https://bulbapedia.bulbagarden.net/wiki/Pewter_Gym",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://pokemondb.net/pokedex/mankey/moves/3",
+            "https://raw.githubusercontent.com/pret/pokefirered/master/src/data/pokemon/level_up_learnsets.h"
+          ],
+          "missingSections": [
+            "Forest path, trainers and items",
+            "Version-specific forest encounter rates",
+            "Gym rewards and Route 3 exit",
+            "Checklist and source links"
+          ],
+          "proposedCorrections": [
+            "Mankey learns Low Kick at level 6",
+            "Brock move sets corrected",
+            "Water and Grass effectiveness against Rock/Ground is 4×",
+            "Route 22 battle remains open until the Cerulean rival battle"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftContentSha256": "ef0b71fb76f811f92d36c8117dc8183b2507f2d40438dfa92cc872b9b45eef3e",
+          "draftStatus": "fact-checked-and-import-validated",
+          "importReady": true,
+          "sandboxImported": true,
+          "applicationImported": false,
+          "applicationState": "conflict",
+          "blocker": "CMS position occupied; review proposed update against existing chapter and SHA"
+        }
       },
       {
         "id": 293,
@@ -13358,12 +13856,46 @@
         "language": "vi",
         "chapterTitle": "Phần 1: Khởi đầu tại Thị trấn Pallet",
         "order": 1,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "1200efea6805471e2da7ddd0290c20495080a93d1bb563e43402f21e2fad772e",
         "headings": 4,
         "hasSummary": false,
         "hasCover": false,
-        "images": 6
+        "images": 6,
+        "batch2c": {
+          "existingRendered": true,
+          "reviewedOn": "2026-12-01",
+          "scopesChecked": [
+            "progression",
+            "encounters",
+            "trainers",
+            "items",
+            "linked-entities"
+          ],
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_1",
+            "https://bulbapedia.bulbagarden.net/wiki/Appendix:FireRed_and_LeafGreen_walkthrough/Section_2",
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22"
+          ],
+          "missingSections": [
+            "Route 1 encounters and supplies",
+            "Catching tutorial and Teachy TV",
+            "Checklist and source links"
+          ],
+          "proposedCorrections": [
+            "Exact rival starter matchups and reward",
+            "Explicit optional Town Map stop",
+            "Separate battle advice from facts"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftContentSha256": "9c2fd211068c0fed1898c04d5836363cf4f6bd2545540f83680d5d206d2efad3",
+          "draftStatus": "fact-checked-and-import-validated",
+          "importReady": true,
+          "sandboxImported": true,
+          "applicationImported": false,
+          "applicationState": "conflict",
+          "blocker": "CMS position occupied; review proposed update against existing chapter and SHA"
+        }
       },
       {
         "id": 292,
@@ -13371,12 +13903,52 @@
         "language": "vi",
         "chapterTitle": "Phần 2: Huy hiệu 1 - Boulder Badge",
         "order": 2,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "72fdaf6dc7ea7ee940d0e321b84314a56829daa5678903de0927d86e7d12f7be",
         "headings": 3,
         "hasSummary": false,
         "hasCover": false,
-        "images": 4
+        "images": 4,
+        "batch2c": {
+          "existingRendered": true,
+          "reviewedOn": "2026-12-01",
+          "scopesChecked": [
+            "progression",
+            "encounters",
+            "trainers",
+            "items",
+            "linked-entities"
+          ],
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_22",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_3",
+            "https://bulbapedia.bulbagarden.net/wiki/Viridian_Forest",
+            "https://bulbapedia.bulbagarden.net/wiki/Pewter_Gym",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://pokemondb.net/pokedex/mankey/moves/3",
+            "https://raw.githubusercontent.com/pret/pokefirered/master/src/data/pokemon/level_up_learnsets.h"
+          ],
+          "missingSections": [
+            "Forest path, trainers and items",
+            "Version-specific forest encounter rates",
+            "Gym rewards and Route 3 exit",
+            "Checklist and source links"
+          ],
+          "proposedCorrections": [
+            "Mankey learns Low Kick at level 6",
+            "Brock move sets corrected",
+            "Water and Grass effectiveness against Rock/Ground is 4×",
+            "Route 22 battle remains open until the Cerulean rival battle"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftContentSha256": "6a92cee2ecd66f7524767a9f74b8129f49b902f152a696743280c20958fc7adb",
+          "draftStatus": "fact-checked-and-import-validated",
+          "importReady": true,
+          "sandboxImported": true,
+          "applicationImported": false,
+          "applicationState": "conflict",
+          "blocker": "CMS position occupied; review proposed update against existing chapter and SHA"
+        }
       },
       {
         "id": 294,
@@ -14354,7 +14926,1020 @@
         "images": 0
       }
     ],
-    "factualReviewCount": 0,
-    "importPlansCreated": 0
+    "factualReviewCount": 8,
+    "importPlansCreated": 8,
+    "browserSmoke": {
+      "checkedAt": "2026-12-01",
+      "scopes": 12,
+      "orderedChapters": 169,
+      "richContentSamples": 12,
+      "samplesWithImages": 12,
+      "samplesWithTables": 10,
+      "entityLinksMatchedByPathInSamples": 0
+    },
+    "batch2c": {
+      "milestone": "Pallet Town through Pewter Gym",
+      "reviewedCmsChapters": 8,
+      "verifiedDrafts": 8,
+      "newCanonicalPositions": 0,
+      "applicationImports": 0,
+      "sandboxImports": 8,
+      "browserVerification": {
+        "games": [
+          "firered",
+          "leafgreen"
+        ],
+        "languages": [
+          "vi",
+          "en"
+        ],
+        "chapters": 8,
+        "resolvedLinkKinds": [
+          "pokemon",
+          "item",
+          "move",
+          "ability",
+          "location"
+        ],
+        "mobileChapterNavigation": true
+      },
+      "sandboxEditPreserved": true,
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "applicationDryRunSha256": "949f49d838f4cbbe038a95bb95593552018f95710495532ff7d494156f4b5e36",
+          "sandboxDryRunSha256": "ae8c952b70df246652f482c165d3c6656884fdf3f44be5ba263036372ed5ea14",
+          "resolvedEntities": 45,
+          "applicationAppendCount": 0,
+          "conflicts": [
+            198,
+            200
+          ],
+          "sandboxCreated": 2,
+          "sandboxRerunCreated": 0
+        },
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "applicationDryRunSha256": "f6d4016a8704ceddda35920f3ebbdef8dae29d370c0ee2b44a3dc0700923a592",
+          "sandboxDryRunSha256": "7837da17ff940a315c8ec020acb042b9851dba50ccfbf518365e337cddc71437",
+          "resolvedEntities": 45,
+          "applicationAppendCount": 0,
+          "conflicts": [
+            197,
+            199
+          ],
+          "sandboxCreated": 2,
+          "sandboxRerunCreated": 0
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "applicationDryRunSha256": "5554bca960c280c0bfb7f1003bf3125df5cffd7561b5faaf7dff7587d26c4e27",
+          "sandboxDryRunSha256": "91aaec0e0214d4161af335ca19e172951e2babbe34e1dfaad75d8f144562d60f",
+          "resolvedEntities": 45,
+          "applicationAppendCount": 0,
+          "conflicts": [
+            290,
+            292
+          ],
+          "sandboxCreated": 2,
+          "sandboxRerunCreated": 0
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "applicationDryRunSha256": "ef8e92b89f3be86da1fcfa8ffc5b3b71eeed78a098c7f3e49864d45ebfc051d4",
+          "sandboxDryRunSha256": "75ee43bd325a1fa3a17f3d8ac635c062e11711b128cb569444323134d2bbd272",
+          "resolvedEntities": 45,
+          "applicationAppendCount": 0,
+          "conflicts": [
+            289,
+            291
+          ],
+          "sandboxCreated": 2,
+          "sandboxRerunCreated": 0
+        }
+      ]
+    }
+  },
+  "continuation": {
+    "abilities": "Verify backfill and eventual read switch for slot and hidden assignment model. Resolve the 3 legacy aliases through canonical records. Keep 9 unmatched forms pending verified scoped assignments.",
+    "move": "Incremental imports implemented and tested for the 36 verified catalog entries. Review held entries separately and keep raw snapshot learnset groups out of inferred availability.",
+    "item": "Next dataset: 222 pinned item candidates. Resolve snapshot cost versus live cost, verify pocket, version scope, and sprites, and implement create-only imports.",
+    "encounter": "39067 rows lack all four metadata fields. Verify source slot and version mapping before backfill.",
+    "walkthrough": {
+      "nextGame": "firered",
+      "nextMilestone": "Route 3 through Mt. Moon and Cerulean City",
+      "existingOrder": 3,
+      "languages": [
+        "vi",
+        "en"
+      ],
+      "verifiedDrafts": 8,
+      "applicationImports": 0,
+      "dryRunReports": 8,
+      "remainingExistingPositionsPerLanguage": {
+        "firered": 13,
+        "leafgreen": 13
+      },
+      "emeraldEnglishMissingOrders": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "moves": {
+    "checkedAt": "2026-12-01",
+    "snapshotRevision": "de6760be38b60a3024f1d9054330ff265f0dc619",
+    "baselineMissingCandidates": 140,
+    "applicationCount": 798,
+    "applicationDryRunSha256": "5d6e545f197eb83645ee6e4373b64e30909ee4a2e6640076101a937965129307",
+    "isolatedDryRunSha256": "51782c98fb95586c6cb40348aa83083abf64be8d6bcd3a958be915c82dc24da3",
+    "candidateClasses": {
+      "event-distribution": 4,
+      "game-specific": 17,
+      "main-series": 21,
+      "max-move": 19,
+      "npc-only": 5,
+      "side-series-shadow": 18,
+      "special-battle": 3,
+      "z-move": 53,
+      "g-max-move": 0
+    },
+    "verifiedAgainstLive": 140,
+    "proposedCreates": 36,
+    "proposedWithNoEnglishEffect": 10,
+    "appliedToApplication": false,
+    "isolated": {
+      "before": 798,
+      "after": 834,
+      "created": 36,
+      "rerunCreated": 0,
+      "rerunKept": 36,
+      "checkpointDigestStable": true,
+      "injectedFailureRolledBack": true,
+      "curatedMovePreserved": true
+    },
+    "candidates": [
+      {
+        "sourceId": 165,
+        "slug": "struggle",
+        "class": "special-battle",
+        "status": "held"
+      },
+      {
+        "sourceId": 553,
+        "slug": "freeze-shock",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 554,
+        "slug": "ice-burn",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 603,
+        "slug": "happy-hour",
+        "class": "event-distribution",
+        "status": "held"
+      },
+      {
+        "sourceId": 606,
+        "slug": "celebrate",
+        "class": "event-distribution",
+        "status": "held"
+      },
+      {
+        "sourceId": 607,
+        "slug": "hold-hands",
+        "class": "event-distribution",
+        "status": "held"
+      },
+      {
+        "sourceId": 610,
+        "slug": "hold-back",
+        "class": "event-distribution",
+        "status": "held"
+      },
+      {
+        "sourceId": 617,
+        "slug": "light-of-ruin",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 621,
+        "slug": "hyperspace-fury",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 622,
+        "slug": "breakneck-blitz--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 623,
+        "slug": "breakneck-blitz--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 624,
+        "slug": "all-out-pummeling--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 625,
+        "slug": "all-out-pummeling--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 626,
+        "slug": "supersonic-skystrike--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 627,
+        "slug": "supersonic-skystrike--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 628,
+        "slug": "acid-downpour--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 629,
+        "slug": "acid-downpour--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 630,
+        "slug": "tectonic-rage--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 631,
+        "slug": "tectonic-rage--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 632,
+        "slug": "continental-crush--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 633,
+        "slug": "continental-crush--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 634,
+        "slug": "savage-spin-out--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 635,
+        "slug": "savage-spin-out--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 636,
+        "slug": "never-ending-nightmare--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 637,
+        "slug": "never-ending-nightmare--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 638,
+        "slug": "corkscrew-crash--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 639,
+        "slug": "corkscrew-crash--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 640,
+        "slug": "inferno-overdrive--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 641,
+        "slug": "inferno-overdrive--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 642,
+        "slug": "hydro-vortex--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 643,
+        "slug": "hydro-vortex--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 644,
+        "slug": "bloom-doom--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 645,
+        "slug": "bloom-doom--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 646,
+        "slug": "gigavolt-havoc--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 647,
+        "slug": "gigavolt-havoc--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 648,
+        "slug": "shattered-psyche--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 649,
+        "slug": "shattered-psyche--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 650,
+        "slug": "subzero-slammer--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 651,
+        "slug": "subzero-slammer--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 652,
+        "slug": "devastating-drake--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 653,
+        "slug": "devastating-drake--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 654,
+        "slug": "black-hole-eclipse--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 655,
+        "slug": "black-hole-eclipse--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 656,
+        "slug": "twinkle-tackle--physical",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 657,
+        "slug": "twinkle-tackle--special",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 658,
+        "slug": "catastropika",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 695,
+        "slug": "sinister-arrow-raid",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 696,
+        "slug": "malicious-moonsault",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 697,
+        "slug": "oceanic-operetta",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 698,
+        "slug": "guardian-of-alola",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 699,
+        "slug": "soul-stealing-7-star-strike",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 700,
+        "slug": "stoked-sparksurfer",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 701,
+        "slug": "pulverizing-pancake",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 702,
+        "slug": "extreme-evoboost",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 703,
+        "slug": "genesis-supernova",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 708,
+        "slug": "shadow-bone",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 719,
+        "slug": "10-000-000-volt-thunderbolt",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 723,
+        "slug": "light-that-burns-the-sky",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 724,
+        "slug": "searing-sunraze-smash",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 725,
+        "slug": "menacing-moonraze-maelstrom",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 726,
+        "slug": "lets-snuggle-forever",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 727,
+        "slug": "splintered-stormshards",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 728,
+        "slug": "clangorous-soulblaze",
+        "class": "z-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 729,
+        "slug": "zippy-zap",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 730,
+        "slug": "splishy-splash",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 731,
+        "slug": "floaty-fall",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 732,
+        "slug": "pika-papow",
+        "class": "game-specific",
+        "status": "held"
+      },
+      {
+        "sourceId": 733,
+        "slug": "bouncy-bubble",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 734,
+        "slug": "buzzy-buzz",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 735,
+        "slug": "sizzly-slide",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 736,
+        "slug": "glitzy-glow",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 737,
+        "slug": "baddy-bad",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 738,
+        "slug": "sappy-seed",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 739,
+        "slug": "freezy-frost",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 740,
+        "slug": "sparkly-swirl",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 741,
+        "slug": "veevee-volley",
+        "class": "game-specific",
+        "status": "held"
+      },
+      {
+        "sourceId": 743,
+        "slug": "max-guard",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 757,
+        "slug": "max-flare",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 758,
+        "slug": "max-flutterby",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 759,
+        "slug": "max-lightning",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 760,
+        "slug": "max-strike",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 761,
+        "slug": "max-knuckle",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 762,
+        "slug": "max-phantasm",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 763,
+        "slug": "max-hailstorm",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 764,
+        "slug": "max-ooze",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 765,
+        "slug": "max-geyser",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 766,
+        "slug": "max-airstream",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 767,
+        "slug": "max-starfall",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 768,
+        "slug": "max-wyrmwind",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 769,
+        "slug": "max-mindstorm",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 770,
+        "slug": "max-rockfall",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 771,
+        "slug": "max-quake",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 772,
+        "slug": "max-darkness",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 773,
+        "slug": "max-overgrowth",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 774,
+        "slug": "max-steelspike",
+        "class": "max-move",
+        "status": "held"
+      },
+      {
+        "sourceId": 779,
+        "slug": "snap-trap",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 781,
+        "slug": "behemoth-blade",
+        "class": "special-battle",
+        "status": "held"
+      },
+      {
+        "sourceId": 782,
+        "slug": "behemoth-bash",
+        "class": "special-battle",
+        "status": "held"
+      },
+      {
+        "sourceId": 790,
+        "slug": "strange-steam",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 801,
+        "slug": "shell-side-arm",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 818,
+        "slug": "surging-strikes",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 821,
+        "slug": "freezing-glare",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 822,
+        "slug": "fiery-wrath",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 823,
+        "slug": "thunderous-kick",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 824,
+        "slug": "glacial-lance",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 825,
+        "slug": "astral-barrage",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 826,
+        "slug": "eerie-spell",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 835,
+        "slug": "chloroblast",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 836,
+        "slug": "mountain-gale",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 837,
+        "slug": "victory-dance",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 840,
+        "slug": "esper-wing",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 841,
+        "slug": "bitter-malice",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 843,
+        "slug": "triple-arrows",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 844,
+        "slug": "infernal-parade",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 845,
+        "slug": "ceaseless-edge",
+        "class": "main-series",
+        "status": "verified"
+      },
+      {
+        "sourceId": 896,
+        "slug": "blazing-torque",
+        "class": "npc-only",
+        "status": "held"
+      },
+      {
+        "sourceId": 897,
+        "slug": "wicked-torque",
+        "class": "npc-only",
+        "status": "held"
+      },
+      {
+        "sourceId": 898,
+        "slug": "noxious-torque",
+        "class": "npc-only",
+        "status": "held"
+      },
+      {
+        "sourceId": 899,
+        "slug": "combat-torque",
+        "class": "npc-only",
+        "status": "held"
+      },
+      {
+        "sourceId": 900,
+        "slug": "magical-torque",
+        "class": "npc-only",
+        "status": "held"
+      },
+      {
+        "sourceId": 901,
+        "slug": "blood-moon",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 920,
+        "slug": "nihil-light",
+        "class": "game-specific",
+        "status": "verified"
+      },
+      {
+        "sourceId": 10001,
+        "slug": "shadow-rush",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10002,
+        "slug": "shadow-blast",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10003,
+        "slug": "shadow-blitz",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10004,
+        "slug": "shadow-bolt",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10005,
+        "slug": "shadow-break",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10006,
+        "slug": "shadow-chill",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10007,
+        "slug": "shadow-end",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10008,
+        "slug": "shadow-fire",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10009,
+        "slug": "shadow-rave",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10010,
+        "slug": "shadow-storm",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10011,
+        "slug": "shadow-wave",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10012,
+        "slug": "shadow-down",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10013,
+        "slug": "shadow-half",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10014,
+        "slug": "shadow-hold",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10015,
+        "slug": "shadow-mist",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10016,
+        "slug": "shadow-panic",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10017,
+        "slug": "shadow-shed",
+        "class": "side-series-shadow",
+        "status": "held"
+      },
+      {
+        "sourceId": 10018,
+        "slug": "shadow-sky",
+        "class": "side-series-shadow",
+        "status": "held"
+      }
+    ],
+    "pending": [
+      "review event and partner actions without snapshot learnset evidence",
+      "model battle transformations and scopes",
+      "add G-Max source with stable IDs",
+      "implement versioned learnset storage"
+    ]
   }
 }

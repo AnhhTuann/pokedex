@@ -2,8 +2,11 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import sharp from 'sharp';
 
-test('verified ride-form artwork is decodable WebP with distinct normal and shiny pixels', async () => {
-  for (const form of ['koraidon-sprinting-build', 'koraidon-gliding-build', 'miraidon-drive-mode', 'miraidon-glide-mode']) {
+test('Batch 2 form artwork is decodable WebP with distinct normal and shiny pixels', async () => {
+  for (const form of [
+    'koraidon-sprinting-build', 'koraidon-gliding-build', 'miraidon-drive-mode', 'miraidon-glide-mode',
+    'meganium-mega', 'feraligatr-mega', 'emboar-mega',
+  ]) {
     const normal = sharp(new URL('../public/images/pokemon/normal/' + form + '.webp', import.meta.url).pathname);
     const shiny = sharp(new URL('../public/images/pokemon/shiny/' + form + '.webp', import.meta.url).pathname);
     const [normalMetadata, shinyMetadata] = await Promise.all([normal.metadata(), shiny.metadata()]);

@@ -33,3 +33,21 @@ test('walkthrough repeat is idempotent and protects edited or conflicting conten
   assert.equal(classifyChapter(chapter, [{...chapter, order: 3}]), 'conflict');
   assert.equal(classifyChapter(chapter, [{...chapter, language: 'en'}]), 'append');
 });
+
+test('walkthrough emits safe entity links and verified artwork through standard HTML', () => {
+  const section = {
+    ...entry.sections[0],
+    entities: [
+      { kind: 'pokemon', id: 95, key: 'onix', label: 'Onix <Rock>', artwork: true },
+      { kind: 'location', key: 'viridian-forest-area', label: 'Viridian Forest' },
+    ],
+  };
+  const seen: unknown[] = [];
+  const [chapter] = parseChapters([{ ...entry, sections: [section] }], 'firered', 'vi', entity => seen.push(entity));
+  assert.equal(seen.length, 2);
+  assert.match(chapter.content, /href="\/\?pokemon=95">Onix &lt;Rock&gt;/);
+  assert.match(chapter.content, /href="\/locations\?version=firered&amp;q=viridian-forest-area"/);
+  assert.match(chapter.content, /src="\/images\/pokemon\/normal\/onix.webp"/);
+  const wrong = { ...section.entities[0], key: '../onix' };
+  assert.throws(() => parseChapters([{ ...entry, sections: [{ ...section, entities: [wrong] }] }], 'firered', 'vi'));
+});

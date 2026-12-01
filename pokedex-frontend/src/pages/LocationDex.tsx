@@ -1,4 +1,5 @@
 import { gql, useQuery } from '@apollo/client';
+import { useSearchParams } from 'react-router-dom';
 import { Building2, ChevronDown, Compass, Fish, Footprints, House, MapPin, Mountain, Route, Trees, Waves } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { GENERATION_VERSIONS, getRegionAndGame, VERSION_COLORS } from '../App';
@@ -82,9 +83,14 @@ function Encounters({ location, version }: { location: string; version: string }
 }
 
 export default function LocationDex() {
-  const [version, setVersion] = useState('platinum');
+  const [params] = useSearchParams();
+  const [version, setVersion] = useState(() => {
+    const requested = params.get('version');
+    return requested && GENERATION_VERSIONS.some(group => group.rows.some(row => row.games.some(game => game.name === requested)))
+      ? requested : 'platinum';
+  });
   const [selector, setSelector] = useState(false);
-  const [search, setSearch] = useState('');
+  const [search, setSearch] = useState(() => (params.get('q') ?? '').slice(0, 120));
   const [selected, setSelected] = useState<{ name: string; version: string }>();
   const { data, loading, error } = useQuery<{ getLocations: string[] }>(GET_LOCATIONS, { variables: { version } });
   const locations = data?.getLocations ?? [];
