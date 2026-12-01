@@ -1,18 +1,25 @@
-import { Dialog } from '../components/common/Dialog';
-import { useRef, useState } from 'react';
 import { gql, useQuery } from '@apollo/client';
-import { motion, AnimatePresence } from 'motion/react';
-import { Plus, X, Zap, Shield, Brain, Star, Upload, Download, Copy, HelpCircle, AlertTriangle, CheckCircle, ChevronDown } from 'lucide-react';
-import { assetUrl } from '../lib/apiConfig';
-import { useTeamStore, isTeamMember, type TeamMember } from '../lib/teamStore';
-import { TYPE_LIST, calculateDamageTaken } from '../utils/typeMatchups';
-import { TYPE_COLORS, getTypeBadgeStyle } from '../lib/utils';
+import { Brain, Copy, Download, Plus, Shield, Sparkles, Swords, Upload, X, Zap } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Button } from '../components/common/Button';
+import { ConfirmDialog } from '../components/common/ConfirmDialog';
+import {
+  CatalogState, DetailDrawer, EncyclopediaHero, EncyclopediaPage, EntryHeading, FilterSelect, Label, Results,
+  ResultTransition, SearchInput, TypeBadge, encyclopediaStyles as ui,
+} from '../features/encyclopedia/Encyclopedia';
+import { catalogSearch } from '../features/encyclopedia/catalog';
+import { detailName } from '../features/pokemon-detail/detailData';
+import { TrainerArt } from '../features/trainer-tools/TrainerTools';
+import { useDebounce } from '../hooks/useDebounce';
+import { isTeamMember, useTeamStore, type TeamMember } from '../lib/teamStore';
+import type { PokemonListItem } from '../types';
+import { TYPE_LIST, calculateDamageDealt, calculateDamageTaken } from '../utils/typeMatchups';
 import styles from '../styles/pages/TeamBuilder.module.scss';
 
 const GET_POKEMON_FOR_TEAM = gql`
-  query GetPokemonForTeam($search: String) {
-    pokemonList(limit: 50, search: $search) {
-      results { id name types image shinyImage }
+  query GetPokemonForTeam($search: String, $type: String) {
+    pokemonList(limit: 50, search: $search, type: $type) {
+      results { id name types image shinyImage speciesId }
     }
   }
 `;
@@ -93,367 +100,283 @@ function getRecommendedNatures(member: TeamMember): string[] {
   return ['Jolly','Timid','Adamant','Modest'];
 }
 
-function MemberSlot({ member, index }: { member: TeamMember; index: number }) {
-  const { removeMember, setMoves, setAbility, setItem, setNature, updateMemberDetails } = useTeamStore();
-  const { data } = useQuery(GET_POKEMON_BUILDER_DETAILS, {
-    variables: { id: member.id },
-    skip: !!member.allMoves,
-    onCompleted: (res) => {
-      if (res?.pokemon) updateMemberDetails(member.id, { allAbilities: res.pokemon.abilities, allMoves: res.pokemon.moves, stats: res.pokemon.stats });
-    }
+function SuggestedOptions({ values, recommendations, current }: { values: string[]; recommendations: string[]; current?: string | null }) {
+  const other = [...new Set([...values, ...(current ? [current] : [])])].filter(value => !recommendations.includes(value));
+  return <>
+    <option value="">None</option>
+    {recommendations.length > 0 && <optgroup label="Recommended">{recommendations.map(value => <option value={value} key={value}>{detailName(value)}</option>)}</optgroup>}
+    {other.length > 0 && <optgroup label="Available">{other.map(value => <option value={value} key={value}>{detailName(value)}</option>)}</optgroup>}
+  </>;
+}
+
+function TeamEditor({ member, onReplace, onRemove, onBuilt }: {
+  member: TeamMember; onReplace: () => void; onRemove: () => void; onBuilt: () => void;
+}) {
+  const { setMoves, setAbility, setItem, setNature, updateMemberDetails } = useTeamStore();
+  const { data, loading, error, refetch } = useQuery<{ pokemon: { abilities: string[]; moves: TeamMember['moves']; stats: TeamMember['stats'] } | null }>(GET_POKEMON_BUILDER_DETAILS, {
+    variables: { id: member.id }, skip: !!member.allMoves,
   });
-  const allAbilities: string[] = member.allAbilities || data?.pokemon?.abilities || [];
-  const allMoves: any[] = member.allMoves || data?.pokemon?.moves || [];
-  const typeColor = TYPE_COLORS[member.types[0]] || '#6366f1';
 
-  const handleAutoFill = () => {
-    const moves = getOptimalMoves(allMoves, member.types);
-    setMoves(member.id, moves);
-    const items = getRecommendedItems(member); if (items[0]) setItem(member.id, items[0]);
-    const abs = getRecommendedAbilities(member); if (abs[0]) setAbility(member.id, abs[0]);
-    const nats = getRecommendedNatures(member); if (nats[0]) setNature(member.id, nats[0]);
-  };
+  useEffect(() => {
+    if (!member.allMoves && data?.pokemon) {
+      updateMemberDetails(member.id, {
+        allAbilities: data.pokemon.abilities ?? [], allMoves: data.pokemon.moves ?? [], stats: data.pokemon.stats,
+      });
+    }
+  }, [data, member.id, member.allMoves, updateMemberDetails]);
 
+  const allAbilities = member.allAbilities ?? [];
+  const allMoves = useMemo(() => {
+    const byName = new Map<string, TeamMember['moves'][number]>();
+    for (const move of member.allMoves ?? []) if (!byName.has(move.name)) byName.set(move.name, move);
+    return [...byName.values()];
+  }, [member.allMoves]);
   const recAbilities = getRecommendedAbilities(member);
-  const recItems = getRecommendedItems(member);
-  const recNatures = getRecommendedNatures(member);
+  const recItems = member.stats?.length ? getRecommendedItems(member) : [];
+  const recNatures = member.stats?.length ? getRecommendedNatures(member) : [];
+  const name = detailName(member.name);
 
-  return (
-    <div className={styles.memberCard}>
-      <button type="button" aria-label={`Remove ${member.name}`} className={styles.removeBtn} onClick={() => removeMember(member.id)}><X size={12}/></button>
-      <div className={styles.memberHeader}>
-        <div className={styles.avatarWrap} style={{ background: `${typeColor}22` }}>
-          <img src={assetUrl(member.image)} alt={member.name}/>
-        </div>
-        <div className={styles.memberMeta}>
-          <span className={styles.slotNum}>SLOT #{index+1}</span>
-          <div className={styles.memberName}>{member.name}</div>
-          <div className={styles.typesRow}>
-            {member.types.map(t=>(
-              <span key={t} className={styles.typeBadge} style={getTypeBadgeStyle(t)}>{t}</span>
-            ))}
-          </div>
+  function autoBuild() {
+    updateMemberDetails(member.id, {
+      moves: getOptimalMoves(allMoves, member.types),
+      selectedItem: recItems[0] ?? member.selectedItem,
+      selectedAbility: recAbilities[0] ?? member.selectedAbility,
+      selectedNature: recNatures[0] ?? member.selectedNature,
+    });
+    onBuilt();
+  }
+
+  return <section className={styles.panel} aria-label="Active Pokémon editor">
+    <div className={styles.editor}>
+      <div className={styles.identity}>
+        <div className={styles.editorArt}><TrainerArt image={member.image} /></div>
+        <h2>{name}</h2>
+        <div className={ui.badges}>{member.types.map(type => <TypeBadge key={type} type={type} />)}</div>
+        <div className={styles.actions}>
+          <Button type="button" variant="outline" size="sm" onClick={onReplace} aria-haspopup="dialog">Replace</Button>
+          <Button type="button" variant="ghost" size="sm" onClick={onRemove} aria-haspopup="dialog">Remove</Button>
         </div>
       </div>
-
-      <div className={styles.buildForm}>
-        {/* Ability */}
-        <div className={styles.formRow}>
-          <Star size={16} className={styles.formIcon}/>
-          <select aria-label={`${member.name} Ability`} className={styles.selectField} value={member.selectedAbility||''} onChange={e=>setAbility(member.id,e.target.value||null)}>
-            <option value="">— Ability —</option>
-            {recAbilities.length>0&&<optgroup label="Recommended">{recAbilities.map((a:string)=><option key={a} value={a}>{a.replace(/-/g,' ')}</option>)}</optgroup>}
-            <optgroup label="All Abilities">{allAbilities.filter((a:string)=>!recAbilities.includes(a)).map((a:string)=><option key={a} value={a}>{a.replace(/-/g,' ')}</option>)}</optgroup>
-          </select>
+      <div className={styles.configuration}>
+        <div className={styles.editorHead}><h3>Build setup</h3><Button type="button" size="sm" variant="outline" onClick={autoBuild}
+          disabled={!allMoves.length || loading}><Zap size={15} aria-hidden="true" /> Auto-Build</Button></div>
+        {loading && <p className={ui.muted} role="status">Loading abilities and moves…</p>}
+        {(error || (data && !data.pokemon)) && <p className={ui.muted} role="alert">Could not load Pokémon build options. <button type="button" onClick={() => void refetch()}>Try again</button></p>}
+        <div className={styles.settings}>
+          <FilterSelect label="Ability" value={member.selectedAbility ?? ''} onChange={value => setAbility(member.id, value || null)}>
+            <SuggestedOptions values={allAbilities} recommendations={recAbilities} current={member.selectedAbility} />
+          </FilterSelect>
+          <FilterSelect label="Held item" value={member.selectedItem ?? ''} onChange={value => setItem(member.id, value || null)}>
+            <SuggestedOptions values={COMPETITIVE_ITEMS} recommendations={recItems} current={member.selectedItem} />
+          </FilterSelect>
+          <FilterSelect label="Nature" value={member.selectedNature ?? ''} onChange={value => setNature(member.id, value || null)}>
+            <SuggestedOptions values={NATURE_NAMES} recommendations={recNatures} current={member.selectedNature} />
+          </FilterSelect>
         </div>
-
-        {/* Item */}
-        <div className={styles.formRow}>
-          <Star size={16} className={styles.formIcon}/>
-          <select aria-label={`${member.name} Held item`} className={styles.selectField} value={member.selectedItem||''} onChange={e=>setItem(member.id,e.target.value||null)}>
-            <option value="">— Held Item —</option>
-            {recItems.length>0&&<optgroup label="Recommended">{recItems.map(i=><option key={i} value={i}>{i}</option>)}</optgroup>}
-            <optgroup label="All Items">{COMPETITIVE_ITEMS.filter(i=>!recItems.includes(i)).map(i=><option key={i} value={i}>{i}</option>)}</optgroup>
-          </select>
+        <div className={styles.editorHead}><h3>Moves</h3><span className={ui.muted}>{member.moves.filter(Boolean).length} / 4</span></div>
+        <div className={styles.moves}>
+          {Array.from({ length: 4 }, (_, index) => {
+            const current = member.moves[index];
+            const options = current && !allMoves.some(move => move.name === current.name) ? [current, ...allMoves] : allMoves;
+            return <FilterSelect key={index} label={`Move ${index + 1}`} value={current?.name ?? ''} onChange={value => {
+              const moves = [...member.moves];
+              const selected = allMoves.find(move => move.name === value);
+              if (selected) moves[index] = selected;
+              else if (!value) moves.splice(index, 1);
+              setMoves(member.id, moves.filter(Boolean));
+            }}>
+              <option value="">None</option>
+              {options.map(move => <option value={move.name} key={move.name}>{detailName(move.name)}</option>)}
+            </FilterSelect>;
+          })}
         </div>
-
-        {/* Nature */}
-        <div className={styles.formRow}>
-          <Star size={16} className={styles.formIcon}/>
-          <select aria-label={`${member.name} Nature`} className={styles.selectField} value={member.selectedNature||''} onChange={e=>setNature(member.id,e.target.value||null)}>
-            <option value="">— Nature —</option>
-            {recNatures.length>0&&<optgroup label="Recommended">{recNatures.map(n=><option key={n} value={n}>{n}</option>)}</optgroup>}
-            <optgroup label="All Natures">{NATURE_NAMES.filter(n=>!recNatures.includes(n)).map(n=><option key={n} value={n}>{n}</option>)}</optgroup>
-          </select>
-        </div>
-
-        {/* Moves */}
-        <div>
-          <span className={styles.movesSectionLabel}>Moves ({member.moves.length}/4)</span>
-          <div className={styles.movesGrid}>
-            {Array.from({length:4}).map((_,mi)=>{
-              const sel = member.moves[mi];
-              return (
-                <select key={mi} aria-label={`${member.name} move ${mi + 1}`} className={styles.selectField}
-                  value={sel?.name||''}
-                  onChange={e=>{
-                    const mv = allMoves.find((m:any)=>m.name===e.target.value);
-                    if (mv) { const cur=[...member.moves]; cur[mi]=mv; setMoves(member.id,cur.filter(Boolean)); }
-                    else if (!e.target.value) { const cur=[...member.moves]; cur.splice(mi,1); setMoves(member.id,cur.filter(Boolean)); }
-                  }}>
-                  <option value="">None</option>
-                  {allMoves.map((m:any)=><option key={m.name} value={m.name}>{m.name.replace(/-/g,' ')}</option>)}
-                </select>
-              );
-            })}
-          </div>
-        </div>
-
-        <button className={styles.autoFillBtn} onClick={handleAutoFill} disabled={allMoves.length===0}>
-          <Zap size={13}/> Auto-Build
-        </button>
       </div>
     </div>
-  );
+  </section>;
+}
+
+function PokemonSelection({ selected, onChoose }: { selected: number[]; onChoose: (pokemon: PokemonListItem) => void }) {
+  const [search, setSearch] = useState('');
+  const [type, setType] = useState('');
+  const query = useDebounce(catalogSearch(search), 220);
+  const { data, loading, error } = useQuery<{ pokemonList: { results: PokemonListItem[] } }>(GET_POKEMON_FOR_TEAM, {
+    variables: { search: query, type: type || undefined },
+  });
+  const rows = data?.pokemonList.results ?? [];
+  return <>
+    <div className={ui.toolbar} role="search" aria-label="Team Pokémon filters">
+      <SearchInput label="Search Pokémon" value={search} onChange={setSearch} />
+      <FilterSelect label="Type" value={type} onChange={setType}>
+        <option value="">All types</option>{TYPE_LIST.map(value => <option key={value} value={value}>{detailName(value)}</option>)}
+      </FilterSelect>
+    </div>
+    {!loading && !error && <Results total={rows.length} unit="Pokémon shown" />}
+    <CatalogState loading={loading} error={!!error} empty={!rows.length} noun="Pokémon">
+      <div className={styles.selectorGrid}>{rows.map(pokemon => {
+        const taken = selected.includes(pokemon.id);
+        return <button type="button" disabled={taken} className={`${ui.entry} ${styles.selectorRow}`} key={pokemon.id} onClick={() => onChoose(pokemon)}>
+          <span className={styles.selectorArt}><TrainerArt image={pokemon.image} /></span>
+          <span><EntryHeading>{detailName(pokemon.name)}</EntryHeading>
+            <span className={ui.badges}>{pokemon.types.map(value => <TypeBadge key={value} type={value} />)}{taken && <Label>In team</Label>}</span>
+          </span>
+        </button>;
+      })}</div>
+    </CatalogState>
+  </>;
+}
+
+function TeamAnalysis({ team }: { team: TeamMember[] }) {
+  const defense = team.map(pokemon => calculateDamageTaken(pokemon.types[0], pokemon.types[1] ?? null));
+  const moveTypes = new Set(team.flatMap(pokemon => pokemon.moves.filter(move => move?.power > 0
+    && ['physical', 'special'].includes(move.damageClass) && move.type).map(move => move.type as string)));
+  const offense = new Set([...moveTypes].flatMap(type => calculateDamageDealt(type).x2));
+  const rows = TYPE_LIST.map(type => ({
+    type,
+    weak: defense.filter(chart => chart.x2.includes(type) || chart.x4.includes(type)).length,
+    resist: defense.filter(chart => chart.x05.includes(type) || chart.x025.includes(type)).length,
+    immune: defense.filter(chart => chart.x0.includes(type)).length,
+  }));
+  const shared = rows.filter(row => row.weak >= 3);
+  const notes: { title: string; desc: string }[] = [];
+  const ability = (name: string) => team.some(pokemon => pokemon.selectedAbility?.toLowerCase() === name);
+  const includes = (...names: string[]) => team.some(pokemon => names.includes(pokemon.name.toLowerCase()));
+  if (ability('drizzle') || includes('kyogre', 'pelipper')) notes.push({ title: 'Rain core', desc: 'Consider Swift Swim users like Kingdra or moves such as Hurricane and Thunder.' });
+  if (ability('drought') || includes('groudon', 'torkoal')) notes.push({ title: 'Sun core', desc: 'Consider Chlorophyll users like Venusaur or Fire-types with Solar Beam.' });
+  if (ability('sand-stream') || includes('tyranitar', 'hippowdon')) notes.push({ title: 'Sand core', desc: 'Consider a partner such as Excadrill with Sand Rush.' });
+  if (team.some(pokemon => pokemon.moves.some(move => move?.name?.toLowerCase() === 'trick-room'))
+      || team.filter(pokemon => pokemon.types.some(type => type === 'psychic' || type === 'ghost')).length >= 2)
+    notes.push({ title: 'Trick Room', desc: 'Consider slow partners such as Melmetal or Hatterene if you run Trick Room.' });
+
+  return <div className={styles.analysis}>
+    <section className={styles.panel}>
+      <h2><Shield size={18} aria-hidden="true" /> Team synergy</h2>
+      {!team.length ? <p className={ui.muted}>Add Pokémon to see defensive coverage.</p> : <>
+        <p className={ui.muted}>{shared.length ? `Shared weaknesses across at least three members: ${shared.map(({ type, weak }) => `${detailName(type)} (${weak})`).join(', ')}.`
+          : 'No type is a weakness for three or more team members.'}</p>
+        <div className={ui.tableRegion} tabIndex={0} role="region" aria-label="Defensive coverage table">
+          <table className={`${ui.table} ${styles.coverage}`}>
+            <thead><tr>{['Type', 'Weak', 'Resist', 'Immune'].map(label => <th key={label} scope="col">{label}</th>)}</tr></thead>
+            <tbody>{rows.map(row => <tr key={row.type}><th scope="row"><TypeBadge type={row.type} /></th>
+              <td data-count={row.weak}>{row.weak}</td><td>{row.resist}</td><td>{row.immune}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </>}
+    </section>
+    <div className={styles.coach}>
+      <section className={styles.panel}>
+        <h2><Swords size={18} aria-hidden="true" /> Offensive coverage</h2>
+        <p className={ui.muted}>{moveTypes.size ? 'Types hit super effectively by selected damaging moves.' : 'Select damaging moves to calculate coverage.'}</p>
+        <div className={ui.badges}>{TYPE_LIST.filter(type => offense.has(type)).map(type => <TypeBadge type={type} key={type} />)}</div>
+      </section>
+      <section className={styles.panel}>
+        <h2><Brain size={18} aria-hidden="true" /> AI Coach</h2>
+        <p className={ui.muted}>Rule-based recommendations from your draft.</p>
+        {!team.length ? <p className={ui.muted}>Add team members to see recommendations.</p> : notes.length
+          ? notes.map(note => <div className={styles.note} key={note.title}><strong>{note.title}</strong><p>{note.desc}</p></div>)
+          : <div className={styles.note}><strong>Team balance</strong><p>Review your Fire, Water and Grass coverage and your mix of physical and special moves.</p></div>}
+      </section>
+    </div>
+  </div>;
 }
 
 export default function TeamBuilder() {
-  const { team, addMember } = useTeamStore();
-  const [searchQuery, setSearchQuery] = useState('');
-  const [modalOpen, setModalOpen] = useState(false);
-  const [exportOpen, setExportOpen] = useState(false);
-  const importFile = useRef<HTMLInputElement>(null);
-  const exportTrigger = useRef<HTMLButtonElement>(null);
-  const [toast, setToast] = useState<{msg:string;type:'success'|'error'|'info'}|null>(null);
+  const { team, addMember, setTeam, removeMember } = useTeamStore();
+  const [activeId, setActiveId] = useState<number>();
+  const [selection, setSelection] = useState<{ replaceId?: number }>();
+  const [remove, setRemove] = useState<TeamMember>();
+  const [notice, setNotice] = useState<{ text: string; error?: boolean }>();
+  const fileInput = useRef<HTMLInputElement>(null);
+  const active = team.find(member => member.id === activeId) ?? team[0];
 
-  const showToast = (msg:string, type:'success'|'error'|'info'='success') => {
-    setToast({msg,type});
-    setTimeout(()=>setToast(null),3000);
-  };
+  function choose(pokemon: PokemonListItem) {
+    if (team.some(member => member.id === pokemon.id)) return;
+    if (selection?.replaceId !== undefined) {
+      const replacement: TeamMember = { id: pokemon.id, name: pokemon.name, image: pokemon.image, types: pokemon.types, moves: [] };
+      setTeam(team.map(member => member.id === selection.replaceId ? replacement : member));
+    } else {
+      addMember({ id: pokemon.id, name: pokemon.name, image: pokemon.image, types: pokemon.types });
+    }
+    setActiveId(pokemon.id);
+    setSelection(undefined);
+  }
 
-  const { data: listData, loading: listLoading, error: listError } = useQuery(
-    GET_POKEMON_FOR_TEAM,
-    { variables: { search: searchQuery }, skip: !modalOpen }
-  );
-  const available = listData?.pokemonList?.results || [];
+  async function importTeam(file?: File) {
+    if (!file) return;
+    try {
+      const draft: unknown = JSON.parse(await file.text());
+      if (!Array.isArray(draft) || !draft.every(isTeamMember)
+        || new Set(draft.map(member => member.id)).size !== draft.length) throw new Error('Invalid draft');
+      setTeam(draft.slice(0, 6).map(({ allAbilities, allMoves, stats, ...member }) => member));
+      setActiveId(draft[0]?.id);
+      setNotice({ text: 'Team imported to this device.' });
+    } catch { setNotice({ text: 'This file does not contain a valid Pokémon team.', error: true }); }
+  }
 
-  const handleAdd = (p:any) => {
-    addMember({ id:p.id, name:p.name, types:p.types, image:p.image });
-    setModalOpen(false);
-  };
-
-  // Export Showdown
-  const exportShowdown = () => {
-    setExportOpen(false);
-    if (!team.length) { showToast('Team is empty!','error'); return; }
-    const text = team.map(m=>{
-      let t=`${m.name}`;
-      if(m.selectedItem) t+=` @ ${m.selectedItem}`;
-      t+='\n';
-      if(m.selectedAbility) t+=`Ability: ${m.selectedAbility.replace('-',' ')}\n`;
-      if(m.selectedNature) t+=`${m.selectedNature} Nature\n`;
-      m.moves.forEach(mv=>{ if(mv?.name) t+=`- ${mv.name.replace('-',' ')}\n`; });
-      return t;
-    }).join('\n');
-    navigator.clipboard.writeText(text).then(()=>showToast('Copied to clipboard!','success')).catch(()=>showToast('Copy failed','error'));
-  };
-
-  const exportJSON = () => {
-    setExportOpen(false);
-    if (!team.length) { showToast('Team is empty!','error'); return; }
-    const blob = new Blob([JSON.stringify(team,null,2)],{type:'application/json'});
-    const url = URL.createObjectURL(blob);
+  function exportTeam() {
+    const uri = URL.createObjectURL(new Blob([JSON.stringify(team, null, 2)], { type: 'application/json' }));
     const link = document.createElement('a');
-    link.href = url;
+    link.href = uri;
     link.download = 'my-pokemon-team.json';
     document.body.append(link);
     link.click();
     link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-    showToast('Saved as JSON!','success');
-  };
+    window.setTimeout(() => URL.revokeObjectURL(uri), 1000);
+    setNotice({ text: 'Team exported as JSON.' });
+  }
 
-  const handleImport = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0]; if (!file) return;
-    const reader = new FileReader();
-    reader.onload = ev => {
-      try {
-        const data = JSON.parse(ev.target?.result as string);
-        if (Array.isArray(data) && data.every(isTeamMember)) {
-          const { setTeam } = useTeamStore.getState();
-          setTeam(data.slice(0, 6).map(({ allAbilities, allMoves, stats, ...member }) => member));
-          showToast('Team imported!','success');
-        } else showToast('This file does not contain a valid Pokémon team.','error');
-      } catch { showToast('Failed to parse file','error'); }
-    };
-    reader.readAsText(file);
-    e.target.value='';
-  };
+  async function copyShowdown() {
+    const text = team.map(member => [
+      member.name + (member.selectedItem ? ` @ ${member.selectedItem}` : ''),
+      member.selectedAbility ? `Ability: ${member.selectedAbility.replaceAll('-', ' ')}` : '',
+      member.selectedNature ? `${member.selectedNature} Nature` : '',
+      ...member.moves.flatMap(move => move?.name ? [`- ${move.name.replaceAll('-', ' ')}`] : []),
+    ].filter(Boolean).join('\n')).join('\n\n');
+    try {
+      await navigator.clipboard.writeText(text);
+      setNotice({ text: 'Showdown team copied.' });
+    } catch { setNotice({ text: 'Could not copy the Showdown team.', error: true }); }
+  }
 
-  // Synergy
-  const getSynergy = () => {
-    const cov: Record<string,{weak:number;resist:number}> = {};
-    for (const t of TYPE_LIST) cov[t]={weak:0,resist:0};
-    for (const p of team) {
-      const mu = calculateDamageTaken(p.types[0], p.types[1]||null);
-      for (const t of [...mu.x4,...mu.x2]) if(cov[t]) cov[t].weak++;
-      for (const t of [...mu.x05,...mu.x025,...mu.x0]) if(cov[t]) cov[t].resist++;
-    }
-    const warnings: string[] = [];
-    for (const t of TYPE_LIST) if (cov[t].weak>=3) warnings.push(`Highly vulnerable to ${t.toUpperCase()} (${cov[t].weak} Pokémon)`);
-    return { cov, warnings };
-  };
-
-  const { cov, warnings } = getSynergy();
-
-  // AI Recs
-  const getAI = () => {
-    const recs: {title:string;desc:string}[] = [];
-    const hasAb = (a:string) => team.some(p=>p.selectedAbility?.toLowerCase()===a);
-    const hasName = (n:string) => team.some(p=>p.name.toLowerCase()===n);
-    const hasMove = (m:string) => team.some(p=>p.moves?.some(mv=>mv.name.toLowerCase()===m));
-    if (hasAb('drizzle')||hasName('kyogre')||hasName('pelipper')) recs.push({title:'🌧️ Rain Core',desc:'Rain detected! Add Swift Swim users like Kingdra or Hurricane/Thunder users.'});
-    if (hasAb('drought')||hasName('groudon')||hasName('torkoal')) recs.push({title:'☀️ Sun Core',desc:'Sun detected! Add Chlorophyll Pokémon like Venusaur or Fire-types with Solar Beam.'});
-    if (hasAb('sand-stream')||hasName('tyranitar')||hasName('hippowdon')) recs.push({title:'⛈️ Sand Core',desc:'Sand detected! Consider Excadrill with Sand Rush for massive speed boost.'});
-    const psyGhost = team.filter(p=>p.types.some(t=>t==='psychic'||t==='ghost')).length;
-    if (hasMove('trick-room')||psyGhost>=2) recs.push({title:'🔮 Trick Room',desc:'Trick Room synergy! Add slow bulky Pokémon like Melmetal or Hatterene.'});
-    if (!recs.length) recs.push(team.length>0
-      ? {title:'⚔️ Balanced Team',desc:'No specific core detected. Focus on Fire/Water/Grass balance and physical/special attacker mix.'}
-      : {title:'🎮 Build Your Squad!',desc:'Add Pokémon to your empty slots. Our AI will analyze type coverage and suggest synergy archetypes.'}
-    );
-    return recs;
-  };
-
-  const aiRecs = getAI();
-
-  return (
-    <div className={styles.container}>
-      {/* Header */}
-      <div className={styles.header}>
-        <h1 className={styles.title}><Brain size={32}/> Team Builder</h1>
-        <p className={styles.desc}>Build a team of six, review type coverage, and export to Showdown. Your draft is saved on this device and stays separate from your account team.</p>
-        <div className={styles.headerActions}>
-          <button type="button" className={styles.importBtn} onClick={() => importFile.current?.click()}>
-            <Upload size={14} aria-hidden="true" /> Import JSON
-          </button>
-          <input ref={importFile} type="file" accept=".json" hidden onChange={handleImport} />
-          <div className={styles.exportDropdown} onKeyDown={(event) => {
-            if (event.key === 'Escape' && exportOpen) {
-              event.preventDefault();
-              setExportOpen(false);
-              exportTrigger.current?.focus();
-            }
-          }}>
-            <button ref={exportTrigger} type="button" className={styles.exportBtn} aria-expanded={exportOpen} onClick={()=>setExportOpen(!exportOpen)}>
-              <Zap size={14}/> Export Team <ChevronDown size={12}/>
-            </button>
-            {exportOpen && (
-              <div className={styles.dropdownMenu}>
-                <button type="button" className={styles.dropdownItem} onClick={exportShowdown}><Copy size={14}/> Copy Showdown Text</button>
-                <button type="button" className={styles.dropdownItem} onClick={exportJSON}><Download size={14}/> Save as JSON</button>
-              </div>
-            )}
-          </div>
-        </div>
-      </div>
-
-      {/* 6 Slots */}
-      <div className={styles.slotsGrid}>
-        {Array.from({length:6}).map((_,idx)=>{
-          const member = team[idx];
-          return (
-            <AnimatePresence key={idx} mode="wait">
-              {member ? (
-                <motion.div key="filled" initial={{opacity:0,scale:0.95}} animate={{opacity:1,scale:1}} exit={{opacity:0,scale:0.95}} transition={{duration:0.2}}>
-                  <MemberSlot member={member} index={idx}/>
-                </motion.div>
-              ) : (
-                <motion.div key="empty" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}}>
-                  <button type="button" aria-haspopup="dialog" className={styles.emptySlot} onClick={() => setModalOpen(true)}>
-                    <span className={styles.addIconWrap}><Plus size={24} className={styles.addIcon} aria-hidden="true" /></span>
-                    <span className={styles.addLabel}>Add Pokémon #{idx + 1}</span>
-                  </button>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          );
-        })}
-      </div>
-
-      {/* Analytics */}
-      <div className={styles.analyticsGrid}>
-        {/* Synergy */}
-        <div className={styles.analyticPanel}>
-          <h2 className={styles.panelTitle}><Shield size={20} style={{color:'var(--status-success)'}}/> Team Synergy</h2>
-          <span className={styles.panelDesc}>Defensive coverage summary. Avoid multiple Pokémon sharing the same weakness.</span>
-          {team.length>0 && warnings.length>0 && warnings.map((w,i)=>(
-            <div key={i} className={styles.alertWarning}><AlertTriangle size={14}/>{w}</div>
-          ))}
-          {team.length>0 && warnings.length===0 && (
-            <div className={styles.alertSuccess}><CheckCircle size={14}/> Great defensive balance! No type is weak ×3 or more.</div>
-          )}
-          <div className={styles.typeGrid}>
-            {TYPE_LIST.map(type=>{
-              const c = cov[type]||{weak:0,resist:0};
-              return (
-                <div key={type} className={styles.typeTile}>
-                  <span className={styles.typeChip} style={getTypeBadgeStyle(type)}>{type}</span>
-                  <div className={styles.tileStats}>
-                    <span className={styles.tileStat} style={{color:c.weak>0?'var(--status-error)':'var(--text-secondary)'}}>▼{c.weak}</span>
-                    <span className={styles.tileStat} style={{color:c.resist>0?'var(--status-success)':'var(--text-secondary)'}}>▲{c.resist}</span>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* AI Coach */}
-        <div className={styles.analyticPanel}>
-          <h2 className={styles.panelTitle}><Brain size={20} style={{color:'var(--status-selected)'}}/> AI Coach</h2>
-          <span className={styles.panelDesc}>Strategic insights, weather cores, speed-tier guidelines from our simulated coach.</span>
-          <div className={styles.recCards}>
-            {aiRecs.map((r,i)=>(
-              <div key={i} className={styles.recCard}>
-                <div className={styles.recTitle}>{r.title}</div>
-                <div className={styles.recDesc}>{r.desc}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Modal */}
-      <AnimatePresence>
-        {modalOpen && (
-          <Dialog placement="viewport" label="Select Pokémon" onClose={() => setModalOpen(false)}>
-            <motion.div className={styles.modalOverlay} initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setModalOpen(false)}>
-              <motion.div className={styles.modalCard} initial={{y:20,opacity:0}} animate={{y:0,opacity:1}} exit={{y:20,opacity:0}} onClick={e=>e.stopPropagation()}>
-                <div className={styles.modalHeader}>
-                  <span className={styles.modalTitle}>Select Pokémon</span>
-                  <button type="button" aria-label="Close dialog" className={styles.modalClose} onClick={()=>setModalOpen(false)}><X size={14}/></button>
-                </div>
-                <div className={styles.modalSearch}>
-                  <input type="search" aria-label="Search Pokémon" data-dialog-focus placeholder="Search Pokémon..." value={searchQuery} onChange={e=>setSearchQuery(e.target.value)}/>
-                </div>
-                <div className={styles.modalList}>
-                  {available.map((p:any)=>(
-                    <button type="button" key={p.id} className={styles.pokemonRow} onClick={()=>handleAdd(p)}>
-                      <img src={assetUrl(p.image)} alt="" loading="lazy"/>
-                      <span className={styles.rowMeta}>
-                        <span className={styles.rowName}>{p.name}</span>
-                        <span className={styles.rowTypes}>
-                          {p.types.map((t:string)=>(
-                            <span key={t} className={styles.rowType} style={getTypeBadgeStyle(t)}>{t}</span>
-                          ))}
-                        </span>
-                      </span>
-                    </button>
-                  ))}
-                  {listLoading && (
-                    <div className={styles.modalEmpty}><p className={styles.emptyText}>Đang tải Pokémon…</p></div>
-                  )}
-                  {!listLoading && listError && (
-                    <div className={styles.modalEmpty} role="alert"><AlertTriangle size={28} style={{opacity:0.6}}/><p className={styles.emptyText}>Không tải được danh sách Pokémon.</p></div>
-                  )}
-                  {!listLoading && !listError && !available.length && (
-                    <div className={styles.modalEmpty}><HelpCircle size={32} style={{opacity:0.4}}/><p className={styles.emptyText}>No Pokémon found</p></div>
-                  )}
-                </div>
-              </motion.div>
-            </motion.div>
-          </Dialog>
-        )}
-      </AnimatePresence>
-
-      {/* Toast */}
-      <AnimatePresence>
-        {toast && (
-          <motion.div className={`${styles.toast} ${styles[toast.type]}`} initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} exit={{opacity:0,y:20}}>
-            {toast.msg}
-          </motion.div>
-        )}
-      </AnimatePresence>
+  return <EncyclopediaPage accent="team">
+    <EncyclopediaHero eyebrow="Trainer workspace" title="Team Builder" description="Build a six-Pokémon squad and check type coverage. Your draft is saved on this device."
+      count={team.length} unit="of 6 slots filled" icon={Shield} />
+    <div className={styles.toolbar} aria-label="Team file actions" role="group">
+      <Button type="button" size="sm" variant="outline" onClick={() => fileInput.current?.click()}><Upload size={16} aria-hidden="true" /> Import JSON</Button>
+      <Button type="button" size="sm" variant="outline" disabled={!team.length} onClick={exportTeam}><Download size={16} aria-hidden="true" /> Export JSON</Button>
+      <Button type="button" size="sm" variant="outline" disabled={!team.length} onClick={() => void copyShowdown()}><Copy size={16} aria-hidden="true" /> Copy Showdown</Button>
+      <input type="file" ref={fileInput} aria-label="Import team JSON file" accept=".json,application/json" hidden onChange={event => {
+        const file = event.currentTarget.files?.[0];
+        event.currentTarget.value = '';
+        void importTeam(file);
+      }} />
     </div>
-  );
+    {notice && <p className={styles.status} role={notice.error ? 'alert' : 'status'}>{notice.text}</p>}
+    <div className={styles.slots} aria-label="Team slots" role="group">
+      {Array.from({ length: 6 }, (_, index) => {
+        const member = team[index];
+        return <button type="button" className={styles.slot} key={index} aria-pressed={member ? member.id === active?.id : undefined}
+          aria-haspopup={member ? undefined : 'dialog'} title={member ? undefined : 'Adds to the next available slot'} aria-label={member ? `Slot ${index + 1}: ${detailName(member.name)}` : `Add Pokémon to slot ${index + 1}`}
+          onClick={() => member ? setActiveId(member.id) : setSelection({})}>
+          <small>Slot {index + 1}</small>
+          <span className={styles.slotArt}>{member ? <TrainerArt image={member.image} />
+            : <Plus size={22} aria-hidden="true" />}</span>
+          <strong>{member ? detailName(member.name) : 'Add Pokémon'}</strong>
+          <span className={ui.badges}>{member?.types.map(type => <TypeBadge key={type} type={type} />)}</span>
+        </button>;
+      })}
+    </div>
+    {active ? <ResultTransition identity={String(active.id)}>
+      <TeamEditor member={active} onReplace={() => setSelection({ replaceId: active.id })} onRemove={() => setRemove(active)}
+        onBuilt={() => setNotice({ text: `Auto-Build applied to ${detailName(active.name)}.` })} />
+    </ResultTransition> : <section className={styles.panel}><h2><Plus size={18} aria-hidden="true" /> Build setup</h2><p className={ui.muted}>Choose an empty slot to add your first Pokémon.</p></section>}
+    <TeamAnalysis team={team} />
+    <DetailDrawer accent="team" title={selection ? selection.replaceId ? 'Replace Pokémon' : `Add Pokémon · Slot ${team.length + 1}` : undefined}
+      label="Select Pokémon" onClose={() => setSelection(undefined)} artwork={<Sparkles size={24} aria-hidden="true" />}>
+      {selection && <PokemonSelection selected={team.map(member => member.id)} onChoose={choose} />}
+    </DetailDrawer>
+    {remove && <ConfirmDialog title={`Remove ${detailName(remove.name)}?`} onClose={() => setRemove(undefined)} confirmLabel="Remove from draft" danger
+      onConfirm={() => { removeMember(remove.id); setRemove(undefined); }}>
+      This removes the Pokémon and its build from the draft on this device.
+    </ConfirmDialog>}
+  </EncyclopediaPage>;
 }

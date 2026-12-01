@@ -29,6 +29,18 @@ export const typeDefs = `#graphql
     totalCount: Int!
   }
 
+  type PokemonCatalogCounts {
+    speciesCount: Int!
+    formCount: Int!
+  }
+
+  type RandomPokemon {
+    id: Int!
+    types: [String!]!
+    image: String
+    shinyImage: String
+  }
+
   type Stat {
     name: String!
     value: Int!
@@ -164,6 +176,8 @@ export const typeDefs = `#graphql
   type Query {
     ping: String
     me: User
+    pokemonCatalogCounts: PokemonCatalogCounts!
+    randomPokemon(game: String, excludeId: Int): RandomPokemon
     pokemonList(limit: Int, offset: Int, search: String, type: String, gen: Int, ids: [Int!], region: String, game: String, maxGen: Int): PokemonListResponse
     pokemon(id: Int!): PokemonDetail
     myFavorites: [Int!]!

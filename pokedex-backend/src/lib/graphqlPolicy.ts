@@ -3,7 +3,7 @@ import { GraphQLError, Kind, type SelectionSetNode } from 'graphql';
 import type { GraphQLContext } from './security.js';
 
 const ROOT_WEIGHTS: Record<string, number> = {
-  pokemon: 24, pokemonList: 30, getAllMoves: 18, getAllItems: 18,
+  pokemon: 24, pokemonList: 30, randomPokemon: 12, pokemonCatalogCounts: 12, getAllMoves: 18, getAllItems: 18,
   getAllAbilities: 18, getLocations: 18, getLocationEncounters: 24,
   getWalkthroughs: 12, checkUpdates: 80, syncNewData: 100,
 };

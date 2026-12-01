@@ -2,12 +2,12 @@ import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom';
 import {
   BookOpen, Brain, ChevronDown, CircleDot, Flame, Gamepad2, Grid2X2, Heart, ListChecks,
-  Map, Moon, PanelLeftClose, PanelLeftOpen, ShoppingBag, Sparkles, Sun, Swords, User,
+  Map, Moon, PanelLeftClose, PanelLeftOpen, ShoppingBag, Sparkles, Sun, Swords,
 } from 'lucide-react';
 import { useColorMode } from '../main';
-import { useAuthStore } from '../lib/authStore';
 import { useTeamStore } from '../lib/teamStore';
 import { getVersionColorStyle, getVersionDisplayName } from '../App';
+import AccountMenu from './AccountMenu';
 import GameVersionSelector from './GameVersionSelector';
 import UpdateNotifier from './UpdateNotifier';
 import { Dialog } from './common/Dialog';
@@ -40,14 +40,10 @@ const otherTitles: Record<string, string> = {
   '/register': 'Register',
 };
 
-function Sidebar({ account, onNavigate, action }: {
-  account: boolean;
+function Sidebar({ onNavigate, action }: {
   onNavigate?: () => void;
   action?: ReactNode;
 }) {
-  const groups = [...navGroups, { label: 'Account', items: [
-    { label: account ? 'Dashboard' : 'Login', path: account ? '/dashboard' : '/login', Icon: User },
-  ] }];
   return (
     <>
       <div className={styles.brandRow}>
@@ -58,7 +54,7 @@ function Sidebar({ account, onNavigate, action }: {
         {action}
       </div>
       <nav className={styles.navigation} aria-label="Primary navigation">
-        {groups.map(({ label, items }) => (
+        {navGroups.map(({ label, items }) => (
           <section key={label} aria-label={label} className={styles.navGroup}>
             <p className={styles.groupLabel} aria-hidden="true">{label}</p>
             {items.map(({ label: name, path, Icon }) => (
@@ -81,7 +77,6 @@ export default function MainLayout() {
   const { pathname } = useLocation();
   const navigationType = useNavigationType();
   const { mode, toggleColorMode } = useColorMode();
-  const account = useAuthStore((state) => Boolean(state.user));
   const [collapsed, setCollapsed] = useState(() => localStorage.getItem(sidebarKey) === 'collapsed');
   const [mobileOpen, setMobileOpen] = useState(false);
   const [versionOpen, setVersionOpen] = useState(false);
@@ -117,7 +112,7 @@ export default function MainLayout() {
       <a className={styles.skipLink} href="#main-content">Skip to content</a>
       <UpdateNotifier />
       <aside id="desktop-navigation" className={styles.sidebar}>
-        <Sidebar account={account} />
+        <Sidebar />
       </aside>
       <div className={styles.workspace}>
         <header className={styles.topbar}>
@@ -153,10 +148,7 @@ export default function MainLayout() {
               title={mode === 'dark' ? 'Light mode' : 'Dark mode'} aria-label={mode === 'dark' ? 'Light mode' : 'Dark mode'}>
               {mode === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
             </button>
-            <Link to={account ? '/dashboard' : '/login'} className={styles.iconButton}
-              aria-label={account ? 'Trainer dashboard' : 'Login'} title={account ? 'Trainer dashboard' : 'Login'}>
-              <User size={19} />
-            </Link>
+            <AccountMenu />
           </div>
         </header>
         <main id="main-content" tabIndex={-1} className={styles.main}>
@@ -166,7 +158,7 @@ export default function MainLayout() {
       {mobileOpen && (
         <Dialog id="mobile-navigation" label="Navigation menu" placement="left" onClose={() => setMobileOpen(false)}>
           <div className={styles.mobileSidebar}>
-            <Sidebar account={account} onNavigate={() => setMobileOpen(false)}
+            <Sidebar onNavigate={() => setMobileOpen(false)}
               action={<Hamburger open onClick={() => setMobileOpen(false)} inside />} />
           </div>
         </Dialog>

@@ -1,3 +1,4 @@
+import { requireLegacyReset } from './data-safety.js';
 import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
@@ -10,6 +11,7 @@ const __dirname = path.dirname(__filename);
 const prisma = new PrismaClient();
 
 async function main() {
+  requireLegacyReset();
   console.log("🚀 Starting Item Dex Seeding Script...");
 
   try {

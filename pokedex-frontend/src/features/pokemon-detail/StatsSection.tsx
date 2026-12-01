@@ -1,68 +1,36 @@
-import React from 'react';
-import { motion } from 'motion/react';
+import { motion, useReducedMotion } from 'motion/react';
 import { STAT_COLORS } from '../../lib/utils';
 import styles from '../../styles/features/PokemonDetailDialog.module.scss';
 
-interface Stat {
-  name: string;
-  value: number;
-}
-
-interface StatsSectionProps {
-  stats: Stat[];
-}
-
-const STAT_LABELS: Record<string, string> = {
-  hp: 'HP',
-  attack: 'ATK',
-  defense: 'DEF',
-  'special-attack': 'SPA',
-  'special-defense': 'SPD',
-  speed: 'SPE',
+const labels: Record<string, string> = {
+  hp: 'HP', attack: 'Attack', defense: 'Defense',
+  'special-attack': 'Sp. Attack', 'special-defense': 'Sp. Defense', speed: 'Speed',
 };
 
-export const StatsSection: React.FC<StatsSectionProps> = ({ stats }) => {
-  const total = stats.reduce((acc, s) => acc + s.value, 0);
-
+export function StatsSection({ stats }: { stats: { name: string; value: number }[] }) {
+  const reduceMotion = useReducedMotion();
   return (
-    <div className={styles.statsContainer}>
-      <div className={styles.statsHeader}>
-        <h4 className={styles.sectionTitle} style={{ marginBottom: 0 }}>
-          Base Stats
-        </h4>
-        <div className={styles.bstBadge}>
-          <span className={styles.bstLabel}>BST</span>
-          <span className={styles.bstValue}>{total}</span>
-        </div>
+    <section className={styles.panel}>
+      <div className={styles.panelHeading}>
+        <h3>Base stats</h3>
+        <span className={styles.total}>Total <strong>{stats.reduce((total, stat) => total + stat.value, 0)}</strong></span>
       </div>
-
-      <div className={styles.statsList}>
-        {stats.map((stat, i) => {
-          const percentage = Math.min(100, (stat.value / 255) * 100);
-          const color = STAT_COLORS[i % STAT_COLORS.length];
-          const label = STAT_LABELS[stat.name] || stat.name;
-
-          return (
-            <div key={stat.name} className={styles.statRow}>
-              <div className={styles.statLabel}>
-                {label}
-              </div>
-              <div className={styles.statValue}>
-                {stat.value}
-              </div>
-              <div className={styles.statBarBg}>
-                <motion.div
-                  initial={{ width: 0 }}
-                  animate={{ width: `${percentage}%` }}
-                  transition={{ duration: 0.8, delay: i * 0.1, ease: 'easeOut' }}
-                  className={styles.statBarFill}
-                  style={{ backgroundColor: color, boxShadow: `0 2px 5px color-mix(in srgb, ${color} 28%, transparent)` }}
-                />
-              </div>
+      <dl className={styles.statsList}>
+        {stats.map((stat, index) => (
+          <div className={styles.statRow} key={stat.name}>
+            <dt>{labels[stat.name] ?? stat.name}</dt>
+            <dd>{stat.value}</dd>
+            <div className={styles.statTrack} aria-hidden="true">
+              <motion.span
+                initial={reduceMotion ? false : { scaleX: 0 }}
+                animate={{ scaleX: Math.max(0, Math.min(1, stat.value / 255)) }}
+                transition={{ duration: reduceMotion ? 0 : 0.55, delay: reduceMotion ? 0 : index * 0.035 }}
+                style={{ background: STAT_COLORS[index % STAT_COLORS.length] }}
+              />
             </div>
-          );
-        })}
-      </div>
-    </div>
+          </div>
+        ))}
+      </dl>
+    </section>
   );
-};
+}

@@ -1,197 +1,32 @@
-@use "../variables" as *;
-@use "../mixins" as *;
-
 .toolbar {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 4px;
-  padding: 8px;
-  border-bottom: 1px solid var(--border-main);
-  background: var(--bg-paper);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 3px;
+  padding: var(--space-2); background: var(--bg-paper-glow); border-bottom: 1px solid var(--border-main);
   border-radius: var(--radius-md) var(--radius-md) 0 0;
+  button {
+    display: grid; place-items: center; width: 36px; height: 38px; border: 1px solid transparent;
+    border-radius: var(--radius-sm); background: transparent; color: var(--text-secondary);
+    &:enabled:hover, &[aria-pressed='true'] { color: var(--text-primary); background: var(--status-selected-bg); border-color: var(--status-selected-border); }
+    &:disabled { opacity: .45; cursor: default; }
+  }
 }
-
-.divider {
-  width: 1px;
-  height: 24px;
-  background: var(--border-main);
-  margin: 0 4px;
-}
-
-.overlay {
-  @include overlay-fixed;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 16px;
-}
-
+.picker { width: min(460px, calc(100vw - 24px)); }
 .modalCard {
-  background: var(--bg-paper);
-  border: 1px solid var(--border-main);
-  border-radius: var(--radius-lg);
-  width: 100%;
-  max-width: 380px;
-  overflow: hidden;
-  box-shadow: var(--shadow-lg);
-  animation: slideUp var(--transition-normal);
+  display: grid; padding: var(--space-4); gap: var(--space-3); color: var(--text-primary);
+  label { display: grid; gap: var(--space-1); color: var(--text-secondary); font-size: var(--text-label); }
+  input { width: 100%; padding: var(--space-2); min-height: 42px; }
+  :is(input,button) { border: 1px solid var(--border-main); border-radius: var(--radius-sm); background: var(--bg-paper-glow); color: var(--text-primary); font: inherit; }
+  button { padding: var(--space-2); }
+  button:disabled { opacity: .5; }
+  p { margin: 0; }
 }
-
-.modalHeader {
-  padding: 16px 20px;
-  border-bottom: 1px solid var(--border-main);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
- 
-  .modalTitle {
-    font-weight: 900;
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-primary);
-  }
-
-  .closeBtn {
-    background: none;
-    border: none;
-    cursor: pointer;
-    color: var(--text-secondary);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: var(--transition-fast);
-
-    &:hover {
-      color: var(--text-primary);
-    }
-  }
-}
-
-.modalBody {
-  padding: 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.searchInput {
-  width: 100%;
-  padding: 10px 14px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-main);
-  background: var(--bg-default);
-  color: var(--text-primary);
-  font-size: 13px;
-  font-weight: 700;
-  box-sizing: border-box;
-  transition: var(--transition-fast);
-
-  &:focus {
-    outline: none;
-    border-color: var(--primary);
-    box-shadow: 0 0 0 2px rgba(var(--primary-rgb), 0.2);
-  }
-}
-
+.modalHeader,.modalFooter { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.modalHeader h2 { font-size: var(--text-section); margin: 0; }
+.modalHeader button { display: grid; place-items: center; min-width: 40px; min-height: 40px; }
+.modalFooter { justify-content: flex-end; }
+.modalFooter button[type='submit'] { background: var(--primary-action); color: var(--accent-ink); }
 .pokemonList {
-  max-height: 240px;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-
-  @include custom-scrollbar($thumb-color: var(--border-main));
-}
-
-.pokemonRow {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 8px 10px;
-  border-radius: var(--radius-sm);
-  cursor: pointer;
-  border: 1px solid transparent;
-  transition: var(--transition-fast);
-
-  &:hover {
-    background: var(--surface-tint);
-  }
-
-  &.selected {
-    background: rgba(var(--primary-rgb), 0.12);
-    border-color: rgba(var(--primary-rgb), 0.3);
-  }
-
-  .pokemonImage {
-    width: 36px;
-    height: 36px;
-    object-fit: contain;
-  }
-
-  .pokemonName {
-    font-weight: 700;
-    font-size: 13px;
-    text-transform: uppercase;
-    color: var(--text-primary);
-  }
-}
-
-.modalFooter {
-  padding: 12px 16px;
-  border-top: 1px solid var(--border-main);
-  display: flex;
-  justify-content: flex-end;
-  gap: 8px;
-}
-
-.cancelBtn {
-  padding: 8px 16px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-main);
-  background: transparent;
-  color: var(--text-secondary);
-  font-weight: 700;
-  font-size: 13px;
-  cursor: pointer;
-  transition: var(--transition-fast);
-
-  &:hover {
-    background: var(--surface-tint);
-    color: var(--text-primary);
-  }
-}
-
-.insertBtn {
-  padding: 8px 20px;
-  border-radius: var(--radius-sm);
-  border: none;
-  background: rgba(var(--primary-rgb), 0.3);
-  color: var(--text-primary);
-  font-weight: 800;
-  font-size: 13px;
-  cursor: not-allowed;
-  transition: var(--transition-fast);
-
-  &.active {
-    background: var(--primary);
-    cursor: pointer;
-    box-shadow: 0 2px 8px rgba(var(--primary-rgb), 0.3);
-
-    &:hover {
-      box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.45);
-    }
-  }
-}
-
-@keyframes slideUp {
-  from {
-    transform: translateY(15px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
+  display: grid; gap: var(--space-1); max-height: 38dvh; overflow: auto;
+  button { display: flex; text-align: start; align-items: center; gap: var(--space-2); }
+  button[aria-pressed='true'] { border-color: var(--status-selected-border); background: var(--status-selected-bg); }
+  img { width: 44px; height: 44px; object-fit: contain; }
 }

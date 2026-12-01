@@ -1,7 +1,9 @@
-import { Flower2, Search } from 'lucide-react';
-import React, { useState } from 'react';
-import { cn } from '../lib/utils';
-import { assetUrl } from '../lib/apiConfig';
+import { Flower2, LayoutGrid, Table2 } from 'lucide-react';
+import { useState } from 'react';
+import {
+  CatalogState, EncyclopediaHero, EncyclopediaPage, ResultTransition, FilterSelect, Label, Results, SearchInput, Sprite, ViewToggle,
+  encyclopediaStyles as ui,
+} from '../features/encyclopedia/Encyclopedia';
 import styles from '../styles/pages/NatureDex.module.scss';
 
 interface NatureItem {
@@ -13,14 +15,6 @@ interface NatureItem {
   desc: string;
   bestFor: Array<{ id: number; name: string }>;
 }
-
-const STAT_STYLE: Record<string, { color: string; bg: string; label: string }> = {
-  'Attack':      { color: 'var(--chart-attack)', bg: 'color-mix(in srgb, var(--chart-attack) 12%, var(--bg-paper))',    label: 'ATK' },
-  'Defense':     { color: 'var(--chart-defense)', bg: 'color-mix(in srgb, var(--chart-defense) 12%, var(--bg-paper))',   label: 'DEF' },
-  'Sp. Attack':  { color: 'var(--chart-special-attack)', bg: 'color-mix(in srgb, var(--chart-special-attack) 12%, var(--bg-paper))',   label: 'SPA' },
-  'Sp. Defense': { color: 'var(--chart-special-defense)', bg: 'color-mix(in srgb, var(--chart-special-defense) 12%, var(--bg-paper))',    label: 'SPD' },
-  'Speed':       { color: 'var(--chart-speed)', bg: 'color-mix(in srgb, var(--chart-speed) 12%, var(--bg-paper))',   label: 'SPE' },
-};
 
 const NATURES: NatureItem[] = [
   { name: 'Hardy',   up: null,          down: null,          likes: null,    hates: null,    desc: 'No stat change.',                             bestFor: [] },
@@ -50,186 +44,70 @@ const NATURES: NatureItem[] = [
   { name: 'Quirky',  up: null,          down: null,          likes: null,    hates: null,    desc: 'No stat change.',                             bestFor: [] },
 ];
 
-const STAT_FILTERS = ['All', 'Attack', 'Defense', 'Sp. Attack', 'Sp. Defense', 'Speed', 'Neutral'] as const;
-type StatFilter = typeof STAT_FILTERS[number];
+const stats = ['Attack', 'Defense', 'Speed', 'Sp. Attack', 'Sp. Defense'];
+const neutral = ['Hardy', 'Docile', 'Serious', 'Bashful', 'Quirky'];
+const modes = [{ value: 'cards', label: 'Cards', icon: LayoutGrid }, { value: 'matrix', label: 'Matrix', icon: Table2 }] as const;
+
+function NatureCard({ nature }: { nature: NatureItem }) {
+  return <article className={styles.card} aria-label={nature.name}>
+    <h2>{nature.name}</h2>
+    {nature.up && nature.down ? <>
+      <dl className={styles.modifiers}>
+        <div data-direction="up"><dt>{nature.up}</dt><dd>+10%</dd></div>
+        <div data-direction="down"><dt>{nature.down}</dt><dd>−10%</dd></div>
+      </dl>
+      <p>{nature.desc}</p>
+      {nature.likes && nature.hates && <div className={ui.badges}><Label>Likes {nature.likes}</Label><Label>Dislikes {nature.hates}</Label></div>}
+    </> : <p><Label>Neutral</Label> {nature.desc}</p>}
+    {nature.bestFor.length > 0 && <div className={styles.picks}>
+      <small>Popular on</small>
+      <ul>{nature.bestFor.map(pokemon => <li key={pokemon.id}>
+        <Sprite src={`/images/pokemon/normal/${pokemon.name.toLowerCase()}.webp`} />{pokemon.name}
+      </li>)}</ul>
+    </div>}
+  </article>;
+}
+
+function NatureMatrix({ matches }: { matches: Set<string> }) {
+  return <div className={ui.tableRegion} role="region" aria-label="Nature stat matrix" tabIndex={0}>
+    <table className={`${ui.table} ${styles.matrix}`}>
+      <caption>Boosted stat (+10%) ↓ · Reduced stat (−10%) →. Diagonal natures are neutral.</caption>
+      <thead><tr><th scope="col">Boosted stat</th>{stats.map(stat => <th scope="col" key={stat}>{stat}</th>)}</tr></thead>
+      <tbody>{stats.map((up, row) => <tr key={up}><th scope="row">{up}</th>
+        {stats.map((down, col) => {
+          const name = row === col ? neutral[row] : NATURES.find(nature => nature.up === up && nature.down === down)?.name;
+          return <td key={down} data-neutral={row === col} data-matches={!!name && matches.has(name)}>
+            {name ?? '—'}{name && !matches.has(name) && <small>Outside filters</small>}
+          </td>;
+        })}
+      </tr>)}</tbody>
+    </table>
+  </div>;
+}
 
 export default function NatureDex() {
   const [search, setSearch] = useState('');
-  const [filter, setFilter] = useState<StatFilter>('All');
-
-  const filtered = NATURES.filter(n => {
-    const matchSearch = n.name.toLowerCase().includes(search.toLowerCase()) ||
-      (n.up?.toLowerCase().includes(search.toLowerCase()) ?? false);
-    if (!matchSearch) return false;
-    if (filter === 'All') return true;
-    if (filter === 'Neutral') return n.up === null;
-    return n.up === filter;
-  });
-
-  return (
-    <div className={styles.container}>
-      {/* ── Header ── */}
-      <div className={styles.header}>
-        <h1 className={styles.title}>
-          <Flower2 aria-hidden="true" /> Nature Dex
-        </h1>
-        <p className={styles.subtitle}>
-          All 25 natures — stat multipliers, flavor preferences, and top Pokémon picks.
-        </p>
-      </div>
-
-      {/* ── Controls ── */}
-      <div className={styles.controls}>
-        {/* Search */}
-        <div className={styles.searchWrapper}>
-          <Search size={16} className={styles.searchIcon} aria-hidden="true" />
-          <input
-            type="search" aria-label="Search natures"
-            value={search}
-            onChange={e => setSearch(e.target.value)}
-            placeholder="Search nature or stat..."
-            className={styles.searchInput}
-          />
-        </div>
-
-        {/* Stat filter pills */}
-        <div className={styles.filterWrapper}>
-          {STAT_FILTERS.map(f => {
-            const style = f !== 'All' && f !== 'Neutral' ? STAT_STYLE[f] : null;
-            const isActive = filter === f;
-            return (
-              <button
-                key={f}
-                aria-pressed={isActive} onClick={() => setFilter(f)}
-                className={styles.filterBtn}
-                style={isActive ? {
-                  backgroundColor: style?.bg ?? 'var(--bg-active)',
-                  borderColor: 'transparent',
-                  color: style?.color ?? 'var(--text-primary)',
-                  boxShadow: 'var(--shadow-sm)',
-                } : {}}
-              >
-                {f === 'Neutral' ? '— Neutral' : (style ? `${style.label} ↑` : f)}
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* ── Count ── */}
-      <p className={styles.countText}>
-        {filtered.length} / {NATURES.length} natures
-      </p>
-
-      {/* ── Grid ── */}
-      <div className={styles.grid}>
-        {filtered.map((nature) => {
-          const isNeutral = nature.up === null;
-          const upStyle = nature.up ? STAT_STYLE[nature.up] : null;
-          const downStyle = nature.down ? STAT_STYLE[nature.down] : null;
-
-          return (
-            <article
-              key={nature.name}
-              className={styles.card}
-              style={!isNeutral && upStyle ? {
-                borderColor: `color-mix(in srgb, ${upStyle.color} 28%, var(--border-main))`,
-              } : {}}
-            >
-              {/* Name */}
-              <div className={styles.cardHeader}>
-                <h3 className={styles.natureName}>
-                  {nature.name}
-                </h3>
-                <p className={styles.natureDesc}>
-                  {nature.desc}
-                </p>
-              </div>
-
-              {/* Stat bars */}
-              {isNeutral ? (
-                <div className={styles.neutralBadge}>
-                  <span className={styles.neutralText}>
-                    Neutral
-                  </span>
-                </div>
-              ) : (
-                <div className={styles.statBars}>
-                  {/* UP */}
-                  <div
-                    className={styles.statBox}
-                    style={{ backgroundColor: upStyle?.bg }}
-                  >
-                    <span className={styles.statLabel}>
-                      Increases
-                    </span>
-                    <span className={styles.statValue}>
-                      {nature.up}
-                    </span>
-                  </div>
-                  {/* DOWN */}
-                  <div
-                    className={styles.statBox}
-                    style={{ backgroundColor: downStyle?.bg }}
-                  >
-                    <span className={styles.statLabel}>
-                      Decreases
-                    </span>
-                    <span className={styles.statValue}>
-                      {nature.down}
-                    </span>
-                  </div>
-                </div>
-              )}
-
-              {/* Flavor */}
-              {!isNeutral && nature.likes && (
-                <div className={styles.flavorWrapper}>
-                  <div className={`${styles.flavorPill} ${styles.likes}`}>
-                    <span className={styles.flavorText}>Likes {nature.likes}</span>
-                  </div>
-                  <div className={`${styles.flavorPill} ${styles.hates}`}>
-                    <span className={styles.flavorText}>Dislikes {nature.hates}</span>
-                  </div>
-                </div>
-              )}
-
-              {/* Best for Pokémon */}
-              {nature.bestFor.length > 0 && (
-                <div className={styles.bestForSection}>
-                  <p className={styles.bestForTitle}>
-                    Popular on
-                  </p>
-                  <div className={styles.bestForGrid}>
-                    {nature.bestFor.map(pk => (
-                      <div key={pk.id} className={styles.pokemonPill}>
-                        <img
-                          src={assetUrl(`/images/pokemon/normal/${pk.name.toLowerCase()}.webp`)}
-                          alt={pk.name}
-                          className={styles.sprite}
-                          loading="lazy"
-                        />
-                        <span className={styles.name}>
-                          {pk.name}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
-            </article>
-          );
-        })}
-      </div>
-
-      {/* Empty state */}
-      {filtered.length === 0 && (
-        <div className={styles.emptyState}>
-          <div className={styles.emptyIcon}>🔍</div>
-          <p className={styles.emptyTitle}>No natures found</p>
-          <p className={styles.emptyDesc}>Try a different search or filter.</p>
-        </div>
-      )}
-    </div>
+  const [filter, setFilter] = useState('');
+  const [mode, setMode] = useState<'cards' | 'matrix'>('cards');
+  const term = search.trim().toLowerCase();
+  const filtered = NATURES.filter(nature =>
+    [nature.name, nature.up, nature.down].some(value => value?.toLowerCase().includes(term))
+      && (!filter || (filter === 'neutral' ? !nature.up : nature.up === filter)),
   );
+
+  return <EncyclopediaPage accent="nature">
+    <EncyclopediaHero eyebrow="Stat preferences" title="Nature Dex" description="Compare stat modifiers, flavor preferences and existing Pokémon recommendations." count={NATURES.length} unit="natures" icon={Flower2} />
+    <div className={ui.toolbar} role="search" aria-label="Nature filters">
+      <SearchInput label="Search natures" value={search} onChange={setSearch} />
+      <FilterSelect label="Boosted stat" value={filter} onChange={setFilter}>
+        <option value="">All stats</option>{stats.map(stat => <option value={stat} key={stat}>{stat}</option>)}<option value="neutral">Neutral</option>
+      </FilterSelect>
+      <ViewToggle value={mode} onChange={setMode} options={modes} />
+    </div>
+    <Results total={filtered.length} unit="matching natures" />
+    <ResultTransition identity={`${mode}:${filter}`}>
+      {mode === 'matrix' ? <NatureMatrix matches={new Set(filtered.map(nature => nature.name))} />
+        : <CatalogState empty={!filtered.length} noun="natures"><div className={ui.grid}>{filtered.map(nature => <NatureCard key={nature.name} nature={nature} />)}</div></CatalogState>}
+    </ResultTransition>
+  </EncyclopediaPage>;
 }

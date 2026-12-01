@@ -301,3 +301,106 @@
   from { transform: none; }
   to { transform: translateY(-6px) rotate(-45deg); }
 }
+
+.accountMenu {
+  position: relative;
+
+  > button[aria-expanded='true'] {
+    border-color: var(--focus-color);
+    background: var(--accent-tint);
+    color: var(--text-primary);
+  }
+}
+
+.accountPanel {
+  position: absolute;
+  inset-block-start: calc(100% + var(--space-2));
+  inset-inline-end: 0;
+  width: min(232px, calc(100vw - 24px));
+  padding: var(--space-1);
+  border: 1px solid var(--border-main);
+  border-radius: var(--radius-lg);
+  background: var(--bg-paper);
+  box-shadow: var(--shadow-lg);
+  transform-origin: top right;
+  display: block;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: opacity 160ms ease-out, transform 160ms ease-out;
+  transition: opacity 160ms ease-out, transform 160ms ease-out, display 160ms allow-discrete;
+
+  &[hidden] {
+    display: none;
+    opacity: 0;
+    transform: translateY(-4px) scale(.98);
+    pointer-events: none;
+  }
+}
+
+@starting-style {
+  .accountPanel:not([hidden]) {
+    opacity: 0;
+    transform: translateY(-4px) scale(.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accountPanel { transition: none; }
+}
+
+.accountIdentity {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--border-main);
+
+  strong {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: var(--text-primary);
+    font-size: var(--text-label);
+  }
+}
+
+.accountAvatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 34px;
+  height: 34px;
+  border-radius: var(--radius-full);
+  background: var(--accent-tint);
+  color: var(--primary);
+  font-size: var(--text-caption);
+  font-weight: 750;
+}
+
+.accountItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: var(--text-label);
+  font-weight: 650;
+  text-align: start;
+  cursor: pointer;
+
+  svg { flex: none; }
+  &:hover, &:focus-visible { background: var(--bg-hover); color: var(--text-primary); }
+  &:focus-visible { outline: 2px solid var(--focus-color); outline-offset: -2px; }
+}
+
+.accountLogout {
+  margin-top: var(--space-1);
+  color: var(--status-error);
+
+  &:hover, &:focus-visible { background: var(--status-error-bg); color: var(--status-error); }
+}

@@ -1,127 +1,129 @@
-import { Dialog } from './common/Dialog';
 import { useState } from 'react';
-import { Editor } from '@tiptap/react';
+import { useEditorState, type Editor } from '@tiptap/react';
 import { useQuery, gql } from '@apollo/client';
-import { Bold, Italic, Heading1, Heading2, List, ListOrdered, Table, Target, X, Loader } from 'lucide-react';
+import { Bold, Italic, Heading1, Heading2, Heading3, List, ListOrdered, Table, Target, X, Image, Link, Quote, Undo2, Redo2, Rows3, Columns3, Trash2, Backpack } from 'lucide-react';
+import { Dialog } from './common/Dialog';
 import { useDebounce } from '../hooks/useDebounce';
 import { assetUrl } from '../lib/apiConfig';
+import { safeGuideUrl } from '../features/walkthrough/guideData';
 import styles from '../styles/components/EditorToolbar.module.scss';
 
 const GET_POKEMON_SUGGESTIONS = gql`
   query GetPokemonSuggestions($search: String) {
-    pokemonList(limit: 10, search: $search) {
-      results { id name image }
-    }
+    pokemonList(limit: 10, search: $search) { results { id name image } }
   }
 `;
 
-interface EditorToolbarProps { editor: Editor | null; }
+const GET_ITEM_SUGGESTIONS = gql`
+  query GuideItemArtwork($search: String) {
+    getAllItems(limit: 10, search: $search) { results { id name spriteUrl } }
+  }
+`;
 
-export default function EditorToolbar({ editor }: EditorToolbarProps) {
-  const [spriteOpen, setSpriteOpen] = useState(false);
-  const [searchTerm, setSearchTerm] = useState('');
-  const debouncedSearch = useDebounce(searchTerm, 300);
-  const [selectedPokemon, setSelectedPokemon] = useState<{ id: number; name: string; image: string } | null>(null);
+type Artwork = {id: number; name: string; image?: string};
+type InsertMode = 'link' | 'image' | 'sprite' | 'item';
 
-  const { data, loading } = useQuery(GET_POKEMON_SUGGESTIONS, {
-    variables: { search: debouncedSearch },
-    skip: !spriteOpen,
+export default function EditorToolbar({ editor }: {editor: Editor | null}) {
+  const [mode, setMode] = useState<InsertMode>();
+  const [value, setValue] = useState('');
+  const [alt, setAlt] = useState('');
+  const [selected, setSelected] = useState<Artwork>();
+  const [message, setMessage] = useState('');
+  const search = useDebounce(value, 300);
+  const { data, loading, error } = useQuery<{pokemonList: {results: Artwork[]}}>(GET_POKEMON_SUGGESTIONS, {
+    variables: {search}, skip: mode !== 'sprite',
   });
+  const items = useQuery<{getAllItems: {results: {id: number; name: string; spriteUrl?: string}[]}}>(GET_ITEM_SUGGESTIONS, {
+    variables: {search}, skip: mode !== 'item',
+  });
+  const catalog = mode === 'sprite' || mode === 'item';
+  const state = useEditorState({editor, selector: ({editor}) => editor && ({
+    bold: editor.isActive('bold'), italic: editor.isActive('italic'), h1: editor.isActive('heading', {level: 1}), h2: editor.isActive('heading', {level: 2}),
+    h3: editor.isActive('heading', {level: 3}), bullets: editor.isActive('bulletList'),
+    ordered: editor.isActive('orderedList'), quote: editor.isActive('blockquote'), link: editor.isActive('link'),
+    table: editor.isActive('table'), undo: editor.can().undo(), redo: editor.can().redo(),
+  })});
+  if (!editor || !state) return null;
 
-  if (!editor) return null;
-
-  const handleInsertSprite = () => {
-    if (selectedPokemon) {
-      const spriteUrl = assetUrl(selectedPokemon.image);
-      editor.chain().focus().setImage({ src: spriteUrl, alt: selectedPokemon.name }).run();
-      setSpriteOpen(false);
-      setSelectedPokemon(null);
-      setSearchTerm('');
-    }
+  const open = (kind: InsertMode) => {
+    setValue(kind === 'link' ? String(editor.getAttributes('link').href ?? '') : '');
+    setAlt('');
+    setMessage('');
+    setSelected(undefined);
+    setMode(kind);
   };
 
-  const btnStyle = (active: boolean) => ({
-    width: 32, height: 32, display: 'flex', alignItems: 'center', justifyContent: 'center',
-    borderRadius: 8, border: 'none', cursor: 'pointer',
-    background: active ? 'rgba(99,102,241,0.15)' : 'transparent',
-    color: active ? 'var(--status-selected)' : 'var(--text-secondary)',
-    transition: 'all 0.15s',
-  });
-
-  return (
-    <>
-      <div className={styles.toolbar}>
-        <button type="button" aria-label="Bold (Ctrl+B)" aria-pressed={editor.isActive('bold')} title="Bold (Ctrl+B)" style={btnStyle(editor.isActive('bold'))} onClick={() => editor.chain().focus().toggleBold().run()}>
-          <Bold size={14}/>
-        </button>
-        <button type="button" aria-label="Italic (Ctrl+I)" aria-pressed={editor.isActive('italic')} title="Italic (Ctrl+I)" style={btnStyle(editor.isActive('italic'))} onClick={() => editor.chain().focus().toggleItalic().run()}>
-          <Italic size={14}/>
-        </button>
-        <div className={styles.divider}/>
-        <button type="button" aria-label="Heading 1" aria-pressed={editor.isActive('heading', { level: 1 })} title="Heading 1" style={btnStyle(editor.isActive('heading',{level:1}))} onClick={() => editor.chain().focus().toggleHeading({level:1}).run()}>
-          <Heading1 size={14}/>
-        </button>
-        <button type="button" aria-label="Heading 2" aria-pressed={editor.isActive('heading', { level: 2 })} title="Heading 2" style={btnStyle(editor.isActive('heading',{level:2}))} onClick={() => editor.chain().focus().toggleHeading({level:2}).run()}>
-          <Heading2 size={14}/>
-        </button>
-        <div className={styles.divider}/>
-        <button type="button" aria-label="Bullet List" aria-pressed={editor.isActive('bulletList')} title="Bullet List" style={btnStyle(editor.isActive('bulletList'))} onClick={() => editor.chain().focus().toggleBulletList().run()}>
-          <List size={14}/>
-        </button>
-        <button type="button" aria-label="Ordered List" aria-pressed={editor.isActive('orderedList')} title="Ordered List" style={btnStyle(editor.isActive('orderedList'))} onClick={() => editor.chain().focus().toggleOrderedList().run()}>
-          <ListOrdered size={14}/>
-        </button>
-        <div className={styles.divider}/>
-        <button title="Insert Table" style={btnStyle(false)} onClick={() => editor.chain().focus().insertTable({rows:3,cols:3,withHeaderRow:true}).run()}>
-          <Table size={14}/>
-        </button>
-        <button title="Insert Pokémon Sprite" style={{...btnStyle(false),color:'var(--status-active)'}} onClick={() => setSpriteOpen(true)}>
-          <Target size={14}/>
-        </button>
-      </div>
-
-      {/* Sprite Picker Modal */}
-      {spriteOpen && (
-        <Dialog placement="viewport" label="Insert Pokémon sprite" onClose={() => setSpriteOpen(false)}>
-          <div className={styles.overlay} onClick={() => setSpriteOpen(false)}>
-            <div className={styles.modalCard} onClick={e => e.stopPropagation()}>
-              <div className={styles.modalHeader}>
-                <span className={styles.modalTitle}>Insert Pokémon Sprite</span>
-                <button type="button" aria-label="Close sprite picker" onClick={() => setSpriteOpen(false)} className={styles.closeBtn}><X size={16}/></button>
-              </div>
-              <div className={styles.modalBody}>
-                <input
-                  value={searchTerm}
-                  onChange={e => setSearchTerm(e.target.value)}
-                  placeholder="Search Pokémon name..."
-                  autoFocus
-                  className={styles.searchInput}
-                />
-                <div className={styles.pokemonList}>
-                  {loading && <div style={{ display:'flex',justifyContent:'center',padding:16 }}><Loader size={20} style={{ animation:'spin 0.8s linear infinite' }}/></div>}
-                  {(data?.pokemonList?.results || []).map((p: any) => (
-                    <div key={p.id}
-                      onClick={() => setSelectedPokemon(p)}
-                      className={`${styles.pokemonRow} ${selectedPokemon?.id===p.id ? styles.selected : ''}`}>
-                      <img src={assetUrl(p.image)} alt={p.name} className={styles.pokemonImage} loading="lazy"/>
-                      <span className={styles.pokemonName}>#{p.id} - {p.name}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-              <div className={styles.modalFooter}>
-                <button onClick={() => setSpriteOpen(false)} className={styles.cancelBtn}>
-                  Cancel
-                </button>
-                <button onClick={handleInsertSprite} disabled={!selectedPokemon}
-                  className={`${styles.insertBtn} ${selectedPokemon ? styles.active : ''}`}>
-                  Insert
-                </button>
-              </div>
-            </div>
-          </div>
-        </Dialog>
-      )}
-    </>
-  );
+  const insert = () => {
+    const url = safeGuideUrl(catalog ? selected?.image : value, mode === 'link' ? 'link' : 'image');
+    if (!url) { setMessage('Enter a valid URL or choose artwork.'); return; }
+    if (mode === 'link') {
+      const chain = editor.chain().focus().extendMarkRange('link');
+      if (editor.state.selection.empty && !editor.isActive('link')) {
+        chain.insertContent({type: 'text', text: url, marks: [{type: 'link', attrs: {href: url}}]}).run();
+      } else chain.setLink({href: url}).run();
+    } else editor.chain().focus().setImage({ src: catalog ? assetUrl(url) : url, alt: catalog ? selected?.name : alt.trim() }).run();
+    setMode(undefined);
+  };
+  const tools = [
+    {label: 'Bold', Icon: Bold, pressed: state.bold, run: () => editor.chain().focus().toggleBold().run()},
+    {label: 'Italic', Icon: Italic, pressed: state.italic, run: () => editor.chain().focus().toggleItalic().run()},
+    {label: 'Heading 1', Icon: Heading1, pressed: state.h1, run: () => editor.chain().focus().toggleHeading({level: 1}).run()},
+    {label: 'Heading 2', Icon: Heading2, pressed: state.h2, run: () => editor.chain().focus().toggleHeading({level: 2}).run()},
+    {label: 'Heading 3', Icon: Heading3, pressed: state.h3, run: () => editor.chain().focus().toggleHeading({level: 3}).run()},
+    {label: 'Bullet list', Icon: List, pressed: state.bullets, run: () => editor.chain().focus().toggleBulletList().run()},
+    {label: 'Numbered list', Icon: ListOrdered, pressed: state.ordered, run: () => editor.chain().focus().toggleOrderedList().run()},
+    {label: 'Blockquote', Icon: Quote, pressed: state.quote, run: () => editor.chain().focus().toggleBlockquote().run()},
+    {label: 'Link', Icon: Link, pressed: state.link, run: () => open('link')},
+    {label: 'Insert image', Icon: Image, run: () => open('image')},
+    {label: 'Insert Pokémon artwork', Icon: Target, run: () => open('sprite')},
+    {label: 'Insert item artwork', Icon: Backpack, run: () => open('item')},
+    {label: 'Insert table', Icon: Table, run: () => editor.chain().focus().insertTable({rows: 3, cols: 3, withHeaderRow: true}).run()},
+    ...(state.table ? [
+      {label: 'Add table row', Icon: Rows3, run: () => editor.chain().focus().addRowAfter().run()},
+      {label: 'Add table column', Icon: Columns3, run: () => editor.chain().focus().addColumnAfter().run()},
+      {label: 'Delete table', Icon: Trash2, run: () => editor.chain().focus().deleteTable().run()},
+    ] : []),
+    {label: 'Undo', Icon: Undo2, disabled: !state.undo, run: () => editor.chain().focus().undo().run()},
+    {label: 'Redo', Icon: Redo2, disabled: !state.redo, run: () => editor.chain().focus().redo().run()},
+  ];
+  const title = mode === 'sprite' ? 'Insert Pokémon artwork' : mode === 'item' ? 'Insert item artwork' : mode === 'image' ? 'Insert image' : 'Chapter link';
+  const results = mode === 'item'
+    ? items.data?.getAllItems.results.map(({spriteUrl, ...item}) => ({...item, image: spriteUrl})) ?? []
+    : data?.pokemonList.results ?? [];
+  const fetchingArtwork = mode === 'item' ? items.loading : loading;
+  const artworkError = mode === 'item' ? items.error : error;
+  return <>
+    <div className={styles.toolbar} role="group" aria-label="Text formatting">
+      {tools.map(({label, Icon, pressed, disabled, run}) => <button type="button" key={label} title={label} aria-label={label}
+        aria-pressed={pressed} disabled={disabled} onMouseDown={event => event.preventDefault()} onClick={run}>
+        <Icon size={17} aria-hidden="true" />
+      </button>)}
+    </div>
+    {mode && <Dialog label={title} onClose={() => setMode(undefined)} className={styles.picker}>
+      <form onSubmit={event => {event.preventDefault(); insert();}} className={styles.modalCard}>
+        <header className={styles.modalHeader}>
+          <h2>{title}</h2><button type="button" aria-label="Close" onClick={() => setMode(undefined)}><X size={18}/></button>
+        </header>
+        <label>{mode === 'item' ? 'Search items' : mode === 'sprite' ? 'Search Pokémon' : 'URL'}
+          <input data-dialog-focus value={value} onChange={event => { setValue(event.target.value); setSelected(undefined); setMessage(''); }} />
+        </label>
+        {mode === 'image' && <label>Alternative text<input value={alt} onChange={event => setAlt(event.target.value)} /></label>}
+        {catalog && <div className={styles.pokemonList}>
+          {fetchingArtwork ? <p role="status">Searching…</p> : artworkError ? <p role="alert">Could not load artwork.</p> : !results.length ? <p>No matches found.</p> :
+            results.map(pokemon => <button key={pokemon.id} type="button" aria-pressed={selected?.id === pokemon.id} disabled={!safeGuideUrl(pokemon.image, 'image')}
+              onClick={() => setSelected(pokemon)}>
+              {safeGuideUrl(pokemon.image, 'image') && <img src={assetUrl(pokemon.image)} alt="" loading="lazy" />}
+              <span>#{pokemon.id} · {pokemon.name}</span>
+            </button>)}
+        </div>}
+        {message && <p role="alert">{message}</p>}
+        <footer className={styles.modalFooter}>
+          {mode === 'link' && state.link && <button type="button" onClick={() => {
+            editor.chain().focus().extendMarkRange('link').unsetLink().run(); setMode(undefined);
+          }}>Remove link</button>}
+          <button type="submit" disabled={catalog && !selected}>Insert</button>
+        </footer>
+      </form>
+    </Dialog>}
+  </>;
 }

@@ -1,3 +1,4 @@
+import { getPokemonCatalogCounts, getRandomPokemon } from '../services/pokemonHero.service.js';
 import { invalidInput } from '../lib/input.js';
 import { prisma } from '../db/prisma.js';
 import { pokemonService } from '../services/pokemon.service.js';
@@ -33,6 +34,8 @@ export const resolvers = {
 
     getAllItems: async (_: any, args: any) => itemService.getAllItems(args),
     
+    pokemonCatalogCounts: getPokemonCatalogCounts,
+    randomPokemon: (_: unknown, args: Parameters<typeof getRandomPokemon>[0]) => getRandomPokemon(args),
     pokemonList: async (_: any, args: any) => pokemonService.pokemonList(args),
     
     pokemon: async (_: any, { id }: { id: number }) => pokemonService.pokemonDetail(id),

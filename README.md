@@ -10,7 +10,7 @@ Bách khoa Pokémon với các trang tra cứu Pokémon, chiêu thức, đặc t
 
 ## Chạy cục bộ
 
-Dùng Node.js tương thích với các gói đã khóa và một PostgreSQL phát triển có schema và dữ liệu Pokédex. Docker Compose ở thư mục gốc mô tả PostgreSQL cục bộ. Cấu hình `DATABASE_URL` và `JWT_SECRET` trong `pokedex-backend/.env` từ mẫu tương ứng.
+Dùng Node.js 22.15.0 trở lên, ưu tiên bản vá mới của Node 22 và một PostgreSQL phát triển có schema và dữ liệu Pokédex. Docker Compose ở thư mục gốc mô tả PostgreSQL cục bộ. Cấu hình `DATABASE_URL` và `JWT_SECRET` trong `pokedex-backend/.env` từ mẫu tương ứng.
 
 ```sh
 cd pokedex-backend
@@ -43,3 +43,9 @@ Frontend chạy `npm run lint`, `npm test` và `npm run build`. Backend chạy `
 - [Bảo mật](docs/SECURITY.md)
 - [Triển khai và rollback](docs/DEPLOYMENT.md)
 - [Danh sách kiểm tra phát hành](docs/RELEASE_CHECKLIST.md)
+
+- [Ghi chú bản RC đề xuất](docs/RELEASE_NOTES.md)
+
+### Kiểm kê và đồng bộ Pokémon
+
+Xem [quy trình đồng bộ và import](docs/DATA_SYNC.md), [báo cáo PostgreSQL](docs/DATABASE_AUDIT.md) và [ma trận walkthrough](docs/WALKTHROUGH_COVERAGE.md). Công cụ hỗ trợ kiểm kê chỉ đọc, lập phương án bổ sung Ability và import chương theo game/ngôn ngữ lên cơ sở dữ liệu cô lập. Legacy seed bị khóa mặc định.

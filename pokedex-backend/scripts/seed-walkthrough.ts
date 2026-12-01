@@ -1,70 +1,47 @@
 import 'dotenv/config';
-import { PrismaClient } from '@prisma/client';
-import fs from 'fs';
-import path from 'path';
-import { fileURLToPath } from 'url';
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+import { PrismaClient, Prisma } from '@prisma/client';
+import { readFile } from 'node:fs/promises';
+import { databaseTarget, requireReviewedPlan, writePlan } from './data-safety.js';
+import { classifyChapter, parseChapters } from './walkthrough-import-core.js';
 
 const prisma = new PrismaClient();
-
-interface WalkthroughSeed {
-  gameVersion: string;
-  chapterTitle: string;
-  description: string | null;
-  coverImage: string | null;
-  content: string;
-  order: number;
-  language: string;
-}
-
 async function main() {
-  console.log('🚀 Bắt đầu nạp dữ liệu Walkthrough từ file JSON...');
-
-  const jsonPath = path.join(__dirname, '../prisma/seeds/walkthroughs.json');
-  if (!fs.existsSync(jsonPath)) {
-    throw new Error(`Không tìm thấy file walkthroughs.json tại ${jsonPath}`);
+  const [mode, file, gameOrDigest, language, planFile] = process.argv.slice(2);
+  if (!file || !gameOrDigest) throw new Error('Usage: seed:walkthrough -- --dry-run <source.json> <game> <vi|en> <plan.json>, or --apply <plan.json> <sha256>');
+  const document = await readFile(file, 'utf8');
+  const input: unknown = JSON.parse(document);
+  if (mode === '--apply') {
+    const reviewed = input as { version: number; target: string; gameVersion: string; language: string; input: unknown; appends: number[] };
+    requireReviewedPlan(document, gameOrDigest, reviewed.target);
+    if (reviewed.version !== 1) throw new Error('Unsupported plan version');
+    const chapters = parseChapters(reviewed.input, reviewed.gameVersion, reviewed.language);
+    const result = await prisma.$transaction(async tx => {
+      // Serialize import and CMS writes even though the current schema has no unique position constraint.
+      await tx.$executeRaw`LOCK TABLE "Walkthrough" IN SHARE ROW EXCLUSIVE MODE`;
+      const rows = await tx.walkthrough.findMany({ where: { gameVersion: reviewed.gameVersion, language: reviewed.language } });
+      const classified = chapters.map(chapter => ({ chapter, state: classifyChapter(chapter, rows) }));
+      if (classified.some(({chapter, state}) => state === 'conflict' || (state === 'append' && !reviewed.appends.includes(chapter.order)))) {
+        throw new Error('Database differs from reviewed plan or contains administrator edits; review a new dry-run');
+      }
+      const data = classified.filter(x => x.state === 'append').map(x => x.chapter);
+      if (data.length) await tx.walkthrough.createMany({ data });
+      return { created: data.length, unchanged: chapters.length - data.length };
+    }, { isolationLevel: Prisma.TransactionIsolationLevel.Serializable });
+    console.log(JSON.stringify(result));
+    return;
   }
-
-  const walkthroughs = JSON.parse(fs.readFileSync(jsonPath, 'utf-8')) as WalkthroughSeed[];
-  console.log(`✅ Đã đọc được ${walkthroughs.length} bài hướng dẫn từ JSON.`);
-
-  let created = 0;
-  let skipped = 0;
-
-  // Idempotent by natural key. Existing rows (including user-edited CMS
-  // content) are never deleted or overwritten.
-  for (const seed of walkthroughs) {
-    const existing = await prisma.walkthrough.findFirst({
-      where: {
-        gameVersion: seed.gameVersion,
-        language: seed.language,
-        order: seed.order,
-        chapterTitle: seed.chapterTitle,
-      },
-      select: { id: true },
-    });
-
-    if (existing) {
-      skipped++;
-      continue;
-    }
-
-    await prisma.walkthrough.create({ data: seed });
-    created++;
-  }
-
-  console.log(
-    `🎉 Hoàn tất: thêm ${created} chương mới, giữ nguyên ${skipped} chương đã tồn tại.`
-  );
-}
-
-main()
-  .catch((e) => {
-    console.error('❌ Lỗi khi nạp dữ liệu walkthrough:', e);
-    process.exitCode = 1;
-  })
-  .finally(async () => {
-    await prisma.$disconnect();
+  if (mode !== '--dry-run' || !language || !planFile) throw new Error('Specify --dry-run and the game, language and plan path');
+  const chapters = parseChapters(input, gameOrDigest, language);
+  const rows = await prisma.$transaction(async tx => {
+    await tx.$executeRaw`SET TRANSACTION READ ONLY`;
+    return tx.walkthrough.findMany({ where: { gameVersion: gameOrDigest, language } });
   });
+  const results = chapters.map(chapter => ({order: chapter.order, state: classifyChapter(chapter, rows)}));
+  await writePlan(planFile, { version: 1, target: databaseTarget(), gameVersion: gameOrDigest, language, input,
+    appends: results.filter(x => x.state === 'append').map(x => x.order), results });
+}
+main().catch(error => {
+  console.error(error instanceof Prisma.PrismaClientKnownRequestError || error instanceof Prisma.PrismaClientInitializationError
+    ? 'Database operation failed. Check local configuration.' : (error as Error).message);
+  process.exitCode = 1;
+}).finally(() => prisma.$disconnect());

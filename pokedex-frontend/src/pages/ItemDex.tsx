@@ -1,207 +1,105 @@
-import { CollectionState, CollectionSkeleton } from '../components/common/CollectionState';
-import { Dialog } from '../components/common/Dialog';
-import { useState } from 'react';
 import { gql, useQuery } from '@apollo/client';
-import { ShoppingBag, Search, X, HelpCircle, ShieldAlert } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
-import { Item } from '../types';
-import { useDebounce } from '../hooks/useDebounce';
-import { assetUrl } from '../lib/apiConfig';
+import { Backpack, LayoutGrid, List, ShoppingBag } from 'lucide-react';
+import { useMemo, useState } from 'react';
+import { CollectionState } from '../components/common/CollectionState';
+import {
+  CatalogState, DetailDrawer, DetailSection, EncyclopediaHero, EncyclopediaPage, ResultTransition, EntryHeading, FilterSelect,
+  Label, LoadMore, Results, SearchInput, Sprite, StatDisplay, ViewToggle, encyclopediaStyles as ui,
+} from '../features/encyclopedia/Encyclopedia';
+import { catalogLimit, catalogSearch, cleanText } from '../features/encyclopedia/catalog';
 import { capitalizeSlug } from '../lib/utils';
+import type { Item } from '../types';
 import styles from '../styles/pages/ItemDex.module.scss';
 
-const GET_ALL_ITEMS = gql`
-  query GetAllItems($search: String, $limit: Int, $offset: Int) {
-    getAllItems(search: $search, limit: $limit, offset: $offset) {
-      results { id name cost flingPower flingEffect category pocket flavorText effect spriteUrl }
-      totalCount
-    }
-  }
-`;
-
-const GET_ITEM_COUNT = gql`
-  query GetItemCount {
-    getAllItems(limit: 0) { totalCount }
-  }
-`;
-
-const GET_ITEM_CATEGORIES = gql`
-  query GetItemCategories($limit: Int!) {
+const GET_ITEMS = gql`
+  query GetItemCatalog($limit: Int!) {
     getAllItems(limit: $limit) {
-      results { category }
+      totalCount
+      results { id name category pocket flavorText spriteUrl }
+    }
+  }
+`;
+const GET_ITEM_DETAIL = gql`
+  query GetItemCatalogDetail($search: String!, $limit: Int!) {
+    getAllItems(search: $search, limit: $limit) {
+      results { id name cost flingPower flingEffect effect }
     }
   }
 `;
 
-const fmt = capitalizeSlug;
-const disp = (v: any) => (v===null||v===undefined||v===0||v==='') ? '-' : v;
+const modes = [{ value: 'grid', label: 'Grid', icon: LayoutGrid }, { value: 'list', label: 'List', icon: List }] as const;
+const pageSize = 30;
+
+function ItemDetail({ item }: { item: Item }) {
+  const { data, loading, error } = useQuery<{ getAllItems: { results: Item[] } }>(GET_ITEM_DETAIL, {
+    variables: { search: item.name, limit: catalogLimit },
+  });
+  const details = data?.getAllItems.results.find(entry => entry.id === item.id);
+  const description = cleanText(item.flavorText);
+  const effect = cleanText(details?.effect);
+  return <>
+    <StatDisplay entries={[
+      { label: 'Category', value: item.category ? capitalizeSlug(item.category) : null },
+      { label: 'Bag pocket', value: item.pocket ? capitalizeSlug(item.pocket) : null },
+      ...(details ? [
+        { label: 'Recorded price', value: details.cost == null ? null : `¥${details.cost.toLocaleString()}` },
+        { label: 'Fling power', value: details.flingPower },
+        { label: 'Fling effect', value: details.flingEffect ? capitalizeSlug(details.flingEffect) : null },
+      ] : []),
+    ]} />
+    {description && <DetailSection title="Game description"><p>{description}</p></DetailSection>}
+    {effect && <DetailSection title="Effect"><p>{effect}</p></DetailSection>}
+    {loading && <p className={ui.muted} role="status">Loading item details…</p>}
+    {error && <CollectionState kind="error">Could not load item details.</CollectionState>}
+    {!error && !loading && !description && !effect && <DetailSection title="Description"><p>No description or effect is recorded.</p></DetailSection>}
+  </>;
+}
 
 export default function ItemDex() {
-  const [searchTerm, setSearchTerm] = useState('');
+  const [search, setSearch] = useState('');
   const [category, setCategory] = useState('');
-  const [categoryLimit, setCategoryLimit] = useState(30);
-  const debouncedSearch = useDebounce(searchTerm, 500);
-  const [selectedItem, setSelectedItem] = useState<Item|null>(null);
-  const [drawerOpen, setDrawerOpen] = useState(false);
+  const [mode, setMode] = useState<'grid' | 'list'>('grid');
+  const [limit, setLimit] = useState(pageSize);
+  const [selected, setSelected] = useState<Item>();
+  const { data, loading, error } = useQuery<{ getAllItems: { totalCount: number; results: Item[] } }>(GET_ITEMS, { variables: { limit: catalogLimit } });
+  const catalog = data?.getAllItems;
+  const capped = Boolean(catalog && catalog.results.length < catalog.totalCount);
+  const categories = useMemo(() => [...new Set((catalog?.results ?? []).flatMap(item => item.category ? [item.category] : []))].sort(), [catalog]);
+  const filtered = useMemo(() => (catalog?.results ?? []).filter(item =>
+    item.name.toLowerCase().includes(catalogSearch(search)) && (!category || item.category === category),
+  ), [catalog, search, category]);
+  const rows = filtered.slice(0, limit);
 
-  const limit = 30;
-  const { data: countData } = useQuery<{ getAllItems: { totalCount: number } }>(GET_ITEM_COUNT);
-  const itemCount = countData?.getAllItems.totalCount ?? 0;
-  const { data: categoriesData } = useQuery<{ getAllItems: { results: Pick<Item, 'category'>[] } }>(GET_ITEM_CATEGORIES, {
-    skip: !itemCount,
-    variables: { limit: itemCount },
-  });
-  const categories = Array.from(new Set(
-    categoriesData?.getAllItems.results.flatMap(({ category: name }) => name ? [name] : []) ?? [],
-  )).sort();
-  const { data, loading, error, fetchMore } = useQuery<{getAllItems:{results:Item[];totalCount:number}}>(GET_ALL_ITEMS, {
-    variables: { search: debouncedSearch, limit: category ? Math.max(itemCount, limit) : limit, offset: 0 },
-  });
-
-  const results = data?.getAllItems?.results ?? [];
-  const categoryMatches = category ? results.filter((item) => item.category === category) : results;
-  const list = category ? categoryMatches.slice(0, categoryLimit) : categoryMatches;
-  const total = category ? categoryMatches.length : (data?.getAllItems.totalCount ?? 0);
-  const hasMore = list.length > 0 && list.length < total;
-
-  const loadMore = () => {
-    if (category) {
-      setCategoryLimit((visible) => visible + limit);
-      return;
-    }
-    fetchMore({ variables:{ offset:results.length },
-      updateQuery:(prev,{fetchMoreResult})=>{
-        if (!fetchMoreResult) return prev;
-        return { getAllItems:{ ...prev.getAllItems, results:[...prev.getAllItems.results,...fetchMoreResult.getAllItems.results] } };
-      }
-    });
-  };
-
-  return (
-    <div className={styles.container}>
-      <div className={styles.header}>
-        <h1 className={styles.title}><ShoppingBag/> Item Dex</h1>
-        <p className={styles.desc}>Explore key objects, healing potions, held battle equipment, and bag categories.</p>
-      </div>
-
-      <div className={styles.controls}>
-        <div className={styles.searchContainer}>
-          <Search className={styles.searchIcon} size={16} aria-hidden="true" />
-          <input className={styles.searchInput} type="search" aria-label="Search items" placeholder="Search items..."
-            value={searchTerm} onChange={(event) => { setSearchTerm(event.target.value); setCategoryLimit(limit); }} />
-        </div>
-        <label className={styles.categoryFilter}>
-          <span>Category</span>
-          <select value={category} onChange={(event) => { setCategory(event.target.value); setCategoryLimit(limit); }}>
-            <option value="">All categories</option>
-            {categories.map((name) => <option key={name} value={name}>{fmt(name)}</option>)}
-          </select>
-        </label>
-      </div>
-
-      {!loading && !error && <span className={styles.infoLabel}>{total} Items found</span>}
-
-      {error ? (
-        <CollectionState kind="error">Could not load items. Please try again.</CollectionState>
-      ) : loading && list.length===0 ? (
-        <div className={styles.grid}>
-          <CollectionSkeleton />
-        </div>
-      ) : (
-        <>
-          <div className={styles.grid}>
-            <AnimatePresence mode="popLayout">
-              {list.map((item)=>(
-                <motion.button type="button" aria-haspopup="dialog" key={item.id} className={styles.itemCard}
-                  onClick={()=>{setSelectedItem(item);setDrawerOpen(true);}}>
-                  <span className={styles.itemSpriteWrap}>
-                    {item.spriteUrl
-                      ? <img className={styles.itemSprite} src={assetUrl(item.spriteUrl)} alt="" loading="lazy"/>
-                      : <ShoppingBag size={20} className={styles.itemPlaceholderIcon}/>}
-                  </span>
-                  <span className={styles.itemInfo}>
-                    <span className={styles.itemName}>{fmt(item.name)}</span>
-                    <span className={styles.itemDesc}>{item.flavorText?.trim() || 'Data unavailable for this version.'}</span>
-                  </span>
-                </motion.button>
-              ))}
-            </AnimatePresence>
-            {!loading && list.length===0 && (
-              <CollectionState kind="empty">No items match your search.</CollectionState>
-            )}
-          </div>
-          {!loading && hasMore && (
-            <div className={styles.loadMoreContainer}>
-              <button className={styles.loadMoreBtn} onClick={loadMore}>Load More Items</button>
-            </div>
-          )}
-        </>
-      )}
-
-      {/* Detail Drawer */}
-      <AnimatePresence>
-        {drawerOpen && selectedItem && (
-          <Dialog placement="viewport" label="Item details" onClose={() => setDrawerOpen(false)}>
-            <motion.div className={styles.drawerOverlay} initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setDrawerOpen(false)}/>
-            <motion.div className={styles.drawerSheet} initial={{x:'100%'}} animate={{x:0}} exit={{x:'100%'}} transition={{type:'spring',damping:26,stiffness:200}}>
-              <div className={styles.drawerHeader}>
-                <div>
-                  <div className={styles.drawerTitle}>{fmt(selectedItem.name)}</div>
-                  <div className={styles.drawerSub}>Item</div>
-                </div>
-                <button type="button" aria-label="Close dialog" className={styles.closeBtn} onClick={()=>setDrawerOpen(false)}><X size={16}/></button>
-              </div>
-              <div className={styles.drawerBody}>
-                {selectedItem.spriteUrl && (
-                  <div className={styles.spriteBlock}>
-                    <img src={assetUrl(selectedItem.spriteUrl)} alt={selectedItem.name}/>
-                  </div>
-                )}
-
-                {/* Specs */}
-                <div className={styles.specsGrid}>
-                  <div className={styles.specTile}>
-                    <span className={styles.specLabel}>Category</span>
-                    <span className={styles.specValue}>{disp(selectedItem.category?.replace(/-/g,' '))}</span>
-                  </div>
-                  <div className={styles.specTile}>
-                    <span className={styles.specLabel}>Bag Pocket</span>
-                    <span className={styles.specValue}>{disp(selectedItem.pocket?.replace(/-/g,' '))}</span>
-                  </div>
-                </div>
-
-                <div className={`${styles.specsGrid} ${styles.threeCol}`}>
-                  <div className={styles.specTile}>
-                    <span className={styles.specLabel}>Cost</span>
-                    <span className={styles.specValue}>{selectedItem.cost ? `${selectedItem.cost} ¥` : '-'}</span>
-                  </div>
-                  <div className={styles.specTile}>
-                    <span className={styles.specLabel}>Fling Pwr</span>
-                    <span className={styles.specValue}>{disp(selectedItem.flingPower)}</span>
-                  </div>
-                  <div className={styles.specTile}>
-                    <span className={styles.specLabel}>Fling FX</span>
-                    <span className={styles.specValue}>{disp(selectedItem.flingEffect?.replace(/-/g,' '))}</span>
-                  </div>
-                </div>
-
-                {selectedItem.flavorText?.trim() && (
-                  <div className={styles.detailCard}>
-                    <div className={styles.cardHead}>Game Description</div>
-                    <div className={styles.cardContent}>{selectedItem.flavorText}</div>
-                  </div>
-                )}
-                {selectedItem.effect?.trim() && (
-                  <div className={styles.detailCard}>
-                    <div className={styles.cardHead}>Effect</div>
-                    <div className={styles.cardContent}>{selectedItem.effect}</div>
-                  </div>
-                )}
-              </div>
-            </motion.div>
-          </Dialog>
-        )}
-      </AnimatePresence>
+  return <EncyclopediaPage accent="item">
+    <EncyclopediaHero eyebrow="Bag inventory" title="Item Dex" description="Browse item sprites, bag categories and recorded effects." count={catalog?.totalCount} unit="items" icon={Backpack} />
+    <div className={ui.toolbar} role="search" aria-label="Item filters">
+      <SearchInput label="Search items" value={search} onChange={value => { setSearch(value); setLimit(pageSize); }} />
+      <FilterSelect label="Category" value={category} onChange={value => { setCategory(value); setLimit(pageSize); }}>
+        <option value="">All categories</option>{categories.map(value => <option key={value} value={value}>{capitalizeSlug(value)}</option>)}
+      </FilterSelect>
+      <ViewToggle value={mode} onChange={setMode} options={modes} />
     </div>
-  );
+    {!loading && !error && !capped && <Results total={filtered.length} visible={rows.length} unit="matching items" />}
+    {capped ? <CollectionState kind="error">Complete item filtering is unavailable because the catalog exceeds the API limit.</CollectionState> :
+      <CatalogState loading={loading} error={!!error} empty={!rows.length} noun="items">
+        <ResultTransition identity={`${mode}:${category}`}>
+          <div className={`${ui.grid} ${mode === 'list' ? ui.list : styles.grid}`} data-view={mode}>
+            {rows.map(item => <button type="button" key={item.id} aria-haspopup="dialog" className={`${ui.entry} ${styles.card}`} onClick={() => setSelected(item)}>
+              <span className={styles.itemArt}><Sprite src={item.spriteUrl} fallback={ShoppingBag} pixel /></span>
+              <span className={styles.itemText}>
+                <EntryHeading>{capitalizeSlug(item.name)}</EntryHeading>
+                {item.category && <Label>{capitalizeSlug(item.category)}</Label>}
+                <span className={ui.summary}>{cleanText(item.flavorText) ?? 'No game description recorded.'}</span>
+              </span>
+            </button>)}
+          </div>
+        </ResultTransition>
+        {rows.length < filtered.length && <LoadMore onClick={() => setLimit(value => value + pageSize)} />}
+      </CatalogState>}
+    <DetailDrawer accent="item" label="Item details" title={selected && capitalizeSlug(selected.name)} onClose={() => setSelected(undefined)}
+      artwork={selected && <span className={styles.drawerSprite}><Sprite src={selected.spriteUrl} fallback={ShoppingBag} pixel /></span>}
+      metadata={selected?.category && <Label>{capitalizeSlug(selected.category)}</Label>}>
+      {selected && <ItemDetail key={selected.id} item={selected} />}
+    </DetailDrawer>
+  </EncyclopediaPage>;
 }

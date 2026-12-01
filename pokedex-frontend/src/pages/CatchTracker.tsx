@@ -1,782 +1,155 @@
-import { Dialog } from '../components/common/Dialog';
-import React, { useState, useMemo, useCallback, useEffect, useRef } from 'react';
-import { gql, useQuery } from '@apollo/client';
+import { useQuery } from '@apollo/client';
+import { Check, ChevronDown, CircleDot, Eye, MoreHorizontal, Sparkles } from 'lucide-react';
+import { memo, useMemo, useRef, useState } from 'react';
+import { GENERATION_VERSIONS, getRegionAndGame } from '../App';
+import GameVersionSelector from '../components/GameVersionSelector';
+import { ConfirmDialog } from '../components/common/ConfirmDialog';
 import {
-  Sparkles,
-  CheckCircle2,
-  RotateCcw,
-  CheckSquare,
-  Search,
-  Eye,
-  Settings,
-  AlertTriangle,
-  ChevronDown,
-  X
-} from 'lucide-react';
-import { CollectionState } from '../components/common/CollectionState';
-import { PokemonListItem } from '../types';
-import { useTeamStore } from '../lib/teamStore';
+  CatalogState, EncyclopediaHero, EncyclopediaPage, FilterSelect, Label, LoadMore,
+  Results, ResultTransition, SearchInput, TypeBadge, ViewToggle, encyclopediaStyles as ui,
+} from '../features/encyclopedia/Encyclopedia';
+import { catalogSearch } from '../features/encyclopedia/catalog';
+import { PokemonDetailDialog } from '../features/pokemon-detail/PokemonDetailDialog';
+import { detailName } from '../features/pokemon-detail/detailData';
+import { CollectionMeter, TrainerArt, formatPercent, formLabel } from '../features/trainer-tools/TrainerTools';
+import { collectionProgress } from '../features/trainer-tools/collection';
 import { useCatchStore } from '../lib/catchStore';
-import { VERSION_COLORS, GENERATION_VERSIONS, getRegionAndGame } from '../App';
-import PokeDetail from '../components/PokeDetail';
-import { formatSpeciesId, TYPE_COLORS, cn, getTypeBadgeStyle } from '../lib/utils';
-import { useColorMode } from '../main';
-import { assetUrl } from '../lib/apiConfig';
+import { useTeamStore } from '../lib/teamStore';
+import { formatSpeciesId, getTypeBadgeColor } from '../lib/utils';
+import { GET_POKEMON_LIST } from '../services/graphql/pokemon.queries';
+import type { PokemonListItem } from '../types';
+import { TYPE_LIST } from '../utils/typeMatchups';
 import styles from '../styles/pages/CatchTracker.module.scss';
+import type { CSSProperties } from 'react';
 
-const GET_POKEMON_LIST = gql`
-  query GetPokemonList($limit: Int, $offset: Int, $search: String, $type: String, $gen: Int, $ids: [Int!], $region: String, $game: String) {
-    pokemonList(limit: $limit, offset: $offset, search: $search, type: $type, gen: $gen, ids: $ids, region: $region, game: $game) {
-      results { id name types image shinyImage category regionalNumber speciesId }
-      totalCount
-    }
-  }
-`;
+const chunk = 40;
+const modes = [
+  { value: 'all', label: 'All Pokémon' }, { value: 'caught', label: 'Caught' },
+  { value: 'uncaught', label: 'Uncaught' }, { value: 'shiny', label: 'Shiny' },
+] as const;
+type Mode = typeof modes[number]['value'];
+type Catalog = { pokemonList: { results: PokemonListItem[]; totalCount: number } };
 
-
-
-
-// ── OPTIMIZED CHILD CARD COMPONENT (React.memo) ──
-interface TrackerCardProps {
-  pokemon: PokemonListItem;
-  isCaught: boolean;
-  isShiny: boolean;
-  isShinyMode: boolean;
-  onToggleCaught: (id: number) => void;
-  onToggleShiny: (id: number) => void;
-  onViewDetails: (id: number) => void;
-}
-
-const TrackerCard = React.memo<TrackerCardProps>(({
-  pokemon,
-  isCaught,
-  isShiny,
-  isShinyMode,
-  onToggleCaught,
-  onToggleShiny,
-  onViewDetails
-}) => {
-  const primaryType = pokemon.types[0] || 'normal';
-  const isMarked = isCaught || isShiny;
-  const imageUrl = assetUrl((isShinyMode || isShiny) && pokemon.shinyImage ? pokemon.shinyImage : pokemon.image);
-
-  return (
-    <div
-      className={`${styles.trackerCard} ${isShiny ? styles.shiny : isCaught ? styles.caught : ''}`}
-      style={{ '--primary-color': TYPE_COLORS[primaryType], '--primary-color-glow': `color-mix(in srgb, ${TYPE_COLORS[primaryType]} 18%, transparent)` } as React.CSSProperties}
-      onClick={() => {
-        if (isCaught || isShiny) {
-          onViewDetails(pokemon.id);
-        } else {
-          onToggleCaught(pokemon.id);
-        }
-      }}
-    >
-      {/* Action buttons (top-right corner) */}
-      <div className={styles.cardActions}>
-        {/* Shiny Toggler (Gold Star) */}
-        <button
-          className={`${styles.actionIconBtn} ${styles.shinyBtn} ${isShiny ? styles.active : ''}`}
-          onClick={(e) => {
-            e.stopPropagation();
-            onToggleShiny(pokemon.id);
-          }}
-          aria-label={`Shiny ${pokemon.name}`} aria-pressed={isShiny}
-        >
-          <Sparkles size={14} />
-        </button>
-
-        {/* Caught Toggler (Check icon) */}
-        <button
-          className={`${styles.actionIconBtn} ${styles.caughtBtn} ${isCaught ? styles.active : ''}`}
-          onClick={(e) => {
-            e.stopPropagation();
-            onToggleCaught(pokemon.id);
-          }}
-          aria-label={`Caught ${pokemon.name}`} aria-pressed={isCaught}
-        >
-          <CheckCircle2 size={14} />
-        </button>
-      </div>
-
-      {/* Pokémon Circle container */}
-      <div className={`${styles.spriteCircle} ${isShiny ? styles.shiny : isCaught ? styles.caught : ''}`}>
-        <img
-          src={imageUrl || undefined} width={96} height={96}
-          alt={pokemon.name}
-          loading="lazy"
-          decoding="async"
-          className={`${styles.sprite} ${isMarked ? styles.active : ''}`}
-        />
-      </div>
-
-      {/* Dex ID */}
-      <span className={`${styles.pkId} ${isShiny ? styles.shiny : isCaught ? styles.caught : ''}`}>
-        {pokemon.regionalNumber !== undefined && pokemon.regionalNumber !== null
-          ? pokemon.regionalNumber.toString().padStart(3, '0')
-          : formatSpeciesId(pokemon.speciesId || pokemon.id)}
-      </span>
-
-      {/* Name */}
-      <h3 className={`${styles.pkName} ${isMarked ? styles.active : ''}`}>
-        {pokemon.name} {isShiny && '✨'}
-      </h3>
-
-      {/* Types Chips */}
-      <div className={styles.typesRow}>
-        {pokemon.types.map((type) => (
-          <span
-            key={type}
-            className={styles.typeChip}
-            style={isMarked ? {
-              ...getTypeBadgeStyle(type),
-              borderColor: 'transparent'
-            } : {}}
-          >
-            {type}
-          </span>
-        ))}
-      </div>
-
-      {/* Eye icon trigger */}
-      <button type="button"
-        className={styles.eyeIcon}
-        onClick={(e) => {
-          e.stopPropagation();
-          onViewDetails(pokemon.id);
-        }}
-        aria-label={`View ${pokemon.name} details`}
-      >
-        <Eye size={16} />
-      </button>
-    </div>
-  );
-}, (prev, next) => {
-  return prev.pokemon === next.pokemon &&
-         prev.isCaught === next.isCaught &&
-         prev.isShiny === next.isShiny &&
-         prev.isShinyMode === next.isShinyMode;
-});
-
-// ── MAIN CATCH TRACKER COMPONENT ──
-export default function CatchTracker() {
-  const { mode } = useColorMode();
-  const isDark = mode === 'dark';
-
-  // Zustand Store variables
-  const caughtPokemonIds = useCatchStore(state => state.caughtPokemonIds);
-  const shinyPokemonIds = useCatchStore(state => state.shinyPokemonIds);
+const TrackerCard = memo(function TrackerCard({ pokemon, caught, shiny, showShiny, onDetails }: {
+  pokemon: PokemonListItem; caught: boolean; shiny: boolean; showShiny: boolean; onDetails: (id: number) => void;
+}) {
   const toggleCaught = useCatchStore(state => state.toggleCaught);
   const toggleShiny = useCatchStore(state => state.toggleShiny);
-  const markAllCaught = useCatchStore(state => state.markAllCaught);
-  const resetAll = useCatchStore(state => state.resetAll);
-
-  const selectedVersion = useTeamStore(state => state.selectedVersion);
-  const setSelectedVersion = useTeamStore(state => state.setSelectedVersion);
-  const isShinyMode = useTeamStore(state => state.isShinyMode);
-
-  // Local filtering states
-  const [search, setSearch] = useState('');
-  const [typeFilter, setTypeFilter] = useState('');
-  const [hideCaught, setHideCaught] = useState(false);
-  const [selectedId, setSelectedId] = useState<number | null>(null);
-
-  // Dynamic chunk rendering limit to guarantee instant page load (infinite scrolling)
-  const [visibleLimit, setVisibleLimit] = useState(40);
-
-  // Custom Select Dropdowns State & Refs
-  const [isVersionOpen, setIsVersionOpen] = useState(false);
-  const [isTypeOpen, setIsTypeOpen] = useState(false);
-
-  const versionRef = useRef<HTMLDivElement>(null);
-  const typeRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
-      if (versionRef.current && !versionRef.current.contains(event.target as Node)) {
-        setIsVersionOpen(false);
-      }
-      if (typeRef.current && !typeRef.current.contains(event.target as Node)) {
-        setIsTypeOpen(false);
-      }
-    }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, []);
-
-  const activeVersionLabel = useMemo(() => {
-    if (selectedVersion === 'ALL') return 'ALL VERSIONS';
-    for (const gen of GENERATION_VERSIONS) {
-      for (const row of gen.rows) {
-        for (const game of row.games) {
-          if (game.name === selectedVersion) {
-            return game.label;
-          }
-        }
-      }
-    }
-    return selectedVersion;
-  }, [selectedVersion]);
-
-  // Confirmations
-  const [confirmMarkAllOpen, setConfirmMarkAllOpen] = useState(false);
-  const [confirmResetOpen, setConfirmResetOpen] = useState(false);
-
-  // Caching sets for performance
-  const caughtSet = useMemo(() => new Set(caughtPokemonIds), [caughtPokemonIds]);
-  const shinySet = useMemo(() => new Set(shinyPokemonIds), [shinyPokemonIds]);
-
-  const { region: rawRegion, game: rawGame } = getRegionAndGame(selectedVersion);
-  const queryRegion = rawRegion !== 'ALL' ? rawRegion : undefined;
-  const queryGame = rawGame !== 'ALL' ? rawGame : undefined;
-
-  // GraphQL query fetching listing data (cached in apollo for efficiency)
-  const { data, loading, error } = useQuery<{
-    pokemonList: { results: PokemonListItem[]; totalCount: number };
-  }>(GET_POKEMON_LIST, {
-    variables: {
-      limit: 1025,
-      offset: 0,
-      search,
-      type: typeFilter,
-      region: queryRegion,
-      game: queryGame
-    },
-  });
-
-  const pokemonList = data?.pokemonList?.results || [];
-  const totalCount = data?.pokemonList?.totalCount || 0;
-
-  // Reset rendering limit when filter options change
-  useEffect(() => {
-    setVisibleLimit(40);
-  }, [search, typeFilter, hideCaught, selectedVersion]);
-
-  // Infinite Scroll Listener
-  useEffect(() => {
-    const handleScroll = () => {
-      const scrollPos = window.innerHeight + window.scrollY;
-      const threshold = document.documentElement.scrollHeight - 300;
-      if (scrollPos >= threshold) {
-        setVisibleLimit((prev) => Math.min(prev + 40, pokemonList.length));
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, [pokemonList.length]);
-
-  const handleToggleCaught = useCallback((id: number) => {
-    toggleCaught(id);
-  }, [toggleCaught]);
-
-  const handleToggleShiny = useCallback((id: number) => {
-    toggleShiny(id);
-  }, [toggleShiny]);
-
-  const handleViewDetails = useCallback((id: number) => {
-    setSelectedId(id);
-  }, []);
-
-  // Filter local logic
-  const filteredList = useMemo(() => {
-    return pokemonList.filter((p) => {
-      if (hideCaught && caughtSet.has(p.id)) return false;
-      return true;
-    });
-  }, [pokemonList, hideCaught, caughtSet]);
-
-  // Compute visible subset
-  const visibleList = useMemo(() => {
-    return filteredList.slice(0, visibleLimit);
-  }, [filteredList, visibleLimit]);
-
-  // Progress Calculations
-  const totalPokemon = 1025;
-  const nationalProgress = Math.min(100, Math.round((caughtPokemonIds.length / totalPokemon) * 100)) || 0;
-  const nationalShinyProgress = Math.min(100, Math.round((shinyPokemonIds.length / totalPokemon) * 100)) || 0;
-
-  const visiblePokemonIds = useMemo(() => pokemonList.map(p => p.id), [pokemonList]);
-  
-  const caughtInActiveFilter = useMemo(() => {
-    return visiblePokemonIds.filter(id => caughtSet.has(id)).length;
-  }, [visiblePokemonIds, caughtSet]);
-
-  const shinyInActiveFilter = useMemo(() => {
-    return visiblePokemonIds.filter(id => shinySet.has(id)).length;
-  }, [visiblePokemonIds, shinySet]);
-
-  const localTotal = totalCount || 1;
-  const localProgress = Math.min(100, Math.round((caughtInActiveFilter / localTotal) * 100)) || 0;
-  const localShinyProgress = Math.min(100, Math.round((shinyInActiveFilter / localTotal) * 100)) || 0;
-
-  const handleMarkAllConfirm = () => {
-    markAllCaught(visiblePokemonIds);
-    setConfirmMarkAllOpen(false);
-  };
-
-  const handleResetConfirm = () => {
-    resetAll();
-    setConfirmResetOpen(false);
-  };
-
-  return (
-    <div className={styles.container}>
-      
-      {/* Progress Header Card */}
-      <div className={`${styles.progressCard} ${isDark ? styles.dark : styles.light}`}>
-        <div className={styles.trackerHeader}>
-          <div>
-            <h1 className={styles.title}>
-              <CheckSquare className={styles.pokeballIcon} />
-              Living Dex Shiny Tracker
-            </h1>
-            <p className={styles.desc}>
-              Keep track of your normal and rare shiny catches. Click the card to mark Caught, click the star to mark Shiny!
-            </p>
-          </div>
-
-          {/* Action buttons */}
-          <div className={styles.actions}>
-            <button
-              className={`${styles.actionBtn} ${styles.primary}`}
-              disabled={pokemonList.length === 0}
-              onClick={() => setConfirmMarkAllOpen(true)}
-            >
-              <CheckSquare size={14} />
-              Mark Current As Caught
-            </button>
-            
-            <button
-              className={`${styles.actionBtn} ${styles.danger}`}
-              onClick={() => setConfirmResetOpen(true)}
-            >
-              <RotateCcw size={14} />
-              Reset All Progress
-            </button>
-          </div>
-        </div>
-
-        {/* Dual Progress Bars */}
-        <div className={`${styles.progressRow} ${selectedVersion !== 'ALL' ? styles.dual : ''}`}>
-          
-          {/* National Progress */}
-          <div className={styles.progressGroup}>
-            <span className={styles.sectionTitle}>National Living Dex Progress</span>
-
-            {/* Regular */}
-            <div className={styles.progressItem}>
-              <div className={styles.labelRow}>
-                <span className={styles.label}>
-                  <CheckCircle2 size={13} style={{ color: 'var(--status-success)' }} />
-                  Regular Dex Progress
-                </span>
-                <span className={styles.value} style={{ color: 'var(--status-success)' }}>
-                  Caught: {caughtPokemonIds.length} / {totalPokemon} ({nationalProgress}%)
-                </span>
-              </div>
-              <div className={styles.barBg} role="progressbar" aria-label="National caught Pokémon" aria-valuenow={nationalProgress}>
-                <div className={`${styles.barFill} ${styles.caught}`} style={{ width: `${nationalProgress}%` }} />
-              </div>
-            </div>
-
-            {/* Shiny */}
-            <div className={styles.progressItem}>
-              <div className={styles.labelRow}>
-                <span className={styles.label}>
-                  <Sparkles size={13} style={{ color: 'var(--status-warning)' }} />
-                  Shiny Dex Progress
-                </span>
-                <span className={styles.value} style={{ color: 'var(--status-warning)' }}>
-                  Shiny: {shinyPokemonIds.length} / {totalPokemon} ({nationalShinyProgress}%)
-                </span>
-              </div>
-              <div className={styles.barBg} role="progressbar" aria-label="National Shiny Pokémon" aria-valuenow={nationalShinyProgress}>
-                <div className={`${styles.barFill} ${styles.shiny}`} style={{ width: `${nationalShinyProgress}%` }} />
-              </div>
-            </div>
-          </div>
-
-          {/* Regional Progress */}
-          {selectedVersion !== 'ALL' && (
-            <div className={styles.progressGroup}>
-              <span className={styles.sectionTitle}>{selectedVersion} Regional Progress</span>
-
-              {/* Regional Regular */}
-              <div className={styles.progressItem}>
-                <div className={styles.labelRow}>
-                  <span className={styles.label}>
-                    <CheckCircle2 size={13} style={{ color: 'var(--status-success)' }} />
-                    Regional Regular Dex
-                  </span>
-                  <span className={styles.value} style={{ color: 'var(--status-success)' }}>
-                    Caught: {caughtInActiveFilter} / {localTotal} ({localProgress}%)
-                  </span>
-                </div>
-                <div className={styles.barBg} role="progressbar" aria-label="Regional caught Pokémon" aria-valuenow={localProgress}>
-                  <div className={`${styles.barFill} ${styles.caught}`} style={{ width: `${localProgress}%` }} />
-                </div>
-              </div>
-
-              {/* Regional Shiny */}
-              <div className={styles.progressItem}>
-                <div className={styles.labelRow}>
-                  <span className={styles.label}>
-                    <Sparkles size={13} style={{ color: 'var(--status-warning)' }} />
-                    Regional Shiny Dex
-                  </span>
-                  <span className={styles.value} style={{ color: 'var(--status-warning)' }}>
-                    Shiny: {shinyInActiveFilter} / {localTotal} ({localShinyProgress}%)
-                  </span>
-                </div>
-                <div className={styles.barBg} role="progressbar" aria-label="Regional Shiny Pokémon" aria-valuenow={localShinyProgress}>
-                  <div className={`${styles.barFill} ${styles.shiny}`} style={{ width: `${localShinyProgress}%` }} />
-                </div>
-              </div>
-            </div>
-          )}
-
-        </div>
+  const name = detailName(pokemon.name);
+  const form = formLabel(pokemon.name, pokemon.id, pokemon.speciesId);
+  return <article className={styles.card} aria-label={name} data-caught={caught} data-shiny={shiny}
+    style={{ '--tracker-type': getTypeBadgeColor(pokemon.types[0]) } as CSSProperties}>
+    <div className={styles.cardTop}>
+      <small>{formatSpeciesId(pokemon.speciesId || pokemon.id)}</small>
+      <div>
+        <button type="button" aria-label={`Caught ${name}`} aria-pressed={caught} onClick={() => toggleCaught(pokemon.id)} title={caught ? 'Mark as uncaught' : 'Mark as caught'}><Check size={16} aria-hidden="true" /></button>
+        <button type="button" aria-label={`Shiny ${name}`} aria-pressed={shiny} onClick={() => toggleShiny(pokemon.id)} title={shiny ? 'Unmark Shiny' : 'Mark Shiny'}><Sparkles size={16} aria-hidden="true" /></button>
       </div>
-
-      {/* Filter Card */}
-      <div className={styles.filterCard}>
-        <div className={styles.filterRow}>
-          
-          {/* Game version dropdown */}
-          <div className={styles.formGroup} ref={versionRef}>
-            <span className={styles.inputLabel}>Game Version</span>
-            <div className={styles.customSelectContainer}>
-              <button
-                type="button"
-                className={cn(
-                  styles.customSelectTrigger,
-                  isVersionOpen && styles.active,
-                  selectedVersion === 'ALL' && styles.isPlaceholder
-                )}
-                onClick={() => {
-                  setIsVersionOpen(!isVersionOpen);
-                  setIsTypeOpen(false);
-                }}
-                aria-label="Filter by Game Version"
-              >
-                <span className={styles.triggerText}>{activeVersionLabel}</span>
-                <div className={styles.triggerActions}>
-                  {selectedVersion !== 'ALL' && (
-                    <span
-                      role="button"
-                      tabIndex={0}
-                      className={styles.clearButton}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setSelectedVersion('ALL');
-                        setIsVersionOpen(false);
-                      }}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" || e.key === " ") {
-                          e.stopPropagation();
-                          setSelectedVersion('ALL');
-                          setIsVersionOpen(false);
-                        }
-                      }}
-                      aria-label="Clear Game Version Filter"
-                    >
-                      <X size={14} />
-                    </span>
-                  )}
-                  <ChevronDown
-                    size={16}
-                    className={cn(styles.arrowIcon, isVersionOpen && styles.rotated)}
-                  />
-                </div>
-              </button>
-
-              {isVersionOpen && (
-                <div className={styles.customDropdown}>
-                  <div
-                    className={cn(
-                      styles.dropdownOption,
-                      selectedVersion === 'ALL' && styles.selectedOption
-                    )}
-                    onClick={() => {
-                      setSelectedVersion('ALL');
-                      setIsVersionOpen(false);
-                    }}
-                  >
-                    ALL VERSIONS
-                  </div>
-                  {GENERATION_VERSIONS.map((gen) => (
-                    <div key={gen.gen}>
-                      <div className={styles.dropdownHeader}>
-                        {gen.gen.toUpperCase()}
-                      </div>
-                      {gen.rows.flatMap((row) => row.games).map((game) => (
-                        <div
-                          key={game.name}
-                          className={cn(
-                            styles.dropdownOption,
-                            selectedVersion === game.name && styles.selectedOption
-                          )}
-                          onClick={() => {
-                            setSelectedVersion(game.name);
-                            setIsVersionOpen(false);
-                          }}
-                        >
-                          {game.label}
-                        </div>
-                      ))}
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Type Filter */}
-          <div className={styles.formGroup} ref={typeRef}>
-            <span className={styles.inputLabel}>Type</span>
-            <div className={styles.customSelectContainer}>
-              <button
-                type="button"
-                className={cn(
-                  styles.customSelectTrigger,
-                  isTypeOpen && styles.active,
-                  !typeFilter && styles.isPlaceholder
-                )}
-                onClick={() => {
-                  setIsTypeOpen(!isTypeOpen);
-                  setIsVersionOpen(false);
-                }}
-                aria-label="Filter by Type"
-              >
-                <span className={styles.triggerText}>
-                  {typeFilter
-                    ? typeFilter.charAt(0).toUpperCase() + typeFilter.slice(1)
-                    : 'All Types'}
-                </span>
-                <div className={styles.triggerActions}>
-                  {typeFilter && (
-                    <span
-                      role="button"
-                      tabIndex={0}
-                      className={styles.clearButton}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setTypeFilter('');
-                        setIsTypeOpen(false);
-                      }}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" || e.key === " ") {
-                          e.stopPropagation();
-                          setTypeFilter('');
-                          setIsTypeOpen(false);
-                        }
-                      }}
-                      aria-label="Clear Type Filter"
-                    >
-                      <X size={14} />
-                    </span>
-                  )}
-                  <ChevronDown
-                    size={16}
-                    className={cn(styles.arrowIcon, isTypeOpen && styles.rotated)}
-                  />
-                </div>
-              </button>
-
-              {isTypeOpen && (
-                <div className={styles.customDropdown}>
-                  <div
-                    className={cn(
-                      styles.dropdownOption,
-                      !typeFilter && styles.selectedOption
-                    )}
-                    onClick={() => {
-                      setTypeFilter('');
-                      setIsTypeOpen(false);
-                    }}
-                  >
-                    All Types
-                  </div>
-                  {Object.keys(TYPE_COLORS).map((type) => (
-                    <div
-                      key={type}
-                      className={cn(
-                        styles.dropdownOption,
-                        typeFilter === type && styles.selectedOption
-                      )}
-                      onClick={() => {
-                        setTypeFilter(type);
-                        setIsTypeOpen(false);
-                      }}
-                    >
-                      {type.charAt(0).toUpperCase() + type.slice(1)}
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Text Search */}
-          <div className={styles.formGroup}>
-            <span className={styles.inputLabel}>Search</span>
-            <Search className={styles.searchIcon} size={14} />
-            <input
-              type="text"
-              placeholder="Search by name or number..."
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              className={styles.searchInput}
-            />
-          </div>
-
-          {/* Hide Caught Switch */}
-          <div className={styles.switchContainer}>
-            <button type="button" role="switch" aria-checked={hideCaught}
-              className={`${styles.switchLabel} ${hideCaught ? styles.active : ''}`}
-              onClick={() => setHideCaught(!hideCaught)}>
-              <span aria-hidden="true" className={`${styles.switchTrack} ${hideCaught ? styles.checked : ''}`} />
-              Hide caught
-            </button>
-          </div>
-
-        </div>
-      </div>
-
-      {/* Results Count Info Label */}
-      {!loading && !error && (
-        <span className={styles.infoLabel}>
-          Showing {filteredList.length} of {totalCount} Pokémon matching filters
-        </span>
-      )}
-
-      {/* Grid Container */}
-      {loading ? (
-        <div className={styles.grid}>
-          {[...Array(12)].map((_, i) => (
-            <div
-              key={i}
-              style={{
-                height: 260,
-                borderRadius: 16,
-                backgroundColor: 'rgba(255, 255, 255, 0.03)',
-                border: '1px solid var(--border-main)',
-                animation: 'pulse 1.5s infinite ease-in-out'
-              }}
-            />
-          ))}
-        </div>
-      ) : error ? (
-        <div role="alert" style={{
-          padding: 20,
-          borderRadius: 12,
-          backgroundColor: 'rgba(239, 68, 68, 0.08)',
-          border: '1px solid rgba(239, 68, 68, 0.3)',
-          color: 'var(--status-error)',
-          display: 'flex',
-          alignItems: 'center',
-          gap: 12,
-          fontWeight: 700
-        }}>
-          <AlertTriangle />
-          Could not load the collection. Please try again.
-        </div>
-      ) : (
-        <>
-          <div className={styles.grid}>
-            {visibleList.map((pokemon) => (
-              <TrackerCard
-                key={pokemon.id}
-                pokemon={pokemon}
-                isCaught={caughtSet.has(pokemon.id)}
-                isShiny={shinySet.has(pokemon.id)}
-                isShinyMode={isShinyMode}
-                onToggleCaught={handleToggleCaught}
-                onToggleShiny={handleToggleShiny}
-                onViewDetails={handleViewDetails}
-              />
-            ))}
-
-            {filteredList.length === 0 && (
-              <CollectionState kind="empty">No Pokémon match these catch filters.</CollectionState>
-            )}
-          </div>
-
-          {/* Load More manual trigger (fallback if scroll doesn't fire) */}
-          {visibleLimit < filteredList.length && (
-            <div className={styles.loadMoreContainer}>
-              <button
-                className={styles.loadMoreBtn}
-                onClick={() => setVisibleLimit((prev) => Math.min(prev + 40, filteredList.length))}
-              >
-                Load More
-              </button>
-            </div>
-          )}
-        </>
-      )}
-
-      {/* Confirm Mark All Dialog Backdrop Overlay */}
-      {confirmMarkAllOpen && (
-        <Dialog placement="viewport" label="Mark Pokémon as caught" onClose={() => setConfirmMarkAllOpen(false)}>
-          <div className={styles.modalOverlay} onClick={() => setConfirmMarkAllOpen(false)}>
-            <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
-              <h2 className={styles.modalTitle}>
-                <CheckSquare style={{ color: 'var(--primary)' }} />
-                Mark All as Caught?
-              </h2>
-              <p className={styles.modalDesc}>
-                This will mark all <strong>{pokemonList.length} Pokémon</strong> currently matching your filters as <strong>caught</strong>. Do you want to proceed?
-              </p>
-              <div className={styles.modalActions}>
-                <button data-dialog-focus className={`${styles.modalBtn} ${styles.cancel}`} onClick={() => setConfirmMarkAllOpen(false)}>
-                  Cancel
-                </button>
-                <button className={`${styles.modalBtn} ${styles.confirm}`} onClick={handleMarkAllConfirm}>
-                  Yes, Mark All
-                </button>
-              </div>
-            </div>
-          </div>
-        </Dialog>
-      )}
-
-      {/* Confirm Reset Dialog Backdrop Overlay */}
-      {confirmResetOpen && (
-        <Dialog placement="viewport" label="Reset Catch Tracker" onClose={() => setConfirmResetOpen(false)}>
-          <div className={styles.modalOverlay} onClick={() => setConfirmResetOpen(false)}>
-            <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
-              <h2 className={styles.modalTitle}>
-                <RotateCcw style={{ color: 'var(--status-error)' }} />
-                Reset All Catching Progress?
-              </h2>
-              <p className={styles.modalDesc}>
-                Are you absolutely sure you want to reset your catching progress? This will revert all <strong>{caughtPokemonIds.length} caught Pokémon</strong> and <strong>{shinyPokemonIds.length} shiny Pokémon</strong> back to uncaught. This action cannot be undone.
-              </p>
-              <div className={styles.modalActions}>
-                <button data-dialog-focus className={`${styles.modalBtn} ${styles.cancel}`} onClick={() => setConfirmResetOpen(false)}>
-                  Cancel
-                </button>
-                <button className={`${styles.modalBtn} ${styles.confirm} ${styles.danger}`} onClick={handleResetConfirm}>
-                  Yes, Reset All
-                </button>
-              </div>
-            </div>
-          </div>
-        </Dialog>
-      )}
-
-      {/* Stats Detail Modal drawer */}
-      {selectedId !== null && (
-        <PokeDetail
-          pokemonId={selectedId}
-          onClose={() => setSelectedId(null)}
-          onSelectPokemonId={setSelectedId}
-        />
-      )}
     </div>
-  );
+    <button type="button" className={styles.artwork} onClick={() => onDetails(pokemon.id)} aria-label={`View ${name} details`} aria-haspopup="dialog">
+      <TrainerArt image={pokemon.image} shinyImage={shiny || showShiny ? pokemon.shinyImage : undefined} />
+      <Eye size={16} className={styles.eye} aria-hidden="true" />
+    </button>
+    <h3>{name}</h3>
+    <div className={ui.badges}>{pokemon.types.map(type => <TypeBadge key={type} type={type} />)}{form && <Label>{form}</Label>}</div>
+  </article>;
+});
+
+export default function CatchTracker() {
+  const { caughtPokemonIds, shinyPokemonIds, markAllCaught, resetAll } = useCatchStore();
+  const { selectedVersion, setSelectedVersion, isShinyMode } = useTeamStore();
+  const [search, setSearch] = useState('');
+  const [type, setType] = useState('');
+  const [mode, setMode] = useState<Mode>('all');
+  const [limit, setLimit] = useState(chunk);
+  const [details, setDetails] = useState<number | null>(null);
+  const [selectVersion, setSelectVersion] = useState(false);
+  const [bulk, setBulk] = useState<{ ids: number[] } | 'reset'>();
+  const overflow = useRef<HTMLDetailsElement>(null);
+  const { region, game } = getRegionAndGame(selectedVersion);
+  const regionActive = game !== 'ALL';
+  const versionLabel = GENERATION_VERSIONS.flatMap(group => group.rows.flatMap(row => row.games)).find(row => row.name === game)?.label ?? 'All versions';
+  const national = useQuery<Catalog>(GET_POKEMON_LIST, { variables: { limit: 10_000 } });
+  const regional = useQuery<Catalog>(GET_POKEMON_LIST, { variables: { limit: 10_000, region, game }, skip: !regionActive });
+  const current = regionActive ? regional : national;
+  const nationalRecords = national.data?.pokemonList?.results;
+  const currentRecords = current.data?.pokemonList?.results ?? [];
+  const caught = useMemo(() => new Set(caughtPokemonIds), [caughtPokemonIds]);
+  const shiny = useMemo(() => new Set(shinyPokemonIds), [shinyPokemonIds]);
+  const progress = useMemo(() => nationalRecords && collectionProgress(nationalRecords, caught, shiny), [nationalRecords, caught, shiny]);
+  const gameProgress = useMemo(() => regionActive && regional.data && collectionProgress(currentRecords, caught, shiny, true),
+    [regionActive, regional.data, currentRecords, caught, shiny]);
+  const filtered = useMemo(() => {
+    const term = catalogSearch(search);
+    const dexNumber = search.trim().replace(/^#?0*/, '');
+    return currentRecords.filter(pokemon => (!type || pokemon.types.includes(type))
+      && (pokemon.name.toLowerCase().includes(term) || (dexNumber && String(pokemon.speciesId || pokemon.id) === dexNumber))
+      && (mode === 'all' || (mode === 'caught' && caught.has(pokemon.id))
+        || (mode === 'uncaught' && !caught.has(pokemon.id)) || (mode === 'shiny' && shiny.has(pokemon.id))));
+  }, [currentRecords, search, type, mode, caught, shiny]);
+  const rows = filtered.slice(0, limit);
+  const completion = progress?.total ? formatPercent(100 * progress.caught / progress.total) : '—';
+
+  return <EncyclopediaPage accent="tracker">
+    <EncyclopediaHero eyebrow="Trainer collection" title="Living Dex Tracker" description="Record caught and Shiny Pokémon by game. Your collection is saved on this device."
+      count={progress?.total} unit="species" icon={CircleDot} />
+    <section className={styles.summary} aria-label="Collection statistics">
+      <div className={styles.metricGrid}>
+        {[
+          ['Total species', progress?.total], ['Caught species', progress?.caught], ['Uncaught species', progress && progress.total - progress.caught],
+          ['Shiny species', progress?.shiny], ['Completion', completion],
+        ].map(([label, value]) => <div key={label} className={styles.metric}><small>{label}</small><strong>{typeof value === 'number' ? value.toLocaleString() : value ?? '—'}</strong></div>)}
+      </div>
+      {national.error && <p role="alert" className={ui.muted}>Could not load National Dex totals.</p>}
+      {progress && <div className={styles.progress}>
+        <section><h2>National Dex</h2><CollectionMeter label="Caught species" value={progress.caught} total={progress.total} />
+          <CollectionMeter label="Shiny species" value={progress.shiny} total={progress.total} shiny />
+          <p className={ui.muted}>{progress.caughtEntries} / {progress.entries} entries caught · {progress.shinyEntries} Shiny entries. Forms are tracked separately. Any caught form counts once toward its species.</p>
+        </section>
+        {gameProgress && <section><h2>{versionLabel} Dex</h2>
+          <CollectionMeter label="Caught Dex entries" value={gameProgress.caught} total={gameProgress.total} />
+          <CollectionMeter label="Shiny Dex entries" value={gameProgress.shiny} total={gameProgress.total} shiny />
+        </section>}
+      </div>}
+    </section>
+    <div className={ui.toolbar} role="search" aria-label="Collection filters">
+      <SearchInput label="Search Pokémon" value={search} onChange={value => { setSearch(value); setLimit(chunk); }} />
+      <button type="button" className={ui.controlButton} aria-haspopup="dialog" aria-label={`Game version: ${versionLabel}`} onClick={() => setSelectVersion(true)}>
+        {versionLabel}<ChevronDown size={16} aria-hidden="true" />
+      </button>
+      <FilterSelect label="Type" value={type} onChange={value => { setType(value); setLimit(chunk); }}>
+        <option value="">All types</option>{TYPE_LIST.map(value => <option key={value} value={value}>{detailName(value)}</option>)}
+      </FilterSelect>
+      <div className={styles.mode}><ViewToggle label="Collection status" value={mode} onChange={value => { setMode(value); setLimit(chunk); }} options={modes} /></div>
+      <details ref={overflow} className={styles.overflow} onKeyDown={event => { if (event.key === 'Escape' && overflow.current?.open) {
+        overflow.current.open = false; overflow.current.querySelector('summary')?.focus();
+      } }}>
+        <summary className={ui.controlButton} aria-label="Collection actions"><MoreHorizontal size={18} aria-hidden="true" /></summary>
+        <div>
+          <button type="button" disabled={!filtered.length || current.loading || !!current.error} onClick={() => setBulk({ ids: filtered.map(row => row.id) })}>Mark filtered entries caught</button>
+          <button type="button" disabled={!caught.size && !shiny.size} onClick={() => setBulk('reset')}>Reset collection progress</button>
+        </div>
+      </details>
+    </div>
+    {!current.loading && !current.error && <Results total={filtered.length} visible={rows.length} unit="matching entries" />}
+    <CatalogState loading={current.loading} error={!!current.error} empty={!rows.length} noun="Pokémon">
+      <ResultTransition identity={`${game}:${mode}:${type}`}><div className={styles.cards}>
+        {rows.map(pokemon => <TrackerCard key={pokemon.id} pokemon={pokemon} caught={caught.has(pokemon.id)} shiny={shiny.has(pokemon.id)}
+          showShiny={isShinyMode} onDetails={setDetails} />)}
+      </div></ResultTransition>
+      {rows.length < filtered.length && <LoadMore onClick={() => setLimit(value => value + chunk)} />}
+    </CatalogState>
+    {selectVersion && <GameVersionSelector version={selectedVersion} onSelect={value => { setSelectedVersion(value); setSelectVersion(false); setLimit(chunk); }} onClose={() => setSelectVersion(false)} />}
+    {bulk && <ConfirmDialog title={bulk === 'reset' ? 'Reset collection progress?' : 'Mark filtered entries caught?'}
+      confirmLabel={bulk === 'reset' ? 'Reset collection' : 'Mark caught'} danger={bulk === 'reset'} onClose={() => setBulk(undefined)}
+      onConfirm={() => {
+        if (bulk === 'reset') resetAll(); else markAllCaught(bulk.ids);
+        setBulk(undefined);
+        requestAnimationFrame(() => { if (overflow.current) { overflow.current.open = false; overflow.current.querySelector('summary')?.focus(); } });
+      }}>
+      {bulk === 'reset' ? 'Remove all caught and Shiny marks on this device, across every game version.'
+        : `Mark all ${bulk.ids.length} entries matching the current game, search, type and collection filters. This includes entries beyond the visible page.`}
+    </ConfirmDialog>}
+    <PokemonDetailDialog id={details} onSelect={setDetails} onClose={() => setDetails(null)} />
+  </EncyclopediaPage>;
 }

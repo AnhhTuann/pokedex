@@ -1,147 +1,91 @@
-import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
-import { Play, Pause, Square, AudioLines, Volume2 } from 'lucide-react';
-import { Button } from '../../components/common/Button';
+import { useEffect, useRef, useState } from 'react';
+import { AudioLines, Pause, Play, Square, Volume2 } from 'lucide-react';
 import styles from '../../styles/features/PokemonDetailDialog.module.scss';
 
-interface PokedexVoiceProps {
-  description: string;
-  accentColor: string;
-  cry?: string | null;
-}
+export function PokedexVoice({ description, cry }: { description?: string | null; cry?: string | null }) {
+  const [speech, setSpeech] = useState<'idle' | 'playing' | 'paused'>('idle');
+  const [playingCry, setPlayingCry] = useState(false);
+  const [audioError, setAudioError] = useState(false);
+  const utterance = useRef<SpeechSynthesisUtterance | undefined>(undefined);
+  const audio = useRef<HTMLAudioElement>(null);
+  const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
+  const canRead = Boolean(synth && description && typeof SpeechSynthesisUtterance !== 'undefined');
 
-export const PokedexVoice: React.FC<PokedexVoiceProps> = ({ description, accentColor, cry }) => {
-  const [isSpeaking, setIsSpeaking] = useState(false);
-  const [isPaused, setIsPaused] = useState(false);
-  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
-
-  useEffect(() => {
-    const loadVoices = () => {
-      if (typeof window !== 'undefined' && window.speechSynthesis) {
-        setVoices(window.speechSynthesis.getVoices());
-      }
-    };
-    loadVoices();
-    if (typeof window !== 'undefined' && window.speechSynthesis) {
-      window.speechSynthesis.onvoiceschanged = loadVoices;
+  useEffect(() => () => {
+    if (utterance.current) {
+      utterance.current.onend = null;
+      utterance.current.onerror = null;
+      synth?.cancel();
     }
-    return () => {
-      if (typeof window !== 'undefined' && window.speechSynthesis) {
-        window.speechSynthesis.cancel();
-      }
-    };
-  }, []);
+  }, [synth]);
 
-  const handleSpeak = () => {
-    if (!description) return;
+  function stop() {
+    if (utterance.current) {
+      utterance.current.onend = null;
+      utterance.current.onerror = null;
+      utterance.current = undefined;
+    }
+    synth?.cancel();
+    setSpeech('idle');
+  }
 
-    if (isSpeaking) {
-      if (isPaused) {
-        window.speechSynthesis.resume();
-        setIsPaused(false);
-      } else {
-        window.speechSynthesis.pause();
-        setIsPaused(true);
-      }
+  function speak() {
+    if (!synth || !description) return;
+    if (speech === 'playing') {
+      synth.pause();
+      setSpeech('paused');
+    } else if (speech === 'paused') {
+      synth.resume();
+      setSpeech('playing');
+    } else {
+      audio.current?.pause();
+      const entry = new SpeechSynthesisUtterance(description.replace(/[\n\f]/g, ' '));
+      const voices = synth.getVoices().filter(voice => voice.lang.toLowerCase().startsWith('en'));
+      entry.voice = voices.find(voice => /google uk english female|google us english|zira/i.test(voice.name)) ?? voices[0] ?? null;
+      entry.lang = 'en';
+      entry.rate = 0.9;
+      entry.onend = () => { utterance.current = undefined; setSpeech('idle'); };
+      entry.onerror = () => { utterance.current = undefined; setSpeech('idle'); setAudioError(true); };
+      utterance.current = entry;
+      setAudioError(false);
+      setSpeech('playing');
+      synth.speak(entry);
+    }
+  }
+
+  function playCry() {
+    const player = audio.current;
+    if (!player) return;
+    if (!player.paused) {
+      player.pause();
       return;
     }
+    if (speech !== 'idle') stop();
+    setAudioError(false);
+    player.volume = 0.5;
+    void player.play().catch(error => { if (error.name !== 'AbortError') setAudioError(true); });
+  }
 
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(description);
-    
-    const englishVoices = voices.filter(v => v.lang.toLowerCase().startsWith('en'));
-    const pokedexVoice = 
-      englishVoices.find(v => v.name.toLowerCase().includes('google uk english female')) ||
-      englishVoices.find(v => v.name.toLowerCase().includes('google us english')) ||
-      englishVoices.find(v => v.name.toLowerCase().includes('zira')) ||
-      englishVoices[0];
-
-    if (pokedexVoice) utterance.voice = pokedexVoice;
-    utterance.rate = 0.9;
-    utterance.pitch = 1.1;
-
-    utterance.onstart = () => { setIsSpeaking(true); setIsPaused(false); };
-    utterance.onend = () => { setIsSpeaking(false); setIsPaused(false); };
-    utterance.onerror = () => { setIsSpeaking(false); setIsPaused(false); };
-
-    window.speechSynthesis.speak(utterance);
-  };
-
-  const handleStop = () => {
-    window.speechSynthesis.cancel();
-    setIsSpeaking(false);
-    setIsPaused(false);
-  };
-
-  const playCry = () => {
-    if (!cry) return;
-    const audio = new Audio(cry);
-    audio.volume = 0.5;
-    audio.play().catch(() => {});
-  };
-
+  if (!canRead && !cry) return null;
   return (
-    <div className={styles.voiceContainer}>
-      {/* Soundwave animation */}
-      <AnimatePresence>
-        {isSpeaking && !isPaused && (
-          <div className={styles.soundwaves}>
-            {[0, 1, 2, 3, 4].map((i) => (
-              <motion.div
-                key={i}
-                animate={{ height: [4, 20, 8, 24, 6] }}
-                transition={{ duration: 1, repeat: Infinity, delay: i * 0.1, ease: "easeInOut" }}
-                className={styles.soundwaveBar}
-                style={{ backgroundColor: accentColor }}
-              />
-            ))}
-          </div>
-        )}
-      </AnimatePresence>
-
-      <div className={styles.voiceLabel}>
-        <AudioLines size={14} style={{ color: accentColor }} />
-        Pokédex Voice Entry
-      </div>
-
-      <p className={styles.voiceDescription}>
-        "{description || "No data available."}"
-      </p>
-
+    <section className={styles.voicePanel}>
+      <h3><AudioLines size={16} aria-hidden="true" /> Pokédex voice entry</h3>
       <div className={styles.voiceActions}>
-        <Button
-          size="sm"
-          onClick={handleSpeak}
-          className={styles.speakBtn}
-          style={{ 
-            backgroundColor: isSpeaking && !isPaused ? 'var(--pastel-yellow)' : accentColor,
-            boxShadow: 'var(--shadow-sm)'
-          }}
-        >
-          {isSpeaking && !isPaused ? <Pause size={14} /> : <Play size={14} />}
-          {isSpeaking ? (isPaused ? 'Resume' : 'Pause') : 'Read Entry'}
-        </Button>
-
-        {isSpeaking && (
-          <button
-            onClick={handleStop}
-            className={styles.stopBtn}
-          >
-            <Square size={14} className="fill-current" />
+        {canRead && <button type="button" className={styles.smallButton} onClick={speak}>
+          {speech === 'playing' ? <Pause size={14} aria-hidden="true" /> : <Play size={14} aria-hidden="true" />}
+          {speech === 'playing' ? 'Pause entry' : speech === 'paused' ? 'Resume entry' : 'Read entry'}
+        </button>}
+        {speech !== 'idle' && <button type="button" className={styles.iconButton} aria-label="Stop entry" onClick={stop}><Square size={14} aria-hidden="true" /></button>}
+        {cry && <>
+          <audio ref={audio} preload="none" src={cry} onPlay={() => setPlayingCry(true)} onPause={() => setPlayingCry(false)}
+            onEnded={() => setPlayingCry(false)} onError={() => { setPlayingCry(false); setAudioError(true); }} />
+          <button type="button" className={styles.smallButton} onClick={playCry} aria-pressed={playingCry}>
+            {playingCry ? <Pause size={14} aria-hidden="true" /> : <Volume2 size={14} aria-hidden="true" />}
+            {playingCry ? 'Pause cry' : 'Play cry'}
           </button>
-        )}
-
-        {cry && (
-          <motion.button
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-            onClick={playCry}
-            className={styles.cryBtn}
-          >
-            <Volume2 size={20} />
-          </motion.button>
-        )}
+        </>}
       </div>
-    </div>
+      {audioError && <small className={styles.muted} role="status">Audio is unavailable.</small>}
+    </section>
   );
-};
+}

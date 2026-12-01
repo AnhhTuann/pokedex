@@ -1,15 +1,17 @@
 import { assetUrl } from '../lib/apiConfig';
-import React, { useState, useEffect, useMemo, useCallback, useId } from 'react';
+import React, { useState, useEffect, useMemo, useCallback, useId, useRef } from 'react';
 import { gql, useQuery, useApolloClient } from '@apollo/client';
-import { motion } from 'motion/react';
-import {
-  Swords, Zap, CloudRain, Sun, Tornado, Scale, Heart, Copy, Check, ShieldAlert, AlertTriangle, Wind
-} from 'lucide-react';
-import {
-  calculateDamage, calculateActualHP, calculateActualOtherStat,
-  getNatureModifier, getFinalEffectiveness, CalculatorPokemon, CalculatorMove, FieldState
-} from '../utils/damageCalc';
-import { getTypeBadgeStyle } from '../lib/utils';
+import { motion, useReducedMotion } from 'motion/react';
+import { CloudSun, Copy, Shield, Sparkles, Swords } from 'lucide-react';
+import { Button } from '../components/common/Button';
+import { EncyclopediaHero, EncyclopediaPage, FilterSelect, Label, TypeBadge, encyclopediaStyles as ui } from '../features/encyclopedia/Encyclopedia';
+import { catalogSearch } from '../features/encyclopedia/catalog';
+import { detailName } from '../features/pokemon-detail/detailData';
+import { TrainerArt } from '../features/trainer-tools/TrainerTools';
+import { useDebounce } from '../hooks/useDebounce';
+import { useTeamStore } from '../lib/teamStore';
+import { calculateDamage, calculateActualHP, calculateActualOtherStat, getNatureModifier } from '../utils/damageCalc';
+import type { CalculatorPokemon, CalculatorMove, DamageResult, FieldState } from '../utils/damageCalc';
 import styles from '../styles/pages/DamageCalculator.module.scss';
 
 // GraphQL queries
@@ -24,7 +26,7 @@ const SEARCH_POKEMON_QUERY = gql`
 const GET_POKEMON_CALC_DETAILS = gql`
   query GetPokemonCalcDetails($id: Int!) {
     pokemon(id: $id) {
-      id name types image abilities
+      id name types image shinyImage abilities
       stats { name value }
       moves { name type power accuracy damageClass }
     }
@@ -56,53 +58,43 @@ const STAT_LABELS: Record<string, string> = {
 };
 
 
-const DEFAULT_STATS = {
-  hp: 80, attack: 80, defense: 80, 'special-attack': 80, 'special-defense': 80, speed: 80
+
+type BattlePokemon = {
+  id: number; name: string; types: string[]; image: string; shinyImage?: string; abilities?: string[];
+  stats: { name: string; value: number }[]; moves?: CalculatorMove[]; baseStatsMap: Record<string, number>;
 };
+type SearchPokemon = Pick<BattlePokemon, 'id' | 'name' | 'types' | 'image'>;
+type RequestState = 'loading' | 'ready' | 'error';
 
-function getDamageColor(maxPercent: number) {
-  if (maxPercent < 25) return 'var(--status-success)'; // Green
-  if (maxPercent < 50) return 'var(--status-warning)'; // Yellow
-  if (maxPercent < 100) return 'var(--accent-orange)'; // Orange
-  return 'var(--status-error)'; // Red
-}
-
-function calcTypeColor(pct: number) {
-  if (pct > 50) return 'var(--status-success)';
-  if (pct > 20) return 'var(--status-warning)';
-  return 'var(--status-error)';
-}
-
-/* ==========================================
-   SUB-COMPONENT: AutoSuggest
-   ========================================== */
 interface AutoSuggestProps {
   label: string;
-  value: any;
-  options: any[];
+  value: BattlePokemon | null;
+  options: SearchPokemon[];
+  loading: boolean;
+  error: boolean;
   onSearchChange: (query: string) => void;
-  onSelect: (item: any) => void;
+  onSelect: (item: SearchPokemon) => void;
   placeholder: string;
 }
 
-function AutoSuggest({ label, value, options, onSearchChange, onSelect, placeholder }: AutoSuggestProps) {
+function AutoSuggest({ label, value, options, loading, error, onSearchChange, onSelect, placeholder }: AutoSuggestProps) {
   const [isOpen, setIsOpen] = useState(false);
-  const [searchVal, setSearchVal] = useState(value?.name || '');
+  const [searchVal, setSearchVal] = useState(value ? detailName(value.name) : '');
   const [activeIndex, setActiveIndex] = useState(-1);
   const inputId = useId();
   const listId = `${inputId}-options`;
 
   useEffect(() => {
-    setSearchVal(value?.name || '');
+    setSearchVal(value ? detailName(value.name) : '');
   }, [value]);
 
   useEffect(() => {
     setActiveIndex(-1);
   }, [options]);
 
-  const choose = (item: any) => {
+  const choose = (item: SearchPokemon) => {
     onSelect(item);
-    setSearchVal(item.name);
+    setSearchVal(detailName(item.name));
     setIsOpen(false);
     setActiveIndex(-1);
   };
@@ -136,7 +128,7 @@ function AutoSuggest({ label, value, options, onSearchChange, onSelect, placehol
         role="combobox"
         aria-autocomplete="list"
         aria-expanded={isOpen && options.length > 0}
-        aria-controls={listId}
+        aria-controls={isOpen && options.length ? listId : undefined}
         aria-activedescendant={activeIndex >= 0 ? `${inputId}-option-${activeIndex}` : undefined}
         className={styles.suggestInput}
         value={searchVal}
@@ -148,9 +140,12 @@ function AutoSuggest({ label, value, options, onSearchChange, onSelect, placehol
           setActiveIndex(-1);
         }}
         onFocus={() => setIsOpen(true)}
-        onBlur={() => setTimeout(() => setIsOpen(false), 250)}
+        onBlur={() => { setIsOpen(false); setActiveIndex(-1); setSearchVal(value ? detailName(value.name) : ''); }}
         onKeyDown={handleKeyDown}
       />
+      {isOpen && (error || loading || !options.length) && <p className={styles.suggestState} role={error ? 'alert' : 'status'}>
+        {error ? 'Could not load Pokémon.' : loading ? 'Searching Pokémon…' : 'No Pokémon match this search.'}
+      </p>}
       {isOpen && options.length > 0 && (
         <ul className={styles.suggestDropdown} id={listId} role="listbox">
           {options.map((opt, index) => (
@@ -160,11 +155,12 @@ function AutoSuggest({ label, value, options, onSearchChange, onSelect, placehol
               role="option"
               aria-selected={activeIndex === index}
               className={`${styles.suggestItem} ${activeIndex === index ? styles.suggestItemActive || '' : ''}`}
+              onMouseDown={event => event.preventDefault()}
               onMouseEnter={() => setActiveIndex(index)}
               onClick={() => choose(opt)}
             >
               <img src={assetUrl(opt.image)} className={styles.suggestAvatar} alt="" />
-              <span>{opt.name}</span>
+              <span>{detailName(opt.name)}</span>
             </li>
           ))}
         </ul>
@@ -237,7 +233,7 @@ const StatRowComponent: React.FC<StatRowProps> = ({
       <div className={styles.statEvInput}>
         <input
           type="number"
-          aria-label={`${label} EV`}
+          aria-label={`${label} EV`} min={0} max={252}
           value={localEv}
           onChange={e => {
             const val = parseInt(e.target.value) || 0;
@@ -269,7 +265,7 @@ const StatRowComponent: React.FC<StatRowProps> = ({
       <div className={styles.statIvInput}>
         <input
           type="number"
-          aria-label={`${label} IV`}
+          aria-label={`${label} IV`} min={0} max={31}
           value={iv}
           onChange={e => onIvChange(statKey, parseInt(e.target.value) || 0)}
         />
@@ -286,597 +282,242 @@ const StatRow = React.memo(StatRowComponent);
 /* ==========================================
    SUB-COMPONENT: PokemonConfigCard
    ========================================== */
-interface PokemonConfigCardProps {
+interface ConfigurationProps {
   side: 'atk' | 'def';
-  searchQuery: string;
-  onSearchChange: (query: string) => void;
-  pokemonList: any[];
-  currentPoke: any;
-  onPokemonSelect: (id: number) => void;
-  level: number;
-  onLevelChange: (lvl: number) => void;
-  nature: string;
-  onNatureChange: (nature: string) => void;
-  item: string;
-  onItemChange: (item: string) => void;
-  ability: string;
-  onAbilityChange: (ability: string) => void;
-  status: string;
-  onStatusChange: (status: string) => void;
-  evs: Record<string, number>;
-  onEvChangeCommitted: (stat: string, val: number) => void;
-  ivs: Record<string, number>;
-  onIvChange: (stat: string, val: number) => void;
-  selectedMove?: any;
-  onMoveSelect?: (move: any) => void;
+  options: SearchPokemon[];
+  searchLoading: boolean;
+  searchError: boolean;
+  onSearch: (value: string) => void;
+  onSelect: (id: number) => void;
+  pokemon: BattlePokemon | null;
+  request: RequestState;
+  retry: () => void;
+  level: number; setLevel: (value: number) => void;
+  nature: string; setNature: (value: string) => void;
+  status: string; setStatus: (value: string) => void;
+  item: string; setItem: (value: string) => void;
+  ability: string; setAbility: (value: string) => void;
+  evs: Record<string, number>; setEv: (stat: string, value: number) => void;
+  ivs: Record<string, number>; setIv: (stat: string, value: number) => void;
+  move?: CalculatorMove | null;
+  setMove?: (move: CalculatorMove | null) => void;
 }
 
-const PokemonConfigCardComponent: React.FC<PokemonConfigCardProps> = ({
-  side, searchQuery, onSearchChange, pokemonList, currentPoke, onPokemonSelect,
-  level, onLevelChange, nature, onNatureChange, item, onItemChange, ability, onAbilityChange, status, onStatusChange,
-  evs, onEvChangeCommitted, ivs, onIvChange, selectedMove, onMoveSelect
-}) => {
-  const isAtk = side === 'atk';
-  const totalEvs = Object.values(evs).reduce((a, b) => a + b, 0);
-  const remainingEvs = 508 - totalEvs;
+function PokemonConfiguration(props: ConfigurationProps) {
+  const { side, options, onSelect, pokemon, level, nature, evs, ivs } = props;
+  const role = side === 'atk' ? 'Attacker' : 'Defender';
+  const id = useId();
+  const reduced = useReducedMotion();
+  const [advanced, setAdvanced] = useState(false);
+  const remaining = 508 - Object.values(evs).reduce((sum, item) => sum + item, 0);
+  const availableMoves = (pokemon?.moves ?? []).filter((move, index, list) => list.findIndex(option => option.name === move.name) === index);
 
-  return (
-    <div className={`${styles.configCard} ${isAtk ? styles.atk : styles.def}`}>
-      {/* Header Band */}
-      <div className={`${styles.cardHeaderBand} ${isAtk ? styles.atk : styles.def}`}>
-        <span className={styles.cardTitle}>
-          <span className={`${styles.avatarIndicator} ${isAtk ? styles.atk : styles.def}`}>
-            {isAtk ? 'A' : 'D'}
-          </span>
-          {isAtk ? 'ATTACKER CONFIG' : 'DEFENDER CONFIG'}
-        </span>
-        {currentPoke && (
-          <div className={styles.typeChips}>
-            {currentPoke.types.map((type: string) => (
-              <span
-                key={type}
-                className={styles.typeChip}
-                style={getTypeBadgeStyle(type)}
-              >
-                {type}
-              </span>
-            ))}
-          </div>
-        )}
-      </div>
-
-      <div className={styles.cardBody}>
-        {/* Search */}
-        <AutoSuggest
-          label={isAtk ? "SEARCH ATTACKER" : "SEARCH DEFENDER"}
-          value={currentPoke}
-          options={pokemonList}
-          onSearchChange={onSearchChange}
-          onSelect={val => onPokemonSelect(val.id)}
-          placeholder="Type Pokemon name..."
-        />
-
-        {/* Compact Avatar Box */}
-        {currentPoke && (
-          <div className={styles.avatarBox}>
-            <img src={assetUrl(currentPoke.image)} className={styles.avatarImage} alt={currentPoke.name}/>
-            <div className={styles.avatarInfo}>
-              <span className={styles.avatarName}>{currentPoke.name}</span>
-              <span className={styles.avatarTotal}>
-                Base Stats Total: {currentPoke.stats.reduce((acc: number, curr: any) => acc + curr.value, 0)}
-              </span>
-            </div>
-          </div>
-        )}
-
-        {/* Options Row Grid */}
-        <div className={styles.compactGrid}>
-          <div className={styles.formGroup} style={{ gridColumn: 'span 3' }}>
-            <label className={styles.fieldLabel}>LV</label>
-            <input
-              className={styles.inputField}
-              type="number"
-              aria-label="Level"
-              value={level}
-              onChange={e => onLevelChange(Math.min(100, Math.max(1, parseInt(e.target.value) || 1)))}
-            />
-          </div>
-
-          <div className={styles.formGroup} style={{ gridColumn: 'span 5' }}>
-            <label className={styles.fieldLabel}>NATURE</label>
-            <select
-              className={styles.selectField}
-              aria-label="Nature"
-              value={nature}
-              onChange={e => onNatureChange(e.target.value)}
-            >
-              {NATURES.map(nat => (
-                <option key={nat} value={nat}>{nat}</option>
-              ))}
-            </select>
-          </div>
-
-          <div className={styles.formGroup} style={{ gridColumn: 'span 4' }}>
-            <label className={styles.fieldLabel}>STATUS</label>
-            <select
-              className={styles.selectField}
-              aria-label="Status"
-              value={status}
-              onChange={e => onStatusChange(e.target.value)}
-            >
-              {STATUSES.map(stat => (
-                <option key={stat} value={stat}>{stat}</option>
-              ))}
-            </select>
-          </div>
-
-          <div className={styles.formGroup} style={{ gridColumn: 'span 6', marginTop: 8 }}>
-            <label className={styles.fieldLabel}>ABILITY</label>
-            <select
-              className={styles.selectField}
-              aria-label="Ability"
-              value={ability}
-              onChange={e => onAbilityChange(e.target.value)}
-            >
-              {currentPoke?.abilities?.map((ab: string) => (
-                <option key={ab} value={ab}>{ab}</option>
-              )) || <option value="">None</option>}
-            </select>
-          </div>
-
-          <div className={styles.formGroup} style={{ gridColumn: 'span 6', marginTop: 8 }}>
-            <label className={styles.fieldLabel}>HELD ITEM</label>
-            <select
-              className={styles.selectField}
-              aria-label="Held item"
-              value={item}
-              onChange={e => onItemChange(e.target.value)}
-            >
-              {ITEMS.map(it => (
-                <option key={it} value={it}>{it}</option>
-              ))}
-            </select>
-          </div>
-        </div>
-
-        {/* Moves selection only for Attacker */}
-        {isAtk && currentPoke && onMoveSelect ? (
-          <div className={styles.formGroup}>
-            <label className={styles.fieldLabel}>SELECT ATTACK MOVE</label>
-            <select
-              className={styles.selectField}
-              aria-label="Attack move"
-              value={selectedMove?.name || ''}
-              onChange={e => {
-                const m = currentPoke.moves.find((mv: any) => mv.name === e.target.value);
-                if (m) onMoveSelect(m);
-              }}
-            >
-              {currentPoke.moves.map((m: any) => (
-                <option key={m.name} value={m.name}>
-                  {m.name.toUpperCase()} (BP: {m.power || '--'}, {m.damageClass})
-                </option>
-              ))}
-            </select>
-          </div>
-        ) : (
-          <div style={{ height: '32px' }} />
-        )}
-
-        <hr style={{ border: 'none', borderTop: '1px dashed var(--border-main)', margin: '8px 0' }} />
-
-        {/* Stats Table */}
-        <div className={styles.statTable}>
-          <div className={styles.tableHeaderRow}>
-            <span className={styles.tableTitle}>📈 STATS EVS</span>
-            <span
-              className={styles.evLeftBadge}
-              style={{ background: remainingEvs > 0 ? 'var(--status-success-bg)' : 'var(--status-error-bg)' }}
-            >
-              EV Left: {remainingEvs}
-            </span>
-          </div>
-
-          {/* Table Labels Row */}
-          <div className={styles.tableLabels}>
-            <span className={`${styles.tableHeaderCol} ${styles.stat}`}>STAT</span>
-            <span className={`${styles.tableHeaderCol} ${styles.base}`}>BASE</span>
-            <span className={`${styles.tableHeaderCol} ${styles.ev}`}>EV</span>
-            <span className={`${styles.tableHeaderCol} ${styles.slider}`}>SLIDER</span>
-            <span className={`${styles.tableHeaderCol} ${styles.iv}`}>IV</span>
-            <span className={`${styles.tableHeaderCol} ${styles.actual}`}>ACTUAL</span>
-          </div>
-
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
-            {Object.keys(STAT_LABELS).map(stat => {
-              const base = currentPoke?.baseStatsMap?.[stat] || 50;
-              const iv = ivs[stat]; const ev = evs[stat];
-              const rowColor = stat === 'hp' ? 'var(--status-error)' : isAtk ? 'var(--primary)' : 'var(--status-success)';
-
-              return (
-                <StatRow
-                  key={stat} statKey={stat} label={STAT_LABELS[stat]} base={base} ev={ev} iv={iv}
-                  level={level} nature={nature} onEvChangeCommitted={onEvChangeCommitted}
-                  onIvChange={onIvChange} color={rowColor} remainingEvs={remainingEvs}
-                />
-              );
-            })}
-          </div>
-        </div>
-      </div>
+  return <section className={styles.panel} data-side={side} aria-label={`${role} configuration`}>
+    <h2>{role} setup</h2>
+    <AutoSuggest label={`Search ${role.toLowerCase()}`} placeholder="Pokémon name" value={pokemon} options={options}
+      loading={props.searchLoading} error={props.searchError} onSearchChange={props.onSearch} onSelect={value => onSelect(value.id)} />
+    {props.request === 'loading' && <p className={ui.muted} role="status">Loading {role.toLowerCase()} stats…</p>}
+    {props.request === 'error' && <p role="alert" className={ui.muted}>Could not load {role.toLowerCase()} stats. <button type="button" onClick={props.retry}>Try again</button></p>}
+    <div className={styles.configuration}>
+      <label className={styles.level} htmlFor={id}>Level<input id={id} type="number" min={1} max={100} value={level}
+        onChange={event => props.setLevel(Math.min(100, Math.max(1, parseInt(event.target.value) || 1)))} /></label>
+      <FilterSelect label="Nature" value={nature} onChange={props.setNature}>
+        {NATURES.map(value => <option key={value}>{value}</option>)}
+      </FilterSelect>
+      <FilterSelect label="Status" value={props.status} onChange={props.setStatus}>
+        {STATUSES.map(value => <option key={value}>{value}</option>)}
+      </FilterSelect>
+      <FilterSelect label="Ability" value={props.ability} onChange={props.setAbility}>
+        {!pokemon?.abilities?.length && <option value="">None</option>}
+        {pokemon?.abilities?.map(value => <option key={value} value={value}>{detailName(value)}</option>)}
+      </FilterSelect>
+      <FilterSelect label="Held item" value={props.item} onChange={props.setItem}>
+        {ITEMS.map(value => <option key={value}>{value}</option>)}
+      </FilterSelect>
     </div>
-  );
-};
-const PokemonConfigCard = React.memo(PokemonConfigCardComponent);
+    {props.setMove && pokemon && <FilterSelect label="Attack move" value={props.move?.name ?? ''}
+      onChange={value => props.setMove?.(availableMoves.find(move => move.name === value) ?? null)}>
+      {!availableMoves.length && <option value="">No recorded moves</option>}
+      {availableMoves.map(move => <option value={move.name} key={move.name}>{detailName(move.name)} · {move.power ?? '—'} BP · {detailName(move.damageClass)}</option>)}
+    </FilterSelect>}
+    {pokemon && <details className={styles.advanced} onToggle={event => setAdvanced(event.currentTarget.open)}>
+      <summary>Advanced stats <span>{remaining} EV remaining</span></summary>
+      {advanced && <motion.div className={styles.statTable} initial={reduced ? false : { opacity: 0, y: -3 }}
+        animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : .18 }}>
+        <div className={styles.tableLabels} aria-hidden="true">
+          {['Stat', 'Base', 'EV', 'EV slider', 'IV', 'Actual'].map(name => <span key={name}>{name}</span>)}
+        </div>
+        {Object.entries(STAT_LABELS).map(([stat, label]) => <StatRow key={stat} statKey={stat} label={label}
+          base={pokemon.baseStatsMap[stat]} ev={evs[stat]} iv={ivs[stat]} level={level} nature={nature}
+          remainingEvs={remaining} color={side === 'atk' ? 'var(--status-error)' : 'var(--accent-blue)'}
+          onEvChangeCommitted={props.setEv} onIvChange={props.setIv} />)}
+      </motion.div>}
+    </details>}
+  </section>;
+}
 
-/* ==========================================
-   MAIN COMPONENT: DamageCalculator
-   ========================================== */
-export default function DamageCalculator() {
-  const apolloClient = useApolloClient();
+function BattleProfile({ pokemon, level, side, shiny }: { pokemon: BattlePokemon | null; level: number; side: 'atk' | 'def'; shiny: boolean }) {
+  const reduced = useReducedMotion();
+  return <article className={styles.profile} data-side={side}>
+    <div className={styles.profileMeta}><strong>{side === 'atk' ? 'Attacker' : 'Defender'}</strong><Label>Lv. {level}</Label></div>
+    <motion.div key={pokemon?.id} className={styles.profileArt} initial={reduced ? false : { opacity: 0, scale: .96 }}
+      animate={{ opacity: 1, scale: 1 }} transition={{ duration: reduced ? 0 : .25 }}>
+      <TrainerArt image={pokemon?.image} shinyImage={shiny ? pokemon?.shinyImage : undefined} />
+    </motion.div>
+    <h2>{pokemon ? detailName(pokemon.name) : 'Select Pokémon'}</h2>
+    {pokemon && <><div className={ui.badges}>{pokemon.types.map(type => <TypeBadge key={type} type={type} />)}</div>
+      <span className={ui.muted}>Base stat total {Object.values(pokemon.baseStatsMap).reduce((total, stat) => total + stat, 0)}</span></>}
+  </article>;
+}
 
-  const [atkSearch, setAtkSearch] = useState('');
-  const [defSearch, setDefSearch] = useState('');
+function knockoutSummary(result: DamageResult) {
+  const knockouts = result.rolls.filter(roll => roll >= result.defHP).length;
+  if (result.maxDamage === 0) return 'No damage';
+  if (result.rolls.length && knockouts === result.rolls.length) return 'Guaranteed one-hit knockout';
+  if (knockouts) return `${knockouts} of ${result.rolls.length} rolls knock out at full HP`;
+  return 'Defender survives one hit at full HP';
+}
 
-  const { data: atkListData } = useQuery(SEARCH_POKEMON_QUERY, { variables: { search: atkSearch } });
-  const { data: defListData } = useQuery(SEARCH_POKEMON_QUERY, { variables: { search: defSearch } });
+function DamageOutcome({ result, move, output }: { result: DamageResult | null; move: CalculatorMove | null; output: string }) {
+  const reduced = useReducedMotion();
+  const [copyStatus, setCopyStatus] = useState<{ output: string; status: 'copied' | 'error' }>();
+  const copy = copyStatus?.output === output ? copyStatus.status : 'idle';
+  if (!result || !move) return <section className={styles.panel}><h2>Damage result</h2><p className={ui.muted}>Select two Pokémon and an attack move to calculate damage.</p></section>;
+  const low = Math.max(0, result.defHP - result.maxDamage);
+  const high = Math.max(0, result.defHP - result.minDamage);
+  const lowRatio = low / result.defHP;
+  const highRatio = high / result.defHP;
 
-  const attackerList = atkListData?.pokemonList?.results || [];
-  const defenderList = defListData?.pokemonList?.results || [];
+  return <section className={`${styles.panel} ${styles.outcome}`}>
+    <div className={styles.outcomeHeader}><h2>Damage result</h2>{move.type && <TypeBadge type={move.type} />}</div>
+    <motion.div className={styles.roll} role="status" key={`${move.name}:${result.minDamage}:${result.maxDamage}`}
+      initial={reduced ? false : { opacity: .75 }} animate={{ opacity: 1 }} transition={{ duration: reduced ? 0 : .18 }}>
+      <span>{detailName(move.name)}</span>
+      <strong>{result.minPercent}% – {result.maxPercent}%</strong>
+      <span>Damage Roll: {result.minDamage} – {result.maxDamage} HP {move.damageClass !== 'status' && move.power ? `· ${result.effectiveness}× effectiveness` : ''}</span>
+    </motion.div>
+    <div className={styles.healthHeading}><strong>Defender HP remaining</strong><span>{low}–{high} / {result.defHP} HP</span></div>
+    <div className={styles.healthTrack} aria-hidden="true">
+      <motion.span className={styles.healthPossible} initial={false} animate={{ scaleX: highRatio }} transition={{ duration: reduced ? 0 : .24 }} />
+      <motion.span className={styles.healthGuaranteed} initial={false} animate={{ scaleX: lowRatio }} transition={{ duration: reduced ? 0 : .24 }} />
+    </div>
+    <div className={styles.healthLegend}><span>Guaranteed remaining</span><span>Roll-dependent</span><span>Guaranteed damage</span></div>
+    <p className={styles.knockout}>{knockoutSummary(result)}</p>
+    <div className={styles.exportRow}><code>{output}</code>
+      <Button type="button" size="sm" variant="outline" onClick={async () => {
+        try { await navigator.clipboard.writeText(output); setCopyStatus({ output, status: 'copied' }); } catch { setCopyStatus({ output, status: 'error' }); }
+      }}><Copy size={14} aria-hidden="true" /> Copy Showdown</Button>
+    </div>
+    {copy !== 'idle' && <p role={copy === 'error' ? 'alert' : 'status'} className={ui.muted}>{copy === 'error' ? 'Could not copy result.' : 'Result copied.'}</p>}
+  </section>;
+}
 
-  const [attackerPoke, setAttackerPoke] = useState<any>(null);
-  const [attackerLevel, setAttackerLevel] = useState<number>(50);
-  const [attackerNature, setAttackerNature] = useState<string>('Adamant');
-  const [attackerItem, setAttackerItem] = useState<string>('None');
-  const [attackerAbility, setAttackerAbility] = useState<string>('');
-  const [attackerStatus, setAttackerStatus] = useState<string>('Healthy');
-  const [attackerEvs, setAttackerEvs] = useState<Record<string, number>>({
-    hp: 0, attack: 0, defense: 0, 'special-attack': 0, 'special-defense': 0, speed: 0
-  });
-  const [attackerIvs, setAttackerIvs] = useState<Record<string, number>>({
-    hp: 31, attack: 31, defense: 31, 'special-attack': 31, 'special-defense': 31, speed: 31
-  });
-  const [selectedMove, setSelectedMove] = useState<any>(null);
-
-  const [defenderPoke, setDefenderPoke] = useState<any>(null);
-  const [defenderLevel, setDefenderLevel] = useState<number>(50);
-  const [defenderNature, setDefenderNature] = useState<string>('Adamant');
-  const [defenderItem, setDefenderItem] = useState<string>('None');
-  const [defenderAbility, setDefenderAbility] = useState<string>('');
-  const [defenderStatus, setDefenderStatus] = useState<string>('Healthy');
-  const [defenderEvs, setDefenderEvs] = useState<Record<string, number>>({
-    hp: 0, attack: 0, defense: 0, 'special-attack': 0, 'special-defense': 0, speed: 0
-  });
-  const [defenderIvs, setDefenderIvs] = useState<Record<string, number>>({
-    hp: 31, attack: 31, defense: 31, 'special-attack': 31, 'special-defense': 31, speed: 31
-  });
-
-  const [weather, setWeather] = useState<'None' | 'Rain' | 'Sun' | 'Sandstorm' | 'Hail'>('None');
-  const [terrain, setTerrain] = useState<'None' | 'Electric' | 'Grassy' | 'Misty' | 'Psychic'>('None');
-  const [reflect, setReflect] = useState<boolean>(false);
-  const [lightScreen, setLightScreen] = useState<boolean>(false);
-  const [critical, setCritical] = useState<boolean>(false);
-
-  const [copied, setCopied] = useState(false);
-
-  const loadAttackerDetails = useCallback(async (id: number) => {
+function useCombatant(initialId: number) {
+  const client = useApolloClient();
+  const token = useRef(0);
+  const [id, setId] = useState(initialId);
+  const [pokemon, setPokemon] = useState<BattlePokemon | null>(null);
+  const [request, setRequest] = useState<RequestState>('loading');
+  const [level, setLevel] = useState(50);
+  const [nature, setNature] = useState('Adamant');
+  const [item, setItem] = useState('None');
+  const [ability, setAbility] = useState('');
+  const [status, setStatus] = useState('Healthy');
+  const [evs, setEvs] = useState<Record<string, number>>(() => Object.fromEntries(Object.keys(STAT_LABELS).map(stat => [stat, 0])));
+  const [ivs, setIvs] = useState<Record<string, number>>(() => Object.fromEntries(Object.keys(STAT_LABELS).map(stat => [stat, 31])));
+  const load = useCallback(async (pokemonId: number) => {
+    const requestId = ++token.current;
+    setId(pokemonId);
+    setRequest('loading');
     try {
-      const { data } = await apolloClient.query({ query: GET_POKEMON_CALC_DETAILS, variables: { id } });
-      const p = data.pokemon;
-      const statsMap: Record<string, number> = { ...DEFAULT_STATS };
-      p.stats.forEach((s: any) => { statsMap[s.name] = s.value; });
-
-      const pokeCopy = { ...p, baseStatsMap: statsMap };
-      setAttackerPoke(pokeCopy);
-      setAttackerAbility(p.abilities && p.abilities.length > 0 ? p.abilities[0] : '');
-
-      const dmgMoves = p.moves.filter((m: any) => m.damageClass !== 'status' && (m.power || 0) > 0);
-      setSelectedMove(dmgMoves.length > 0 ? dmgMoves[0] : p.moves.length > 0 ? p.moves[0] : null);
-    } catch (e) { console.error(e); }
-  }, [apolloClient]);
-
-  const loadDefenderDetails = useCallback(async (id: number) => {
-    try {
-      const { data } = await apolloClient.query({ query: GET_POKEMON_CALC_DETAILS, variables: { id } });
-      const p = data.pokemon;
-      const statsMap: Record<string, number> = { ...DEFAULT_STATS };
-      p.stats.forEach((s: any) => { statsMap[s.name] = s.value; });
-
-      const pokeCopy = { ...p, baseStatsMap: statsMap };
-      setDefenderPoke(pokeCopy);
-      setDefenderAbility(p.abilities && p.abilities.length > 0 ? p.abilities[0] : '');
-    } catch (e) { console.error(e); }
-  }, [apolloClient]);
+      const { data } = await client.query<{ pokemon: Omit<BattlePokemon, 'baseStatsMap'> | null }>({
+        query: GET_POKEMON_CALC_DETAILS, variables: { id: pokemonId },
+      });
+      if (token.current !== requestId) return;
+      const profile = data.pokemon;
+      const baseStatsMap = Object.fromEntries((profile?.stats ?? []).map(stat => [stat.name, stat.value]));
+      if (!profile || !Object.keys(STAT_LABELS).every(stat => Number.isFinite(baseStatsMap[stat]))) throw new Error('Incomplete base stats');
+      setPokemon({ ...profile, baseStatsMap });
+      setAbility(profile.abilities?.[0] ?? '');
+      setRequest('ready');
+    } catch {
+      if (token.current === requestId) setRequest('error');
+    }
+  }, [client]);
 
   useEffect(() => {
-    loadAttackerDetails(1); loadDefenderDetails(9);
-  }, [loadAttackerDetails, loadDefenderDetails]);
+    void load(initialId);
+    return () => { token.current++; };
+  }, [load, initialId]);
 
-  const handleAtkEvChangeCommitted = useCallback((stat: string, val: number) => {
-    setAttackerEvs(prev => {
-      const currentTotal = Object.keys(prev).reduce((sum, key) => sum + (key === stat ? 0 : prev[key]), 0);
-      const remaining = 508 - currentTotal;
-      return { ...prev, [stat]: Math.max(0, Math.min(val, Math.min(252, remaining))) };
-    });
-  }, []);
+  const setEv = useCallback((stat: string, value: number) => setEvs(previous => {
+    const other = Object.entries(previous).reduce((sum, [key, number]) => sum + (key === stat ? 0 : number), 0);
+    return { ...previous, [stat]: Math.max(0, Math.min(value, 252, 508 - other)) };
+  }), []);
+  const setIv = useCallback((stat: string, value: number) => setIvs(previous => ({ ...previous, [stat]: Math.min(31, Math.max(0, value)) })), []);
+  const model = useMemo<CalculatorPokemon | null>(() => pokemon && request === 'ready' ? {
+    id: pokemon.id, name: pokemon.name, types: pokemon.types, level, nature, item, ability, status, evs, ivs, baseStats: pokemon.baseStatsMap,
+  } : null, [pokemon, request, level, nature, item, ability, status, evs, ivs]);
+  return { pokemon, request, level, setLevel, nature, setNature, item, setItem, ability, setAbility, status, setStatus, evs, setEv, ivs, setIv,
+    onSelect: load, retry: () => void load(id), model };
+}
 
-  const handleDefEvChangeCommitted = useCallback((stat: string, val: number) => {
-    setDefenderEvs(prev => {
-      const currentTotal = Object.keys(prev).reduce((sum, key) => sum + (key === stat ? 0 : prev[key]), 0);
-      const remaining = 508 - currentTotal;
-      return { ...prev, [stat]: Math.max(0, Math.min(val, Math.min(252, remaining))) };
-    });
-  }, []);
+export default function DamageCalculator() {
+  const shiny = useTeamStore(state => state.isShinyMode);
+  const attacker = useCombatant(1);
+  const defender = useCombatant(9);
+  const [attackerSearch, setAttackerSearch] = useState('');
+  const [defenderSearch, setDefenderSearch] = useState('');
+  const atkQuery = useDebounce(catalogSearch(attackerSearch), 180);
+  const defQuery = useDebounce(catalogSearch(defenderSearch), 180);
+  const attackOptions = useQuery<{ pokemonList: { results: SearchPokemon[] } }>(SEARCH_POKEMON_QUERY, { variables: { search: atkQuery } });
+  const defenseOptions = useQuery<{ pokemonList: { results: SearchPokemon[] } }>(SEARCH_POKEMON_QUERY, { variables: { search: defQuery } });
+  const [field, setField] = useState<FieldState>({ weather: 'None', terrain: 'None', reflect: false, lightScreen: false, critical: false });
+  const [choice, setChoice] = useState<{ id: number; move: CalculatorMove | null }>();
+  const attacks = attacker.pokemon?.moves ?? [];
+  const move = choice && choice.id === attacker.pokemon?.id ? choice.move
+    : attacks.find(candidate => candidate.damageClass !== 'status' && (candidate.power ?? 0) > 0) ?? attacks[0] ?? null;
+  const result = useMemo(() => attacker.model && defender.model && move ? calculateDamage(attacker.model, defender.model, move, field) : null,
+    [attacker.model, defender.model, move, field]);
+  const output = result && move && attacker.model && defender.model ? (() => {
+    const physical = move.damageClass === 'physical';
+    const attackStat = physical ? 'attack' : 'special-attack';
+    const mod = getNatureModifier(attacker.nature, attackStat);
+    return `${attacker.evs[attackStat]}${mod > 1 ? '+' : mod < 1 ? '-' : ''} ${physical ? 'Atk' : 'SpA'} ${attacker.item !== 'None' ? `${attacker.item} ` : ''}${detailName(attacker.model.name)} ${detailName(move.name)} vs. ${defender.evs.hp} HP / ${defender.evs[physical ? 'defense' : 'special-defense']} ${physical ? 'Def' : 'SpD'} ${detailName(defender.model.name)}${field.weather !== 'None' ? ` in ${field.weather}` : ''}${field.critical ? ' (critical hit)' : ''}: ${result.minDamage}-${result.maxDamage} (${result.minPercent}%-${result.maxPercent}%) -- ${knockoutSummary(result)}`;
+  })() : '';
 
-  const handleAtkIvChange = useCallback((stat: string, val: number) => {
-    setAttackerIvs(prev => ({ ...prev, [stat]: Math.min(31, Math.max(0, val)) }));
-  }, []);
-
-  const handleDefIvChange = useCallback((stat: string, val: number) => {
-    setDefenderIvs(prev => ({ ...prev, [stat]: Math.min(31, Math.max(0, val)) }));
-  }, []);
-
-  const attackerModel = useMemo<CalculatorPokemon | null>(() => {
-    if (!attackerPoke) return null;
-    return {
-      id: attackerPoke.id, name: attackerPoke.name, types: attackerPoke.types, level: attackerLevel,
-      nature: attackerNature, item: attackerItem, ability: attackerAbility, status: attackerStatus,
-      evs: attackerEvs, ivs: attackerIvs, baseStats: attackerPoke.baseStatsMap || DEFAULT_STATS
-    };
-  }, [attackerPoke, attackerLevel, attackerNature, attackerItem, attackerAbility, attackerStatus, attackerEvs, attackerIvs]);
-
-  const defenderModel = useMemo<CalculatorPokemon | null>(() => {
-    if (!defenderPoke) return null;
-    return {
-      id: defenderPoke.id, name: defenderPoke.name, types: defenderPoke.types, level: defenderLevel,
-      nature: defenderNature, item: defenderItem, ability: defenderAbility, status: defenderStatus,
-      evs: defenderEvs, ivs: defenderIvs, baseStats: defenderPoke.baseStatsMap || DEFAULT_STATS
-    };
-  }, [defenderPoke, defenderLevel, defenderNature, defenderItem, defenderAbility, defenderStatus, defenderEvs, defenderIvs]);
-
-  const moveModel = useMemo<CalculatorMove | null>(() => {
-    if (!selectedMove) return null;
-    return {
-      name: selectedMove.name, type: selectedMove.type, power: selectedMove.power, damageClass: selectedMove.damageClass
-    };
-  }, [selectedMove]);
-
-  const fieldModel = useMemo<FieldState>(() => {
-    return { weather, terrain, reflect, lightScreen, critical };
-  }, [weather, terrain, reflect, lightScreen, critical]);
-
-  const calcResult = useMemo(() => {
-    if (!attackerModel || !defenderModel || !moveModel) return null;
-    return calculateDamage(attackerModel, defenderModel, moveModel, fieldModel);
-  }, [attackerModel, defenderModel, moveModel, fieldModel]);
-
-  const showdownOutput = useMemo(() => {
-    if (!attackerModel || !defenderModel || !selectedMove || !calcResult) return '';
-
-    const isPhysical = selectedMove.damageClass === 'physical';
-    const activeStatName = isPhysical ? 'attack' : 'special-attack';
-    const statLabel = isPhysical ? 'Atk' : 'SpA';
-    const evVal = attackerEvs[activeStatName] || 0;
-    const natureMod = getNatureModifier(attackerNature, activeStatName);
-    const natureSign = natureMod === 1.1 ? '+' : natureMod === 0.9 ? '-' : '';
-    const itemString = attackerItem !== 'None' ? `${attackerItem} ` : '';
-
-    const defStatName = isPhysical ? 'defense' : 'special-defense';
-    const hpEvs = defenderEvs['hp'] || 0;
-    const defEvs = defenderEvs[defStatName] || 0;
-
-    const weatherString = weather !== 'None' ? `under ${weather} ` : '';
-    const critString = critical ? ' on critical hit' : '';
-
-    return `${evVal}${natureSign} ${statLabel} ${itemString}${attackerModel.name} ${selectedMove.name} ${weatherString}vs. ${hpEvs} HP / ${defEvs} Def ${defenderModel.name}${critString}: ${calcResult.minDamage}-${calcResult.maxDamage} (${calcResult.minPercent}% - ${calcResult.maxPercent}%) -- ${calcResult.koChanceText}`;
-  }, [attackerModel, defenderModel, selectedMove, calcResult, attackerEvs, attackerNature, attackerItem, defenderEvs, weather, critical]);
-
-  const handleCopy = useCallback(() => {
-    if (!showdownOutput) return;
-    navigator.clipboard.writeText(showdownOutput);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  }, [showdownOutput]);
-
-  const damageColor = calcResult ? getDamageColor(calcResult.maxPercent) : 'var(--status-warning)';
-
-  return (
-    <div className={styles.container}>
-      {/* Page Title */}
-      <div className={styles.headerRow}>
-        <Swords className={styles.headerIcon} />
-        <div>
-          <h1 className={styles.headerTitle}>Battle Damage Calculator</h1>
-          <p className={styles.headerSub}>
-            Simulate competitive damage rolls, stats distributions, items, screens, and weather multipliers!
-          </p>
-        </div>
-      </div>
-
-      {/* Weather & Terrains Card */}
-      <div className={styles.fieldCard}>
-        <span className={styles.fieldCardTitle}>
-          <Zap size={14} color="var(--status-warning)" /> FIELD WEATHER & TERRAINS
-        </span>
-
-        <div className={styles.fieldGrid}>
-          {/* Weather Option */}
-          <div className={styles.formGroup}>
-            <label className={styles.fieldLabel}>WEATHER</label>
-            <select
-              className={styles.selectField}
-              aria-label="Weather"
-              value={weather}
-              onChange={e => setWeather(e.target.value as any)}
-            >
-              <option value="None">None (Clear)</option>
-              <option value="Rain">⛈️ Rain</option>
-              <option value="Sun">☀️ Sun</option>
-              <option value="Sandstorm">🌪️ Sandstorm</option>
-            </select>
-          </div>
-
-          {/* Terrain Option */}
-          <div className={styles.formGroup}>
-            <label className={styles.fieldLabel}>TERRAIN</label>
-            <select
-              className={styles.selectField}
-              aria-label="Terrain"
-              value={terrain}
-              onChange={e => setTerrain(e.target.value as any)}
-            >
-              <option value="None">None</option>
-              <option value="Electric">Electric</option>
-              <option value="Grassy">Grassy</option>
-              <option value="Misty">Misty</option>
-              <option value="Psychic">Psychic</option>
-            </select>
-          </div>
-
-          {/* Reflect Toggle */}
-          <div>
-            <label className={styles.switchLabel}>
-              <input
-                type="checkbox"
-                className={styles.nativeSwitch}
-                checked={reflect}
-                onChange={e => setReflect(e.target.checked)}
-              />
-              <span className={styles.switchSlider}></span>
-              <span className={styles.labelText}>REFLECT (DEF)</span>
-            </label>
-          </div>
-
-          {/* Light Screen Toggle */}
-          <div>
-            <label className={styles.switchLabel}>
-              <input
-                type="checkbox"
-                className={styles.nativeSwitch}
-                checked={lightScreen}
-                onChange={e => setLightScreen(e.target.checked)}
-              />
-              <span className={styles.switchSlider}></span>
-              <span className={styles.labelText}>LIGHT SCREEN</span>
-            </label>
-          </div>
-
-          {/* Critical toggle */}
-          <div>
-            <label className={styles.switchLabel}>
-              <input
-                type="checkbox"
-                className={styles.nativeSwitch}
-                checked={critical}
-                onChange={e => setCritical(e.target.checked)}
-              />
-              <span className={styles.switchSlider}></span>
-              <span className={styles.labelText} style={{ color: critical ? 'var(--status-warning)' : 'inherit' }}>
-                FORCE CRIT ✨
-              </span>
-            </label>
-          </div>
-        </div>
-      </div>
-
-      {/* Main Two-Column Panel */}
-      <div className={styles.grid}>
-        <div className={styles.configCard} style={{ gridColumn: 'span 6' }}>
-          <PokemonConfigCard
-            side="atk" searchQuery={atkSearch}
-            onSearchChange={setAtkSearch} pokemonList={attackerList} currentPoke={attackerPoke}
-            onPokemonSelect={loadAttackerDetails} level={attackerLevel} onLevelChange={setAttackerLevel}
-            nature={attackerNature} onNatureChange={setAttackerNature} item={attackerItem}
-            onItemChange={setAttackerItem} ability={attackerAbility} onAbilityChange={setAttackerAbility}
-            status={attackerStatus} onStatusChange={setAttackerStatus} evs={attackerEvs}
-            onEvChangeCommitted={handleAtkEvChangeCommitted} ivs={attackerIvs} onIvChange={handleAtkIvChange}
-            selectedMove={selectedMove} onMoveSelect={setSelectedMove}
-          />
-        </div>
-
-        <div className={styles.configCard} style={{ gridColumn: 'span 6' }}>
-          <PokemonConfigCard
-            side="def" searchQuery={defSearch}
-            onSearchChange={setDefSearch} pokemonList={defenderList} currentPoke={defenderPoke}
-            onPokemonSelect={loadDefenderDetails} level={defenderLevel} onLevelChange={setDefenderLevel}
-            nature={defenderNature} onNatureChange={setDefenderNature} item={defenderItem}
-            onItemChange={setDefenderItem} ability={defenderAbility} onAbilityChange={setDefenderAbility}
-            status={defenderStatus} onStatusChange={setDefenderStatus} evs={defenderEvs}
-            onEvChangeCommitted={handleDefEvChangeCommitted} ivs={defenderIvs} onIvChange={handleDefIvChange}
-          />
-        </div>
-      </div>
-
-      {/* Prominent Outcome Card */}
-      {calcResult && attackerPoke && defenderPoke && selectedMove && (
-        <div className={styles.outcomeCard} style={{ border: `1px solid color-mix(in srgb, ${damageColor} 28%, var(--border-main))`, boxShadow: 'var(--shadow-md)' }}>
-          <div className={styles.outcomeHeader} style={{ background: `color-mix(in srgb, ${damageColor} 10%, var(--bg-paper))`, borderBottom: `1px solid color-mix(in srgb, ${damageColor} 18%, var(--border-main))` }}>
-            <span className={styles.outcomeTitle} style={{ color: damageColor }}>
-              <Scale size={16} /> BATTLE CALCULATION OUTCOME (SHOWDOWN FORMAT)
-            </span>
-            <div className={styles.outcomeChip} style={{ background: `color-mix(in srgb, ${damageColor} 13%, var(--bg-paper))`, color: damageColor }}>
-              {calcResult.koChanceText}
-            </div>
-          </div>
-
-          <div className={styles.outcomeBody}>
-            {/* Giant Percentage Result */}
-            <div>
-              <h2 className={styles.giantPercent} style={{ color: damageColor }}>
-                {calcResult.minPercent}% - {calcResult.maxPercent}%
-              </h2>
-              <p className={styles.giantSub}>
-                Damage Roll: {calcResult.minDamage} - {calcResult.maxDamage} HP
-              </p>
-            </div>
-
-            {/* Defender HP Bar Loss */}
-            <div className={styles.hpBarWrapper}>
-              <div className={styles.hpBarHeader}>
-                <span className={styles.hpBarTitle}>
-                  <Heart size={14} color="var(--status-error)" style={{ fill: 'var(--status-error)' }} /> Defender Remaining HP
-                </span>
-                <span className={styles.hpBarMax}>Max HP: {calcResult.defHP}</span>
-              </div>
-
-              <div className={styles.hpBar} aria-hidden="true">
-                <motion.div
-                  initial={{ width: '100%' }}
-                  animate={{ width: `${Math.max(0, 100 - calcResult.maxPercent)}%` }}
-                  transition={{ type: 'spring', stiffness: 80, damping: 20 }}
-                  className={styles.hpBarProgress}
-                  style={{
-                    background: calcTypeColor(100 - calcResult.maxPercent)
-                  }}
-                />
-              </div>
-              <span className={styles.hpBarText}>
-                Remaining: {Math.max(0, 100 - calcResult.maxPercent).toFixed(1)}% - {Math.max(0, 100 - calcResult.minPercent).toFixed(1)}%
-              </span>
-
-              {calcResult.maxPercent >= 100 && (
-                <div className={styles.alertDanger}>
-                  <AlertTriangle size={16} className={styles.alertIcon} />
-                  <span>
-                    Danger! This attack has a high probability to trigger a <strong>One-Hit Knockout (OHKO)</strong> on the defender under standard conditions.
-                  </span>
-                </div>
-              )}
-            </div>
-
-            {/* Copyable Showdown Output */}
-            <div className={styles.showdownWrapper}>
-              <span className={styles.showdownText}>{showdownOutput}</span>
-              <button
-                className={styles.showdownCopyBtn} onClick={handleCopy}
-                style={{ background: copied ? 'var(--pastel-mint)' : 'var(--primary-action)' }}
-              >
-                {copied ? 'Copied!' : 'Copy Showdown'}
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
+  return <EncyclopediaPage accent="battle">
+    <EncyclopediaHero eyebrow="Battle simulator" title="Damage Calculator"
+      description="Compare two Pokémon, tune their builds and inspect the full damage range." unit="" icon={Swords} />
+    <div className={styles.faceoff}>
+      <BattleProfile side="atk" pokemon={attacker.pokemon} level={attacker.level} shiny={shiny} />
+      <span className={styles.versus} aria-hidden="true">VS</span>
+      <BattleProfile side="def" pokemon={defender.pokemon} level={defender.level} shiny={shiny} />
     </div>
-  );
+    <DamageOutcome result={result} move={move} output={output} />
+    <section className={styles.panel}>
+      <h2><CloudSun size={19} aria-hidden="true" /> Battle conditions</h2>
+      <div className={styles.field}>
+        <FilterSelect label="Weather" value={field.weather} onChange={value => setField(prev => ({ ...prev, weather: value as FieldState['weather'] }))}>
+          {['None', 'Rain', 'Sun', 'Sandstorm'].map(value => <option key={value}>{value}</option>)}
+        </FilterSelect>
+        <FilterSelect label="Terrain" value={field.terrain} onChange={value => setField(prev => ({ ...prev, terrain: value as FieldState['terrain'] }))}>
+          {['None', 'Electric', 'Grassy', 'Misty', 'Psychic'].map(value => <option key={value}>{value}</option>)}
+        </FilterSelect>
+        {([{ key:'reflect', label:'Reflect', Icon:Shield }, { key:'lightScreen', label:'Light Screen', Icon:Shield },
+          { key:'critical', label:'Critical hit', Icon:Sparkles }] as const).map(({ key, label, Icon }) => <label key={key} className={styles.switch}>
+          <input type="checkbox" checked={field[key]} onChange={event => setField(prev => ({ ...prev, [key]: event.target.checked }))} />
+          <Icon size={15} aria-hidden="true" />{label}
+        </label>)}
+      </div>
+      <p className={ui.muted}>Terrain, Sandstorm and abilities are recorded as battle context. The current damage model applies Rain, Sun, screens, critical hits, burn and supported held items.</p>
+    </section>
+    <div className={styles.configGrid}>
+      <PokemonConfiguration {...attacker} side="atk" options={attackOptions.data?.pokemonList.results ?? []}
+        searchLoading={attackOptions.loading} searchError={!!attackOptions.error} onSearch={setAttackerSearch} move={move}
+        setMove={selected => attacker.pokemon && setChoice({ id: attacker.pokemon.id, move: selected })} />
+      <PokemonConfiguration {...defender} side="def" options={defenseOptions.data?.pokemonList.results ?? []}
+        searchLoading={defenseOptions.loading} searchError={!!defenseOptions.error} onSearch={setDefenderSearch} />
+    </div>
+  </EncyclopediaPage>;
 }

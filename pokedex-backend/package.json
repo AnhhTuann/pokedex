@@ -14,7 +14,9 @@
     "db:push": "prisma db push",
     "db:studio": "prisma studio",
     "postinstall": "prisma generate",
-    "test:integration": "node --import tsx --test tests/http.integration.ts"
+    "test:integration": "node --import tsx --test tests/http.integration.ts",
+    "data:audit": "tsx scripts/data-audit.ts",
+    "data:abilities": "tsx scripts/sync-ability-gaps.ts"
   },
   "dependencies": {
     "@apollo/server": "^5.5.2",
@@ -42,6 +44,11 @@
     "typescript": "~5.8.2"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.15.0"
+  },
+  "overrides": {
+    "@apollo/server": {
+      "@graphql-tools/utils": "12.0.2"
+    }
   }
 }

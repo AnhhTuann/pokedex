@@ -1,663 +1,128 @@
-import { CollectionState } from '../components/common/CollectionState';
-import { Dialog } from '../components/common/Dialog';
-import { useState, useMemo, useEffect, useRef } from 'react';
 import { gql, useQuery } from '@apollo/client';
+import { Flame, LayoutGrid, List, Shield, Sparkles, Swords } from 'lucide-react';
+import { useMemo, useState } from 'react';
+import { CollectionState } from '../components/common/CollectionState';
 import {
-  Zap,
-  Search,
-  X,
-  ShieldAlert,
-  ChevronDown
-} from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
-import { Move } from '../types';
-import { TYPE_COLORS, capitalizeSlug, cn, getTypeBadgeStyle, getTypeForeground } from '../lib/utils';
-import { useDebounce } from '../hooks/useDebounce';
-import { useColorMode } from '../main';
+  CatalogState, DetailDrawer, DetailSection, EncyclopediaHero, EncyclopediaPage, ResultTransition, EntryHeading,
+  EntryIcon, FilterSelect, Label, LoadMore, Results, SearchInput, StatDisplay, TypeBadge, ViewToggle, encyclopediaStyles as ui,
+} from '../features/encyclopedia/Encyclopedia';
+import { catalogLimit, catalogSearch, cleanText, generationOptions, sortMoveCatalog, type MoveSort } from '../features/encyclopedia/catalog';
+import { typeIcons } from '../features/encyclopedia/typeIcons';
+import { capitalizeSlug, getTypeBadgeColor } from '../lib/utils';
+import type { Move } from '../types';
+import { TYPE_LIST } from '../utils/typeMatchups';
 import styles from '../styles/pages/MoveDex.module.scss';
+import type { CSSProperties } from 'react';
 
-// GraphQL query for all moves
-const GET_ALL_MOVES = gql`
-  query GetAllMoves($gen: Int, $type: String, $damageClass: String, $limit: Int, $offset: Int, $search: String) {
-    getAllMoves(gen: $gen, type: $type, damageClass: $damageClass, limit: $limit, offset: $offset, search: $search) {
-      results {
-        name
-        type
-        power
-        accuracy
-        pp
-        generation
-        description
-        effect
-        damageClass
-      }
+const GET_MOVES = gql`
+  query GetMoveCatalog($limit: Int!) {
+    getAllMoves(limit: $limit) {
       totalCount
+      results { name type power accuracy pp generation damageClass }
     }
   }
 `;
+const GET_MOVE_TEXT = gql`
+  query GetMoveCatalogText($search: String!, $limit: Int!) {
+    getAllMoves(search: $search, limit: $limit) { results { name description effect } }
+  }
+`;
 
-// Damage Class Colors
-const DAMAGE_CLASS_COLORS: Record<string, string> = {
-  physical: 'var(--status-error-bg)',
-  special: 'var(--status-info-bg)',
-  status: 'var(--bg-active)',
-};
+const categories = { physical: Swords, special: Sparkles, status: Shield };
+const modes = [{ value: 'grid', label: 'Grid', icon: LayoutGrid }, { value: 'table', label: 'Table', icon: List }] as const;
+const pageSize = 30;
+const accuracy = (value?: number | null) => value == null ? '—' : `${value}%`;
 
-// Helper to format move names (e.g. swords-dance -> Swords Dance)
-const formatMoveName = capitalizeSlug;
+function ClassBadge({ name }: { name?: string }) {
+  if (!name) return null;
+  const Icon = categories[name as keyof typeof categories];
+  return <span className={styles.category} data-class={name}>{Icon && <Icon size={12} aria-hidden="true" />}{capitalizeSlug(name)}</span>;
+}
+
+function MoveStats({ move, inline }: { move: Move; inline?: boolean }) {
+  return <StatDisplay inline={inline} entries={[{ label: 'Power', value: move.power }, { label: 'Accuracy', value: accuracy(move.accuracy) }, { label: 'PP', value: move.pp }]} />;
+}
+
+function MoveText({ name }: { name: string }) {
+  const { data, loading, error } = useQuery<{ getAllMoves: { results: Move[] } }>(GET_MOVE_TEXT, {
+    variables: { search: name, limit: catalogLimit },
+  });
+  const move = data?.getAllMoves.results.find(entry => entry.name === name);
+  const description = cleanText(move?.description);
+  const effect = cleanText(move?.effect);
+  if (loading) return <p className={ui.muted} role="status">Loading move details…</p>;
+  if (error) return <CollectionState kind="error">Could not load move descriptions.</CollectionState>;
+  return <>
+    <DetailSection title="Game description"><p>{description ?? 'No game description recorded.'}</p></DetailSection>
+    <DetailSection title="Battle effect"><p>{effect ?? 'No battle effect description recorded.'}</p></DetailSection>
+  </>;
+}
 
 export default function MoveDex() {
-  const { mode } = useColorMode();
-  const isDark = mode === 'dark';
+  const [search, setSearch] = useState('');
+  const [generation, setGeneration] = useState('');
+  const [type, setType] = useState('');
+  const [category, setCategory] = useState('');
+  const [sort, setSort] = useState<MoveSort>('name');
+  const [mode, setMode] = useState<'grid' | 'table'>('grid');
+  const [limit, setLimit] = useState(pageSize);
+  const [selected, setSelected] = useState<Move>();
+  const { data, loading, error } = useQuery<{ getAllMoves: { totalCount: number; results: Move[] } }>(GET_MOVES, { variables: { limit: catalogLimit } });
+  const catalog = data?.getAllMoves;
+  const capped = Boolean(catalog && catalog.totalCount > catalog.results.length);
+  const filtered = useMemo(() => sortMoveCatalog((catalog?.results ?? []).filter(move =>
+    move.name.toLowerCase().includes(catalogSearch(search)) && (!generation || move.generation === Number(generation))
+      && (!type || move.type === type) && (!category || move.damageClass === category),
+  ), sort), [catalog, search, generation, type, category, sort]);
+  const rows = filtered.slice(0, limit);
+  const change = <T,>(setter: (value: T) => void, value: T) => { setter(value); setLimit(pageSize); };
 
-  // Search & Filters State
-  const [searchTerm, setSearchTerm] = useState('');
-  const debouncedSearch = useDebounce(searchTerm, 500);
-  const [genFilter, setGenFilter] = useState<number | string>('ALL');
-  const [typeFilter, setTypeFilter] = useState<string>('ALL');
-  const [catFilter, setCatFilter] = useState<string>('ALL');
-
-  // Custom Select Dropdowns State & Refs
-  const [isGenOpen, setIsGenOpen] = useState(false);
-  const [isTypeOpen, setIsTypeOpen] = useState(false);
-  const [isCatOpen, setIsCatOpen] = useState(false);
-
-  const genRef = useRef<HTMLDivElement>(null);
-  const typeRef = useRef<HTMLDivElement>(null);
-  const catRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
-      if (genRef.current && !genRef.current.contains(event.target as Node)) {
-        setIsGenOpen(false);
-      }
-      if (typeRef.current && !typeRef.current.contains(event.target as Node)) {
-        setIsTypeOpen(false);
-      }
-      if (catRef.current && !catRef.current.contains(event.target as Node)) {
-        setIsCatOpen(false);
-      }
-    }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, []);
-
-  // Drawer Detail State
-  const [selectedMove, setSelectedMove] = useState<Move | null>(null);
-  const [drawerOpen, setDrawerOpen] = useState(false);
-
-  // Pagination limit
-  const limit = 30;
-  const [offset, setOffset] = useState(0);
-
-  // Parse filters for GQL Variables
-  const queryGen = genFilter === 'ALL' ? null : Number(genFilter);
-  const queryType = typeFilter === 'ALL' ? '' : typeFilter;
-  const queryCat = catFilter === 'ALL' ? '' : catFilter;
-
-  // Apollo Query
-  const { data, loading, error, fetchMore } = useQuery<{
-    getAllMoves: { results: Move[]; totalCount: number };
-  }>(GET_ALL_MOVES, {
-    variables: {
-      gen: queryGen,
-      type: queryType,
-      damageClass: queryCat,
-      limit,
-      offset: 0,
-      search: debouncedSearch
-    },
-    onCompleted: () => {
-      setOffset(0);
-    }
-  });
-
-  const movesList = data?.getAllMoves?.results || [];
-  const totalCount = data?.getAllMoves?.totalCount || 0;
-  const hasMore = movesList.length > 0 && movesList.length < totalCount;
-
-  // Infinite Scroll or Manual Trigger
-  const loadMore = () => {
-    const nextOffset = movesList.length;
-    setOffset(nextOffset);
-    fetchMore({
-      variables: { offset: nextOffset },
-      updateQuery: (prev, { fetchMoreResult }) => {
-        if (!fetchMoreResult) return prev;
-        return {
-          getAllMoves: {
-            ...prev.getAllMoves,
-            results: [...prev.getAllMoves.results, ...fetchMoreResult.getAllMoves.results]
-          }
-        };
-      }
-    });
-  };
-
-  // Scroll listener to automatically load more moves when near bottom
-  useEffect(() => {
-    const handleScroll = () => {
-      if (
-        window.innerHeight + window.scrollY >=
-        document.documentElement.scrollHeight - 300
-      ) {
-        if (hasMore && !loading) {
-          loadMore();
-        }
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, [hasMore, loading, movesList.length]);
-
-  const handleOpenDetail = (move: Move) => {
-    setSelectedMove(move);
-    setDrawerOpen(true);
-  };
-
-  const handleCloseDetail = () => {
-    setDrawerOpen(false);
-  };
-
-  // Lists of options
-  const generationOptions = useMemo(() => [
-    { value: 'ALL', label: 'All Gens' },
-    ...Array.from({ length: 9 }, (_, i) => ({
-      value: i + 1,
-      label: `Gen ${i + 1}`
-    }))
-  ], []);
-
-  const typeOptions = useMemo(() => [
-    'ALL',
-    'normal', 'fire', 'water', 'electric', 'grass', 'ice',
-    'fighting', 'poison', 'ground', 'flying', 'psychic', 'bug',
-    'rock', 'ghost', 'dragon', 'dark', 'steel', 'fairy'
-  ], []);
-
-  const categoryOptions = useMemo(() => [
-    { value: 'ALL', label: 'All Cat.' },
-    { value: 'physical', label: 'Physical' },
-    { value: 'special', label: 'Special' },
-    { value: 'status', label: 'Status' }
-  ], []);
-
-  return (
-    <div className={styles.container}>
-      
-      {/* Page Header */}
-      <div className={styles.header}>
-        <h1 className={styles.title}>
-          <Zap className={styles.icon} />
-          Move Dex
-        </h1>
-        <p className={styles.desc}>
-          Explore and analyze Pokemon physical, special, or status movesets.
-        </p>
-      </div>
-
-      {/* Search Bar */}
-      <div className={styles.searchContainer}>
-        <Search className={styles.searchIcon} size={16} />
-        <input
-          type="text"
-          aria-label="Search moves" placeholder="Search moves..."
-          value={searchTerm}
-          onChange={(e) => setSearchTerm(e.target.value)}
-          className={styles.searchInput}
-        />
-      </div>
-
-      {/* Modern Filter Bar */}
-      <div className={styles.filterCard}>
-        <div className={styles.filterRow}>
-          
-          {/* Generation filter */}
-          <div className={styles.formGroup} ref={genRef}>
-            <span className={styles.inputLabel}>Generation</span>
-            <div className={styles.customSelectContainer}>
-              <button
-                type="button"
-                className={cn(
-                  styles.customSelectTrigger,
-                  isGenOpen && styles.active,
-                  genFilter === 'ALL' && styles.isPlaceholder
-                )}
-                onClick={() => {
-                  setIsGenOpen(!isGenOpen);
-                  setIsTypeOpen(false);
-                  setIsCatOpen(false);
-                }}
-                aria-label="Filter by Generation"
-              >
-                <span className={styles.triggerText}>
-                  {genFilter === 'ALL'
-                    ? 'All Gens'
-                    : generationOptions.find((o) => o.value === Number(genFilter))?.label || genFilter}
-                </span>
-                <div className={styles.triggerActions}>
-                  {genFilter !== 'ALL' && (
-                    <span
-                      role="button"
-                      tabIndex={0}
-                      className={styles.clearButton}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setGenFilter('ALL');
-                        setIsGenOpen(false);
-                      }}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" || e.key === " ") {
-                          e.stopPropagation();
-                          setGenFilter('ALL');
-                          setIsGenOpen(false);
-                        }
-                      }}
-                      aria-label="Clear Generation Filter"
-                    >
-                      <X size={14} />
-                    </span>
-                  )}
-                  <ChevronDown
-                    size={16}
-                    className={cn(styles.arrowIcon, isGenOpen && styles.rotated)}
-                  />
-                </div>
-              </button>
-
-              {isGenOpen && (
-                <div className={styles.customDropdown}>
-                  {generationOptions.map((opt) => (
-                    <div
-                      key={opt.value}
-                      className={cn(
-                        styles.dropdownOption,
-                        String(genFilter) === String(opt.value) && styles.selectedOption
-                      )}
-                      onClick={() => {
-                        setGenFilter(String(opt.value));
-                        setIsGenOpen(false);
-                      }}
-                    >
-                      {opt.label}
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Type filter */}
-          <div className={styles.formGroup} ref={typeRef}>
-            <span className={styles.inputLabel}>Type</span>
-            <div className={styles.customSelectContainer}>
-              <button
-                type="button"
-                className={cn(
-                  styles.customSelectTrigger,
-                  isTypeOpen && styles.active,
-                  typeFilter === 'ALL' && styles.isPlaceholder
-                )}
-                onClick={() => {
-                  setIsTypeOpen(!isTypeOpen);
-                  setIsGenOpen(false);
-                  setIsCatOpen(false);
-                }}
-                aria-label="Filter by Type"
-              >
-                <span className={styles.triggerText}>
-                  {typeFilter === 'ALL'
-                    ? 'All Types'
-                    : typeFilter.charAt(0).toUpperCase() + typeFilter.slice(1)}
-                </span>
-                <div className={styles.triggerActions}>
-                  {typeFilter !== 'ALL' && (
-                    <span
-                      role="button"
-                      tabIndex={0}
-                      className={styles.clearButton}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setTypeFilter('ALL');
-                        setIsTypeOpen(false);
-                      }}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" || e.key === " ") {
-                          e.stopPropagation();
-                          setTypeFilter('ALL');
-                          setIsTypeOpen(false);
-                        }
-                      }}
-                      aria-label="Clear Type Filter"
-                    >
-                      <X size={14} />
-                    </span>
-                  )}
-                  <ChevronDown
-                    size={16}
-                    className={cn(styles.arrowIcon, isTypeOpen && styles.rotated)}
-                  />
-                </div>
-              </button>
-
-              {isTypeOpen && (
-                <div className={styles.customDropdown}>
-                  {typeOptions.map((t) => (
-                    <div
-                      key={t}
-                      className={cn(
-                        styles.dropdownOption,
-                        typeFilter === t && styles.selectedOption
-                      )}
-                      onClick={() => {
-                        setTypeFilter(t);
-                        setIsTypeOpen(false);
-                      }}
-                    >
-                      {t === 'ALL' ? 'All Types' : t.charAt(0).toUpperCase() + t.slice(1)}
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Category filter */}
-          <div className={styles.formGroup} ref={catRef}>
-            <span className={styles.inputLabel}>Category</span>
-            <div className={styles.customSelectContainer}>
-              <button
-                type="button"
-                className={cn(
-                  styles.customSelectTrigger,
-                  isCatOpen && styles.active,
-                  catFilter === 'ALL' && styles.isPlaceholder
-                )}
-                onClick={() => {
-                  setIsCatOpen(!isCatOpen);
-                  setIsGenOpen(false);
-                  setIsTypeOpen(false);
-                }}
-                aria-label="Filter by Category"
-              >
-                <span className={styles.triggerText}>
-                  {catFilter === 'ALL'
-                    ? 'All Cat.'
-                    : categoryOptions.find((o) => o.value === catFilter)?.label || catFilter}
-                </span>
-                <div className={styles.triggerActions}>
-                  {catFilter !== 'ALL' && (
-                    <span
-                      role="button"
-                      tabIndex={0}
-                      className={styles.clearButton}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setCatFilter('ALL');
-                        setIsCatOpen(false);
-                      }}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" || e.key === " ") {
-                          e.stopPropagation();
-                          setCatFilter('ALL');
-                          setIsCatOpen(false);
-                        }
-                      }}
-                      aria-label="Clear Category Filter"
-                    >
-                      <X size={14} />
-                    </span>
-                  )}
-                  <ChevronDown
-                    size={16}
-                    className={cn(styles.arrowIcon, isCatOpen && styles.rotated)}
-                  />
-                </div>
-              </button>
-
-              {isCatOpen && (
-                <div className={styles.customDropdown}>
-                  {categoryOptions.map((opt) => (
-                    <div
-                      key={opt.value}
-                      className={cn(
-                        styles.dropdownOption,
-                        catFilter === opt.value && styles.selectedOption
-                      )}
-                      onClick={() => {
-                        setCatFilter(String(opt.value));
-                        setIsCatOpen(false);
-                      }}
-                    >
-                      {opt.label}
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      {/* Count Indicator */}
-      {!loading && !error && (
-        <span className={styles.infoLabel}>
-          {totalCount} Moves {genFilter !== 'ALL' ? `· Gen ${genFilter}` : ''}{typeFilter !== 'ALL' ? ` · ${typeFilter.toUpperCase()}` : ''}{catFilter !== 'ALL' ? ` · ${catFilter.toUpperCase()}` : ''}
-        </span>
-      )}
-
-      {/* Content Area */}
-      {error ? (
-        <CollectionState kind="error">Could not load moves. Please try again.</CollectionState>
-      ) : loading && movesList.length === 0 ? (
-        /* Loading skeletons */
-        <div className={styles.grid}>
-          {[...Array(12)].map((_, idx) => (
-            <div
-              key={idx}
-              style={{
-                height: 110,
-                borderRadius: 16,
-                backgroundColor: 'var(--surface-tint)',
-                border: '1px solid var(--border-main)',
-                animation: 'pulse 1.5s infinite ease-in-out'
-              }}
-            />
-          ))}
-        </div>
-      ) : (
-        /* Moves Grid */
-        <>
-          <div className={styles.grid}>
-            <AnimatePresence mode="popLayout">
-              {movesList.map((move: Move, index: number) => {
-                const moveTypeColor = TYPE_COLORS[move.type.toLowerCase()] || '#9ca3af';
-                const moveCatColor = DAMAGE_CLASS_COLORS[move.damageClass.toLowerCase()] || 'var(--bg-active)';
-
-                return (
-                  <motion.button type="button" aria-haspopup="dialog"
-                    key={`${move.name}-${index}`}
-                    className={styles.moveCard}
-                    onClick={() => handleOpenDetail(move)}
-                  >
-                    {/* Top Row: Name and Stats */}
-                    <span className={styles.topRow}>
-                      <span className={styles.moveName}>
-                        {formatMoveName(move.name)}
-                      </span>
-
-                      {/* Stat parameters */}
-                      <span className={styles.statsRow}>
-                        <span className={styles.statItem}>
-                          <span className={styles.statLabel}>PWR</span>
-                          <span className={`${styles.statValue} ${move.power ? styles.active : ''}`}>
-                            {move.power || '-'}
-                          </span>
-                        </span>
-                        <span className={styles.statItem}>
-                          <span className={styles.statLabel}>ACC</span>
-                          <span className={`${styles.statValue} ${move.accuracy ? styles.active : ''}`}>
-                            {move.accuracy ? `${move.accuracy}%` : '-'}
-                          </span>
-                        </span>
-                        <span className={styles.statItem}>
-                          <span className={styles.statLabel}>PP</span>
-                          <span className={`${styles.statValue} ${move.pp ? styles.active : ''}`}>
-                            {move.pp || '-'}
-                          </span>
-                        </span>
-                      </span>
-                    </span>
-
-                    {/* Badge chips row */}
-                    <span className={styles.chipsRow}>
-                      <span
-                        className={styles.badge}
-                        style={getTypeBadgeStyle(move.type)}
-                      >
-                        {move.type.charAt(0).toUpperCase() + move.type.slice(1)}
-                      </span>
-                      <span
-                        className={styles.badge}
-                        style={{ backgroundColor: `color-mix(in srgb, ${moveCatColor} 18%, var(--bg-paper))`, color: 'var(--text-primary)' }}
-                      >
-                        {move.damageClass.charAt(0).toUpperCase() + move.damageClass.slice(1)}
-                      </span>
-                    </span>
-                  </motion.button>
-                );
-              })}
-            </AnimatePresence>
-
-            {movesList.length === 0 && (
-              <CollectionState kind="empty">No moves match these filters.</CollectionState>
-            )}
-          </div>
-
-          {/* Load More Button */}
-          {hasMore && (
-            <div className={styles.loadMoreContainer}>
-              <button className={styles.loadMoreBtn} onClick={loadMore}>
-                Load More Moves
-              </button>
-            </div>
-          )}
-        </>
-      )}
-
-      {/* Slide Drawer detail overlays */}
-      <AnimatePresence>
-        {drawerOpen && selectedMove && (
-          <Dialog placement="viewport" label="Move details" onClose={handleCloseDetail}>
-            {/* Backdrop */}
-            <motion.div
-              className={styles.drawerOverlay}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              onClick={handleCloseDetail}
-            />
-
-            {/* Slider Sheet */}
-            <motion.div
-              className={styles.drawerSheet}
-              initial={{ x: '100%' }}
-              animate={{ x: 0 }}
-              exit={{ x: '100%' }}
-              transition={{ type: 'spring', damping: 26, stiffness: 200 }}
-            >
-              {/* Header */}
-              <div className={styles.drawerHeader}>
-                <h2 className={styles.drawerTitle}>
-                  <Zap size={22} style={{ color: getTypeForeground(selectedMove.type), marginRight: 4 }} />
-                  {formatMoveName(selectedMove.name)}
-                </h2>
-                <button type="button" aria-label="Close dialog" className={styles.closeBtn} onClick={handleCloseDetail}>
-                  <X size={18} />
-                </button>
-              </div>
-
-              {/* Drawer Body Scroll */}
-              <div className={styles.drawerBody}>
-                
-                {/* Badges */}
-                <div className={styles.badgeRow}>
-                  <span
-                    className={styles.drawerBadge}
-                    style={{
-                      ...getTypeBadgeStyle(selectedMove.type),
-                      boxShadow: `0 4px 12px rgba(0,0,0,0.15)`
-                    }}
-                  >
-                    {selectedMove.type.charAt(0).toUpperCase() + selectedMove.type.slice(1)}
-                  </span>
-                  <span
-                    className={styles.drawerBadge}
-                    style={{
-                      backgroundColor: `color-mix(in srgb, ${DAMAGE_CLASS_COLORS[selectedMove.damageClass.toLowerCase()] || 'var(--bg-active)'} 18%, var(--bg-paper))`,
-                      color: 'var(--text-primary)'
-                    }}
-                  >
-                    {selectedMove.damageClass.charAt(0).toUpperCase() + selectedMove.damageClass.slice(1)}
-                  </span>
-                </div>
-
-                {/* Big Stats Row */}
-                <div className={styles.statsGrid}>
-                  <div className={styles.statCol}>
-                    <span className={`${styles.statNum} ${!selectedMove.power ? styles.disabled : ''}`}>
-                      {selectedMove.power || '-'}
-                    </span>
-                    <span className={styles.statName}>Power</span>
-                  </div>
-                  <div className={styles.statDivider} />
-                  <div className={styles.statCol}>
-                    <span className={`${styles.statNum} ${!selectedMove.accuracy ? styles.disabled : ''}`}>
-                      {selectedMove.accuracy ? `${selectedMove.accuracy}%` : '-'}
-                    </span>
-                    <span className={styles.statName}>Accuracy</span>
-                  </div>
-                  <div className={styles.statDivider} />
-                  <div className={styles.statCol}>
-                    <span className={`${styles.statNum} ${!selectedMove.pp ? styles.disabled : ''}`}>
-                      {selectedMove.pp || '-'}
-                    </span>
-                    <span className={styles.statName}>PP</span>
-                  </div>
-                </div>
-
-                {/* Game description panel */}
-                <div className={styles.detailCard}>
-                  <div className={styles.cardHead}>Game Description</div>
-                  <div className={styles.cardContent}>
-                    {selectedMove.description || 'No game description available for this move.'}
-                  </div>
-                </div>
-
-                {/* Battle effect panel */}
-                <div className={styles.detailCard}>
-                  <div className={styles.cardHead}>Effect Description</div>
-                  <div className={styles.cardContent}>
-                    {selectedMove.effect || 'No special battle effect description available.'}
-                  </div>
-                </div>
-
-                {/* Introduced gen stamp */}
-                {selectedMove.generation && (
-                  <span className={styles.genLabel}>
-                    Introduced in Generation {selectedMove.generation}
-                  </span>
-                )}
-
-              </div>
-            </motion.div>
-          </Dialog>
-        )}
-      </AnimatePresence>
+  return <EncyclopediaPage accent="move">
+    <EncyclopediaHero eyebrow="Battle techniques" title="Move Dex" description="Compare move power, accuracy and PP, then look up the full battle effect." count={catalog?.totalCount} unit="moves" icon={Flame} />
+    <div className={ui.toolbar} role="search" aria-label="Move filters">
+      <SearchInput label="Search moves" value={search} onChange={value => change(setSearch, value)} />
+      <FilterSelect label="Generation" value={generation} onChange={value => change(setGeneration, value)}>
+        <option value="">All generations</option>{generationOptions().map(gen => <option key={gen} value={gen}>Gen {gen}</option>)}
+      </FilterSelect>
+      <FilterSelect label="Type" value={type} onChange={value => change(setType, value)}>
+        <option value="">All types</option>{TYPE_LIST.map(name => <option key={name} value={name}>{capitalizeSlug(name)}</option>)}
+      </FilterSelect>
+      <FilterSelect label="Category" value={category} onChange={value => change(setCategory, value)}>
+        <option value="">All categories</option>{Object.keys(categories).map(name => <option key={name} value={name}>{capitalizeSlug(name)}</option>)}
+      </FilterSelect>
+      <FilterSelect label="Sort by" value={sort} onChange={value => change(setSort, value as MoveSort)}>
+        <option value="name">Name · A–Z</option><option value="power">Highest power</option><option value="accuracy">Highest accuracy</option><option value="pp">Highest PP</option>
+      </FilterSelect>
+      <ViewToggle value={mode} onChange={setMode} options={modes} />
     </div>
-  );
+    {!loading && !error && !capped && <Results total={filtered.length} visible={rows.length} unit="matching moves" />}
+    {capped ? <CollectionState kind="error">The catalog exceeds the API limit. Complete sorting and filtering are unavailable.</CollectionState> :
+      <CatalogState loading={loading} error={!!error} empty={!rows.length} noun="moves">
+        <ResultTransition identity={`${mode}:${generation}:${type}:${category}:${sort}`}>
+          {mode === 'grid' ? <div className={ui.grid}>
+            {rows.map(move => <button type="button" key={move.name} className={ui.entry} aria-haspopup="dialog" onClick={() => setSelected(move)}
+              style={{ '--entry-type': getTypeBadgeColor(move.type) } as CSSProperties}>
+              <EntryHeading artwork={<EntryIcon icon={typeIcons[move.type] ?? Flame} type={move.type} />}>{capitalizeSlug(move.name)}</EntryHeading>
+              <span className={ui.badges}><TypeBadge type={move.type} /><ClassBadge name={move.damageClass} /></span>
+              <MoveStats move={move} inline />
+            </button>)}
+          </div> : <div className={ui.tableRegion} role="region" aria-label="Move table" tabIndex={0}>
+            <table className={`${ui.table} ${styles.table}`}>
+              <thead><tr>{['Move', 'Type', 'Category', 'Power', 'Accuracy', 'PP'].map(label => <th scope="col" key={label}>{label}</th>)}</tr></thead>
+              <tbody>{rows.map(move => <tr key={move.name}>
+                <td><button type="button" aria-haspopup="dialog" onClick={() => setSelected(move)}>{capitalizeSlug(move.name)}</button></td>
+                <td><TypeBadge type={move.type} /></td><td><ClassBadge name={move.damageClass} /></td>
+                <td>{move.power ?? '—'}</td><td>{accuracy(move.accuracy)}</td><td>{move.pp ?? '—'}</td>
+              </tr>)}</tbody>
+            </table>
+          </div>}
+        </ResultTransition>
+        {rows.length < filtered.length && <LoadMore onClick={() => setLimit(value => value + pageSize)} />}
+      </CatalogState>}
+    <DetailDrawer accent="move" label="Move details" title={selected && capitalizeSlug(selected.name)} onClose={() => setSelected(undefined)}
+      artwork={selected && <EntryIcon icon={typeIcons[selected.type] ?? Flame} type={selected.type} />}
+      metadata={selected && <><TypeBadge type={selected.type} /><ClassBadge name={selected.damageClass} />{selected.generation && <Label>Gen {selected.generation}</Label>}</>}>
+      {selected && <><MoveStats move={selected} /><MoveText name={selected.name} /></>}
+    </DetailDrawer>
+  </EncyclopediaPage>;
 }

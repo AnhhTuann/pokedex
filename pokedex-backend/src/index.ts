@@ -82,6 +82,25 @@ async function startServer() {
   app.use('/images', express.static(path.resolve(process.cwd(), 'public/images')));
   app.get('/api/ping', (_req, res) => res.send('pong from Prisma backend!'));
 
+  let readinessProbe: Promise<boolean> | undefined;
+  app.get('/api/ready', async (_req, res) => {
+    res.set('Cache-Control', 'no-store');
+    if (stopping) {
+      res.status(503).json({ ready: false });
+      return;
+    }
+
+    readinessProbe ??= prisma.$queryRaw`SELECT 1`
+      .then(() => true, () => false)
+      .finally(() => { readinessProbe = undefined; });
+
+    let timeout: ReturnType<typeof setTimeout> | undefined;
+    const deadline = new Promise<boolean>((resolve) => { timeout = setTimeout(() => resolve(false), 2_000); });
+    const ready = await Promise.race([readinessProbe, deadline]);
+    clearTimeout(timeout);
+    res.status(ready && !stopping ? 200 : 503).json({ ready: ready && !stopping });
+  });
+
   app.post('/api/download-session',
     rateLimit({ windowMs: 60_000, limit: 20, standardHeaders: 'draft-7', legacyHeaders: false }),
     express.json({ limit: '3mb' }),

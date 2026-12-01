@@ -27,113 +27,167 @@
 }
 
 .hero {
+  --hero-art-width: 42%;
+  --hero-base: var(--bg-paper);
+  --hero-edge: var(--dex-border);
+  --hero-wash: 36%;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  min-height: 98px;
-  padding: 16px 24px;
+  min-height: 184px;
+  padding: var(--space-5) clamp(16px, 3vw, 36px);
   margin-bottom: 14px;
-  border: 1px solid var(--dex-border);
+  border: 1px solid var(--hero-edge);
   border-radius: var(--radius-xl);
-  background: var(--bg-paper);
+  background: var(--hero-base);
   color: var(--dex-text);
   box-shadow: var(--shadow-sm);
-  position: relative;
-  overflow: hidden;
 
   h1 {
     margin: 0;
-    font-size: clamp(22px, 2.4vw, 28px);
+    font-family: var(--font-display);
+    font-size: var(--text-display);
     font-weight: 800;
-    line-height: 1.15;
-    letter-spacing: -.025em;
-  }
-
-  p {
-    margin: 4px 0 0;
-    font-size: 13px;
-    color: var(--dex-muted);
-    font-variant-numeric: tabular-nums;
-    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -.035em;
+    text-wrap: balance;
   }
 
   @include mixins.respond-to(sm) {
-    min-height: 0;
-    padding: 14px 16px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
+    --hero-art-width: 32%;
+    min-height: 140px;
+    padding-block: var(--space-3);
 
-    h1 { font-size: 20px; }
+    h1 { font-size: clamp(1.25rem, 5vw, 1.6rem); }
   }
 }
 
 .heroIntro {
-  flex: 1 1 auto;
+  position: relative;
+  z-index: 1;
+  max-width: 72%;
 }
 
-.heroRight {
+.heroStats {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
-  flex: none;
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-2) 0 0;
+  color: var(--dex-muted);
+  font-size: var(--text-label);
+  font-variant-numeric: tabular-nums;
 
-  @include mixins.respond-to(sm) {
-    width: 100%;
-    justify-content: space-between;
+  strong {
+    color: var(--dex-text);
+    font-weight: 750;
+  }
+
+  span + span {
+    padding-inline-start: var(--space-3);
+    border-inline-start: 1px solid var(--hero-edge);
+  }
+}
+
+.heroVisual {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+}
+
+.heroFeature {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at calc(100% - var(--hero-art-width) / 2) 55%,
+      color-mix(in srgb, var(--hero-primary-type) var(--hero-wash), transparent), transparent 36%),
+    linear-gradient(112deg, transparent 43%,
+      color-mix(in srgb, var(--hero-secondary-type) var(--hero-wash), transparent));
+}
+
+.heroArtworkSlot {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: var(--hero-art-width);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+
+  &:disabled {
+    cursor: default;
+    pointer-events: none;
+  }
+
+  &:focus-visible { outline-offset: -4px; }
+}
+
+.heroArtworkFrame {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.heroProgress {
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  pointer-events: none;
+
+  span {
+    display: block;
+    height: 100%;
+    background: color-mix(in srgb, var(--dex-accent) 45%, var(--hero-edge));
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+}
+
+.heroWatermark {
+  position: absolute;
+  top: 50%;
+  left: calc(100% - var(--hero-art-width) / 2);
+  translate: -50% -50%;
+  width: clamp(150px, 28vw, 312px);
+  aspect-ratio: 1;
+  border: 6px solid currentColor;
+  border-radius: 50%;
+  color: color-mix(in srgb, var(--dex-text) 9%, transparent);
+
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 50% 0 auto;
+    border-top: 5px solid currentColor;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 39%;
+    border: 5px solid currentColor;
+    border-radius: 50%;
+    background: var(--hero-base);
   }
 }
 
 .heroArtwork {
-  width: 90px;
-  height: 80px;
-  flex: none;
-  background: center / contain no-repeat;
-  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
-  transition: transform 0.25s ease;
-
-  &:hover {
-    transform: scale(1.06);
-  }
+  position: relative;
+  width: min(100%, 188px);
+  height: 166px;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 8px rgb(0 0 0 / 22%));
 
   @include mixins.respond-to(sm) {
-    display: none;
-  }
-}
-
-.randomButton {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  height: 38px;
-  padding: 0 14px;
-  border-radius: var(--radius-md);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(255, 255, 255, 0.05);
-  color: var(--dex-text);
-  font: inherit;
-  font-size: 12.5px;
-  font-weight: 650;
-  cursor: pointer;
-  transition: all 0.18s ease;
-
-  &:hover:not(:disabled) {
-    background: rgba(225, 29, 72, 0.14);
-    border-color: rgba(225, 29, 72, 0.38);
-    color: #F43F5E;
-    transform: translateY(-1px);
-  }
-
-  &:disabled {
-    opacity: 0.5;
-    cursor: default;
-  }
-
-  @include mixins.respond-to(sm) {
-    height: 34px;
-    padding: 0 10px;
-    font-size: 11.5px;
+    width: 100%;
+    height: 112px;
   }
 }
 
@@ -211,7 +265,7 @@
 
 .pokemonGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(182px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(172px, 1fr));
   gap: 16px;
 
   @include mixins.respond-to(sm) {
@@ -226,7 +280,7 @@
 }
 
 .skeletonCard {
-  min-height: 240px;
+  min-height: 274px;
   padding: 16px 12px;
   background: var(--dex-surface);
   border: 1px solid var(--dex-border);
@@ -268,7 +322,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .randomButton,
   .modeBtn,
   .dexTab,
   .zaTab { transition: none; }
@@ -276,50 +329,11 @@
 
 :global(.dark) {
   .hero {
-    --hero-art-center: calc(100% - 18px - clamp(32px, 4.5vw, 53px));
-    --hero-art-highlight: radial-gradient(ellipse 88px 59px at var(--hero-art-center) 50%,
-      color-mix(in srgb, var(--accent-orange) 15%, transparent), transparent 100%);
+    --hero-base: var(--hero-background);
+    --hero-edge: var(--hero-border);
+    --hero-wash: 22%;
 
-    border-color: var(--hero-border);
-    background:
-      var(--hero-art-highlight),
-      radial-gradient(ellipse at 92% 42%, color-mix(in srgb, var(--secondary) 13%, transparent), transparent 37%),
-      radial-gradient(ellipse at 5% 0%, color-mix(in srgb, var(--primary) 7%, transparent), transparent 57%),
-      linear-gradient(112deg, var(--hero-surface), var(--hero-background) 55%);
     box-shadow: inset 0 1px 0 rgb(245 243 250 / 6%), var(--shadow-sm);
-    color: var(--text-primary);
-
-    h1 {
-      font-size: clamp(22px, 2.6vw, 30px);
-      font-weight: 700;
-    }
-
-    p { color: var(--hero-stat); }
-
-    @include mixins.respond-to(sm) {
-      --hero-art-highlight: none;
-
-      h1 { font-size: 21px; }
-    }
-  }
-
-  .randomButton {
-    border-color: var(--hero-action-border);
-    background: var(--hero-action-bg);
-    color: var(--primary);
-
-    svg { color: var(--secondary); }
-
-    &:hover:not(:disabled) {
-      border-color: color-mix(in srgb, var(--secondary) 65%, var(--hero-action-border));
-      background: color-mix(in srgb, var(--secondary) 11%, var(--hero-action-bg));
-    }
-
-    &:disabled {
-      color: var(--text-muted);
-
-      svg { color: inherit; }
-    }
   }
 
   .modeBtn:hover,

@@ -1,8 +1,10 @@
+import { requireLegacyReset } from './data-safety.js';
 import { PrismaClient } from "@prisma/client";
 
 const prisma = new PrismaClient();
 
 async function main() {
+  requireLegacyReset();
   console.log("🚀 Starting Location Dex / Encounters Seeding Script...");
 
   try {

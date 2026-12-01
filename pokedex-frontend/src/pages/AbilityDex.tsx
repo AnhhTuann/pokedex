@@ -1,15 +1,18 @@
-import { CollectionState, CollectionSkeleton } from '../components/common/CollectionState';
-import { Dialog } from '../components/common/Dialog';
-import { useState } from 'react';
 import { gql, useQuery } from '@apollo/client';
-import { Brain, Search, X, HelpCircle, ShieldAlert } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
-import { Ability } from '../types';
-import { TYPE_COLORS, capitalizeSlug, getTypeBadgeStyle } from '../lib/utils';
+import { Brain, Zap } from 'lucide-react';
+import { useState } from 'react';
+import { CollectionState } from '../components/common/CollectionState';
+import {
+  CatalogState, DetailDrawer, DetailSection, EncyclopediaHero, EncyclopediaPage, ResultTransition, EntryHeading, EntryIcon,
+  FilterSelect, Label, LoadMore, Results, SearchInput, Sprite, TypeBadge, encyclopediaStyles as ui,
+} from '../features/encyclopedia/Encyclopedia';
+import { catalogSearch, cleanText, generationOptions } from '../features/encyclopedia/catalog';
 import { useDebounce } from '../hooks/useDebounce';
+import { capitalizeSlug, formatSpeciesId } from '../lib/utils';
+import type { Ability } from '../types';
 import styles from '../styles/pages/AbilityDex.module.scss';
 
-const GET_ALL_ABILITIES = gql`
+const GET_ABILITIES = gql`
   query GetAllAbilities($gen: Int, $limit: Int, $offset: Int, $search: String) {
     getAllAbilities(gen: $gen, limit: $limit, offset: $offset, search: $search) {
       results { id name generation flavorText shortEffect effect pokemons { id name types image speciesId } }
@@ -17,159 +20,88 @@ const GET_ALL_ABILITIES = gql`
     }
   }
 `;
+const ABILITY_COUNT = gql`query GetAbilityCatalogCount { getAllAbilities(limit: 0) { totalCount } }`;
+const pageSize = 24;
 
-const fmt = capitalizeSlug;
+function AbilityText({ ability }: { ability: Ability }) {
+  const flavor = cleanText(ability.flavorText);
+  const summary = cleanText(ability.shortEffect);
+  const effect = cleanText(ability.effect);
+  return <>
+    {!flavor && !summary && !effect && <DetailSection title="Effect"><p>No effect or game description is recorded.</p></DetailSection>}
+    {flavor && <DetailSection title="Game description"><p>{flavor}</p></DetailSection>}
+    {summary && <DetailSection title="Effect summary"><p>{summary}</p></DetailSection>}
+    {effect && effect !== summary && <DetailSection title="Full effect"><p>{effect}</p></DetailSection>}
+  </>;
+}
 
 export default function AbilityDex() {
-  const [searchTerm, setSearchTerm] = useState('');
-  const debouncedSearch = useDebounce(searchTerm, 500);
-  const [genFilter, setGenFilter] = useState<number|string>('ALL');
-  const [selectedAbility, setSelectedAbility] = useState<Ability|null>(null);
-  const [drawerOpen, setDrawerOpen] = useState(false);
-
-
-  const limit = 24;
-  const queryGen = genFilter==='ALL' ? null : Number(genFilter);
-
-  const { data, loading, error, fetchMore } = useQuery<{getAllAbilities:{results:Ability[];totalCount:number}}>( GET_ALL_ABILITIES, {
-    variables: { gen:queryGen, limit, offset:0, search:debouncedSearch },
+  const [search, setSearch] = useState('');
+  const [generation, setGeneration] = useState('');
+  const [selected, setSelected] = useState<Ability>();
+  const [pageFailure, setPageFailure] = useState('');
+  const searchKey = useDebounce(catalogSearch(search), 250);
+  const scope = `${generation}:${searchKey}`;
+  const { data: count } = useQuery<{ getAllAbilities: { totalCount: number } }>(ABILITY_COUNT);
+  const { data, loading, error, fetchMore } = useQuery<{ getAllAbilities: { results: Ability[]; totalCount: number } }>(GET_ABILITIES, {
+    variables: { gen: generation ? Number(generation) : null, search: searchKey, offset: 0, limit: pageSize },
+    notifyOnNetworkStatusChange: true,
   });
+  const list = data?.getAllAbilities.results ?? [];
+  const total = data?.getAllAbilities.totalCount ?? 0;
 
-  const list = data?.getAllAbilities?.results || [];
-  const total = data?.getAllAbilities?.totalCount || 0;
-  const hasMore = list.length > 0 && list.length < total;
+  async function loadMore() {
+    if (loading) return;
+    setPageFailure('');
+    try {
+      await fetchMore({ variables: { offset: list.length }, updateQuery: (previous, { fetchMoreResult }) => {
+        if (!fetchMoreResult) return previous;
+        const next = fetchMoreResult.getAllAbilities;
+        const unique = new Map([...previous.getAllAbilities.results, ...next.results].map(record => [record.id, record]));
+        return { getAllAbilities: { ...next, results: [...unique.values()] } };
+      } });
+    } catch {
+      setPageFailure(scope);
+    }
+  }
 
-  const loadMore = () => {
-    fetchMore({ variables:{ offset:list.length },
-      updateQuery:(prev,{fetchMoreResult})=>{
-        if (!fetchMoreResult) return prev;
-        return { getAllAbilities:{ ...prev.getAllAbilities, results:[...prev.getAllAbilities.results,...fetchMoreResult.getAllAbilities.results] } };
-      }
-    });
-  };
-
-  const genOptions = [
-    {value:'ALL',label:'All Generations'},
-    ...Array.from({length:7},(_,i)=>({value:i+3,label:`Generation ${i+3}`}))
-  ];
-
-  return (
-    <div className={styles.container}>
-      <div className={styles.header}>
-        <h1 className={styles.title}><Brain className={styles.icon}/> Ability Dex</h1>
-        <p className={styles.desc}>Explore unique battle passive traits, hidden capabilities, and strategic benefits.</p>
-      </div>
-
-      <div className={styles.searchContainer}>
-        <Search className={styles.searchIcon} size={16}/>
-        <input className={styles.searchInput} type="search" aria-label="Search abilities" placeholder="Search abilities..."
-          value={searchTerm} onChange={e=>setSearchTerm(e.target.value)}/>
-      </div>
-
-      <div className={styles.filterCard}>
-        <div className={styles.formGroup}>
-          <span className={styles.inputLabel}>Generation</span>
-          <div className={styles.selectWrapper}>
-            <select aria-label="Generation" className={styles.selectField} value={genFilter} onChange={e=>setGenFilter(e.target.value)}>
-              {genOptions.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}
-            </select>
-          </div>
-        </div>
-      </div>
-
-      {!loading && !error && <span className={styles.infoLabel}>{total} Abilities{genFilter!=='ALL'?` · Gen ${genFilter}`:''}</span>}
-
-      {error ? (
-        <CollectionState kind="error">Could not load abilities. Please try again.</CollectionState>
-      ) : loading && list.length===0 ? (
-        <div className={styles.grid}>
-          <CollectionSkeleton />
-        </div>
-      ) : (
-        <div className={styles.grid}>
-          <AnimatePresence mode="popLayout">
-            {list.map((ab)=>(
-              <motion.button type="button" aria-haspopup="dialog" key={ab.id} className={styles.abilityCard}
-                onClick={()=>{setSelectedAbility(ab);setDrawerOpen(true);}}>
-                <span className={styles.abilityName}>{fmt(ab.name)}</span>
-                <span className={styles.abilityDesc}>{ab.shortEffect||'No effect description available.'}</span>
-              </motion.button>
-            ))}
-          </AnimatePresence>
-          {!loading && list.length===0 && (
-            <CollectionState kind="empty">No abilities match your search.</CollectionState>
-          )}
-        </div>
-      )}
-
-      {!loading && hasMore && (
-        <div className={styles.loadMoreContainer}>
-          <button className={styles.loadMoreBtn} onClick={loadMore}>Load More Abilities</button>
-        </div>
-      )}
-
-      {/* Drawer */}
-      <AnimatePresence>
-        {drawerOpen && selectedAbility && (
-          <Dialog placement="viewport" label="Ability details" onClose={() => setDrawerOpen(false)}>
-            <motion.div className={styles.drawerOverlay} initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setDrawerOpen(false)}/>
-            <motion.div className={styles.drawerSheet} initial={{x:'100%'}} animate={{x:0}} exit={{x:'100%'}} transition={{type:'spring',damping:26,stiffness:200}}>
-              <div className={styles.drawerHeader}>
-                <div>
-                  <div className={styles.drawerTitle}>{fmt(selectedAbility.name)}</div>
-                  <div className={styles.drawerSub}>Ability</div>
-                </div>
-                <button type="button" aria-label="Close dialog" className={styles.closeBtn} onClick={()=>setDrawerOpen(false)}><X size={16}/></button>
-              </div>
-              <div className={styles.drawerBody}>
-                {selectedAbility.generation && (
-                  <span className={styles.genChip}>Introduced in Generation {selectedAbility.generation}</span>
-                )}
-                {selectedAbility.flavorText?.trim() && (
-                  <div className={styles.detailCard}>
-                    <div className={styles.cardHead}>Game Description</div>
-                    <div className={styles.cardContent}>{selectedAbility.flavorText}</div>
-                  </div>
-                )}
-                {selectedAbility.shortEffect?.trim() && (
-                  <div className={styles.detailCard}>
-                    <div className={styles.cardHead}>Effect</div>
-                    <div className={styles.cardContent}>{selectedAbility.shortEffect}</div>
-                  </div>
-                )}
-                {selectedAbility.effect?.trim() && (
-                  <div className={styles.detailCard}>
-                    <div className={styles.cardHead}>In-Depth Effect</div>
-                    <div className={styles.cardContent}>{selectedAbility.effect}</div>
-                  </div>
-                )}
-                {selectedAbility.pokemons?.length > 0 && (
-                  <div>
-                    <div className={styles.sectionTitle}>Pokémon with this Ability ({selectedAbility.pokemons.length})</div>
-                    <div className={styles.pokemonList}>
-                      {selectedAbility.pokemons.map(p=>{
-                        const tc = TYPE_COLORS[p.types[0]?.toLowerCase()||'normal']||'#9ca3af';
-                        return (
-                          <div key={p.id} className={styles.pokemonCard} style={{background:`${tc}18`}}>
-                            <div className={styles.meta}>
-                              <span className={styles.id}>#{String(p.id).padStart(3,'0')}</span>
-                              <span className={styles.name}>{p.name}</span>
-                              <div className={styles.typesRow}>
-                                {p.types.map(t=><span key={t} className={styles.typeBadge} style={getTypeBadgeStyle(t)}>{t}</span>)}
-                              </div>
-                            </div>
-                            <img className={styles.sprite} src={p.image} alt={p.name}/>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  </div>
-                )}
-              </div>
-            </motion.div>
-          </Dialog>
-        )}
-      </AnimatePresence>
+  return <EncyclopediaPage accent="ability">
+    <EncyclopediaHero eyebrow="Battle passives" title="Ability Dex" description="Find passive abilities and the Pokémon that can use them." count={count?.getAllAbilities.totalCount} unit="abilities" icon={Brain} />
+    <div className={ui.toolbar} role="search" aria-label="Ability filters">
+      <SearchInput label="Search abilities" value={search} onChange={setSearch} />
+      <FilterSelect label="Generation" value={generation} onChange={setGeneration}>
+        <option value="">All generations</option>{generationOptions(3).map(gen => <option key={gen} value={gen}>Gen {gen}</option>)}
+      </FilterSelect>
     </div>
-  );
+    {(!loading || list.length > 0) && !error && <Results total={total} visible={list.length} unit="matching abilities" />}
+    <CatalogState loading={loading && !list.length} error={!!error && !list.length} empty={!list.length} noun="abilities">
+      <ResultTransition identity={generation}>
+        <div className={ui.grid}>{list.map(ability => {
+          const summary = cleanText(ability.shortEffect) ?? cleanText(ability.flavorText) ?? cleanText(ability.effect);
+          return <button type="button" key={ability.id} className={`${ui.entry} ${styles.card}`} aria-haspopup="dialog" onClick={() => setSelected(ability)}>
+            <EntryHeading artwork={<EntryIcon icon={Zap} />}>{capitalizeSlug(ability.name)}</EntryHeading>
+            <span className={summary ? ui.summary : styles.unavailable}>{summary ?? 'Effect undocumented'}</span>
+            <span className={`${ui.badges} ${styles.metadata}`}>
+              {ability.generation && <Label>Gen {ability.generation}</Label>}
+              <Label>{ability.pokemons.length} Pokémon</Label>
+            </span>
+          </button>;
+        })}</div>
+      </ResultTransition>
+      {pageFailure === scope && <CollectionState kind="error">Could not load more abilities.</CollectionState>}
+      {list.length < total && <LoadMore loading={loading} onClick={() => void loadMore()} />}
+    </CatalogState>
+    <DetailDrawer accent="ability" label="Ability details" title={selected && capitalizeSlug(selected.name)} artwork={<EntryIcon icon={Brain} />}
+      metadata={selected?.generation ? <Label>Generation {selected.generation}</Label> : undefined} onClose={() => setSelected(undefined)}>
+      {selected && <>
+        <AbilityText ability={selected} />
+        <DetailSection title={`Associated Pokémon · ${selected.pokemons.length}`}>
+          {selected.pokemons.length ? <ul className={ui.detailList}>{selected.pokemons.map(pokemon => <li key={pokemon.id} className={ui.detailRow}>
+            <Sprite src={pokemon.image} /><div><strong>{capitalizeSlug(pokemon.name)}</strong><span className={ui.badges}>{pokemon.types.map(type => <TypeBadge key={type} type={type} />)}</span></div>
+            <span className={ui.muted}>{formatSpeciesId(pokemon.speciesId || pokemon.id)}</span>
+          </li>)}</ul> : <p>No associated Pokémon are recorded.</p>}
+        </DetailSection>
+      </>}
+    </DetailDrawer>
+  </EncyclopediaPage>;
 }

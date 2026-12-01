@@ -66,6 +66,10 @@ test('production HTTP and account authorization against isolated PostgreSQL', { 
   assert.equal(ping.headers.get('x-content-type-options'), 'nosniff');
   assert.equal(ping.headers.get('access-control-allow-origin'), 'https://trainer.example.invalid');
   assert.equal(ping.headers.get('x-powered-by'), null);
+  const ready = await fetch(`${root}/api/ready`);
+  assert.equal(ready.status, 200);
+  assert.equal(ready.headers.get('cache-control'), 'no-store');
+  assert.deepEqual(await ready.json(), { ready: true });
   const unlistedOrigin = await fetch(`${root}/api/ping`, { headers: { Origin: 'https://elsewhere.example.invalid' } });
   assert.equal(unlistedOrigin.headers.get('access-control-allow-origin'), null);
   await reject('{ schemaFieldThatDoesNotExist }', 'GRAPHQL_VALIDATION_FAILED');
@@ -78,21 +82,52 @@ test('production HTTP and account authorization against isolated PostgreSQL', { 
   const random = randomBytes(6).toString('hex');
   const region = `test-${random}`;
   const pokemonNumber = 200_000 + randomBytes(3).readUIntBE(0, 3);
+  const countsQuery = '{pokemonCatalogCounts{speciesCount formCount}}';
+  const beforeCounts = (await success(countsQuery)).pokemonCatalogCounts;
   const pokemon = await db.pokemon.create({ data: {
     pokedexNumber: pokemonNumber, speciesId: pokemonNumber, name: `fixture-${random}`, generation: 1,
     hp: 45, attack: 49, defense: 49, specialAttack: 65, specialDefense: 65, speed: 45, regionalDexes: [region],
+    gameVersions: [region, 'red'], imageUrl: '/images/pokemon/normal/bulbasaur.webp',
     types: { connectOrCreate: { where: { name: 'grass' }, create: { name: 'grass' } } },
   } });
   await db.dexEntry.create({ data: { pokemonId: pokemon.id, regionName: region, entryNumber: 1 } });
   await db.pokemon.create({ data: {
     pokedexNumber: pokemonNumber + 1, speciesId: pokemonNumber, isDefault: false,
     name: `variant-${random}`, generation: 1, hp: 45, attack: 49, defense: 49, specialAttack: 65,
-    specialDefense: 65, speed: 45, regionalDexes: [region], altFormAvailableIn: ['red'],
+    specialDefense: 65, speed: 45, regionalDexes: [region], altFormAvailableIn: ['red', region],
     types: { connect: { name: 'grass' } },
   } });
   const list = await success('query($s:String,$r:String){pokemonList(search:$s,region:$r,game:"red",type:"grass",gen:1){results{id regionalNumber}}}',
     { s: `variant-${random}`, r: region });
   assert.deepEqual(list.pokemonList.results, [{ id: pokemonNumber + 1, regionalNumber: 1 }]);
+
+  assert.deepEqual((await success(countsQuery)).pokemonCatalogCounts, {
+    speciesCount: beforeCounts.speciesCount + 1,
+    formCount: beforeCounts.formCount + 2,
+  });
+  const randomQuery = 'query($game:String,$exclude:Int){randomPokemon(game:$game,excludeId:$exclude){id types image shinyImage}}';
+  assert.deepEqual((await success(randomQuery, { game: region, exclude: pokemonNumber + 1 })).randomPokemon, {
+    id: pokemonNumber, types: ['grass'], image: '/images/pokemon/normal/bulbasaur.webp', shinyImage: null,
+  });
+  assert.deepEqual((await success(randomQuery, { game: region, exclude: pokemonNumber })).randomPokemon, {
+    id: pokemonNumber + 1, types: ['grass'], image: null, shinyImage: null,
+  });
+  assert.equal((await success(randomQuery, { game: 'red', exclude: pokemonNumber })).randomPokemon.id, pokemonNumber);
+  assert.equal((await success(randomQuery, { game: `missing-${region}` })).randomPokemon, null);
+
+
+  await db.encounter.createMany({
+    data: [
+      { pokemonId: pokemonNumber, locationName: region, versionName: 'red' },
+      { pokemonId: pokemonNumber, locationName: region, versionName: 'red', method: 'walk', minLevel: 2, maxLevel: 4, chance: 15 },
+    ],
+  });
+  const encounterQuery = 'query($name:String!){getLocationEncounters(locationName:$name,version:"red"){method minLevel maxLevel chance}}';
+  const encounterRows = (await success(encounterQuery, { name: region })).getLocationEncounters;
+  assert.deepEqual(encounterRows.find((row: { method: string | null }) => row.method === null),
+    { method: null, minLevel: null, maxLevel: null, chance: null });
+  assert.deepEqual(encounterRows.find((row: { method: string | null }) => row.method === 'walk'),
+    { method: 'walk', minLevel: 2, maxLevel: 4, chance: 15 });
 
   const password = randomBytes(20).toString('hex');
   const register = 'mutation($u:String!,$e:String!,$p:String!){register(username:$u,email:$e,password:$p){token user{id isAdmin}}}';

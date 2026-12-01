@@ -43,6 +43,7 @@ export const GET_POKEMON_DETAIL = gql`
         shinyImage
         minLevel
         trigger
+        speciesId
       }
       matchups {
         type
@@ -58,6 +59,7 @@ export const GET_POKEMON_DETAIL = gql`
         pp
         generation
         description
+        effect
         damageClass
         learnMethod
         levelLearnedAt

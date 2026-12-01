@@ -1,0 +1,131 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 184px;
+  padding: var(--space-4) clamp(16px, 3vw, 36px);
+  border: 1px solid color-mix(in srgb, var(--guide-color) 28%, var(--border-main));
+  background: var(--bg-paper);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.heroCopy { min-width: 0; max-width: 75%; z-index: 1; }
+.eyebrow { color: var(--text-secondary); display: flex; align-items: center; gap: var(--space-2); margin: 0 0 var(--space-1); font-size: var(--text-caption); font-weight: 750; }
+.hero h1 { margin: 0; font: 800 var(--text-page)/1.08 var(--font-display); letter-spacing: -.04em; }
+.hero p:not(.eyebrow) { margin: var(--space-2) 0; color: var(--text-secondary); font-size: var(--text-label); }
+.gameMeta { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); color: var(--text-secondary); font-size: var(--text-caption); font-weight: 650; }
+.gameMeta span + span { padding-inline-start: var(--space-2); border-inline-start: 1px solid var(--border-main); }
+.scope { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-2); margin-top: var(--space-3); }
+.scope label { min-width: 0; display: grid; gap: var(--space-1); color: var(--text-secondary); font-size: var(--text-caption); font-weight: 650; }
+.scope select {
+  max-width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: var(--space-1) var(--space-2);
+  color: var(--text-primary);
+  background: var(--bg-paper);
+  border: 1px solid var(--border-main);
+  border-radius: var(--radius-md);
+  font: inherit;
+  font-size: var(--text-label);
+}
+.heroArtwork {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: grid;
+  align-items: center;
+  justify-items: end;
+  padding-inline-end: 10%;
+  color: color-mix(in srgb, var(--guide-color) 42%, var(--text-secondary));
+  pointer-events: none;
+  background: radial-gradient(ellipse at 84% 43%, color-mix(in srgb, var(--guide-color) 27%, transparent), transparent 60%);
+
+  > :is(img, svg) { position: relative; margin-inline-end: 12px; }
+  img { width: min(22vw, 172px); height: min(22vw, 172px); object-fit: contain; filter: drop-shadow(0 8px 8px rgb(0 0 0 / 20%)); }
+  :global(.dark) & { background: radial-gradient(ellipse at 84% 43%, color-mix(in srgb, var(--guide-color) 19%, transparent), transparent 60%); }
+}
+.heroSeal {
+  position: absolute;
+  inset-inline-end: 8%;
+  width: min(29vw, 230px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: rotate(-21deg);
+  border: 4px solid color-mix(in srgb, currentColor 26%, transparent);
+  background: linear-gradient(transparent calc(50% - 2px), color-mix(in srgb,currentColor 22%,transparent) calc(50% - 2px) calc(50% + 2px), transparent calc(50% + 2px));
+
+  &::before { content: ''; position: absolute; inset: 39%; border: 3px solid color-mix(in srgb,currentColor 30%,transparent); border-radius: 50%; background: var(--bg-paper-glow); }
+}
+
+.cover { display: block; width: 100%; max-height: 320px; object-fit: cover; border-radius: var(--radius-lg); margin-block: var(--space-4); }
+.prose {
+  --reading-size: 1rem;
+  min-width: 0;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--reading-size);
+  line-height: 1.76;
+  overflow-wrap: anywhere;
+  &[data-font='small'] { --reading-size: .9375rem; }
+  &[data-font='large'] { --reading-size: 1.125rem; }
+
+  :is(h1,h2,h3,h4,h5,h6) {
+    margin: 1.55em 0 .55em;
+    font-family: var(--font-display);
+    line-height: 1.25;
+    letter-spacing: -.018em;
+    color: var(--text-primary);
+    scroll-margin-top: calc(var(--topbar-height) + 22px);
+  }
+  h1 { font-size: 1.6em; }
+  h2 { font-size: 1.38em; padding-bottom: .28em; border-bottom: 1px solid var(--border-main); }
+  h3 { font-size: 1.19em; }
+  h4 { font-size: 1.09em; }
+  h5 { font-size: 1em; }
+  h6 { font-size: .95em; }
+  :is(p, ul, ol, pre, blockquote) { margin-block: 0 1em; }
+  :is(ul, ol) { padding-inline-start: 1.5em; }
+  ul { list-style: disc; }
+  ol { list-style: decimal; }
+  li > p { margin-bottom: .35em; }
+  a { color: var(--primary); text-decoration: underline; text-underline-offset: .15em; }
+  img { max-width: 100%; height: auto; border-radius: var(--radius-sm); vertical-align: middle; }
+  table { border-collapse: collapse; width: 100%; font-size: .94em; }
+  :is(td,th) { padding: var(--space-2); border: 1px solid var(--border-main); text-align: start; vertical-align: middle; min-width: 72px; }
+  th { background: var(--bg-paper-glow); }
+  table img { max-width: min(68px, 100%); }
+  [data-guide-table], :global(.tableWrapper) { overflow: auto; max-width: 100%; margin-block: var(--space-3); }
+  blockquote { padding: var(--space-3); border-inline-start: 3px solid var(--guide-color, var(--secondary)); background: var(--bg-paper-glow); border-radius: var(--radius-sm); }
+  blockquote[data-guide-callout='warning'] { border-color: var(--status-warning); background: var(--status-warning-bg); }
+  blockquote[data-guide-callout='tip'] { border-color: var(--status-success); background: var(--status-success-bg); }
+  blockquote[data-guide-callout='note'] { border-color: var(--status-info); background: var(--status-info-bg); }
+  blockquote > :last-child { margin-bottom: 0; }
+  code, pre { background: var(--bg-paper-glow); border-radius: var(--radius-xs); font-family: var(--font-mono); }
+  pre { padding: var(--space-3); overflow: auto; }
+  :not(pre) > code { padding: .1em .3em; }
+  hr { border: 0; border-top: 1px solid var(--border-main); margin-block: var(--space-5); }
+  :is(a, [tabindex]):focus-visible { outline: 2px solid var(--focus-color); outline-offset: 2px; }
+}
+
+@media(max-width: 640px) {
+  .hero { min-height: 0; }
+  .heroCopy { max-width: 100%; }
+  .heroCopy > :is(h1, p, .gameMeta) { max-width: 76%; }
+  .hero h1 { font-size: 1.55rem; }
+  .heroArtwork { align-items: start; padding-top: var(--space-3); padding-inline-end: 0; }
+  .heroArtwork img { width: 94px; height: 94px; margin-inline-end: 5px; }
+  .heroArtwork > svg { width: 70px; height: 70px; margin-inline-end: 8px; }
+  .heroSeal { inset-inline-end: 3px; width: 100px; }
+  .scope label { flex: 1 1 125px; }
+}
+
+.prose {
+  blockquote[data-guide-callout='battle'] { border-color: var(--guide-color, var(--secondary)); background: color-mix(in srgb, var(--guide-color, var(--secondary)) 10%, var(--bg-paper)); }
+  blockquote[data-guide-callout='reward'] { border-color: var(--status-warning); background: var(--status-warning-bg); }
+  table :is(td, th) > :last-child { margin-bottom: 0; }
+  blockquote :is(strong, b) { color: var(--text-primary); }
+}

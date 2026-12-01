@@ -168,3 +168,116 @@
 
   .cardWrapper:hover .pokemonArtwork { transform: scale(1.04); }
 }
+
+.dexCard {
+  --card-tint: 12%;
+  --art-tint: 70%;
+
+  :global(.dark) & {
+    --card-tint: 7%;
+    --art-tint: 46%;
+  }
+
+  .pokeCard {
+    grid-template-rows: 36px 138px 1fr;
+    min-height: 274px;
+    padding: var(--space-2) var(--space-2) var(--space-3);
+    background: color-mix(in srgb, var(--type-color) var(--card-tint), var(--collectible-surface));
+  }
+
+  .cardHeader { padding-inline: var(--space-1); }
+
+  .favoriteBtn {
+    border-color: var(--card-border);
+
+    &.isFavorite {
+      background: var(--status-error-bg);
+      border-color: var(--status-error-border);
+    }
+
+    &:hover {
+      background: color-mix(in srgb, var(--brand) 14%, var(--status-error-bg));
+      border-color: var(--brand);
+      color: var(--status-error);
+    }
+
+    &:active { background: color-mix(in srgb, var(--brand) 24%, var(--status-error-bg)); }
+  }
+
+  .artworkArea {
+    height: 144px;
+    margin: -6px 0 0;
+  }
+
+  .ambientHalo {
+    width: min(100%, 180px);
+    height: 100%;
+    aspect-ratio: auto;
+    border-radius: 0;
+    background: radial-gradient(ellipse at center,
+      color-mix(in srgb, var(--type-color) var(--art-tint), transparent),
+      transparent 70%);
+  }
+
+  .pokemonArtwork {
+    width: 146px;
+    height: 146px;
+  }
+
+  .formBadge {
+    inset: auto 0 0 auto;
+    padding-inline: var(--space-2);
+  }
+
+  .cardFooter {
+    display: grid;
+    grid-template-rows: auto minmax(15px, auto) 1fr;
+    align-self: stretch;
+    min-width: 0;
+  }
+
+  .nameText {
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -.02em;
+    line-height: 1.15;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .categoryText {
+    grid-row: 2;
+    overflow: hidden;
+    margin: 0;
+    line-height: 1.25;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .typeGroup {
+    grid-row: 3;
+    align-self: end;
+    gap: 3px;
+    margin-top: var(--space-1);
+  }
+
+  .typeBadge {
+    gap: 3px;
+    min-height: 21px;
+    padding-inline: 5px;
+    line-height: 1;
+
+    svg { flex: none; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dexCard {
+    .pokeCard,
+    .favoriteBtn,
+    .pokemonArtwork { transition: none; }
+  }
+}

@@ -1,3 +1,4 @@
+import { requireLegacyReset } from './data-safety.js';
 import { PrismaClient } from "@prisma/client";
 
 const prisma = new PrismaClient();
@@ -172,6 +173,7 @@ function getValidVersionsForForm(
 }
 
 async function main() {
+  requireLegacyReset();
   console.log(`Starting seeding ${POKEMON_COUNT} Pokemon...`);
 
   console.log("Cleaning up existing moves...");

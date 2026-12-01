@@ -3,7 +3,7 @@
 ## Repository reality
 - Two independent npm projects, not an npm-workspaces monorepo.
 - Frontend: pokedex-frontend/ (React 19, Vite 6, TypeScript, React Router 7, Apollo Client 3, Zustand 5, SCSS Modules, motion/react, Tiptap).
-- Backend: pokedex-backend/ (Node.js, Express 4, Apollo Server 5, GraphQL 16, Prisma 5, PostgreSQL).
+- Backend: pokedex-backend/ (Node.js >=22.15.0, Express 4, Apollo Server 5, GraphQL 16, Prisma 5, PostgreSQL).
 - Database contract: pokedex-backend/prisma/schema.prisma. GraphQL contract: pokedex-backend/src/graphql/typeDefs.ts and resolvers.ts.
 - Source of Pokemon data: PokeAPI. Binary Pokemon/item assets live under pokedex-backend/public/images; they are not interchangeable with database records.
 - Follow the versions and imports in each package.json and lockfile. The frontend uses SCSS Modules and the backend uses Apollo Server.
@@ -59,3 +59,6 @@ These are investigation leads, not permission for mass rewrites.
 
 ## Output format
 For each coherent change: findings, files changed, verification commands and results, unresolved risks, and any operator actions required. Keep conversation summaries in Vietnamese.
+
+## Data audit and import baseline
+Use [Data Sync](docs/DATA_SYNC.md) for the read-only audit and pinned reference snapshot. Keep reviewed plans and checkpoints outside Git. Batch 1 write commands support verified disposable loopback PostgreSQL only. Consult the [coverage matrix](docs/WALKTHROUGH_COVERAGE.md) before adding or claiming verified guide content.

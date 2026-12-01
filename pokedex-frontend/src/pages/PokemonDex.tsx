@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
-import { gql, useQuery } from '@apollo/client';
-import { Shuffle, Sparkles, Heart, Scale } from 'lucide-react';
+import { Sparkles, Heart, Scale } from 'lucide-react';
+import PokemonDexHero from '../components/PokemonDexHero';
 import PokeCard from '../components/PokeCard';
 import SearchBar from '../components/SearchBar';
 import { PokemonDetailDialog } from '../features/pokemon-detail/PokemonDetailDialog';
@@ -11,20 +11,8 @@ import { getRegionAndGame, getGameGeneration } from '../App';
 import { usePokemonList } from '../hooks/usePokemon';
 import { Button } from '../components/common/Button';
 import type { PokemonListItem } from '../types';
-import { assetUrl } from '../lib/apiConfig';
 import { cn } from '../lib/utils';
 import styles from '../styles/pages/PokemonDex.module.scss';
-
-// The list total counts species. Read the IDs of all records to count and sample forms.
-const GET_DEX_CATALOG = gql`
-  query GetDexCatalog {
-    pokemonList(limit: 2147483647) {
-      totalCount
-      results { id }
-    }
-  }
-`;
-const dexNumber = new Intl.NumberFormat('vi-VN');
 
 type ViewMode = 'all' | 'favorites' | 'compare';
 
@@ -89,17 +77,6 @@ export default function PokemonDex() {
     maxGen: queryMaxGen
   });
 
-  const { data: catalog, error: catalogError } = useQuery<{
-    pokemonList: { totalCount: number; results: { id: number }[] };
-  }>(GET_DEX_CATALOG, { fetchPolicy: 'no-cache' });
-  const entries = catalog?.pokemonList.results;
-
-  const openRandomPokemon = () => {
-    if (entries?.length) {
-      setSelectedId(entries[Math.floor(Math.random() * entries.length)].id);
-    }
-  };
-
   const hasMore = pokemonList.length > 0 && pokemonList.length < totalCount;
   const isInitialLoad = loading && pokemonList.length === 0;
 
@@ -109,28 +86,7 @@ export default function PokemonDex() {
 
   return (
     <div className={styles.container}>
-      <header className={styles.hero}>
-        <div className={styles.heroIntro}>
-          <h1>Khám phá Pokémon</h1>
-          {catalog ? (
-            <p>{dexNumber.format(catalog.pokemonList.totalCount)} loài · {dexNumber.format(entries?.length ?? 0)} dạng</p>
-          ) : (
-            <p role="status">{catalogError ? 'Chưa tải được số liệu' : 'Đang tải danh mục…'}</p>
-          )}
-        </div>
-        <div className={styles.heroRight}>
-          <button type="button" className={styles.randomButton} onClick={openRandomPokemon}
-            disabled={!entries?.length}>
-            <Shuffle size={16} aria-hidden="true" />
-            Pokémon ngẫu nhiên
-          </button>
-          <div
-            className={styles.heroArtwork}
-            style={{ backgroundImage: `url(${assetUrl('/images/pokemon/normal/charizard.webp')})` }}
-            aria-hidden="true"
-          />
-        </div>
-      </header>
+      <PokemonDexHero game={rawGame === 'ALL' ? undefined : rawGame} onOpenPokemon={setSelectedId} />
 
       {/* Search & Filter Section */}
       <div className={styles.searchWrapper}>
@@ -282,6 +238,7 @@ export default function PokemonDex() {
             <PokeCard
               key={p.id}
               pokemon={p}
+              variant="dex"
               onClick={() => handleCardClick(p.id)}
               isCompareMode={isCompareMode}
               isSelectedForCompare={compareIds.includes(p.id)}

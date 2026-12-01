@@ -1,73 +1,78 @@
+import { ArrowRight } from 'lucide-react';
 import { assetUrl } from '../../lib/apiConfig';
-import React from 'react';
-import { motion } from 'motion/react';
-import { ChevronRight } from 'lucide-react';
-import { TYPE_COLORS } from '../../lib/utils';
+import { getTypeBadgeColor } from '../../lib/utils';
+import { detailName, usePokeResource, type Evolution, type EvolutionNode } from './detailData';
 import styles from '../../styles/features/PokemonDetailDialog.module.scss';
 
-interface Evolution {
-  id: number;
-  name: string;
-  types: string[];
-  image: string;
-  minLevel?: number | null;
-  trigger?: string | null;
+function describe(detail: Record<string, unknown>) {
+  const conditions = Object.entries(detail).flatMap(([key, value]) => {
+    if (value == null || value === '' || value === false || key === 'trigger' || key === 'version_group') return [];
+    if (key === 'min_level') return [`Lv. ${value}`];
+    if (typeof value === 'object' && 'name' in value && typeof value.name === 'string') {
+      const label = detailName(value.name);
+      if (key === 'item') return [`Use ${label}`];
+      return [`${detailName(key.replaceAll('_', '-'))}: ${label}`];
+    }
+    if (key === 'relative_physical_stats') {
+      return [value === 0 ? 'Attack equals Defense' : value === 1 ? 'Attack exceeds Defense' : 'Defense exceeds Attack'];
+    }
+    return [typeof value === 'boolean' ? detailName(key.replaceAll('_', '-')) : `${detailName(key.replaceAll('_', '-'))}: ${value}`];
+  });
+  const trigger = detail.trigger;
+  if (trigger && typeof trigger === 'object' && 'name' in trigger && typeof trigger.name === 'string'
+    && !['level-up', 'use-item'].includes(trigger.name)) conditions.unshift(detailName(trigger.name));
+  return conditions.join(' · ');
 }
 
-interface EvolutionChainProps {
+function paths(node: EvolutionNode): EvolutionNode[][] {
+  return node.evolves_to.length ? node.evolves_to.flatMap(child => paths(child).map(path => [node, ...path])) : [[node]];
+}
+
+export function EvolutionChain({ evolutions, speciesId, currentId, shiny, onSelect }: {
   evolutions: Evolution[];
+  speciesId: number;
   currentId: number;
-  onSelect: (id: number) => void;
-}
-
-export const EvolutionChain: React.FC<EvolutionChainProps> = ({ evolutions, currentId, onSelect }) => {
-  if (evolutions.length <= 1) return null;
+  shiny: boolean;
+  onSelect?: (id: number) => void;
+}) {
+  const species = usePokeResource<{ evolution_chain: { url: string } | null }>(`pokemon-species/${speciesId}/`);
+  const chainPath = species.data?.evolution_chain?.url.match(/evolution-chain\/\d+\/$/)?.[0];
+  const chain = usePokeResource<{ chain: EvolutionNode }>(chainPath);
+  const byName = new Map(evolutions.map(evolution => [evolution.name.toLowerCase(), evolution]));
+  const branches = chain.data && paths(chain.data.chain);
+  const showBranches = branches?.length && branches.every(branch => branch.every(node => byName.has(node.species.name)));
+  const node = (evolution: Evolution) => (
+    <button type="button" className={styles.relatedCard} aria-current={evolution.id === currentId ? 'true' : undefined} disabled={!onSelect} onClick={() => onSelect?.(evolution.id)}
+      style={{ borderColor: `color-mix(in srgb, ${getTypeBadgeColor(evolution.types[0])} 45%, var(--border-main))` }}>
+      <img src={assetUrl(shiny && evolution.shinyImage ? evolution.shinyImage : evolution.image)} alt="" loading="lazy" />
+      <strong>{detailName(evolution.name)}</strong>
+    </button>
+  );
 
   return (
-    <div className={styles.evolutionChainSection}>
-      <h4 className={styles.sectionTitle}>
-        Evolution Chain
-      </h4>
-
-      <div className={styles.chainFlow}>
-        {evolutions.map((evo, index) => (
-          <React.Fragment key={evo.id}>
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              onClick={() => onSelect(evo.id)}
-              className={`${styles.evoNode} ${evo.id === currentId ? styles.currentNode : ''}`}
-            >
-              <div 
-                className={styles.evoImageBg}
-                style={{ backgroundColor: `${TYPE_COLORS[evo.types[0]]}22` }}
-              >
-                <img 
-                  src={assetUrl(evo.image)} loading="lazy"
-                  alt={evo.name}
-                  className={styles.evoImage}
-                />
-              </div>
-              <span className={`${styles.evoName} ${evo.id === currentId ? styles.currentText : ''}`}>
-                {evo.name}
-              </span>
-            </motion.button>
-
-            {index < evolutions.length - 1 && (
-              <div className={styles.evoLink}>
-                <ChevronRight size={16} />
-                {(evolutions[index + 1].minLevel || evolutions[index + 1].trigger) && (
-                  <span className={styles.evoCondition}>
-                    {evolutions[index + 1].minLevel 
-                      ? `Lv. ${evolutions[index + 1].minLevel}` 
-                      : evolutions[index + 1].trigger?.replace('-', ' ')}
-                  </span>
-                )}
-              </div>
-            )}
-          </React.Fragment>
-        ))}
-      </div>
-    </div>
+    <section className={styles.panel}>
+      <h3>Evolution paths</h3>
+      {showBranches ? branches.map(branch => (
+        <ol key={branch.map(stage => stage.species.name).join(',')} className={styles.branch}>
+          {branch.map((stage, index) => (
+            <li key={stage.species.name}>
+              {index > 0 && <div className={styles.evolutionArrow}>
+                <ArrowRight size={18} aria-hidden="true" />
+                {[...new Set(stage.evolution_details.map(describe).filter(Boolean))].map(condition => <span key={condition}>{condition}</span>)}
+              </div>}
+              {node(byName.get(stage.species.name)!)}
+            </li>
+          ))}
+        </ol>
+      )) : (
+        <div className={styles.relatedGrid}>
+          {evolutions.map(evolution => (
+            <div key={evolution.id}>{node(evolution)}
+              <small>{[evolution.minLevel != null ? `Lv. ${evolution.minLevel}` : '', evolution.trigger ? detailName(evolution.trigger) : ''].filter(Boolean).join(' · ')}</small>
+            </div>
+          ))}
+        </div>
+      )}
+    </section>
   );
-};
+}

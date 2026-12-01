@@ -1,5 +1,9 @@
 import { useState } from "react";
-import { Check, Heart } from "lucide-react";
+import {
+  Anvil, Bug, Check, Circle, Droplet, Eye, Flame, FlaskConical, Ghost, Heart, Leaf,
+  Moon, Mountain, MountainSnow, Snowflake, Sparkles, Swords, Wind, Zap,
+} from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import { Card } from "./common/Card";
 import type { PokemonListItem } from "../types";
 import { useMyPokedex } from "../lib/MyPokedexContext";
@@ -8,9 +12,42 @@ import { assetUrl } from "../lib/apiConfig";
 import { cn, getTypeBadgeColor, getTypeBadgeStyle } from "../lib/utils";
 import styles from "../styles/components/PokeCard.module.scss";
 
+const typeIcons: Partial<Record<string, LucideIcon>> = {
+  normal: Circle,
+  fire: Flame,
+  water: Droplet,
+  electric: Zap,
+  grass: Leaf,
+  ice: Snowflake,
+  fighting: Swords,
+  poison: FlaskConical,
+  ground: Mountain,
+  flying: Wind,
+  psychic: Eye,
+  bug: Bug,
+  rock: MountainSnow,
+  ghost: Ghost,
+  dark: Moon,
+  steel: Anvil,
+  fairy: Sparkles,
+};
+
+function formatDexName(name: string) {
+  const form = name.match(/^(.+)-(mega(?:-[xy])?|gmax)$/i);
+  if (!form) return name;
+
+  const [, species, suffix] = form;
+  const base = species.charAt(0).toUpperCase() + species.slice(1);
+  if (suffix.toLowerCase() === "gmax") return `Gigantamax ${base}`;
+
+  const branch = suffix.split("-")[1];
+  return branch ? `Mega ${base} ${branch.toUpperCase()}` : `Mega ${base}`;
+}
+
 interface PokeCardProps {
   pokemon: PokemonListItem;
   onClick: () => void;
+  variant?: "dex";
   isCompareMode?: boolean;
   isSelectedForCompare?: boolean;
 }
@@ -18,6 +55,7 @@ interface PokeCardProps {
 export default function PokeCard({
   pokemon,
   onClick,
+  variant,
   isCompareMode,
   isSelectedForCompare,
 }: PokeCardProps) {
@@ -30,7 +68,9 @@ export default function PokeCard({
   const name = pokemon.name.toLowerCase();
   const isMega = pokemon.isMega || /(?:-mega(?:-|$)|^mega | mega$)/.test(name);
   const isGigantamax = /(?:-gmax$|gigantamax)/.test(name);
-  const displayName =
+  const isDexCard = variant === "dex";
+  const artworkSize = isDexCard ? 146 : 116;
+  const displayName = isDexCard ? formatDexName(pokemon.name) :
     pokemon.isMega && pokemon.name.startsWith("Mega ")
       ? pokemon.name.replace("Mega ", "") + "-Mega"
       : pokemon.name;
@@ -38,7 +78,7 @@ export default function PokeCard({
   return (
     <article
       id={`pokemon-card-${pokemon.id}`}
-      className={styles.cardWrapper}
+      className={cn(styles.cardWrapper, isDexCard && styles.dexCard)}
       style={{
         "--type-color": getTypeBadgeColor(primaryType),
       } as React.CSSProperties}
@@ -79,7 +119,7 @@ export default function PokeCard({
         <div className={styles.artworkArea}>
           <div className={styles.ambientHalo} aria-hidden="true" />
           {imageUrl && imageUrl !== failedImage ? (
-            <img src={imageUrl} alt={pokemon.name} width={116} height={116} loading="lazy"
+            <img src={imageUrl} alt={displayName} width={artworkSize} height={artworkSize} loading="lazy"
               decoding="async" className={styles.pokemonArtwork} onError={() => setFailedImage(imageUrl)} />
           ) : (
             <span className={styles.artworkFallback}>Artwork unavailable</span>
@@ -90,22 +130,27 @@ export default function PokeCard({
 
         {/* Card Footer: Name & Type Pills */}
         <div className={styles.cardFooter}>
-          <h3 className={styles.nameText}>{displayName}</h3>
+          <h3 className={styles.nameText} title={isDexCard ? displayName : undefined}>{displayName}</h3>
           {pokemon.category && <p className={styles.categoryText}>{pokemon.category}</p>}
 
           <div className={styles.typeGroup}>
-            {pokemon.types.map((type) => (
-              <span
-                key={type}
-                className={styles.typeBadge}
-                style={{
-                  "--badge-color": getTypeBadgeColor(type),
-                  "--badge-ink": getTypeBadgeStyle(type).color,
-                } as React.CSSProperties}
-              >
-                {type}
-              </span>
-            ))}
+            {pokemon.types.map((type) => {
+              const TypeIcon = isDexCard ? typeIcons[type.toLowerCase()] : undefined;
+
+              return (
+                <span
+                  key={type}
+                  className={styles.typeBadge}
+                  style={{
+                    "--badge-color": getTypeBadgeColor(type),
+                    "--badge-ink": getTypeBadgeStyle(type).color,
+                  } as React.CSSProperties}
+                >
+                  {TypeIcon && <TypeIcon size={12} strokeWidth={2.25} aria-hidden="true" />}
+                  {type}
+                </span>
+              );
+            })}
           </div>
         </div>
       </Card>

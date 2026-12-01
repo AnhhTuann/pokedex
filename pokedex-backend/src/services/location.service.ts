@@ -27,19 +27,19 @@ export const locationService = {
       }
     });
 
-    return encounters.map((e: any) => ({
+    return encounters.map((e) => ({
       id: e.id,
       pokemonId: e.pokemonId,
       locationName: e.locationName,
       versionName: e.versionName,
-      method: e.method || 'walk',
-      minLevel: e.minLevel || 1,
-      maxLevel: e.maxLevel || 1,
-      chance: e.chance || 0,
+      method: e.method,
+      minLevel: e.minLevel,
+      maxLevel: e.maxLevel,
+      chance: e.chance,
       pokemon: {
         id: e.pokemon.pokedexNumber,
         name: e.pokemon.name,
-        types: e.pokemon.types.map((t: any) => t.name),
+        types: e.pokemon.types.map((t) => t.name),
         image: e.pokemon.imageUrl || `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${e.pokemon.pokedexNumber}.png`,
         shinyImage: e.pokemon.shinyImageUrl,
         category: e.pokemon.category,

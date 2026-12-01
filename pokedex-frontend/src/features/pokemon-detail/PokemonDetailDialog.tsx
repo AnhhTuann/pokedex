@@ -1,280 +1,306 @@
-import { assetUrl } from '../../lib/apiConfig';
+import { gql, useQuery } from '@apollo/client';
+import { ChevronLeft, ChevronRight, Heart, Plus, Ruler, Scale, Sparkles, X } from 'lucide-react';
+import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
+import type { CSSProperties, KeyboardEvent } from 'react';
 import { Dialog } from '../../components/common/Dialog';
-import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
-import { X, Heart, Zap, Scale, Ruler, Sparkles } from 'lucide-react';
-import { usePokemonDetail } from '../../hooks/usePokemon';
+import { assetUrl } from '../../lib/apiConfig';
+import { useMyPokedex } from '../../lib/MyPokedexContext';
 import { useTeamStore } from '../../lib/teamStore';
-import { formatSpeciesId, cn, getTypeBadgeColor, getTypeBadgeStyle } from '../../lib/utils';
-import { StatsSection } from './StatsSection';
+import { formatSpeciesId, getTypeBadgeColor, getTypeBadgeStyle } from '../../lib/utils';
+import { GET_POKEMON_DETAIL } from '../../services/graphql/pokemon.queries';
+import { calculateDamageTaken } from '../../utils/typeMatchups';
+import { detailName, usePokeResource, type DetailPokemon, type PokemonMetadata } from './detailData';
 import { EvolutionChain } from './EvolutionChain';
-import { PokedexVoice } from './PokedexVoice';
+import { LocationList } from './LocationList';
 import { MoveList } from './MoveList';
-import { Button } from '../../components/common/Button';
-import { useColorMode } from '../../main';
+import { PokedexVoice } from './PokedexVoice';
+import { StatsSection } from './StatsSection';
 import styles from '../../styles/features/PokemonDetailDialog.module.scss';
 
-interface PokemonDetailDialogProps {
+const GET_NEIGHBORS = gql`
+  query GetPokemonDetailNeighbors($ids: [Int!]) {
+    pokemonList(ids: $ids, limit: 2) { results { id } }
+  }
+`;
+
+type Tab = 'Overview' | 'Evolution' | 'Moves' | 'Locations' | 'Forms';
+interface DialogProps {
   id: number | null;
   onClose: () => void;
   onSelect?: (id: number) => void;
 }
 
-export const PokemonDetailDialog: React.FC<PokemonDetailDialogProps> = ({ id, onClose, onSelect }) => {
-  const { selectedVersion, team, addMember, removeMember, isShinyMode } = useTeamStore();
-  const [showShiny, setShowShiny] = useState(isShinyMode);
-  const { mode } = useColorMode();
-  const isDark = mode === 'dark';
-  
-  const { pokemon: p, loading, error } = usePokemonDetail(id, selectedVersion);
+function Matchups({ types }: { types: string[] }) {
+  const chart = calculateDamageTaken(types[0], types[1] ?? null);
+  const groups = [
+    { name: 'Weaknesses', values: [[4, chart.x4], [2, chart.x2]] },
+    { name: 'Resistances', values: [[0.5, chart.x05], [0.25, chart.x025]] },
+    { name: 'Immunities', values: [[0, chart.x0]] },
+  ] as const;
+  return (
+    <section className={styles.panel}>
+      <h3>Defensive matchups</h3>
+      <dl className={styles.matchups}>
+        {groups.map(group => <div key={group.name}>
+          <dt>{group.name}</dt>
+          <dd className={styles.badges}>
+            {group.values.some(([, types]) => types.length)
+              ? group.values.flatMap(([multiplier, types]) => types.map(type => (
+                <span key={type} className={styles.badge} style={getTypeBadgeStyle(type)}>{type} <b>×{multiplier}</b></span>
+              ))) : <span className={styles.muted}>None</span>}
+          </dd>
+        </div>)}
+      </dl>
+    </section>
+  );
+}
 
+function ProfileArtwork({ pokemon, shiny }: { pokemon: DetailPokemon; shiny: boolean }) {
+  const reduced = useReducedMotion();
+  const defaultImage = assetUrl(pokemon.image);
+  const shinyImage = shiny ? assetUrl(pokemon.shinyImage) : '';
+  const [src, setSrc] = useState('');
   useEffect(() => {
-    setShowShiny(isShinyMode);
-  }, [id, isShinyMode]);
-
-  if (!id) return null;
-
-  const inTeam = team.some(m => m.id === id);
-  const accentColor = getTypeBadgeColor(p?.types[0]);
-  const primaryType = p?.types?.[0] || "normal";
-  const isMega = p?.name.toLowerCase().includes('mega') || p?.category?.toLowerCase().includes('mega');
+    let active = true;
+    async function prepare() {
+      for (const path of new Set([shinyImage, defaultImage])) {
+        if (!path) continue;
+        const img = new Image();
+        img.src = path;
+        try {
+          await img.decode();
+          if (active) setSrc(path);
+          return;
+        } catch {
+          if (!active) return;
+        }
+      }
+      if (active) setSrc('');
+    }
+    void prepare();
+    return () => { active = false; };
+  }, [defaultImage, shinyImage]);
 
   return (
-    <AnimatePresence>
-      {id && (
-        <Dialog placement="viewport" label="Pokémon details" onClose={onClose}>
-          <div className={styles.overlay} onClick={onClose}>
-            {loading ? (
-              <motion.div
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.95 }}
-                className={styles.dialog}
-                onClick={(e) => e.stopPropagation()}
-                style={{ justifyContent: 'center', alignItems: 'center' }}
-              >
-                <div className={styles.loader} role="status">
-                  Loading Pokémon details…
-                </div>
-                <Button type="button" variant="outline" onClick={onClose}>Close</Button>
-              </motion.div>
-            ) : error || !p ? (
-              <motion.div
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.95 }}
-                className={styles.dialog}
-                onClick={(e) => e.stopPropagation()}
-                style={{ justifyContent: 'center', alignItems: 'center' }}
-              >
-                <div className={styles.loader} role="alert">
-                  Không tải được dữ liệu Pokémon. Vui lòng thử lại.
-                </div>
-                <Button type="button" variant="outline" onClick={onClose}>Close</Button>
-              </motion.div>
-            ) : (
-              p && (
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.95, y: 15 }}
-                  animate={{ opacity: 1, scale: 1, y: 0 }}
-                  exit={{ opacity: 0, scale: 0.95, y: 15 }}
-                  transition={{ duration: 0.25, ease: 'easeOut' }}
-                  className={styles.dialog}
-                  onClick={(e) => e.stopPropagation()}
-                >
-                  {/* Header / Image Section */}
-                  <div 
-                    className={styles.leftPanel}
-                    style={{
-                      background: isDark
-                        ? `color-mix(in srgb, ${accentColor} 9%, var(--bg-paper))`
-                        : `color-mix(in srgb, ${accentColor} 29%, var(--bg-paper))`
-                    }}
-                  >
-                    {/* Decorative background circle */}
-                    <div
-                      className={styles.bgCircle}
-                      style={{ backgroundColor: `${accentColor}${isDark ? '20' : '30'}` }}
-                    />
+    <div className={styles.artStage} aria-hidden="true">
+      <span className={styles.watermark} />
+      <motion.div className={styles.float} animate={{ y: reduced ? 0 : [0, -6, 0] }}
+        transition={reduced ? { duration: 0 } : { duration: 4.8, repeat: Infinity, ease: 'easeInOut' }}>
+        <AnimatePresence>
+          {src && <motion.img key={src} src={src} alt="" width={286} height={286}
+            initial={reduced ? false : { opacity: 0, scale: .97 }}
+            animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }}
+            transition={{ duration: reduced ? 0 : .28 }} />}
+        </AnimatePresence>
+      </motion.div>
+    </div>
+  );
+}
 
-                    <div className={styles.headerActions}>
-                      <span className={styles.speciesId} style={!isDark ? { color: 'var(--text-secondary)' } : undefined}>
-                        {formatSpeciesId(p.speciesId || id)}
-                      </span>
-                      <div className={styles.buttons}>
-                        <button
-                          onClick={() => setShowShiny(!showShiny)}
-                          className={`${styles.actionBtn} ${showShiny ? styles.shinyActive : ''}`}
-                          aria-label="Shiny artwork" aria-pressed={showShiny}
-                          style={!isDark ? { color: 'var(--text-primary)', borderColor: 'var(--border-main)' } : undefined}
-                        >
-                          <Sparkles size={16} />
-                        </button>
-                        <button
-                          onClick={onClose}
-                          className={styles.actionBtn}
-                          aria-label="Close Pokémon details" data-dialog-focus
-                          style={!isDark ? { color: 'var(--text-primary)', borderColor: 'var(--border-main)' } : undefined}
-                        >
-                          <X size={20} />
-                        </button>
-                      </div>
-                    </div>
+function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
+  pokemon: DetailPokemon;
+  shiny: boolean;
+  version: string;
+  onVersion: (version: string) => void;
+  onSelect?: (id: number) => void;
+}) {
+  const reduced = useReducedMotion();
+  const metadata = usePokeResource<PokemonMetadata>(`pokemon/${pokemon.id}/`);
+  const [tab, setTab] = useState<Tab>('Overview');
+  const tabsId = useId();
+  const tabRefs = useRef(new Map<Tab, HTMLButtonElement>());
+  const encyclopedia = useRef<HTMLDivElement>(null);
+  const { team, addMember, removeMember } = useTeamStore();
+  const inTeam = team.some(member => member.id === pokemon.id);
+  const full = !inTeam && team.length >= 6;
+  const formMap = new Map([...(pokemon.alternativeForms ?? []), ...(pokemon.megaEvolutions ?? [])].map(form => [form.id, form]));
+  const forms = [...formMap.values()];
+  const evolutions = pokemon.evolutions ?? [];
+  const speciesId = pokemon.speciesId || pokemon.id;
+  const description = pokemon.description?.replace(/[\n\f]/g, ' ');
+  const name = detailName(pokemon.name);
+  const rawName = pokemon.name.toLowerCase();
+  const formLabel = /(^mega\b|-mega(?:-|$))/.test(rawName) ? 'Mega'
+    : /gigantamax|-gmax$/.test(rawName) ? 'Gigantamax'
+    : /alolan|galarian|hisuian|paldean|-(alola|galar|hisui|paldea)(-|$)/.test(rawName) ? 'Regional form'
+    : speciesId !== pokemon.id ? 'Alternate form' : undefined;
+  const abilities = new Map((pokemon.abilities ?? []).map(ability => [ability, undefined as boolean | undefined]));
+  for (const { ability, is_hidden } of metadata.data?.abilities ?? []) {
+    if (abilities.has(ability.name)) abilities.set(ability.name, is_hidden);
+  }
 
-                    <div className={styles.heroContent}>
-                      <motion.div
-                        key={showShiny ? 'shiny' : 'default'}
-                        initial={{ opacity: 0, rotate: -10, scale: 0.7 }}
-                        animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                        transition={{ type: "spring", bounce: 0.5, duration: 0.6 }}
-                        className={styles.imageWrapper}
-                      >
-                        {isMega && (
-                          <motion.div
-                            animate={isDark ? undefined : { rotate: 360 }}
-                            transition={{ duration: 12, repeat: Infinity, ease: "linear" }}
-                            className={styles.megaRing}
-                            style={{ borderColor: accentColor }}
-                          />
-                        )}
-                        <img
-                          src={assetUrl(showShiny && p.shinyImage ? p.shinyImage : p.image) || undefined}
-                          alt={p.name}
-                          className={styles.pokemonImage}
-                          onError={(e) => {
-                            (e.target as HTMLImageElement).src = '/images/placeholder.png';
-                          }}
-                        />
-                      </motion.div>
+  const tabs: Tab[] = ['Overview'];
+  if (evolutions.length > 1) tabs.push('Evolution');
+  if (pokemon.moves?.length || metadata.data?.moves.length) tabs.push('Moves');
+  if (pokemon.locations?.length || pokemon.gameVersions?.length) tabs.push('Locations');
+  if (forms.length) tabs.push('Forms');
+  const active = tabs.includes(tab) ? tab : 'Overview';
 
-                      <div className={styles.nameBlock}>
-                        <h2 className={styles.pokemonName} style={!isDark ? { color: 'var(--text-primary)' } : undefined}>
-                          {p.name}
-                        </h2>
-                        <div className={styles.typeContainer}>
-                          {p.types.map(t => (
-                            <span
-                              key={t}
-                              className={styles.typeBadge}
-                              style={getTypeBadgeStyle(t)}
-                            >
-                              {t}
-                            </span>
-                          ))}
-                        </div>
-                        {p.category && (
-                          <p className={styles.categoryText} style={!isDark ? { color: 'var(--text-secondary)' } : undefined}>
-                            {p.category}
-                          </p>
-                        )}
-                      </div>
-                    </div>
+  function selectTab(item: Tab) {
+    setTab(item);
+    if (encyclopedia.current) encyclopedia.current.scrollTop = 0;
+  }
 
-                    <div className={styles.teamBtnWrapper}>
-                      <Button
-                        className="w-full rounded-2xl py-6 font-black text-xs uppercase tracking-widest flex items-center justify-center gap-2 group"
-                        variant={inTeam ? 'outline' : 'primary'}
-                        onClick={() => inTeam ? removeMember(id) : addMember(p)}
-                        style={!inTeam ? getTypeBadgeStyle(p.types[0]) : undefined}
-                      >
-                        <Heart size={16} className={cn(!inTeam && "group-hover:scale-125 transition-transform")} style={inTeam ? { color: 'var(--status-error)', fill: 'currentColor' } : undefined} />
-                        {inTeam ? 'Remove from Team' : 'Add to Team'}
-                      </Button>
-                    </div>
-                  </div>
+  function navigateTabs(event: KeyboardEvent<HTMLButtonElement>) {
+    const index = tabs.indexOf(active);
+    const targets = { ArrowRight: (index + 1) % tabs.length, ArrowLeft: (index - 1 + tabs.length) % tabs.length, Home: 0, End: tabs.length - 1 };
+    const target = targets[event.key as keyof typeof targets];
+    if (target === undefined) return;
+    event.preventDefault();
+    selectTab(tabs[target]);
+    tabRefs.current.get(tabs[target])?.focus();
+  }
 
-                  {/* Scrollable Content Section */}
-                  <div className={styles.rightPanel}>
-                    {/* Physical Traits */}
-                    <div className={styles.traitsGrid}>
-                      <div className={styles.traitCard}>
-                        <Ruler size={16} className={`${styles.traitIcon} ${styles.heightIcon}`} />
-                        <span className={styles.traitLabel}>Height</span>
-                        <span className={styles.traitValue}>{(p.height / 10).toFixed(1)} m</span>
-                      </div>
-                      <div className={styles.traitCard}>
-                        <Scale size={16} className={`${styles.traitIcon} ${styles.weightIcon}`} />
-                        <span className={styles.traitLabel}>Weight</span>
-                        <span className={styles.traitValue}>{(p.weight / 10).toFixed(1)} kg</span>
-                      </div>
-                      <div className={styles.traitCard}>
-                        <Zap size={16} className={`${styles.traitIcon} ${styles.abilityIcon}`} />
-                        <span className={styles.traitLabel}>Abilities</span>
-                        <div className={styles.abilitiesList}>
-                          {p.abilities.map(a => (
-                            <span key={a} className={styles.abilityText}>
-                              {a.replace('-', ' ')}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-
-                    <PokedexVoice description={p.description} accentColor={accentColor} cry={p.cry} />
-
-                    {/* Base Stats */}
-                    <StatsSection stats={p.stats} />
-
-                    {/* Type Matchups */}
-                    <div className={styles.matchupsSection}>
-                      <h4 className={styles.sectionTitle}>
-                        Matchups
-                      </h4>
-                      <div className={styles.matchupsList}>
-                        {p.matchups.filter(m => m.multiplier !== 1).map(m => (
-                          <span
-                            key={m.type}
-                            className={`${styles.matchupBadge} ${m.multiplier > 1 ? styles.weak : styles.strong}`}
-                          >
-                            {m.type} {m.multiplier}x
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-
-                    {/* Evolution Chain */}
-                    <EvolutionChain evolutions={p.evolutions} currentId={p.id} onSelect={onSelect || (() => {})} />
-
-                    {/* Varieties (Mega/Form) */}
-                    {(p.megaEvolutions?.length > 0 || p.alternativeForms?.length > 0) && (
-                      <div className={styles.formsSection}>
-                        <h4 className={styles.sectionTitle}>
-                          Forms & Megas
-                        </h4>
-                        <div className={styles.formsGrid}>
-                          {[...(p.megaEvolutions || []), ...(p.alternativeForms || [])].map(form => (
-                            <motion.button
-                              key={form.id}
-                              whileHover={{ scale: 1.02 }}
-                              whileTap={{ scale: 0.98 }}
-                              onClick={() => onSelect?.(form.id)}
-                              className={styles.formCard}
-                            >
-                              <div className={styles.formIconBg}>
-                                <img src={assetUrl(form.image)} alt="" loading="lazy" decoding="async" className={styles.formIcon} />
-                              </div>
-                              <div>
-                                <p className={styles.formLabel}>
-                                  {form.isMega ? 'Mega Form' : 'Alt Form'}
-                                </p>
-                                <p className={styles.formName}>
-                                  {form.name.replace('-', ' ')}
-                                </p>
-                              </div>
-                            </motion.button>
-                          ))}
-                        </div>
-                      </div>
-                    )}
-
-                    <MoveList moves={p.moves} />
-                  </div>
-                </motion.div>
-              )
-            )}
+  return (
+    <>
+      <aside className={styles.profile} style={{
+        '--type-primary': getTypeBadgeColor(pokemon.types[0]),
+        '--type-secondary': getTypeBadgeColor(pokemon.types[1] ?? pokemon.types[0]),
+      } as CSSProperties}>
+        <ProfileArtwork key={pokemon.id} pokemon={pokemon} shiny={shiny} />
+        <div className={styles.identity}>
+          {!!pokemon.category && <p className={styles.category}>{pokemon.category}</p>}
+          <h2>{name}</h2>
+          <div className={styles.badges}>
+            {pokemon.types.map(type => <span key={type} className={styles.badge} style={getTypeBadgeStyle(type)}>{type}</span>)}
+            {formLabel && <span className={`${styles.badge} ${styles.formBadge}`}>{formLabel}</span>}
           </div>
-        </Dialog>
-      )}
+          {description && <p className={styles.description}>{description}</p>}
+          <button type="button" className={styles.teamButton} aria-pressed={inTeam} disabled={full}
+            onClick={() => inTeam ? removeMember(pokemon.id) : addMember({
+              id: pokemon.id, name: pokemon.name, image: pokemon.image, types: pokemon.types,
+              stats: pokemon.stats ?? undefined, allAbilities: pokemon.abilities ?? undefined, allMoves: pokemon.moves ?? undefined,
+            })}>
+            {inTeam ? <X size={16} aria-hidden="true" /> : <Plus size={16} aria-hidden="true" />}
+            {inTeam ? 'Remove from team' : full ? 'Team full' : 'Add to team'}
+          </button>
+        </div>
+      </aside>
+      <div className={styles.encyclopedia} ref={encyclopedia}>
+        <div className={styles.tabs} role="tablist" aria-label="Pokémon information">
+          {tabs.map(item => <button key={item} type="button" role="tab" id={`${tabsId}-${item}`}
+            aria-selected={active === item} aria-controls={`${tabsId}-panel-${item}`}
+            tabIndex={active === item ? 0 : -1} onClick={() => selectTab(item)} onKeyDown={navigateTabs}
+            ref={element => { if (element) tabRefs.current.set(item, element); else tabRefs.current.delete(item); }}>
+            {item}
+          </button>)}
+        </div>
+        <div className={styles.tabContent}>
+          {tabs.filter(item => item !== active).map(item => <div hidden role="tabpanel" key={item}
+            id={`${tabsId}-panel-${item}`} aria-labelledby={`${tabsId}-${item}`} />)}
+          <motion.div key={active} role="tabpanel" id={`${tabsId}-panel-${active}`} aria-labelledby={`${tabsId}-${active}`}
+            tabIndex={0} className={styles.tabPanel} initial={reduced ? false : { opacity: 0, y: 5 }}
+            animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : .18 }}>
+            {active === 'Overview' && <>
+              {(pokemon.height != null || pokemon.weight != null || abilities.size > 0) && <section className={styles.panel}>
+                <h3>Profile</h3>
+                <dl className={styles.traits}>
+                  {pokemon.height != null && <div><dt><Ruler size={15} aria-hidden="true" /> Height</dt><dd>{(pokemon.height / 10).toFixed(1)} m</dd></div>}
+                  {pokemon.weight != null && <div><dt><Scale size={15} aria-hidden="true" /> Weight</dt><dd>{(pokemon.weight / 10).toFixed(1)} kg</dd></div>}
+                </dl>
+                {!!abilities.size && <div className={styles.abilities}>
+                  <h4>Abilities</h4>
+                  <ul className={styles.badges}>
+                    {[...abilities].map(([ability, hidden]) => <li key={ability} className={styles.ability}>
+                      {detailName(ability)} {hidden !== undefined && <small>{hidden ? 'Hidden' : 'Standard'}</small>}
+                    </li>)}
+                  </ul>
+                </div>}
+              </section>}
+              <PokedexVoice description={description} cry={pokemon.cry} />
+              {!!pokemon.stats?.length && <StatsSection stats={pokemon.stats} />}
+              {!!pokemon.types.length && <Matchups types={pokemon.types} />}
+            </>}
+            {active === 'Evolution' && <EvolutionChain evolutions={evolutions} speciesId={speciesId} currentId={pokemon.id} shiny={shiny} onSelect={onSelect} />}
+            {active === 'Moves' && <MoveList moves={pokemon.moves ?? []} metadata={metadata.data} metadataLoading={metadata.loading}
+              versions={pokemon.gameVersions ?? []} version={version} onVersion={onVersion} />}
+            {active === 'Locations' && <LocationList id={pokemon.id} locations={pokemon.locations ?? []} versions={pokemon.gameVersions ?? []}
+              version={version} onVersion={onVersion} />}
+            {active === 'Forms' && <section className={styles.panel}>
+              <h3>Forms and variants</h3>
+              <div className={styles.relatedGrid}>
+                {forms.map(form => <button key={form.id} type="button" className={styles.relatedCard} disabled={!onSelect}
+                  onClick={() => onSelect?.(form.id)}>
+                  <img src={assetUrl(shiny && form.shinyImage ? form.shinyImage : form.image)} alt="" loading="lazy" />
+                  <strong>{detailName(form.name)}</strong><small>{form.isMega ? 'Mega' : 'Alternate form'}</small>
+                </button>)}
+              </div>
+            </section>}
+          </motion.div>
+        </div>
+      </div>
+    </>
+  );
+}
+
+function DetailSurface({ id, onClose, onSelect }: DialogProps) {
+  const reduced = useReducedMotion();
+  const selectedVersion = useTeamStore(state => state.selectedVersion);
+  const globalShiny = useTeamStore(state => state.isShinyMode);
+  const [shinyOverride, setShinyOverride] = useState<{ id: number; global: boolean; value: boolean }>();
+  const shiny = shinyOverride?.id === id && shinyOverride.global === globalShiny ? shinyOverride.value : globalShiny;
+  const { isFavorite, toggleFavorite } = useMyPokedex();
+  const { data, loading, error } = useQuery<{ pokemon: DetailPokemon | null }>(GET_POKEMON_DETAIL, {
+    variables: { id, version: 'ALL' },
+  });
+  const pokemon = data?.pokemon?.id === id ? data.pokemon : null;
+  const species = pokemon ? pokemon.speciesId || pokemon.id : undefined;
+  const { data: neighbors } = useQuery<{ pokemonList: { results: { id: number }[] } }>(GET_NEIGHBORS, {
+    variables: { ids: species ? [species - 1, species + 1].filter(value => value > 0) : [] },
+    skip: !species || !onSelect,
+  });
+  const adjacent = neighbors?.pokemonList.results ?? [];
+  const previous = species && adjacent.find(entry => entry.id === species - 1)?.id;
+  const next = species && adjacent.find(entry => entry.id === species + 1)?.id;
+  const favorite = !!pokemon && isFavorite(pokemon.id);
+  const [localVersion, setLocalVersion] = useState<string>();
+  const globalVersion = selectedVersion.toUpperCase() === 'ALL' ? '' : selectedVersion.toLowerCase();
+  const scroll = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => { if (scroll.current) scroll.current.scrollTop = 0; }, [id]);
+
+  return (
+    <Dialog placement="viewport" label="Pokémon details" onClose={onClose}>
+      <div className={styles.overlay} onClick={onClose}>
+        <motion.div className={styles.dialog} onClick={event => event.stopPropagation()}
+          initial={reduced ? false : { opacity: 0, scale: .98, y: 10 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          exit={{ opacity: 0, scale: reduced ? 1 : .98, y: reduced ? 0 : 10 }}
+          transition={{ duration: reduced ? 0 : .22, ease: 'easeOut' }}>
+          <header className={styles.header}>
+            <div className={styles.navigation}>
+              {onSelect && <button type="button" className={styles.iconButton} aria-label="Previous Pokémon" title="Previous Pokémon"
+                aria-disabled={!previous} onClick={() => previous && onSelect(previous)}><ChevronLeft size={19} aria-hidden="true" /></button>}
+              <div className={styles.number}><span>National Pokédex</span><strong>{species ? formatSpeciesId(species) : '—'}</strong></div>
+              {onSelect && <button type="button" className={styles.iconButton} aria-label="Next Pokémon" title="Next Pokémon"
+                aria-disabled={!next} onClick={() => next && onSelect(next)}><ChevronRight size={19} aria-hidden="true" /></button>}
+            </div>
+            <div className={styles.actions}>
+              <button type="button" className={styles.iconButton} aria-label="Shiny artwork" title="Shiny artwork" aria-pressed={shiny}
+                disabled={!pokemon?.shinyImage} onClick={() => id && setShinyOverride({ id, global: globalShiny, value: !shiny })}><Sparkles size={18} aria-hidden="true" /></button>
+              <button type="button" className={`${styles.iconButton} ${styles.favorite}`} aria-label="Favorite Pokémon" title="Favorite Pokémon"
+                aria-pressed={favorite} disabled={!pokemon} onClick={() => pokemon && toggleFavorite(pokemon.id)}>
+                <Heart size={18} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" />
+              </button>
+              <button type="button" className={`${styles.iconButton} ${styles.closeButton}`} aria-label="Close Pokémon details" title="Close Pokémon details"
+                onClick={onClose} data-dialog-focus><X size={21} aria-hidden="true" /></button>
+            </div>
+          </header>
+          <div className={styles.body} ref={scroll}>
+            {pokemon ? <ProfileContent key={pokemon.id} pokemon={pokemon} shiny={shiny}
+              version={localVersion ?? globalVersion} onVersion={setLocalVersion} onSelect={onSelect} />
+              : <p className={styles.message} role={error ? 'alert' : 'status'}>{loading ? 'Loading Pokémon details…' : 'Could not load Pokémon details.'}</p>}
+          </div>
+        </motion.div>
+      </div>
+    </Dialog>
+  );
+}
+
+export function PokemonDetailDialog({ id, onClose, onSelect, onExitComplete }: DialogProps & { onExitComplete?: () => void }) {
+  return (
+    <AnimatePresence onExitComplete={onExitComplete}>
+      {id !== null && <DetailSurface key="detail" id={id} onClose={onClose} onSelect={onSelect} />}
     </AnimatePresence>
   );
-};
+}

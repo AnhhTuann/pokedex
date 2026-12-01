@@ -1,3 +1,4 @@
+import { requireLegacyReset } from './data-safety.js';
 import { PrismaClient } from "@prisma/client";
 
 const prisma = new PrismaClient();
@@ -14,6 +15,7 @@ function parseGeneration(genName: string): number | null {
 }
 
 async function main() {
+  requireLegacyReset();
   console.log("Starting Ability Seeding Script...");
   
   // Find all abilities in the DB
