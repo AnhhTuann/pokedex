@@ -101,3 +101,20 @@ npm run data:walkthrough-review -- --rollback <review.json> <sha256> <chapter-id
 ```
 
 Reviewer xem `proposals[].before` và `proposals[].after`, SHA nội dung và nguồn trong `source`. Duyệt theo ID rõ ràng. Giao dịch kiểm lại game, ngôn ngữ, vị trí, tựa, summary, cover và nội dung rồi cập nhật đúng ID. Nếu phát hiện chỉnh sửa hoặc xung đột trong lô, toàn lô rollback. Rollback chỉ phục hồi từ trạng thái đã duyệt; bài đã thay đổi sau apply chờ quyết định riêng. Apply/rollback hiện giới hạn database loopback cô lập. Giữ report và ảnh chụp trước/sau ngoài Git.
+
+## Batch 2E — ID form, điều kiện tiến hóa và mở rộng learnset
+
+Hai form có source ID đụng số Mega cũ dùng public ID riêng 20010154 và 20010160. Bảng crosswalk giữ namespace Pokémon và form nguồn, còn ID công khai cũ tiếp tục qua alias Mega. Plan form chỉ tạo dòng và liên kết còn thiếu, giữ nguyên ID Prisma và dữ liệu đang có. Artwork thường lấy từ sprite revision đã ghim. Shiny giữ null. Lập dry-run và apply theo SHA trên database preview đã có bảng crosswalk.
+
+```sh
+node --import tsx scripts/sync-colliding-forms.ts --dry-run /tmp/form-plan.json
+node --import tsx scripts/sync-colliding-forms.ts --apply /tmp/form-plan.json <sha256>
+npm run data:evolutions -- --dry-run /tmp/evolution-plan.json /tmp/pokedex-reference
+npm run data:evolutions -- --apply /tmp/evolution-plan.json <sha256>
+npm run data:learnsets -- --dry-run /tmp/emerald-learnset.json /tmp/pokedex-reference emerald
+npm run data:learnsets -- --apply /tmp/emerald-learnset.json <sha256>
+```
+
+Bảng điều kiện lưu mỗi phương án thay thế theo ID nguồn, cặp Pokémon, chain, nhóm phiên bản nguồn, trigger và criteria. Cột nhóm phiên bản lưu bằng chứng từ nguồn. Phạm vi chơi được cần đối chiếu riêng trước khi gắn vào từng phiên bản. Hàng có form chỉ nhập khi form nguồn đã khớp form mặc định của đúng loài. Các cơ chế đặc biệt giữ trigger và dữ kiện gốc, kể cả biểu thức chưa diễn giải. Rollback thử trên fixture PostgreSQL bằng cặp [create](../pokedex-backend/prisma/sql/proposals/batch-2-evolution-condition.sql) và [rollback](../pokedex-backend/prisma/sql/proposals/batch-2-evolution-condition.rollback.sql).
+
+Đối số group learnset nhận `firered-leafgreen`, `emerald`, `platinum` hoặc `heartgold-soulsilver`. Group machine dùng số máy trong snapshot để phân biệt TM và HM. API trả từng scope đã nhập; Power, Accuracy, PP và damage category lịch sử chưa ghép vào bảng. [Preview](LOCAL_DATA_PREVIEW.md)

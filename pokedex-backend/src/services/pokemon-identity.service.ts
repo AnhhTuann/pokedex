@@ -33,3 +33,13 @@ export async function readPokemonAbilityAssignments(pokemonId: number): Promise<
     ORDER BY assignment."slot"
   `;
 }
+
+export async function readPokemonSourceId(pokemonId: number): Promise<number | undefined> {
+  if (process.env.POKEDEX_CANONICAL_READS !== '1') return undefined;
+  const [mapping] = await prisma.$queryRaw<{ externalId: number }[]>`
+    SELECT "externalId" FROM "PokemonSourceIdentity"
+    WHERE "pokemonId" = ${pokemonId} AND "namespace" = 'pokemon'
+    ORDER BY "externalId" LIMIT 1
+  `;
+  return mapping?.externalId;
+}

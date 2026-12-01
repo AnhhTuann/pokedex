@@ -204,7 +204,7 @@ export const resolvers = {
       
       if (encounters.length === 0) {
         try {
-          const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${pId}/encounters`, { signal: AbortSignal.timeout(5000) });
+          const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${parent.sourcePokemonId ?? pId}/encounters`, { signal: AbortSignal.timeout(5000) });
           if (res.ok) {
             const data = await res.json();
             const fetchedList = [];

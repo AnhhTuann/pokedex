@@ -779,5 +779,1293 @@
       "https://www.serebii.net/fireredleafgreen/gyms.shtml",
       "https://pokemondb.net/location/kanto-mt-moon"
     ]
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Vermilion: S.S. Anne và Thunder Badge",
+    "description": "Qua Underground Path, lấy Cut trên S.S. Anne và mở hai khóa để đấu Lt. Surge.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Dùng S.S. Ticket của Bill để lên tàu, nhận HM01 Cut và dùng Cut mở đường vào Vermilion Gym. Lấy Thunder Badge và TM34 trước khi rời Vermilion."
+      },
+      {
+        "heading": "1. Từ Cerulean đến Vermilion qua Route 5–6",
+        "text": "Từ Cerulean, đi qua căn nhà bị đột nhập ở đông bắc, ra lỗ ở tường sau rồi vòng xuống phía nam đến Route 5. Tìm nhà dẫn vào Underground Path ở phía đông nam Route 5. Cổng Saffron chưa cho qua. Xuống thang, đi hết đường hầm và lên phía Route 6. Từ cửa phía nam, đi xuống qua tuyến Trainer để vào Vermilion. Hai tuyến có Pidgey (40%), Meowth (35%) và Bellsprout (25%) trong cỏ.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-5-area",
+            "label": "Route 5"
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-6-area",
+            "label": "Route 6"
+          },
+          {
+            "kind": "pokemon",
+            "key": "pidgey",
+            "label": "Pidgey",
+            "id": 16
+          },
+          {
+            "kind": "pokemon",
+            "key": "meowth",
+            "label": "Meowth",
+            "id": 52
+          },
+          {
+            "kind": "pokemon",
+            "key": "oddish",
+            "label": "Oddish",
+            "id": 43
+          },
+          {
+            "kind": "pokemon",
+            "key": "bellsprout",
+            "label": "Bellsprout",
+            "id": 69
+          }
+        ]
+      },
+      {
+        "heading": "Route 5–6, nhánh tùy chọn và Trainer",
+        "text": "Day Care trên Route 5 nhận nuôi một Pokémon. Trong nhà ở đầu bắc Underground Path, LeafGreen đổi Nidoran♀ của bạn lấy Nidoran♂. Pokémon đổi được cầm TinyMushroom. Ở Route 6, Keigo dùng Weedle, Caterpie và Weedle cấp 16; Ricky dùng Squirtle cấp 20; Nancy dùng Rattata và Pikachu cấp 16; Elijah dùng Butterfree cấp 20; Isabelle dùng ba Pidgey cấp 16; Jeff dùng Spearow và Raticate cấp 16. Hồi phục khi tới thành phố nếu đã đánh nhiều trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "nidoran-m",
+            "label": "Nidoran♂",
+            "id": 32
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoran-f",
+            "label": "Nidoran♀",
+            "id": 29
+          },
+          {
+            "kind": "item",
+            "key": "tiny-mushroom",
+            "label": "Tiny Mushroom",
+            "id": 77
+          }
+        ]
+      },
+      {
+        "heading": "2. Chuẩn bị tại Vermilion City",
+        "text": "Hồi phục ở Pokémon Center và lấy Vs. Seeker từ nữ Trainer tại quầy. Nhà phía tây bắc có Fishing Guru cho Old Rod; dùng ở vùng nước bến cảng có thể câu Magikarp cấp 5. Nghe chủ tịch Pokémon Fan Club để lấy Bike Voucher, sau đó đổi Bicycle tại Cerulean khi tiện đường. Cô bé trong một nhà ở giữa thành phố đổi Farfetch’d lấy Spearow. Các điểm dừng này đều tùy chọn. Để đi tiếp cốt truyện, mang S.S. Ticket ra bến phía nam.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "vermilion-city-area",
+            "label": "Vermilion City"
+          },
+          {
+            "kind": "item",
+            "key": "vs-seeker",
+            "label": "Vs. Seeker",
+            "id": 402
+          },
+          {
+            "kind": "item",
+            "key": "old-rod",
+            "label": "Old Rod",
+            "id": 430
+          },
+          {
+            "kind": "item",
+            "key": "bike-voucher",
+            "label": "Bike Voucher",
+            "id": 515
+          },
+          {
+            "kind": "pokemon",
+            "key": "magikarp",
+            "label": "Magikarp",
+            "id": 129
+          },
+          {
+            "kind": "pokemon",
+            "key": "spearow",
+            "label": "Spearow",
+            "id": 21
+          },
+          {
+            "kind": "pokemon",
+            "key": "farfetchd",
+            "label": "Farfetch’d",
+            "id": 83
+          }
+        ]
+      },
+      {
+        "heading": "3. Lên S.S. Anne và thu vật phẩm",
+        "text": "Đưa S.S. Ticket cho người soát vé ở bến và lên tàu. Có thể đi thẳng đến hành lang 2F để gặp đối thủ, nhưng hãy lấy đồ muốn giữ trước khi tàu rời bến. Trên 1F, TM31 Brick Break ở cabin thứ hai từ trái; bếp có Great Ball ở góc dưới trái và ba quả Berry trong ba thùng rác. Từ cửa lên tàu, cầu thang bên phải xuống B1F: kiểm tra thùng rác cạnh cầu thang để lấy Hyper Potion, cabin ngoài cùng bên phải có Super Potion, cabin giữa có Ether, cabin thứ hai từ trái có TM44 Rest. Quay lên 1F và lên 2F. Cabin thứ hai từ trái có Stardust, cabin thứ tư có X Attack. Boong tàu và các trận cabin là nhánh tùy chọn.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "ss-ticket",
+            "label": "S.S. Ticket",
+            "id": 427
+          },
+          {
+            "kind": "item",
+            "key": "tm31",
+            "label": "TM31",
+            "id": 349
+          },
+          {
+            "kind": "item",
+            "key": "great-ball",
+            "label": "Great Ball",
+            "id": 6
+          },
+          {
+            "kind": "item",
+            "key": "pecha-berry",
+            "label": "Pecha Berry",
+            "id": 126
+          },
+          {
+            "kind": "item",
+            "key": "cheri-berry",
+            "label": "Cheri Berry",
+            "id": 125
+          },
+          {
+            "kind": "item",
+            "key": "chesto-berry",
+            "label": "Chesto Berry",
+            "id": 129
+          },
+          {
+            "kind": "item",
+            "key": "hyper-potion",
+            "label": "Hyper Potion",
+            "id": 15
+          },
+          {
+            "kind": "item",
+            "key": "super-potion",
+            "label": "Super Potion",
+            "id": 31
+          },
+          {
+            "kind": "item",
+            "key": "ether",
+            "label": "Ether",
+            "id": 18
+          },
+          {
+            "kind": "item",
+            "key": "tm44",
+            "label": "TM44",
+            "id": 330
+          },
+          {
+            "kind": "item",
+            "key": "stardust",
+            "label": "Stardust",
+            "id": 71
+          },
+          {
+            "kind": "item",
+            "key": "x-attack",
+            "label": "X Attack",
+            "id": 55
+          },
+          {
+            "kind": "move",
+            "key": "brick-break",
+            "label": "Brick Break",
+            "id": 127
+          },
+          {
+            "kind": "move",
+            "key": "rest",
+            "label": "Rest",
+            "id": 55
+          }
+        ]
+      },
+      {
+        "heading": "4. Đối thủ và HM01 Cut",
+        "text": "Đi dọc hành lang 2F đến cầu thang lên phòng thuyền trưởng. Đối thủ chặn đường với Pidgeotto cấp 19, Raticate cấp 16, Kadabra cấp 18 và starter tiến hóa cấp 20. Nếu bạn chọn Bulbasaur, starter của đối thủ là Charmeleon; chọn Charmander thì gặp Wartortle; chọn Squirtle thì gặp Ivysaur. Thắng được ₽720. Đòn Điện hoặc Đá có lợi trước Pidgeotto; giữ đủ HP khi Raticate dùng Hyper Fang. Sau trận, lên phòng và nói chuyện với thuyền trưởng đang say sóng để nhận HM01 Cut. Tàu rời bến khi bạn rời bến tàu sau khi lấy HM, nên hoàn tất phần khám phá trước.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pidgeotto",
+            "label": "Pidgeotto",
+            "id": 17
+          },
+          {
+            "kind": "pokemon",
+            "key": "raticate",
+            "label": "Raticate",
+            "id": 20
+          },
+          {
+            "kind": "pokemon",
+            "key": "kadabra",
+            "label": "Kadabra",
+            "id": 64
+          },
+          {
+            "kind": "pokemon",
+            "key": "charmeleon",
+            "label": "Charmeleon",
+            "id": 5
+          },
+          {
+            "kind": "pokemon",
+            "key": "wartortle",
+            "label": "Wartortle",
+            "id": 8
+          },
+          {
+            "kind": "pokemon",
+            "key": "ivysaur",
+            "label": "Ivysaur",
+            "id": 2
+          },
+          {
+            "kind": "move",
+            "key": "hyper-fang",
+            "label": "Hyper Fang",
+            "id": 313
+          },
+          {
+            "kind": "item",
+            "key": "hm01",
+            "label": "HM01",
+            "id": 391
+          },
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          }
+        ]
+      },
+      {
+        "heading": "5. Chuẩn bị cho Gym hệ Điện",
+        "text": "Dạy Cut cho một Pokémon tương thích và dùng nó lên cây chặn cửa Gym. Cascade Badge từ Misty là điều kiện dùng Cut ngoài trận. Nếu cần đồng đội hệ Đất, có thể ghé cửa Diglett’s Cave ở đầu Route 11 trước khi vào Gym: Diglett cấp 15–22 chiếm 95%, Dugtrio cấp 29 hoặc 31 chiếm 5%. Cẩn thận với Arena Trap khi Pokémon đang đứng đất cần rút lui. Dig có lợi trước đội của Surge; nếu đã lấy TM28 từ Rocket ở Cerulean, cân nhắc dạy cho Pokémon phù hợp.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "digletts-cave-area",
+            "label": "Diglett’s Cave"
+          },
+          {
+            "kind": "pokemon",
+            "key": "diglett",
+            "label": "Diglett",
+            "id": 50
+          },
+          {
+            "kind": "pokemon",
+            "key": "dugtrio",
+            "label": "Dugtrio",
+            "id": 51
+          },
+          {
+            "kind": "ability",
+            "key": "arena-trap",
+            "label": "Arena Trap",
+            "id": 43
+          },
+          {
+            "kind": "move",
+            "key": "dig",
+            "label": "Dig",
+            "id": 145
+          }
+        ]
+      },
+      {
+        "heading": "6. Mở khóa và đấu Lt. Surge",
+        "text": "Trong Gym, kiểm tra các thùng rác tới khi tìm được công tắc đầu tiên. Công tắc thứ hai ở thùng ngay cạnh. Chọn sai sẽ đặt lại cả hai khóa. Dwayne dùng hai Pikachu cấp 21; Baily dùng Voltorb và Magnemite cấp 21; Tucker dùng Pikachu cấp 23. Surge dùng Voltorb cấp 21 với Soundproof và Shock Wave, Tackle, Screech, SonicBoom. Pikachu cấp 18 và Raichu cấp 24 đều có Static và dùng Shock Wave, Thunder Wave, Quick Attack, Double Team. Pokémon hệ Đất miễn nhiễm đòn Điện, nhưng vẫn có thể bị SonicBoom hoặc Quick Attack; hồi HP nếu cần và giữ một phương án dự phòng khi Double Team làm khó việc đánh trúng.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "voltorb",
+            "label": "Voltorb",
+            "id": 100
+          },
+          {
+            "kind": "pokemon",
+            "key": "pikachu",
+            "label": "Pikachu",
+            "id": 25
+          },
+          {
+            "kind": "pokemon",
+            "key": "raichu",
+            "label": "Raichu",
+            "id": 26,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "magnemite",
+            "label": "Magnemite",
+            "id": 81
+          },
+          {
+            "kind": "ability",
+            "key": "static",
+            "label": "Static",
+            "id": 21
+          },
+          {
+            "kind": "ability",
+            "key": "soundproof",
+            "label": "Soundproof",
+            "id": 84
+          },
+          {
+            "kind": "move",
+            "key": "shock-wave",
+            "label": "Shock Wave",
+            "id": 306
+          },
+          {
+            "kind": "move",
+            "key": "thunder-wave",
+            "label": "Thunder Wave",
+            "id": 315
+          },
+          {
+            "kind": "move",
+            "key": "double-team",
+            "label": "Double Team",
+            "id": 64
+          },
+          {
+            "kind": "move",
+            "key": "sonic-boom",
+            "label": "Sonic Boom",
+            "id": 539
+          },
+          {
+            "kind": "move",
+            "key": "screech",
+            "label": "Screech",
+            "id": 283
+          }
+        ]
+      },
+      {
+        "heading": "Kiểm tra và đi tiếp",
+        "text": "Kiểm tra đã có HM01, đã dùng được Cut, và nhận Thunder Badge, TM34 Shock Wave cùng ₽2.400. Thunder Badge cho phép dùng Fly ngoài trận khi đã có HM và Pokémon biết chiêu đó. Hồi phục tại Vermilion. Điểm tiếp theo là nhánh Route 11/Diglett’s Cave để lấy Flash nếu cần, rồi Route 9–10 và Rock Tunnel trên đường đến Lavender và Celadon.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "tm34",
+            "label": "TM34",
+            "id": 348
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_6",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Diglett%27s_Cave"
+    ]
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Rock Tunnel, Celadon và Rainbow Badge",
+    "description": "Qua Rock Tunnel, lấy Silph Scope từ Giovanni và thắng Erika.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Từ Vermilion trở lại Cerulean, dùng Cut mở Route 9 và qua Rock Tunnel. Đến Celadon bằng Underground Path, lấy Silph Scope từ Giovanni và thắng Erika để nhận Rainbow Badge."
+      },
+      {
+        "heading": "1. Tùy chọn: vòng qua Route 2 lấy Flash",
+        "text": "Từ Vermilion đi về phía đông tới Route 11 và vào Diglett’s Cave. Ra đầu bên kia ở Route 2, dùng Cut đi về nam đến nhà cổng. Trợ lý Oak trao HM05 Flash khi bạn đã bắt ít nhất 10 loài. Boulder Badge cho phép dùng Flash ngoài trận. Có thể đổi Abra lấy Mr. Mime ở căn nhà gần lối ra phía Route 2 hoặc ghé khu nhân viên của bảo tàng Pewter lấy Old Amber bằng Cut. Nếu muốn đi thẳng, bỏ qua nhánh này và quay về Cerulean qua Route 6 và Underground Path.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "digletts-cave-area",
+            "label": "Diglett’s Cave"
+          },
+          {
+            "kind": "item",
+            "key": "hm05",
+            "label": "HM05",
+            "id": 401
+          },
+          {
+            "kind": "item",
+            "key": "old-amber",
+            "label": "Old Amber",
+            "id": 117
+          },
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          },
+          {
+            "kind": "pokemon",
+            "key": "mr-mime",
+            "label": "Mr. Mime",
+            "id": 122
+          },
+          {
+            "kind": "pokemon",
+            "key": "abra",
+            "label": "Abra",
+            "id": 63
+          }
+        ]
+      },
+      {
+        "heading": "2. Route 9–10 và cửa bắc Rock Tunnel",
+        "text": "Tại Cerulean, dùng Cut lên cây ở lối đông. Đi qua Route 9 về phía đông; TM40 Aerial Ace nằm ở góc tây nam tuyến. Cỏ có Rattata (40%), Spearow (35%) và Sandshrew (25%). Khi đến Route 10, ghé Pokémon Center phía bắc hang. Chuẩn bị Pokémon biết Flash nếu có và mang đồ hồi HP; Flash giúp nhìn đường trong hang.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-9-area",
+            "label": "Route 9"
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-10-area",
+            "label": "Route 10"
+          },
+          {
+            "kind": "pokemon",
+            "key": "rattata",
+            "label": "Rattata",
+            "id": 19
+          },
+          {
+            "kind": "pokemon",
+            "key": "spearow",
+            "label": "Spearow",
+            "id": 21
+          },
+          {
+            "kind": "pokemon",
+            "key": "ekans",
+            "label": "Ekans",
+            "id": 23
+          },
+          {
+            "kind": "pokemon",
+            "key": "sandshrew",
+            "label": "Sandshrew",
+            "id": 27
+          },
+          {
+            "kind": "item",
+            "key": "tm40",
+            "label": "TM40",
+            "id": 350
+          },
+          {
+            "kind": "move",
+            "key": "aerial-ace",
+            "label": "Aerial Ace",
+            "id": 123
+          }
+        ]
+      },
+      {
+        "heading": "3. Qua Rock Tunnel đến Lavender",
+        "text": "Vào 1F từ cửa bắc. Repel nằm phía đông lối vào. Qua PokéManiac Ashton (Cubone và Slowpoke cấp 23), xuống thang góc đông bắc. Trên B1F, đi tây nam tới Winston (Slowpoke cấp 25); ngõ cụt phía tây có Revive. Vòng theo hang về đông bắc đến thang lên 1F. Ở khu tây 1F, đi đông nam qua Lenny và Oliver, lấy Escape Rope ở phía đông rồi xuống thang gần Lucas. Ở B1F khu tây bắc, qua Sofia; có thể rẽ nam gặp người dạy Rock Slide hoặc rẽ bắc lấy Max Ether. Đi tây qua Dudley và Cooper, lên thang cuối ở tây bắc. Trên 1F khu nam, đi qua Leah và Ariana rồi vòng tây qua Dana tới lối ra tây nam. Ra Route 10 phía nam, đi xuống Lavender. Hai tầng đều có Geodude (35%), Zubat (30%) và Mankey (15%). Machop và Onix lần lượt chiếm 15% và 5% ở 1F, 10% mỗi loài ở B1F.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "rock-tunnel-1f",
+            "label": "Rock Tunnel 1F"
+          },
+          {
+            "kind": "location",
+            "key": "rock-tunnel-b1f",
+            "label": "Rock Tunnel B1F"
+          },
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "label": "Machop",
+            "id": 66
+          },
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "label": "Geodude",
+            "id": 74
+          },
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95
+          },
+          {
+            "kind": "pokemon",
+            "key": "zubat",
+            "label": "Zubat",
+            "id": 41
+          },
+          {
+            "kind": "pokemon",
+            "key": "mankey",
+            "label": "Mankey",
+            "id": 56
+          },
+          {
+            "kind": "item",
+            "key": "repel",
+            "label": "Repel",
+            "id": 84
+          },
+          {
+            "kind": "item",
+            "key": "revive",
+            "label": "Revive",
+            "id": 28
+          },
+          {
+            "kind": "item",
+            "key": "escape-rope",
+            "label": "Escape Rope",
+            "id": 76
+          },
+          {
+            "kind": "item",
+            "key": "max-ether",
+            "label": "Max Ether",
+            "id": 40
+          },
+          {
+            "kind": "item",
+            "key": "pearl",
+            "label": "Pearl",
+            "id": 73
+          },
+          {
+            "kind": "move",
+            "key": "rock-slide",
+            "label": "Rock Slide",
+            "id": 140
+          }
+        ]
+      },
+      {
+        "heading": "4. Từ Lavender qua Route 8–7",
+        "text": "Hồi phục ở Lavender. Có thể gặp đối thủ ở 2F Pokémon Tower ngay bây giờ hoặc để chương sau. Tầng trên cần Silph Scope để xử lý con ma chắn đường. Đi tây qua Route 8; tìm cửa Underground Path ở đầu phía Saffron để đi sang Route 7. Ra khỏi đường hầm rồi đi tây vào Celadon. Cỏ Route 7 có Meowth (40%), Pidgey (30%), Bellsprout (20%) và Vulpix (10%) trong LeafGreen.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-7-area",
+            "label": "Route 7"
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-8-area",
+            "label": "Route 8"
+          },
+          {
+            "kind": "pokemon",
+            "key": "vulpix",
+            "label": "Vulpix",
+            "id": 37
+          },
+          {
+            "kind": "pokemon",
+            "key": "growlithe",
+            "label": "Growlithe",
+            "id": 58
+          },
+          {
+            "kind": "pokemon",
+            "key": "oddish",
+            "label": "Oddish",
+            "id": 43
+          },
+          {
+            "kind": "pokemon",
+            "key": "bellsprout",
+            "label": "Bellsprout",
+            "id": 69
+          }
+        ]
+      },
+      {
+        "heading": "5. Các điểm dừng ở Celadon",
+        "text": "Lấy Tea từ cụ bà ở 1F Celadon Mansion để đưa cho lính gác Saffron khi cần. Để nhận Eevee cấp 25, chừa chỗ trong đội, đi lối sau Pokémon Center vào cửa sau Mansion rồi lên tầng trên cùng. Department Store bán đá tiến hóa. Một người trong nhà hàng phía nam cho Coin Case nếu bạn muốn đổi thưởng; LeafGreen có Pinsir cấp 18 với giá 2.500 xu. Tùy chọn lấy HM02 Fly ngay: ra Route 16 phía tây, chặt cây để theo lối bắc, qua cổng phía bắc và nói chuyện với cô gái trong nhà cuối đường.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "celadon-city-area",
+            "label": "Celadon City"
+          },
+          {
+            "kind": "item",
+            "key": "tea",
+            "label": "Tea",
+            "id": 555
+          },
+          {
+            "kind": "item",
+            "key": "coin-case",
+            "label": "Coin Case",
+            "id": 412
+          },
+          {
+            "kind": "item",
+            "key": "fire-stone",
+            "label": "Fire Stone",
+            "id": 79
+          },
+          {
+            "kind": "item",
+            "key": "water-stone",
+            "label": "Water Stone",
+            "id": 100
+          },
+          {
+            "kind": "item",
+            "key": "thunder-stone",
+            "label": "Thunder Stone",
+            "id": 62
+          },
+          {
+            "kind": "item",
+            "key": "hm02",
+            "label": "HM02",
+            "id": 399
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          },
+          {
+            "kind": "pokemon",
+            "key": "eevee",
+            "label": "Eevee",
+            "id": 133,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "scyther",
+            "label": "Scyther",
+            "id": 123
+          },
+          {
+            "kind": "pokemon",
+            "key": "pinsir",
+            "label": "Pinsir",
+            "id": 127
+          }
+        ]
+      },
+      {
+        "heading": "6. Mở Rocket Hideout và lấy Lift Key",
+        "text": "Trong Game Corner, đánh Rocket quay mặt vào poster ở tường sau (Raticate và Zubat cấp 20), rồi kiểm tra poster để mở cầu thang bên phải. Xuống B1F rồi B2F. Dùng các ô mũi tên để tới điểm dừng; Moon Stone, TM12 Taunt và Super Potion nằm trong mê cung B2F. Để tiến cốt truyện, tìm thang xuống B3F ở phía đông bắc B2F. B3F có TM21 Frustration ở phòng phía đông; qua mê cung mũi tên về nam, nhặt BlackGlasses gần cầu thang nếu muốn, rồi xuống B4F. Vào phòng tây bắc, lấy TM49 Snatch nếu muốn và đánh Rocket có Koffing và Zubat cấp 21. Nói chuyện lại để hắn làm rơi Lift Key, rồi nhặt chìa khóa.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "tm12",
+            "label": "TM12",
+            "id": 337
+          },
+          {
+            "kind": "item",
+            "key": "tm21",
+            "label": "TM21",
+            "id": 344
+          },
+          {
+            "kind": "item",
+            "key": "tm49",
+            "label": "TM49",
+            "id": 356
+          },
+          {
+            "kind": "item",
+            "key": "black-glasses",
+            "label": "Black Glasses",
+            "id": 204
+          },
+          {
+            "kind": "item",
+            "key": "rare-candy",
+            "label": "Rare Candy",
+            "id": 1
+          },
+          {
+            "kind": "item",
+            "key": "moon-stone",
+            "label": "Moon Stone",
+            "id": 69
+          },
+          {
+            "kind": "item",
+            "key": "super-potion",
+            "label": "Super Potion",
+            "id": 31
+          },
+          {
+            "kind": "item",
+            "key": "lift-key",
+            "label": "Lift Key",
+            "id": 529
+          },
+          {
+            "kind": "move",
+            "key": "taunt",
+            "label": "Taunt",
+            "id": 309
+          },
+          {
+            "kind": "move",
+            "key": "snatch",
+            "label": "Snatch",
+            "id": 333
+          },
+          {
+            "kind": "move",
+            "key": "frustration",
+            "label": "Frustration",
+            "id": 38
+          }
+        ]
+      },
+      {
+        "heading": "7. Thang máy và Giovanni",
+        "text": "Quay lên B2F, qua mê cung đến thang máy phía đông nam và chọn B4F. Hai lính gác cửa dùng các đội cấp 23: Sandshrew, Ekans, Sandslash và Ekans, Sandshrew, Arbok. Thắng cả hai để mở cửa. Giovanni dùng Onix cấp 25, Rhyhorn cấp 24 và Kangaskhan cấp 29. Ưu tiên đòn Nước hoặc Cỏ trước hai Pokémon Đá/Đất; dành đòn Giác đấu cho Kangaskhan và lưu ý Fake Out. Sau khi thắng, nhặt Silph Scope do Giovanni bỏ lại. Có thể lấy Calcium phía tây thang máy.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95
+          },
+          {
+            "kind": "pokemon",
+            "key": "rhyhorn",
+            "label": "Rhyhorn",
+            "id": 111
+          },
+          {
+            "kind": "pokemon",
+            "key": "kangaskhan",
+            "label": "Kangaskhan",
+            "id": 115
+          },
+          {
+            "kind": "pokemon",
+            "key": "raticate",
+            "label": "Raticate",
+            "id": 20
+          },
+          {
+            "kind": "pokemon",
+            "key": "koffing",
+            "label": "Koffing",
+            "id": 109
+          },
+          {
+            "kind": "item",
+            "key": "calcium",
+            "label": "Calcium",
+            "id": 48
+          },
+          {
+            "kind": "item",
+            "key": "silph-scope",
+            "label": "Silph Scope",
+            "id": 542
+          },
+          {
+            "kind": "ability",
+            "key": "rock-head",
+            "label": "Rock Head",
+            "id": 61
+          },
+          {
+            "kind": "ability",
+            "key": "early-bird",
+            "label": "Early Bird",
+            "id": 69
+          },
+          {
+            "kind": "move",
+            "key": "fake-out",
+            "label": "Fake Out",
+            "id": 208
+          }
+        ]
+      },
+      {
+        "heading": "8. Celadon Gym và Erika",
+        "text": "Gym nằm phía tây nam. Dùng Cut lên những cây nhỏ để mở đường giữa các Trainer và vào khu của Erika. Erika dùng Victreebel cấp 29, Tangela cấp 24 và Vileplume cấp 29. Cả ba có Chlorophyll và Giga Drain. Victreebel có PoisonPowder và Stun Spore; Tangela có Ingrain và PoisonPowder; Vileplume có Sleep Powder và Stun Spore. Đòn Lửa hoặc Bay phù hợp cả ba; đòn Tâm linh hiệu quả trước Victreebel và Vileplume vì chúng có hệ Độc. Mang thuốc chữa ngủ, tê liệt hoặc độc nếu cần. Thắng được ₽2.900, Rainbow Badge và TM19 Giga Drain. Huy hiệu cho phép dùng Strength ngoài trận khi đã học, và giúp Pokémon trao đổi đến cấp 50 nghe lời.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "victreebel",
+            "label": "Victreebel",
+            "id": 71
+          },
+          {
+            "kind": "pokemon",
+            "key": "tangela",
+            "label": "Tangela",
+            "id": 114
+          },
+          {
+            "kind": "pokemon",
+            "key": "vileplume",
+            "label": "Vileplume",
+            "id": 45
+          },
+          {
+            "kind": "ability",
+            "key": "chlorophyll",
+            "label": "Chlorophyll",
+            "id": 2
+          },
+          {
+            "kind": "move",
+            "key": "giga-drain",
+            "label": "Giga Drain",
+            "id": 47
+          },
+          {
+            "kind": "move",
+            "key": "sleep-powder",
+            "label": "Sleep Powder",
+            "id": 70
+          },
+          {
+            "kind": "move",
+            "key": "stun-spore",
+            "label": "Stun Spore",
+            "id": 261
+          },
+          {
+            "kind": "move",
+            "key": "strength",
+            "label": "Strength",
+            "id": 77
+          },
+          {
+            "kind": "item",
+            "key": "tm19",
+            "label": "TM19",
+            "id": 302
+          },
+          {
+            "kind": "item",
+            "key": "antidote",
+            "label": "Antidote",
+            "id": 20
+          },
+          {
+            "kind": "item",
+            "key": "awakening",
+            "label": "Awakening",
+            "id": 8
+          },
+          {
+            "kind": "item",
+            "key": "paralyze-heal",
+            "label": "Paralyze Heal",
+            "id": 5
+          }
+        ]
+      },
+      {
+        "heading": "Kiểm tra và đi tiếp",
+        "text": "Kiểm tra đã nhặt Silph Scope và có Rainbow Badge cùng TM19. Quay lại Lavender bằng đường hầm Route 7–8, hoặc đưa Tea cho lính gác rồi đi xuyên Saffron. Chương 6 tiếp tục Pokémon Tower, con ma Marowak và cứu ông Fuji."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_16"
+    ]
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Pokémon Tower: Marowak và Poké Flute",
+    "description": "Dùng Silph Scope, cứu ông Fuji và đánh thức Snorlax chặn đường.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Mang Silph Scope tới Pokémon Tower, vượt qua linh hồn Marowak trên 6F, đánh bại Team Rocket ở 7F và nhận Poké Flute từ ông Fuji."
+      },
+      {
+        "heading": "1. Trở lại Lavender Town",
+        "text": "Xuất phát từ Celadon. Nếu đã trao Tea, đi qua Saffron về phía đông, rồi tiếp tục qua Route 8. Nếu cổng Saffron còn đóng, dùng đường hầm nối Route 7 và Route 8. Hồi phục ở Pokémon Center và kiểm tra túi có Silph Scope trước khi vào tòa tháp ở phía đông thị trấn.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "silph-scope",
+            "label": "Silph Scope",
+            "id": 542
+          }
+        ]
+      },
+      {
+        "heading": "2. Đối thủ trên 2F",
+        "text": "Nếu đã thắng đối thủ ở lần ghé trước, tiếp tục lên 3F. Nếu chưa, chuẩn bị cho Pidgeotto cấp 25 và Kadabra cấp 20 trong mọi trường hợp. Chọn Bulbasaur lúc đầu: đối thủ còn có Exeggcute cấp 23, Gyarados cấp 22 và Charmeleon cấp 25. Chọn Charmander: Growlithe cấp 23, Exeggcute cấp 22 và Wartortle cấp 25. Chọn Squirtle: Gyarados cấp 23, Growlithe cấp 22 và Ivysaur cấp 25. Thắng được ₽900. Đòn Điện rất hiệu quả trước Gyarados; Intimidate của nó có thể làm yếu đòn vật lý của Pokémon đang ra sân.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pidgeotto",
+            "label": "Pidgeotto",
+            "id": 17
+          },
+          {
+            "kind": "pokemon",
+            "key": "kadabra",
+            "label": "Kadabra",
+            "id": 64
+          },
+          {
+            "kind": "pokemon",
+            "key": "exeggcute",
+            "label": "Exeggcute",
+            "id": 102
+          },
+          {
+            "kind": "pokemon",
+            "key": "gyarados",
+            "label": "Gyarados",
+            "id": 130
+          },
+          {
+            "kind": "pokemon",
+            "key": "charmeleon",
+            "label": "Charmeleon",
+            "id": 5
+          },
+          {
+            "kind": "pokemon",
+            "key": "growlithe",
+            "label": "Growlithe",
+            "id": 58
+          },
+          {
+            "kind": "pokemon",
+            "key": "wartortle",
+            "label": "Wartortle",
+            "id": 8
+          },
+          {
+            "kind": "pokemon",
+            "key": "ivysaur",
+            "label": "Ivysaur",
+            "id": 2
+          },
+          {
+            "kind": "ability",
+            "key": "intimidate",
+            "label": "Intimidate",
+            "id": 19
+          }
+        ]
+      },
+      {
+        "heading": "3. Lộ trình 3F–5F và hồi phục",
+        "text": "Ở 3F, lấy Escape Rope gần tường bắc rồi qua các Channeler để lên 4F. Trên 4F, Elixir ở phía tây lối lên từ 3F, Awakening ở giữa và Great Ball gần tường nam; thang lên ở phía tây. Trên 5F, bước vào vùng giữa do Channeler bảo vệ để hồi phục cả đội. Nhặt Cleanse Tag trong vùng này, lấy Nugget gần tường nam nếu muốn rồi dùng thang phía đông. Dùng vùng hồi phục làm điểm quay lại nếu đội bị hao HP hoặc PP.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "pokemon-tower-3f",
+            "label": "Pokémon Tower 3F"
+          },
+          {
+            "kind": "location",
+            "key": "pokemon-tower-4f",
+            "label": "Pokémon Tower 4F"
+          },
+          {
+            "kind": "location",
+            "key": "pokemon-tower-5f",
+            "label": "Pokémon Tower 5F"
+          },
+          {
+            "kind": "item",
+            "key": "escape-rope",
+            "label": "Escape Rope",
+            "id": 76
+          },
+          {
+            "kind": "item",
+            "key": "elixir",
+            "label": "Elixir",
+            "id": 27
+          },
+          {
+            "kind": "item",
+            "key": "awakening",
+            "label": "Awakening",
+            "id": 8
+          },
+          {
+            "kind": "item",
+            "key": "great-ball",
+            "label": "Great Ball",
+            "id": 6
+          },
+          {
+            "kind": "item",
+            "key": "nugget",
+            "label": "Nugget",
+            "id": 70
+          },
+          {
+            "kind": "item",
+            "key": "cleanse-tag",
+            "label": "Cleanse Tag",
+            "id": 201
+          }
+        ]
+      },
+      {
+        "heading": "Gặp Pokémon hoang dã trong tháp",
+        "text": "Sau khi có Silph Scope, cả FireRed và LeafGreen có cùng nhóm gặp hoang dã. Tỷ lệ Gastly/Cubone/Haunter theo tầng lần lượt là 90/9/1% ở 3F, 86/9/5% ở 4F–5F, 85/9/6% ở 6F và 75/10/15% ở 7F. Tìm Haunter ở 7F nếu mục tiêu là tỷ lệ gặp cao nhất. Gastly và Haunter có Levitate, nên tránh dùng đòn Đất. Đòn Thường và Giác đấu thường không trúng Pokémon hệ Ma.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "gastly",
+            "label": "Gastly",
+            "id": 92
+          },
+          {
+            "kind": "pokemon",
+            "key": "haunter",
+            "label": "Haunter",
+            "id": 93
+          },
+          {
+            "kind": "pokemon",
+            "key": "cubone",
+            "label": "Cubone",
+            "id": 104
+          },
+          {
+            "kind": "ability",
+            "key": "levitate",
+            "label": "Levitate",
+            "id": 78
+          }
+        ]
+      },
+      {
+        "heading": "4. Linh hồn Marowak trên 6F",
+        "text": "Từ thang 5F, X Accuracy nằm về tây nam. Qua các Channeler; Rare Candy ở khu giữa về phía tây. Tiến đến thang phía nam dẫn lên 7F để gặp con ma. Silph Scope hiện hình Marowak hệ Đất cấp 30. Pokémon này dùng Headbutt, Leer, Focus Energy và Bonemerang. Bạn phải đánh bại linh hồn để mở lối, vì không thể bắt nó. Đòn Nước hoặc Cỏ phù hợp; giữ Pokémon yếu hệ Đất ngoài sân để tránh Bonemerang.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "pokemon-tower-6f",
+            "label": "Pokémon Tower 6F"
+          },
+          {
+            "kind": "pokemon",
+            "key": "marowak",
+            "label": "Marowak",
+            "id": 105,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "silph-scope",
+            "label": "Silph Scope",
+            "id": 542
+          },
+          {
+            "kind": "item",
+            "key": "x-accuracy",
+            "label": "X Accuracy",
+            "id": 92
+          },
+          {
+            "kind": "item",
+            "key": "rare-candy",
+            "label": "Rare Candy",
+            "id": 1
+          },
+          {
+            "kind": "move",
+            "key": "bonemerang",
+            "label": "Bonemerang",
+            "id": 571
+          },
+          {
+            "kind": "move",
+            "key": "headbutt",
+            "label": "Headbutt",
+            "id": 83
+          }
+        ]
+      },
+      {
+        "heading": "5. Team Rocket trên 7F và Poké Flute",
+        "text": "Lên tầng trên cùng và thắng ba Rocket. Kẻ đầu dùng hai Zubat và Golbat cấp 25. Kẻ thứ hai dùng Koffing và Drowzee cấp 26. Kẻ cuối dùng Zubat, Rattata, Raticate và Zubat cấp 23. Nói chuyện với ông Fuji sau trận để được đưa về Volunteer Pokémon House. Tại nhà, nói chuyện với ông thêm lần nữa để nhận Poké Flute.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "pokemon-tower-7f",
+            "label": "Pokémon Tower 7F"
+          },
+          {
+            "kind": "pokemon",
+            "key": "zubat",
+            "label": "Zubat",
+            "id": 41
+          },
+          {
+            "kind": "pokemon",
+            "key": "golbat",
+            "label": "Golbat",
+            "id": 42
+          },
+          {
+            "kind": "pokemon",
+            "key": "koffing",
+            "label": "Koffing",
+            "id": 109
+          },
+          {
+            "kind": "pokemon",
+            "key": "drowzee",
+            "label": "Drowzee",
+            "id": 96
+          },
+          {
+            "kind": "pokemon",
+            "key": "rattata",
+            "label": "Rattata",
+            "id": 19
+          },
+          {
+            "kind": "pokemon",
+            "key": "raticate",
+            "label": "Raticate",
+            "id": 20
+          },
+          {
+            "kind": "item",
+            "key": "poke-flute",
+            "label": "Poké Flute",
+            "id": 549
+          }
+        ]
+      },
+      {
+        "heading": "6. Mở đường về phía nam, tùy chọn bắt Snorlax",
+        "text": "Poké Flute đánh thức Snorlax ở Route 12 phía nam Lavender hoặc Route 16 phía tây Celadon. Mỗi Snorlax cấp 30, giữ Chesto Berry và dùng Headbutt, Yawn, Rest, Snore. Lưu trước khi tương tác nếu muốn bắt. Rest có thể hồi HP và Chesto Berry sẽ đánh thức nó khi kích hoạt; mang đủ bóng và đồ hồi phục. Có thể bắt hoặc đánh bại Pokémon chặn đường. Chỉ cần thông một tuyến để tiếp tục hướng Fuchsia; tuyến Cycling Road qua Route 16 còn cần Bicycle.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-12-area",
+            "label": "Route 12"
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-16-area",
+            "label": "Route 16"
+          },
+          {
+            "kind": "pokemon",
+            "key": "snorlax",
+            "label": "Snorlax",
+            "id": 143
+          },
+          {
+            "kind": "ability",
+            "key": "immunity",
+            "label": "Immunity",
+            "id": 111
+          },
+          {
+            "kind": "ability",
+            "key": "thick-fat",
+            "label": "Thick Fat",
+            "id": 70
+          },
+          {
+            "kind": "item",
+            "key": "chesto-berry",
+            "label": "Chesto Berry",
+            "id": 129
+          },
+          {
+            "kind": "item",
+            "key": "leftovers",
+            "label": "Leftovers",
+            "id": 229
+          },
+          {
+            "kind": "move",
+            "key": "rest",
+            "label": "Rest",
+            "id": 55
+          },
+          {
+            "kind": "move",
+            "key": "yawn",
+            "label": "Yawn",
+            "id": 206
+          },
+          {
+            "kind": "move",
+            "key": "snore",
+            "label": "Snore",
+            "id": 53
+          }
+        ]
+      },
+      {
+        "heading": "Kiểm tra và đi tiếp",
+        "text": "Đã đánh bại Marowak, cứu ông Fuji và thực sự nhận Poké Flute tại nhà. Đổi đội hoặc bổ sung Poké Ball trước khi chọn Route 12 hoặc Route 16. Chương 7 tiếp tục qua tuyến đã chọn đến Fuchsia, Safari Zone và Gym của Koga."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10"
+    ]
   }
 ]

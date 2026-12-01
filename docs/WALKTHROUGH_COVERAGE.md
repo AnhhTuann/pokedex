@@ -106,3 +106,15 @@ Tiếp tục với FireRed vị trí 3, từ Route 3, Mt. Moon đến Cerulean C
 Bổ sung bốn bản chương 3 vi/en nối Route 3, Mt. Moon, Cerulean Gym và nhiệm vụ Bill. Phần hướng dẫn phân biệt Nidoran theo tỷ lệ gặp trên Route 3, Ekans/Sandshrew trên Route 4 và Oddish/Bellsprout trên Route 24. Các bản có lộ trình trong hang, lựa chọn Fossil, đội Misty, trận rival và checklist đi theo Underground Path. Bốn file dữ liệu giữ nguyên chương 1–2. [Route 3 và Mt. Moon](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_4) · [Cerulean và Bill](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5)
 
 Dry-run tạo bốn đề xuất chương 3 cho ID CMS 201, 202, 293, 294. PostgreSQL cô lập nhập thử bốn chương và chạy lại tạo 0 bản ghi mới. Tổng cộng 12 bản thảo trong ba vị trí mỗi game/ngôn ngữ vẫn chờ duyệt để cập nhật CMS. Điểm tiếp tục là FireRed chương 4, Route 5–6, Vermilion, S.S. Anne và Lt. Surge. Còn 12 vị trí mỗi game/ngôn ngữ. Emerald en 3–11 tiếp tục chờ sau FireRed/LeafGreen.
+
+## FireRed và LeafGreen chương 4–6
+
+| Vị trí | Nội dung đã đối chiếu | FireRed | LeafGreen |
+| --- | --- | --- | --- |
+| 4 | Route 5–6, Vermilion, S.S. Anne, HM Cut, Lt. Surge | VI và EN | VI và EN |
+| 5 | Rock Tunnel, Celadon, Rocket Hideout, Erika | VI và EN | VI và EN |
+| 6 | Pokémon Tower, trận Marowak, cứu Mr. Fuji, Poké Flute | VI và EN | VI và EN |
+
+Đối chiếu ngày 2026-12-01. Tổng cộng 24 bản thảo cho sáu vị trí mỗi game/ngôn ngữ. CMS ứng dụng có 795 bài. Chương 4–6 có 12 đề xuất cập nhật theo ID và SHA-256 trước/sau, chưa có phê duyệt áp dụng. Preview PostgreSQL nhập 12 bản thảo mới, lần chạy lại tạo 0 bài. Chromium kiểm cả 12 bài với thứ tự chương, chuyển ngôn ngữ, hình và liên kết. [Manifest và SHA-256](batch-2-progress.json) · [Vermilion](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_6) · [Celadon và Pokémon Tower](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9)
+
+Điểm tiếp tục là chương 7, đi Fuchsia qua Route 12–15 hoặc Route 16–18, vào Safari Zone và đấu Koga. Còn vị trí 7–15 cho cả hai game và cả hai ngôn ngữ, gồm Pokémon League, Sevii Islands, Pokémon huyền thoại và hậu truyện. Emerald en 3–11 tiếp tục chờ sau FireRed/LeafGreen.

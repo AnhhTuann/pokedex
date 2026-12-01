@@ -23,6 +23,8 @@ export const GET_POKEMON_DETAIL = gql`
     pokemon(id: $id) {
       id
       canonicalId
+      sourcePokemonId
+      evolutionConditions { sourceId fromId toId trigger sourceVersionGroup criteria { key value } }
       name
       types
       image

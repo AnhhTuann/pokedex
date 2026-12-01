@@ -9,12 +9,18 @@ export type DetailMove = Omit<Move, 'type' | 'damageClass'> & {
   sourceOrder?: number | null;
 };
 export type Evolution = PokemonListItem & { minLevel?: number | null; trigger?: string | null };
+export type StoredEvolutionCondition = {
+  sourceId: number; fromId: number; toId: number; trigger: string; sourceVersionGroup: string;
+  criteria: { key: string; value: string }[];
+};
 export interface DetailPokemon extends PokemonListItem {
   description?: string | null;
   height?: number | null;
   weight?: number | null;
   abilities?: string[] | null;
   canonicalId?: number | null;
+  sourcePokemonId?: number | null;
+  evolutionConditions?: StoredEvolutionCondition[] | null;
   abilityAssignments?: { name: string; slot: number; hidden: boolean; shortEffect: string | null; flavorText: string | null }[] | null;
   stats?: { name: string; value: number }[] | null;
   cry?: string | null;

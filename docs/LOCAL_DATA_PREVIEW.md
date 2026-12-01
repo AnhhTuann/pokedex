@@ -15,7 +15,7 @@ test "$(docker inspect -f '{{index .Config.Labels "org.pokedex.purpose"}}' poked
 cd pokedex-backend
 source "$HOME/.local/state/pokedex-batch2d-preview/profile.env"
 node --input-type=module -e 'import assert from "node:assert/strict"; import {requireDisposableDatabase} from "./scripts/data-safety.ts"; assert.equal(requireDisposableDatabase(),"127.0.0.1:55439/pokedex_security_test")'
-export POKEDEX_CANONICAL_READS=1 POKEDEX_ABILITY_ASSIGNMENT_READS=1 POKEDEX_VERSIONED_LEARNSET_READS=1
+export POKEDEX_CANONICAL_READS=1 POKEDEX_ABILITY_ASSIGNMENT_READS=1 POKEDEX_VERSIONED_LEARNSET_READS=1 POKEDEX_EVOLUTION_CONDITION_READS=1
 npm run dev
 ```
 
@@ -26,7 +26,7 @@ cd pokedex-frontend
 VITE_API_BASE_URL=http://127.0.0.1:3002 VITE_GRAPHQL_API_URL=/graphql npm run dev -- --host 127.0.0.1 --port 5174 --strictPort
 ```
 
-Mở [Item Dex](http://127.0.0.1:5174/items?q=hopo-berry), [Move Dex](http://127.0.0.1:5174/moves?q=freeze-shock), [Ability Dex](http://127.0.0.1:5174/abilities?q=mega-sol), hoặc [URL cũ của Mega Meganium](http://127.0.0.1:5174/?pokemon=10154). Xem learnset tại [Bulbasaur](http://127.0.0.1:5174/?pokemon=1), tab Moves và chọn FireRed hoặc LeafGreen. Ba cờ đọc chỉ bật với database đã chuẩn bị các bảng SQL tương ứng. Learnset scope này hiển thị phương thức, cấp và thứ tự theo snapshot. Thông số chiến đấu theo phiên bản cần backfill riêng.
+Mở [Item Dex](http://127.0.0.1:5174/items?q=hopo-berry), [Move Dex](http://127.0.0.1:5174/moves?q=freeze-shock), [Ability Dex](http://127.0.0.1:5174/abilities?q=mega-sol), hoặc [URL cũ của Mega Meganium](http://127.0.0.1:5174/?pokemon=10154). Xem learnset tại [Bulbasaur](http://127.0.0.1:5174/?pokemon=1), tab Moves và chọn FireRed hoặc LeafGreen. Các cờ đọc chỉ bật với database đã chuẩn bị các bảng SQL tương ứng. Learnset scope này hiển thị phương thức, cấp và thứ tự theo snapshot. Thông số chiến đấu theo phiên bản cần backfill riêng.
 
 ## Dừng và khôi phục
 
@@ -39,4 +39,6 @@ docker exec -i "$PREVIEW_CONTAINER" pg_restore --data-only --disable-triggers --
 
 Tạo dry-run mới trỏ đích mới, kiểm SHA-256 và áp dụng theo thứ tự Item, Move, Ability, định danh. Tạo các bảng SQL trong `prisma/sql/proposals` cho định danh, Ability assignment và versioned learnset. Với plan định danh và Ability cùng đích, chạy `node --import tsx scripts/backfill-preview-canonical.ts <identity-plan> <identity-sha> <ability-plan> <ability-sha>`. Sau đó lập và áp dụng plan `data:learnsets`. Các plan được khóa theo đích; bản sao giữ ngoài Git.
 
-Chạy `node --import tsx --test tests/canonical-read.integration.ts` trong backend để kiểm ba alias và learnset nhóm FireRed/LeafGreen. Đối với walkthrough, dùng hồ sơ before/after để duyệt từng ID. Các chương vẫn đang chờ phê duyệt nên preview catalog có 0 bài CMS. [Quy trình đồng bộ và duyệt chương](DATA_SYNC.md)
+Chạy `node --import tsx --test tests/canonical-read.integration.ts` trong backend để kiểm ba alias và learnset nhóm FireRed/LeafGreen. Đối với walkthrough, dùng hồ sơ before/after để duyệt từng ID. Preview catalog hiện có 12 bản thảo chương 4–6 của FireRed và LeafGreen bằng vi/en. Mở [Walkthrough Preview](http://127.0.0.1:5174/walkthrough) rồi chọn game và ngôn ngữ. Bản cập nhật cho CMS ứng dụng vẫn chờ phê duyệt theo từng ID. [Quy trình đồng bộ và duyệt chương](DATA_SYNC.md)
+
+Batch 2E bổ sung hai URL [Togedemaru Totem](http://127.0.0.1:5174/?pokemon=20010154) và [Pikachu World Cap](http://127.0.0.1:5174/?pokemon=20010160), cùng dữ liệu điều kiện tiến hóa cho [Eevee](http://127.0.0.1:5174/?pokemon=133). Tab Moves của Bulbasaur hỗ trợ thêm Emerald, Platinum, HeartGold và SoulSilver. Khi dựng lại preview, áp dụng bảng evolution condition rồi nhập plan `data:evolutions`, áp dụng plan form sau khi tạo bảng crosswalk và nhập thêm ba group learnset theo [quy trình đồng bộ](DATA_SYNC.md). Cờ `POKEDEX_EVOLUTION_CONDITION_READS` chỉ bật khi bảng đã được tạo.

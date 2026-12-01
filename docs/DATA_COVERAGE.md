@@ -62,3 +62,11 @@ Ba alias Mega và sáu khóa source namespace đã có trong preview. Đọc cat
 Versioned learnset đã thêm 16.486 dòng FireRed/LeafGreen vào bảng phụ gồm 4.049 Level Up, 8.079 TM, 962 HM, 979 Egg và 2.417 Tutor. Chạy lại thêm 0 dòng và giữ số lượng 80.194 hàng legacy. GraphQL trả dữ liệu scope này theo game và giữ query Move hiện hành.
 
 Giữ 104 Move ngoài danh mục learnable trong manifest. Mô hình tương lai cần một khóa nguồn theo namespace, loại kích hoạt, nhóm phiên bản, điều kiện kích hoạt có nguồn và tham chiếu chiêu gốc nếu có. Chỉ biểu diễn power hay cơ chế khi nguồn xác nhận cho scope đó. UI và damage calculator hiện hành tiếp tục dùng catalog learnable; Z/Max/G-Max/Shadow, event và hiệu ứng chiến đấu cần đường đọc có ngữ cảnh riêng.
+
+## Batch 2E — nâng cấp preview
+
+Preview có 1.354 Pokémon. Togedemaru Totem dùng public ID 20010154 và namespace Pokémon 10154; Pikachu World Cap dùng public ID 20010160 và namespace Pokémon 10160. Mega giữ các URL cũ. Totem có nguồn quà tặng ở Ultra Moon, World Cap có nguồn phân phối lịch sử ở Sword/Shield. [Totem](https://www.serebii.net/ultrasunultramoon/gift.shtml) · [Phân phối World Cap](https://www.serebii.net/news/2020/30-October-2020.shtml)
+
+Đã nhập 506/702 dòng điều kiện tiến hóa. 191 dòng chờ ánh xạ dạng khác mặc định và 5 dòng chờ xác minh loài/phạm vi. Mỗi phương án giữ nguồn riêng, kèm cặp directed edge và phiên bản nguồn. Có thể đối chiếu cả tám nhánh Eevee. Bảng legacy, dữ liệu sinh sản và các form tạm thời giữ luồng riêng.
+
+Đã thêm 19.304 dòng Emerald, 30.897 Platinum và 32.216 HeartGold/SoulSilver, tổng cộng 98.903 dòng versioned cùng FireRed/LeafGreen. 80.194 dòng legacy giữ nguyên. Encounter vẫn còn 39.067 dòng thiếu metadata. Cần đối chiếu quyền truy cập, slot, điều kiện và ý nghĩa rarity của từng phương thức trước khi backfill. [Manifest](batch-2-progress.json)

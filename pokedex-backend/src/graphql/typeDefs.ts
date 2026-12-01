@@ -93,9 +93,26 @@ export const typeDefs = `#graphql
     speciesId: Int
   }
 
+  type EvolutionCriterion {
+    key: String!
+    value: String!
+    externalId: Int
+  }
+
+  type EvolutionCondition {
+    sourceId: Int!
+    fromId: Int!
+    toId: Int!
+    trigger: String!
+    sourceVersionGroup: String!
+    criteria: [EvolutionCriterion!]!
+  }
+
   type PokemonDetail {
     id: Int!
     canonicalId: Int
+    sourcePokemonId: Int
+    evolutionConditions: [EvolutionCondition!]
     name: String!
     types: [String!]!
     image: String!

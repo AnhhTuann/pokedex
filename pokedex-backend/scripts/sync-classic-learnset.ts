@@ -5,11 +5,10 @@ import { join } from 'node:path';
 import { catalogRows } from './ability-repair-core.js';
 import { databaseTarget, hash, requireReviewedPlan, writePlan } from './data-safety.js';
 import { revision, snapshotHashes } from './move-sync-core.js';
+import { classicVersionGroups, isClassicVersionGroup } from '../src/lib/classic-version-groups.js';
 
 const prisma = new PrismaClient();
 const kind = 'classic-learnset-v1';
-const group = 'firered-leafgreen';
-const groupId = '7';
 const files = {
   pokemon: 'eb8a7f59134bf3763a0f3072a7794cb097413e6f6027c380a92dd8d63082ab80',
   moves: snapshotHashes.moves,
@@ -23,13 +22,16 @@ type Row = { pokemonId: number; pokemonNumber: number; pokemonName: string; spec
   moveName: string; method: string; level: number; order: number | null };
 
 async function main() {
-  const [mode, file, argument] = process.argv.slice(2);
+  const [mode, file, argument, requestedGroup = 'firered-leafgreen'] = process.argv.slice(2);
   if (!file || !argument) throw new Error('Pass mode, plan path and snapshot directory or SHA-256');
   if (mode === '--apply') {
     const raw = await readFile(file, 'utf8');
-    const plan = JSON.parse(raw) as { kind: string; target: string; revision: string; rows: Row[] };
+    const plan = JSON.parse(raw) as { kind: string; target: string; revision: string; group: unknown; rows: Row[] };
     requireReviewedPlan(raw, argument, plan.target);
-    if (plan.kind !== kind || plan.revision !== revision || !Array.isArray(plan.rows)) throw new Error('Invalid learnset plan');
+    if (plan.kind !== kind || plan.revision !== revision || !Array.isArray(plan.rows) || !isClassicVersionGroup(plan.group)) {
+      throw new Error('Invalid learnset plan');
+    }
+    const group = plan.group;
     const inserted = await prisma.$transaction(async tx => {
       const pokemon = new Map((await tx.pokemon.findMany({ select: { id: true, name: true, pokedexNumber: true, speciesId: true } })).map(row => [row.id, row]));
       const moves = new Map((await tx.move.findMany({ select: { id: true, name: true } })).map(row => [row.id, row.name]));
@@ -52,7 +54,9 @@ async function main() {
     console.log(JSON.stringify({ inserted, reviewed: plan.rows.length }));
     return;
   }
-  if (mode !== '--dry-run') throw new Error('Expected --dry-run or --apply');
+  if (mode !== '--dry-run' || !isClassicVersionGroup(requestedGroup)) throw new Error('Expected --dry-run with a supported group or --apply');
+  const group = requestedGroup;
+  const groupId = classicVersionGroups[group];
   async function read(name: keyof typeof files, header: string) {
     const contents = await readFile(join(argument, name + '.csv'), 'utf8');
     if (hash(contents) !== files[name]) throw new Error('Unexpected snapshot hash: ' + name);
@@ -77,7 +81,12 @@ async function main() {
   const pokemonIndex = new Map(snapshotPokemon.map(([id, name, species]) => [id, { name, species: Number(species) }]));
   const moveIndex = new Map(snapshotMoves.map(([id, name]) => [id, name]));
   const methodIndex = new Map(methods.map(([id, name]) => [id, name]));
-  const machineIndex = new Map(machines.filter(row => row[1] === groupId).map(([number, , , move]) => [move, Number(number)]));
+  const machineIndex = new Map<string, 'tm' | 'hm'>();
+  for (const [rawNumber, , , move] of machines.filter(row => row[1] === groupId)) {
+    const machine = Number(rawNumber) >= 100 ? 'hm' : 'tm';
+    if (machineIndex.has(move) && machineIndex.get(move) !== machine) throw new Error('Conflicting machine classification: ' + move);
+    machineIndex.set(move, machine);
+  }
   const rows: Row[] = [];
   const unmatched: { sourcePokemonId: string; sourceMoveId: string; reason: string }[] = [];
   let total = 0;
@@ -98,7 +107,7 @@ async function main() {
     }
     rows.push({ pokemonId: pokemon.id, pokemonNumber: pokemon.pokedexNumber, pokemonName: pokemon.name,
       speciesId: sourcePokemon.species, moveId, moveName,
-      method: method !== 'machine' ? method : machine! >= 100 ? 'hm' : 'tm',
+      method: machine && method === 'machine' ? machine : method,
       level: Number(level), order: order === '' ? null : Number(order) });
   }
   await writePlan(file, { kind, target: databaseTarget(), revision, group, total, rows, unmatched });

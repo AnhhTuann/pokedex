@@ -12796,7 +12796,7 @@
         "language": "en",
         "chapterTitle": "Chapter 4: Gym 3 - Thunder Badge",
         "order": 4,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "9f752a68529e379987a2c56e985d9929b235d2939c7cc480f14b9e887dba6098",
         "headings": 3,
         "hasSummary": false,
@@ -12809,7 +12809,7 @@
         "language": "en",
         "chapterTitle": "Chapter 5: Gym 4 - Rainbow Badge",
         "order": 5,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "91918af27e8f8c9c0827effba3ef79b6afe7451ae952a3e2920f283b6fb2f4e2",
         "headings": 3,
         "hasSummary": false,
@@ -12822,7 +12822,7 @@
         "language": "en",
         "chapterTitle": "Chapter 6: Pokémon Tower & Silph Scope",
         "order": 6,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "c20ac692868da96c9bf07e44acde7bcf42618481668a7b2c8d8a16dd9836d323",
         "headings": 3,
         "hasSummary": false,
@@ -13089,7 +13089,7 @@
         "language": "vi",
         "chapterTitle": "Phần 4: Huy hiệu 3 - Thunder Badge",
         "order": 4,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "bf4b43435085ebbc60beac41b9c665f4244c11901171daeae9a195111e848e27",
         "headings": 4,
         "hasSummary": false,
@@ -13102,7 +13102,7 @@
         "language": "vi",
         "chapterTitle": "Phần 5: Huy hiệu 4 - Rainbow Badge",
         "order": 5,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "62c7b60d5caa4f6140054f46e689eb16969d4ecbe948c1240e314d52486bf75e",
         "headings": 3,
         "hasSummary": false,
@@ -13115,7 +13115,7 @@
         "language": "vi",
         "chapterTitle": "Phần 6: Tháp Pokémon & Kính thần Silph",
         "order": 6,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "9b1e4a92642e6a4ae57c422c1c5e11893df6c0e7dc6b4296ce35c24aafdc785f",
         "headings": 4,
         "hasSummary": false,
@@ -13772,7 +13772,7 @@
         "language": "en",
         "chapterTitle": "Chapter 4: Gym 3 - Thunder Badge",
         "order": 4,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "9f752a68529e379987a2c56e985d9929b235d2939c7cc480f14b9e887dba6098",
         "headings": 3,
         "hasSummary": false,
@@ -13785,7 +13785,7 @@
         "language": "en",
         "chapterTitle": "Chapter 5: Gym 4 - Rainbow Badge",
         "order": 5,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "91918af27e8f8c9c0827effba3ef79b6afe7451ae952a3e2920f283b6fb2f4e2",
         "headings": 3,
         "hasSummary": false,
@@ -13798,7 +13798,7 @@
         "language": "en",
         "chapterTitle": "Chapter 6: Pokémon Tower & Silph Scope",
         "order": 6,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "c20ac692868da96c9bf07e44acde7bcf42618481668a7b2c8d8a16dd9836d323",
         "headings": 3,
         "hasSummary": false,
@@ -14065,7 +14065,7 @@
         "language": "vi",
         "chapterTitle": "Phần 4: Huy hiệu 3 - Thunder Badge",
         "order": 4,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "bf4b43435085ebbc60beac41b9c665f4244c11901171daeae9a195111e848e27",
         "headings": 4,
         "hasSummary": false,
@@ -14078,7 +14078,7 @@
         "language": "vi",
         "chapterTitle": "Phần 5: Huy hiệu 4 - Rainbow Badge",
         "order": 5,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "62c7b60d5caa4f6140054f46e689eb16969d4ecbe948c1240e314d52486bf75e",
         "headings": 3,
         "hasSummary": false,
@@ -14091,7 +14091,7 @@
         "language": "vi",
         "chapterTitle": "Phần 6: Tháp Pokémon & Kính thần Silph",
         "order": 6,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "9b1e4a92642e6a4ae57c422c1c5e11893df6c0e7dc6b4296ce35c24aafdc785f",
         "headings": 4,
         "hasSummary": false,
@@ -15022,8 +15022,8 @@
         "images": 0
       }
     ],
-    "factualReviewCount": 12,
-    "importPlansCreated": 24,
+    "factualReviewCount": 24,
+    "importPlansCreated": 48,
     "browserSmoke": {
       "checkedAt": "2026-12-01",
       "scopes": 12,
@@ -15175,27 +15175,367 @@
         }
       ],
       "chromiumVerifiedDrafts": 4
+    },
+    "continuationBatch": {
+      "positions": [
+        4,
+        5,
+        6
+      ],
+      "verifiedDrafts": 12,
+      "applicationApprovalsPending": 12,
+      "applicationImports": 0,
+      "previewImports": 12,
+      "previewRerunCreates": 0,
+      "previewChromiumVerifiedDrafts": 12,
+      "applicationProposalConflicts": 0,
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 4,
+          "cmsId": 204,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Vermilion: S.S. Anne và Thunder Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_6",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/Diglett%27s_Cave"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "bf4b43435085ebbc60beac41b9c665f4244c11901171daeae9a195111e848e27",
+          "afterSha256": "3a863195edde79d568c824250cd815014af9e4cff1a1578ea2dc33de07f7ad9e",
+          "reviewPlanSha256": "0fe8afcd52573251bb6486f254fd8cc60a4e279e2ee4a9c61149d82717035f24",
+          "previewPlanSha256": "10ff94e473b28b5a3e8a493383018fe7c9d6c03daa483408e0e27742fe8d0e05",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 5,
+          "cmsId": 205,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Rock Tunnel, Celadon và Rainbow Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_7",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_16"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "62c7b60d5caa4f6140054f46e689eb16969d4ecbe948c1240e314d52486bf75e",
+          "afterSha256": "eb611168d39c859660745a263fb910b0fc0f6f7c45f085b7d8717f3b1f5c5cec",
+          "reviewPlanSha256": "7bab73aa11797ec7c147a4373fac501c65a53eb519b01dc12ffcb5a5df872049",
+          "previewPlanSha256": "0e1e08f5b677e048f5561927e04d35025e919eda1843bb09584f1b510b5c2576",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 6,
+          "cmsId": 207,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Pokémon Tower: Marowak và Poké Flute",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "9b1e4a92642e6a4ae57c422c1c5e11893df6c0e7dc6b4296ce35c24aafdc785f",
+          "afterSha256": "a731d50b7d6808fe222e91644399cfbb120cb764eeda38d1d1e317274ceb02d7",
+          "reviewPlanSha256": "7a4dfacc8ca115fe36a2e4c5a18158b6dd079b34c2b654ad7648bf92220d7283",
+          "previewPlanSha256": "3ea5224a5d5e6cc5024cc1832d00b7838d825a51746ce9aaa4fa6c834bd7fc95",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 4,
+          "cmsId": 203,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Vermilion: S.S. Anne and the Thunder Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_6",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/Diglett%27s_Cave"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "9f752a68529e379987a2c56e985d9929b235d2939c7cc480f14b9e887dba6098",
+          "afterSha256": "9800111705f8f7e7cf44960f226995700dca925264ef56fe86357476eb99a04d",
+          "reviewPlanSha256": "1453befb617d268cf196ac682251fb97f838a25421f66c060f58ec865c2b4e4f",
+          "previewPlanSha256": "0906442c790dfef3a3975570cde3417e5065a0e1cd74a750bb8ec3874c08ff2e",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 5,
+          "cmsId": 206,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Rock Tunnel, Celadon, and the Rainbow Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_7",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_16"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "91918af27e8f8c9c0827effba3ef79b6afe7451ae952a3e2920f283b6fb2f4e2",
+          "afterSha256": "cfca0a002457c22ee203c2cbd4e6c13af48d36f4cea9d97f65e81c8ab41bbeba",
+          "reviewPlanSha256": "2376ebf223cf0b027c7665b5b6f6c63b2c7da2e6c60dc344c953ef2a7634deea",
+          "previewPlanSha256": "44a0f759c1981b60d49f44946e4c07fa4847d6dca6a9038a9b8fbe79501b2824",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 6,
+          "cmsId": 208,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Pokémon Tower: Marowak and the Poké Flute",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "c20ac692868da96c9bf07e44acde7bcf42618481668a7b2c8d8a16dd9836d323",
+          "afterSha256": "2a78cdceb76b14e8a7f965f06faaba2d52ec45ea4b15c42ad862029fc6aaec84",
+          "reviewPlanSha256": "de005141e96ccea8bb4e8f681483a717e8858bd956c33e5397e8b577fb5e794a",
+          "previewPlanSha256": "649222bbdee7bcd98c12774b824d85d597b66aebd5c0180fd1c0fe29eeac3eb6",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 4,
+          "cmsId": 296,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Vermilion: S.S. Anne và Thunder Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_6",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/Diglett%27s_Cave"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "bf4b43435085ebbc60beac41b9c665f4244c11901171daeae9a195111e848e27",
+          "afterSha256": "7b91943415988bdd6d75860a5c70bea5a0740b97287aee63e509435551a5f808",
+          "reviewPlanSha256": "d8c2fe44ec33bb43b919db7a9e474bb84a0de80d1e3d4574e5b287e113d9f281",
+          "previewPlanSha256": "3dfd23a44e98eff24f1707309532c8364b3c68889cbea08c6fe5a89c998298d0",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 5,
+          "cmsId": 298,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Rock Tunnel, Celadon và Rainbow Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_7",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_16"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "62c7b60d5caa4f6140054f46e689eb16969d4ecbe948c1240e314d52486bf75e",
+          "afterSha256": "9ea77c104d50e9582036f01d4d84bb5ab8eba480b0edd555d513c4dc90141dd3",
+          "reviewPlanSha256": "21466ae2a27a723a33bf0ffb71c7b5796d2516d047e0c2cbecd74e91d4d7f600",
+          "previewPlanSha256": "fced3331f76fcad7f919151dad3a7c4521be6db4d4688d6e763c8364e8cb60aa",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 6,
+          "cmsId": 300,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Pokémon Tower: Marowak và Poké Flute",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "9b1e4a92642e6a4ae57c422c1c5e11893df6c0e7dc6b4296ce35c24aafdc785f",
+          "afterSha256": "ef1094654f56a2017fa641b4d0a082b22b54aed3c85980a734b5921e73c869c5",
+          "reviewPlanSha256": "8c322e49ae389721e92f787e008662c51f7fafe1c3fafa798e1f6b084bd4bed0",
+          "previewPlanSha256": "909956374ee986c74ca73fa1ee96eb26711e7862edc7b1d2e76b2efc225ec740",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 4,
+          "cmsId": 295,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Vermilion: S.S. Anne and the Thunder Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_6",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/Diglett%27s_Cave"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "9f752a68529e379987a2c56e985d9929b235d2939c7cc480f14b9e887dba6098",
+          "afterSha256": "8dafc3d1a344167c58991f10dc09a80c2f66b865158083edc505d06e67576c97",
+          "reviewPlanSha256": "d7e4b8488b857fd07a10f43e6818325959d34bee0963d150a10c74b504ebb27a",
+          "previewPlanSha256": "6c95de3e9d31b1bd29f4bc5c67dc65544fb6070f0feec1cf4852cf7fddf960c1",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 5,
+          "cmsId": 297,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Rock Tunnel, Celadon, and the Rainbow Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_7",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_16"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "91918af27e8f8c9c0827effba3ef79b6afe7451ae952a3e2920f283b6fb2f4e2",
+          "afterSha256": "0a4e093dc5e46eb0b8e62f24855bee5202ccc80541d483d4fad646a6d3ce837f",
+          "reviewPlanSha256": "3d217d42a75fea5b56fe07edef361c426123ec3866abd17252bcee0a65876437",
+          "previewPlanSha256": "e73450d3019c834658a25931bb67c222a88558fba1f97c43dc502787f808e31d",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 6,
+          "cmsId": 299,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Pokémon Tower: Marowak and the Poké Flute",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10"
+          ],
+          "missingSections": [],
+          "proposedCorrection": "Replace existing article with reviewed illustrated progression guide",
+          "beforeSha256": "c20ac692868da96c9bf07e44acde7bcf42618481668a7b2c8d8a16dd9836d323",
+          "afterSha256": "b560bf4e4f355c8111465d38486ff9052a63dce6349f49b6e22182ce30368578",
+          "reviewPlanSha256": "a588e85b3ae4a1acce849b6b38bb94fc48c96becf79639a8118301da4699ee18",
+          "previewPlanSha256": "86af2118f0a6ae91f405eb56cc26ee4c29ccd84b030237386515fab0d34eea4a",
+          "verified": true,
+          "importReady": true,
+          "previewImported": true,
+          "previewChromiumVerified": true,
+          "applicationImported": false,
+          "blocker": "Explicit approval required for application CMS update"
+        }
+      ]
     }
   },
   "continuation": {
     "abilities": "Preview has 314 abilities and 527 snapshot assignments. Nine unverified forms remain empty; verify per-game assignment applicability before adding scoped rows.",
     "move": "Incremental imports implemented and tested for the 36 verified catalog entries. Review held entries separately and keep raw snapshot learnset groups out of inferred availability.",
     "item": "221 verified items imported into preview. Strange Ball is excluded as a transfer marker. Reconcile 90 positive snapshot prices with version-specific purchase evidence before storing prices.",
-    "encounter": "39067 rows lack all four metadata fields. Verify source slot and version mapping before backfill.",
+    "encounter": "Next dataset. Link verified encounter slots to stable Pokémon, version, region, area and method keys, retaining source conditions and rarity semantics independently of 39067 legacy rows.",
     "walkthrough": {
       "nextGame": "firered",
-      "nextMilestone": "Route 5–6, Vermilion, S.S. Anne and Lt. Surge",
-      "existingOrder": 4,
+      "nextMilestone": "Route 12–15 or 16–18, Fuchsia City, Safari Zone and Koga",
+      "existingOrder": 7,
       "languages": [
         "vi",
         "en"
       ],
-      "verifiedDrafts": 12,
+      "verifiedDrafts": 24,
       "applicationImports": 0,
-      "dryRunReports": 24,
+      "dryRunReports": 48,
       "remainingExistingPositionsPerLanguage": {
-        "firered": 12,
-        "leafgreen": 12
+        "firered": 9,
+        "leafgreen": 9
       },
       "emeraldEnglishMissingOrders": [
         3,
@@ -15209,7 +15549,9 @@
         11
       ]
     },
-    "canonical": "Three legacy Mega aliases work in preview. Allocate stable public identities for Togedemaru Totem and Pikachu World Cap while retaining their collided legacy URLs."
+    "canonical": "Preview resolved the two colliding forms. Keep application rollout behind migration approval; continue form-aware backfills using separate source identity.",
+    "evolution": "506 base-form alternatives on preview. Map 191 non-base form-specific rows and resolve 5 missing species/scope rows before adding them; preserve source version provenance.",
+    "learnsets": "FireRed/LeafGreen, Emerald, Platinum, and HeartGold/SoulSilver available in preview. Next inspect machine and enhancement semantics for remaining version groups."
   },
   "moves": {
     "checkedAt": "2026-12-01",
@@ -18741,5 +19083,92 @@
     },
     "rollbackDdlPassed": true,
     "legacyReadCompatible": true
+  },
+  "batch2e": {
+    "checkedAt": "2026-12-01",
+    "applicationWrites": 0,
+    "identity": {
+      "dryRunSha256": "8f2e2b10276a79ab939d31b8467abcac7c0bca2997f52bd75afdeee8897cc8dc",
+      "pokemonCreated": 2,
+      "varietiesCreated": 2,
+      "sourceMappingsCreated": 4,
+      "rerunCreated": 0,
+      "publicIds": {
+        "togedemaru-totem": 20010154,
+        "pikachu-world-cap": 20010160
+      },
+      "oldMegaPublicIdsPreserved": [
+        10154,
+        10160,
+        10500
+      ],
+      "normalArtworkDecoded": 2
+    },
+    "evolutions": {
+      "dryRunSha256": "a815596408bf7c6f4aee5077d0daff50543c85574856dd9fbb9ba7c30533a63c",
+      "sourceRows": 702,
+      "imported": 506,
+      "uniquePairs": 451,
+      "deferred": {
+        "form-specific mapping": 191,
+        "unresolved species or source scope": 5
+      },
+      "rerunInserted": 0,
+      "rollbackDdlPassed": true
+    },
+    "learnsets": {
+      "newGroups": [
+        {
+          "scope": "emerald",
+          "dryRunSha256": "bcc02e96bbe8c948e95feb52b29f0fdd6b4e0c53d3619b49d823df089af2de7a",
+          "imported": 19304,
+          "unmatched": 0,
+          "rerunInserted": 0,
+          "methods": {
+            "egg": 979,
+            "hm": 958,
+            "level-up": 3971,
+            "light-ball-egg": 1,
+            "tm": 8047,
+            "tutor": 5348
+          }
+        },
+        {
+          "scope": "platinum",
+          "dryRunSha256": "695d5378beccef581872e8c4fb27ef6825c7848325418c9919be14b1156a59e2",
+          "imported": 30897,
+          "unmatched": 0,
+          "rerunInserted": 0,
+          "methods": {
+            "egg": 1729,
+            "form-change": 6,
+            "hm": 1117,
+            "level-up": 6775,
+            "light-ball-egg": 1,
+            "tm": 17034,
+            "tutor": 4235
+          }
+        },
+        {
+          "scope": "heartgold-soulsilver",
+          "dryRunSha256": "0a30829c718e2473c9c30323862b705a6c943e3977ae7e92e5cb63fd1e7d0415",
+          "imported": 32216,
+          "unmatched": 0,
+          "rerunInserted": 0,
+          "methods": {
+            "egg": 1864,
+            "form-change": 6,
+            "hm": 1170,
+            "level-up": 6786,
+            "light-ball-egg": 1,
+            "tm": 17037,
+            "tutor": 5352
+          }
+        }
+      ],
+      "totalVersioned": 98903,
+      "legacyPreserved": 80194
+    },
+    "legacyEncountersMissingMetadata": 39067
   }
 }

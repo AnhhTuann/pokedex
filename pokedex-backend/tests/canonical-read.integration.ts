@@ -58,3 +58,45 @@ test('FireRed and LeafGreen return the same reviewed version group with separate
   assert.deepEqual(data.unrelated, []);
   assert.ok(Array.isArray(data.legacy.moves));
 });
+
+test('colliding form IDs resolve separately from preserved Mega aliases', async () => {
+  for (const [publicId, sourceId, parent, name, legacyName] of [
+    [20010154, 10154, 777, 'togedemaru-totem', 'meganium-mega'],
+    [20010160, 10160, 25, 'pikachu-world-cap', 'feraligatr-mega'],
+  ]) {
+    const data = await graphql(`{
+      form:pokemon(id:${publicId}){id name speciesId sourcePokemonId image shinyImage canonicalId}
+      base:pokemon(id:${parent}){alternativeForms{id name}}
+      legacy:pokemon(id:${sourceId}){name}
+      list:pokemonList(search:"${name}",limit:10){results{id name}}
+    }`);
+    assert.equal(data.form.id, publicId);
+    assert.equal(data.form.sourcePokemonId, sourceId);
+    assert.equal(data.form.speciesId, parent);
+    assert.equal(data.form.canonicalId, null);
+    assert.ok(data.form.image.endsWith('/' + sourceId + '.png'));
+    assert.equal(data.form.shinyImage, null);
+    assert.ok(data.base.alternativeForms.some((form: { id: number; name: string }) => form.id === publicId && form.name === name));
+    assert.equal(data.legacy.name, legacyName);
+    assert.deepEqual(data.list.results, [{ id: publicId, name }]);
+  }
+});
+
+test('expanded learnsets select exact classic group and evolution criteria retain branching and item identity', async () => {
+  const data = await graphql(`{
+    emerald:pokemonLearnset(id:1,version:"emerald"){name learnMethod levelLearnedAt}
+    platinum:pokemonLearnset(id:1,version:"platinum"){name learnMethod levelLearnedAt}
+    heartgold:pokemonLearnset(id:1,version:"heartgold"){name learnMethod levelLearnedAt}
+    soulsilver:pokemonLearnset(id:1,version:"soulsilver"){name learnMethod levelLearnedAt}
+    eevee:pokemon(id:133){evolutionConditions{fromId toId trigger sourceVersionGroup criteria{key value externalId}}}
+    phione:pokemon(id:489){evolutionConditions{toId}}
+  }`);
+  assert.ok(data.emerald.length > 0 && data.platinum.length > 0);
+  assert.notDeepEqual(data.emerald, data.platinum);
+  assert.deepEqual(data.heartgold, data.soulsilver);
+  const eevee = data.eevee.evolutionConditions;
+  assert.ok(new Set(eevee.filter((row: { fromId: number }) => row.fromId === 133).map((row: { toId: number }) => row.toId)).size >= 6);
+  const water = eevee.find((row: { fromId: number; toId: number; trigger: string }) => row.fromId === 133 && row.toId === 134 && row.trigger === 'use-item');
+  assert.ok(water.criteria.some((condition: { key: string; value: string }) => condition.key === 'trigger_item_id' && condition.value === 'water-stone'));
+  assert.deepEqual(data.phione.evolutionConditions, []);
+});

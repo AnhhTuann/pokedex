@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react';
 import { assetUrl } from '../../lib/apiConfig';
 import { getTypeBadgeColor } from '../../lib/utils';
-import { detailName, usePokeResource, type Evolution, type EvolutionNode } from './detailData';
+import { detailName, usePokeResource, type Evolution, type EvolutionNode, type StoredEvolutionCondition } from './detailData';
 import styles from '../../styles/features/PokemonDetailDialog.module.scss';
 
 function describe(detail: Record<string, unknown>) {
@@ -28,8 +28,27 @@ function paths(node: EvolutionNode): EvolutionNode[][] {
   return node.evolves_to.length ? node.evolves_to.flatMap(child => paths(child).map(path => [node, ...path])) : [[node]];
 }
 
-export function EvolutionChain({ evolutions, speciesId, currentId, shiny, onSelect }: {
+function describeStored(condition: StoredEvolutionCondition) {
+  const labels: Record<string, string> = {
+    trigger_item_id: 'Use', held_item_id: 'Held item', minimum_happiness: 'Minimum friendship',
+    party_species_id: 'Party Pokémon', trade_species_id: 'Trade for', known_move_id: 'Known move',
+  };
+  const parts = condition.criteria.map(({ key, value }) => {
+    if (key === 'minimum_level') return `Lv. ${value}`;
+    if (key === 'condition_expression') return 'Additional source condition';
+    if (key === 'needs_overworld_rain') return 'Overworld rain';
+    if (key === 'relative_physical_stats') return value === '0' ? 'Attack equals Defense'
+      : value === '1' ? 'Attack exceeds Defense' : 'Defense exceeds Attack';
+    const label = labels[key] ?? detailName(key.replace(/_id$/, '').replaceAll('_', '-'));
+    return value === 'true' ? label : `${label}: ${detailName(value)}`;
+  });
+  if (!['level-up', 'use-item', 'unclassified'].includes(condition.trigger)) parts.unshift(detailName(condition.trigger));
+  return parts.join(' · ') || 'Conditions unrecorded';
+}
+
+export function EvolutionChain({ conditions, evolutions, speciesId, currentId, shiny, onSelect }: {
   evolutions: Evolution[];
+  conditions?: StoredEvolutionCondition[] | null;
   speciesId: number;
   currentId: number;
   shiny: boolean;
@@ -41,6 +60,21 @@ export function EvolutionChain({ evolutions, speciesId, currentId, shiny, onSele
   const byName = new Map(evolutions.map(evolution => [evolution.name.toLowerCase(), evolution]));
   const branches = chain.data && paths(chain.data.chain);
   const showBranches = branches?.length && branches.every(branch => branch.every(node => byName.has(node.species.name)));
+  const conditionsFor = (fromId: number, toId: number, fallback: Record<string, unknown>[]) => {
+    const stored = conditions?.filter(row => row.fromId === fromId && row.toId === toId);
+    if (stored?.length) {
+      const groups = new Map<string, Set<string>>();
+      for (const condition of stored) {
+        const label = describeStored(condition);
+        const versions = groups.get(label) ?? new Set<string>();
+        versions.add(detailName(condition.sourceVersionGroup));
+        groups.set(label, versions);
+      }
+      return [...groups].map(([label, versions]) => `${label} · Source: ${[...versions].join(', ')}`);
+    }
+    if (conditions != null) return ['Conditions unrecorded'];
+    return [...new Set(fallback.map(describe).filter(Boolean))];
+  };
   const node = (evolution: Evolution) => (
     <button type="button" className={styles.relatedCard} aria-current={evolution.id === currentId ? 'true' : undefined} disabled={!onSelect} onClick={() => onSelect?.(evolution.id)}
       style={{ borderColor: `color-mix(in srgb, ${getTypeBadgeColor(evolution.types[0])} 45%, var(--border-main))` }}>
@@ -58,7 +92,8 @@ export function EvolutionChain({ evolutions, speciesId, currentId, shiny, onSele
             <li key={stage.species.name}>
               {index > 0 && <div className={styles.evolutionArrow}>
                 <ArrowRight size={18} aria-hidden="true" />
-                {[...new Set(stage.evolution_details.map(describe).filter(Boolean))].map(condition => <span key={condition}>{condition}</span>)}
+                {conditionsFor(byName.get(branch[index - 1].species.name)!.id, byName.get(stage.species.name)!.id, stage.evolution_details)
+                  .map(condition => <span key={condition}>{condition}</span>)}
               </div>}
               {node(byName.get(stage.species.name)!)}
             </li>

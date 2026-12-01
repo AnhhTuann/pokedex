@@ -1,4 +1,5 @@
-import { readPokemonAbilityAssignments, readPokemonAliases } from './pokemon-identity.service.js';
+import { readEvolutionConditions } from './evolution-condition.service.js';
+import { readPokemonAbilityAssignments, readPokemonAliases, readPokemonSourceId } from './pokemon-identity.service.js';
 import { invalidInput } from '../lib/input.js';
 import { prisma } from '../db/prisma.js';
 
@@ -472,7 +473,13 @@ export const pokemonService = {
       }
     }
 
-    const evolutions = (await getFullEvolutionChain(p.pokedexNumber, signal)) || [];
+    const upstream = await readPokemonSourceId(p.id);
+    const sourcePokemonId = upstream ?? p.pokedexNumber;
+    const species = p.speciesId ?? sourcePokemonId;
+    const [chain, evolutionConditions] = await Promise.all([
+      getFullEvolutionChain(species, signal), readEvolutionConditions(species),
+    ]);
+    const evolutions = chain ?? [];
 
     const matchups = [
       { type: "fire", multiplier: 2.0 },
@@ -507,6 +514,8 @@ export const pokemonService = {
     return {
       id,
       canonicalId: canonical?.canonicalNumber,
+      sourcePokemonId: upstream,
+      evolutionConditions,
       name: p.name,
       types: p.types.map((t: any) => t.name),
       image: p.imageUrl || `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${p.pokedexNumber}.png`,
@@ -529,7 +538,7 @@ export const pokemonService = {
       gameVersions: p.gameVersions,
       evolutions,
       matchups,
-      cry: `https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/${p.pokedexNumber}.ogg`,
+      cry: `https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/${sourcePokemonId}.ogg`,
       moves: p.moves.map((pm: any) => ({
         name: pm.move.name,
         type: pm.move.type,

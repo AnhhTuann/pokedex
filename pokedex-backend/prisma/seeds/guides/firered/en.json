@@ -779,5 +779,1293 @@
       "https://www.serebii.net/fireredleafgreen/gyms.shtml",
       "https://pokemondb.net/location/kanto-mt-moon"
     ]
+  },
+  {
+    "gameVersion": "firered",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Vermilion: S.S. Anne and the Thunder Badge",
+    "description": "Take the Underground Path, get Cut aboard the S.S. Anne and open both locks to face Lt. Surge.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Board the S.S. Anne with Bill’s ticket, obtain HM01 Cut, and use it to reach Vermilion Gym. Earn the Thunder Badge and TM34 before moving on."
+      },
+      {
+        "heading": "1. Cerulean to Vermilion via Routes 5 and 6",
+        "text": "Go through the burgled house in northeast Cerulean, exit through the hole in the back wall, and loop south to Route 5. Enter the Underground Path building in the southeast of Route 5. The Saffron gate is still closed to you. Take the stairs down, cross the tunnel and emerge on Route 6. From the southern exit, follow the Trainer route south to Vermilion. Both routes have Pidgey (40%), Meowth (35%) and Oddish (25%) in the grass.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-5-area",
+            "label": "Route 5"
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-6-area",
+            "label": "Route 6"
+          },
+          {
+            "kind": "pokemon",
+            "key": "pidgey",
+            "label": "Pidgey",
+            "id": 16
+          },
+          {
+            "kind": "pokemon",
+            "key": "meowth",
+            "label": "Meowth",
+            "id": 52
+          },
+          {
+            "kind": "pokemon",
+            "key": "oddish",
+            "label": "Oddish",
+            "id": 43
+          },
+          {
+            "kind": "pokemon",
+            "key": "bellsprout",
+            "label": "Bellsprout",
+            "id": 69
+          }
+        ]
+      },
+      {
+        "heading": "Optional stops and Route 6 trainers",
+        "text": "The Route 5 Day Care raises one Pokémon at a time. In the building at the north end of the tunnel, FireRed’s trade gives you Nidoran♀ for your Nidoran♂. The Pokémon you receive holds a TinyMushroom. On Route 6, Keigo uses level 16 Weedle, Caterpie and Weedle; Ricky uses level 20 Squirtle; Nancy uses level 16 Rattata and Pikachu; Elijah uses level 20 Butterfree; Isabelle uses three level 16 Pidgey; Jeff uses level 16 Spearow and Raticate. Heal once you reach town if you fought several trainers.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "nidoran-m",
+            "label": "Nidoran♂",
+            "id": 32
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoran-f",
+            "label": "Nidoran♀",
+            "id": 29
+          },
+          {
+            "kind": "item",
+            "key": "tiny-mushroom",
+            "label": "Tiny Mushroom",
+            "id": 77
+          }
+        ]
+      },
+      {
+        "heading": "2. Prepare in Vermilion City",
+        "text": "Heal at the Pokémon Center and get the Vs. Seeker from the trainer at the counter. The Fishing Guru in the northwest house gives you the Old Rod, which can land level 5 Magikarp in the harbor. Listen to the Pokémon Fan Club chairman for a Bike Voucher, exchangeable for a Bicycle back in Cerulean. The girl in a house near the middle of town trades Farfetch’d for Spearow. These stops are optional. To advance the story, take your S.S. Ticket to the south harbor.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "vermilion-city-area",
+            "label": "Vermilion City"
+          },
+          {
+            "kind": "item",
+            "key": "vs-seeker",
+            "label": "Vs. Seeker",
+            "id": 402
+          },
+          {
+            "kind": "item",
+            "key": "old-rod",
+            "label": "Old Rod",
+            "id": 430
+          },
+          {
+            "kind": "item",
+            "key": "bike-voucher",
+            "label": "Bike Voucher",
+            "id": 515
+          },
+          {
+            "kind": "pokemon",
+            "key": "magikarp",
+            "label": "Magikarp",
+            "id": 129
+          },
+          {
+            "kind": "pokemon",
+            "key": "spearow",
+            "label": "Spearow",
+            "id": 21
+          },
+          {
+            "kind": "pokemon",
+            "key": "farfetchd",
+            "label": "Farfetch’d",
+            "id": 83
+          }
+        ]
+      },
+      {
+        "heading": "3. Board the S.S. Anne and collect items",
+        "text": "Show the attendant your S.S. Ticket and board. You can go straight to 2F for your rival, but collect anything you want before the ship departs. On 1F, TM31 Brick Break is in the second cabin from the left. Pick up a Great Ball in the lower-left corner of the kitchen and check its three trash cans for berries. Take the stairs to the right of the boarding point down to B1F. The hallway trash can by the stairs hides a Hyper Potion. The rightmost cabin has a Super Potion; the middle cabin has an Ether; the second cabin from the left has TM44 Rest. Return to 1F and go upstairs. On 2F, the second and fourth cabins from the left have Stardust and X Attack, respectively. Cabin battles and the deck are optional.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "ss-ticket",
+            "label": "S.S. Ticket",
+            "id": 427
+          },
+          {
+            "kind": "item",
+            "key": "tm31",
+            "label": "TM31",
+            "id": 349
+          },
+          {
+            "kind": "item",
+            "key": "great-ball",
+            "label": "Great Ball",
+            "id": 6
+          },
+          {
+            "kind": "item",
+            "key": "pecha-berry",
+            "label": "Pecha Berry",
+            "id": 126
+          },
+          {
+            "kind": "item",
+            "key": "cheri-berry",
+            "label": "Cheri Berry",
+            "id": 125
+          },
+          {
+            "kind": "item",
+            "key": "chesto-berry",
+            "label": "Chesto Berry",
+            "id": 129
+          },
+          {
+            "kind": "item",
+            "key": "hyper-potion",
+            "label": "Hyper Potion",
+            "id": 15
+          },
+          {
+            "kind": "item",
+            "key": "super-potion",
+            "label": "Super Potion",
+            "id": 31
+          },
+          {
+            "kind": "item",
+            "key": "ether",
+            "label": "Ether",
+            "id": 18
+          },
+          {
+            "kind": "item",
+            "key": "tm44",
+            "label": "TM44",
+            "id": 330
+          },
+          {
+            "kind": "item",
+            "key": "stardust",
+            "label": "Stardust",
+            "id": 71
+          },
+          {
+            "kind": "item",
+            "key": "x-attack",
+            "label": "X Attack",
+            "id": 55
+          },
+          {
+            "kind": "move",
+            "key": "brick-break",
+            "label": "Brick Break",
+            "id": 127
+          },
+          {
+            "kind": "move",
+            "key": "rest",
+            "label": "Rest",
+            "id": 55
+          }
+        ]
+      },
+      {
+        "heading": "4. Rival battle and HM01 Cut",
+        "text": "Follow the 2F hallway to the stairs for the captain’s room. Your rival stops you with level 19 Pidgeotto, level 16 Raticate, level 18 Kadabra and a level 20 evolved starter. He uses Charmeleon against Bulbasaur, Wartortle against Charmander, or Ivysaur against Squirtle, based on your original pick. Victory pays ₽720. Electric or Rock attacks help against Pidgeotto; keep enough HP to withstand Raticate’s Hyper Fang. After the battle, head upstairs and talk to the seasick captain to receive HM01 Cut. Finish exploring before leaving the harbor after obtaining the HM, as the ship sails when you leave.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pidgeotto",
+            "label": "Pidgeotto",
+            "id": 17
+          },
+          {
+            "kind": "pokemon",
+            "key": "raticate",
+            "label": "Raticate",
+            "id": 20
+          },
+          {
+            "kind": "pokemon",
+            "key": "kadabra",
+            "label": "Kadabra",
+            "id": 64
+          },
+          {
+            "kind": "pokemon",
+            "key": "charmeleon",
+            "label": "Charmeleon",
+            "id": 5
+          },
+          {
+            "kind": "pokemon",
+            "key": "wartortle",
+            "label": "Wartortle",
+            "id": 8
+          },
+          {
+            "kind": "pokemon",
+            "key": "ivysaur",
+            "label": "Ivysaur",
+            "id": 2
+          },
+          {
+            "kind": "move",
+            "key": "hyper-fang",
+            "label": "Hyper Fang",
+            "id": 313
+          },
+          {
+            "kind": "item",
+            "key": "hm01",
+            "label": "HM01",
+            "id": 391
+          },
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          }
+        ]
+      },
+      {
+        "heading": "5. Prepare for the Electric Gym",
+        "text": "Teach Cut to a compatible Pokémon and clear the small tree blocking the Gym. The Cascade Badge from Misty permits field use of Cut. If you need a Ground Pokémon, visit Diglett’s Cave off Route 11 first. Diglett appears at levels 15–22 (95%) and Dugtrio at level 29 or 31 (5%). Arena Trap can keep your grounded Pokémon from retreating. Dig is useful against Surge; consider teaching it to a compatible Pokémon if you collected TM28 from the Cerulean Rocket.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "digletts-cave-area",
+            "label": "Diglett’s Cave"
+          },
+          {
+            "kind": "pokemon",
+            "key": "diglett",
+            "label": "Diglett",
+            "id": 50
+          },
+          {
+            "kind": "pokemon",
+            "key": "dugtrio",
+            "label": "Dugtrio",
+            "id": 51
+          },
+          {
+            "kind": "ability",
+            "key": "arena-trap",
+            "label": "Arena Trap",
+            "id": 43
+          },
+          {
+            "kind": "move",
+            "key": "dig",
+            "label": "Dig",
+            "id": 145
+          }
+        ]
+      },
+      {
+        "heading": "6. Unlock the doors and battle Lt. Surge",
+        "text": "Search the bins for the first switch. The second is in an adjacent bin. A wrong guess resets both locks. Dwayne has two level 21 Pikachu; Baily has level 21 Voltorb and Magnemite; Tucker has level 23 Pikachu. Surge’s level 21 Voltorb has Soundproof and uses Shock Wave, Tackle, Screech and SonicBoom. Level 18 Pikachu and level 24 Raichu both have Static and use Shock Wave, Thunder Wave, Quick Attack and Double Team. Ground Pokémon are immune to Electric attacks, but SonicBoom and Quick Attack can still hit. Heal when needed and have a backup if Double Team makes your attacks miss.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "voltorb",
+            "label": "Voltorb",
+            "id": 100
+          },
+          {
+            "kind": "pokemon",
+            "key": "pikachu",
+            "label": "Pikachu",
+            "id": 25
+          },
+          {
+            "kind": "pokemon",
+            "key": "raichu",
+            "label": "Raichu",
+            "id": 26,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "magnemite",
+            "label": "Magnemite",
+            "id": 81
+          },
+          {
+            "kind": "ability",
+            "key": "static",
+            "label": "Static",
+            "id": 21
+          },
+          {
+            "kind": "ability",
+            "key": "soundproof",
+            "label": "Soundproof",
+            "id": 84
+          },
+          {
+            "kind": "move",
+            "key": "shock-wave",
+            "label": "Shock Wave",
+            "id": 306
+          },
+          {
+            "kind": "move",
+            "key": "thunder-wave",
+            "label": "Thunder Wave",
+            "id": 315
+          },
+          {
+            "kind": "move",
+            "key": "double-team",
+            "label": "Double Team",
+            "id": 64
+          },
+          {
+            "kind": "move",
+            "key": "sonic-boom",
+            "label": "Sonic Boom",
+            "id": 539
+          },
+          {
+            "kind": "move",
+            "key": "screech",
+            "label": "Screech",
+            "id": 283
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Check that you have HM01, can use Cut in the field, and received the Thunder Badge, TM34 Shock Wave and ₽2,400. The Thunder Badge permits field use of Fly once you have the HM and a Pokémon that knows it. Heal in Vermilion. Next comes the optional Route 11 and Diglett’s Cave detour for Flash, then Routes 9 and 10 and Rock Tunnel on the way to Lavender and Celadon.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "tm34",
+            "label": "TM34",
+            "id": 348
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_6",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Diglett%27s_Cave"
+    ]
+  },
+  {
+    "gameVersion": "firered",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Rock Tunnel, Celadon, and the Rainbow Badge",
+    "description": "Cross Rock Tunnel, recover the Silph Scope from Giovanni, and defeat Erika.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Return from Vermilion to Cerulean, open Route 9 with Cut and cross Rock Tunnel. Take the Underground Path to Celadon, recover the Silph Scope from Giovanni, and earn Erika’s Rainbow Badge."
+      },
+      {
+        "heading": "1. Optional Route 2 detour for Flash",
+        "text": "Head east of Vermilion onto Route 11 and enter Diglett’s Cave. From the Route 2 exit, use Cut and head south to the gatehouse. Oak’s aide gives you HM05 Flash after you have caught ten different species. The Boulder Badge allows field use of Flash. You can also trade Abra for Mr. Mime near the Route 2 exit or use Cut to reach the Pewter Museum’s staff entrance for Old Amber. If you prefer the direct route, skip the detour and return to Cerulean through Route 6 and the Underground Path.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "digletts-cave-area",
+            "label": "Diglett’s Cave"
+          },
+          {
+            "kind": "item",
+            "key": "hm05",
+            "label": "HM05",
+            "id": 401
+          },
+          {
+            "kind": "item",
+            "key": "old-amber",
+            "label": "Old Amber",
+            "id": 117
+          },
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          },
+          {
+            "kind": "pokemon",
+            "key": "mr-mime",
+            "label": "Mr. Mime",
+            "id": 122
+          },
+          {
+            "kind": "pokemon",
+            "key": "abra",
+            "label": "Abra",
+            "id": 63
+          }
+        ]
+      },
+      {
+        "heading": "2. Routes 9–10 and the north entrance",
+        "text": "In Cerulean, cut the tree blocking the east exit. Follow Route 9 east; TM40 Aerial Ace is in its southwest corner. The grass has Rattata (40%), Spearow (35%) and Ekans (25%). Stop at the Route 10 Pokémon Center before entering Rock Tunnel. Bring healing supplies and a Pokémon that knows Flash if you have one, since Flash lights up the cave.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-9-area",
+            "label": "Route 9"
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-10-area",
+            "label": "Route 10"
+          },
+          {
+            "kind": "pokemon",
+            "key": "rattata",
+            "label": "Rattata",
+            "id": 19
+          },
+          {
+            "kind": "pokemon",
+            "key": "spearow",
+            "label": "Spearow",
+            "id": 21
+          },
+          {
+            "kind": "pokemon",
+            "key": "ekans",
+            "label": "Ekans",
+            "id": 23
+          },
+          {
+            "kind": "pokemon",
+            "key": "sandshrew",
+            "label": "Sandshrew",
+            "id": 27
+          },
+          {
+            "kind": "item",
+            "key": "tm40",
+            "label": "TM40",
+            "id": 350
+          },
+          {
+            "kind": "move",
+            "key": "aerial-ace",
+            "label": "Aerial Ace",
+            "id": 123
+          }
+        ]
+      },
+      {
+        "heading": "3. Rock Tunnel to Lavender",
+        "text": "Enter 1F from the north. A Repel is east of the entrance. Pass PokéManiac Ashton (level 23 Cubone and Slowpoke) and descend the northeast ladder. On B1F, head southwest to Winston (level 25 Slowpoke); the dead end west of him has a Revive. Follow the cave northeast to climb back to 1F. From the west section, go southeast past Lenny and Oliver, collect the Escape Rope to the east and descend the ladder near Lucas. In northwest B1F, pass Sofia. The tutor to the south teaches Rock Slide, and there is a Max Ether north of Sofia. Continue west past Dudley and Cooper and climb the northwest ladder. On southern 1F, pass Leah and Ariana and head west past Dana to the southwest exit. Take southern Route 10 into Lavender. Both floors have Geodude (35%), Zubat (30%) and Mankey (15%). Machop and Onix are 15% and 5% on 1F, and 10% each on B1F.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "rock-tunnel-1f",
+            "label": "Rock Tunnel 1F"
+          },
+          {
+            "kind": "location",
+            "key": "rock-tunnel-b1f",
+            "label": "Rock Tunnel B1F"
+          },
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "label": "Machop",
+            "id": 66
+          },
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "label": "Geodude",
+            "id": 74
+          },
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95
+          },
+          {
+            "kind": "pokemon",
+            "key": "zubat",
+            "label": "Zubat",
+            "id": 41
+          },
+          {
+            "kind": "pokemon",
+            "key": "mankey",
+            "label": "Mankey",
+            "id": 56
+          },
+          {
+            "kind": "item",
+            "key": "repel",
+            "label": "Repel",
+            "id": 84
+          },
+          {
+            "kind": "item",
+            "key": "revive",
+            "label": "Revive",
+            "id": 28
+          },
+          {
+            "kind": "item",
+            "key": "escape-rope",
+            "label": "Escape Rope",
+            "id": 76
+          },
+          {
+            "kind": "item",
+            "key": "max-ether",
+            "label": "Max Ether",
+            "id": 40
+          },
+          {
+            "kind": "item",
+            "key": "pearl",
+            "label": "Pearl",
+            "id": 73
+          },
+          {
+            "kind": "move",
+            "key": "rock-slide",
+            "label": "Rock Slide",
+            "id": 140
+          }
+        ]
+      },
+      {
+        "heading": "4. Lavender and the Route 8–7 crossing",
+        "text": "Heal in Lavender. You can battle your rival on Pokémon Tower 2F now or during the next chapter. The ghost blocking the upper floors requires the Silph Scope. Travel west along Route 8 and enter the Underground Path near the Saffron end. Emerge on Route 7 and continue west into Celadon. Route 7 grass has Meowth (40%), Pidgey (30%), Oddish (20%) and Growlithe (10%) in FireRed.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-7-area",
+            "label": "Route 7"
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-8-area",
+            "label": "Route 8"
+          },
+          {
+            "kind": "pokemon",
+            "key": "vulpix",
+            "label": "Vulpix",
+            "id": 37
+          },
+          {
+            "kind": "pokemon",
+            "key": "growlithe",
+            "label": "Growlithe",
+            "id": 58
+          },
+          {
+            "kind": "pokemon",
+            "key": "oddish",
+            "label": "Oddish",
+            "id": 43
+          },
+          {
+            "kind": "pokemon",
+            "key": "bellsprout",
+            "label": "Bellsprout",
+            "id": 69
+          }
+        ]
+      },
+      {
+        "heading": "5. Useful Celadon stops",
+        "text": "Get Tea from the elderly woman on Celadon Mansion 1F so you can show it to a Saffron guard later. For level 25 Eevee, leave a party slot open, take the back path behind the Pokémon Center and climb to the top through the Mansion’s rear door. The Department Store sells evolution stones. A man in the southern restaurant gives you the Coin Case for prizes; FireRed offers level 25 Scyther for 5,500 Coins. For an optional early HM02 Fly, leave west onto Route 16, cut the tree to take the northern path, cross the north gate and talk to the girl in the house at the end.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "celadon-city-area",
+            "label": "Celadon City"
+          },
+          {
+            "kind": "item",
+            "key": "tea",
+            "label": "Tea",
+            "id": 555
+          },
+          {
+            "kind": "item",
+            "key": "coin-case",
+            "label": "Coin Case",
+            "id": 412
+          },
+          {
+            "kind": "item",
+            "key": "fire-stone",
+            "label": "Fire Stone",
+            "id": 79
+          },
+          {
+            "kind": "item",
+            "key": "water-stone",
+            "label": "Water Stone",
+            "id": 100
+          },
+          {
+            "kind": "item",
+            "key": "thunder-stone",
+            "label": "Thunder Stone",
+            "id": 62
+          },
+          {
+            "kind": "item",
+            "key": "hm02",
+            "label": "HM02",
+            "id": 399
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          },
+          {
+            "kind": "pokemon",
+            "key": "eevee",
+            "label": "Eevee",
+            "id": 133,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "scyther",
+            "label": "Scyther",
+            "id": 123
+          },
+          {
+            "kind": "pokemon",
+            "key": "pinsir",
+            "label": "Pinsir",
+            "id": 127
+          }
+        ]
+      },
+      {
+        "heading": "6. Open the Rocket Hideout and get the Lift Key",
+        "text": "In the Game Corner, beat the Rocket facing the rear poster (level 20 Raticate and Zubat). Inspect the poster to open the stairs on the right. Descend through B1F to B2F. Arrow tiles carry you until a stop tile; the B2F maze contains Moon Stone, TM12 Taunt and Super Potion. To advance, find the B3F stairs in northeast B2F. On B3F, TM21 Frustration is in the eastern room; take the spinner path south, pick up BlackGlasses near the stairs if desired, and descend to B4F. In the northwest room, collect TM49 Snatch if desired and beat the Rocket with level 21 Koffing and Zubat. Talk to him again and pick up the Lift Key he drops.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "tm12",
+            "label": "TM12",
+            "id": 337
+          },
+          {
+            "kind": "item",
+            "key": "tm21",
+            "label": "TM21",
+            "id": 344
+          },
+          {
+            "kind": "item",
+            "key": "tm49",
+            "label": "TM49",
+            "id": 356
+          },
+          {
+            "kind": "item",
+            "key": "black-glasses",
+            "label": "Black Glasses",
+            "id": 204
+          },
+          {
+            "kind": "item",
+            "key": "rare-candy",
+            "label": "Rare Candy",
+            "id": 1
+          },
+          {
+            "kind": "item",
+            "key": "moon-stone",
+            "label": "Moon Stone",
+            "id": 69
+          },
+          {
+            "kind": "item",
+            "key": "super-potion",
+            "label": "Super Potion",
+            "id": 31
+          },
+          {
+            "kind": "item",
+            "key": "lift-key",
+            "label": "Lift Key",
+            "id": 529
+          },
+          {
+            "kind": "move",
+            "key": "taunt",
+            "label": "Taunt",
+            "id": 309
+          },
+          {
+            "kind": "move",
+            "key": "snatch",
+            "label": "Snatch",
+            "id": 333
+          },
+          {
+            "kind": "move",
+            "key": "frustration",
+            "label": "Frustration",
+            "id": 38
+          }
+        ]
+      },
+      {
+        "heading": "7. Elevator and Giovanni",
+        "text": "Return to B2F, cross the maze to the southeast elevator, and ride it to B4F. Beat the door guards. Their level 23 teams are Sandshrew, Ekans and Sandslash, and Ekans, Sandshrew and Arbok. The door opens after both wins. Giovanni has level 25 Onix, level 24 Rhyhorn and level 29 Kangaskhan. Use Water or Grass against the two Rock/Ground Pokémon and save Fighting attacks for Kangaskhan. Watch for Fake Out. Pick up the Silph Scope after Giovanni leaves. Calcium is west of the elevator.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95
+          },
+          {
+            "kind": "pokemon",
+            "key": "rhyhorn",
+            "label": "Rhyhorn",
+            "id": 111
+          },
+          {
+            "kind": "pokemon",
+            "key": "kangaskhan",
+            "label": "Kangaskhan",
+            "id": 115
+          },
+          {
+            "kind": "pokemon",
+            "key": "raticate",
+            "label": "Raticate",
+            "id": 20
+          },
+          {
+            "kind": "pokemon",
+            "key": "koffing",
+            "label": "Koffing",
+            "id": 109
+          },
+          {
+            "kind": "item",
+            "key": "calcium",
+            "label": "Calcium",
+            "id": 48
+          },
+          {
+            "kind": "item",
+            "key": "silph-scope",
+            "label": "Silph Scope",
+            "id": 542
+          },
+          {
+            "kind": "ability",
+            "key": "rock-head",
+            "label": "Rock Head",
+            "id": 61
+          },
+          {
+            "kind": "ability",
+            "key": "early-bird",
+            "label": "Early Bird",
+            "id": 69
+          },
+          {
+            "kind": "move",
+            "key": "fake-out",
+            "label": "Fake Out",
+            "id": 208
+          }
+        ]
+      },
+      {
+        "heading": "8. Celadon Gym and Erika",
+        "text": "Enter the Gym in southwest Celadon. Use Cut on small trees to move through the trainers to Erika’s clearing. Erika uses level 29 Victreebel, level 24 Tangela and level 29 Vileplume. All have Chlorophyll and Giga Drain. Victreebel has PoisonPowder and Stun Spore; Tangela uses Ingrain and PoisonPowder; Vileplume has Sleep Powder and Stun Spore. Fire or Flying is useful against all three; Psychic is effective against the part-Poison Victreebel and Vileplume. Bring cures for sleep, paralysis and poison if needed. Victory pays ₽2,900 and awards the Rainbow Badge and TM19 Giga Drain. The badge permits field use of Strength once taught, and makes traded Pokémon up to level 50 obey.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "victreebel",
+            "label": "Victreebel",
+            "id": 71
+          },
+          {
+            "kind": "pokemon",
+            "key": "tangela",
+            "label": "Tangela",
+            "id": 114
+          },
+          {
+            "kind": "pokemon",
+            "key": "vileplume",
+            "label": "Vileplume",
+            "id": 45
+          },
+          {
+            "kind": "ability",
+            "key": "chlorophyll",
+            "label": "Chlorophyll",
+            "id": 2
+          },
+          {
+            "kind": "move",
+            "key": "giga-drain",
+            "label": "Giga Drain",
+            "id": 47
+          },
+          {
+            "kind": "move",
+            "key": "sleep-powder",
+            "label": "Sleep Powder",
+            "id": 70
+          },
+          {
+            "kind": "move",
+            "key": "stun-spore",
+            "label": "Stun Spore",
+            "id": 261
+          },
+          {
+            "kind": "move",
+            "key": "strength",
+            "label": "Strength",
+            "id": 77
+          },
+          {
+            "kind": "item",
+            "key": "tm19",
+            "label": "TM19",
+            "id": 302
+          },
+          {
+            "kind": "item",
+            "key": "antidote",
+            "label": "Antidote",
+            "id": 20
+          },
+          {
+            "kind": "item",
+            "key": "awakening",
+            "label": "Awakening",
+            "id": 8
+          },
+          {
+            "kind": "item",
+            "key": "paralyze-heal",
+            "label": "Paralyze Heal",
+            "id": 5
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Confirm you picked up the Silph Scope and earned the Rainbow Badge and TM19. Return to Lavender through the Route 7–8 tunnel, or give Tea to a guard and cross Saffron. Chapter 6 continues through Pokémon Tower, the Marowak ghost and Mr. Fuji’s rescue."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Kanto_Route_16"
+    ]
+  },
+  {
+    "gameVersion": "firered",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Pokémon Tower: Marowak and the Poké Flute",
+    "description": "Use the Silph Scope, rescue Mr. Fuji, and wake the Snorlax blocking the road.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Bring the Silph Scope to Pokémon Tower, defeat the Marowak spirit on 6F, clear Team Rocket from 7F, and receive the Poké Flute from Mr. Fuji."
+      },
+      {
+        "heading": "1. Return to Lavender Town",
+        "text": "Leave Celadon via Saffron and Route 8 if you have handed over the Tea. If Saffron’s gates are still closed, use the tunnel between Route 7 and Route 8. Heal at Lavender’s Pokémon Center and check your Bag for the Silph Scope before entering the tower on the east side of town.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "silph-scope",
+            "label": "Silph Scope",
+            "id": 542
+          }
+        ]
+      },
+      {
+        "heading": "2. Rival battle on 2F",
+        "text": "If you already beat your rival on your earlier visit, continue to 3F. Otherwise, he always has level 25 Pidgeotto and level 20 Kadabra. If you chose Bulbasaur, he also brings level 23 Exeggcute, level 22 Gyarados and level 25 Charmeleon. With Charmander, he has level 23 Growlithe, level 22 Exeggcute and level 25 Wartortle. With Squirtle, he has level 23 Gyarados, level 22 Growlithe and level 25 Ivysaur. Winning pays ₽900. Electric attacks are especially useful against Gyarados, whose Intimidate can weaken your active Pokémon’s physical attacks.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pidgeotto",
+            "label": "Pidgeotto",
+            "id": 17
+          },
+          {
+            "kind": "pokemon",
+            "key": "kadabra",
+            "label": "Kadabra",
+            "id": 64
+          },
+          {
+            "kind": "pokemon",
+            "key": "exeggcute",
+            "label": "Exeggcute",
+            "id": 102
+          },
+          {
+            "kind": "pokemon",
+            "key": "gyarados",
+            "label": "Gyarados",
+            "id": 130
+          },
+          {
+            "kind": "pokemon",
+            "key": "charmeleon",
+            "label": "Charmeleon",
+            "id": 5
+          },
+          {
+            "kind": "pokemon",
+            "key": "growlithe",
+            "label": "Growlithe",
+            "id": 58
+          },
+          {
+            "kind": "pokemon",
+            "key": "wartortle",
+            "label": "Wartortle",
+            "id": 8
+          },
+          {
+            "kind": "pokemon",
+            "key": "ivysaur",
+            "label": "Ivysaur",
+            "id": 2
+          },
+          {
+            "kind": "ability",
+            "key": "intimidate",
+            "label": "Intimidate",
+            "id": 19
+          }
+        ]
+      },
+      {
+        "heading": "3. Floors 3F–5F and healing",
+        "text": "Take the Escape Rope by the north wall on 3F and pass the Channelers to reach 4F. On 4F, the Elixir is west of the stairs from 3F, the Awakening is in the middle, and the Great Ball is by the south wall. Take the west staircase. Step into the protected area in the middle of 5F to heal the whole party. Collect its Cleanse Tag and the optional Nugget near the south wall before using the east staircase. Return to the healing area if the team is running low on HP or PP.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "pokemon-tower-3f",
+            "label": "Pokémon Tower 3F"
+          },
+          {
+            "kind": "location",
+            "key": "pokemon-tower-4f",
+            "label": "Pokémon Tower 4F"
+          },
+          {
+            "kind": "location",
+            "key": "pokemon-tower-5f",
+            "label": "Pokémon Tower 5F"
+          },
+          {
+            "kind": "item",
+            "key": "escape-rope",
+            "label": "Escape Rope",
+            "id": 76
+          },
+          {
+            "kind": "item",
+            "key": "elixir",
+            "label": "Elixir",
+            "id": 27
+          },
+          {
+            "kind": "item",
+            "key": "awakening",
+            "label": "Awakening",
+            "id": 8
+          },
+          {
+            "kind": "item",
+            "key": "great-ball",
+            "label": "Great Ball",
+            "id": 6
+          },
+          {
+            "kind": "item",
+            "key": "nugget",
+            "label": "Nugget",
+            "id": 70
+          },
+          {
+            "kind": "item",
+            "key": "cleanse-tag",
+            "label": "Cleanse Tag",
+            "id": 201
+          }
+        ]
+      },
+      {
+        "heading": "Wild Pokémon in the tower",
+        "text": "With the Silph Scope, both versions reveal the same wild encounters. The Gastly/Cubone/Haunter rates are 90/9/1% on 3F, 86/9/5% on 4F–5F, 85/9/6% on 6F, and 75/10/15% on 7F. Look on 7F for the highest Haunter encounter rate. Gastly and Haunter have Levitate, so avoid Ground attacks. Normal and Fighting moves normally fail against Ghost Pokémon.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "gastly",
+            "label": "Gastly",
+            "id": 92
+          },
+          {
+            "kind": "pokemon",
+            "key": "haunter",
+            "label": "Haunter",
+            "id": 93
+          },
+          {
+            "kind": "pokemon",
+            "key": "cubone",
+            "label": "Cubone",
+            "id": 104
+          },
+          {
+            "kind": "ability",
+            "key": "levitate",
+            "label": "Levitate",
+            "id": 78
+          }
+        ]
+      },
+      {
+        "heading": "4. The Marowak spirit on 6F",
+        "text": "The X Accuracy is southwest of the stairs from 5F. Pass the Channelers and look in the west-central area for the Rare Candy. Approach the south staircase to 7F to meet the ghost. The Silph Scope reveals a level 30 Ground-type Marowak with Headbutt, Leer, Focus Energy and Bonemerang. Defeat this spirit to clear the stairs; it cannot be caught. Use Water or Grass attacks and keep Pokémon weak to Ground away from Bonemerang.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "pokemon-tower-6f",
+            "label": "Pokémon Tower 6F"
+          },
+          {
+            "kind": "pokemon",
+            "key": "marowak",
+            "label": "Marowak",
+            "id": 105,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "silph-scope",
+            "label": "Silph Scope",
+            "id": 542
+          },
+          {
+            "kind": "item",
+            "key": "x-accuracy",
+            "label": "X Accuracy",
+            "id": 92
+          },
+          {
+            "kind": "item",
+            "key": "rare-candy",
+            "label": "Rare Candy",
+            "id": 1
+          },
+          {
+            "kind": "move",
+            "key": "bonemerang",
+            "label": "Bonemerang",
+            "id": 571
+          },
+          {
+            "kind": "move",
+            "key": "headbutt",
+            "label": "Headbutt",
+            "id": 83
+          }
+        ]
+      },
+      {
+        "heading": "5. Team Rocket on 7F and the Poké Flute",
+        "text": "Climb the last stair and beat the three Rockets. The first has two Zubat and a Golbat at level 25. The second has level 26 Koffing and Drowzee. The last has Zubat, Rattata, Raticate and Zubat at level 23. Talk to Mr. Fuji afterward to return to the Volunteer Pokémon House with him. Speak to him there again for the Poké Flute.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "pokemon-tower-7f",
+            "label": "Pokémon Tower 7F"
+          },
+          {
+            "kind": "pokemon",
+            "key": "zubat",
+            "label": "Zubat",
+            "id": 41
+          },
+          {
+            "kind": "pokemon",
+            "key": "golbat",
+            "label": "Golbat",
+            "id": 42
+          },
+          {
+            "kind": "pokemon",
+            "key": "koffing",
+            "label": "Koffing",
+            "id": 109
+          },
+          {
+            "kind": "pokemon",
+            "key": "drowzee",
+            "label": "Drowzee",
+            "id": 96
+          },
+          {
+            "kind": "pokemon",
+            "key": "rattata",
+            "label": "Rattata",
+            "id": 19
+          },
+          {
+            "kind": "pokemon",
+            "key": "raticate",
+            "label": "Raticate",
+            "id": 20
+          },
+          {
+            "kind": "item",
+            "key": "poke-flute",
+            "label": "Poké Flute",
+            "id": 549
+          }
+        ]
+      },
+      {
+        "heading": "6. Open a southern route and optionally catch Snorlax",
+        "text": "Use the Poké Flute on the Snorlax on Route 12 south of Lavender or Route 16 west of Celadon. Both are level 30, hold a Chesto Berry, and know Headbutt, Yawn, Rest and Snore. Save before interacting if you want to catch one. Rest can refill its HP, and the Chesto Berry wakes it when triggered, so bring spare balls and healing items. Catch or defeat the one blocking your chosen path. You only need one route open to continue toward Fuchsia; the Route 16 Cycling Road also requires a Bicycle.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-12-area",
+            "label": "Route 12"
+          },
+          {
+            "kind": "location",
+            "key": "kanto-route-16-area",
+            "label": "Route 16"
+          },
+          {
+            "kind": "pokemon",
+            "key": "snorlax",
+            "label": "Snorlax",
+            "id": 143
+          },
+          {
+            "kind": "ability",
+            "key": "immunity",
+            "label": "Immunity",
+            "id": 111
+          },
+          {
+            "kind": "ability",
+            "key": "thick-fat",
+            "label": "Thick Fat",
+            "id": 70
+          },
+          {
+            "kind": "item",
+            "key": "chesto-berry",
+            "label": "Chesto Berry",
+            "id": 129
+          },
+          {
+            "kind": "item",
+            "key": "leftovers",
+            "label": "Leftovers",
+            "id": 229
+          },
+          {
+            "kind": "move",
+            "key": "rest",
+            "label": "Rest",
+            "id": 55
+          },
+          {
+            "kind": "move",
+            "key": "yawn",
+            "label": "Yawn",
+            "id": 206
+          },
+          {
+            "kind": "move",
+            "key": "snore",
+            "label": "Snore",
+            "id": 53
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Confirm you defeated Marowak, rescued Mr. Fuji and received the Poké Flute at his house. Stock up and choose Route 12 or Route 16. Chapter 7 follows the southern route to Fuchsia, the Safari Zone and Koga’s Gym."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10"
+    ]
   }
 ]

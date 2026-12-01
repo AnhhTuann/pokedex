@@ -106,7 +106,8 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
   onSelect?: (id: number) => void;
 }) {
   const reduced = useReducedMotion();
-  const sourceId = pokemon.canonicalId ?? pokemon.id;
+  const publicId = pokemon.canonicalId ?? pokemon.id;
+  const sourceId = pokemon.sourcePokemonId ?? publicId;
   const metadata = usePokeResource<PokemonMetadata>(`pokemon/${sourceId}/`);
   const [tab, setTab] = useState<Tab>('Overview');
   const tabsId = useId();
@@ -220,8 +221,8 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
               {!!pokemon.stats?.length && <StatsSection stats={pokemon.stats} />}
               {!!pokemon.types.length && <Matchups types={pokemon.types} />}
             </>}
-            {active === 'Evolution' && <EvolutionChain evolutions={evolutions} speciesId={speciesId} currentId={pokemon.id} shiny={shiny} onSelect={onSelect} />}
-            {active === 'Moves' && <MoveList pokemonId={sourceId} moves={pokemon.moves ?? []} metadata={metadata.data} metadataLoading={metadata.loading}
+            {active === 'Evolution' && <EvolutionChain conditions={pokemon.evolutionConditions} evolutions={evolutions} speciesId={speciesId} currentId={pokemon.id} shiny={shiny} onSelect={onSelect} />}
+            {active === 'Moves' && <MoveList pokemonId={publicId} moves={pokemon.moves ?? []} metadata={metadata.data} metadataLoading={metadata.loading}
               versions={pokemon.gameVersions ?? []} version={version} onVersion={onVersion} />}
             {active === 'Locations' && <LocationList id={sourceId} locations={pokemon.locations ?? []} versions={pokemon.gameVersions ?? []}
               version={version} onVersion={onVersion} />}
