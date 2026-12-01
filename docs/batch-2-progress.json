@@ -12759,12 +12759,36 @@
         "language": "en",
         "chapterTitle": "Chapter 3: Gym 2 - Cascade Badge",
         "order": 3,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "9bc1c2881058214c04201ce94bea2565746a5748501542e477881b23e0b0083e",
         "headings": 3,
         "hasSummary": false,
         "hasCover": false,
-        "images": 2
+        "images": 2,
+        "batch2d": {
+          "reviewedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_4",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://pokemondb.net/location/kanto-mt-moon"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftStatus": "fact-checked-and-import-validated",
+          "applicationState": "pending-explicit-approval",
+          "existingContentSha256": "9bc1c2881058214c04201ce94bea2565746a5748501542e477881b23e0b0083e",
+          "draftContentSha256": "a0794df16f4a3af434ef1e4112ea9172426ec5b3f6b5d66d8be2d7373094133f",
+          "missingSections": [
+            "Route 3 trainers and encounters",
+            "Precise cave route and optional branches",
+            "Bill and ticket progression"
+          ],
+          "proposedCorrections": [
+            "Scope encounter differences to each version",
+            "Keep Misty and rival teams separate",
+            "Require fossil choice before leaving Mt. Moon"
+          ]
+        }
       },
       {
         "id": 203,
@@ -13028,12 +13052,36 @@
         "language": "vi",
         "chapterTitle": "Phần 3: Huy hiệu 2 - Cascade Badge",
         "order": 3,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "c284603f6c678788ec1848b93a683a69b2bb3dc325b2ab66b895ca11c241d933",
         "headings": 4,
         "hasSummary": false,
         "hasCover": false,
-        "images": 6
+        "images": 6,
+        "batch2d": {
+          "reviewedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_4",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://pokemondb.net/location/kanto-mt-moon"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftStatus": "fact-checked-and-import-validated",
+          "applicationState": "pending-explicit-approval",
+          "existingContentSha256": "c284603f6c678788ec1848b93a683a69b2bb3dc325b2ab66b895ca11c241d933",
+          "draftContentSha256": "93be014382abd10f2d47b4f6ad37f964751537a0afead3a96ffb586e84426400",
+          "missingSections": [
+            "Route 3 trainers and encounters",
+            "Precise cave route and optional branches",
+            "Bill and ticket progression"
+          ],
+          "proposedCorrections": [
+            "Scope encounter differences to each version",
+            "Keep Misty and rival teams separate",
+            "Require fossil choice before leaving Mt. Moon"
+          ]
+        }
       },
       {
         "id": 204,
@@ -13687,12 +13735,36 @@
         "language": "en",
         "chapterTitle": "Chapter 3: Gym 2 - Cascade Badge",
         "order": 3,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "9bc1c2881058214c04201ce94bea2565746a5748501542e477881b23e0b0083e",
         "headings": 3,
         "hasSummary": false,
         "hasCover": false,
-        "images": 2
+        "images": 2,
+        "batch2d": {
+          "reviewedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_4",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://pokemondb.net/location/kanto-mt-moon"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftStatus": "fact-checked-and-import-validated",
+          "applicationState": "pending-explicit-approval",
+          "existingContentSha256": "9bc1c2881058214c04201ce94bea2565746a5748501542e477881b23e0b0083e",
+          "draftContentSha256": "9388b85c800fbe9c992a1c1f0209d183154373b80ac747039ac5616fc1655eb7",
+          "missingSections": [
+            "Route 3 trainers and encounters",
+            "Precise cave route and optional branches",
+            "Bill and ticket progression"
+          ],
+          "proposedCorrections": [
+            "Scope encounter differences to each version",
+            "Keep Misty and rival teams separate",
+            "Require fossil choice before leaving Mt. Moon"
+          ]
+        }
       },
       {
         "id": 295,
@@ -13956,12 +14028,36 @@
         "language": "vi",
         "chapterTitle": "Phần 3: Huy hiệu 2 - Cascade Badge",
         "order": 3,
-        "status": "unverified",
+        "status": "needs-correction",
         "contentHash": "c284603f6c678788ec1848b93a683a69b2bb3dc325b2ab66b895ca11c241d933",
         "headings": 4,
         "hasSummary": false,
         "hasCover": false,
-        "images": 6
+        "images": 6,
+        "batch2d": {
+          "reviewedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_4",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://pokemondb.net/location/kanto-mt-moon"
+          ],
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftStatus": "fact-checked-and-import-validated",
+          "applicationState": "pending-explicit-approval",
+          "existingContentSha256": "c284603f6c678788ec1848b93a683a69b2bb3dc325b2ab66b895ca11c241d933",
+          "draftContentSha256": "7063736003f904516f448543cabaec44b3c9c9a7d5ae7bd8e6a3496524d5a96e",
+          "missingSections": [
+            "Route 3 trainers and encounters",
+            "Precise cave route and optional branches",
+            "Bill and ticket progression"
+          ],
+          "proposedCorrections": [
+            "Scope encounter differences to each version",
+            "Keep Misty and rival teams separate",
+            "Require fossil choice before leaving Mt. Moon"
+          ]
+        }
       },
       {
         "id": 296,
@@ -14926,8 +15022,8 @@
         "images": 0
       }
     ],
-    "factualReviewCount": 8,
-    "importPlansCreated": 8,
+    "factualReviewCount": 12,
+    "importPlansCreated": 24,
     "browserSmoke": {
       "checkedAt": "2026-12-01",
       "scopes": 12,
@@ -15026,27 +15122,80 @@
           "sandboxRerunCreated": 0
         }
       ]
+    },
+    "batch2d": {
+      "chapter": 3,
+      "verifiedDrafts": 4,
+      "applicationApprovalsPending": 12,
+      "applicationImports": 0,
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "cmsId": 202,
+          "appendDryRunSha256": "bcbbe3fd65d055d862c01d37003cc274ef356263c98d4728ecaed31435ba6672",
+          "reviewDryRunSha256": "2193c01e48e4ffabe5800f0f514eb966f6d18c945f8382088be0e6269d6b037d",
+          "earlierChaptersReviewSha256": "bf18e5e1b8eabee9e2712019c1daac93f23b1a66b55110811b4fdb8739a22cec",
+          "sandboxDryRunSha256": "741dfe8a0210e3ee384c1b78ecc95e93ee93d64232a04b0d139d6efb1754e27d",
+          "sandboxCreated": 1,
+          "sandboxRerunCreated": 0
+        },
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "cmsId": 201,
+          "appendDryRunSha256": "21ed861b1289f02c779a1c58982fdee8ec22f364ba779832cf79d01a89eec442",
+          "reviewDryRunSha256": "3c2537229c4e51ae194e82c85d13d0e965f5c5fdd6987a351894fa1d98fd2b7a",
+          "earlierChaptersReviewSha256": "b99474d9e8d9c630d545fd27b38c9af8b406311bc26ca2e6a3046b78969e89b0",
+          "sandboxDryRunSha256": "64769f7522b030c2d305284d734e3530fb24970204756a620fae2eacd331c5c5",
+          "sandboxCreated": 1,
+          "sandboxRerunCreated": 0
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "cmsId": 294,
+          "appendDryRunSha256": "d61f97410626139a0594136428038bffa4109af4fc31c2b5e977ead806d27892",
+          "reviewDryRunSha256": "16876297868f15b0c44cbca606b5113614c7ec44db2b9dfb2fcf931c00b990da",
+          "earlierChaptersReviewSha256": "a0b111521ebf4fc65d421d83a78110d3e2836ac720441a2766bbe1ae0bd6b5a6",
+          "sandboxDryRunSha256": "08b3efcb9d5b7d432d33362d6c497193c1774e8cc12188fb9b04add1377ed4fe",
+          "sandboxCreated": 1,
+          "sandboxRerunCreated": 0
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "cmsId": 293,
+          "appendDryRunSha256": "5b732361267b3161f589a5dd8557c90b082842819578b1701b91c62a6f55f3c3",
+          "reviewDryRunSha256": "0da21c37501416978d978ccc90831dcef52ae2e4c68fbfae320c319c983a779c",
+          "earlierChaptersReviewSha256": "fc5ba9fd92a9bf7e4b3d49b26a8202d70b11d751212447c2f1cd32d1598ad557",
+          "sandboxDryRunSha256": "9aa322e617814f34c0ffa7d8a50636506de91ed849218c2c41a419d5c73d8fe9",
+          "sandboxCreated": 1,
+          "sandboxRerunCreated": 0
+        }
+      ],
+      "chromiumVerifiedDrafts": 4
     }
   },
   "continuation": {
-    "abilities": "Verify backfill and eventual read switch for slot and hidden assignment model. Resolve the 3 legacy aliases through canonical records. Keep 9 unmatched forms pending verified scoped assignments.",
+    "abilities": "Preview has 314 abilities and 527 snapshot assignments. Nine unverified forms remain empty; verify per-game assignment applicability before adding scoped rows.",
     "move": "Incremental imports implemented and tested for the 36 verified catalog entries. Review held entries separately and keep raw snapshot learnset groups out of inferred availability.",
-    "item": "Next dataset: 222 pinned item candidates. Resolve snapshot cost versus live cost, verify pocket, version scope, and sprites, and implement create-only imports.",
+    "item": "221 verified items imported into preview. Strange Ball is excluded as a transfer marker. Reconcile 90 positive snapshot prices with version-specific purchase evidence before storing prices.",
     "encounter": "39067 rows lack all four metadata fields. Verify source slot and version mapping before backfill.",
     "walkthrough": {
       "nextGame": "firered",
-      "nextMilestone": "Route 3 through Mt. Moon and Cerulean City",
-      "existingOrder": 3,
+      "nextMilestone": "Route 5–6, Vermilion, S.S. Anne and Lt. Surge",
+      "existingOrder": 4,
       "languages": [
         "vi",
         "en"
       ],
-      "verifiedDrafts": 8,
+      "verifiedDrafts": 12,
       "applicationImports": 0,
-      "dryRunReports": 8,
+      "dryRunReports": 24,
       "remainingExistingPositionsPerLanguage": {
-        "firered": 13,
-        "leafgreen": 13
+        "firered": 12,
+        "leafgreen": 12
       },
       "emeraldEnglishMissingOrders": [
         3,
@@ -15059,7 +15208,8 @@
         10,
         11
       ]
-    }
+    },
+    "canonical": "Three legacy Mega aliases work in preview. Allocate stable public identities for Togedemaru Totem and Pikachu World Cap while retaining their collided legacy URLs."
   },
   "moves": {
     "checkedAt": "2026-12-01",
@@ -15941,5 +16091,2655 @@
       "add G-Max source with stable IDs",
       "implement versioned learnset storage"
     ]
+  },
+  "items": {
+    "checkedAt": "2026-12-01",
+    "snapshotRevision": "de6760be38b60a3024f1d9054330ff265f0dc619",
+    "spriteRevision": "97d1af6e69e0ca7b988526c1722d4e7f63ab5790",
+    "applicationDryRunSha256": "b7c1aa4eb9aded3d62c9025cbc675e648ba92f5a41cbc4af1d504503d70df7ba",
+    "previewDryRunSha256": "a1a36a104beb9532e4833247fe7c9919a089b13e541b7a47584f5b79d4800a8d",
+    "candidatesChecked": 222,
+    "proposedCreates": 221,
+    "classes": {
+      "berry": 1,
+      "evolution": 7,
+      "game-specific": 84,
+      "held-item": 4,
+      "key-item": 3,
+      "medicine": 7,
+      "mega-stone": 45,
+      "poke-ball": 10,
+      "story-event": 2,
+      "tm-hm": 58,
+      "transfer-marker": 1
+    },
+    "priceStates": {
+      "source-disagreement": 90,
+      "unpriced-or-unknown": 132
+    },
+    "validLocalWebp": 61,
+    "validPinnedPng": 222,
+    "liveEffectAvailable": 1,
+    "preview": {
+      "before": 2000,
+      "created": 221,
+      "kept": 0,
+      "after": 2221
+    },
+    "previewRerunCreated": 0,
+    "applicationImported": false,
+    "candidates": [
+      {
+        "sourceId": 2057,
+        "slug": "pink-cup",
+        "officialName": "Pink Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2058,
+        "slug": "blue-cup",
+        "officialName": "Blue Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2059,
+        "slug": "yellow-cup",
+        "officialName": "Yellow Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2060,
+        "slug": "pikachu-cup",
+        "officialName": "Pikachu Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2061,
+        "slug": "eevee-cup",
+        "officialName": "Eevee Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2062,
+        "slug": "slowpoke-cup",
+        "officialName": "Slowpoke Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2063,
+        "slug": "silver-cup",
+        "officialName": "Silver Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2064,
+        "slug": "exercise-ball",
+        "officialName": "Exercise Ball",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2065,
+        "slug": "plaid-tablecloth-y",
+        "officialName": "Plaid Tablecloth (Y)",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2066,
+        "slug": "plaid-tablecloth-b",
+        "officialName": "Plaid Tablecloth (B)",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2067,
+        "slug": "plaid-tablecloth-r",
+        "officialName": "Plaid Tablecloth (R)",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2068,
+        "slug": "bw-grass-tablecloth",
+        "officialName": "B&W Grass Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2069,
+        "slug": "battle-tablecloth",
+        "officialName": "Battle Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2070,
+        "slug": "monstrous-tablecloth",
+        "officialName": "Monstrous Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2071,
+        "slug": "striped-tablecloth",
+        "officialName": "Striped Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2072,
+        "slug": "diamond-tablecloth",
+        "officialName": "Diamond Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2073,
+        "slug": "polka-dot-tablecloth",
+        "officialName": "Polka-Dot Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2074,
+        "slug": "lilac-tablecloth",
+        "officialName": "Lilac Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2075,
+        "slug": "mint-tablecloth",
+        "officialName": "Mint Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2076,
+        "slug": "peach-tablecloth",
+        "officialName": "Peach Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2077,
+        "slug": "yellow-tablecloth",
+        "officialName": "Yellow Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2078,
+        "slug": "blue-tablecloth",
+        "officialName": "Blue Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2079,
+        "slug": "pink-tablecloth",
+        "officialName": "Pink Tablecloth",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2080,
+        "slug": "gold-bottle",
+        "officialName": "Gold Bottle",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2081,
+        "slug": "bronze-bottle",
+        "officialName": "Bronze Bottle",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2082,
+        "slug": "gold-cup",
+        "officialName": "Gold Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2083,
+        "slug": "bronze-cup",
+        "officialName": "Bronze Cup",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2084,
+        "slug": "green-poke-ball-pick",
+        "officialName": "Green Poké Ball Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2085,
+        "slug": "red-poke-ball-pick",
+        "officialName": "Red Poké Ball Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2086,
+        "slug": "party-sparkler-pick",
+        "officialName": "Party Sparkler Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2087,
+        "slug": "heroic-sword-pick",
+        "officialName": "Heroic Sword Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2088,
+        "slug": "magical-star-pick",
+        "officialName": "Magical Star Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2089,
+        "slug": "magical-heart-pick",
+        "officialName": "Magical Heart Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2090,
+        "slug": "parasol-pick",
+        "officialName": "Parasol Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2091,
+        "slug": "blue-sky-flower-pick",
+        "officialName": "Blue-Sky Flower Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2092,
+        "slug": "sunset-flower-pick",
+        "officialName": "Sunset Flower Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2093,
+        "slug": "sunrise-flower-pick",
+        "officialName": "Sunrise Flower Pick",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2094,
+        "slug": "blue-dish",
+        "officialName": "Blue Dish",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2095,
+        "slug": "green-dish",
+        "officialName": "Green Dish",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2096,
+        "slug": "orange-dish",
+        "officialName": "Orange Dish",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2097,
+        "slug": "red-dish",
+        "officialName": "Red Dish",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2098,
+        "slug": "white-dish",
+        "officialName": "White Dish",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2099,
+        "slug": "yellow-dish",
+        "officialName": "Yellow Dish",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2100,
+        "slug": "roto-stick",
+        "officialName": "Roto-Stick",
+        "classification": "key-item",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2101,
+        "slug": "teal-style-card",
+        "officialName": "Teal Style Card",
+        "classification": "key-item",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2102,
+        "slug": "teal-mask",
+        "officialName": "Teal Mask",
+        "classification": "story-event",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2103,
+        "slug": "glimmering-charm",
+        "officialName": "Glimmering Charm",
+        "classification": "key-item",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2104,
+        "slug": "crystal-cluster",
+        "officialName": "Crystal Cluster",
+        "classification": "story-event",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2105,
+        "slug": "fairy-feather",
+        "officialName": "Fairy Feather",
+        "classification": "held-item",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2106,
+        "slug": "wellspring-mask",
+        "officialName": "Wellspring Mask",
+        "classification": "held-item",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2107,
+        "slug": "hearthflame-mask",
+        "officialName": "Hearthflame Mask",
+        "classification": "held-item",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2108,
+        "slug": "cornerstone-mask",
+        "officialName": "Cornerstone Mask",
+        "classification": "held-item",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2109,
+        "slug": "syrupy-apple",
+        "officialName": "Syrupy Apple",
+        "classification": "evolution",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2110,
+        "slug": "unremarkable-teacup",
+        "officialName": "Unremarkable Teacup",
+        "classification": "evolution",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2111,
+        "slug": "masterpiece-teacup",
+        "officialName": "Masterpiece Teacup",
+        "classification": "evolution",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2112,
+        "slug": "health-mochi",
+        "officialName": "Health Mochi",
+        "classification": "medicine",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2113,
+        "slug": "muscle-mochi",
+        "officialName": "Muscle Mochi",
+        "classification": "medicine",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2114,
+        "slug": "resist-mochi",
+        "officialName": "Resist Mochi",
+        "classification": "medicine",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2115,
+        "slug": "genius-mochi",
+        "officialName": "Genius Mochi",
+        "classification": "medicine",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2116,
+        "slug": "clever-mochi",
+        "officialName": "Clever Mochi",
+        "classification": "medicine",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2117,
+        "slug": "swift-mochi",
+        "officialName": "Swift Mochi",
+        "classification": "medicine",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2118,
+        "slug": "fresh-start-mochi",
+        "officialName": "Fresh-Start Mochi",
+        "classification": "medicine",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2119,
+        "slug": "ekans-fang",
+        "officialName": "Ekans Fang",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2120,
+        "slug": "sandshrew-claw",
+        "officialName": "Sandshrew Claw",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2121,
+        "slug": "cleffa-fur",
+        "officialName": "Cleffa Fur",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2122,
+        "slug": "vulpix-fur",
+        "officialName": "Vulpix Fur",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2123,
+        "slug": "poliwag-slime",
+        "officialName": "Poliwag Slime",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2124,
+        "slug": "bellsprout-vine",
+        "officialName": "Bellsprout Vine",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2125,
+        "slug": "geodude-fragment",
+        "officialName": "Geodude Fragment",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2126,
+        "slug": "koffing-gas",
+        "officialName": "Koffing Gas",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2127,
+        "slug": "munchlax-fang",
+        "officialName": "Munchlax Fang",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2128,
+        "slug": "sentret-fur",
+        "officialName": "Sentret Fur",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2129,
+        "slug": "hoothoot-feather",
+        "officialName": "Hoothoot Feather",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2130,
+        "slug": "spinarak-thread",
+        "officialName": "Spinarak Thread",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2131,
+        "slug": "aipom-hair",
+        "officialName": "Aipom Hair",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2132,
+        "slug": "yanma-spike",
+        "officialName": "Yanma Spike",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2133,
+        "slug": "gligar-fang",
+        "officialName": "Gligar Fang",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2134,
+        "slug": "slugma-lava",
+        "officialName": "Slugma Lava",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2135,
+        "slug": "swinub-hair",
+        "officialName": "Swinub Hair",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2136,
+        "slug": "poochyena-fang",
+        "officialName": "Poochyena Fang",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2137,
+        "slug": "lotad-leaf",
+        "officialName": "Lotad Leaf",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2138,
+        "slug": "seedot-stem",
+        "officialName": "Seedot Stem",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2139,
+        "slug": "nosepass-fragment",
+        "officialName": "Nosepass Fragment",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2140,
+        "slug": "volbeat-fluid",
+        "officialName": "Volbeat Fluid",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2141,
+        "slug": "illumise-fluid",
+        "officialName": "Illumise Fluid",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2142,
+        "slug": "corphish-shell",
+        "officialName": "Corphish Shell",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2143,
+        "slug": "feebas-scales",
+        "officialName": "Feebas Scales",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2144,
+        "slug": "duskull-fragment",
+        "officialName": "Duskull Fragment",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2145,
+        "slug": "chingling-fragment",
+        "officialName": "Chingling Fragment",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2146,
+        "slug": "timburr-sweat",
+        "officialName": "Timburr Sweat",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2147,
+        "slug": "sewaddle-leaf",
+        "officialName": "Sewaddle Leaf",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2148,
+        "slug": "ducklett-feather",
+        "officialName": "Ducklett Feather",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2149,
+        "slug": "litwick-soot",
+        "officialName": "Litwick Soot",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2150,
+        "slug": "mienfoo-claw",
+        "officialName": "Mienfoo Claw",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2151,
+        "slug": "vullaby-feather",
+        "officialName": "Vullaby Feather",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2152,
+        "slug": "carbink-jewel",
+        "officialName": "Carbink Jewel",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2153,
+        "slug": "phantump-twig",
+        "officialName": "Phantump Twig",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2154,
+        "slug": "grubbin-thread",
+        "officialName": "Grubbin Thread",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2155,
+        "slug": "cutiefly-powder",
+        "officialName": "Cutiefly Powder",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2156,
+        "slug": "jangmo-o-scales",
+        "officialName": "Jangmo-o Scales",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2157,
+        "slug": "cramorant-down",
+        "officialName": "Cramorant Down",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2158,
+        "slug": "morpeko-snack",
+        "officialName": "Morpeko Snack",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2159,
+        "slug": "poltchageist-powder",
+        "officialName": "Poltchageist Powder",
+        "classification": "game-specific",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2160,
+        "slug": "linking-cord",
+        "officialName": "Linking Cord",
+        "classification": "evolution",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2161,
+        "slug": "tm172",
+        "officialName": "TM172",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2162,
+        "slug": "tm173",
+        "officialName": "TM173",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2163,
+        "slug": "tm174",
+        "officialName": "TM174",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2164,
+        "slug": "tm175",
+        "officialName": "TM175",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2165,
+        "slug": "tm176",
+        "officialName": "TM176",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2166,
+        "slug": "tm177",
+        "officialName": "TM177",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2167,
+        "slug": "tm178",
+        "officialName": "TM178",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2168,
+        "slug": "tm179",
+        "officialName": "TM179",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2169,
+        "slug": "tm180",
+        "officialName": "TM180",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2170,
+        "slug": "tm181",
+        "officialName": "TM181",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2171,
+        "slug": "tm182",
+        "officialName": "TM182",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2172,
+        "slug": "tm183",
+        "officialName": "TM183",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2173,
+        "slug": "tm184",
+        "officialName": "TM184",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2174,
+        "slug": "tm185",
+        "officialName": "TM185",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2175,
+        "slug": "tm186",
+        "officialName": "TM186",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2176,
+        "slug": "tm187",
+        "officialName": "TM187",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2177,
+        "slug": "tm188",
+        "officialName": "TM188",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2178,
+        "slug": "tm189",
+        "officialName": "TM189",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2179,
+        "slug": "tm190",
+        "officialName": "TM190",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2180,
+        "slug": "tm191",
+        "officialName": "TM191",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2181,
+        "slug": "tm192",
+        "officialName": "TM192",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2182,
+        "slug": "tm193",
+        "officialName": "TM193",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2183,
+        "slug": "tm194",
+        "officialName": "TM194",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2184,
+        "slug": "tm195",
+        "officialName": "TM195",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2185,
+        "slug": "tm196",
+        "officialName": "TM196",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2186,
+        "slug": "tm197",
+        "officialName": "TM197",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2187,
+        "slug": "tm198",
+        "officialName": "TM198",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2188,
+        "slug": "tm199",
+        "officialName": "TM199",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2189,
+        "slug": "tm200",
+        "officialName": "TM200",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2190,
+        "slug": "tm201",
+        "officialName": "TM201",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-teal-mask",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2191,
+        "slug": "tm202",
+        "officialName": "TM202",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2192,
+        "slug": "tm203",
+        "officialName": "TM203",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2193,
+        "slug": "tm204",
+        "officialName": "TM204",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2194,
+        "slug": "tm205",
+        "officialName": "TM205",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2195,
+        "slug": "tm206",
+        "officialName": "TM206",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2196,
+        "slug": "tm207",
+        "officialName": "TM207",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2197,
+        "slug": "tm208",
+        "officialName": "TM208",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2198,
+        "slug": "tm209",
+        "officialName": "TM209",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2199,
+        "slug": "tm210",
+        "officialName": "TM210",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2200,
+        "slug": "tm211",
+        "officialName": "TM211",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2201,
+        "slug": "tm212",
+        "officialName": "TM212",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2202,
+        "slug": "tm213",
+        "officialName": "TM213",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2203,
+        "slug": "tm214",
+        "officialName": "TM214",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2204,
+        "slug": "tm215",
+        "officialName": "TM215",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2205,
+        "slug": "tm216",
+        "officialName": "TM216",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2206,
+        "slug": "tm217",
+        "officialName": "TM217",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2207,
+        "slug": "tm218",
+        "officialName": "TM218",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2208,
+        "slug": "tm219",
+        "officialName": "TM219",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2209,
+        "slug": "tm220",
+        "officialName": "TM220",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2210,
+        "slug": "tm221",
+        "officialName": "TM221",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2211,
+        "slug": "tm222",
+        "officialName": "TM222",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2212,
+        "slug": "tm223",
+        "officialName": "TM223",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2213,
+        "slug": "tm224",
+        "officialName": "TM224",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2214,
+        "slug": "tm225",
+        "officialName": "TM225",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2215,
+        "slug": "tm226",
+        "officialName": "TM226",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2216,
+        "slug": "tm227",
+        "officialName": "TM227",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2217,
+        "slug": "tm228",
+        "officialName": "TM228",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2218,
+        "slug": "tm229",
+        "officialName": "TM229",
+        "classification": "tm-hm",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2219,
+        "slug": "lastrange-ball",
+        "officialName": "Strange Ball",
+        "classification": "transfer-marker",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": false
+        },
+        "status": "held"
+      },
+      {
+        "sourceId": 2220,
+        "slug": "lapoke-ball",
+        "officialName": "Poké Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2221,
+        "slug": "lagreat-ball",
+        "officialName": "Great Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2222,
+        "slug": "laultra-ball",
+        "officialName": "Ultra Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2223,
+        "slug": "laheavy-ball",
+        "officialName": "Heavy Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2224,
+        "slug": "laleaden-ball",
+        "officialName": "Leaden Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2225,
+        "slug": "lagigaton-ball",
+        "officialName": "Gigaton Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2226,
+        "slug": "lafeather-ball",
+        "officialName": "Feather Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2227,
+        "slug": "lawing-ball",
+        "officialName": "Wing Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2228,
+        "slug": "lajet-ball",
+        "officialName": "Jet Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2229,
+        "slug": "laorigin-ball",
+        "officialName": "Origin Ball",
+        "classification": "poke-ball",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2230,
+        "slug": "black-augurite",
+        "officialName": "Black Augurite",
+        "classification": "evolution",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2231,
+        "slug": "peat-block",
+        "officialName": "Peat Block",
+        "classification": "evolution",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2232,
+        "slug": "metal-alloy",
+        "officialName": "Metal Alloy",
+        "classification": "evolution",
+        "scope": {
+          "game": "scarlet-violet",
+          "expansion": "the-indigo-disk",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2233,
+        "slug": "clefablite",
+        "officialName": "Clefablite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2234,
+        "slug": "victreebelite",
+        "officialName": "Victreebelite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2235,
+        "slug": "starminite",
+        "officialName": "Starminite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2236,
+        "slug": "dragoninite",
+        "officialName": "Dragoninite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2237,
+        "slug": "meganiumite",
+        "officialName": "Meganiumite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2238,
+        "slug": "feraligite",
+        "officialName": "Feraligite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2239,
+        "slug": "skarmorite",
+        "officialName": "Skarmorite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2240,
+        "slug": "froslassite",
+        "officialName": "Froslassite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2241,
+        "slug": "heatranite",
+        "officialName": "Heatranite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2242,
+        "slug": "darkranite",
+        "officialName": "Darkranite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2243,
+        "slug": "emboarite",
+        "officialName": "Emboarite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2244,
+        "slug": "excadrite",
+        "officialName": "Excadrite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2245,
+        "slug": "scolipite",
+        "officialName": "Scolipite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2246,
+        "slug": "scraftinite",
+        "officialName": "Scraftinite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2247,
+        "slug": "eelektrossite",
+        "officialName": "Eelektrossite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2248,
+        "slug": "chandelurite",
+        "officialName": "Chandelurite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2249,
+        "slug": "chesnaughtite",
+        "officialName": "Chesnaughtite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2250,
+        "slug": "delphoxite",
+        "officialName": "Delphoxite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2251,
+        "slug": "greninjite",
+        "officialName": "Greninjite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2252,
+        "slug": "pyroarite",
+        "officialName": "Pyroarite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2253,
+        "slug": "floettite",
+        "officialName": "Floettite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2254,
+        "slug": "malamarite",
+        "officialName": "Malamarite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2255,
+        "slug": "barbaracite",
+        "officialName": "Barbaracite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2256,
+        "slug": "dragalgite",
+        "officialName": "Dragalgite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2257,
+        "slug": "hawluchanite",
+        "officialName": "Hawluchanite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2258,
+        "slug": "zygardite",
+        "officialName": "Zygardite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2259,
+        "slug": "drampanite",
+        "officialName": "Drampanite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2260,
+        "slug": "zeraorite",
+        "officialName": "Zeraorite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2261,
+        "slug": "falinksite",
+        "officialName": "Falinksite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2262,
+        "slug": "raichunite-x",
+        "officialName": "Raichunite X",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2263,
+        "slug": "raichunite-y",
+        "officialName": "Raichunite Y",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2264,
+        "slug": "chimechite",
+        "officialName": "Chimechite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2265,
+        "slug": "absolite-z",
+        "officialName": "Absolite Z",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2266,
+        "slug": "staraptite",
+        "officialName": "Staraptite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2267,
+        "slug": "garchompite-z",
+        "officialName": "Garchompite Z",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2268,
+        "slug": "lucarionite-z",
+        "officialName": "Lucarionite Z",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2269,
+        "slug": "golurkite",
+        "officialName": "Golurkite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2270,
+        "slug": "meowsticite",
+        "officialName": "Meowsticite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2271,
+        "slug": "crabominite",
+        "officialName": "Crabominite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2272,
+        "slug": "golisopite",
+        "officialName": "Golisopite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2273,
+        "slug": "magearnite",
+        "officialName": "Magearnite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2274,
+        "slug": "scovillainite",
+        "officialName": "Scovillainite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2275,
+        "slug": "baxcalibrite",
+        "officialName": "Baxcalibrite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2276,
+        "slug": "tatsugirinite",
+        "officialName": "Tatsugirinite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2277,
+        "slug": "glimmoranite",
+        "officialName": "Glimmoranite",
+        "classification": "mega-stone",
+        "scope": {
+          "game": "legends-za",
+          "supported": true
+        },
+        "status": "verified"
+      },
+      {
+        "sourceId": 2278,
+        "slug": "hopo-berry",
+        "officialName": "Hopo Berry",
+        "classification": "berry",
+        "scope": {
+          "game": "legends-arceus",
+          "supported": true
+        },
+        "status": "verified"
+      }
+    ]
+  },
+  "batch2dPreview": {
+    "database": "pokedex_security_test",
+    "port": 55439,
+    "frontendPort": 5174,
+    "backendPort": 3002,
+    "publicCatalogTables": 12,
+    "applicationImported": false,
+    "abilities": {
+      "filledFields": 1136,
+      "createdAbilities": 30,
+      "linkedPokemon": 315
+    },
+    "identities": {
+      "varietiesUpdated": 2,
+      "evolutionEdgesRemoved": 1
+    },
+    "aliasBackfill": {
+      "aliases": 3,
+      "sourceMappings": 6,
+      "abilityAssignments": 527,
+      "rerunWrites": 0
+    },
+    "legacyLearnsetRows": 80194,
+    "previewWalkthroughRows": 0,
+    "chromium": [
+      "Item Dex",
+      "Move Dex",
+      "Ability Dex",
+      "legacy Mega detail",
+      "FireRed learnset"
+    ]
+  },
+  "versionedLearnsets": {
+    "scope": "firered-leafgreen",
+    "applicationDryRunSha256": "fefdc60a9e71ed7704713eda1ed940a69d7207cc64d0c1ab8ba78d2c44f3cfba",
+    "previewDryRunSha256": "7fb6cf3b24bddb00a79265d3ba75d0d83fc65d1cda92a62ef43a2ee533db91a1",
+    "reviewed": 16486,
+    "excluded": 0,
+    "previewInserted": 16486,
+    "rerunInserted": 0,
+    "methods": {
+      "egg": 979,
+      "hm": 962,
+      "level-up": 4049,
+      "tm": 8079,
+      "tutor": 2417
+    },
+    "rollbackDdlPassed": true,
+    "legacyReadCompatible": true
   }
 }

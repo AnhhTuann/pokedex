@@ -398,5 +398,386 @@
       "https://pokemondb.net/pokedex/mankey/moves/3",
       "https://raw.githubusercontent.com/pret/pokefirered/master/src/data/pokemon/level_up_learnsets.h"
     ]
+  },
+  {
+    "gameVersion": "firered",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Mt. Moon – Cerulean Gym và Cascade Badge",
+    "description": "Băng qua Mt. Moon, chọn hóa thạch, thắng Misty và giúp Bill ở Route 25.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Rời Pewter từ lối đông, vượt Mt. Moon và chọn một hóa thạch. Lấy Cascade Badge ở Cerulean, sau đó giúp Bill để có vé lên S.S. Anne."
+      },
+      {
+        "heading": "1. Route 3 và lối vào Mt. Moon",
+        "text": "Đi về phía đông qua dãy Trainer rồi theo đường lên phía bắc đến Pokémon Center bên ngoài Mt. Moon. Cỏ Route 3 có Spearow cấp 6–8 (35%), Pidgey cấp 6–7 (30%), Jigglypuff cấp 3, 5 hoặc 7 (10%) và Mankey cấp 7 (10%). Trong FireRed, Nidoran♂ cấp 6–7 chiếm 14%, giới còn lại xuất hiện cấp 6 với tỷ lệ 1%. Có Oran Berry ẩn giữa hai gờ phía tây, gần Youngster Calvin.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-3-area",
+            "label": "Route 3"
+          },
+          {
+            "kind": "pokemon",
+            "key": "spearow",
+            "label": "Spearow",
+            "id": 21
+          },
+          {
+            "kind": "pokemon",
+            "key": "pidgey",
+            "label": "Pidgey",
+            "id": 16
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoran-f",
+            "label": "Nidoran♀",
+            "id": 29
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoran-m",
+            "label": "Nidoran♂",
+            "id": 32
+          },
+          {
+            "kind": "pokemon",
+            "key": "jigglypuff",
+            "label": "Jigglypuff",
+            "id": 39
+          },
+          {
+            "kind": "pokemon",
+            "key": "mankey",
+            "label": "Mankey",
+            "id": 56
+          },
+          {
+            "kind": "item",
+            "key": "oran-berry",
+            "label": "Oran Berry",
+            "id": 147
+          }
+        ]
+      },
+      {
+        "heading": "Trainer trên Route 3",
+        "text": "Janice dùng hai Pidgey cấp 9. Colton dùng Caterpie, Weedle, Caterpie cấp 10. Ben dùng Rattata và Ekans cấp 11. Greg dùng Weedle, Kakuna, Caterpie, Metapod cấp 9. Calvin dùng Spearow cấp 14. Sally dùng Rattata và Nidoran♀ cấp 10. James dùng Caterpie và Metapod cấp 11. Robin dùng Jigglypuff cấp 14."
+      },
+      {
+        "heading": "Chuẩn bị trước khi xuống hang",
+        "text": "Hồi phục tại Pokémon Center ở Route 4 phía tây. Người bán bên trong có Magikarp giá ₽500 nếu bạn muốn nuôi lên Gyarados. Mua cá là tùy chọn. Nên mang Potion và một vài Repel nếu muốn giảm số trận hoang dã khi dò đường.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "magikarp",
+            "label": "Magikarp",
+            "id": 129
+          },
+          {
+            "kind": "item",
+            "key": "repel",
+            "label": "Repel",
+            "id": 84
+          }
+        ]
+      },
+      {
+        "heading": "2. Mt. Moon, từ 1F tới đường chính B2F",
+        "text": "Từ cửa vào 1F, rẽ tây lấy TM09 Bullet Seed và Parlyz Heal nếu cần. Hai thang đầu dẫn vào các nhánh ngắn rồi quay lại 1F. Thang đầu cho phép lấy Star Piece sau trận Rocket, thang thứ hai dẫn đến TM46 Thief và Ether ẩn trên đá. Trên 1F có Rare Candy phía đông Super Nerd Jovan, Escape Rope ở giữa phía đông và Moon Stone ở góc tây bắc. Dùng thang thứ ba ở phía tây bắc để vào hành lang chính; đi theo đường vòng qua B2F đến bục hóa thạch.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "mt-moon-1f",
+            "label": "Mt. Moon 1F"
+          },
+          {
+            "kind": "location",
+            "key": "mt-moon-b1f",
+            "label": "Mt. Moon B1F"
+          },
+          {
+            "kind": "location",
+            "key": "mt-moon-b2f",
+            "label": "Mt. Moon B2F"
+          },
+          {
+            "kind": "item",
+            "key": "tm09",
+            "label": "TM09",
+            "id": 319
+          },
+          {
+            "kind": "item",
+            "key": "rare-candy",
+            "label": "Rare Candy",
+            "id": 1
+          },
+          {
+            "kind": "item",
+            "key": "moon-stone",
+            "label": "Moon Stone",
+            "id": 69
+          },
+          {
+            "kind": "item",
+            "key": "escape-rope",
+            "label": "Escape Rope",
+            "id": 76
+          },
+          {
+            "kind": "item",
+            "key": "star-piece",
+            "label": "Star Piece",
+            "id": 99
+          },
+          {
+            "kind": "item",
+            "key": "tm46",
+            "label": "TM46",
+            "id": 343
+          },
+          {
+            "kind": "item",
+            "key": "ether",
+            "label": "Ether",
+            "id": 18
+          },
+          {
+            "kind": "move",
+            "key": "bullet-seed",
+            "label": "Bullet Seed",
+            "id": 23
+          },
+          {
+            "kind": "move",
+            "key": "thief",
+            "label": "Thief",
+            "id": 256
+          }
+        ]
+      },
+      {
+        "heading": "Gặp Pokémon trong hang",
+        "text": "Cả hai bản có cùng bảng gặp ở đây. 1F có Zubat cấp 7–10, Geodude cấp 7–9, Paras cấp 8 và Clefairy cấp 8. B1F có Paras cấp 5–10. B2F có Zubat cấp 8–11, Geodude cấp 9–10, Paras và Clefairy cấp 10 hoặc 12. Clefairy xuất hiện ở B2F với tỷ lệ 6%, so với 1% trên 1F.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "zubat",
+            "label": "Zubat",
+            "id": 41
+          },
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "label": "Geodude",
+            "id": 74
+          },
+          {
+            "kind": "pokemon",
+            "key": "paras",
+            "label": "Paras",
+            "id": 46
+          },
+          {
+            "kind": "pokemon",
+            "key": "clefairy",
+            "label": "Clefairy",
+            "id": 35
+          }
+        ]
+      },
+      {
+        "heading": "Team Rocket và lựa chọn hóa thạch",
+        "text": "Hai Rocket ở nhánh tùy chọn dùng đội cấp 11: Sandshrew, Rattata, Zubat ở nhánh Star Piece; Zubat và Ekans ở nhánh TM46. Trên B2F còn hai nhóm cấp 13 gồm Rattata với Sandshrew hoặc Zubat. Super Nerd Miguel chặn bục hóa thạch với Grimer, Voltorb và Koffing đều cấp 12. Đánh bại cậu ta, rồi chọn một hóa thạch: Dome Fossil để hồi sinh Kabuto hoặc Helix Fossil để hồi sinh Omanyte ở Cinnabar sau này. Tiếp tục qua chỗ có Antidote, leo thang ra phía đông Route 4.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "revive",
+            "label": "Revive",
+            "id": 28
+          },
+          {
+            "kind": "item",
+            "key": "dome-fossil",
+            "label": "Dome Fossil",
+            "id": 133
+          },
+          {
+            "kind": "item",
+            "key": "helix-fossil",
+            "label": "Helix Fossil",
+            "id": 101
+          },
+          {
+            "kind": "pokemon",
+            "key": "kabuto",
+            "label": "Kabuto",
+            "id": 140
+          },
+          {
+            "kind": "pokemon",
+            "key": "omanyte",
+            "label": "Omanyte",
+            "id": 138
+          }
+        ]
+      },
+      {
+        "heading": "3. Từ Route 4 đến Cerulean City",
+        "text": "Lấy TM05 Roar trên đồi phía đông nếu muốn. Đi về Cerulean sau khi đã chọn hóa thạch và bắt những Pokémon cần thiết. Gờ một chiều ở đoạn cuối ngăn bạn quay lại hang ngay theo đường vừa đi. Cỏ phía đông có Rattata, Spearow và Mankey ở cả hai bản. FireRed có Ekans ở cấp 6, 8, 10 hoặc 12 với tỷ lệ 25%.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-4-area",
+            "label": "Route 4"
+          },
+          {
+            "kind": "location",
+            "key": "cerulean-city-area",
+            "label": "Cerulean City"
+          },
+          {
+            "kind": "pokemon",
+            "key": "sandshrew",
+            "label": "Sandshrew",
+            "id": 27
+          },
+          {
+            "kind": "pokemon",
+            "key": "ekans",
+            "label": "Ekans",
+            "id": 23
+          },
+          {
+            "kind": "item",
+            "key": "tm05",
+            "label": "TM05",
+            "id": 326
+          },
+          {
+            "kind": "move",
+            "key": "roar",
+            "label": "Roar",
+            "id": 88
+          }
+        ]
+      },
+      {
+        "heading": "4. Cerulean Gym và Misty",
+        "text": "Hồi phục trước khi vào Gym. Swimmer Luis dùng Horsea và Shellder cấp 16, còn Picnicker Diana dùng Goldeen cấp 19. Misty mở với Staryu cấp 18 (Tackle, Harden, Recover, Water Pulse), rồi Starmie cấp 21 (Rapid Spin, Swift, Recover, Water Pulse). Cả hai có Natural Cure. Thắng được ₽2.100, Cascade Badge và TM03 Water Pulse. Huy hiệu cho phép dùng Cut ngoài trận khi đã học HM và giúp Pokémon trao đổi đến cấp 30 nghe lời. Bạn có thể đánh Misty trước hoặc sau chuyến đi gặp Bill.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "staryu",
+            "label": "Staryu",
+            "id": 120
+          },
+          {
+            "kind": "pokemon",
+            "key": "starmie",
+            "label": "Starmie",
+            "id": 121,
+            "artwork": true
+          },
+          {
+            "kind": "ability",
+            "key": "natural-cure",
+            "label": "Natural Cure",
+            "id": 92
+          },
+          {
+            "kind": "item",
+            "key": "tm03",
+            "label": "TM03",
+            "id": 323
+          },
+          {
+            "kind": "move",
+            "key": "water-pulse",
+            "label": "Water Pulse",
+            "id": 198
+          },
+          {
+            "kind": "move",
+            "key": "thunder-shock",
+            "label": "ThunderShock",
+            "id": 372
+          },
+          {
+            "kind": "move",
+            "key": "vine-whip",
+            "label": "Vine Whip",
+            "id": 84
+          },
+          {
+            "kind": "move",
+            "key": "bullet-seed",
+            "label": "Bullet Seed",
+            "id": 23
+          }
+        ]
+      },
+      {
+        "heading": "Chiến thuật đề xuất",
+        "text": "Dùng đòn Cỏ như Vine Whip hoặc Bullet Seed, hoặc dùng ThunderShock của Pikachu. Hồi HP sớm trước Starmie vì nó nhanh, có Recover và Water Pulse có thể gây lẫn lộn. Nếu đội hình yếu trước hệ Nước, đi Route 24 để luyện thêm rồi quay lại Gym."
+      },
+      {
+        "heading": "5. Đối thủ ở lối bắc, Nugget Bridge và Bill",
+        "text": "Khi tiến ra Route 24, đối thủ dùng Pidgeotto cấp 17, Abra cấp 16, Rattata cấp 15, rồi starter cấp 18 theo cặp ở chương 1. Thắng được ₽288 và Fame Checker. Vượt năm Trainer trên Nugget Bridge, nhận Nugget và đánh Rocket dùng Ekans và Zubat cấp 15. Trên cỏ Route 24, FireRed có Oddish cấp 12–14 (25%). Theo Route 25 đến Sea Cottage. Nói chuyện với Pokémon trong nhà, đợi Bill vào máy rồi thao tác PC để giúp ông trở lại bình thường. Nhận S.S. Ticket và quay về Cerulean.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pidgeotto",
+            "label": "Pidgeotto",
+            "id": 17
+          },
+          {
+            "kind": "pokemon",
+            "key": "abra",
+            "label": "Abra",
+            "id": 63
+          },
+          {
+            "kind": "pokemon",
+            "key": "rattata",
+            "label": "Rattata",
+            "id": 19
+          },
+          {
+            "kind": "pokemon",
+            "key": "oddish",
+            "label": "Oddish",
+            "id": 43
+          },
+          {
+            "kind": "pokemon",
+            "key": "bellsprout",
+            "label": "Bellsprout",
+            "id": 69
+          },
+          {
+            "kind": "item",
+            "key": "fame-checker",
+            "label": "Fame Checker",
+            "id": 545
+          }
+        ]
+      },
+      {
+        "heading": "Kiểm tra và đi tiếp",
+        "text": "Kiểm tra đã chọn hóa thạch, có Cascade Badge, TM03 và S.S. Ticket. Sau khi giúp Bill, đi qua nhà bị đột nhập ở đông bắc Cerulean. Tùy chọn đánh Rocket có Machop và Drowzee cấp 17 để lấy TM28 Dig. Chương 4 tiếp tục theo Route 5 và Underground Path đến Vermilion, trước khi lên S.S. Anne."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://pokemondb.net/location/kanto-mt-moon"
+    ]
   }
 ]

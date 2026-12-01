@@ -1,3 +1,4 @@
+import { getVersionedLearnset } from '../services/learnset.service.js';
 import { getPokemonCatalogCounts, getRandomPokemon } from '../services/pokemonHero.service.js';
 import { invalidInput } from '../lib/input.js';
 import { prisma } from '../db/prisma.js';
@@ -27,6 +28,8 @@ export const resolvers = {
 
     getLocationEncounters: async (_: any, { locationName, version }: { locationName: string; version: string }) => 
       locationService.getLocationEncounters(locationName, version),
+
+    pokemonLearnset: (_: unknown, { id, version }: { id: number; version: string }) => getVersionedLearnset(id, version),
 
     getAllMoves: async (_: any, args: any) => moveService.getAllMoves(args),
 
@@ -193,7 +196,7 @@ export const resolvers = {
 
   PokemonDetail: {
     locations: async (parent: any, { version }: { version?: string }) => {
-      const pId = parent.id;
+      const pId = parent.canonicalId ?? parent.id;
       
       let encounters: any[] = await prisma.encounter.findMany({
         where: { pokemonId: pId }

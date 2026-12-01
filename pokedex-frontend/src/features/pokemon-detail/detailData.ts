@@ -6,6 +6,7 @@ export type DetailMove = Omit<Move, 'type' | 'damageClass'> & {
   damageClass?: string | null;
   learnMethod?: string | null;
   levelLearnedAt?: number | null;
+  sourceOrder?: number | null;
 };
 export type Evolution = PokemonListItem & { minLevel?: number | null; trigger?: string | null };
 export interface DetailPokemon extends PokemonListItem {
@@ -13,6 +14,8 @@ export interface DetailPokemon extends PokemonListItem {
   height?: number | null;
   weight?: number | null;
   abilities?: string[] | null;
+  canonicalId?: number | null;
+  abilityAssignments?: { name: string; slot: number; hidden: boolean; shortEffect: string | null; flavorText: string | null }[] | null;
   stats?: { name: string; value: number }[] | null;
   cry?: string | null;
   gameVersions?: string[] | null;

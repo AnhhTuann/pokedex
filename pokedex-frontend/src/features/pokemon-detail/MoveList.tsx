@@ -1,11 +1,21 @@
+import { gql, useQuery } from '@apollo/client';
 import { useMemo, useState } from 'react';
 import { getTypeBadgeStyle } from '../../lib/utils';
 import { detailName, usePokeResource, type DetailMove, type PokemonMetadata } from './detailData';
 import styles from '../../styles/features/PokemonDetailDialog.module.scss';
 
-const methods: Record<string, string> = { 'level-up': 'Level up', machine: 'TM / HM', egg: 'Egg', tutor: 'Tutor' };
+const GET_VERSIONED_LEARNSET = gql`
+  query GetVersionedLearnset($id: Int!, $version: String!) {
+    pokemonLearnset(id: $id, version: $version) {
+      name learnMethod levelLearnedAt sourceOrder
+    }
+  }
+`;
 
-export function MoveList({ moves, metadata, metadataLoading, versions, version, onVersion }: {
+const methods: Record<string, string> = { 'level-up': 'Level up', tm: 'TM', hm: 'HM', machine: 'TM / HM', egg: 'Egg', tutor: 'Tutor' };
+
+export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions, version, onVersion }: {
+  pokemonId: number;
   moves: DetailMove[];
   metadata?: PokemonMetadata;
   metadataLoading: boolean;
@@ -15,12 +25,19 @@ export function MoveList({ moves, metadata, metadataLoading, versions, version, 
 }) {
   const [search, setSearch] = useState('');
   const [filter, setFilter] = useState('');
+  const selected = version === 'ALL' ? '' : version;
+  const stored = useQuery<{ pokemonLearnset: DetailMove[] | null }>(GET_VERSIONED_LEARNSET, {
+    variables: { id: pokemonId, version: selected }, skip: !selected,
+  });
+  const recordedMoves = selected ? stored.data?.pokemonLearnset : null;
   const versionResource = usePokeResource<{ version_group: { name: string } }>(
-    version ? `version/${encodeURIComponent(version)}/` : undefined,
+    selected && !recordedMoves ? `version/${encodeURIComponent(selected)}/` : undefined,
   );
   const group = versionResource.data?.version_group.name;
   const versionMoves = useMemo(() => {
-    if (!metadata || (!group && (version || moves.length))) return moves;
+    if (recordedMoves) return recordedMoves;
+    if (selected && (!metadata || !group)) return [];
+    if (!metadata || (!group && moves.length)) return moves;
     const details = new Map(moves.map(move => [move.name, move]));
     return metadata.moves.flatMap(({ move, version_group_details }) =>
       [...new Map(version_group_details.filter(entry => !group || entry.version_group.name === group)
@@ -31,26 +48,28 @@ export function MoveList({ moves, metadata, metadataLoading, versions, version, 
         levelLearnedAt: entry.level_learned_at,
       })),
     );
-  }, [group, metadata, moves, version]);
-  const choices = [...new Set([...versions, ...(version ? [version] : [])])];
+  }, [group, metadata, moves, selected, recordedMoves]);
+  const choices = [...new Set([...versions, ...(selected ? [selected] : [])])].filter(value => value !== 'ALL');
   const availableMethods = [...new Set(versionMoves.flatMap(move => move.learnMethod ? [move.learnMethod] : []))];
   const method = availableMethods.includes(filter) ? filter : '';
   const shown = versionMoves.filter(move =>
     (!method || move.learnMethod === method) && detailName(move.name).toLowerCase().includes(search.trim().toLowerCase()),
-  ).sort((a, b) => (a.levelLearnedAt ?? 0) - (b.levelLearnedAt ?? 0) || a.name.localeCompare(b.name));
+  ).sort((a, b) => (a.levelLearnedAt ?? 0) - (b.levelLearnedAt ?? 0) ||
+    (a.sourceOrder ?? Infinity) - (b.sourceOrder ?? Infinity) || a.name.localeCompare(b.name));
 
   return (
     <section className={styles.panel}>
       <div className={styles.panelHeading}>
         <h3>Learnset</h3>
-        {!!choices.length && <select aria-label="Learnset game version" value={version} onChange={event => onVersion(event.target.value)}>
+        {!!choices.length && <select aria-label="Learnset game version" value={selected} onChange={event => onVersion(event.target.value)}>
           <option value="">All versions</option>
           {choices.map(value => <option key={value} value={value}>{detailName(value)}</option>)}
         </select>}
       </div>
-      {version && (
+      {selected && (
         <p className={styles.muted} role="status">
-          {group && metadata ? detailName(version) : (versionResource.loading || metadataLoading) ? 'Loading version learnset…' : `Version learnset unavailable for ${detailName(version)}. Showing the database learnset.`}
+          {recordedMoves || group && metadata ? detailName(selected) : (stored.loading || versionResource.loading || metadataLoading)
+            ? 'Loading version learnset…' : `Version learnset unavailable for ${detailName(selected)}.`}
         </p>
       )}
       <div className={styles.filters}>

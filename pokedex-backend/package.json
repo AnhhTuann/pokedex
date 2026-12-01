@@ -18,7 +18,10 @@
     "data:audit": "tsx scripts/data-audit.ts",
     "data:abilities": "tsx scripts/sync-ability-gaps.ts",
     "data:identities": "tsx scripts/repair-identities.ts",
-    "data:moves": "tsx scripts/sync-moves.ts"
+    "data:moves": "tsx scripts/sync-moves.ts",
+    "data:items": "tsx scripts/sync-items.ts",
+    "data:walkthrough-review": "tsx scripts/review-walkthrough.ts",
+    "data:learnsets": "tsx scripts/sync-classic-learnset.ts"
   },
   "dependencies": {
     "@apollo/server": "^5.5.2",

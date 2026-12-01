@@ -6,7 +6,7 @@ directory=${2:?Pass an output directory}
 mkdir -p "$directory"
 stage=$(mktemp -d "$directory/.snapshot.XXXXXX")
 trap 'rm -rf "$stage"' EXIT
-files=(pokemon pokemon_species types abilities pokemon_abilities moves move_damage_classes items pokemon_moves pokemon_move_methods pokemon_forms
+files=(pokemon pokemon_species types abilities pokemon_abilities moves move_damage_classes items item_categories item_pockets pokemon_moves pokemon_move_methods machines pokemon_forms
   pokemon_evolution pokemon_dex_numbers pokedexes encounters location_areas locations versions version_groups)
 for name in "${files[@]}"; do
   candidate="$stage/$name.csv"

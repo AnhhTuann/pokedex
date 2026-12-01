@@ -398,5 +398,386 @@
       "https://pokemondb.net/pokedex/mankey/moves/3",
       "https://raw.githubusercontent.com/pret/pokefirered/master/src/data/pokemon/level_up_learnsets.h"
     ]
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Mt. Moon – Cerulean Gym and the Cascade Badge",
+    "description": "Cross Mt. Moon, pick a fossil, defeat Misty, and help Bill on Route 25.",
+    "verifiedOn": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Leave Pewter through the east exit, cross Mt. Moon, and choose one fossil. Earn the Cascade Badge in Cerulean and help Bill to get your ticket for the S.S. Anne."
+      },
+      {
+        "heading": "1. Route 3 and the approach to Mt. Moon",
+        "text": "Head east past the Trainers, then follow the road north to the Pokémon Center outside Mt. Moon. Route 3 grass has level 6–8 Spearow (35%), level 6–7 Pidgey (30%), Jigglypuff at level 3, 5 or 7 (10%), and level 7 Mankey (10%). In LeafGreen, level 6–7 Nidoran♀ accounts for 14%. The other gender appears at level 6 at 1%. An Oran Berry is hidden between two ledges on the west side near Youngster Calvin.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-3-area",
+            "label": "Route 3"
+          },
+          {
+            "kind": "pokemon",
+            "key": "spearow",
+            "label": "Spearow",
+            "id": 21
+          },
+          {
+            "kind": "pokemon",
+            "key": "pidgey",
+            "label": "Pidgey",
+            "id": 16
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoran-f",
+            "label": "Nidoran♀",
+            "id": 29
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoran-m",
+            "label": "Nidoran♂",
+            "id": 32
+          },
+          {
+            "kind": "pokemon",
+            "key": "jigglypuff",
+            "label": "Jigglypuff",
+            "id": 39
+          },
+          {
+            "kind": "pokemon",
+            "key": "mankey",
+            "label": "Mankey",
+            "id": 56
+          },
+          {
+            "kind": "item",
+            "key": "oran-berry",
+            "label": "Oran Berry",
+            "id": 147
+          }
+        ]
+      },
+      {
+        "heading": "Route 3 trainers",
+        "text": "Janice has two level 9 Pidgey. Colton has Caterpie, Weedle and Caterpie at level 10. Ben has level 11 Rattata and Ekans. Greg has level 9 Weedle, Kakuna, Caterpie and Metapod. Calvin has a level 14 Spearow. Sally has level 10 Rattata and Nidoran♀. James has level 11 Caterpie and Metapod. Robin has a level 14 Jigglypuff."
+      },
+      {
+        "heading": "Prepare outside the cave",
+        "text": "Heal at the Pokémon Center on western Route 4. The vendor inside offers Magikarp for ₽500 if you want to raise one into Gyarados. Buying it is optional. Bring Potions and consider a few Repels to cut down on wild battles while exploring.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "magikarp",
+            "label": "Magikarp",
+            "id": 129
+          },
+          {
+            "kind": "item",
+            "key": "repel",
+            "label": "Repel",
+            "id": 84
+          }
+        ]
+      },
+      {
+        "heading": "2. Mt. Moon, from 1F to the main B2F passage",
+        "text": "Turn west from the 1F entrance for TM09 Bullet Seed and a Parlyz Heal if you want them. The first two ladders lead to short detours before you return to 1F. The first leads to a Rocket battle and Star Piece. The second leads to TM46 Thief and an Ether hidden on a rock. On 1F, look for Rare Candy east of Super Nerd Jovan, Escape Rope in the east-central area and Moon Stone in the northwest. Take the third ladder in the northwest and follow the main B2F passage around to the fossil ledge.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "mt-moon-1f",
+            "label": "Mt. Moon 1F"
+          },
+          {
+            "kind": "location",
+            "key": "mt-moon-b1f",
+            "label": "Mt. Moon B1F"
+          },
+          {
+            "kind": "location",
+            "key": "mt-moon-b2f",
+            "label": "Mt. Moon B2F"
+          },
+          {
+            "kind": "item",
+            "key": "tm09",
+            "label": "TM09",
+            "id": 319
+          },
+          {
+            "kind": "item",
+            "key": "rare-candy",
+            "label": "Rare Candy",
+            "id": 1
+          },
+          {
+            "kind": "item",
+            "key": "moon-stone",
+            "label": "Moon Stone",
+            "id": 69
+          },
+          {
+            "kind": "item",
+            "key": "escape-rope",
+            "label": "Escape Rope",
+            "id": 76
+          },
+          {
+            "kind": "item",
+            "key": "star-piece",
+            "label": "Star Piece",
+            "id": 99
+          },
+          {
+            "kind": "item",
+            "key": "tm46",
+            "label": "TM46",
+            "id": 343
+          },
+          {
+            "kind": "item",
+            "key": "ether",
+            "label": "Ether",
+            "id": 18
+          },
+          {
+            "kind": "move",
+            "key": "bullet-seed",
+            "label": "Bullet Seed",
+            "id": 23
+          },
+          {
+            "kind": "move",
+            "key": "thief",
+            "label": "Thief",
+            "id": 256
+          }
+        ]
+      },
+      {
+        "heading": "Cave encounters",
+        "text": "Both games have the same encounters here. On 1F, you can find level 7–10 Zubat, level 7–9 Geodude, and level 8 Paras and Clefairy. B1F has level 5–10 Paras. B2F has level 8–11 Zubat, level 9–10 Geodude, and Paras and Clefairy at level 10 or 12. Clefairy appears 6% of the time on B2F, compared with 1% on 1F.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "zubat",
+            "label": "Zubat",
+            "id": 41
+          },
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "label": "Geodude",
+            "id": 74
+          },
+          {
+            "kind": "pokemon",
+            "key": "paras",
+            "label": "Paras",
+            "id": 46
+          },
+          {
+            "kind": "pokemon",
+            "key": "clefairy",
+            "label": "Clefairy",
+            "id": 35
+          }
+        ]
+      },
+      {
+        "heading": "Team Rocket and the fossil choice",
+        "text": "The two optional Rocket battles have level 11 teams: Sandshrew, Rattata and Zubat near the Star Piece, and Zubat and Ekans near TM46. Two more B2F Grunts have level 13 teams pairing Rattata with Sandshrew or Zubat. Super Nerd Miguel guards the fossil ledge with level 12 Grimer, Voltorb and Koffing. Beat him and take one fossil. Dome Fossil revives into Kabuto, while Helix Fossil revives into Omanyte later at Cinnabar. Continue past the Antidote and climb out to eastern Route 4.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "revive",
+            "label": "Revive",
+            "id": 28
+          },
+          {
+            "kind": "item",
+            "key": "dome-fossil",
+            "label": "Dome Fossil",
+            "id": 133
+          },
+          {
+            "kind": "item",
+            "key": "helix-fossil",
+            "label": "Helix Fossil",
+            "id": 101
+          },
+          {
+            "kind": "pokemon",
+            "key": "kabuto",
+            "label": "Kabuto",
+            "id": 140
+          },
+          {
+            "kind": "pokemon",
+            "key": "omanyte",
+            "label": "Omanyte",
+            "id": 138
+          }
+        ]
+      },
+      {
+        "heading": "3. Route 4 to Cerulean City",
+        "text": "Pick up TM05 Roar on the eastern hill if you want it. Head for Cerulean once you have your fossil and have caught anything you want from the cave. The final one-way ledge prevents you from walking straight back to Mt. Moon along the same path. Eastern grass has Rattata, Spearow and Mankey in both versions. LeafGreen has Sandshrew at level 6, 8, 10 or 12 (25%).",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-4-area",
+            "label": "Route 4"
+          },
+          {
+            "kind": "location",
+            "key": "cerulean-city-area",
+            "label": "Cerulean City"
+          },
+          {
+            "kind": "pokemon",
+            "key": "sandshrew",
+            "label": "Sandshrew",
+            "id": 27
+          },
+          {
+            "kind": "pokemon",
+            "key": "ekans",
+            "label": "Ekans",
+            "id": 23
+          },
+          {
+            "kind": "item",
+            "key": "tm05",
+            "label": "TM05",
+            "id": 326
+          },
+          {
+            "kind": "move",
+            "key": "roar",
+            "label": "Roar",
+            "id": 88
+          }
+        ]
+      },
+      {
+        "heading": "4. Cerulean Gym and Misty",
+        "text": "Heal before entering. Swimmer Luis has level 16 Horsea and Shellder, and Picnicker Diana has a level 19 Goldeen. Misty leads with level 18 Staryu (Tackle, Harden, Recover, Water Pulse) and follows with level 21 Starmie (Rapid Spin, Swift, Recover, Water Pulse). Both have Natural Cure. Victory pays ₽2,100 and awards the Cascade Badge and TM03 Water Pulse. The badge allows Cut outside battle once taught and makes traded Pokémon up to level 30 obey. You can fight Misty before or after visiting Bill.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "staryu",
+            "label": "Staryu",
+            "id": 120
+          },
+          {
+            "kind": "pokemon",
+            "key": "starmie",
+            "label": "Starmie",
+            "id": 121,
+            "artwork": true
+          },
+          {
+            "kind": "ability",
+            "key": "natural-cure",
+            "label": "Natural Cure",
+            "id": 92
+          },
+          {
+            "kind": "item",
+            "key": "tm03",
+            "label": "TM03",
+            "id": 323
+          },
+          {
+            "kind": "move",
+            "key": "water-pulse",
+            "label": "Water Pulse",
+            "id": 198
+          },
+          {
+            "kind": "move",
+            "key": "thunder-shock",
+            "label": "ThunderShock",
+            "id": 372
+          },
+          {
+            "kind": "move",
+            "key": "vine-whip",
+            "label": "Vine Whip",
+            "id": 84
+          },
+          {
+            "kind": "move",
+            "key": "bullet-seed",
+            "label": "Bullet Seed",
+            "id": 23
+          }
+        ]
+      },
+      {
+        "heading": "Suggested strategy",
+        "text": "Bring a Grass move such as Vine Whip or Bullet Seed, or use Pikachu’s ThunderShock. Heal early against Starmie, which is fast, can restore HP with Recover, and may confuse your Pokémon with Water Pulse. If your team is weak to Water, train on Route 24 and return to the Gym."
+      },
+      {
+        "heading": "5. North exit rival, Nugget Bridge and Bill",
+        "text": "Approaching Route 24 triggers your rival’s level 17 Pidgeotto, level 16 Abra, level 15 Rattata and level 18 starter from the pairing in Chapter 1. Winning pays ₽288 and earns the Fame Checker. Defeat the five bridge Trainers, accept the Nugget, and beat the Rocket Grunt with level 15 Ekans and Zubat. In Route 24 grass, LeafGreen has level 12–14 Bellsprout (25%). Follow Route 25 to the Sea Cottage. Speak to the Pokémon inside, wait for Bill to enter the machine, and operate his PC to restore him. Take the S.S. Ticket back to Cerulean.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pidgeotto",
+            "label": "Pidgeotto",
+            "id": 17
+          },
+          {
+            "kind": "pokemon",
+            "key": "abra",
+            "label": "Abra",
+            "id": 63
+          },
+          {
+            "kind": "pokemon",
+            "key": "rattata",
+            "label": "Rattata",
+            "id": 19
+          },
+          {
+            "kind": "pokemon",
+            "key": "oddish",
+            "label": "Oddish",
+            "id": 43
+          },
+          {
+            "kind": "pokemon",
+            "key": "bellsprout",
+            "label": "Bellsprout",
+            "id": 69
+          },
+          {
+            "kind": "item",
+            "key": "fame-checker",
+            "label": "Fame Checker",
+            "id": 545
+          }
+        ]
+      },
+      {
+        "heading": "Before starting Chapter 4",
+        "text": "Confirm your fossil choice, Cascade Badge, TM03 and S.S. Ticket. After helping Bill, pass through the burgled house in northeast Cerulean. You can defeat the Rocket Grunt with level 17 Machop and Drowzee for TM28 Dig. Chapter 4 continues via Route 5 and the Underground Path to Vermilion and the S.S. Anne."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://pokemondb.net/location/kanto-mt-moon"
+    ]
   }
 ]

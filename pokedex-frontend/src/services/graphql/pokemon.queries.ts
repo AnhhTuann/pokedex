@@ -22,6 +22,7 @@ export const GET_POKEMON_DETAIL = gql`
   query GetPokemonDetail($id: Int!, $version: String) {
     pokemon(id: $id) {
       id
+      canonicalId
       name
       types
       image
@@ -34,6 +35,7 @@ export const GET_POKEMON_DETAIL = gql`
         value
       }
       abilities
+      abilityAssignments { name slot hidden shortEffect flavorText }
       description
       evolutions {
         id

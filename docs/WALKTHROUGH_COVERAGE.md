@@ -100,3 +100,9 @@ Chromium smoke test ngày 2026-12-01 xác nhận thứ tự toàn bộ 12 danh s
 Bốn dry-run ứng dụng xác thực 45 thực thể cho mỗi phạm vi và ghi tám xung đột với ID CMS hiện có. Bản thảo đã qua xác minh dữ kiện và thử nhập. CMS ứng dụng vẫn chứa bản trước khi sửa. Trên fixture PostgreSQL, bốn dry-run tạo tám chương, lần chạy lại tạo 0 chương, và importer từ chối ghi sau khi mô phỏng chỉnh sửa của admin. Chromium kiểm đủ tám chương, chuyển vi/en, ảnh cục bộ, năm loại liên kết và điều hướng chương trên mobile.
 
 Tiếp tục với FireRed vị trí 3, từ Route 3, Mt. Moon đến Cerulean City, rồi phần cốt truyện còn lại và hậu truyện trước khi lập bản LeafGreen tương ứng. Emerald en 3–11 vẫn chờ đối chiếu với bản vi. [Manifest theo chương và SHA dry-run](batch-2-progress.json)
+
+## Batch 2D — FireRed và LeafGreen chương 3
+
+Bổ sung bốn bản chương 3 vi/en nối Route 3, Mt. Moon, Cerulean Gym và nhiệm vụ Bill. Phần hướng dẫn phân biệt Nidoran theo tỷ lệ gặp trên Route 3, Ekans/Sandshrew trên Route 4 và Oddish/Bellsprout trên Route 24. Các bản có lộ trình trong hang, lựa chọn Fossil, đội Misty, trận rival và checklist đi theo Underground Path. Bốn file dữ liệu giữ nguyên chương 1–2. [Route 3 và Mt. Moon](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_4) · [Cerulean và Bill](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_5)
+
+Dry-run tạo bốn đề xuất chương 3 cho ID CMS 201, 202, 293, 294. PostgreSQL cô lập nhập thử bốn chương và chạy lại tạo 0 bản ghi mới. Tổng cộng 12 bản thảo trong ba vị trí mỗi game/ngôn ngữ vẫn chờ duyệt để cập nhật CMS. Điểm tiếp tục là FireRed chương 4, Route 5–6, Vermilion, S.S. Anne và Lt. Surge. Còn 12 vị trí mỗi game/ngôn ngữ. Emerald en 3–11 tiếp tục chờ sau FireRed/LeafGreen.

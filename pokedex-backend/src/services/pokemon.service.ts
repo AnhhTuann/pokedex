@@ -1,3 +1,4 @@
+import { readPokemonAbilityAssignments, readPokemonAliases } from './pokemon-identity.service.js';
 import { invalidInput } from '../lib/input.js';
 import { prisma } from '../db/prisma.js';
 
@@ -161,6 +162,9 @@ export const pokemonService = {
     }
 
     const where: any = {};
+    const aliases = await readPokemonAliases();
+    const aliasByLocalId = new Map(aliases.map(row => [row.legacyLocalId, row]));
+    if (aliases.length && !ids?.length) where.id = { notIn: aliases.map(row => row.legacyLocalId) };
 
     if (region && region !== 'ALL' && game && game !== 'ALL') {
       where.AND = [
@@ -185,9 +189,10 @@ export const pokemonService = {
     if (search) {
       const number = Number(search);
       const numericSearch = Number.isInteger(number) && number >= 0 && number <= 2147483647;
+      const canonical = !ids?.length ? aliases.find(row => row.legacyNumber === number)?.canonicalNumber : undefined;
       const searchOR = [
         { name: { contains: search.toLowerCase() } },
-        ...(numericSearch ? [{ pokedexNumber: number }, { speciesId: number }] : []),
+        ...(numericSearch ? [{ pokedexNumber: canonical ?? number }, { speciesId: number }] : []),
       ];
       if (where.AND) {
         where.AND.push({ OR: searchOR });
@@ -232,6 +237,7 @@ export const pokemonService = {
       }
 
       for (const p of pokemons) {
+        const alias = aliasByLocalId.get(p.id);
         const baseDbId = !p.isDefault && p.speciesId ? (baseIds.get(p.speciesId) ?? p.id) : p.id;
         const regNum = entryMap.get(baseDbId) || null;
 
@@ -239,8 +245,8 @@ export const pokemonService = {
           id: p.pokedexNumber,
           name: p.name,
           types: p.types.map((t: any) => t.name),
-          image: p.imageUrl || `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${p.pokedexNumber}.png`,
-          shinyImage: p.shinyImageUrl,
+          image: alias?.canonicalImage || p.imageUrl || `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${p.pokedexNumber}.png`,
+          shinyImage: alias ? alias.canonicalShinyImage : p.shinyImageUrl,
           category: p.category,
           regionalNumber: regNum,
           speciesId: p.speciesId || p.pokedexNumber
@@ -258,12 +264,13 @@ export const pokemonService = {
 
     } else {
       for (const p of pokemons) {
+        const alias = aliasByLocalId.get(p.id);
         results.push({
           id: p.pokedexNumber,
           name: p.name,
           types: p.types.map((t: any) => t.name),
-          image: p.imageUrl || `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${p.pokedexNumber}.png`,
-          shinyImage: p.shinyImageUrl,
+          image: alias?.canonicalImage || p.imageUrl || `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${p.pokedexNumber}.png`,
+          shinyImage: alias ? alias.canonicalShinyImage : p.shinyImageUrl,
           category: p.category,
           regionalNumber: null,
           speciesId: p.speciesId || p.pokedexNumber
@@ -297,8 +304,10 @@ export const pokemonService = {
   pokemonDetail: async (id: number) => {
     if (!Number.isInteger(id) || id <= 0) throw invalidInput('Invalid Pokémon identifier');
     const signal = AbortSignal.timeout(5000);
+    const aliases = await readPokemonAliases();
+    const canonical = aliases.find(row => row.legacyNumber === id);
     const p = await prisma.pokemon.findUnique({
-      where: { pokedexNumber: id },
+      where: { pokedexNumber: canonical?.canonicalNumber ?? id },
       include: { 
         types: true, 
         abilities: true,
@@ -471,7 +480,9 @@ export const pokemonService = {
       { type: "grass", multiplier: 0.5 }
     ];
 
-    const megaEvolutions = (p.varieties || []).filter((v: any) => v.isMega).map((v: any) => ({
+    const abilityAssignments = await readPokemonAbilityAssignments(p.id);
+    const legacyNumbers = new Set(aliases.map(row => row.legacyNumber));
+    const megaEvolutions = p.varieties.filter(v => v.isMega && !legacyNumbers.has(v.id)).map(v => ({
       id: v.id,
       name: v.name,
       types: v.types,
@@ -494,7 +505,8 @@ export const pokemonService = {
     }));
 
     return {
-      id: p.pokedexNumber,
+      id,
+      canonicalId: canonical?.canonicalNumber,
       name: p.name,
       types: p.types.map((t: any) => t.name),
       image: p.imageUrl || `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${p.pokedexNumber}.png`,
@@ -511,6 +523,7 @@ export const pokemonService = {
         { name: 'speed', value: p.speed },
       ],
       abilities: p.abilities.map((a: any) => a.name),
+      abilityAssignments,
       description: p.description || "A mysterious Pokémon from the Kanto region.",
       flavorTexts: [],
       gameVersions: p.gameVersions,

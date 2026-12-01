@@ -106,7 +106,8 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
   onSelect?: (id: number) => void;
 }) {
   const reduced = useReducedMotion();
-  const metadata = usePokeResource<PokemonMetadata>(`pokemon/${pokemon.id}/`);
+  const sourceId = pokemon.canonicalId ?? pokemon.id;
+  const metadata = usePokeResource<PokemonMetadata>(`pokemon/${sourceId}/`);
   const [tab, setTab] = useState<Tab>('Overview');
   const tabsId = useId();
   const tabRefs = useRef(new Map<Tab, HTMLButtonElement>());
@@ -125,9 +126,13 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
     : /gigantamax|-gmax$/.test(rawName) ? 'Gigantamax'
     : /alolan|galarian|hisuian|paldean|-(alola|galar|hisui|paldea)(-|$)/.test(rawName) ? 'Regional form'
     : speciesId !== pokemon.id ? 'Alternate form' : undefined;
-  const abilities = new Map((pokemon.abilities ?? []).map(ability => [ability, undefined as boolean | undefined]));
+  const assignments = new Map(pokemon.abilityAssignments?.map(ability => [ability.name, ability]));
+  const abilities = new Map([
+    ...[...assignments.values()].map(ability => [ability.name, ability.hidden] as const),
+    ...(pokemon.abilities ?? []).filter(name => !assignments.has(name)).map(name => [name, undefined] as const),
+  ]);
   for (const { ability, is_hidden } of metadata.data?.abilities ?? []) {
-    if (abilities.has(ability.name)) abilities.set(ability.name, is_hidden);
+    if (abilities.has(ability.name) && !assignments.has(ability.name)) abilities.set(ability.name, is_hidden);
   }
 
   const tabs: Tab[] = ['Overview'];
@@ -202,9 +207,12 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
                 {!!abilities.size && <div className={styles.abilities}>
                   <h4>Abilities</h4>
                   <ul className={styles.badges}>
-                    {[...abilities].map(([ability, hidden]) => <li key={ability} className={styles.ability}>
-                      {detailName(ability)} {hidden !== undefined && <small>{hidden ? 'Hidden' : 'Standard'}</small>}
-                    </li>)}
+                    {[...abilities].map(([ability, hidden]) => {
+                      const assignment = assignments.get(ability);
+                      return <li key={ability} className={styles.ability} title={assignment?.shortEffect || assignment?.flavorText || undefined}>
+                        {detailName(ability)} {hidden !== undefined && <small>{hidden ? 'Hidden' : 'Standard'}{assignment && ` · ${assignment.slot}`}</small>}
+                      </li>;
+                    })}
                   </ul>
                 </div>}
               </section>}
@@ -213,9 +221,9 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
               {!!pokemon.types.length && <Matchups types={pokemon.types} />}
             </>}
             {active === 'Evolution' && <EvolutionChain evolutions={evolutions} speciesId={speciesId} currentId={pokemon.id} shiny={shiny} onSelect={onSelect} />}
-            {active === 'Moves' && <MoveList moves={pokemon.moves ?? []} metadata={metadata.data} metadataLoading={metadata.loading}
+            {active === 'Moves' && <MoveList pokemonId={sourceId} moves={pokemon.moves ?? []} metadata={metadata.data} metadataLoading={metadata.loading}
               versions={pokemon.gameVersions ?? []} version={version} onVersion={onVersion} />}
-            {active === 'Locations' && <LocationList id={pokemon.id} locations={pokemon.locations ?? []} versions={pokemon.gameVersions ?? []}
+            {active === 'Locations' && <LocationList id={sourceId} locations={pokemon.locations ?? []} versions={pokemon.gameVersions ?? []}
               version={version} onVersion={onVersion} />}
             {active === 'Forms' && <section className={styles.panel}>
               <h3>Forms and variants</h3>

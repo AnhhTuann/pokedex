@@ -65,6 +65,13 @@ export const typeDefs = `#graphql
     levelLearnedAt: Int
   }
 
+  type VersionedLearnsetEntry {
+    name: String!
+    learnMethod: String!
+    levelLearnedAt: Int!
+    sourceOrder: Int
+  }
+
   type MoveListResponse {
     results: [Move!]!
     totalCount: Int!
@@ -88,6 +95,7 @@ export const typeDefs = `#graphql
 
   type PokemonDetail {
     id: Int!
+    canonicalId: Int
     name: String!
     types: [String!]!
     image: String!
@@ -97,6 +105,7 @@ export const typeDefs = `#graphql
     weight: Int
     stats: [Stat!]
     abilities: [String!]
+    abilityAssignments: [PokemonAbilityAssignment!]
     description: String
     flavorTexts: [FlavorText!]
     gameVersions: [String!]
@@ -108,6 +117,16 @@ export const typeDefs = `#graphql
     alternativeForms: [PokemonVariety!]
     locations(version: String): [String!]
     speciesId: Int
+  }
+
+  type PokemonAbilityAssignment {
+    name: String!
+    slot: Int!
+    hidden: Boolean!
+    generation: Int
+    flavorText: String
+    shortEffect: String
+    effect: String
   }
 
   type Ability {
@@ -182,6 +201,7 @@ export const typeDefs = `#graphql
     pokemon(id: Int!): PokemonDetail
     myFavorites: [Int!]!
     myTeam: [PokemonListItem!]!
+    pokemonLearnset(id: Int!, version: String!): [VersionedLearnsetEntry!]
     getAllMoves(gen: Int, type: String, damageClass: String, limit: Int, offset: Int, search: String): MoveListResponse!
     getAllAbilities(gen: Int, limit: Int, offset: Int, search: String): AbilityListResponse!
     getAllItems(search: String, limit: Int, offset: Int): ItemListResponse!

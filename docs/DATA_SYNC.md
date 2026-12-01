@@ -80,3 +80,24 @@ Dry-run lưu checkpoint cùng thư mục, chạy tối đa tám truy vấn đồ
 Test với bản sao 798 hàng Move đã tạo 36 hàng và áp dụng lại với 0 ghi. Test bổ sung mô phỏng lỗi sau khi tạo và trước commit, kiểm rollback toàn giao dịch, và kiểm rằng mục biên tập có sẵn được giữ. Để lặp lại regression, chạy `node --import tsx --test tests/move-sync.integration.ts` với `POKEDEX_TEST_DATABASE_URL`, `POKEDEX_TEST_MOVE_PLAN` và `POKEDEX_TEST_MOVE_PLAN_SHA256` trỏ đến fixture, plan và SHA đã duyệt.
 
 Khi diễn tập hoàn tác sau commit, so danh sách ID từ kết quả apply với slug và nội dung plan, kiểm quan hệ phát sinh và dừng khi có xung đột. Khôi phục từ bản sao đã thử hoặc dùng giao dịch riêng giới hạn đúng các hàng được tạo bởi lượt đó và còn khớp plan. Mọi lượt ghi vào database ứng dụng cần duyệt riêng.
+
+## Batch 2D — Item, learnset và duyệt cập nhật CMS
+
+```sh
+npm run data:items -- /tmp/items-plan.json /tmp/pokedex-reference
+npm run data:items -- --apply /tmp/items-plan.json <sha256>
+npm run data:learnsets -- --dry-run /tmp/learnset-plan.json /tmp/pokedex-reference
+npm run data:learnsets -- --apply /tmp/learnset-plan.json <sha256>
+```
+
+Item mặc định lập plan chỉ đọc, lưu checkpoint theo đích, xác thực CSV SHA-256, đối chiếu API theo ID, retry tối đa ba lần và kiểm giải mã ảnh. Ưu tiên WebP cục bộ hợp lệ, rồi đến PNG API tại revision đã ghim. Cột cost chỉ nhận giá dương khi snapshot và API đồng ý. Snapshot có thể dùng 0 cho trường hợp thiếu giá mua, vật phẩm đổi bằng tiền tệ khác hoặc giá theo ngữ cảnh. Báo cáo giữ giá thô của cả hai nguồn. Ứng viên thiếu effect giữ null. Nhóm availability trong plan là phạm vi có bằng chứng, không dùng bản mô tả có ở group khác làm căn cứ suy ra nơi nhận.
+
+Learnset hiện dùng group 7 của snapshot. Khớp ID Pokémon nguồn, slug, species và slug Move, rồi tách machine theo số TM/HM trong `machines.csv`. PostgreSQL 15 xử lý trùng slot có source order trống qua unique key. Mở cờ đọc learnset chỉ sau khi thử DDL và backfill ở preview. Learnset legacy vẫn phục vụ các consumer hiện có. [Môi trường preview](LOCAL_DATA_PREVIEW.md)
+
+```sh
+npm run data:walkthrough-review -- --dry-run <draft.json> <game> <vi-or-en> <review.json>
+npm run data:walkthrough-review -- --apply <review.json> <sha256> <chapter-id[,chapter-id]>
+npm run data:walkthrough-review -- --rollback <review.json> <sha256> <chapter-id[,chapter-id]>
+```
+
+Reviewer xem `proposals[].before` và `proposals[].after`, SHA nội dung và nguồn trong `source`. Duyệt theo ID rõ ràng. Giao dịch kiểm lại game, ngôn ngữ, vị trí, tựa, summary, cover và nội dung rồi cập nhật đúng ID. Nếu phát hiện chỉnh sửa hoặc xung đột trong lô, toàn lô rollback. Rollback chỉ phục hồi từ trạng thái đã duyệt; bài đã thay đổi sau apply chờ quyết định riêng. Apply/rollback hiện giới hạn database loopback cô lập. Giữ report và ảnh chụp trước/sau ngoài Git.

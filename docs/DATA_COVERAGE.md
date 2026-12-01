@@ -52,3 +52,13 @@ Dữ liệu Move mới là catalog một bộ thông số. Cần bảng thuộc 
 Bảng phụ lưu khóa Pokémon và Ability Prisma, ID Ability nguồn, slot, hidden, revision và version group tùy chọn. Unique index tách slot theo snapshot và theo version group. Giá trị version group trống giữ assignment cấp snapshot. Chỉ gán phạm vi game khi nguồn xác nhận. Fixture thêm đủ 527 assignment cho 315 Pokémon, gồm 397 slot thường và 130 hidden, chạy lại với 0 hàng mới. Thử rollback gỡ bảng phụ và giữ 315 Pokémon fixture. Quan hệ Ability legacy và mô tả biên tập giữ nguyên trong test. [DDL đề xuất](../pokedex-backend/prisma/sql/proposals/batch-2-ability-assignment.sql) · [Rollback](../pokedex-backend/prisma/sql/proposals/batch-2-ability-assignment.rollback.sql)
 
 Đối chiếu lại đủ 30 ứng viên Ability main-series. Ba alias Mega có bằng chứng nhất quán giữa PokéAPI live và snapshot qua ID canonical, gồm Mega Meganium với Mega Sol, Mega Feraligatr với Dragonize và Mega Emboar với Mold Breaker. Chín form còn lại trả assignment rỗng ở cả hai nguồn. Cần thử đường đọc alias canonical và đối chiếu dữ liệu theo phiên bản trước khi đổi GraphQL.
+
+## Batch 2D — Item, alias và learnset
+
+Preview thêm 221 Item từ 222 ứng viên. Strange Ball ở namespace ID 2219 chỉ dùng làm marker khi chuyển Pokémon và giữ ngoài catalog vật phẩm có thể nhận. Có 90 giá dương chỉ ở CSV và 132 cặp giá 0/null; cả 221 hàng mới giữ cost null. Pinned sprite giải mã thành công cho 222 ứng viên, trong đó 61 ứng viên có WebP cục bộ hợp lệ. Catalog nguồn phân loại Teal Mask và Crystal Cluster vào event-items; đây là vật phẩm sự kiện trong cốt truyện. [Manifest](batch-2-progress.json)
+
+Ba alias Mega và sáu khóa source namespace đã có trong preview. Đọc catalog thông thường bỏ alias; tra theo ID tường minh giữ số cũ và dùng ảnh canonical. Ability assignment có 527 hàng phạm vi snapshot. Việc cấp public ID riêng cho Togedemaru Totem và Pikachu World Cap còn chờ đối chiếu phiên bản và khóa tham chiếu.
+
+Versioned learnset đã thêm 16.486 dòng FireRed/LeafGreen vào bảng phụ gồm 4.049 Level Up, 8.079 TM, 962 HM, 979 Egg và 2.417 Tutor. Chạy lại thêm 0 dòng và giữ số lượng 80.194 hàng legacy. GraphQL trả dữ liệu scope này theo game và giữ query Move hiện hành.
+
+Giữ 104 Move ngoài danh mục learnable trong manifest. Mô hình tương lai cần một khóa nguồn theo namespace, loại kích hoạt, nhóm phiên bản, điều kiện kích hoạt có nguồn và tham chiếu chiêu gốc nếu có. Chỉ biểu diễn power hay cơ chế khi nguồn xác nhận cho scope đó. UI và damage calculator hiện hành tiếp tục dùng catalog learnable; Z/Max/G-Max/Shadow, event và hiệu ứng chiến đấu cần đường đọc có ngữ cảnh riêng.
