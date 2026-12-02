@@ -2,6 +2,7 @@ import { readItemPrices, readMoveProperties, readSpecialMoves, readTeamGameEvide
 import { getLearnsetVersions, getVersionedLearnset } from '../services/learnset.service.js';
 import { getPokemonCatalogCounts, getRandomPokemon } from '../services/pokemonHero.service.js';
 import { invalidInput } from '../lib/input.js';
+import { isWalkthroughScope, walkthroughDlcScopes } from '../lib/walkthrough-scopes.js';
 import { prisma } from '../db/prisma.js';
 import { pokemonService } from '../services/pokemon.service.js';
 import { moveService } from '../services/move.service.js';
@@ -89,7 +90,7 @@ export const resolvers = {
           gameVersion: { equals: gameVersion.toLowerCase(), mode: 'insensitive' },
           language: language ? { equals: language.toLowerCase(), mode: 'insensitive' } : undefined
         },
-        orderBy: { order: 'asc' }
+        orderBy: [{ order: 'asc' }, { id: 'asc' }]
       });
     },
 
@@ -98,6 +99,8 @@ export const resolvers = {
         where: { id }
       });
     },
+
+    walkthroughDlcScopes: () => walkthroughDlcScopes,
 
     checkUpdates: async (_: unknown, __: unknown, context: GraphQLContext) => {
       await requireAdmin(context);
@@ -160,18 +163,21 @@ export const resolvers = {
 
     upsertWalkthrough: async (_: any, { id, gameVersion, chapterTitle, description, coverImage, content, order, language }: any, context: GraphQLContext) => {
       await requireAdmin(context);
-      if (!gameVersion || !chapterTitle?.trim() || !content?.trim() || !Number.isInteger(order)) {
+      const scope = gameVersion.toLowerCase();
+      const articleLanguage = language ? language.toLowerCase() : 'vi';
+      if (!isWalkthroughScope(scope) || !['vi', 'en'].includes(articleLanguage) ||
+          !chapterTitle?.trim() || !content?.trim() || !Number.isInteger(order) || order < 1) {
         throw invalidInput('Invalid walkthrough payload');
       }
 
       const data = {
-        gameVersion: gameVersion.toLowerCase(),
+        gameVersion: scope,
         chapterTitle,
         description,
         coverImage,
         content,
         order,
-        language: language ? language.toLowerCase() : 'vi'
+        language: articleLanguage
       };
 
       if (id) {

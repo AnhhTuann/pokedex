@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { requireDisposableDatabase } from '../scripts/data-safety.js';
 import { classifyChapter, parseChapters } from '../scripts/walkthrough-import-core.js';
+import { walkthroughDlcScopes } from '../src/lib/walkthrough-scopes.js';
 
 const entry = {
   gameVersion: 'firered', language: 'vi', order: 2, chapterTitle: 'Chương 2', description: 'Tóm tắt',
@@ -50,4 +51,21 @@ test('walkthrough emits safe entity links and verified artwork through standard 
   assert.match(chapter.content, /src="\/images\/pokemon\/normal\/onix.webp"/);
   const wrong = { ...section.entities[0], key: '../onix' };
   assert.throws(() => parseChapters([{ ...entry, sections: [{ ...section, entities: [wrong] }] }], 'firered', 'vi'));
+});
+
+test('DLC scopes retain distinct article identities and use applicable catalog versions in location links', () => {
+  assert.equal(walkthroughDlcScopes.length, 6);
+  for (const { name } of walkthroughDlcScopes) {
+    const [chapter] = parseChapters([{ ...entry, gameVersion: name }], name, 'vi');
+    assert.equal(chapter.gameVersion, name);
+  }
+  const gameVersion = 'sword-shield-isle-of-armor';
+  const location = { kind: 'location', key: 'fields-of-honor-area', label: 'Fields of Honor' };
+  const draftWithLocation = (version?: string) => ({ ...entry, gameVersion, sections: [
+    { ...entry.sections[0], entities: [{ ...location, version }] },
+  ] });
+  assert.match(parseChapters([draftWithLocation()], gameVersion, 'vi')[0].content, /version=sword&amp;q=fields-of-honor-area/);
+  assert.match(parseChapters([draftWithLocation('shield')], gameVersion, 'vi')[0].content, /version=shield&amp;q=fields-of-honor-area/);
+  assert.throws(() => parseChapters([draftWithLocation('violet')], gameVersion, 'vi'), /does not apply/);
+  assert.throws(() => parseChapters([{ ...entry, gameVersion: 'some-dlc' }], 'some-dlc', 'vi'), /Invalid import scope/);
 });

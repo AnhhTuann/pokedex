@@ -1,4 +1,4 @@
-import { slug } from './data-safety.js';
+import { isWalkthroughScope } from '../src/lib/walkthrough-scopes.js';
 import { guideArtwork, guideEntityUrl, parseGuideEntity, type GuideEntity } from './walkthrough-entities.js';
 
 type Chapter = { gameVersion: string; language: string; order: number; chapterTitle: string; description: string; content: string };
@@ -15,7 +15,7 @@ function referenceLink(value: string): string {
 }
 
 export function parseChapters(data: unknown, gameVersion: string, language: string, onEntity?: (entity: GuideEntity) => void): Chapter[] {
-  if (!slug.test(gameVersion) || !['vi', 'en'].includes(language) || !Array.isArray(data) || !data.length) throw new Error('Invalid import scope');
+  if (!isWalkthroughScope(gameVersion) || !['vi', 'en'].includes(language) || !Array.isArray(data) || !data.length) throw new Error('Invalid import scope');
   const positions = new Set<number>();
   const titles = new Set<string>();
   return data.map(record => {

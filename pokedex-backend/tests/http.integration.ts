@@ -172,6 +172,27 @@ test('production HTTP and account authorization against isolated PostgreSQL', { 
   await reject(`mutation{deleteWalkthrough(id:${saved.id})}`, 'FORBIDDEN', b.token);
   assert.equal((await success(`mutation{deleteWalkthrough(id:${saved.id})}`, {}, a.token)).deleteWalkthrough, true);
 
+  const { walkthroughDlcScopes } = await success('{ walkthroughDlcScopes { name parentGames } }');
+  assert.deepEqual(walkthroughDlcScopes, [
+    { name: 'sword-shield-isle-of-armor', parentGames: ['sword', 'shield'] },
+    { name: 'sword-shield-crown-tundra', parentGames: ['sword', 'shield'] },
+    { name: 'scarlet-violet-teal-mask', parentGames: ['scarlet', 'violet'] },
+    { name: 'scarlet-violet-indigo-disk', parentGames: ['scarlet', 'violet'] },
+    { name: 'scarlet-violet-mochi-mayhem', parentGames: ['scarlet', 'violet'] },
+    { name: 'legends-za-mega-dimension', parentGames: ['legends-za'] },
+  ]);
+  const dlcChapter = chapter.replace('"red"', '"sword-shield-isle-of-armor"');
+  await reject(dlcChapter, 'FORBIDDEN', b.token);
+  await reject(chapter.replace('"red"', '"unknown-expansion"'), 'BAD_USER_INPUT', a.token);
+  const dlcArticle = (await success(dlcChapter, {}, a.token)).upsertWalkthrough;
+  const dlcQuery = 'query($game: String!, $lang: String!) { getWalkthroughs(gameVersion: $game, language: $lang) { id } }';
+  const inScope = (game: string, lang: string) => success(dlcQuery, { game, lang });
+  const containsDlc = (rows: { id: number }[]) => rows.some(row => row.id === dlcArticle.id);
+  assert.ok(containsDlc((await inScope('sword-shield-isle-of-armor', 'en')).getWalkthroughs));
+  assert.ok(!containsDlc((await inScope('sword-shield-isle-of-armor', 'vi')).getWalkthroughs));
+  assert.ok(!containsDlc((await inScope('sword', 'en')).getWalkthroughs));
+  assert.equal((await success(`mutation{deleteWalkthrough(id:${dlcArticle.id})}`, {}, a.token)).deleteWalkthrough, true);
+
   for (let index = 0; index < 5; index++) {
     const result = await send(login, { u: '', p: '' });
     assert.equal(result.body.errors?.[0]?.extensions?.code, 'UNAUTHENTICATED');

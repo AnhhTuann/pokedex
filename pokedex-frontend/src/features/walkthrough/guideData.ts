@@ -1,6 +1,12 @@
 import { gql } from '@apollo/client';
 
 export type GuideLanguage = 'vi' | 'en';
+export interface GuideDlcScope {
+  name: string;
+  label: string;
+  parentGames: string[];
+  area: string;
+}
 export interface Chapter {
   id: number;
   gameVersion: string;
@@ -20,6 +26,12 @@ export const GET_WALKTHROUGHS = gql`
   }
 `;
 
+export const GET_WALKTHROUGH_DLC_SCOPES = gql`
+  query GetWalkthroughDlcScopes {
+    walkthroughDlcScopes { name label parentGames area }
+  }
+`;
+
 export const guideArt: Record<string, readonly [number, string]> = {
   red: [6, 'charizard'], firered: [6, 'charizard'], blue: [9, 'blastoise'], leafgreen: [3, 'venusaur'],
   yellow: [25, 'pikachu'], gold: [250, 'ho-oh'], heartgold: [250, 'ho-oh'], silver: [249, 'lugia'], soulsilver: [249, 'lugia'],
@@ -30,6 +42,12 @@ export const guideArt: Record<string, readonly [number, string]> = {
   sun: [791, 'solgaleo'], moon: [792, 'lunala'], 'lets-go-pikachu': [25, 'pikachu'], 'lets-go-eevee': [133, 'eevee'],
   'legends-arceus': [493, 'arceus'], sword: [888, 'zacian'], shield: [889, 'zamazenta'],
   scarlet: [1007, 'koraidon'], violet: [1008, 'miraidon'],
+  'sword-shield-isle-of-armor': [892, 'urshifu-single-strike'],
+  'sword-shield-crown-tundra': [898, 'calyrex'],
+  'scarlet-violet-teal-mask': [1017, 'ogerpon'],
+  'scarlet-violet-indigo-disk': [1024, 'terapagos'],
+  'scarlet-violet-mochi-mayhem': [1025, 'pecharunt'],
+  'legends-za-mega-dimension': [720, 'hoopa'],
 };
 
 export const sortChapters = (chapters: Chapter[]) => [...chapters].sort((a, b) => a.order - b.order || a.id - b.id);
@@ -51,7 +69,8 @@ export function safeGuideUrl(input: string | null | undefined, kind: 'link' | 'i
 
 export const guideText = {
   en: {
-    guide: 'Adventure guide', game: 'Game version', language: 'Article language', generation: 'Generation',
+    guide: 'Adventure guide', game: 'Game or DLC', dlc: 'DLC and epilogue', language: 'Article language', generation: 'Generation',
+    scopeFailed: 'Could not load DLC options.',
     intro: 'Follow the adventure chapter by chapter in', chapter: 'Chapter', chapters: 'Chapters', find: 'Search chapters',
     contents: 'On this page', progress: 'Reading progress', previous: 'Previous chapter', next: 'Next chapter',
     top: 'Back to top', focus: 'Focused reading', font: 'Text size', small: 'Small', standard: 'Standard', large: 'Large',
@@ -61,7 +80,8 @@ export const guideText = {
     tip: 'Trainer tip', note: 'Important note', warning: 'Warning',
   },
   vi: {
-    guide: 'Cẩm nang phiêu lưu', game: 'Phiên bản game', language: 'Ngôn ngữ bài viết', generation: 'Thế hệ',
+    guide: 'Cẩm nang phiêu lưu', game: 'Game hoặc DLC', dlc: 'DLC và phần kết', language: 'Ngôn ngữ bài viết', generation: 'Thế hệ',
+    scopeFailed: 'Không tải được danh sách DLC.',
     intro: 'Theo dõi hành trình qua từng chương tại', chapter: 'Chương', chapters: 'Danh sách chương', find: 'Tìm chương',
     contents: 'Trong chương này', progress: 'Tiến độ đọc', previous: 'Chương trước', next: 'Chương tiếp',
     top: 'Về đầu trang', focus: 'Chế độ đọc tập trung', font: 'Cỡ chữ', small: 'Nhỏ', standard: 'Tiêu chuẩn', large: 'Lớn',

@@ -9,7 +9,7 @@ assert.ok(url);
 const target = requireDisposableDatabase(url);
 process.env.DATABASE_URL = url;
 const prisma = new PrismaClient({ datasourceUrl: url });
-const gameVersion = 'emerald-insert-fixture-' + process.pid;
+const gameVersion = 'sword-shield-isle-of-armor';
 const language = 'en';
 const fixture = (order: number) => ({ gameVersion, language, order, chapterTitle: 'CMS ' + order, content: '<p>Existing</p>' });
 const chapter = (order: number, chapterTitle = 'Draft ' + order) => ({
@@ -24,6 +24,7 @@ const current = () => prisma.walkthrough.findMany({ where: { gameVersion, langua
 
 test('reviewed gap insertion preserves later chapters and enforces ownership, concurrency and rollback', async () => {
   try {
+    assert.deepEqual(await current(), [], 'Run this regression on a separate disposable database with an empty fixture scope');
     const baseline = await Promise.all([1, 2, 12, 13].map(order => prisma.walkthrough.create({ data: fixture(order) })));
     const positions = [3, 4, 5, 6, 7, 8, 9, 10, 11];
     const plan = await prepare(positions.map(order => chapter(order)));

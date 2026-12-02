@@ -262,6 +262,13 @@ export const typeDefs = `#graphql
     language: String!
   }
 
+  type WalkthroughDlcScope {
+    name: String!
+    label: String!
+    parentGames: [String!]!
+    area: String!
+  }
+
   type UpdateStatus {
     type: String!
     localCount: Int!
@@ -292,6 +299,7 @@ export const typeDefs = `#graphql
     getLocationEncounters(locationName: String!, version: String!): [EncounterListItem!]!
     getWalkthroughs(gameVersion: String!, language: String!): [Walkthrough!]!
     getWalkthrough(id: Int!): Walkthrough
+    walkthroughDlcScopes: [WalkthroughDlcScope!]!
     checkUpdates: [UpdateStatus!]!
   }
 

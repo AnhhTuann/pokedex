@@ -12,7 +12,7 @@ import { BookOpen, Eye, FilePenLine, Plus, Save, Trash2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ConfirmDialog } from '../components/common/ConfirmDialog';
 import EditorToolbar from '../components/EditorToolbar';
-import { GuideHero, GuideScope, guideColor, GuideCover, GuideContent } from '../features/walkthrough/GuideUI';
+import { GuideHero, GuideScope, guideColor, GuideCover, GuideContent, useGuideDlcScopes } from '../features/walkthrough/GuideUI';
 import { guidePlainText, prepareGuide, sanitizeGuideHtml } from '../features/walkthrough/guideContent';
 import { GET_WALKTHROUGHS, safeGuideUrl, sortChapters, type Chapter, type GuideLanguage } from '../features/walkthrough/guideData';
 import guideStyles from '../styles/features/Guide.module.scss';
@@ -33,6 +33,8 @@ const emptyDraft: Draft = {id: null, chapterTitle: '', description: '', coverIma
 export default function AdminWalkthrough() {
   const [gameVersion, setGame] = useState('emerald');
   const [language, setLanguage] = useState<GuideLanguage>('vi');
+  const { dlcScopes, error: scopesError, refetch: refetchScopes } = useGuideDlcScopes();
+  const dlc = dlcScopes.find(option => option.name === gameVersion);
   const [draft, setDraft] = useState(emptyDraft);
   const [preview, setPreview] = useState(false);
   const [dirty, setDirty] = useState(false);
@@ -49,7 +51,7 @@ export default function AdminWalkthrough() {
   const [remove, {loading: deleting}] = useMutation<{deleteWalkthrough: boolean}>(DELETE_WALKTHROUGH);
   const busy = saving || deleting;
   const chapters = useMemo(() => sortChapters((data?.getWalkthroughs ?? []).filter(chapter =>
-    chapter.gameVersion === gameVersion && chapter.language === language)), [data, gameVersion, language]);
+    chapter.gameVersion.toLowerCase() === gameVersion && chapter.language.toLowerCase() === language)), [data, gameVersion, language]);
   const suggestedOrder = String(Math.max(0, ...chapters.map(chapter => chapter.order)) + 1);
   const order = draft.order || suggestedOrder;
   const editor = useEditor({
@@ -136,9 +138,10 @@ export default function AdminWalkthrough() {
     }
   };
 
-  return <div className={styles.page} style={{'--guide-color': guideColor(gameVersion)} as CSSProperties}>
-    <GuideHero game={gameVersion} language={language} chapterCount={!loading && !error ? chapters.length : undefined} editor
-      controls={<GuideScope game={gameVersion} language={language} editor
+  return <div className={styles.page} style={{'--guide-color': guideColor(dlc?.parentGames[0] ?? gameVersion)} as CSSProperties}>
+    <GuideHero game={gameVersion} dlc={dlc} language={language} chapterCount={!loading && !error ? chapters.length : undefined} editor
+      controls={<GuideScope game={gameVersion} language={language} dlcScopes={dlcScopes} editor
+        retryScopes={scopesError ? () => void refetchScopes().catch(() => {}) : undefined}
         onGame={value => guard(() => {setGame(value); open();})}
         onLanguage={value => guard(() => {setLanguage(value); open();})} />} />
     <div className={styles.workspace}>

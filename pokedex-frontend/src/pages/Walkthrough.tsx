@@ -1,12 +1,12 @@
 import type { CSSProperties } from 'react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useQuery } from '@apollo/client';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { motion, useReducedMotion } from 'motion/react';
 import { ArrowDownRight, ArrowLeft, ArrowRight, ArrowUp, BookOpen, List, Maximize2, Settings, X } from 'lucide-react';
 import { Dialog } from '../components/common/Dialog';
 import { useIsAdmin } from '../hooks/useIsAdmin';
-import { GuideContent, GuideCover, GuideHero, GuideScope, guideColor, guideGames } from '../features/walkthrough/GuideUI';
+import { GuideContent, GuideCover, GuideHero, GuideScope, guideColor, guideGames, useGuideDlcScopes } from '../features/walkthrough/GuideUI';
 import { guidePlainText, prepareGuide } from '../features/walkthrough/guideContent';
 import { GET_WALKTHROUGHS, guideText, readPreference, sortChapters, writePreference, type Chapter, type GuideLanguage } from '../features/walkthrough/guideData';
 import styles from '../styles/pages/Walkthrough.module.scss';
@@ -19,11 +19,18 @@ const defaults: Preferences = {game: 'emerald', language: 'vi', font: 'standard'
 export default function Walkthrough() {
   const [prefs, setPrefs] = useState(() => {
     const saved = readPreference(storageKey, defaults);
-    return { ...defaults, ...saved,
-      game: guideGames.some(game => game.name === saved.game) ? saved.game : defaults.game,
-      language: saved.language === 'en' ? 'en' as const : 'vi' as const };
+    return { ...defaults, ...saved, language: saved.language === 'en' ? 'en' as const : 'vi' as const };
   });
-  const { game, language, font, focus, recent } = prefs;
+  const [searchParams, setSearchParams] = useSearchParams();
+  const { dlcScopes, loading: scopesLoading, error: scopesError, refetch: refetchScopes } = useGuideDlcScopes();
+  const requestedGame = searchParams.get('game') ?? prefs.game;
+  const baseGame = guideGames.find(option => option.name === requestedGame);
+  const dlc = dlcScopes.find(option => option.name === requestedGame);
+  const scopePending = scopesLoading && !baseGame && !dlc;
+  const game = dlc?.name ?? baseGame?.name ?? defaults.game;
+  const requestedLanguage = searchParams.get('language');
+  const language = requestedLanguage === 'en' || requestedLanguage === 'vi' ? requestedLanguage : prefs.language;
+  const { font, focus, recent } = prefs;
   const labels = guideText[language];
   const { isAdmin } = useIsAdmin();
   const reduced = useReducedMotion();
@@ -36,9 +43,10 @@ export default function Walkthrough() {
   const scope = game + ':' + language;
   const { data, loading, error, refetch } = useQuery<{getWalkthroughs: Chapter[]}>(GET_WALKTHROUGHS, {
     variables: { gameVersion: game, language },
+    skip: scopePending,
   });
   const chapters = useMemo(() => sortChapters((data?.getWalkthroughs ?? []).filter(chapter =>
-    chapter.gameVersion === game && chapter.language === language)), [data, game, language]);
+    chapter.gameVersion.toLowerCase() === game && chapter.language.toLowerCase() === language)), [data, game, language]);
   const history = recent[scope] ?? [];
   const active = chapters.find(chapter => chapter.id === history[0]) ?? chapters[0];
   const index = active ? chapters.indexOf(active) : -1;
@@ -89,8 +97,23 @@ export default function Walkthrough() {
     target?.focus({preventScroll: true});
     target?.scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block: 'start'});
   };
-  const changeGame = (value: string) => { setPrefs(current => ({...current, game: value})); setSearch(''); };
-  const changeLanguage = (value: GuideLanguage) => { setPrefs(current => ({...current, language: value})); setSearch(''); };
+  const changeScope = (key: 'game' | 'language', value: string) => {
+    setSearchParams(current => {
+      const params = new URLSearchParams(current);
+      params.set(key, value);
+      return params;
+    }, { replace: true });
+    setSearch('');
+    setDrawer(false);
+  };
+  const changeGame = (value: string) => {
+    setPrefs(current => ({...current, game: value}));
+    changeScope('game', value);
+  };
+  const changeLanguage = (value: GuideLanguage) => {
+    setPrefs(current => ({...current, language: value}));
+    changeScope('language', value);
+  };
   const chapterLinks = () => {
     const matches = chapters.filter(chapter => guidePlainText(chapter.chapterTitle).toLocaleLowerCase(language)
       .includes(search.trim().toLocaleLowerCase(language)));
@@ -115,9 +138,10 @@ export default function Walkthrough() {
     </li>
   ))}</ol> : <p className={styles.muted}>{labels.noSections}</p>;
 
-  return <div ref={top} tabIndex={-1} className={styles.page} style={{'--guide-color': guideColor(game)} as CSSProperties} lang={language}>
-    <GuideHero game={game} language={language} chapterCount={!loading && !error ? chapters.length : undefined}
-      controls={<GuideScope game={game} language={language} onGame={changeGame} onLanguage={changeLanguage} />} />
+  return <div ref={top} tabIndex={-1} className={styles.page} style={{'--guide-color': guideColor(dlc?.parentGames[0] ?? game)} as CSSProperties} lang={language}>
+    <GuideHero game={game} dlc={dlc} language={language} chapterCount={!scopePending && !loading && !error ? chapters.length : undefined}
+      controls={<GuideScope game={game} language={language} dlcScopes={dlcScopes} onGame={changeGame} onLanguage={changeLanguage}
+        retryScopes={scopesError ? () => void refetchScopes().catch(() => {}) : undefined} />} />
     <div className={styles.actions}>
       {active && <button className={styles.mobileChapters} aria-haspopup="dialog" onClick={() => setDrawer(true)}><List size={16} />{labels.chapters}</button>}
       <button type="button" aria-pressed={focus} onClick={() => setPrefs(current => ({...current, focus: !focus}))}><Maximize2 size={15} />{labels.focus}</button>
@@ -126,7 +150,7 @@ export default function Walkthrough() {
       </select></label>
       {isAdmin && <Link to="/admin/walkthrough"><Settings size={15} />{labels.cms}</Link>}
     </div>
-    {loading ? <p role="status" className={styles.notice}>{labels.loading}</p> :
+    {scopePending || loading ? <p role="status" className={styles.notice}>{labels.loading}</p> :
       error ? <div role="alert" className={styles.notice}>{labels.failed} <button onClick={() => void refetch()}>{labels.retry}</button></div> :
       !active || !prepared ? <div className={styles.notice}>{labels.empty} <button onClick={() => changeLanguage(language === 'vi' ? 'en' : 'vi')}>{labels.other}</button></div> :
       <div className={styles.workspace} data-focus={focus}>
@@ -134,7 +158,7 @@ export default function Walkthrough() {
         <motion.article ref={article} key={active.id} tabIndex={-1} className={styles.article}
           initial={{opacity: reduced ? 1 : 0}} animate={{opacity: 1}} transition={{duration: reduced ? 0 : .22}}>
           <header>
-            <p className={styles.chapterMeta}>{labels.chapter} {active.order} <span aria-hidden="true">/</span> {guideGames.find(version => version.name === game)?.label}</p>
+            <p className={styles.chapterMeta}>{labels.chapter} {active.order} <span aria-hidden="true">/</span> {dlc?.label ?? guideGames.find(version => version.name === game)?.label}</p>
             <h2>{guidePlainText(active.chapterTitle)}</h2>
             {active.description && <p>{guidePlainText(active.description)}</p>}
             <GuideCover src={active.coverImage} alt={labels.cover} />

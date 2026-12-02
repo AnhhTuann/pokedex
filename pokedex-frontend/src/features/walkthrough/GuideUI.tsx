@@ -5,11 +5,20 @@ import { memo, useState } from 'react';
 import type { CSSProperties, ReactNode } from 'react';
 import { GENERATION_VERSIONS, getGameGeneration, getRegionAndGame, VERSION_COLORS } from '../../App';
 import { assetUrl } from '../../lib/apiConfig';
-import { guideArt, guideText, safeGuideUrl, type GuideLanguage } from './guideData';
+import { GET_WALKTHROUGH_DLC_SCOPES, guideArt, guideText, safeGuideUrl, type GuideDlcScope, type GuideLanguage } from './guideData';
 import styles from '../../styles/features/Guide.module.scss';
 
 export const guideColor = (game: string) => VERSION_COLORS[game] || 'var(--secondary)';
 export const guideGames = GENERATION_VERSIONS.flatMap(group => group.rows.flatMap(row => row.games));
+
+const noDlcScopes: GuideDlcScope[] = [];
+const gameLabel = (game: string) => guideGames.find(option => option.name === game)?.label ?? game;
+const parentLabel = (dlc: GuideDlcScope) => dlc.parentGames.map(gameLabel).join(' / ');
+
+export function useGuideDlcScopes() {
+  const query = useQuery<{ walkthroughDlcScopes: GuideDlcScope[] }>(GET_WALKTHROUGH_DLC_SCOPES);
+  return { ...query, dlcScopes: query.data?.walkthroughDlcScopes ?? noDlcScopes };
+}
 
 const GUIDE_ART_QUERY = gql`
   query GuideHeroArt($ids: [Int!]) {
@@ -17,17 +26,27 @@ const GUIDE_ART_QUERY = gql`
   }
 `;
 
-export function GuideScope({ game, language, onGame, onLanguage, editor = false }: {
-  game: string; language: GuideLanguage; onGame: (value: string) => void; onLanguage: (value: GuideLanguage) => void; editor?: boolean;
+export function GuideScope({ game, language, dlcScopes, retryScopes, onGame, onLanguage, editor = false }: {
+  game: string; language: GuideLanguage; dlcScopes: GuideDlcScope[]; retryScopes?: () => void;
+  onGame: (value: string) => void; onLanguage: (value: GuideLanguage) => void; editor?: boolean;
 }) {
   const labels = guideText[editor ? 'en' : language];
+  const dlcGroups = new Map<string, GuideDlcScope[]>();
+  for (const dlc of dlcScopes) {
+    const parents = parentLabel(dlc);
+    dlcGroups.set(parents, [...(dlcGroups.get(parents) ?? []), dlc]);
+  }
   return <div className={styles.scope}>
-    <label>{labels.game}<select value={game} onChange={event => onGame(event.target.value)}>
+    <label>{labels.game}<select aria-label={labels.game} value={game} onChange={event => onGame(event.target.value)}>
       {guideGames.map(version => <option key={version.name} value={version.name}>{version.label}</option>)}
+      {[...dlcGroups].map(([parents, scopes]) => <optgroup key={parents} label={`${labels.dlc} · ${parents}`}>
+        {scopes.map(dlc => <option key={dlc.name} value={dlc.name}>{dlc.label}</option>)}
+      </optgroup>)}
     </select></label>
-    <label>{labels.language}<select value={language} onChange={event => onLanguage(event.target.value as GuideLanguage)}>
+    <label>{labels.language}<select aria-label={labels.language} value={language} onChange={event => onLanguage(event.target.value as GuideLanguage)}>
       <option value="vi">Tiếng Việt</option><option value="en">English</option>
     </select></label>
+    {retryScopes && <p role="alert">{labels.scopeFailed} <button type="button" onClick={retryScopes}>{labels.retry}</button></p>}
   </div>;
 }
 
@@ -39,15 +58,16 @@ function GuideArt({ local, fallback }: { local: string; fallback?: string }) {
     : <Compass size={94} strokeWidth={1.1} />;
 }
 
-export function GuideHero({ game, language, chapterCount, controls, editor }: {
-  game: string; language: GuideLanguage; chapterCount?: number; controls: ReactNode; editor?: boolean;
+export function GuideHero({ game, dlc, language, chapterCount, controls, editor }: {
+  game: string; dlc?: GuideDlcScope; language: GuideLanguage; chapterCount?: number; controls: ReactNode; editor?: boolean;
 }) {
   const reduced = useReducedMotion();
   const labels = guideText[editor ? 'en' : language];
   const metadata = guideGames.find(option => option.name === game);
-  const regionSlug = getRegionAndGame(game).region.replace(/^(original|extended|updated|letsgo)-/, '').split('-')[0];
-  const region = regionSlug.charAt(0).toUpperCase() + regionSlug.slice(1);
-  const color = guideColor(game);
+  const baseGame = dlc?.parentGames[0] ?? game;
+  const regionSlug = getRegionAndGame(baseGame).region.replace(/^(original|extended|updated|letsgo)-/, '').split('-')[0];
+  const region = dlc?.area ?? regionSlug.charAt(0).toUpperCase() + regionSlug.slice(1);
+  const color = guideColor(baseGame);
   const [id, slug] = guideArt[game] ?? [];
   const { data } = useQuery<{ pokemonList: { results: { id: number; image: string }[] } }>(GUIDE_ART_QUERY, {
     variables: { ids: id ? [id] : [] }, skip: !id,
@@ -57,10 +77,12 @@ export function GuideHero({ game, language, chapterCount, controls, editor }: {
   return <header className={styles.hero} style={{ '--guide-color': color } as CSSProperties}>
     <div className={styles.heroCopy}>
       <p className={styles.eyebrow}><BookOpen size={15} aria-hidden="true" />{editor ? 'Guide editor' : labels.guide}</p>
-      <h1>{editor ? 'Walkthrough CMS' : `Pokémon ${metadata?.label ?? game}`}</h1>
+      <h1>{editor ? 'Walkthrough CMS' : dlc?.label ?? `Pokémon ${metadata?.label ?? game}`}</h1>
       <p>{editor ? 'Manage chapters, stage edits and preview the published reading layout.' : `${labels.intro} ${region}.`}</p>
       <div className={styles.gameMeta}>
-        {metadata && <>{editor && <span>{metadata.label}</span>}<span>{labels.generation} {getGameGeneration(game)}</span><span>{region}</span></>}
+        {dlc && <span>{editor ? `${dlc.label} · ` : ''}{parentLabel(dlc)}</span>}
+        {metadata && editor && <span>{metadata.label}</span>}
+        {(metadata || dlc) && <><span>{labels.generation} {getGameGeneration(baseGame)}</span><span>{region}</span></>}
         {chapterCount != null && <span>{labels.chapter}{(editor || language === 'en') && chapterCount !== 1 ? 's' : ''} · {chapterCount}</span>}
       </div>
       {controls}
