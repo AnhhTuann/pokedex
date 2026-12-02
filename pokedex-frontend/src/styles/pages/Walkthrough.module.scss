@@ -112,13 +112,88 @@
   .inlineContents { display: block; }
 }
 .footer {
-  display: grid; grid-template-columns: repeat(2,minmax(0,1fr));
-  button { justify-content: start; padding: var(--space-2); text-align: start; }
-  button:last-of-type:not(.top) { justify-content: end; text-align: end; }
-  span { display: grid; overflow-wrap: anywhere; font-size: var(--text-caption); color: var(--text-secondary); }
-  svg { flex-shrink: 0; }
-  strong { color: var(--text-primary); }
-  .top { grid-column: 1 / -1; justify-self: center; }
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-8);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-main);
+
+  .chapterNav {
+    display: flex;
+    min-width: 0;
+    min-height: 76px;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border: 1px solid var(--border-main);
+    border-radius: var(--radius-md);
+    background: var(--bg-paper-glow);
+    color: var(--text-primary);
+    text-align: start;
+    cursor: pointer;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+
+    &:hover {
+      background: var(--accent-tint);
+      border-color: color-mix(in srgb, var(--primary) 36%, var(--border-main));
+    }
+    &:focus-visible { outline: 2px solid var(--focus-color); outline-offset: 2px; }
+    &:active { transform: translateY(1px); }
+  }
+  .previous { grid-column: 1; }
+  .next {
+    grid-column: 2;
+    justify-content: flex-end;
+    border-color: transparent;
+    background: var(--primary-action);
+    color: var(--accent-ink);
+
+    .navDirection { color: color-mix(in srgb, var(--accent-ink) 72%, transparent); }
+    .navArrow { background: color-mix(in srgb, var(--accent-ink) 8%, transparent); color: var(--accent-ink); }
+    strong { color: var(--accent-ink); }
+    &:hover {
+      border-color: color-mix(in srgb, var(--accent-ink) 14%, transparent);
+      background: color-mix(in srgb, var(--primary-action) 88%, var(--bg-paper));
+    }
+  }
+  .navArrow {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    place-items: center;
+    border-radius: var(--radius-full);
+    background: var(--bg-paper);
+    color: var(--text-secondary);
+  }
+  .navCopy {
+    display: grid;
+    min-width: 0;
+    flex: 1;
+    gap: 2px;
+
+    strong { color: var(--text-primary); font-size: var(--text-label); line-height: 1.35; overflow-wrap: anywhere; }
+  }
+  .navDirection { color: var(--text-muted); font-size: var(--text-caption); line-height: 1.2; }
+  .top {
+    grid-column: 1 / -1;
+    justify-self: center;
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    gap: var(--space-2);
+    padding-inline: var(--space-3);
+    border: 0;
+    border-radius: var(--radius-full);
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+
+    &:hover { background: var(--accent-tint); color: var(--text-primary); }
+    &:focus-visible { outline: 2px solid var(--focus-color); outline-offset: 2px; }
+  }
 }
 .drawer { width: min(90vw, 360px); }
 .drawerNav { padding: var(--space-4); color: var(--text-primary); }
@@ -140,6 +215,10 @@
 @media (max-width: 400px) {
   .actions :is(button,a,label) { font-size: var(--text-caption); }
 }
+@media (max-width: 560px) {
+  .footer { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
+  .footer .chapterNav { grid-column: 1; min-height: 64px; }
+}
 @media (max-width: 820px) {
   .chapters li :is(a,button),
   .outline li :is(a,button),
@@ -154,5 +233,6 @@
 .article > header .chapterMeta { color: color-mix(in srgb, var(--text-primary) 76%, var(--guide-color)); }
 .page progress::-webkit-progress-value { transition: width .15s ease-out; }
 @media (prefers-reduced-motion: reduce) {
-  .page progress::-webkit-progress-value { transition: none; }
+  .page progress::-webkit-progress-value,
+  .footer :is(.chapterNav, .top) { transition: none; }
 }

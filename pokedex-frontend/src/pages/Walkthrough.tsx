@@ -170,9 +170,15 @@ export default function Walkthrough() {
           {prepared.headings.length > 0 && <details className={styles.inlineContents}><summary>{labels.contents}</summary>{toc()}</details>}
           <GuideContent html={prepared.html} font={font} />
           <footer className={styles.footer}>
-            {previous && <button onClick={() => remember(previous)}><ArrowLeft size={16} /><span>{labels.previous}<strong>{guidePlainText(previous.chapterTitle)}</strong></span></button>}
-            {next && <button onClick={() => remember(next)}><span>{labels.next}<strong>{guidePlainText(next.chapterTitle)}</strong></span><ArrowRight size={16} /></button>}
-            <button className={styles.top} onClick={() => goTo(top.current)}><ArrowUp size={15} />{labels.top}</button>
+            {previous && <button type="button" className={`${styles.chapterNav} ${styles.previous}`} onClick={() => remember(previous)}>
+              <span className={styles.navArrow}><ArrowLeft size={17} aria-hidden="true" /></span>
+              <span className={styles.navCopy}><span className={styles.navDirection}>{labels.previous}</span><strong>{guidePlainText(previous.chapterTitle)}</strong></span>
+            </button>}
+            {next && <button type="button" className={`${styles.chapterNav} ${styles.next}`} onClick={() => remember(next)}>
+              <span className={styles.navCopy}><span className={styles.navDirection}>{labels.next}</span><strong>{guidePlainText(next.chapterTitle)}</strong></span>
+              <span className={styles.navArrow}><ArrowRight size={17} aria-hidden="true" /></span>
+            </button>}
+            <button type="button" className={styles.top} onClick={() => goTo(top.current)}><ArrowUp size={15} aria-hidden="true" />{labels.top}</button>
           </footer>
         </motion.article>
         {prepared.headings.length > 0 && <aside className={styles.outline} aria-label={labels.contents}>
