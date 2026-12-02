@@ -28,6 +28,16 @@ const GET_ITEM_DETAIL = gql`
   }
 `;
 
+const GET_ITEM_PRICES = gql`
+  query GetItemVersionPrices($id: Int!) {
+    itemVersionPrices(id: $id) { versionGroup currency purchasePrice sellPrice purchaseState }
+  }
+`;
+
+type ItemPrice = {
+  versionGroup: string; currency: string; purchasePrice: number | null; sellPrice: number | null; purchaseState: string;
+};
+
 const modes = [{ value: 'grid', label: 'Grid', icon: LayoutGrid }, { value: 'list', label: 'List', icon: List }] as const;
 const pageSize = 30;
 
@@ -35,6 +45,10 @@ function ItemDetail({ item }: { item: Item }) {
   const { data, loading, error } = useQuery<{ getAllItems: { results: Item[] } }>(GET_ITEM_DETAIL, {
     variables: { search: item.name, limit: catalogLimit },
   });
+  const prices = useQuery<{ itemVersionPrices: ItemPrice[] }>(GET_ITEM_PRICES, { variables: { id: item.id } });
+  const priceRows = prices.data?.itemVersionPrices ?? [];
+  const amount = (value: number | null, currency: string) =>
+    value == null ? 'Unknown' : value === 0 ? '0' : `${value.toLocaleString()} ${capitalizeSlug(currency)}`;
   const details = data?.getAllItems.results.find(entry => entry.id === item.id);
   const description = cleanText(item.flavorText);
   const effect = cleanText(details?.effect);
@@ -43,11 +57,19 @@ function ItemDetail({ item }: { item: Item }) {
       { label: 'Category', value: item.category ? capitalizeSlug(item.category) : null },
       { label: 'Bag pocket', value: item.pocket ? capitalizeSlug(item.pocket) : null },
       ...(details ? [
-        { label: 'Recorded price', value: details.cost == null ? null : `¥${details.cost.toLocaleString()}` },
         { label: 'Fling power', value: details.flingPower },
         { label: 'Fling effect', value: details.flingEffect ? capitalizeSlug(details.flingEffect) : null },
       ] : []),
     ]} />
+    <DetailSection title="Game prices">
+      {item.pocket === 'key-items' && <p>Key item</p>}
+      {prices.loading ? <p role="status">Loading prices…</p> : prices.error ? <p role="alert">Could not load prices.</p> :
+        priceRows.length ? <ul className={ui.detailList}>{priceRows.map(row =>
+          <li key={`${row.versionGroup}:${row.currency}`}>
+            <strong>{capitalizeSlug(row.versionGroup)}</strong>
+            <p>Buy · {row.purchaseState === 'non-purchasable' ? 'Non-purchasable' : amount(row.purchasePrice, row.currency)} · Sell · {row.sellPrice == null ? 'Non-sellable' : amount(row.sellPrice, row.currency)}</p>
+          </li>)}</ul> : <p>Purchase and sell prices are unknown for this item.</p>}
+    </DetailSection>
     {description && <DetailSection title="Game description"><p>{description}</p></DetailSection>}
     {effect && <DetailSection title="Effect"><p>{effect}</p></DetailSection>}
     {loading && <p className={ui.muted} role="status">Loading item details…</p>}

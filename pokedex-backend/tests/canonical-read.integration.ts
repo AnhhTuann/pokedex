@@ -46,6 +46,7 @@ test('FireRed and LeafGreen return the same reviewed version group with separate
     fire: pokemonLearnset(id:1,version:"firered"){name learnMethod levelLearnedAt sourceOrder}
     leaf: pokemonLearnset(id:1,version:"leafgreen"){name learnMethod levelLearnedAt sourceOrder}
     modern: pokemonLearnset(id:1,version:"scarlet"){name}
+    expansion: pokemonLearnset(id:1,version:"the-teal-mask-scarlet"){name}
     unrelated: pokemonLearnset(id:10282,version:"firered"){name}
     legacy: pokemon(id:1){id moves{name}}
   }`);
@@ -54,7 +55,8 @@ test('FireRed and LeafGreen return the same reviewed version group with separate
     move.name === 'vine-whip' && move.learnMethod === 'level-up' && move.levelLearnedAt === 10));
   assert.ok(data.fire.some((move: { learnMethod: string }) => move.learnMethod === 'tm'));
   assert.ok(data.fire.some((move: { learnMethod: string }) => move.learnMethod === 'hm'));
-  assert.equal(data.modern, null);
+  assert.ok(data.modern.length > 0);
+  assert.equal(data.expansion, null);
   assert.deepEqual(data.unrelated, []);
   assert.ok(Array.isArray(data.legacy.moves));
 });
@@ -99,4 +101,70 @@ test('expanded learnsets select exact classic group and evolution criteria retai
   const water = eevee.find((row: { fromId: number; toId: number; trigger: string }) => row.fromId === 133 && row.toId === 134 && row.trigger === 'use-item');
   assert.ok(water.criteria.some((condition: { key: string; value: string }) => condition.key === 'trigger_item_id' && condition.value === 'water-stone'));
   assert.deepEqual(data.phione.evolutionConditions, []);
+});
+
+test('encounter slots retain source identity, conditions and exact game versions', async () => {
+  const data = await graphql(`{
+    yellow: pokemon(id:25){encounters(version:"yellow"){versionName locationName method minLevel maxLevel chance conditions sourceId sourceSlotId}}
+    scarlet: pokemon(id:25){encounters(version:"scarlet"){versionName}}
+    area:getLocationEncounters(locationName:"pallet-town-area",version:"yellow"){versionName method pokemon{id}}
+    unrelated:getLocationEncounters(locationName:"pallet-town-area",version:"scarlet"){versionName}
+    swarm:getLocationEncounters(locationName:"valley-windworks-area",version:"diamond"){id method conditions sourceSlotId}
+    versions:getEncounterVersions
+  }`);
+  const slot = data.yellow.encounters.find((row: { method: string }) => row.method === 'gift');
+  assert.equal(slot.versionName, 'yellow');
+  assert.equal(slot.locationName, 'pallet-town-area');
+  assert.deepEqual([slot.minLevel, slot.maxLevel, slot.chance, slot.conditions], [5, 5, 100, []]);
+  assert.ok(slot.sourceId > 0 && slot.sourceSlotId > 0);
+  assert.ok(data.yellow.encounters.every((row: { versionName: string }) => row.versionName === 'yellow'));
+  assert.ok(data.area.some((row: { pokemon: { id: number }; method: string }) => row.pokemon.id === 25 && row.method === 'gift'));
+  assert.deepEqual(data.scarlet.encounters, []);
+  assert.deepEqual(data.unrelated, []);
+  const swarm = data.swarm.filter((row: { conditions: string[]; method: string }) => row.method === 'walk' && row.conditions.includes('swarm-yes'));
+  assert.ok(swarm.length > 1);
+  assert.equal(new Set(swarm.map((row: { id: number }) => row.id)).size, swarm.length);
+  assert.ok(data.versions.includes('the-isle-of-armor-sword'));
+  assert.ok(!data.versions.includes('scarlet'));
+});
+
+test('history distinguishes damage rules, form evolution and unknown availability', async () => {
+  const data = await graphql(`{
+    gen1:moveVersionProperties(name:"bite",version:"red"){type damageClass categoryRule}
+    gen2:moveVersionProperties(name:"bite",version:"gold"){type damageClass categoryRule}
+    gen4:moveVersionProperties(name:"bite",version:"platinum"){type damageClass categoryRule}
+    cubone:pokemon(id:104){evolutionConditions{fromId toId sourceVersionGroup criteria{key value}}}
+    yellow:teamGameEvidence(id:25,version:"yellow",item:"leftovers"){pokemon form abilityMechanic heldItem moves}
+    emerald:teamGameEvidence(id:1,version:"emerald"){abilities{name slot hidden}}
+    modern:teamGameEvidence(id:1,version:"scarlet"){pokemon abilities{name hidden}}
+    oldGengar:teamGameEvidence(id:94,version:"emerald"){abilities{name}}
+    newGengar:teamGameEvidence(id:94,version:"sun"){abilities{name}}
+    master:getAllItems(search:"master-ball",limit:10){results{id name}}
+    learnsetVersions:pokemonLearnsetVersions(id:1)
+    references:specialMoveReferences{name classification}
+    selectable:getAllMoves(search:"struggle",limit:10){results{name}}
+  }`);
+  assert.deepEqual(data.gen1, { type: 'normal', damageClass: 'physical', categoryRule: 'type-based' });
+  assert.deepEqual(data.gen2, { type: 'dark', damageClass: 'special', categoryRule: 'type-based' });
+  assert.deepEqual(data.gen4, { type: 'dark', damageClass: 'physical', categoryRule: 'move-based' });
+  assert.ok(data.cubone.evolutionConditions.some((row: { toId: number }) => row.toId === 10115));
+  assert.equal(data.yellow.pokemon, 'supported');
+  assert.equal(data.yellow.form, 'supported');
+  assert.equal(data.yellow.abilityMechanic, 'unsupported');
+  assert.equal(data.yellow.heldItem, 'unsupported');
+  assert.ok(data.yellow.moves.includes('thunderbolt'));
+  assert.deepEqual(data.emerald.abilities, [{ name: 'overgrow', slot: 1, hidden: false }]);
+  assert.equal(data.modern.pokemon, 'unknown');
+  assert.ok(data.modern.abilities.some((ability: { name: string; hidden: boolean }) => ability.name === 'chlorophyll' && ability.hidden));
+  assert.deepEqual(data.oldGengar.abilities, [{ name: 'levitate' }]);
+  assert.deepEqual(data.newGengar.abilities, [{ name: 'cursed-body' }]);
+  assert.ok(data.learnsetVersions.includes('scarlet'));
+  assert.ok(!data.learnsetVersions.includes('the-teal-mask-scarlet'));
+  const itemId = data.master.results.find((entry: { name: string }) => entry.name === 'master-ball').id;
+  const priceData = await graphql(`{itemVersionPrices(id:${itemId}){versionGroup purchasePrice sellPrice purchaseState}}`);
+  const price = priceData.itemVersionPrices.find((entry: { versionGroup: string }) => entry.versionGroup === 'red-blue');
+  assert.deepEqual(price, { versionGroup: 'red-blue', purchasePrice: null, sellPrice: 0, purchaseState: 'non-purchasable' });
+  assert.equal(data.references.length, 104);
+  assert.ok(data.references.some((move: { name: string }) => move.name === 'struggle'));
+  assert.ok(data.selectable.results.every((move: { name: string }) => move.name !== 'struggle'));
 });

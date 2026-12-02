@@ -9,6 +9,7 @@ import { itemSnapshotHashes } from './item-sync-core.js';
 
 const kind = 'permanent-base-evolution-v1';
 const hashes = {
+  pokemon: 'eb8a7f59134bf3763a0f3072a7794cb097413e6f6027c380a92dd8d63082ab80',
   pokemon_evolution: 'a7a57fe79c076264e4895c889a736114ee57061d539ead236d8ab2e9ac3a5efa',
   pokemon_forms: '99bf8f7ad4dc1f2e291357a090cef6a575623ec3cbf9030d0e33656e6e608ae2',
   pokemon_species: 'e66e2eeb25fd3836b0ebab6bf87bbf01960aa3c0555e2bac495fa8393c5e0c45',
@@ -37,7 +38,7 @@ type Row = {
 
 const prisma = new PrismaClient();
 async function main() {
-  const [mode, file, argument] = process.argv.slice(2);
+  const [mode, file, argument, scope] = process.argv.slice(2);
   if (!file || !argument) throw new Error('Pass mode, plan path and snapshot directory or SHA-256');
   if (mode === '--apply') {
     const document = await readFile(file, 'utf8');
@@ -45,7 +46,7 @@ async function main() {
     requireReviewedPlan(document, argument, plan.target);
     if (plan.kind !== kind || plan.revision !== revision || !Array.isArray(plan.rows)) throw new Error('Unexpected evolution plan');
     const result = await prisma.$transaction(async tx => {
-      const pokemon = new Map((await tx.pokemon.findMany({ where: { isDefault: true }, select: { id: true, name: true, pokedexNumber: true } })).map(row => [row.id, row]));
+      const pokemon = new Map((await tx.pokemon.findMany({ select: { id: true, name: true, pokedexNumber: true } })).map(row => [row.id, row]));
       let inserted = 0;
       for (let offset = 0; offset < plan.rows.length; offset += 200) {
         const rows = plan.rows.slice(offset, offset + 200);
@@ -79,7 +80,7 @@ async function main() {
     if (hash(document) !== hashes[name]) throw new Error('Unexpected snapshot hash: ' + name);
     return catalogRows(document, header);
   }
-  const [raw, species, triggers, genders, locations, regions, groups, types, moves, items, forms] = await Promise.all([
+  const [raw, species, triggers, genders, locations, regions, groups, types, moves, items, sourcePokemon, forms] = await Promise.all([
     csv('pokemon_evolution', 'id,evolved_species_id,evolution_trigger_id,version_group_id,is_default,' + keys.join(',')),
     csv('pokemon_species', 'id,identifier,generation_id,evolves_from_species_id,evolution_chain_id,color_id,shape_id,habitat_id,gender_rate,capture_rate,base_happiness,is_baby,hatch_counter,has_gender_differences,growth_rate_id,forms_switchable,is_legendary,is_mythical,order,conquest_order'),
     csv('evolution_triggers', 'id,identifier'), csv('genders', 'id,identifier'), csv('locations', 'id,region_id,identifier'),
@@ -87,6 +88,7 @@ async function main() {
     csv('types', 'id,identifier,generation_id,damage_class_id'),
     csv('moves', 'id,identifier,generation_id,type_id,power,pp,accuracy,priority,target_id,damage_class_id,effect_id,effect_chance,contest_type_id,contest_effect_id,super_contest_effect_id'),
     csv('items', 'id,identifier,category_id,cost,fling_power,fling_effect_id'),
+    csv('pokemon', 'id,identifier,species_id,height,weight,base_experience,order,is_default'),
     csv('pokemon_forms', 'id,identifier,form_identifier,pokemon_id,introduced_in_version_group_id,is_default,is_battle_only,is_mega,form_order,order'),
   ]);
   const names = (rows: string[][], column = 1) => new Map(rows.map(row => [row[0], row[column]]));
@@ -110,26 +112,52 @@ async function main() {
     location_id: names(locations, 2), region_id: names(regions), gender_id: names(genders),
     required_pokemon_form_id: formNames, evolved_pokemon_form_id: formNames,
   };
-  const localRows = await prisma.$transaction(async tx => {
+  const remaining = scope === '--remaining';
+  const [localRows, imported] = await prisma.$transaction(async tx => {
     await tx.$executeRaw`SET TRANSACTION READ ONLY`;
-    return tx.pokemon.findMany({ where: { isDefault: true }, select: { id: true, name: true, pokedexNumber: true } });
-  });
+    return [await tx.$queryRaw<{ id: number; name: string; pokedexNumber: number; speciesId: number; externalId: number | null }[]>`
+      SELECT p.id, p.name, p."pokedexNumber", p."speciesId", s."externalId"
+      FROM "Pokemon" p LEFT JOIN "PokemonSourceIdentity" s
+        ON s."pokemonId" = p.id AND s.namespace = 'pokemon'
+      WHERE NOT EXISTS (SELECT 1 FROM "PokemonLegacyAlias" a WHERE a."legacyPokemonId" = p.id)
+    `, remaining ? await tx.$queryRaw<{ sourceId: number }[]>`
+      SELECT "sourceId" FROM "PokemonEvolutionCondition" WHERE "referenceRevision" = ${revision}
+    ` : []];
+  }, { isolationLevel: Prisma.TransactionIsolationLevel.RepeatableRead });
   const local = new Map(localRows.map(row => [String(row.pokedexNumber), row]));
+  const crosswalk = new Map(localRows.filter(row => row.externalId != null).map(row => [String(row.externalId), row]));
+  const existing = new Set(imported.map(row => row.sourceId));
+  const pokemon = new Map(sourcePokemon.map(row => [row[0], row]));
+  const speciesDefaults = new Map(sourcePokemon.filter(row => row[7] === '1').map(row => [row[2], row[0]]));
+  const formIndex = new Map(forms.map(row => [row[0], row]));
+  function endpoint(speciesId: string, formId: string) {
+    const form = formId ? formIndex.get(formId) : undefined;
+    if (formId && (!form || form[6] !== '0' || form[7] !== '0')) return undefined;
+    const id = form ? form[3] : speciesDefaults.get(speciesId);
+    if (!id) return undefined;
+    const source = pokemon.get(id);
+    const candidate = crosswalk.get(id) ?? local.get(id);
+    if (!source || source[2] !== speciesId || candidate?.name !== source[1] ||
+        candidate.speciesId !== Number(speciesId) || (candidate.externalId != null && candidate.externalId !== Number(id))) return undefined;
+    return candidate;
+  }
   const rows: Row[] = [];
   const deferred = [];
   for (const [sourceId, toId, triggerId, groupId, , ...criteriaRaw] of raw) {
+    if (existing.has(Number(sourceId))) continue;
     const entry = speciesInfo.get(toId);
-    const from = entry?.parent ? local.get(entry.parent) : undefined;
-    const to = local.get(toId);
     const trigger = triggerNames.get(triggerId);
     const sourceVersionGroup = groupNames.get(groupId);
     const requiredForm = criteriaRaw[keys.indexOf('required_pokemon_form_id')];
     const evolvedForm = criteriaRaw[keys.indexOf('evolved_pokemon_form_id')];
     const formSpecific = (requiredForm && !matchesBase(requiredForm, entry?.parent)) ||
       (evolvedForm && !matchesBase(evolvedForm, toId));
-    if (formSpecific || !entry || !from || !to || from.name !== speciesInfo.get(entry.parent)?.name ||
-        to.name !== entry.name || !trigger || !sourceVersionGroup) {
-      deferred.push({ sourceId: Number(sourceId), reason: formSpecific ? 'form-specific mapping' : 'unresolved species or source scope' });
+    const from = entry?.parent ? endpoint(entry.parent, requiredForm) : undefined;
+    const to = endpoint(toId, evolvedForm);
+    if ((!remaining && (formSpecific || from?.name !== speciesInfo.get(entry?.parent ?? '')?.name || to?.name !== entry?.name)) ||
+        !entry?.chain || !from || !to || !trigger || !sourceVersionGroup) {
+      deferred.push({ sourceId: Number(sourceId), reason: formSpecific ? 'unverified form mapping' : 'unverified species or source scope',
+        requiredForm: requiredForm || null, evolvedForm: evolvedForm || null, species: toId, group: groupId });
       continue;
     }
     const criteria: Row['criteria'] = {};

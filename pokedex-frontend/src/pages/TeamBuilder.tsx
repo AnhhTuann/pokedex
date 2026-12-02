@@ -1,3 +1,4 @@
+import { GENERATION_VERSIONS } from '../App';
 import { gql, useQuery } from '@apollo/client';
 import { Brain, Copy, Download, Plus, Shield, Sparkles, Swords, Upload, X, Zap } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -33,6 +34,43 @@ const GET_POKEMON_BUILDER_DETAILS = gql`
     }
   }
 `;
+
+const GET_TEAM_GAME_EVIDENCE = gql`
+  query GetTeamGameEvidence($id: Int!, $version: String!, $item: String) {
+    teamGameEvidence(id: $id, version: $version, item: $item) {
+      pokemon form abilityMechanic abilities { name slot hidden } moves heldItem
+    }
+  }
+`;
+
+type Evidence = 'supported' | 'unsupported' | 'unknown';
+type TeamEvidence = {
+  pokemon: Evidence;
+  form: Evidence;
+  abilityMechanic: Evidence;
+  abilities: { name: string; slot: number; hidden: boolean }[];
+  moves: string[];
+  heldItem: Evidence;
+};
+const evidenceLabel: Record<Evidence, string> = { supported: 'Supported', unsupported: 'Unsupported', unknown: 'Unknown' };
+const itemSlug = (item?: string | null) => item ? item.trim().toLowerCase().replace(/\s+/g, '-') : undefined;
+
+function TeamGameStatus({ member, evidence, loading }: { member: TeamMember; evidence?: TeamEvidence; loading: boolean }) {
+  if (loading) return <p className={ui.muted} role="status">Checking game data…</p>;
+  const ability = member.selectedAbility && evidence?.abilities.find(entry => entry.name === member.selectedAbility);
+  const abilityState = evidence?.abilityMechanic === 'unsupported' ? 'unsupported' : ability ? 'supported' : 'unknown';
+  return <section aria-label="Game compatibility">
+    <div className={ui.badges}>
+      <Label>Pokémon · {evidenceLabel[evidence?.pokemon ?? 'unknown']}</Label>
+      <Label>Form · {evidenceLabel[evidence?.form ?? 'unknown']}</Label>
+      {(member.selectedAbility || abilityState === 'unsupported') &&
+        <Label>{member.selectedAbility ? detailName(member.selectedAbility) : 'Abilities'} · {evidenceLabel[abilityState]}{ability && ` · ${ability.hidden ? 'Hidden' : `Slot ${ability.slot}`}`}</Label>}
+      {member.selectedItem && <Label>{detailName(member.selectedItem)} · {evidenceLabel[evidence?.heldItem ?? 'unknown']}</Label>}
+      {member.moves.filter(Boolean).map((move, index) =>
+        <Label key={`${move.name}:${index}`}>{detailName(move.name)} · {evidence?.moves.includes(move.name) ? 'Supported' : 'Unknown'}</Label>)}
+    </div>
+  </section>;
+}
 
 const COMPETITIVE_ITEMS = [
   'Leftovers','Life Orb','Choice Band','Choice Specs','Choice Scarf',
@@ -109,13 +147,19 @@ function SuggestedOptions({ values, recommendations, current }: { values: string
   </>;
 }
 
-function TeamEditor({ member, onReplace, onRemove, onBuilt }: {
-  member: TeamMember; onReplace: () => void; onRemove: () => void; onBuilt: () => void;
+function TeamEditor({ member, version, onReplace, onRemove, onBuilt }: {
+  member: TeamMember; version: string; onReplace: () => void; onRemove: () => void; onBuilt: () => void;
 }) {
   const { setMoves, setAbility, setItem, setNature, updateMemberDetails } = useTeamStore();
   const { data, loading, error, refetch } = useQuery<{ pokemon: { abilities: string[]; moves: TeamMember['moves']; stats: TeamMember['stats'] } | null }>(GET_POKEMON_BUILDER_DETAILS, {
     variables: { id: member.id }, skip: !!member.allMoves,
   });
+
+  const versioned = version !== 'ALL';
+  const compatibility = useQuery<{ teamGameEvidence: TeamEvidence }>(GET_TEAM_GAME_EVIDENCE, {
+    variables: { id: member.id, version, item: itemSlug(member.selectedItem) }, skip: !versioned,
+  });
+  const evidence = versioned ? compatibility.data?.teamGameEvidence : undefined;
 
   useEffect(() => {
     if (!member.allMoves && data?.pokemon) {
@@ -125,12 +169,13 @@ function TeamEditor({ member, onReplace, onRemove, onBuilt }: {
     }
   }, [data, member.id, member.allMoves, updateMemberDetails]);
 
-  const allAbilities = member.allAbilities ?? [];
+  const allAbilities = [...new Set([...(evidence?.abilities.map(entry => entry.name) ?? []), ...(member.allAbilities ?? [])])];
   const allMoves = useMemo(() => {
     const byName = new Map<string, TeamMember['moves'][number]>();
     for (const move of member.allMoves ?? []) if (!byName.has(move.name)) byName.set(move.name, move);
+    for (const name of evidence?.moves ?? []) if (!byName.has(name)) byName.set(name, { name });
     return [...byName.values()];
-  }, [member.allMoves]);
+  }, [member.allMoves, evidence]);
   const recAbilities = getRecommendedAbilities(member);
   const recItems = member.stats?.length ? getRecommendedItems(member) : [];
   const recNatures = member.stats?.length ? getRecommendedNatures(member) : [];
@@ -159,9 +204,10 @@ function TeamEditor({ member, onReplace, onRemove, onBuilt }: {
       </div>
       <div className={styles.configuration}>
         <div className={styles.editorHead}><h3>Build setup</h3><Button type="button" size="sm" variant="outline" onClick={autoBuild}
-          disabled={!allMoves.length || loading}><Zap size={15} aria-hidden="true" /> Auto-Build</Button></div>
+          disabled={versioned || !allMoves.length || loading}><Zap size={15} aria-hidden="true" /> Auto-Build</Button></div>
         {loading && <p className={ui.muted} role="status">Loading abilities and moves…</p>}
         {(error || (data && !data.pokemon)) && <p className={ui.muted} role="alert">Could not load Pokémon build options. <button type="button" onClick={() => void refetch()}>Try again</button></p>}
+        {versioned && <TeamGameStatus member={member} evidence={evidence} loading={compatibility.loading} />}
         <div className={styles.settings}>
           <FilterSelect label="Ability" value={member.selectedAbility ?? ''} onChange={value => setAbility(member.id, value || null)}>
             <SuggestedOptions values={allAbilities} recommendations={recAbilities} current={member.selectedAbility} />
@@ -280,7 +326,7 @@ function TeamAnalysis({ team }: { team: TeamMember[] }) {
 }
 
 export default function TeamBuilder() {
-  const { team, addMember, setTeam, removeMember } = useTeamStore();
+  const { team, addMember, setTeam, removeMember, selectedVersion, setSelectedVersion } = useTeamStore();
   const [activeId, setActiveId] = useState<number>();
   const [selection, setSelection] = useState<{ replaceId?: number }>();
   const [remove, setRemove] = useState<TeamMember>();
@@ -340,6 +386,11 @@ export default function TeamBuilder() {
   return <EncyclopediaPage accent="team">
     <EncyclopediaHero eyebrow="Trainer workspace" title="Team Builder" description="Build a six-Pokémon squad and check type coverage. Your draft is saved on this device."
       count={team.length} unit="of 6 slots filled" icon={Shield} />
+    <FilterSelect label="Game version" value={selectedVersion} onChange={setSelectedVersion}>
+      <option value="ALL">All versions</option>
+      {GENERATION_VERSIONS.flatMap(group => group.rows.flatMap(row => row.games)).map(game =>
+        <option value={game.name} key={game.name}>{game.label}</option>)}
+    </FilterSelect>
     <div className={styles.toolbar} aria-label="Team file actions" role="group">
       <Button type="button" size="sm" variant="outline" onClick={() => fileInput.current?.click()}><Upload size={16} aria-hidden="true" /> Import JSON</Button>
       <Button type="button" size="sm" variant="outline" disabled={!team.length} onClick={exportTeam}><Download size={16} aria-hidden="true" /> Export JSON</Button>
@@ -366,7 +417,7 @@ export default function TeamBuilder() {
       })}
     </div>
     {active ? <ResultTransition identity={String(active.id)}>
-      <TeamEditor member={active} onReplace={() => setSelection({ replaceId: active.id })} onRemove={() => setRemove(active)}
+      <TeamEditor member={active} version={selectedVersion} onReplace={() => setSelection({ replaceId: active.id })} onRemove={() => setRemove(active)}
         onBuilt={() => setNotice({ text: `Auto-Build applied to ${detailName(active.name)}.` })} />
     </ResultTransition> : <section className={styles.panel}><h2><Plus size={18} aria-hidden="true" /> Build setup</h2><p className={ui.muted}>Choose an empty slot to add your first Pokémon.</p></section>}
     <TeamAnalysis team={team} />

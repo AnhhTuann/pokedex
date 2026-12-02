@@ -2067,5 +2067,956 @@
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10"
     ]
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Fuchsia: Safari Zone and the Soul Badge",
+    "description": "Reach Fuchsia City, collect Surf and Strength, and earn the Soul Badge to use Surf outside battle. Silph Co. and Sabrina can be tackled before or after Koga.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Reach Fuchsia City, collect Surf and Strength, and earn the Soul Badge to use Surf outside battle. Silph Co. and Sabrina can be tackled before or after Koga."
+      },
+      {
+        "heading": "1. Eastern approach via Routes 12–15",
+        "text": "Walk south from Lavender onto the Route 12 boardwalk. Use the Poké Flute to wake the level 30 Snorlax blocking the way. Save before interacting and bring balls if you want to catch it. Beyond Snorlax, continue south on Route 12, west along Route 13, south on Route 14, and west via Route 15 into Fuchsia. You can make the whole trip on foot.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "poke-flute",
+            "label": "Poké Flute",
+            "id": 549
+          },
+          {
+            "kind": "pokemon",
+            "key": "snorlax",
+            "label": "Snorlax",
+            "id": 143,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Western approach via Routes 16–18",
+        "text": "Leave Celadon to the west and use the Poké Flute on the level 30 Snorlax on Route 16. Bring a Bicycle for the Cycling Road gate. Ride south down Route 17, then head east along Route 18 to enter Fuchsia. If you need a Bicycle, redeem the Vermilion Pokémon Fan Club’s Bike Voucher at the Cerulean Bike Shop. For an optional detour, use Cut on Route 16 to reach the house with HM02 Fly.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-17-area",
+            "label": "Route 17"
+          }
+        ]
+      },
+      {
+        "heading": "3. Find both Safari Zone objectives",
+        "text": "Heal at the Pokémon Center, then enter the park north of town. Spend your first visit on progression if you want to conserve steps. Take the northeast exit from the central area to Area 1. Follow the dry path to the northwest exit into Area 2, cross the ridges using their paths, and leave through the southwest exit to Area 3. Look for Gold Teeth near the ridge, then go west to the Secret House and collect HM03 Surf. Both are available before the Gym battle.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-safari-zone-middle",
+            "label": "Safari Zone"
+          },
+          {
+            "kind": "item",
+            "key": "gold-teeth",
+            "label": "Gold Teeth",
+            "id": 528
+          }
+        ]
+      },
+      {
+        "heading": "4. Trade the Gold Teeth for Strength",
+        "text": "Outside the park, return the Gold Teeth to the Warden at his house in southeastern Fuchsia for HM04 Strength. Erika’s Rainbow Badge enables field use. With the badge, try pushing the boulder in the Warden’s house for a Rare Candy. Keep access to a Strength user for the boulder puzzles in Victory Road later.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "gold-teeth",
+            "label": "Gold Teeth",
+            "id": 528
+          }
+        ]
+      },
+      {
+        "heading": "5. Fuchsia Gym and Koga",
+        "text": "Look for the faint edges of the glass walls and work through the openings toward the center. Koga sends out level 37 Koffing, level 39 Muk, level 37 Koffing, and level 43 Weezing. Psychic attacks work against the entire team. Ground attacks can hit Muk, while Levitate protects both Koffing and Weezing. Pack Antidotes or Full Heals for Toxic’s escalating damage. The Soul Badge enables field Surf, and Koga also awards TM06 Toxic.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "koffing",
+            "label": "Koffing",
+            "id": 109
+          },
+          {
+            "kind": "pokemon",
+            "key": "muk",
+            "label": "Muk",
+            "id": 89
+          },
+          {
+            "kind": "pokemon",
+            "key": "weezing",
+            "label": "Weezing",
+            "id": 110,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Optional: fishing and Safari catches",
+        "text": "Pick up the Good Rod in the southeastern house. On a return trip, look for Pinsir in the central area grass in this version. The corresponding encounter is Scyther in the other version. Chansey is a rare central grass encounter in both games. Make a separate catching trip if you want to spend more of your step allowance searching.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "good-rod",
+            "label": "Good Rod",
+            "id": 442
+          },
+          {
+            "kind": "pokemon",
+            "key": "pinsir",
+            "label": "Pinsir",
+            "id": 127,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist and next steps",
+        "text": "You cleared a Snorlax route into Fuchsia, collected HM03, returned the Gold Teeth for HM04, and earned the Soul Badge. Make sure a compatible Pokémon can learn Surf. If Silph Co. and Saffron Gym are still pending, continue to Chapter 8. If you already cleared Saffron, you can prepare for Cinnabar."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Saffron: Silph Co. and the Marsh Badge",
+    "description": "Open Saffron’s gates, rescue the Silph Co. president, and earn the Marsh Badge. You can do this before or after Fuchsia Gym. Saffron’s route, rewards, and required battles here are shared by both versions.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Open Saffron’s gates, rescue the Silph Co. president, and earn the Marsh Badge. You can do this before or after Fuchsia Gym. Saffron’s route, rewards, and required battles here are shared by both versions."
+      },
+      {
+        "heading": "1. Enter Saffron with Tea",
+        "text": "If the guards still bar entry, get Tea from the woman on the ground floor of Celadon Mansion and give it to a guard at any Saffron gate. All four gates then open. Heal at the Pokémon Center before entering the Silph Co. building in the center of town. For an optional pickup, visit Mr. Psychic in the southeast for TM29 Psychic.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "tea",
+            "label": "Tea",
+            "id": 555
+          }
+        ]
+      },
+      {
+        "heading": "2. Pick up the Card Key on 5F",
+        "text": "Ride the elevator to 5F and find the Rocket Grunt by the warp pad on the south hallway. Beat him, step onto the pad, then step back onto the pad at the destination to return. Follow the narrow passage east for the Card Key. It opens Silph’s electronic doors and lets you take the direct route upstairs.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "card-key",
+            "label": "Card Key",
+            "id": 463
+          }
+        ]
+      },
+      {
+        "heading": "3. Warp from 3F to the rival on 7F",
+        "text": "On 3F, use the Card Key on the central room and take its warp pad into the northwest room on 7F. The rival opens with level 37 Pidgeot and also brings Alakazam. His starter and the Water, Fire, or Grass slots vary with your choice at Pallet Town. Bring Electric or Rock for Pidgeot, a strong Gen III physical attack for Alakazam, and a response to his starter. After the battle, leave a party slot open and speak to the employee in the room if you want the level 25 Lapras.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "saffron-city-silph-co-7f",
+            "label": "Silph Co. 7F"
+          },
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "label": "Lapras",
+            "id": 131,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "alakazam",
+            "label": "Alakazam",
+            "id": 65,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "4. Rescue the president on 11F",
+        "text": "Take the remaining pad in the 7F room to the west side of 11F. Defeat the last Rocket Grunt, open the boardroom with the Card Key, and fight Giovanni. He uses level 37 Nidorino and Rhyhorn, level 35 Kangaskhan, and level 41 Nidoqueen. Water is useful against Rhyhorn and Nidoqueen, and Fighting works against Kangaskhan. Once the Rockets leave, speak to the president for the Master Ball.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "nidoqueen",
+            "label": "Nidoqueen",
+            "id": 31,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "master-ball",
+            "label": "Master Ball",
+            "id": 2
+          }
+        ]
+      },
+      {
+        "heading": "5. Saffron Gym and Sabrina",
+        "text": "With Silph Co. cleared, enter the Gym in the northeast. Take the entrance pad, then use the northwest, southwest, and southwest pads in the following rooms to reach Sabrina. Her team is level 38 Kadabra, level 37 Mr. Mime, level 38 Venomoth, and level 43 Alakazam. Pressure Alakazam before repeated Calm Mind boosts and Recover stall you. Strong physical attacks can target the frailer Psychic Pokémon, while Fire or Flying can handle Venomoth. Sabrina awards the Marsh Badge and TM04 Calm Mind.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "alakazam",
+            "label": "Alakazam",
+            "id": 65,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Optional: healing and the Fighting Dojo",
+        "text": "An employee in the Silph 9F break room can heal your party. After clearing Team Rocket, visit the Fighting Dojo next to the Gym. Beat its master and choose either a level 25 Hitmonlee or a level 25 Hitmonchan. The choice is available in both versions.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "saffron-city-fighting-dojo",
+            "label": "Fighting Dojo"
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist and next steps",
+        "text": "You handed over the Tea, collected the Card Key, defeated the rival and Giovanni, spoke to the president, and earned the Marsh Badge. If you still need field Surf, use Chapter 7 to collect HM03 and the Soul Badge. Once you have field Surf, Chapter 9 takes you to Cinnabar. Keep HM04 and the Rainbow Badge available for routes requiring Strength."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_11",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Cinnabar: Pokémon Mansion and the Volcano Badge",
+    "description": "Surf to Cinnabar Island, retrieve the Secret Key from Pokémon Mansion, and earn Blaine’s Volcano Badge. The Soul Badge unlocks field Surf. You can reach Cinnabar before facing Sabrina.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Surf to Cinnabar Island, retrieve the Secret Key from Pokémon Mansion, and earn Blaine’s Volcano Badge. The Soul Badge unlocks field Surf. You can reach Cinnabar before facing Sabrina."
+      },
+      {
+        "heading": "1. Choose an approach to Cinnabar",
+        "text": "For the short route, return to Pallet Town and Surf south along Route 21. From Fuchsia, you can follow Routes 19 and 20 through Seafoam Islands instead. Bring a Strength user and the Rainbow Badge for the cave’s boulders and currents. Heal and restock on Cinnabar before entering the Mansion."
+      },
+      {
+        "heading": "2. Find the basement route",
+        "text": "Climb the stairs at the end of the Mansion entrance to 2F. Use the nearby statue switch to change which doors are open, then take the northwest room’s stairs to 3F. Flip the statue switch on 3F to open the southern door. Approach Scientist Braydon and jump from the larger balcony to the left. You land in a separate part of 1F. Take the stairs there to B1F."
+      },
+      {
+        "heading": "3. Collect the Secret Key",
+        "text": "In B1F, enter the southern room and flip its statue switch. Follow the narrow northeast passage to Scientist Ivan, then use the statue switch in the northeast room. Take the Secret Key from the table in the northwest room. Optional pickups include TM14 Blizzard in the north-central room and TM22 SolarBeam in the west-central room. Use an Escape Rope to exit if you brought one.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "secret-key",
+            "label": "Secret Key",
+            "id": 441
+          },
+          {
+            "kind": "location",
+            "key": "pokemon-mansion-b1f",
+            "label": "Pokémon Mansion B1F"
+          }
+        ]
+      },
+      {
+        "heading": "4. Cinnabar Gym and Blaine",
+        "text": "Unlock the Gym with the Secret Key. To open each gate, answer its quiz correctly or beat the trainer in the room. Both versions give Blaine level 42 Growlithe, level 40 Ponyta, level 42 Rapidash, and level 47 Arcanine. Use Water, Ground, or Rock and bring a way to heal burns from Fire Blast. Win for the Volcano Badge and TM38 Fire Blast.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rapidash",
+            "label": "Rapidash",
+            "id": 78,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "arcanine",
+            "label": "Arcanine",
+            "id": 59,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Optional: Mansion catches and fossil revival",
+        "text": "Vulpix is the version-exclusive Mansion encounter here, with Growlithe in the other game. Grimer appears more often than Koffing in the listed Mansion floors, and you can also encounter Muk. Both versions have Ditto in B1F. At the Pokémon Lab in southwestern Cinnabar, you can revive the fossil from Mt. Moon or the Old Amber from Pewter Museum.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "vulpix",
+            "label": "Vulpix",
+            "id": 37,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "old-amber",
+            "label": "Old Amber",
+            "id": 117
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist and next steps",
+        "text": "You reached Cinnabar, retrieved the Secret Key, and earned the Volcano Badge. Bill offers a trip to One Island as you leave the Gym. If you want to prepare on the mainland first, decline and meet him later in the Pokémon Center. The Sevii Islands chapter covers the first trip. Check for any missing Kanto badges before heading to Viridian Gym."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_13",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Viridian Gym and the Pokémon League",
+    "description": "Beat Giovanni in Viridian, take all eight badges through Route 23, cross Victory Road, and defeat the Elite Four and Champion. The route and required battles are shared by both versions. The rival’s lineup depends on your starter.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Beat Giovanni in Viridian, take all eight badges through Route 23, cross Victory Road, and defeat the Elite Four and Champion. The route and required battles are shared by both versions. The rival’s lineup depends on your starter."
+      },
+      {
+        "heading": "1. Viridian Gym and the Earth Badge",
+        "text": "Return to Viridian with the earlier Kanto badges. You can leave Bill’s first Sevii trip for Chapter 11. Use the spinner tiles to navigate the Gym and reach Giovanni. He fields level 45 Rhyhorn, level 42 Dugtrio, level 44 Nidoqueen, level 45 Nidoking, and level 50 Rhyhorn. Water is especially effective against Rhyhorn. Ice or Water can cover his other Ground Pokémon. Take the Earth Badge and TM26 Earthquake.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rhyhorn",
+            "label": "Rhyhorn",
+            "id": 111,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "earthquake",
+            "label": "Earthquake",
+            "id": 100
+          }
+        ]
+      },
+      {
+        "heading": "2. Route 22 and the Route 23 checkpoints",
+        "text": "Heal, then leave Viridian westward on Route 22. The rival intercepts you before the badge gates. Bring an answer to his opening Flying Pokémon and to the starter that counters yours. Afterward, head north and show your badges at the checkpoints. Bring a Surf user for the water on Route 23 and a Strength user for the cave."
+      },
+      {
+        "heading": "3. Open the Victory Road barriers",
+        "text": "On 1F, push the western boulder along the open path to the eastern switch, then use the opened ledge to reach the northwest ladder. On 2F, push the boulder near the ladder onto the southwest switch. Follow the ledge and hallway to the northeast ladder. On 3F, move the northeastern boulder to the western switch. Cross the opened section and push the eastern boulder through the hole. Drop after it, push it west onto the switch below, and use the ledge and final ladders to reach the eastern exit. For the optional Rare Candy and TM02 Dragon Claw on 1F, reset the entrance-floor puzzle between pickups.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-victory-road-2-1f",
+            "label": "Victory Road 1F"
+          }
+        ]
+      },
+      {
+        "heading": "4. Prepare at Indigo Plateau",
+        "text": "Heal and save before entering. Stock HP recovery, revives, and status cures, and check your PP for five consecutive battles. Lorelei opens with Water/Ice Pokémon. Use Electric where it hits their Water typing and bring Fire or a strong physical move for Jynx. Save enough Electric PP and HP for Lapras.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "label": "Lapras",
+            "id": 131,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "5. Bruno, Agatha, and Lance",
+        "text": "Use Water or Grass against Bruno’s two Onix, then Psychic or Flying against his Fighting Pokémon. Bring a sleep cure for Agatha and avoid Ground against her Levitate Gengar and Haunter. Lance brings Gyarados, two Dragonair, Aerodactyl, and Dragonite. Use Electric against Gyarados, Ice against Dragonair and Dragonite, and an appropriate Water or Electric attack against Aerodactyl.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "dragonite",
+            "label": "Dragonite",
+            "id": 149,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "6. Champion and Hall of Fame",
+        "text": "The Champion is your rival. He always has Pidgeot, Alakazam, and Rhydon. His starter and two other Pokémon fill the remaining slots. Bring Electric or Rock for Pidgeot, Water or Grass for Rhydon, and a strong physical attack for Alakazam. If you chose Bulbasaur, prepare for Charizard. If you chose Charmander, prepare for Blastoise. If you chose Squirtle, prepare for Venusaur. After winning, follow Oak into the Hall of Fame."
+      },
+      {
+        "heading": "Completion checklist and next steps",
+        "text": "You earned the Earth Badge, passed every Route 23 gate, cleared the cave switches, and won all five Indigo Plateau battles. Record your Hall of Fame clear. Chapter 11 covers Bill’s first trip and the requirements for the postgame Sevii Islands."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokefirered/master/data/maps/ViridianCity/scripts.inc",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_17"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Sevii Islands: Lostelle and the Network Machine",
+    "description": "Complete the first trip to One–Three Island, then unlock Four–Seven Island and finish the Network Machine. The first trip is available before the League. The Ruby and Sapphire quest requires a Hall of Fame clear and the National Pokédex.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Complete the first trip to One–Three Island, then unlock Four–Seven Island and finish the Network Machine. The first trip is available before the League. The Ruby and Sapphire quest requires a Hall of Fame clear and the National Pokédex."
+      },
+      {
+        "heading": "1. Take Bill’s first trip",
+        "text": "Meet Bill outside Cinnabar Gym or at the island’s Pokémon Center if you postponed the trip. Sail to One Island and meet Celio. Take the Meteorite to the Joyful Game Corner on Two Island. The owner asks you to find his daughter Lostelle. Ferry to Three Island, clear the bikers in town, and take the west exit over Bond Bridge into Berry Forest.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "berry-forest-area",
+            "label": "Berry Forest"
+          }
+        ]
+      },
+      {
+        "heading": "2. Find Lostelle and return to Kanto",
+        "text": "Find Lostelle in the northwest corner of Berry Forest. Catch or defeat the level 30 Hypno. You return to the Game Corner with Lostelle. Hand the Meteorite to her father for a Moon Stone, then head back to One Island and speak with Bill to return to Kanto.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "hypno",
+            "label": "Hypno",
+            "id": 97,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. National Pokédex and the Ruby",
+        "text": "After the Hall of Fame, register at least 60 caught species in the Kanto Pokédex and visit Oak in Pallet for the upgrade. Talk to Celio again on One Island. Follow Kindle Road north to Mt. Ember, turn east near the entrance, and defeat the two Rocket Grunts. Note the first password, Goldeen need log. Use Strength in Ruby Path and take the southern branch on B3F to reach the Ruby on B5F. Deliver it to Celio to exchange your Tri-Pass for the Rainbow Pass.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "ruby",
+            "label": "Ruby",
+            "id": 578
+          },
+          {
+            "kind": "item",
+            "key": "rainbow-pass",
+            "label": "Rainbow Pass",
+            "id": 558
+          }
+        ]
+      },
+      {
+        "heading": "4. Icefall Cave and Dotted Hole",
+        "text": "On Four Island, enter Icefall Cave and look for HM07 Waterfall on the ledge beyond the ice puzzle. Teach it, return to the entrance area, and climb the waterfall. Go down the ladder and help Lorelei defeat a Rocket Grunt. Next, cross Water Path and Ruin Valley on Six Island to Dotted Hole. Use Cut at the Braille door. Starting on B1F, drop through the north, west, east, and south holes in order. Gideon takes the Sapphire and gives you the second password, Yes, nah, Chansey.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "label": "Lapras",
+            "id": 131,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "sapphire",
+            "label": "Sapphire",
+            "id": 571
+          }
+        ]
+      },
+      {
+        "heading": "5. Rocket Warehouse and Celio",
+        "text": "On Five Island, cross Five Isle Meadow to the Rocket Warehouse. Use both passwords, navigate the spinner tiles, and defeat the Rocket Admins. Find Gideon in the northeast room and defeat him to recover the Sapphire. Bring it back to Celio on One Island to finish the Network Machine.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "sapphire",
+            "label": "Sapphire",
+            "id": 571
+          }
+        ]
+      },
+      {
+        "heading": "Optional stop and completion checklist",
+        "text": "At Pattern Bush on Six Island, look for Spinarak in this version. The other version has Ledyba in the corresponding encounter. Before moving on, check that Lostelle is home, the National Pokédex and Rainbow Pass are unlocked, and Celio has both gems. Chapter 15 covers Seven Island and the remaining postgame activities.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "pattern-bush-area",
+            "label": "Pattern Bush"
+          },
+          {
+            "kind": "pokemon",
+            "key": "spinarak",
+            "label": "Spinarak",
+            "id": 167,
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "The Legendary Birds and Mewtwo",
+    "description": "Catch the three level 50 legendary birds and unlock the route to level 70 Mewtwo. All four are optional in either game. Chapter 14 covers event tickets and roaming Pokémon.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Catch the three level 50 legendary birds and unlock the route to level 70 Mewtwo. All four are optional in either game. Chapter 14 covers event tickets and roaming Pokémon."
+      },
+      {
+        "heading": "1. Articuno in Seafoam Islands",
+        "text": "From Fuchsia, Surf south on Route 19 and west to the Seafoam entrance on Route 20. Use Strength to send two boulders down through the lower floors so they block the strong current. Descend to B4F and Surf through the calmer water to Articuno. Bring both field moves.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "articuno",
+            "label": "Articuno",
+            "id": 144,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "seafoam-islands-b4f",
+            "label": "Seafoam Islands B4F"
+          }
+        ]
+      },
+      {
+        "heading": "2. Zapdos at the Power Plant",
+        "text": "On Route 10 near the Rock Tunnel entrance, reach the water from the north side. Follow the waterway with Surf to the Power Plant. Work through the rooms to find Zapdos near the far exit. Some apparent item balls are level 34 Electrode.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "zapdos",
+            "label": "Zapdos",
+            "id": 145,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "kanto-power-plant-area",
+            "label": "Power Plant"
+          }
+        ]
+      },
+      {
+        "heading": "3. Moltres on Mt. Ember",
+        "text": "Ferry to One Island, Surf north via Kindle Road, and climb Mt. Ember. Push the boulders on the summit with Strength to reach Moltres. You can visit on Bill’s first trip if your party already has the field moves.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "moltres",
+            "label": "Moltres",
+            "id": 146,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "mt-ember-summit",
+            "label": "Mt. Ember Summit"
+          }
+        ]
+      },
+      {
+        "heading": "4. Mewtwo in Cerulean Cave",
+        "text": "After the Hall of Fame, upgrade the Pokédex and deliver both the Ruby and Sapphire to Celio. From Cerulean, cross Nugget Bridge, circle down to the west bank, and Surf to the cave mouth. Use Surf and ladders through 1F and 2F to reach Mewtwo on B1F. Plan around Recover if you want to catch it without a Master Ball.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "mewtwo",
+            "label": "Mewtwo",
+            "id": 150,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "cerulean-cave-b1f",
+            "label": "Cerulean Cave B1F"
+          }
+        ]
+      },
+      {
+        "heading": "Optional preparation and completion checklist",
+        "text": "Pack Ultra Balls, healing, and a reliable sleep or paralysis move. Save before each fixed encounter. Lower HP carefully and check that your team can survive long enough to throw balls. A Master Ball is an option for one difficult encounter. Record which of the four you resolved and which you want to revisit.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "master-ball",
+            "label": "Master Ball",
+            "id": 2
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "HMs, Key Items, and In-Game Trades",
+    "description": "Use this chapter to recover missed HMs and key items and complete NPC trades. These trades are optional, but they can help reach the caught-species requirement for the National Pokédex.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Use this chapter to recover missed HMs and key items and complete NPC trades. These trades are optional, but they can help reach the caught-species requirement for the National Pokédex."
+      },
+      {
+        "heading": "1. HM01–HM04 and their badges",
+        "text": "The S.S. Anne captain gives HM01 Cut, enabled by the Cascade Badge. HM02 Fly comes from the secluded Route 16 house beyond the Cut tree and uses the Thunder Badge. HM03 Surf comes from the Safari Zone Secret House and uses the Soul Badge. Return the Gold Teeth to the Fuchsia Warden for HM04 Strength, enabled by the Rainbow Badge. Bring both Surf and Strength for the Victory Road trip.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          },
+          {
+            "kind": "move",
+            "key": "surf",
+            "label": "Surf",
+            "id": 225
+          },
+          {
+            "kind": "move",
+            "key": "strength",
+            "label": "Strength",
+            "id": 77
+          }
+        ]
+      },
+      {
+        "heading": "2. HM05–HM07 and side routes",
+        "text": "An Oak aide in the Route 2 gate gives HM05 Flash after you catch 10 species. The Boulder Badge lets you light Rock Tunnel. An old man in Ember Spa on Kindle Road gives HM06 Rock Smash, enabled by the Marsh Badge. HM07 Waterfall is in Icefall Cave on Four Island. The Volcano Badge lets you climb the falls to reach Lorelei during the Sevii quest.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          },
+          {
+            "kind": "move",
+            "key": "waterfall",
+            "label": "Waterfall",
+            "id": 218
+          }
+        ]
+      },
+      {
+        "heading": "3. Check your key items",
+        "text": "Use the Silph Scope to get past Marowak in Pokémon Tower, the Poké Flute to wake Snorlax, Tea to open Saffron, the Card Key to open Silph Co. doors, and the Secret Key to enter Cinnabar Gym. After the League, give Celio the Ruby for the Rainbow Pass and retrieve the Sapphire from the Rocket Warehouse. Revisit Chapters 5–11 as needed.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "silph-scope",
+            "label": "Silph Scope",
+            "id": 542
+          },
+          {
+            "kind": "item",
+            "key": "poke-flute",
+            "label": "Poké Flute",
+            "id": 549
+          },
+          {
+            "kind": "item",
+            "key": "card-key",
+            "label": "Card Key",
+            "id": 463
+          },
+          {
+            "kind": "item",
+            "key": "secret-key",
+            "label": "Secret Key",
+            "id": 441
+          }
+        ]
+      },
+      {
+        "heading": "4. Trades in northern Kanto and Vermilion",
+        "text": "On Route 2, trade Abra for Mr. Mime. In the house west of the Cerulean Pokémon Center, trade Poliwhirl for Jynx. At the Route 5 Underground Path entrance, give Nidoran♀ to receive Nidoran♂ in this version. In Vermilion, trade a Spearow for Farfetch’d in the house north of the Gym.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "jynx",
+            "label": "Jynx",
+            "id": 124,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "farfetchd",
+            "label": "Farfetch’d",
+            "id": 83,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "5. Route 11, Route 18, and Cinnabar",
+        "text": "Upstairs at the Route 11 gate, give Nidorina to receive Nidorino. Upstairs at the Route 18 station, give Slowbro for Lickitung. The Cinnabar Pokémon Lab has the same three trades in both games: Raichu for Electrode, Venonat for Tangela, and Ponyta for Seel.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lickitung",
+            "label": "Lickitung",
+            "id": 108,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "cinnabar-island-cinnabar-lab",
+            "label": "Cinnabar Lab"
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Check the move and badge before returning to a blocked area. Prioritize story items before optional rewards. For each NPC trade, verify the requested species for your version and catch or evolve a spare first if you want to keep one."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/firered-leafgreen/hms",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Rare Pokémon, Roamers, and Events",
+    "description": "Fill optional Pokédex entries with gifts, version exclusives, and a roaming Pokémon. Event-ticket encounters are listed separately.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Fill optional Pokédex entries with gifts, version exclusives, and a roaming Pokémon. Event-ticket encounters are listed separately."
+      },
+      {
+        "heading": "1. Gift Pokémon and one-time choices",
+        "text": "Enter Celadon Mansion from the rear, climb to the rooftop room, and collect Eevee. If you skipped Lapras at Silph Co., return to the employee on 7F. The Saffron Fighting Dojo offers a choice of Hitmonlee or Hitmonchan after you defeat its master. Arrange a trade with another player if you want both entries immediately.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "eevee",
+            "label": "Eevee",
+            "id": 133,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "label": "Lapras",
+            "id": 131,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "celadon-city-celadon-mansion",
+            "label": "Celadon Mansion"
+          }
+        ]
+      },
+      {
+        "heading": "2. Version-exclusive Pokémon",
+        "text": "Look for Magmar at Mt. Ember in this version. Electabuzz at Power Plant is the other game’s counterpart. The Safari Zone and Celadon prize counter offer Pinsir here and Scyther in the other version. Check these locations before arranging version-exclusive trades.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "magmar",
+            "label": "Magmar",
+            "id": 126,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "pinsir",
+            "label": "Pinsir",
+            "id": 127,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. The Kanto roamer",
+        "text": "After defeating Team Rocket on Five Island, one level 50 Pokémon roams Kanto. A Bulbasaur starter gives you Entei, Charmander gives you Suicune, and Squirtle gives you Raikou. Once you have seen it, use the Pokédex area display to track it as you change routes. On the original GBA releases, Entei or Raikou can disappear permanently if it escapes using Roar. An immediate Master Ball is one way to avoid that risk.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "master-ball",
+            "label": "Master Ball",
+            "id": 2
+          },
+          {
+            "kind": "pokemon",
+            "key": "entei",
+            "label": "Entei",
+            "id": 244,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "suicune",
+            "label": "Suicune",
+            "id": 245,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "raikou",
+            "label": "Raikou",
+            "id": 243,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "4. Event-ticket islands",
+        "text": "A MysticTicket opens travel to Navel Rock for level 70 Lugia and Ho-Oh. An AuroraTicket opens Birth Island, where the triangle puzzle leads to level 30 Deoxys. FireRed uses Attack Forme and LeafGreen uses Defense Forme. Check for a valid ticket in your release. These tickets were distributed through events and sit outside the normal story rewards."
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Check which gifts you collected, list missing version exclusives, identify your roamer from your starter, and record ticket encounters separately. For the regular postgame, continue to Seven Island and the rematches in Chapter 15."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+      "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
+      "https://www.dittobase.com/firered-and-leafgreen/version-exclusives"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Seven Island, Trainer Tower, and the League Rematch",
+    "description": "Finish the remaining branches after the Ruby and Sapphire quest. Explore Seven Island, unlock Tanoby Ruins, try Trainer Tower, and rematch the Pokémon League. These are optional postgame goals.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Finish the remaining branches after the Ruby and Sapphire quest. Explore Seven Island, unlock Tanoby Ruins, try Trainer Tower, and rematch the Pokémon League. These are optional postgame goals."
+      },
+      {
+        "heading": "1. Seven Island and Sevault Canyon",
+        "text": "Use the Rainbow Pass to reach Seven Island. Go south from town through the Canyon Entrance to Sevault Canyon. Bring Surf and Strength, and add Rock Smash if you want the King’s Rock behind rocks in the east-central area. Both versions have Larvitar and Phanpy here. In LeafGreen, level 50 Fearow accounts for 15% of grass encounters. The canyon’s Skarmory is a FireRed encounter.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "larvitar",
+            "label": "Larvitar",
+            "id": 246,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "sevault-canyon-area",
+            "label": "Sevault Canyon"
+          },
+          {
+            "kind": "item",
+            "key": "kings-rock",
+            "label": "King’s Rock",
+            "id": 195
+          }
+        ]
+      },
+      {
+        "heading": "2. Tanoby Key and Unown",
+        "text": "Find the Tanoby Key cave in the northwest of the canyon. Use Strength to fill all seven pits. Solve the north group first, then fill the lower and middle pits from each side, leaving room to stand behind the boulders. After the rumble, continue south through the canyon and Surf to Tanoby Ruins. Each chamber has a different selection of Unown forms.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "tanoby-ruins-area",
+            "label": "Tanoby Ruins"
+          },
+          {
+            "kind": "pokemon",
+            "key": "unown",
+            "label": "Unown",
+            "id": 201,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Trainer Tower",
+        "text": "Go north from Seven Island town to Trainer Tower. Choose Single, Double, Knockout, or Mixed and clear eight floors to reach the roof. Opponents scale to the highest level in your party, so balance the team’s levels first. Each mode has a one-time item prize. The original Japanese GBA releases use separate e-Reader features."
+      },
+      {
+        "heading": "4. Indigo Plateau rematches",
+        "text": "After turning in the Sapphire and completing the Sevii quest, return to Indigo Plateau. The Elite Four and Champion have stronger teams with some new species. Plan for Lorelei’s Piloswine, Bruno’s Steelix, Agatha’s Crobat, and Lance’s Kingdra. Keep Dragon coverage for Kingdra and save healing for the Champion. The Champion still varies with your starter."
+      },
+      {
+        "heading": "Postgame checklist",
+        "text": "Confirm that Celio has both gems. Solve Tanoby Key and check the Unown chambers if you want the collection. Try your preferred Trainer Tower modes and take the League rematch if desired. Use Chapter 12 for Mewtwo and Chapter 14 for version exclusives and the roamer. Track ticket encounters separately."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Trainer_Tower",
+      "https://bulbapedia.bulbagarden.net/wiki/Rematch",
+      "https://www.serebii.net/fireredleafgreen/elitefour.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
   }
 ]

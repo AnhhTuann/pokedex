@@ -1,4 +1,5 @@
-import { getVersionedLearnset } from '../services/learnset.service.js';
+import { readItemPrices, readMoveProperties, readSpecialMoves, readTeamGameEvidence } from '../services/game-data.service.js';
+import { getLearnsetVersions, getVersionedLearnset } from '../services/learnset.service.js';
 import { getPokemonCatalogCounts, getRandomPokemon } from '../services/pokemonHero.service.js';
 import { invalidInput } from '../lib/input.js';
 import { prisma } from '../db/prisma.js';
@@ -24,11 +25,17 @@ export const resolvers = {
       return authService.me(context.user.userId);
     },
 
+    getEncounterVersions: () => locationService.getEncounterVersions(),
     getLocations: async (_: any, { version }: { version: string }) => locationService.getLocations(version),
 
     getLocationEncounters: async (_: any, { locationName, version }: { locationName: string; version: string }) => 
       locationService.getLocationEncounters(locationName, version),
 
+    moveVersionProperties: (_: unknown, { name, version }: { name: string; version: string }) => readMoveProperties(name, version),
+    itemVersionPrices: (_: unknown, { id }: { id: number }) => readItemPrices(id),
+    teamGameEvidence: (_: unknown, { id, version, item }: { id: number; version: string; item?: string }) => readTeamGameEvidence(id, version, item),
+    specialMoveReferences: () => readSpecialMoves(),
+    pokemonLearnsetVersions: (_: unknown, { id }: { id: number }) => getLearnsetVersions(id),
     pokemonLearnset: (_: unknown, { id, version }: { id: number; version: string }) => getVersionedLearnset(id, version),
 
     getAllMoves: async (_: any, args: any) => moveService.getAllMoves(args),
@@ -195,9 +202,16 @@ export const resolvers = {
   },
 
   PokemonDetail: {
+    encounters: (parent: { id: number; canonicalId?: number }, { version }: { version?: string }) =>
+      locationService.getPokemonEncounters(parent.canonicalId ?? parent.id, version),
     locations: async (parent: any, { version }: { version?: string }) => {
       const pId = parent.canonicalId ?? parent.id;
       
+      if (process.env.POKEDEX_VERSIONED_ENCOUNTER_READS === '1') {
+        const rows = await locationService.getPokemonEncounters(pId, version);
+        return [...new Set(rows.map(row => row.locationName))];
+      }
+
       let encounters: any[] = await prisma.encounter.findMany({
         where: { pokemonId: pId }
       });

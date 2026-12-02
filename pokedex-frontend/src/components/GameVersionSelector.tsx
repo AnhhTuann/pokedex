@@ -1,6 +1,7 @@
 import { Check, X } from 'lucide-react';
 import type { CSSProperties } from 'react';
 import { GENERATION_VERSIONS, VERSION_COLORS } from '../App';
+import { capitalizeSlug } from '../lib/utils';
 import { Dialog } from './common/Dialog';
 import styles from '../styles/components/MainLayout.module.scss';
 
@@ -8,11 +9,12 @@ interface Props {
   version: string;
   allowAll?: boolean;
   label?: string;
+  extraVersions?: string[];
   onSelect: (version: string) => void;
   onClose: () => void;
 }
 
-export default function GameVersionSelector({ version, onSelect, onClose, allowAll = true, label = 'Select game version' }: Props) {
+export default function GameVersionSelector({ version, onSelect, onClose, allowAll = true, label = 'Select game version', extraVersions = [] }: Props) {
   return (
     <Dialog id="game-version-selector" label={label} onClose={onClose}>
       <header className={styles.dialogHeader}>
@@ -33,6 +35,12 @@ export default function GameVersionSelector({ version, onSelect, onClose, allowA
             </div>
           </section>
         ))}
+        {extraVersions.length > 0 && <section>
+          <h3>Other games and expansions</h3>
+          <div className={styles.versionGrid}>
+            {extraVersions.map(name => <VersionOption key={name} name={name} label={capitalizeSlug(name)} version={version} onSelect={onSelect} />)}
+          </div>
+        </section>}
       </div>
     </Dialog>
   );

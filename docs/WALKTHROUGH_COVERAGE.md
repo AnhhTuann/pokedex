@@ -118,3 +118,139 @@ Dry-run tạo bốn đề xuất chương 3 cho ID CMS 201, 202, 293, 294. Postg
 Đối chiếu ngày 2026-12-01. Tổng cộng 24 bản thảo cho sáu vị trí mỗi game/ngôn ngữ. CMS ứng dụng có 795 bài. Chương 4–6 có 12 đề xuất cập nhật theo ID và SHA-256 trước/sau, chưa có phê duyệt áp dụng. Preview PostgreSQL nhập 12 bản thảo mới, lần chạy lại tạo 0 bài. Chromium kiểm cả 12 bài với thứ tự chương, chuyển ngôn ngữ, hình và liên kết. [Manifest và SHA-256](batch-2-progress.json) · [Vermilion](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_6) · [Celadon và Pokémon Tower](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9)
 
 Điểm tiếp tục là chương 7, đi Fuchsia qua Route 12–15 hoặc Route 16–18, vào Safari Zone và đấu Koga. Còn vị trí 7–15 cho cả hai game và cả hai ngôn ngữ, gồm Pokémon League, Sevii Islands, Pokémon huyền thoại và hậu truyện. Emerald en 3–11 tiếp tục chờ sau FireRed/LeafGreen.
+
+## FireRed và LeafGreen chương 7
+
+Ngày 2026-12-01 đã đối chiếu và viết bốn bản chương 7 vi/en. Các bản dẫn qua Route 12–15 hoặc Route 16–18, Safari Zone, Surf, Gold Teeth, Strength và trận Koga. Safari Zone ghi riêng Scyther của FireRed và Pinsir của LeafGreen. Thứ tự trình bày theo chương, còn Koga và Sabrina có thể đấu theo thứ tự khác. Tổng tiến độ là 28/60 bản thảo đã xác minh. [Lộ trình Fuchsia và Safari Zone](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10) · [Đội hình Gym](https://www.serebii.net/fireredleafgreen/gyms.shtml)
+
+Preview dùng đúng bốn ID nguồn 209, 210, 301, 302 và SHA gốc khớp manifest. Bốn dry-run tạo bốn đề xuất và không có xung đột. Apply cập nhật bốn bài, apply lại ghi 0. Rollback khôi phục bốn bài, rollback lại ghi 0, sau đó đã apply lại để kiểm trình duyệt. Chromium đạt tám lượt ở 1440 và 390 px, gồm đổi game và ngôn ngữ, mở chương, bố cục, ảnh WebP và liên kết Pokémon/item/location. CMS ứng dụng chỉ được đọc để lấy bản gốc. [ID, SHA và hồ sơ preview](batch-2-progress.json)
+
+Tiếp tục ở **chương 8**, gồm Tea và lối vào Saffron, Silph Co., Card Key, rival, Giovanni và Sabrina. Còn vị trí 8–15 ở cả bốn phạm vi. Emerald tiếp tục sau khi hoàn tất FireRed/LeafGreen.
+
+## FireRed và LeafGreen chương 8
+
+Ngày 2026-12-01 đã đối chiếu và viết bốn bản vi/en về Tea, Card Key, đường dịch chuyển qua Silph Co., rival, Giovanni, phần thưởng Lapras và Master Ball, cùng Saffron Gym của Sabrina. Các mốc và phần thưởng được mô tả là phạm vi chung của hai phiên bản. [Lộ trình Saffron và Silph Co.](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_11) · [Đội hình Sabrina](https://www.serebii.net/fireredleafgreen/gyms.shtml)
+
+Preview dùng đúng ID 211, 212, 303, 304 với SHA gốc khớp manifest. Bốn đề xuất không có xung đột. Apply cập nhật bốn bài, chạy lại ghi 0, rollback khôi phục bốn bài, rollback lại ghi 0 và apply lại để giữ bản preview. Chromium đạt tám lượt ở 1440 và 390 px cho cả hai game và hai ngôn ngữ. CMS ứng dụng chỉ được đọc. [ID, SHA và hồ sơ preview](batch-2-progress.json)
+
+Tổng tiến độ là **32/60 bản thảo**. Tiếp tục tại **chương 9** với Surf, Cinnabar Island, Pokémon Mansion, Secret Key và Blaine. Còn 28 bản thảo ở vị trí 9–15. Emerald tiếp tục sau FireRed/LeafGreen.
+
+## FireRed và LeafGreen chương 9
+
+Ngày 2026-12-01 đã đối chiếu và viết bốn bản vi/en về tuyến Surf đến Cinnabar, công tắc và tầng hầm Pokémon Mansion, Secret Key, Blaine và lời mời của Bill. Bản thảo phân biệt Growlithe của FireRed với Vulpix của LeafGreen, đồng thời ghi chênh lệch giữa Koffing và Grimer. [Pokémon Mansion và Cinnabar](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_13) · [Đội hình Blaine](https://www.serebii.net/fireredleafgreen/gyms.shtml)
+
+Preview giữ ID 213, 214, 305, 306 và đối chiếu SHA gốc với manifest. Bốn đề xuất không có xung đột. Apply cập nhật bốn bài, chạy lại ghi 0, rollback khôi phục bốn bài, rollback lại ghi 0 và apply lại để giữ bản preview. Chromium đạt tám lượt ở 1440 và 390 px. CMS ứng dụng chỉ được đọc. [ID, SHA và hồ sơ preview](batch-2-progress.json)
+
+Tổng tiến độ là **36/60 bản thảo**. Tiếp tục tại **chương 10** với Viridian Gym, Giovanni, Route 22–23, Victory Road, Elite Four và Champion. Còn 24 bản thảo ở vị trí 10–15. Emerald tiếp tục sau FireRed/LeafGreen.
+
+## FireRed và LeafGreen chương 10
+
+Ngày 2026-12-01 đã đối chiếu bốn bản vi/en về Giovanni, Route 22–23, Victory Road, Elite Four, Champion và Hall of Fame. Trình tự gợi ý để chuyến đi đầu với Bill sang chương Sevii. [Logic mở Viridian Gym](https://raw.githubusercontent.com/pret/pokefirered/master/data/maps/ViridianCity/scripts.inc) · [Viridian](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15) · [Victory Road](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_16) · [Indigo Plateau](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_17)
+
+Preview giữ ID 215, 216, 307, 308 và đối chiếu SHA gốc với manifest. Bốn đề xuất không có xung đột. Apply và rollback thay đổi bốn bài mỗi lượt đầu và ghi 0 khi chạy lại. Đã apply lại bản duyệt. Chromium đạt tám lượt ở 1440 và 390 px. Hai bộ unit test đạt backend 30/30 và frontend 13/13. [ID, SHA và hồ sơ preview](batch-2-progress.json)
+
+Tổng tiến độ là **40/60 bản thảo**. Tiếp tục tại **chương 11** với chuyến đầu qua One–Three Island, Lostelle, National Pokédex và Ruby/Sapphire của Celio. Còn 20 bản thảo ở vị trí 11–15. Emerald tiếp tục sau FireRed/LeafGreen.
+
+## FireRed và LeafGreen chương 11
+
+Ngày 2026-12-01 đã đối chiếu bốn bản vi/en về chuyến đầu với Bill, Lostelle, National Pokédex, Ruby, Rainbow Pass và hành trình lấy Sapphire. Pattern Bush phân biệt Ledyba ở FireRed với Spinarak ở LeafGreen. Preview giữ ID 217, 218, 309, 310. Dry-run không có xung đột, apply và rollback đã chạy lại với 0 thay đổi, và Chromium đạt tám lượt ở 1440 và 390 px. [Hồ sơ SHA](batch-2-progress.json) · [One–Three Island](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14) · [Bắt đầu hậu truyện](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_18) · [Rocket Warehouse](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19)
+
+Tổng tiến độ là **44/60 bản thảo**. Tiếp tục chương **12** với ba chim huyền thoại và đường đến Cerulean Cave. Còn 16 bản thảo ở vị trí 12–15.
+
+## FireRed và LeafGreen chương 12
+
+Ngày 2026-12-01 đã đối chiếu bốn bản vi/en về Articuno tại Seafoam, Zapdos tại Power Plant, Moltres tại Mt. Ember và Mewtwo tại Cerulean Cave sau khi Celio hoàn tất máy. Preview giữ ID 219, 220, 311, 312. Bốn đề xuất không xung đột, apply và rollback lần lặp ghi 0, Chromium đạt tám lượt desktop/mobile. [Hồ sơ SHA](batch-2-progress.json) · [Các cuộc gặp cố định](https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen)
+
+Tổng tiến độ là **48/60 bản thảo**. Tiếp tục chương **13** với HM, vật phẩm nhiệm vụ và các cuộc đổi NPC.
+
+## FireRed và LeafGreen chương 13
+
+Ngày 2026-12-01 đã đối chiếu bốn bản vi/en cho bảy HM, huy hiệu sử dụng ngoài trận, vật phẩm nhiệm vụ và chín cuộc đổi NPC, trong đó Route 5, 11 và 18 ghi yêu cầu theo bản. Preview giữ ID 221, 222, 313, 314. Dry-run có 0 xung đột, apply và rollback chạy lại ghi 0, Chromium đạt tám lượt desktop/mobile. [Hồ sơ SHA](batch-2-progress.json) · [HM](https://pokemondb.net/firered-leafgreen/hms) · [Các cuộc đổi NPC](https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen)
+
+Tổng tiến độ là **52/60 bản thảo**. Tiếp tục chương **14** với Pokémon hiếm, Pokémon đi lang thang và vé sự kiện.
+
+## FireRed và LeafGreen chương 14–15
+
+Ngày 2026-12-01 đã đối chiếu tám bản vi/en về Pokémon hiếm theo phiên bản, Pokémon đi lang thang theo starter, vé sự kiện, Seven Island, Tanoby Key, Trainer Tower và tái đấu League. Preview giữ ID **223–226** và **315–318**. Tám đề xuất không xung đột. Apply và rollback ghi 0 khi chạy lại. Chromium đạt 16 lượt ở 1440 và 390 px. [Hồ sơ SHA](batch-2-progress.json) · [Pokémon sự kiện](https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen) · [Seven Island và Tanoby Ruins](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19) · [Trainer Tower](https://bulbapedia.bulbagarden.net/wiki/Trainer_Tower) · [League tái đấu](https://www.serebii.net/fireredleafgreen/elitefour.shtml)
+
+FireRed và LeafGreen có **60/60 bản thảo** đã đối chiếu, đủ vị trí 1–15 cho mỗi game/ngôn ngữ. Đợt này thêm 36 bản chương 7–15, áp dụng cả 36 đề xuất trên preview, giữ nội dung gốc và các SHA trong hồ sơ ngoài Git. CMS ứng dụng chỉ được đọc. Tiếp tục kiểm toán Emerald vi 1–13 và en 1–2, 12–13 trước khi soạn các vị trí en còn thiếu.
+
+## Emerald — kiểm toán CMS trước khi soạn
+
+Ngày 2026-12-01 đã đối chiếu ID, thứ tự, tựa và SHA-256 của **13 bài vi và 4 bài en** với bản đọc từ CMS. Giữ nguyên các vị trí 1–13. En đang thiếu vị trí 3–11. En 1–2 và 12–13 cần hiệu chỉnh hoặc bổ sung. Nhật ký và bản sao đọc được lưu tại `~/.local/state/pokedex-batch2d-preview/emerald-audit/`. Bảng dưới đây ghi trạng thái kiểm toán ban đầu và mốc xác minh tiếp theo.
+
+| Vị trí | ID vi / en | Phát hiện hoặc nội dung cần xác minh trước khi soạn |
+| --- | --- | --- |
+| 1 | 779 / 792 | En thiếu Petalburg/Wally. Kiểm từng bước nhận Pokédex và Poké Balls, rồi đồng bộ Route 102, Petalburg và lối ra Route 104 ở hai bản. |
+| 2 | 780 / 793 | En liệt kê thiếu một Geodude của Roxanne và thiếu toàn bộ nhiệm vụ Rusturf/Peeko/Devon. Dùng đội Emerald, rà thêm Route 104 và Petalburg Woods. |
+| 3 | 781 / — | Vi ghi nhầm Flash là HM08. Sửa thành HM05 và xác minh lại đội/chiêu Brawly, đường Granite Cave và thư cho Steven. |
+| 4 | 782 / — | Giữ tuyến Shipyard → Oceanic Museum. Giao Devon Parts cho Stern tại bảo tàng. Rà từng đội rival theo starter thay cho đội mẫu ghép, rồi đối chiếu Wally và Wattson. |
+| 5 | 783 / — | Rà lộ trình Meteor Falls, Maxie, thu hồi Meteorite và tuyến Jagged Pass. Bổ sung cơ chế Gym Flannery và nhánh tùy chọn sa mạc. |
+| 6 | 784 / — | Mở bài nói hai Slaking, bảng của chính bài chỉ có một. Xác minh lại toàn bộ đội Norman, đường qua các phòng và nhận Surf. |
+| 7 | 785 / — | Weather Institute ở Emerald do Team Aqua chiếm và HM02 Fly nhận ở Route 119. Kiểm từng đội rival theo starter, rồi Castform, Devon Scope và Winona. |
+| 8 | 786 / — | Rà trình tự Mt. Pyre → Magma Hideout → Stern ở Slateport → Aqua Hideout, cùng điều kiện vào Mossdeep Space Center và nhận Dive. Phân loại rival Lilycove theo đúng điều kiện tiến trình. |
+| 9 | 787 / — | Đối chiếu cụ thể câu đố Strength tại Seafloor Cavern, chặng Wallace và Sky Pillar, nơi nhận Waterfall và trận Juan. |
+| 10 | 788 / — | Giữ Wallace là Champion. Rà tuyến Ever Grande, Wally tại Victory Road, từng roster Elite Four/Champion và thứ tự trận. |
+| 11 | 789 / — | Vi đang dùng thứ tự đội của Ruby/Sapphire trong Sealed Chamber. Emerald đặt Wailord đầu, Relicanth cuối. Đối chiếu riêng từng câu đố Regi, Rayquaza, Lati, hang thời tiết và giới hạn vé sự kiện. |
+| 12 | 790 / 794 | En là tóm tắt ngắn, cả hai bản thiếu tuyến thực hành Battle Frontier và điều kiện từng nhánh hậu truyện. Bổ sung S.S. Tidal, Steven tại Meteor Falls, Safari mở rộng và mốc Pokédex. |
+| 13 | 791 / 795 | Cả hai bản đặt Fly ở Route 110 và giao Devon Parts tại Shipyard. Sửa thành Route 119 và Oceanic Museum. Kiểm vị trí nhận Waterfall ở Sootopolis, mốc Go-Goggles sau Flannery, cùng bốn lượt đổi NPC và biệt danh PLUSES/MEOWOW. |
+
+Chương 1–2 bắt đầu từ lộ trình Emerald. Chương 3–11 cần bản en mới tại vị trí trống và bản vi cập nhật theo ID. Chương 12–13 cập nhật trên bốn ID có sẵn sau khi đối chiếu hậu truyện. [Mục lục Emerald](https://bulbapedia.bulbagarden.net/wiki/Appendix:Emerald_walkthrough) · [HM Emerald](https://www.dittobase.com/emerald/hms) · [Sealed Chamber](https://bulbapedia.bulbagarden.net/wiki/Sealed_Chamber) · [Trao đổi NPC](https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades)
+
+Bốn bản Emerald chương 1–2 đã được đối chiếu và cập nhật trên preview theo ID **779, 780, 792, 793**. Dry-run có 0 xung đột, apply lần lặp ghi 0, rollback khôi phục đủ bốn bài, rollback lần lặp ghi 0. Chromium đạt tám lượt ở 1440 và 390 px. [Hồ sơ SHA](batch-2-progress.json) · [Littleroot tới Petalburg](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_1) · [Petalburg Woods tới Rustboro](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_2)
+
+**Điểm tiếp tục Emerald là chương 3**, Dewford, Brawly và Granite Cave. ID vi là **781**. Bản en cần chèn vào vị trí trống. Reviewed update yêu cầu có hàng đích. Seed hiện chỉ cho nối ở cuối và phép kiểm `classifyChapter` với dữ liệu kiểm kê trả `conflict` cho cả chín vị trí en **3–11** vì còn chương **12–13**. Luồng tạo bản en cần hỗ trợ chèn vào vị trí trống đã được duyệt trong khi giữ nguyên ID và nội dung các chương sau.
+
+## Batch 3A — Emerald từ chương 3
+
+Mốc ở phần kiểm toán phía trên là lịch sử. Batch 3A đã bổ sung công cụ chèn đã duyệt vào vị trí trống, giữ nguyên en 12–13 khi chèn các chương trước đó. Preview kiểm cả cập nhật vi theo ID và chèn en riêng. [Báo cáo](BATCH_3A_REPORT.md) · [Tiến độ và SHA](batch-2-progress.json)
+
+| Chương | Nội dung đã đối chiếu | ID vi |
+| --- | --- | ---: |
+| 3 | Dewford, Brawly, HM05 Flash, Granite Cave và Letter | 781 |
+| 4 | Oceanic Museum, rival Route 110, Wally, Rock Smash và Wattson | 782 |
+| 5 | Meteor Falls, Maxie tại Mt. Chimney, Lavaridge và Flannery | 783 |
+| 6 | Norman, Balance Badge và Surf | 784 |
+| 7 | Weather Institute, Route 119 Fly, Devon Scope và Winona | 785 |
+| 8 | Mt. Pyre, hai căn cứ, Tate và Liza, Space Center và Dive | 786 |
+| 9 | Seafloor Cavern, Rayquaza, Juan và Waterfall | 787 |
+| 10 | Wally, Victory Road, Elite Four và Wallace | 788 |
+| 11 | Rayquaza, Lati, hang thời tiết, Regi và vé sự kiện | 789 |
+| 12 | National Pokédex, S.S. Tidal, Battle Frontier, Safari và Steven | 790 |
+| 13 | Tám HM, vật phẩm nhiệm vụ và bốn lượt đổi NPC | 791 |
+
+Emerald đạt **26/26 bản thảo**. Batch 3A thêm chín bản en 3–11, cập nhật vi 3–13 và cập nhật en 12–13 theo ID **794–795** sau khi hoàn tất các lượt chèn. Hai ngôn ngữ có đủ thứ tự 1–13 trên preview. [Bằng chứng theo chương](batch-2-progress.json)
+
+## Batch 3A — Platinum
+
+Đã đối chiếu ID, thứ tự và SHA nội dung của 32 bài CMS với manifest. Hai bản cũ chương 1 lấy cảnh nhận starter ở Lake Verity từ Diamond/Pearl. Chương 5 đã đặt trận Fantina tại lượt đầu đến Hearthome, đúng vị trí Gym thứ ba của Platinum. Chương 9 đã chuyển trọng tâm sang Celestic và Surf, giữ vị trí và ID CMS.
+
+| Chương | Nội dung đã đối chiếu | ID vi / en |
+| --- | --- | --- |
+| 1 | Twinleaf, chọn starter ở Route 201, Lake Verity và Pokédex | 424 / 423 |
+| 2 | Jubilife, Pokétch, Oreburgh Mine và Roark | 425 / 426 |
+| 3 | Ravaged Path, Works Key và Mars ở Valley Windworks | 427 / 428 |
+| 4 | Eterna Forest, Gardenia, Jupiter và Bicycle | 429 / 430 |
+| 5 | Cycling Road, Hearthome và Fantina | 432 / 431 |
+| 6 | Barry, Route 209, Solaceon Ruins, HM05 Defog, Lost Tower và đường đến Veilstone | 433 / 434 |
+| 7 | Veilstone, Maylene, Cobble Badge, Galactic Warehouse và Fly | 435 / 436 |
+| 8 | Route 214–213, Barry, Crasher Wake và SecretPotion | 437 / 438 |
+
+| 9 | Psyduck, Route 210, Celestic, Cyrus và Surf | 439 / 440 |
+| 10 | Canalave, Iron Island, Strength, Byron và thư viện | 441 / 442 |
+| 11 | Ba hồ, Snowpoint, Rock Climb và Candice | 444 / 443 |
+
+| 12 | Galactic HQ, Spear Pillar, Distortion World và Giratina | 446 / 445 |
+| 13 | Sunyshore, Volkner, Victory Road và Pokémon League | 447 / 448 |
+| 14 | National Pokédex và các nhiệm vụ huyền thoại | 450 / 449 |
+| 15 | Battle Zone, Stark Mountain, Heatran và Battle Frontier | 451 / 452 |
+| 16 | HM, trao đổi và các tuyến phụ | 453 / 454 |
+
+## Batch 3A — HeartGold và SoulSilver
+
+| Chương | Nội dung | HeartGold vi / en | SoulSilver vi / en |
+| --- | --- | --- | --- |
+| 1 | New Bark Town, Mystery Egg và trận đối thủ đầu tiên | 260 / 259 | 556 / 555 |
+| 2 | Violet City, Sprout Tower và Falkner | 261 / 262 | 557 / 558 |
+
+Tiếp tục chương **3** ở cả hai bản. [Manifest](batch-2-progress.json)

@@ -1,0 +1,1470 @@
+[
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Littleroot, Your First Pokémon, and Petalburg",
+    "description": "Rescue Professor Birch, get your first Pokémon and Pokédex, then meet Norman and Wally in Petalburg.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Rescue Professor Birch, get your first Pokémon and Pokédex, then meet Norman and Wally in Petalburg."
+      },
+      {
+        "heading": "1. Littleroot and Route 101",
+        "text": "After leaving the moving truck, set the clock upstairs. Visit the neighboring house and inspect the Poké Ball upstairs to meet May or Brendan. Head north to Route 101. Open Birch’s bag and choose Treecko, Torchic, or Mudkip to drive off the Zigzagoon. You keep your choice after returning to the lab.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "treecko",
+            "label": "Treecko",
+            "id": 252,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "torchic",
+            "label": "Torchic",
+            "id": 255,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "mudkip",
+            "label": "Mudkip",
+            "id": 258,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. The rival battle and Pokédex",
+        "text": "Cross Route 101 to Oldale and heal. Continue north to Route 103 and battle the rival, whose starter has the type advantage. Return to the lab for Birch’s Pokédex and the rival’s five Poké Balls. Your mother gives you Running Shoes before you continue. You can now buy more balls and catch Pokémon.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "poke-ball",
+            "label": "Poké Ball",
+            "id": 30
+          }
+        ]
+      },
+      {
+        "heading": "3. Route 102 and Wally",
+        "text": "Walk west from Oldale along Route 102. For an optional Ralts, search the grass and bring spare balls for the rare encounters. Meet Norman inside Petalburg Gym. Follow Wally through the Ralts-catching tutorial, then return to the Gym. Norman accepts challenges after four badges, so leave town through Route 104.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-102-area",
+            "label": "Route 102"
+          },
+          {
+            "kind": "pokemon",
+            "key": "ralts",
+            "label": "Ralts",
+            "id": 280,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Confirm your starter, Pokédex, five Poké Balls, and Running Shoes. Complete Wally’s tutorial and leave through Route 104. Chapter 2 heads through Petalburg Woods to Rustboro."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_1"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Petalburg Woods, Rustboro, and the Stone Badge",
+    "description": "Cross Petalburg Woods, beat Roxanne, recover the Devon Goods, and prepare to sail to Dewford.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross Petalburg Woods, beat Roxanne, recover the Devon Goods, and prepare to sail to Dewford."
+      },
+      {
+        "heading": "1. Route 104 and Petalburg Woods",
+        "text": "Go west from Petalburg to the Route 104 shore and head north into the woods. Protect the Devon employee from the Aqua Grunt. Continue through the north exit, past the flower shop and over the bridge to Rustboro. For optional Grass coverage at the Gym, look for Shroomish in the woods.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "shroomish",
+            "label": "Shroomish",
+            "id": 285,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "petalburg-woods-area",
+            "label": "Petalburg Woods"
+          }
+        ]
+      },
+      {
+        "heading": "2. Rustboro Gym and Roxanne",
+        "text": "Heal and enter the Rock-type Gym. Roxanne uses two level 12 Geodude and a level 15 Nosepass. Water and Grass hit Geodude for quadruple damage. Nosepass is pure Rock and can lower Speed with Rock Tomb. Take the Stone Badge and TM39 Rock Tomb. Optionally collect Quick Claw at the school and HM01 from the Cut master.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "label": "Geodude",
+            "id": 74,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "nosepass",
+            "label": "Nosepass",
+            "id": 299,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "quick-claw",
+            "label": "Quick Claw",
+            "id": 186
+          }
+        ]
+      },
+      {
+        "heading": "3. Route 116, Peeko, and Devon",
+        "text": "After the Gym, follow the Aqua thief east along Route 116 into Rusturf Tunnel. Defeat his level 11 Poochyena to rescue Peeko and recover the Devon Goods. Return to Rustboro, meet the Devon employee, and visit Mr. Stone for the PokéNav and the Letter for Steven. Then head back to Mr. Briney’s cottage on southern Route 104 for the trip to Dewford.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "rusturf-tunnel-area",
+            "label": "Rusturf Tunnel"
+          },
+          {
+            "kind": "item",
+            "key": "devon-goods",
+            "label": "Devon Goods",
+            "id": 507
+          },
+          {
+            "kind": "item",
+            "key": "letter",
+            "label": "Letter",
+            "id": 521
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Earn the Stone Badge, rescue Peeko, and receive the Letter and PokéNav. If your party can use Cut, check for HM01 before leaving Rustboro. Your next stop is Mr. Briney’s dock."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_2"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Dewford, Granite Cave, and the Knuckle Badge",
+    "description": "Sail to Dewford, defeat Brawly, and deliver the Letter to Steven in Granite Cave. Then continue to Slateport with the Devon Goods.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Sail to Dewford, defeat Brawly, and deliver the Letter to Steven in Granite Cave. Then continue to Slateport with the Devon Goods."
+      },
+      {
+        "heading": "1. From Route 104 to Dewford",
+        "text": "Return from Rustboro through Petalburg Woods to southern Route 104. Speak to Mr. Briney in the cottage by the dock to sail to Dewford. Heal at the Pokémon Center. If you want to fish, speak to the fisherman east of the Gym for the Old Rod.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "old-rod",
+            "label": "Old Rod",
+            "id": 430
+          }
+        ]
+      },
+      {
+        "heading": "2. Dewford Gym: find your way in the dark",
+        "text": "Move slowly and use the light around your character to find openings between the walls. Defeating Gym trainers increases visibility. Heal before speaking to Brawly if needed. Taillow offers Flying coverage, and a sufficiently trained Ralts can use Psychic attacks.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "taillow",
+            "label": "Taillow",
+            "id": 276,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "ralts",
+            "label": "Ralts",
+            "id": 280,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Battle Brawly",
+        "text": "Emerald’s team is level 16 Machop, level 16 Meditite, and level 19 Makuhita. Meditite sets Reflect and Light Screen. Hit it on the turn it prepares Focus Punch to interrupt the move. Machop and Makuhita have Guts, so be careful about inflicting status. Finish Makuhita before repeated Bulk Up boosts or a low-HP Reversal. The Knuckle Badge unlocks field Flash, and Brawly gives you TM08 Bulk Up.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "label": "Machop",
+            "id": 66,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "meditite",
+            "label": "Meditite",
+            "id": 307,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "makuhita",
+            "label": "Makuhita",
+            "id": 296,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "focus-punch",
+            "label": "Focus Punch",
+            "id": 128
+          },
+          {
+            "kind": "move",
+            "key": "bulk-up",
+            "label": "Bulk Up",
+            "id": 488
+          },
+          {
+            "kind": "ability",
+            "key": "guts",
+            "label": "Guts",
+            "id": 17
+          }
+        ]
+      },
+      {
+        "heading": "4. Granite Cave and the Letter",
+        "text": "Go north out of Dewford to Route 106 and west to the cave. Get HM05 Flash from the Hiker near the entrance. Head west to the ladder down to B1F. Go northeast toward the muddy slope, then circle southeast to the ladder down to B2F. Go southwest to the raised path, then northeast to a ladder back up to B1F. Take the next ladder up to the north side of 1F and enter the rear room. Give Steven the Letter for TM47 Steel Wing. Flash improves visibility, and the route to Steven can be traversed on foot.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "granite-cave-1fsmall-room",
+            "label": "Granite Cave"
+          },
+          {
+            "kind": "item",
+            "key": "letter",
+            "label": "Letter",
+            "id": 521
+          },
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "steel-wing",
+            "label": "Steel Wing",
+            "id": 177
+          }
+        ]
+      },
+      {
+        "heading": "Optional: cave catches and Exp. Share",
+        "text": "Sableye appears in the basement in Emerald. Bring Poké Balls if you want to catch one. After delivering the Letter, you can ask Briney to return to Route 104, visit Mr. Stone at Devon in Rustboro for the Exp. Share, then return to the dock.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "sableye",
+            "label": "Sableye",
+            "id": 302,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "exp-share",
+            "label": "Exp. Share",
+            "id": 184
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Confirm the Knuckle Badge and TM08. Collect HM05, deliver the Letter, and receive TM47. Keep the Devon Goods in your Bag and ask Briney to sail to Slateport."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_3"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Slateport, Mauville, and the Dynamo Badge",
+    "description": "Deliver the Devon Goods to Captain Stern, clear Route 110, and earn the Dynamo Badge for field Rock Smash.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Deliver the Devon Goods to Captain Stern, clear Route 110, and earn the Dynamo Badge for field Rock Smash."
+      },
+      {
+        "heading": "1. Slateport’s Oceanic Museum",
+        "text": "Ask Briney to sail to Route 109. Walk north from the beach into Slateport. Speak to Dock at the shipyard, then visit the Oceanic Museum once the Aqua line has moved inside. Find Stern upstairs in the southeast and beat two Aqua Grunts in succession to deliver the Devon Goods. Optionally speak to the Grunt near the entrance for TM46 Thief.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "devon-goods",
+            "label": "Devon Goods",
+            "id": 507
+          }
+        ]
+      },
+      {
+        "heading": "2. The Route 110 rival",
+        "text": "Leave Slateport to the north, follow the path beneath Cycling Road, and turn north for the rival battle. Your Treecko means Wingull, Lombre, and Combusken. Your Torchic means Lombre, Slugma, and Marshtomp. Your Mudkip means Slugma, Wingull, and Grovyle. The two support Pokémon are level 18 and the evolved starter is level 20. May leads with Wingull if you chose Mudkip. Try Electric for Wingull, Grass for Marshtomp, or Water for Slugma. Win to receive the Itemfinder.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-110-area",
+            "label": "Route 110"
+          },
+          {
+            "kind": "pokemon",
+            "key": "wingull",
+            "label": "Wingull",
+            "id": 278,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "marshtomp",
+            "label": "Marshtomp",
+            "id": 259,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Get ready in Mauville",
+        "text": "Continue into Mauville. Get HM06 Rock Smash from the man in the southeastern house. Pick a Mach Bike or Acro Bike at Rydel’s and return later if you want to swap. Outside the Gym, beat Wally’s level 16 Ralts to gain access.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          },
+          {
+            "kind": "pokemon",
+            "key": "ralts",
+            "label": "Ralts",
+            "id": 280,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "4. Mauville Gym and Wattson",
+        "text": "Step on the floor switches to redirect the electric barriers and reach Wattson. Emerald gives him level 20 Voltorb, level 20 Electrike, level 22 Magneton, and level 24 Manectric. Ground is immune to Electric and hits Magneton for quadruple damage. Heal before Voltorb’s Selfdestruct and account for Magneton’s SonicBoom even if you brought a Ground type. Win for the Dynamo Badge and TM34 Shock Wave.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "voltorb",
+            "label": "Voltorb",
+            "id": 100,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "magneton",
+            "label": "Magneton",
+            "id": 82,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "manectric",
+            "label": "Manectric",
+            "id": 310,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "shock-wave",
+            "label": "Shock Wave",
+            "id": 306
+          }
+        ]
+      },
+      {
+        "heading": "Optional stops and completion checklist",
+        "text": "Try the Trick House on Route 110 or search for hidden items once you have the Itemfinder. Confirm the Devon delivery, both rival and Wally victories, HM06, the Dynamo Badge, and TM34. To begin Chapter 5, clear the rocks on Route 111 and head toward Fiery Path."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_5"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Mt. Chimney, Lavaridge, and the Heat Badge",
+    "description": "Open the route to Fallarbor, stop Maxie on Mt. Chimney, and defeat Flannery for the Heat Badge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Open the route to Fallarbor, stop Maxie on Mt. Chimney, and defeat Flannery for the Heat Badge."
+      },
+      {
+        "heading": "1. From Mauville to Meteor Falls",
+        "text": "Head north from Mauville and clear Route 111 with Rock Smash. Turn west onto Route 112. With the cable car blocked, take Fiery Path and follow Route 113 west to Fallarbor. Heal, then follow Route 114 southwest into Meteor Falls. Watch Team Magma take the Meteorite and Team Aqua arrive, then return to the Route 112 cable car.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "fiery-path-area",
+            "label": "Fiery Path"
+          }
+        ]
+      },
+      {
+        "heading": "2. Mt. Chimney and Maxie",
+        "text": "Take the cable car up, head northwest past the Magma battles, then turn east toward the machine. Maxie uses level 24 Mightyena, level 24 Zubat, and level 25 Camerupt. Mightyena has Intimidate, so consider special attacks. Water deals quadruple damage to Camerupt. After the fight, inspect the machine for the Meteorite. You can return it to Cozmo in Fallarbor for TM27 Return.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "mightyena",
+            "label": "Mightyena",
+            "id": 262,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "camerupt",
+            "label": "Camerupt",
+            "id": 323,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "meteorite",
+            "label": "Meteorite",
+            "id": 501
+          }
+        ]
+      },
+      {
+        "heading": "3. Jagged Pass and Lavaridge Gym",
+        "text": "Descend Jagged Pass from the summit, exit to Route 112, and head west into Lavaridge. Heal and enter the Gym. Use the steaming floor tiles to travel between its two levels. If a tile loops back to a room you visited, note where you landed and try another opening.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "jagged-pass-area",
+            "label": "Jagged Pass"
+          }
+        ]
+      },
+      {
+        "heading": "4. Flannery",
+        "text": "Emerald’s roster is level 24 Numel, level 24 Slugma, level 26 Camerupt, and level 29 Torkoal. Use Water early before Sunny Day weakens it. Ground coverage gives you an option in sun. Torkoal’s White Herb clears the first Special Attack drop from Overheat. Win for the Heat Badge, field Strength, and TM50 Overheat.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "numel",
+            "label": "Numel",
+            "id": 322,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "torkoal",
+            "label": "Torkoal",
+            "id": 324,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "white-herb",
+            "label": "White Herb",
+            "id": 182
+          },
+          {
+            "kind": "move",
+            "key": "overheat",
+            "label": "Overheat",
+            "id": 125
+          }
+        ]
+      },
+      {
+        "heading": "Optional detour and completion checklist",
+        "text": "Meet the rival outside the Gym for the Go-Goggles, which open the optional Route 111 desert. Confirm Maxie is defeated and you have the Heat Badge, TM50, and Go-Goggles. Chapter 6 returns to Petalburg to face Norman after four badges.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "go-goggles",
+            "label": "Go-Goggles",
+            "id": 512
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_7"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Petalburg, Norman, and the Balance Badge",
+    "description": "Return to Petalburg with four badges, beat Norman, and collect Surf to open eastern Hoenn.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Return to Petalburg with four badges, beat Norman, and collect Surf to open eastern Hoenn."
+      },
+      {
+        "heading": "1. Return to Petalburg",
+        "text": "From Lavaridge, return through Route 112 to Mauville. Go via Verdanturf and Rusturf Tunnel to Rustboro, then follow Route 104 through Petalburg Woods to Petalburg. If the Rusturf shortcut is still blocked, use Rock Smash on the rock between the two people to open the path and receive HM04 Strength.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "rusturf-tunnel-area",
+            "label": "Rusturf Tunnel"
+          },
+          {
+            "kind": "move",
+            "key": "strength",
+            "label": "Strength",
+            "id": 77
+          }
+        ]
+      },
+      {
+        "heading": "2. Pick a path through Petalburg Gym",
+        "text": "Enter the Gym with four badges. Pick a door, read the room label, and beat its trainer to open the next stage. The Speed, Accuracy, Confusion, Defense, Recovery, and Strength rooms represent different tactics. You only need one route to reach Norman. The Recovery Room’s level 26 Slakoth gives you a chance to practice around Truant.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "slakoth",
+            "label": "Slakoth",
+            "id": 287,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Norman and the Balance Badge",
+        "text": "Emerald’s roster is level 27 Spinda, level 27 Vigoroth, level 29 Linoone, and one level 31 Slaking. Bring an answer to Spinda’s Teeter Dance and finish Linoone before Belly Drum boosts its Attack. Slaking uses Yawn and can punish physical hits with Counter. If you have Protect, use it on Slaking’s active turn and attack on the Truant turn. Norman awards the Balance Badge and TM42 Facade.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "spinda",
+            "label": "Spinda",
+            "id": 327,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "linoone",
+            "label": "Linoone",
+            "id": 264,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "slaking",
+            "label": "Slaking",
+            "id": 289,
+            "artwork": true
+          },
+          {
+            "kind": "ability",
+            "key": "truant",
+            "label": "Truant",
+            "id": 135
+          },
+          {
+            "kind": "move",
+            "key": "facade",
+            "label": "Facade",
+            "id": 31
+          }
+        ]
+      },
+      {
+        "heading": "4. Receive HM03 Surf",
+        "text": "After the battle, Wally’s father takes you to the house next door and gives you HM03 Surf. Teach it to a compatible Pokémon to travel on water. The Balance Badge enables field Surf and opens the crossing east of Mauville on Route 118.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "surf",
+            "label": "Surf",
+            "id": 225
+          },
+          {
+            "kind": "location",
+            "key": "petalburg-city-area",
+            "label": "Petalburg City"
+          }
+        ]
+      },
+      {
+        "heading": "Optional detour and completion checklist",
+        "text": "If you skipped the Route 111 desert, bring your Chapter 5 Go-Goggles and look for Mirage Tower when it appears. Confirm the Balance Badge, TM42, and HM03. Heal before crossing Route 118 on the way to the Weather Institute in Chapter 7.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "go-goggles",
+            "label": "Go-Goggles",
+            "id": 512
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_8"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Weather Institute, Fortree, and the Feather Badge",
+    "description": "Cross Routes 118 and 119, free the Weather Institute, pick up Fly and the Devon Scope, and defeat Winona.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross Routes 118 and 119, free the Weather Institute, pick up Fly and the Devon Scope, and defeat Winona."
+      },
+      {
+        "heading": "1. Route 118 and the Weather Institute",
+        "text": "Head east from Mauville and Surf across the Route 118 river. Turn north on Route 119, following the tall-grass paths and bridges to the Weather Institute. Team Aqua blocks this route in Emerald. Inside, use the ground-floor bed if you need to heal, then go upstairs to battle Shelly. She uses level 28 Carvanha and Mightyena. Fighting is useful against both. Leave a party slot for the researcher’s Castform gift afterward.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-119-weather-institute",
+            "label": "Weather Institute"
+          },
+          {
+            "kind": "pokemon",
+            "key": "carvanha",
+            "label": "Carvanha",
+            "id": 318,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "castform",
+            "label": "Castform",
+            "id": 351,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. The rival and HM02 Fly",
+        "text": "Cross the bridge east of the institute and continue north for the rival. Their evolved starter is level 31, with two level 29 partners that vary with your starter. Prepare Electric for Pelipper when present, Grass for Marshtomp, or Water for Combusken. Win for HM02 Fly on Route 119. Field use requires the Feather Badge.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-119-area",
+            "label": "Route 119"
+          },
+          {
+            "kind": "pokemon",
+            "key": "pelipper",
+            "label": "Pelipper",
+            "id": 279,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          }
+        ]
+      },
+      {
+        "heading": "3. Devon Scope and Gym access",
+        "text": "Pass through Fortree to Route 120 and meet Steven on the northern bridge. Catch or defeat the Kecleon he reveals and take the Devon Scope. Return to Fortree and inspect the invisible obstacle on the Gym steps to make it move.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-120-area",
+            "label": "Route 120"
+          },
+          {
+            "kind": "pokemon",
+            "key": "kecleon",
+            "label": "Kecleon",
+            "id": 352,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "devon-scope",
+            "label": "Devon Scope",
+            "id": 510
+          }
+        ]
+      },
+      {
+        "heading": "4. Winona and the Feather Badge",
+        "text": "Push each rotating barrier from a side with room to stand, opening a route deeper into the Gym. Winona uses level 29 Swablu, level 29 Tropius, level 30 Pelipper, level 31 Skarmory, and level 33 Altaria. Switch if Swablu uses Perish Song. Electric hits Pelipper for quadruple damage, but Altaria has Earthquake. Use quadruple-effective Ice against Altaria before it builds up Dragon Dance boosts. Take the Feather Badge and TM40 Aerial Ace.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "altaria",
+            "label": "Altaria",
+            "id": 334,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "skarmory",
+            "label": "Skarmory",
+            "id": 227,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "aerial-ace",
+            "label": "Aerial Ace",
+            "id": 123
+          }
+        ]
+      },
+      {
+        "heading": "Optional detour and completion checklist",
+        "text": "Return for other invisible Kecleon if you want to use the Devon Scope again. Confirm the institute is free and you have HM02, the Devon Scope, the Feather Badge, and TM40. Continue through Routes 120 and 121 toward Mt. Pyre and Lilycove."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_11"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Mt. Pyre, Both Hideouts, and the Mind Badge",
+    "description": "Follow Teams Aqua and Magma through Mt. Pyre, both hideouts, and Mossdeep. Obtain the Mind Badge and HM08 Dive to pursue the submarine.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Follow Teams Aqua and Magma through Mt. Pyre, both hideouts, and Mossdeep. Obtain the Mind Badge and HM08 Dive to pursue the submarine."
+      },
+      {
+        "heading": "1. Mt. Pyre and Magma Hideout",
+        "text": "Follow Routes 120 and 121 from Fortree, then turn south onto Route 122. Surf to Mt. Pyre, take the exit onto the mountainside, and climb to the summit. Beat the Aqua Grunts. Archie takes the Red Orb and the caretakers give you the Magma Emblem. Return to Jagged Pass, where the emblem opens the rock wall. Bring Strength and descend through the lava rooms to Maxie. His team is level 37 Mightyena, level 38 Crobat, and level 39 Camerupt. Bring Electric or Ice for Crobat and Water for Camerupt. Groudon leaves the cave after Maxie wakes it.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "mt-pyre-summit",
+            "label": "Mt. Pyre Summit"
+          },
+          {
+            "kind": "item",
+            "key": "magma-emblem",
+            "label": "Magma Emblem",
+            "id": 557
+          },
+          {
+            "kind": "pokemon",
+            "key": "camerupt",
+            "label": "Camerupt",
+            "id": 323,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "crobat",
+            "label": "Crobat",
+            "id": 169,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. The submarine theft and Aqua Hideout",
+        "text": "Visit the harbor in northern Slateport and speak to Stern for the submarine theft scene. Return to Lilycove and Surf northeast to the hideout. Follow the warp pads and stairs to the submarine dock and defeat Aqua Admin Matt. Archie escapes, but the sea route east opens. Optionally collect the Master Ball from Archie’s office. In the row of consecutive warp rooms, take left, middle, left, and left. The top-left ball in the group of four is the Master Ball, and the two on the right are Electrode.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "master-ball",
+            "label": "Master Ball",
+            "id": 2
+          },
+          {
+            "kind": "pokemon",
+            "key": "electrode",
+            "label": "Electrode",
+            "id": 101,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Mossdeep Gym and the double battle",
+        "text": "Surf across Route 124 into Mossdeep. Use the Gym’s switches and directional tiles to reach the leaders. Tate and Liza lead with level 41 Claydol and Xatu, with level 42 Lunatone and Solrock in reserve. Gen III doubles Surf hits both opponents. Alternatively, focus both of your Pokémon on one target to reduce the attacks you take each turn. Plan for Claydol’s Earthquake and Xatu’s Calm Mind. Win for the Mind Badge and TM04 Calm Mind.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "claydol",
+            "label": "Claydol",
+            "id": 344,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "solrock",
+            "label": "Solrock",
+            "id": 338,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "calm-mind",
+            "label": "Calm Mind",
+            "id": 362
+          }
+        ]
+      },
+      {
+        "heading": "4. The Space Center and Dive",
+        "text": "After the Gym, enter the Space Center, defeat the Magma Grunts, and head upstairs to help Steven. Select three Pokémon to fight alongside his team against Maxie and Tabitha. After driving them out, visit Steven’s Mossdeep home for HM08 Dive. The Mind Badge lets you dive in dark patches of water.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "dive",
+            "label": "Dive",
+            "id": 204
+          }
+        ]
+      },
+      {
+        "heading": "Optional detour and completion checklist",
+        "text": "The rival outside Lilycove’s department store is an optional battle if you want store access. Confirm both hideouts are cleared, the Space Center is safe, and you have the Mind Badge and HM08. Bring Surf, Dive, Rock Smash, and Strength for Seafloor Cavern."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_14"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Seafloor Cavern, Rayquaza, and the Rain Badge",
+    "description": "Follow Archie to Seafloor Cavern, awaken Rayquaza to end the weather crisis, and defeat Juan to unlock field Waterfall.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Follow Archie to Seafloor Cavern, awaken Rayquaza to end the weather crisis, and defeat Juan to unlock field Waterfall."
+      },
+      {
+        "heading": "1. Route 128 and Seafloor Cavern",
+        "text": "Surf south from Mossdeep through Route 127 to Route 128. Dive in deep water, find the underwater opening with the submarine, and surface inside. Bring Surf, Dive, Strength, and Rock Smash. Clear cracked rocks and push boulders only when you can still stand behind them. Use the currents to reach the next passages and re-enter a room to reset a blocked boulder. Follow the deeper passages to the misty chamber.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "seafloor-cavern-area",
+            "label": "Seafloor Cavern"
+          },
+          {
+            "kind": "move",
+            "key": "dive",
+            "label": "Dive",
+            "id": 204
+          }
+        ]
+      },
+      {
+        "heading": "2. Archie and Kyogre",
+        "text": "Archie brings level 41 Mightyena, level 41 Crobat, and level 43 Sharpedo. Fighting works against Mightyena and Sharpedo, while Electric or Ice works against Crobat. After the battle, the Red Orb wakes Kyogre, which leaves as Hoenn’s weather changes. Continue to Sootopolis. Kyogre’s battle is a separate postgame objective.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "sharpedo",
+            "label": "Sharpedo",
+            "id": 319,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kyogre",
+            "label": "Kyogre",
+            "id": 382,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "red-orb",
+            "label": "Red Orb",
+            "id": 467
+          }
+        ]
+      },
+      {
+        "heading": "3. Sootopolis and the first Sky Pillar visit",
+        "text": "Dive around the Route 126 crater, find the underwater entrance, and surface in Sootopolis. Meet Steven and Wallace, enter the Cave of Origin, and name Sky Pillar when Wallace asks where Rayquaza is. Leave town and Surf through Routes 129–131 to the island on the north side of Route 131. Wallace opens the tower. Climb to the roof to wake Rayquaza, then return to Sootopolis to see it stop Groudon and Kyogre. Speak to Wallace outside the Gym for HM07 Waterfall.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sky-pillar-apex",
+            "label": "Sky Pillar Apex"
+          },
+          {
+            "kind": "pokemon",
+            "key": "rayquaza",
+            "label": "Rayquaza",
+            "id": 384,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "waterfall",
+            "label": "Waterfall",
+            "id": 218
+          }
+        ]
+      },
+      {
+        "heading": "4. Juan and the Rain Badge",
+        "text": "In Sootopolis Gym, cross each ice tile once to crack the whole floor and reveal the stairs. Stepping on a cracked tile again drops you into the trainer room below. Juan uses level 41 Luvdisc and Whiscash, level 43 Sealeo and Crawdaunt, and level 46 Kingdra. Whiscash is immune to Electric and vulnerable to Grass. Use Electric where applicable and Dragon for Kingdra. Plan for Kingdra’s Double Team and Rest. Win for the Rain Badge and TM03 Water Pulse.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "whiscash",
+            "label": "Whiscash",
+            "id": 340,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kingdra",
+            "label": "Kingdra",
+            "id": 230,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "water-pulse",
+            "label": "Water Pulse",
+            "id": 198
+          }
+        ]
+      },
+      {
+        "heading": "Optional stop and completion checklist",
+        "text": "Visit Pacifidlog west of Route 131 if you want its Fly destination. Confirm the weather has cleared and that you have HM07, the Rain Badge, and a Pokémon that can learn Waterfall. Then Surf to Ever Grande from Route 128 and climb the falls."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_17"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Ever Grande, Victory Road, and Wallace",
+    "description": "Climb the waterfall to Ever Grande, cross Victory Road, and defeat the Elite Four and Champion Wallace. Prepare for Wally in the cave and five consecutive League battles.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Climb the waterfall to Ever Grande, cross Victory Road, and defeat the Elite Four and Champion Wallace. Prepare for Wally in the cave and five consecutive League battles."
+      },
+      {
+        "heading": "1. Ever Grande and Wally",
+        "text": "Surf east from Route 128, climb the falls with HM07, and heal at the Pokémon Center. Bring Surf, Strength, Rock Smash, and optionally Flash for the basement. On 1F go north under the bridges and cross the raised bridge toward Wally. His team is Altaria 44, Delcatty 43, Roselia 44, Magneton 41, and Gardevoir 45. Use Ice for Altaria and Ground for Magneton, and prepare for Gardevoir’s Calm Mind.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-victory-road-1f",
+            "label": "Victory Road"
+          },
+          {
+            "kind": "pokemon",
+            "key": "altaria",
+            "label": "Altaria",
+            "id": 334,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "gardevoir",
+            "label": "Gardevoir",
+            "id": 282,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Cross the two basement floors",
+        "text": "After Wally, take the northwest ladder down to B1F. Use Strength and Rock Smash through the passages toward the B2F ladder. Surf across the pool on B2F, cross the bridges, and descend by the western waterfall toward the return ladder. On B1F, clear the rocks toward the final ladder. Cross the last bridge on 1F and exit toward the League. Heal and save before entering.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "surf",
+            "label": "Surf",
+            "id": 225
+          },
+          {
+            "kind": "item",
+            "key": "full-restore",
+            "label": "Full Restore",
+            "id": 49
+          }
+        ]
+      },
+      {
+        "heading": "3. Sidney and Phoebe",
+        "text": "Sidney has Mightyena 46, Shiftry 48, Cacturne 46, Crawdaunt 48, and Absol 49. Fighting works well against his Dark team, but account for Sand-Attack. Phoebe has Dusclops 48 and 51, two level 49 Banette, and Sableye 50. Normal and Fighting cannot hit Ghost. Use Dark attacks where effective, bring burn cures, and plan a neutral attack against Sableye."
+      },
+      {
+        "heading": "4. Glacia and Drake",
+        "text": "Glacia has Sealeo 50 and 52, Glalie 50 and 52, and Walrein 53. Use Electric against Water/Ice or Fighting against Ice targets. Drake has Shelgon 52, Altaria 54, Kingdra 53, Flygon 53, and Salamence 55. Ice hits Altaria, Flygon, and Salamence for quadruple damage. Use a different answer, such as Dragon, for Kingdra.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "salamence",
+            "label": "Salamence",
+            "id": 373,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "ice-beam",
+            "label": "Ice Beam",
+            "id": 224
+          }
+        ]
+      },
+      {
+        "heading": "5. Champion Wallace",
+        "text": "Wallace has Wailord 57, Tentacruel 55, Ludicolo 56, Whiscash 56, Gyarados 56, and Milotic 58. Damage Wailord early to weaken Water Spout. Use Grass for Whiscash, Electric for Gyarados, and Flying or Poison for Ludicolo. Plan for Milotic’s Toxic and Recover, keeping enough HP and PP to finish. After winning, enter the Hall of Fame.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "wailord",
+            "label": "Wailord",
+            "id": 321,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "milotic",
+            "label": "Milotic",
+            "id": 350,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Climb the falls, beat Wally, win all five League battles, and register in the Hall of Fame. For an optional rematch after the League, return to Wally in Victory Road. The next chapters cover legendary Pokémon and postgame routes."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_19",
+      "https://www.serebii.net/emerald/elitefour.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Rayquaza, Legendary Pokémon, and Event Tickets",
+    "description": "Follow Emerald’s optional legendary routes. Rayquaza is available after the weather crisis, while the Lati roamer and weather caves open after the Hall of Fame. Track ticket events separately.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Follow Emerald’s optional legendary routes. Rayquaza is available after the weather crisis, while the Lati roamer and weather caves open after the Hall of Fame. Track ticket events separately."
+      },
+      {
+        "heading": "1. Return to Sky Pillar",
+        "text": "Once Rayquaza stops the clash at Sootopolis, return to the island north of Route 131 with the Mach Bike. Build speed before crossing cracked floors, then use the holes and stairs to continue upward. Save before facing level 70 Rayquaza. Bring balls, sleep or paralysis, and a plan for Rest.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rayquaza",
+            "label": "Rayquaza",
+            "id": 384,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "sky-pillar-apex",
+            "label": "Sky Pillar Apex"
+          }
+        ]
+      },
+      {
+        "heading": "2. Lati and the weather caves",
+        "text": "After the Hall of Fame, choose Red when your mother asks about the TV report for the level 40 Latias roamer, or Blue for level 40 Latios. Once seen, track its area in the Pokédex and plan for its escape attempts. Ask the researcher upstairs in the Weather Institute about unusual weather. Harsh sunlight leads to Terra Cave and level 70 Groudon. Heavy rain leads to a new Dive spot, Marine Cave, and level 70 Kyogre. Go to the named route and ask again if the report changes.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "latias",
+            "label": "Latias",
+            "id": 380,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "latios",
+            "label": "Latios",
+            "id": 381,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "groudon",
+            "label": "Groudon",
+            "id": 383,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kyogre",
+            "label": "Kyogre",
+            "id": 382,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "marine-cave-area",
+            "label": "Marine Cave"
+          },
+          {
+            "kind": "location",
+            "key": "terra-cave-area",
+            "label": "Terra Cave"
+          }
+        ]
+      },
+      {
+        "heading": "3. The Sealed Chamber and three Regis",
+        "text": "Put Wailord first and Relicanth last for Emerald. Ride the currents west from Pacifidlog to the calm deep patch on Route 134. Dive, surface at the Braille marker, use Dig at the writing in the first room, then read the rear room with the correct party order. At the Route 111 Desert Ruins, read the inscription, go left twice and down twice, and use Rock Smash. In the Route 105 Island Cave, read the inscription and walk a counterclockwise lap against the walls. At the Route 120 Ancient Tomb, read the inscription and use Flash in the center. Each Regi is level 40.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "relicanth",
+            "label": "Relicanth",
+            "id": 369,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "wailord",
+            "label": "Wailord",
+            "id": 321,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "regirock",
+            "label": "Regirock",
+            "id": 377,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "regice",
+            "label": "Regice",
+            "id": 378,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "registeel",
+            "label": "Registeel",
+            "id": 379,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "dig",
+            "label": "Dig",
+            "id": 145
+          }
+        ]
+      },
+      {
+        "heading": "4. Event-ticket routes",
+        "text": "An Eon Ticket opens Southern Island for the other Lati. An AuroraTicket opens Birth Island and Emerald’s Speed Forme Deoxys. A MysticTicket opens Navel Rock for Lugia and Ho-Oh. An Old Sea Map opens Faraway Island for Mew in releases with a matching distribution. Verify ticket availability for your release."
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Record your Lati color choice, save before fixed encounters, check all three Regi chambers, and reread the weather report before seeking Groudon or Kyogre. Track ticket events separately. Chapter 12 continues with the S.S. Tidal and Battle Frontier."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_%28Emerald%29",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
+      "https://www.serebii.net/emerald/regi.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Battle Frontier and Postgame Exploration",
+    "description": "Unlock the National Pokédex and S.S. Tidal, choose a Battle Frontier challenge, and explore the areas opened after the Hall of Fame.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Unlock the National Pokédex and S.S. Tidal, choose a Battle Frontier challenge, and explore the areas opened after the Hall of Fame."
+      },
+      {
+        "heading": "1. Littleroot and the ferry",
+        "text": "After the Hall of Fame, take the S.S. Ticket from Norman and see Birch for the National Pokédex. Present your ticket at the Slateport or Lilycove harbor. Meet Scott on the first trip between the ports, then select Battle Frontier at the harbor once it is unlocked. Explore the ship’s cabins or rest in yours to finish the trip.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "ss-ticket",
+            "label": "S.S. Ticket",
+            "id": 427
+          }
+        ]
+      },
+      {
+        "heading": "2. Choose a Battle Frontier facility",
+        "text": "From the island entrance, register at the facility desk. Tower is a streak with your own team. Dome uses a knockout bracket and lets you inspect opponents before choosing. Arena judges bouts still unresolved after three turns. Palace lets Pokémon choose actions based on Nature. Factory rents Pokémon and offers swaps. Pike has branching rooms and status hazards. Pyramid uses multiple floors, a separate bag, and items you find along the way."
+      },
+      {
+        "heading": "3. Silver and Gold Symbol milestones",
+        "text": "Track your streak in the format that features the Frontier Brain. Silver and Gold milestones are Tower battles 35/70, Dome tournaments 5/10, Arena battles 28/56, Palace and Factory battles 21/42, Pike rooms 28/140, and Pyramid floors 21/70. Defeat the Brain at the relevant milestone for the Symbol. Start with Factory if you want practice with rental teams before training your own."
+      },
+      {
+        "heading": "4. Safari, fossils, and Steven",
+        "text": "After the National Pokédex, revisit the Safari Zone from Route 121 for its two eastern areas. Go to the Fossil Maniac’s house on Route 114 and enter Desert Underpass for Ditto and the remaining fossil. Collect Beldum at Steven’s Mossdeep house. To battle Steven, Surf and use Waterfall to penetrate Meteor Falls. Prepare for a level 75–78 team that includes level 78 Metagross.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-safari-zone-expansion-north",
+            "label": "Safari Zone Expansion"
+          },
+          {
+            "kind": "location",
+            "key": "meteor-falls-back",
+            "label": "Meteor Falls"
+          },
+          {
+            "kind": "pokemon",
+            "key": "beldum",
+            "label": "Beldum",
+            "id": 374,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "metagross",
+            "label": "Metagross",
+            "id": 376,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "ditto",
+            "label": "Ditto",
+            "id": 132,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Postgame checklist",
+        "text": "Confirm the National Pokédex, S.S. Ticket, and Battle Frontier destination. Track Symbols, the Safari expansion, the remaining fossil, and Steven as desired. Use Chapter 11 for legends and Chapter 13 for HMs and quest items."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_21",
+      "https://bulbapedia.bulbagarden.net/wiki/Battle_Frontier_(Generation_III)"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "HMs, Key Items, and NPC Trades",
+    "description": "Use this chapter to find the right HM, badge, or quest item for a blocked route. NPC trades are optional.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Use this chapter to find the right HM, badge, or quest item for a blocked route. NPC trades are optional."
+      },
+      {
+        "heading": "1. HM01–HM04",
+        "text": "HM01 Cut comes from the Cut Master’s house in Rustboro and uses the Stone Badge. HM02 Fly comes from the rival on Route 119 and uses the Feather Badge. HM03 Surf comes from Wally’s father in Petalburg after Norman and uses the Balance Badge. HM04 Strength comes from clearing the rock in Rusturf Tunnel and uses the Heat Badge.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          },
+          {
+            "kind": "move",
+            "key": "surf",
+            "label": "Surf",
+            "id": 225
+          },
+          {
+            "kind": "move",
+            "key": "strength",
+            "label": "Strength",
+            "id": 77
+          }
+        ]
+      },
+      {
+        "heading": "2. HM05–HM08",
+        "text": "HM05 Flash comes from the Hiker by Granite Cave’s entrance and uses the Knuckle Badge. HM06 Rock Smash comes from the man in southeastern Mauville and uses the Dynamo Badge. HM07 Waterfall comes from Wallace outside Sootopolis Gym after the Rayquaza scene and uses the Rain Badge. HM08 Dive comes from Steven’s Mossdeep home after the Space Center and uses the Mind Badge.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          },
+          {
+            "kind": "move",
+            "key": "waterfall",
+            "label": "Waterfall",
+            "id": 218
+          },
+          {
+            "kind": "move",
+            "key": "dive",
+            "label": "Dive",
+            "id": 204
+          }
+        ]
+      },
+      {
+        "heading": "3. Progression items and optional rewards",
+        "text": "Deliver the Letter to Steven in Granite Cave and Devon Goods to Stern at the Oceanic Museum. Take the Meteorite from the Mt. Chimney machine after Maxie if you want Cozmo’s TM27. Get the Go-Goggles after Flannery and the Devon Scope on the Route 120 bridge. The Magma Emblem comes from Mt. Pyre and opens the Jagged Pass hideout. Optionally Dive in the Abandoned Ship for the Scanner and trade it to Stern for a DeepSeaTooth or DeepSeaScale.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "devon-goods",
+            "label": "Devon Goods",
+            "id": 507
+          },
+          {
+            "kind": "item",
+            "key": "go-goggles",
+            "label": "Go-Goggles",
+            "id": 512
+          },
+          {
+            "kind": "item",
+            "key": "scanner",
+            "label": "Scanner",
+            "id": 537
+          }
+        ]
+      },
+      {
+        "heading": "4. Four NPC trades",
+        "text": "In Rustboro, trade Ralts for DOTS the Seedot. In Fortree, trade Volbeat for PLUSES the Plusle. In Pacifidlog, trade Bagon for SEASOR the Horsea. At the Battle Frontier, trade Skitty for MEOWOW the Meowth. Keep a spare if you want to retain the species you trade away.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "rustboro-city-area",
+            "label": "Rustboro City"
+          },
+          {
+            "kind": "pokemon",
+            "key": "seedot",
+            "label": "Seedot",
+            "id": 273,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "plusle",
+            "label": "Plusle",
+            "id": 311,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "horsea",
+            "label": "Horsea",
+            "id": 116,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "meowth",
+            "label": "Meowth",
+            "id": 52,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Check the HM, badge, and a compatible Pokémon before you leave. Prioritize story deliveries before the Scanner, Meteorite, and trades. Once the obstacle is cleared, return to the relevant progression chapter."
+      }
+    ],
+    "references": [
+      "https://www.dittobase.com/emerald/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix:Emerald_walkthrough"
+    ],
+    "verifiedOn": "2026-12-01"
+  }
+]

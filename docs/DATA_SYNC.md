@@ -118,3 +118,45 @@ npm run data:learnsets -- --apply /tmp/emerald-learnset.json <sha256>
 Bảng điều kiện lưu mỗi phương án thay thế theo ID nguồn, cặp Pokémon, chain, nhóm phiên bản nguồn, trigger và criteria. Cột nhóm phiên bản lưu bằng chứng từ nguồn. Phạm vi chơi được cần đối chiếu riêng trước khi gắn vào từng phiên bản. Hàng có form chỉ nhập khi form nguồn đã khớp form mặc định của đúng loài. Các cơ chế đặc biệt giữ trigger và dữ kiện gốc, kể cả biểu thức chưa diễn giải. Rollback thử trên fixture PostgreSQL bằng cặp [create](../pokedex-backend/prisma/sql/proposals/batch-2-evolution-condition.sql) và [rollback](../pokedex-backend/prisma/sql/proposals/batch-2-evolution-condition.rollback.sql).
 
 Đối số group learnset nhận `firered-leafgreen`, `emerald`, `platinum` hoặc `heartgold-soulsilver`. Group machine dùng số máy trong snapshot để phân biệt TM và HM. API trả từng scope đã nhập; Power, Accuracy, PP và damage category lịch sử chưa ghép vào bảng. [Preview](LOCAL_DATA_PREVIEW.md)
+
+## Batch 2F — encounter và dữ liệu lịch sử trên preview
+
+Dùng revision đã ghim và lưu CSV, plan, SHA-256 cùng log ở `~/.local/state/pokedex-batch2d-preview`. [Manifest](batch-2-progress.json) ghi số dòng nguồn, số dòng đã ghi PostgreSQL theo từng version hoặc version group và những dòng chờ đối chiếu.
+
+Encounter giữ ID dòng, ID slot và độ hiếm từ snapshot, điều kiện cộng dồn trong mỗi slot và quan hệ Pokémon nguồn. Giao dịch theo version cung cấp điểm tiếp tục sau lỗi. Lần chạy lại cùng SHA bỏ qua khóa nguồn đã ghi. Rollback theo SHA chỉ gỡ các dòng do plan đó tạo. View ưu tiên slot chi tiết khi cùng Pokémon, version và area đã có dữ liệu. Cả 39.067 dòng legacy vẫn ở bảng gốc. Nhãn xác suất trong UI áp dụng cho từng slot trong phạm vi phương thức và điều kiện. Swarm có thể xuất hiện dưới dạng điều kiện của một slot walking. Dòng trống được hiển thị dưới trạng thái thiếu dữ liệu nguồn.
+
+```sh
+npm run data:encounters -- --dry-run <plan.json> <snapshot-directory> [version]
+npm run data:encounters -- --apply <plan.json> <sha256>
+npm run data:encounters -- --rollback <plan.json> <sha256>
+npm run data:evolutions -- --dry-run <remaining.json> <snapshot-directory> --remaining
+npm run data:learnsets -- --dry-run <group.json> <snapshot-directory> <version-group>
+```
+
+Evolution dùng liên kết species, form và Pokémon nguồn để kiểm tra hai đầu cạnh. Cùng một dòng nguồn có nhiều tiêu chí đồng thời. Nhiều dòng cho cùng cặp Pokémon cung cấp các phương án riêng, mỗi phương án giữ version group nguồn. Form cosmetic có thể dùng chung Pokémon ID và vẫn giữ form nguồn trong tiêu chí. Learnset giữ cấp nâng cao, nhận dạng TM, HM và TR qua item máy nguồn, và giữ phương thức đặc biệt trong plan. Năm nhóm DLC thiếu dòng `pokemon_moves` riêng. Dữ liệu DLC gộp trong nhóm chính có thể xuất hiện dưới scope nhóm chính.
+
+```sh
+node --import tsx scripts/sync-move-history.ts --dry-run <plan.json> <snapshot-directory>
+node --import tsx scripts/sync-ability-history.ts --dry-run <plan.json> <snapshot-directory>
+node --import tsx scripts/sync-item-history.ts --dry-run <plan.json> <snapshot-directory>
+node --import tsx scripts/sync-special-move-references.ts --dry-run <plan.json> ../docs/batch-2-progress.json
+```
+
+Các lệnh trên dùng cùng cú pháp `--apply <plan.json> <sha256>`. Move history tái dựng các giá trị thưa từ changelog theo thứ tự version group. Gen I–III dùng hệ của chiêu để phân loại chiêu gây sát thương. Legends: Arceus, Legends: Z-A và Champions cần nguồn luật riêng. Ability history đối chiếu slot theo generation, kể cả slot rỗng và hidden, với form có bằng chứng learnset trong nhóm. Giá dùng cặp nhóm game và tiền tệ. Ô mua null trong một dòng giá nguồn biểu thị vật phẩm không bán trong phạm vi dòng đó. Thiếu cả dòng giá biểu thị chưa biết. Vật phẩm hoang dã cầm được cung cấp bằng chứng dương theo từng bản game. [Tài liệu dữ liệu PokéAPI](https://pokeapi.co/docs/v2)
+
+Team Builder kiểm tra bản nháp bằng dữ liệu nguồn và hiển thị Supported, Unsupported hoặc Unknown. Bằng chứng dương cho Pokémon và form đến từ encounter đúng bản game. Bằng chứng ability và move có phạm vi version group. Phương thức learn đặc biệt nằm trong catalog tra cứu. Thay đổi bộ lọc version chỉ đổi kết quả kiểm chứng.
+
+## Batch 3A — chèn chương walkthrough vào vị trí trống
+
+Trên preview loopback đã xác minh, áp dụng SQL `pokedex-backend/prisma/sql/proposals/batch-3a-walkthrough-insert.sql` để tạo bảng biên nhận. Sau đó chạy từ `pokedex-backend/`.
+
+```sh
+npm run data:walkthrough-review -- --dry-run-insert <draft.json> <game> <vi-or-en> <insert.json>
+npm run data:walkthrough-review -- --insert <insert.json> <sha256> <position[,position]>
+npm run data:walkthrough-review -- --dry-run-insert-rollback <insert.json> <sha256> <position[,position]> <rollback.json>
+npm run data:walkthrough-review -- --rollback-insert <rollback.json> <rollback-sha256> <chapter-id[,chapter-id]>
+```
+
+Mỗi plan chèn ghi riêng đề xuất và xung đột. Cùng game/ngôn ngữ, vị trí hoặc tiêu đề trùng sau khi chuẩn hóa khoảng trắng ở hai đầu và chữ hoa/thường sẽ tạo xung đột. Chỉ chọn vị trí trong danh sách đề xuất. Apply kiểm SHA và đích, khóa bảng trước khi đọc ở mức Read Committed và xác minh lại vị trí. Biên nhận ghi SHA của plan, vị trí và ID vừa tạo trong cùng giao dịch. Apply lại cùng plan chỉ bỏ qua bài vẫn khớp toàn bộ nội dung đã ghi. Áp dụng plan khác vào vị trí đã có bài sẽ báo xung đột.
+
+Rollback dùng plan riêng và ID từ biên nhận. Nếu ID, phạm vi, thứ tự, tiêu đề, tóm tắt, ảnh bìa hoặc nội dung khác bản đã chèn, giao dịch dừng. Biên nhận được đánh dấu đã rollback để lần chạy lại trả 0 và plan chèn đã thu hồi hết hiệu lực ở vị trí đó. Muốn chèn lại, lập plan mới. Hệ thống giữ nguyên các vị trí khác và dùng workflow cũ cho đề xuất sửa CMS theo ID. Không có ràng buộc unique toàn cục cho vị trí chương. Lưu plan và biên nhận xuất từ preview ngoài Git.

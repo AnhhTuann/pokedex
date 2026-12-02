@@ -35,7 +35,7 @@ function describeStored(condition: StoredEvolutionCondition) {
   };
   const parts = condition.criteria.map(({ key, value }) => {
     if (key === 'minimum_level') return `Lv. ${value}`;
-    if (key === 'condition_expression') return 'Additional source condition';
+    if (key === 'condition_expression') return `Source condition ${value}`;
     if (key === 'needs_overworld_rain') return 'Overworld rain';
     if (key === 'relative_physical_stats') return value === '0' ? 'Attack equals Defense'
       : value === '1' ? 'Attack exceeds Defense' : 'Defense exceeds Attack';
@@ -43,7 +43,7 @@ function describeStored(condition: StoredEvolutionCondition) {
     return value === 'true' ? label : `${label}: ${detailName(value)}`;
   });
   if (!['level-up', 'use-item', 'unclassified'].includes(condition.trigger)) parts.unshift(detailName(condition.trigger));
-  return parts.join(' · ') || 'Conditions unrecorded';
+  return parts.join(' + ') || 'Conditions unrecorded';
 }
 
 export function EvolutionChain({ conditions, evolutions, speciesId, currentId, shiny, onSelect }: {
@@ -75,6 +75,13 @@ export function EvolutionChain({ conditions, evolutions, speciesId, currentId, s
     if (conditions != null) return ['Conditions unrecorded'];
     return [...new Set(fallback.map(describe).filter(Boolean))];
   };
+  const displayedEdges = new Set(showBranches ? branches.flatMap(branch => branch.slice(1).map((stage, index) =>
+    `${byName.get(branch[index].species.name)?.id}:${byName.get(stage.species.name)?.id}`)) : []);
+  const additional = new Map<string, StoredEvolutionCondition>();
+  for (const condition of conditions ?? []) {
+    const edge = `${condition.fromId}:${condition.toId}`;
+    if (!displayedEdges.has(edge)) additional.set(edge, condition);
+  }
   const node = (evolution: Evolution) => (
     <button type="button" className={styles.relatedCard} aria-current={evolution.id === currentId ? 'true' : undefined} disabled={!onSelect} onClick={() => onSelect?.(evolution.id)}
       style={{ borderColor: `color-mix(in srgb, ${getTypeBadgeColor(evolution.types[0])} 45%, var(--border-main))` }}>
@@ -93,7 +100,7 @@ export function EvolutionChain({ conditions, evolutions, speciesId, currentId, s
               {index > 0 && <div className={styles.evolutionArrow}>
                 <ArrowRight size={18} aria-hidden="true" />
                 {conditionsFor(byName.get(branch[index - 1].species.name)!.id, byName.get(stage.species.name)!.id, stage.evolution_details)
-                  .map(condition => <span key={condition}>{condition}</span>)}
+                  .map((condition, alternative) => <span key={condition}>{alternative > 0 && 'or '}{condition}</span>)}
               </div>}
               {node(byName.get(stage.species.name)!)}
             </li>
@@ -108,6 +115,17 @@ export function EvolutionChain({ conditions, evolutions, speciesId, currentId, s
           ))}
         </div>
       )}
+      {additional.size > 0 && <ul className={styles.locationList}>
+        {[...additional].map(([edge, condition]) => <li key={edge}>
+          <details>
+            <summary>{detailName(condition.fromName)} → {detailName(condition.toName)}</summary>
+            <div className={styles.encounterDetails}>
+              {conditionsFor(condition.fromId, condition.toId, []).map((alternative, index) =>
+                <small key={alternative}>{index > 0 && 'or '}{alternative}</small>)}
+            </div>
+          </details>
+        </li>)}
+      </ul>}
     </section>
   );
 }

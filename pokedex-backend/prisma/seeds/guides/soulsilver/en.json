@@ -1,0 +1,120 @@
+[
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "New Bark Town and the Mystery Egg",
+    "description": "Choose your starter, visit Mr. Pokémon on Route 30 and return to Elm with the Mystery Egg.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Choose your starter, visit Mr. Pokémon on Route 30 and return to Elm with the Mystery Egg."
+      },
+      {
+        "heading": "1. Start at Elm’s lab",
+        "text": "Collect the Pokégear from your mother, then enter Elm’s lab in northwest New Bark Town. Each choice starts at Lv. 5. Pick Chikorita for Grass, Cyndaquil for Fire, or Totodile for Water. Your lead Pokémon follows you outside in these DS remakes. Leave west on Route 29.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "chikorita",
+            "label": "Chikorita",
+            "id": 152,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "cyndaquil",
+            "label": "Cyndaquil",
+            "id": 155,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "totodile",
+            "label": "Totodile",
+            "id": 158,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Walk to Cherrygrove",
+        "text": "Head west along the path through the grass. Look for Pidgey during the day and Hoothoot at night. A Sentret is another daytime option, once you have Poké Balls. Accept the guide’s tour in Cherrygrove to get the Running Shoes. Heal at the Pokémon Center and leave north for Route 30. The guide gives you the Map Card as you leave."
+      },
+      {
+        "heading": "3. Visit Mr. Pokémon",
+        "text": "Stop at the first house on Route 30 for the Apricorn Box. Continue north on the eastern path past the trainers blocking the western fork. At Mr. Pokémon’s house, receive the Mystery Egg and get the Pokédex from Oak. Elm calls as you leave. Return south to Cherrygrove, heal, and prepare for a battle before taking the westward route home."
+      },
+      {
+        "heading": "4. Beat your rival and deliver the Egg",
+        "text": "The rival has a single Lv. 5 starter with a type advantage against yours. If you chose Chikorita, expect Cyndaquil. If you chose Cyndaquil, expect Totodile. If you chose Totodile, expect Chikorita. Attack consistently with Tackle or Scratch and use a Potion if needed. Winning pays ₽500. Return to Elm’s lab, identify the rival to the officer and hand Elm the Mystery Egg. Speak to your mother if you want her to save part of your prize money."
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Choose a starter, obtain the Pokédex, beat the rival and return the Egg. On Route 29, Lyra or Ethan demonstrates catching and gives you five Poké Balls. Head back toward Route 30 and take the newly open west fork toward Route 31 and Violet City in chapter 2."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_1",
+      "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Violet City, Sprout Tower, and Falkner",
+    "description": "Reach Violet City, prove yourself to Elder Li, and earn the Zephyr Badge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Reach Violet City, prove yourself to Elder Li, and earn the Zephyr Badge."
+      },
+      {
+        "heading": "1. Follow Routes 30 and 31",
+        "text": "Take the western fork on Route 30 and fight the trainers heading uphill. On Route 31, turn west past the Dark Cave entrance to Violet’s gate. The cave is optional. Catch a Bellsprout in the grass if you want to trade it for Onix in a Violet City house.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "bellsprout",
+            "label": "Bellsprout",
+            "id": 69,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "pidgeotto",
+            "label": "Pidgeotto",
+            "id": 17,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Climb Sprout Tower",
+        "text": "Head north from town across the bridges. Follow the tower’s alternating staircases, fighting the Sages, until you reach the top and see the rival leave. Elder Li uses two Bellsprout Lv. 7 with Vine Whip and Growth, and Hoothoot Lv. 10 with Hypnosis, Peck and Growl. Fire or Flying handles the Bellsprout. Rock works well on Hoothoot. Win ₽1,200 and TM70 Flash. Pick up the Escape Rope near the elder. Gastly appears in the tower at night."
+      },
+      {
+        "heading": "3. Challenge Falkner",
+        "text": "Heal and take the Gym lift. Use the central walkway to fight the two Bird Keepers, or take the transparent side path to Falkner. His Pidgey Lv. 9 uses Tackle and Sand-Attack. His Pidgeotto Lv. 13 uses Tackle, Gust and Roost. Rock Throw from Onix is useful. Apply steady damage so Roost cannot erase your progress, and watch Gust if you chose Chikorita. Win ₽1,560, the Zephyr Badge and TM51 Roost. The badge permits field Rock Smash when you have it."
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Beat Li and Falkner, then answer Elm’s call. Leave a free party slot and collect the Egg from the aide at the Poké Mart. Carry it as you walk to hatch Togepi. Next, head south on Route 32 toward Union Cave and Azalea."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_3",
+      "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

@@ -1,0 +1,1353 @@
+[
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Twinleaf, Route 201 và Pokédex",
+    "description": "Rời Twinleaf cùng Barry, nhận starter từ Rowan ngay trên Route 201, rồi lấy Pokédex ở Sandgem và chuẩn bị đến Jubilife.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Rời Twinleaf cùng Barry, nhận starter từ Rowan ngay trên Route 201, rồi lấy Pokédex ở Sandgem và chuẩn bị đến Jubilife."
+      },
+      {
+        "heading": "1. Gặp Barry và chọn starter trên Route 201",
+        "text": "Sau khi xem TV, xuống lầu và ghé nhà Barry. Đi lên phòng trên lầu rồi gặp lại cậu ở lối bắc Twinleaf. Khi Barry định băng qua cỏ Route 201, Rowan ngăn cả hai và mở vali để bạn chọn Turtwig, Chimchar hoặc Piplup. Trong Platinum, cảnh này xảy ra trước chuyến đi Lake Verity. Barry lấy starter có lợi thế hệ và thách đấu ngay. Nếu thua, tiến trình vẫn tiếp tục.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-201-area",
+            "label": "Route 201"
+          },
+          {
+            "kind": "pokemon",
+            "key": "turtwig",
+            "label": "Turtwig",
+            "id": 387,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "chimchar",
+            "label": "Chimchar",
+            "id": 390,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "piplup",
+            "label": "Piplup",
+            "id": 393,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Running Shoes và Lake Verity",
+        "text": "Quay về nhà nói với mẹ để nhận Running Shoes. Trở ra Route 201, gặp Barry và rẽ tây tới Verity Lakefront. Vào hồ để xem cảnh Cyrus, rồi rời hồ ra Route 201 và đi về phía đông đến Sandgem. Chuyến này chưa bắt Pokémon huyền thoại.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "lake-verity-before-galactic-intervention",
+            "label": "Lake Verity"
+          }
+        ]
+      },
+      {
+        "heading": "3. Phòng thí nghiệm Sandgem",
+        "text": "Gặp Lucas hoặc Dawn trước phòng thí nghiệm rồi vào nói chuyện với Rowan. Nhận Pokédex và giữ Pokémon khởi đầu. Khi rời phòng, Rowan trao TM27 Return. Trợ lý giới thiệu Pokémon Center và Poké Mart. Nếu muốn, hồi phục và mua thêm Poké Ball trước khi đi tiếp.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "return",
+            "label": "Return",
+            "id": 39
+          },
+          {
+            "kind": "item",
+            "key": "poke-ball",
+            "label": "Poké Ball",
+            "id": 30
+          }
+        ]
+      },
+      {
+        "heading": "4. Parcel và lối đi Route 202",
+        "text": "Quay về Twinleaf báo với mẹ để nhận Journal. Mẹ Barry nhờ giao Parcel cho cậu ở Jubilife. Trở lại Sandgem rồi đi lên phía bắc tới Route 202. Sau đoạn hướng dẫn bắt Pokémon, chuẩn bị vượt các trainer hướng đến Jubilife.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "journal",
+            "label": "Journal",
+            "id": 419
+          },
+          {
+            "kind": "item",
+            "key": "parcel",
+            "label": "Parcel",
+            "id": 439
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã chọn starter trên Route 201, đến Lake Verity, nhận Pokédex và TM27, mang Parcel rồi đi về phía Jubilife. Chương 2 bắt đầu từ việc tìm Barry tại Jubilife và mở đường sang Oreburgh."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Section_1"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Jubilife, Oreburgh và Coal Badge",
+    "description": "Giao Parcel ở Jubilife, lấy Pokétch, tìm Roark tại mỏ và thắng Coal Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Giao Parcel ở Jubilife, lấy Pokétch, tìm Roark tại mỏ và thắng Coal Badge."
+      },
+      {
+        "heading": "1. Jubilife và Pokétch",
+        "text": "Đi hết Route 202 tới Jubilife. Vào Trainer’s School và đưa Parcel cho Barry để nhận Town Map. Sau đó gặp người quảng bá Pokétch gần trung tâm. Tìm ba chú hề giữa Pokémon Center và Poké Mart, trước Pokétch Company và trước Jubilife TV. Trả lời Yes cho cả ba rồi đổi phiếu lấy Pokétch.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "parcel",
+            "label": "Parcel",
+            "id": 439
+          }
+        ]
+      },
+      {
+        "heading": "2. Route 203 và Oreburgh Gate",
+        "text": "Rời Jubilife về đông. Barry dùng Starly cấp 7 và starter có lợi thế hệ cấp 9. Mang thuốc hồi và dùng đòn cùng hệ để xử lý Starly nếu phù hợp. Sau trận, tiếp tục về phía đông vào Oreburgh Gate. Nói chuyện với Hiker để nhận HM06 Rock Smash rồi qua hang tới Oreburgh.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-203-area",
+            "label": "Route 203"
+          },
+          {
+            "kind": "pokemon",
+            "key": "starly",
+            "label": "Starly",
+            "id": 396,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          }
+        ]
+      },
+      {
+        "heading": "3. Tìm Roark trong Oreburgh Mine",
+        "text": "Gym chưa có thủ lĩnh. Từ thành phố đi xuống phía nam vào mỏ, theo hành lang tới tầng dưới để gặp Roark. Xem anh dùng Rock Smash rồi quay lên Gym. Nếu cần đối sách cho đội Rock, có thể bắt Machop ở phần Route 207 ngay phía bắc thành phố.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "oreburgh-mine-b1f",
+            "label": "Oreburgh Mine"
+          },
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "label": "Machop",
+            "id": 66,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "4. Roark và Coal Badge",
+        "text": "Roark dùng Geodude cấp 12, Onix cấp 12 và Cranidos cấp 14. Water hoặc Grass đánh Geodude và Onix 4×. Cranidos chỉ mang hệ Rock, đánh đau bằng Headbutt. Nếu Onix đã hạ Defense của Pokémon bạn bằng Screech, cân nhắc đổi trước khi Cranidos ra. Thắng nhận Coal Badge và TM76 Stealth Rock, đồng thời mở Rock Smash ngoài trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "cranidos",
+            "label": "Cranidos",
+            "id": 408,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "stealth-rock",
+            "label": "Stealth Rock",
+            "id": 383
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Có thể lấy Old Rod ở lối tây Jubilife hoặc Quick Claw ở chung cư phía đông bắc. Kiểm tra đã nhận Pokétch, HM06, Coal Badge và TM76. Quay lại Jubilife qua Route 203 để bắt đầu chương 3.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "quick-claw",
+            "label": "Quick Claw",
+            "id": 186
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_3"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Floaroma, Works Key và Valley Windworks",
+    "description": "Mở đường từ Jubilife lên Floaroma, lấy Works Key và thắng Mars để giải cứu Valley Windworks.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Mở đường từ Jubilife lên Floaroma, lấy Works Key và thắng Mars để giải cứu Valley Windworks."
+      },
+      {
+        "heading": "1. Jubilife, Route 204 và Ravaged Path",
+        "text": "Quay về Jubilife sau Coal Badge. Cùng Lucas hoặc Dawn đánh hai Galactic Grunt ở lối bắc. Đi lên Route 204, vào Ravaged Path và dùng Rock Smash phá đá để mở lối bắc. Tiếp tục qua đoạn trên Route 204 tới Floaroma.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "ravaged-path-area",
+            "label": "Ravaged Path"
+          },
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          }
+        ]
+      },
+      {
+        "heading": "2. Lấy Works Key",
+        "text": "Từ Floaroma đi đông, nghe cô bé nhờ cứu cha rồi theo đường tới Valley Windworks. Đánh Grunt giữ cửa. Hắn khóa cửa từ trong, vì vậy quay về Floaroma và vào Meadow qua lối tây bắc. Đánh hai Grunt đang gây sự với người bán Honey. Nhận Works Key và Honey, rồi quay lại nhà máy mở cửa.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "valley-windworks-area",
+            "label": "Valley Windworks"
+          },
+          {
+            "kind": "item",
+            "key": "works-key",
+            "label": "Works Key",
+            "id": 443
+          },
+          {
+            "kind": "item",
+            "key": "honey",
+            "label": "Honey",
+            "id": 88
+          }
+        ]
+      },
+      {
+        "heading": "3. Mars tại Valley Windworks",
+        "text": "Vượt các Grunt trong nhà để thách đấu Mars. Cô dùng Zubat cấp 15 và Purugly cấp 17. Rock hoặc Electric có lợi trước Zubat. Purugly đánh nhanh và có Fake Out, nên giữ đủ HP cho lượt đầu và dùng Fighting nếu có. Mars rút lui sau khi thua, còn Charon có mặt trong cảnh Platinum nhưng không đấu với bạn.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "zubat",
+            "label": "Zubat",
+            "id": 41,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "purugly",
+            "label": "Purugly",
+            "id": 432,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Bạn có thể thử Honey trên cây có nhựa hoặc quay lại tìm Drifloon vào một ngày thứ Sáu sau khi nhà máy được giải cứu. Kiểm tra đã lấy Works Key và thắng Mars. Qua cầu Route 205 về phía bắc để tới Eterna Forest trong chương 4.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "drifloon",
+            "label": "Drifloon",
+            "id": 425,
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Eterna Forest, Gardenia và Forest Badge",
+    "description": "Qua Eterna Forest cùng Cheryl, thắng Gardenia, dùng Cut giải cứu người chủ cửa hàng xe đạp và mở Cycling Road.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Qua Eterna Forest cùng Cheryl, thắng Gardenia, dùng Cut giải cứu người chủ cửa hàng xe đạp và mở Cycling Road."
+      },
+      {
+        "heading": "1. Route 205 và Eterna Forest",
+        "text": "Từ Valley Windworks qua cầu lên Route 205. Theo tuyến phía bắc tới rừng. Cheryl tham gia với Chansey, biến nhiều cuộc gặp và trận trainer thành trận đôi rồi hồi đội bạn sau trận. Nếu muốn bắt Pokémon trong trận hoang dã đôi, cần chỉ còn một mục tiêu. Đi về phía lối ra đông bắc của rừng, rồi qua phần đông Route 205 tới Eterna.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "eterna-forest-area",
+            "label": "Eterna Forest"
+          },
+          {
+            "kind": "pokemon",
+            "key": "chansey",
+            "label": "Chansey",
+            "id": 113,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Nhận Cut và giải đồng hồ hoa",
+        "text": "Ghé khu tượng phía đông thành phố để gặp Barry và xem cảnh Cyrus. Cynthia trao HM01 Cut tại Eterna. Sau đó vào Gym. Trong Platinum, thắng trainer để hai kim đồng hồ hoa xoay, rồi dùng kim làm cầu sang khu tiếp theo. Tiếp tục đến vị trí phía bắc nơi Gardenia chờ.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          }
+        ]
+      },
+      {
+        "heading": "3. Gardenia và Forest Badge",
+        "text": "Gardenia dùng Turtwig cấp 20, Cherrim cấp 20 và Roserade cấp 22. Dùng Flying, Fire hoặc Ice. Turtwig có Reflect, Cherrim có Leech Seed, và Roserade có Grass Knot. Tránh kéo dài trận khi đội đang mất HP mỗi lượt. Nhận Forest Badge và TM86 Grass Knot. Huy hiệu cho phép dùng Cut ngoài trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "cherrim",
+            "label": "Cherrim",
+            "id": 421,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "roserade",
+            "label": "Roserade",
+            "id": 407,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "grass-knot",
+            "label": "Grass Knot",
+            "id": 14
+          }
+        ]
+      },
+      {
+        "heading": "4. Galactic Building và Bicycle",
+        "text": "Dùng Cut ở trước tòa Galactic. Đi theo cầu thang qua các tầng, chọn lối lên mới và tới phòng tù nhân. Jupiter dùng Zubat cấp 21 và Skuntank cấp 23. Ground hiệu quả trước Skuntank, nhưng mang đủ thuốc hồi cho Night Slash. Nói chuyện với chủ cửa hàng sau trận rồi tới Bike Shop nhận Bicycle. Cynthia có thể trao Egg nở Togepi nếu bạn chừa ô trong đội.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "eterna-city-area",
+            "label": "Eterna City"
+          },
+          {
+            "kind": "pokemon",
+            "key": "skuntank",
+            "label": "Skuntank",
+            "id": 435,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "togepi",
+            "label": "Togepi",
+            "id": 175,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "bicycle",
+            "label": "Bicycle",
+            "id": 408
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã qua rừng, có HM01, Forest Badge và TM86, đã đuổi Jupiter và nhận Bicycle. Nhánh Egg là tùy chọn. Ra phía nam thành phố qua cổng Cycling Road tới chương 5."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Cycling Road, Hearthome và Relic Badge",
+    "description": "Dùng Bicycle đi qua Cycling Road tới Hearthome. Trong Platinum, thắng Fantina trong lần ghé này để lấy huy hiệu thứ ba và đi tiếp về Solaceon.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Dùng Bicycle đi qua Cycling Road tới Hearthome. Trong Platinum, thắng Fantina trong lần ghé này để lấy huy hiệu thứ ba và đi tiếp về Solaceon."
+      },
+      {
+        "heading": "1. Cycling Road và Route 207–208",
+        "text": "Ra cổng phía nam Eterna với Bicycle và đi dọc đường trên cao. Sau khi ra ở Route 207, gặp Lucas hoặc Dawn để nhận Vs. Seeker và Dowsing Machine. Rẽ đông, vượt đoạn Mt. Coronet nối Route 207 với Route 208 và tiếp tục về đông đến Hearthome. Có thể rẽ xuống dưới Cycling Road để ghé Wayward Cave nếu muốn bắt thêm Pokémon.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-206-area",
+            "label": "Route 206"
+          },
+          {
+            "kind": "location",
+            "key": "wayward-cave-b1f",
+            "label": "Wayward Cave"
+          },
+          {
+            "kind": "item",
+            "key": "bicycle",
+            "label": "Bicycle",
+            "id": 408
+          }
+        ]
+      },
+      {
+        "heading": "2. Gặp Fantina ở Contest Hall",
+        "text": "Giúp cô gái đón lại Buneary ở lối vào thành phố, rồi tới Contest Hall ở phía bắc. Nói chuyện với Fantina trong sảnh để cô trở về Gym. Super Contest và Amity Square là nhánh tùy chọn.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "buneary",
+            "label": "Buneary",
+            "id": 427,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Hearthome Gym",
+        "text": "Dùng đèn soi tìm hình trên ô xanh rồi chọn cửa có cùng hình. Nếu đi nhầm, quay lại và dò hình mới ở phòng hiện tại. Fantina dùng Duskull và Haunter cấp 24, Mismagius cấp 26. Normal và Fighting không đánh trúng Ghost. Dùng Dark khi phù hợp và giữ Pokémon yếu trước Psybeam hoặc Magical Leaf của Mismagius ở ngoài trận. Thắng nhận Relic Badge và TM65 Shadow Claw. Badge cho phép dùng Defog ngoài trận sau khi có HM.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "duskull",
+            "label": "Duskull",
+            "id": 355,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "haunter",
+            "label": "Haunter",
+            "id": 93,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "mismagius",
+            "label": "Mismagius",
+            "id": 429,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "shadow-claw",
+            "label": "Shadow Claw",
+            "id": 115
+          },
+          {
+            "kind": "move",
+            "key": "defog",
+            "label": "Defog",
+            "id": 170
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã qua Cycling Road, nhận các công cụ, gặp Fantina ở Contest Hall và lấy Relic Badge. Bạn có thể để Contest và Wayward Cave lại sau. Tiếp tục theo lối đông Hearthome tới Route 209 và Solaceon trong chương 6."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+      "https://www.serebii.net/platinum/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Solaceon Ruins, Defog và lối tới Veilstone",
+    "description": "Sau khi nhận Relic Badge, hồi phục ở Hearthome, đánh bại Barry tại cổng phía đông rồi theo Route 209 tới Solaceon. Nhân dịp này hãy lấy HM05 Defog để dùng về sau, rồi theo nhánh nam Route 210 hướng tới Veilstone.",
+    "sections": [
+      {
+        "heading": "Mục tiêu và đối thủ",
+        "text": "Sau khi nhận Relic Badge, hồi phục ở Hearthome, đánh bại Barry tại cổng phía đông rồi theo Route 209 tới Solaceon. Nhân dịp này hãy lấy HM05 Defog để dùng về sau, rồi theo nhánh nam Route 210 hướng tới Veilstone.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-209-area",
+            "label": "Route 209"
+          },
+          {
+            "kind": "location",
+            "key": "sinnoh-route-210-south-towards-solaceon-town",
+            "label": "Solaceon Town"
+          },
+          {
+            "kind": "move",
+            "key": "defog",
+            "label": "Defog",
+            "id": 170
+          }
+        ]
+      },
+      {
+        "heading": "1. Route 209 và trận Barry",
+        "text": "Barry luôn mở trận bằng Staravia cấp 25. Nếu bạn chọn Turtwig, ba Pokémon còn lại là Buizel và Roselia cấp 23 cùng Monferno cấp 27. Nếu bạn chọn Chimchar, Barry dùng Roselia và Ponyta cấp 23 cùng Prinplup cấp 27. Nếu bạn chọn Piplup, Barry dùng Buizel và Ponyta cấp 23 cùng Grotle cấp 27. Intimidate của Staravia làm giảm Attack, còn Double Team làm nó khó bị đánh trúng. Nên dùng chiêu Điện đặc biệt sớm. Chuẩn bị chiêu Nước cho Ponyta hoặc Monferno và chiêu Cỏ hoặc Điện cho Prinplup. Thắng trận nhận ₽2.700.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "staravia",
+            "label": "Staravia",
+            "id": 397,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "buizel",
+            "label": "Buizel",
+            "id": 418,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "roselia",
+            "label": "Roselia",
+            "id": 315,
+            "artwork": true
+          },
+          {
+            "kind": "ability",
+            "key": "intimidate",
+            "label": "Intimidate",
+            "id": 19
+          }
+        ]
+      },
+      {
+        "heading": "2. Solaceon Town",
+        "text": "Qua các cây cầu về phía đông rồi vòng lên bắc qua Lost Tower để vào Solaceon. Có thể nhận Good Rod từ người câu cá ở phía tây tuyến. Hồi phục trong thị trấn rồi nói chuyện với người trao ứng dụng Pokémon History cho Pokétch. Day Care và News Press là điểm ghé tùy chọn. Để tới nhà có Seal Case hoặc vào Ruins, tiếp cận các gờ đất từ phía bắc thị trấn và chọn đúng lối trước khi nhảy. Đưa Unown đã bắt cho cậu bé xem để nhận seal theo chữ tương ứng.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "solaceon-ruins-1f",
+            "label": "Solaceon Town / Ruins"
+          },
+          {
+            "kind": "pokemon",
+            "key": "unown",
+            "label": "Unown",
+            "id": 201,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Solaceon Ruins và HM05 Defog",
+        "text": "Vào Ruins từ các gờ đất phía đông. Ở mỗi phòng mới, xác định hướng theo màn hình rồi chọn cầu thang theo thứ tự: trên phải, dưới trái, trên phải, trên trái, trên trái, dưới trái. Nhặt HM05 Defog, Nugget, Mind Plate và Odd Incense ở phòng cuối. Relic Badge đã cho phép Pokémon biết Defog dọn sương ngoài trận. Nên gặp một Unown để đăng ký vào Sinnoh Pokédex. Bắt Unown và tìm đá tiến hóa ẩn trong phòng cụt là tùy chọn.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "solaceon-ruins-b5f",
+            "label": "Solaceon Ruins"
+          },
+          {
+            "kind": "pokemon",
+            "key": "unown",
+            "label": "Unown",
+            "id": 201,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "nugget",
+            "label": "Nugget",
+            "id": 70
+          },
+          {
+            "kind": "item",
+            "key": "mind-plate",
+            "label": "Mind Plate",
+            "id": 299
+          },
+          {
+            "kind": "item",
+            "key": "odd-incense",
+            "label": "Odd Incense",
+            "id": 290
+          },
+          {
+            "kind": "move",
+            "key": "defog",
+            "label": "Defog",
+            "id": 170
+          }
+        ]
+      },
+      {
+        "heading": "4. Lost Tower và Route 210 phía nam",
+        "text": "Có thể rẽ xuống nam Solaceon để khám phá Lost Tower. Nhặt Oval Stone ở tầng 2 và tìm Gastly hoặc Duskull hoang dã. Dùng Defog dọn sương các tầng trên, rồi gặp cả hai bà cụ ở tầng 5 để nhận Cleanse Tag và Spell Tag. Trở lại Solaceon, rời thị trấn về phía bắc rồi theo đường qua cỏ cao tới Café Cabin. Quán bán Moomoo Milk giá ₽500 một chai. Psyduck còn chặn nhánh bắc tới sau sự kiện Pastoria. Rẽ đông gần quán vào Route 215 có mưa, đi tiếp tới cổng tây Veilstone. Chương 7 bắt đầu ở thành phố và dẫn tới trận với Maylene.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "lost-tower-5f",
+            "label": "Lost Tower"
+          },
+          {
+            "kind": "location",
+            "key": "sinnoh-route-210-south-towards-solaceon-town",
+            "label": "Route 210"
+          },
+          {
+            "kind": "item",
+            "key": "cleanse-tag",
+            "label": "Cleanse Tag",
+            "id": 201
+          },
+          {
+            "kind": "item",
+            "key": "spell-tag",
+            "label": "Spell Tag",
+            "id": 235
+          },
+          {
+            "kind": "location",
+            "key": "sinnoh-route-215-area",
+            "label": "Route 215"
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Bắt buộc qua tuyến này: thắng Barry, đi qua Solaceon và tới Veilstone qua nhánh nam Route 210 và Route 215. Nên làm ngay: lấy HM05 Defog và gặp Unown. Tùy chọn: lấy Good Rod, ghé các dịch vụ trong thị trấn và khám phá Lost Tower. Để nhánh Psyduck lại sau."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_7",
+      "https://www.serebii.net/platinum/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "https://www.serebii.net/pokearth/sinnoh/4th/route209.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Veilstone Gym, Maylene và HM02 Fly",
+    "description": "Hồi phục ở Veilstone, giành Cobble Badge rồi giúp trợ lý của Rowan lấy lại Pokédex ở Galactic Warehouse. Nhặt HM02 Fly trước khi lên đường tới Pastoria.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Hồi phục ở Veilstone, giành Cobble Badge rồi giúp trợ lý của Rowan lấy lại Pokédex ở Galactic Warehouse. Nhặt HM02 Fly trước khi lên đường tới Pastoria."
+      },
+      {
+        "heading": "1. Chuẩn bị ở Veilstone",
+        "text": "Từ cổng phía tây, ghé Pokémon Center. Nếu còn chỗ trống trong đội, bạn có thể nhận Porygon cấp 25 ở căn nhà ngay phía bắc Pokémon Center. Department Store bán vật phẩm và TM. Gym nằm ở phía tây nam thành phố.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 137,
+            "key": "porygon",
+            "label": "Porygon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Mở đường trong Gym",
+        "text": "Đẩy bao cát đầu tiên sang phải rồi đi lên qua khe cạnh võ đài đông nam. Đẩy bao kế tiếp lên hai lần, sau đó đẩy bao liền kề lên. Vòng qua chồng lốp ở võ đài đông bắc và đẩy bao phía trên võ đài sang trái hai lần. Đi xuống cạnh hàng ghế rồi sang nửa phía tây. Ở góc tây bắc, đẩy bao cạnh Black Belt cuối xuống một ô rồi sang phải một ô. Đẩy bao ngay phía trên võ đài tây nam theo vòng lên, trái, xuống, phải. Đẩy bao ở góc tây nam lên rồi sang phải. Đi lên giữa hai hàng ghế và đẩy bao phía trên sang phải hai lần để mở cầu thang. Đấu với các Black Belt dọc đường khi mở lối."
+      },
+      {
+        "heading": "3. Đấu Maylene để lấy huy hiệu thứ tư",
+        "text": "Meditite cấp 28 có Pure Power và dùng Fake Out, Rock Tomb, Confusion, Drain Punch. Machoke cấp 29 có Guts và dùng Karate Chop, Strength, Focus Energy, Rock Tomb. Lucario cấp 32 có Steadfast và dùng Drain Punch, Metal Claw, Bone Rush, Force Palm. Chiêu Bay hiệu quả với Meditite và Machoke, nhưng cần đề phòng Rock Tomb. Chiêu Tâm linh là phương án tốt trước Machoke. Dành chiêu Lửa, Đất hoặc Giác đấu cho Lucario. Giữ đủ HP nếu dùng Pokémon hệ Lửa vì Lucario có Bone Rush, và kết thúc sớm để hạn chế hồi máu từ Drain Punch. Thắng trận nhận ₽3.840, Cobble Badge và TM60 Drain Punch. Huy hiệu mở Fly ngoài trận và giúp Pokémon nhận qua trao đổi tới cấp 50 nghe lời.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 307,
+            "key": "meditite",
+            "label": "Meditite",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 67,
+            "key": "machoke",
+            "label": "Machoke",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 448,
+            "key": "lucario",
+            "label": "Lucario",
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "id": 378,
+            "key": "drain-punch",
+            "label": "Drain Punch"
+          }
+        ]
+      },
+      {
+        "heading": "4. Giành lại Pokédex",
+        "text": "Ra khỏi Gym, Lucas hoặc Dawn sẽ nhờ bạn giúp. Hồi phục rồi tới Galactic Warehouse ở phía tây bắc. Đấu cùng trợ lý của Rowan với hai Grunt. Mỗi tên có Zubat cấp 24, một tên dùng thêm Stunky cấp 26 và tên kia dùng Croagunk cấp 26. Dùng chiêu Điện với Zubat, Đất với Stunky và Tâm linh với Croagunk. Tránh Earthquake nếu Pokémon của đồng đội cũng chịu đòn. Sau khi Grunt trả Pokédex, theo Looker vào kho và nhặt HM02 Fly gần cửa. Cửa bên trong vẫn khóa.",
+        "entities": [
+          {
+            "kind": "move",
+            "id": 180,
+            "key": "fly",
+            "label": "Fly"
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy Cobble Badge và TM60, giành lại Pokédex và nhặt HM02 Fly. Nhận Porygon và mua đồ là tùy chọn. Tiếp theo hãy rời Veilstone về phía nam qua Route 214 để tới Pastoria."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_8",
+      "https://www.serebii.net/platinum/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Pastoria, Crasher Wake và SecretPotion",
+    "description": "Theo Route 214 về nam tới Pastoria, thắng Barry và Crasher Wake, sau đó đuổi theo Galactic Grunt để nhận SecretPotion từ Cynthia.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Theo Route 214 về nam tới Pastoria, thắng Barry và Crasher Wake, sau đó đuổi theo Galactic Grunt để nhận SecretPotion từ Cynthia."
+      },
+      {
+        "heading": "1. Từ Veilstone tới Pastoria",
+        "text": "Rời Veilstone về nam, theo Route 214 đến Valor Lakefront. Maniac Tunnel là nhánh tùy chọn trên Route 214. Đi qua khu nghỉ dưỡng ra Route 213 rồi men bãi biển về phía tây tới Pastoria. Nhân viên lễ tân khách sạn có thể hồi phục cả đội. Trên cỏ Route 213 của Platinum có Shellos dạng East Sea cấp 23–26 (45%), Buizel cấp 23 hoặc 25 (35%) và Wingull cấp 24–26 (20%). Dùng Dowsing Machine dò Heart Scale ở bãi biển.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-213-area",
+            "label": "Route 213"
+          }
+        ]
+      },
+      {
+        "heading": "2. Barry và Great Marsh",
+        "text": "Hồi phục trước khi đến gần Gym, nơi Barry thách đấu với tiền thưởng ₽3.600. Staravia cấp 34 mở trận, có Intimidate và Double Team. Nếu chọn Turtwig, bạn gặp Buizel và Roselia cấp 32 cùng Monferno cấp 36. Nếu chọn Chimchar, bạn gặp Ponyta và Roselia cấp 32 cùng Prinplup cấp 36. Nếu chọn Piplup, bạn gặp Buizel và Ponyta cấp 32 cùng Grotle cấp 36. Chiêu Điện đặc biệt hiệu quả với Staravia. Săn Pokémon ở Great Marsh là tùy chọn. Dùng ống nhòm tầng trên xem loài thay đổi theo ngày và cân nhắc bắt Tropius để học Fly."
+      },
+      {
+        "heading": "3. Điều chỉnh mực nước",
+        "text": "Trong Gym, xuống cầu thang đầu tiên, rẽ trái rồi đi lên đến nút vàng. Hạ mực nước, rẽ phải theo hành lang đến nút xanh lá. Đi tiếp qua Sailor và bấm nút xanh dương. Đi qua nút vàng ban đầu, bỏ qua nút này rồi đi về phía phải qua hai Tuber. Bấm nút xanh lá tiếp theo, xuống bậc tới nút vàng. Đi theo lối thấp nhất đến nút xanh dương cuối để mở đường tới Wake."
+      },
+      {
+        "heading": "4. Giành Fen Badge",
+        "text": "Wake mở trận với Gyarados cấp 33 (Brine, Waterfall, Bite, Twister), tiếp theo là Quagsire cấp 34 (Rock Tomb, Water Pulse, Mud Shot, Yawn) và Floatzel cấp 37 (Brine, Ice Fang, Crunch, Aqua Jet) cầm Sitrus Berry. Dùng chiêu Điện đặc biệt với Gyarados để tránh giảm sát thương do Intimidate. Đổi sang chiêu Cỏ khi Quagsire vào sân vì nó miễn nhiễm Điện. Dùng Điện với Floatzel, hoặc đề phòng Ice Fang nếu dùng Pokémon hệ Cỏ. Hồi HP sớm để tránh Brine gây sát thương tăng. Phần thưởng là ₽4.440, Fen Badge và TM55 Brine. Huy hiệu mở Surf ngoài trận sau khi nhận HM03 ở Celestic.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 130,
+            "key": "gyarados",
+            "label": "Gyarados",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 195,
+            "key": "quagsire",
+            "label": "Quagsire",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 419,
+            "key": "floatzel",
+            "label": "Floatzel",
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "id": 196,
+            "key": "brine",
+            "label": "Brine"
+          }
+        ]
+      },
+      {
+        "heading": "5. Đuổi theo Team Galactic",
+        "text": "Sau trận Gym, tới cổng Great Marsh gặp Barry và Wake. Grunt cho nổ bom rồi chạy về Route 213. Đuổi theo về phía đông qua bãi biển và khu nghỉ dưỡng; nói chuyện mỗi khi hắn dừng để hắn chạy tiếp. Hạ Grunt gần Valor Lakefront, sau đó gặp Cynthia để nhận SecretPotion."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã đánh bại Barry và Wake, lấy TM55, đuổi theo và hạ Grunt để nhận SecretPotion. Săn Pokémon ở Great Marsh và khám phá Maniac Tunnel là tùy chọn. Tiếp theo hãy quay lại chỗ Psyduck gần Café Cabin trên Route 210."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_10",
+      "https://www.serebii.net/platinum/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Route 210, Cyrus và Surf",
+    "description": "Dùng thuốc Cynthia đưa để mở nhánh bắc Route 210, giao Old Charm và thắng trận trong Celestic Ruins để nhận HM03 Surf.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Dùng thuốc Cynthia đưa để mở nhánh bắc Route 210, giao Old Charm và thắng trận trong Celestic Ruins để nhận HM03 Surf."
+      },
+      {
+        "heading": "1. Mở lối qua đàn Psyduck",
+        "text": "Quay lại Café Cabin ở phía bắc Solaceon, hoặc từ Veilstone đi về tây qua Route 215. Tương tác với đàn Psyduck để dùng SecretPotion. Cynthia quay lại nhờ bạn chuyển Old Charm cho bà. Đi bộ lên bắc qua cỏ cao và để ý các Ninja Boy ẩn dọc đường."
+      },
+      {
+        "heading": "2. Qua đoạn đường có sương",
+        "text": "Dùng Defog với Relic Badge để nhìn rõ và tránh phải đấu trong sương. Theo đường chính qua các cầu rồi đi về phía tây tới Celestic. Các thanh hẹp dành cho Bicycle là nhánh tùy chọn. Nếu đấu với Zac và Jen, chuẩn bị chiêu Điện cho Gyarados và chiêu Đất cho Raichu. Cả hai đều cấp 36. Hồi phục ở Celestic trước khi vào di tích."
+      },
+      {
+        "heading": "3. Giao Old Charm",
+        "text": "Nói chuyện với bà của Cynthia gần Pokémon Center. Xuống khu di tích và hạ Grunt canh cửa. Hắn dùng Houndour cấp 32 và Golbat cấp 30, thưởng ₽1.200. Trao Old Charm cho bà rồi vào trong xem tranh tường. Trong Platinum, Cyrus xuất hiện và thách đấu tại đây."
+      },
+      {
+        "heading": "4. Đấu Cyrus",
+        "text": "Sneasel cấp 34 dùng Screech, Ice Punch, Slash và Quick Attack. Golbat cấp 34 dùng Air Cutter, Poison Fang, Supersonic và Bite. Murkrow cấp 36 cầm Sitrus Berry và dùng Night Shade, Faint Attack, Drill Peck và Astonish. Dùng Giác đấu cho Sneasel rồi chuyển sang Điện cho hai Pokémon hệ Bay. Chiêu Đá hiệu quả với cả ba. Insomnia giúp Murkrow miễn nhiễm ngủ. Thắng trận nhận ₽6.840 rồi nhận HM03 Surf từ bà của Cynthia. Fen Badge cho phép dùng Surf ngoài trận ngay sau khi dạy chiêu.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 215,
+            "key": "sneasel",
+            "label": "Sneasel",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 42,
+            "key": "golbat",
+            "label": "Golbat",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 198,
+            "key": "murkrow",
+            "label": "Murkrow",
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "id": 225,
+            "key": "surf",
+            "label": "Surf"
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã mở đường qua Psyduck, giao Old Charm, thắng Cyrus và dạy Surf cho Pokémon phù hợp. Nhánh tùy chọn: dùng Surf ra sau Valley Windworks lấy TM24 Thunderbolt. Tiếp theo rời Jubilife về phía tây, băng qua Route 218 để tới Canalave."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_11"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Canalave, Iron Island và Mine Badge",
+    "description": "Dùng Surf qua Route 218, lấy HM04 Strength ở Iron Island, đánh bại Byron rồi dự cuộc họp ở Canalave Library.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Dùng Surf qua Route 218, lấy HM04 Strength ở Iron Island, đánh bại Byron rồi dự cuộc họp ở Canalave Library."
+      },
+      {
+        "heading": "1. Tới thành phố cảng",
+        "text": "Rời Jubilife qua cổng tây, dùng Surf băng qua Route 218 rồi vào Canalave. Hồi phục trước khi qua cầu vì Barry chặn bạn tại đó. Barry mở trận bằng Staraptor cấp 36 và có Heracross cấp 37. Nếu chọn Turtwig, bạn gặp thêm Floatzel và Roserade cấp 35 cùng Infernape cấp 38. Nếu chọn Chimchar, bạn gặp Rapidash và Roserade cấp 35 cùng Empoleon cấp 38. Nếu chọn Piplup, bạn gặp Floatzel và Rapidash cấp 35 cùng Torterra cấp 38. Dùng Điện cho Staraptor và Bay cho Heracross. Thắng trận nhận ₽3.800."
+      },
+      {
+        "heading": "2. Đi tàu tới Iron Island",
+        "text": "Gặp thủy thủ ở bến phía tây thành phố để đi Iron Island. Nói chuyện với Riley trước cửa mỏ để lấy HM04 Strength. Bạn có thể quay lại Canalave ngay. Nếu muốn lấy trứng Riolu, vào hang, xuống cầu thang bên phải rồi lần theo các thang nâng đến tầng có Riley. Cùng Riley và Lucario đánh các Galactic Grunt chặn lối ra. Chừa một ô trong đội để nhận trứng. Trong mỏ cũng có Onix và Steelix hoang dã."
+      },
+      {
+        "heading": "3. Qua các thang nâng và đấu Byron",
+        "text": "Ở tầng 1, chọn thang nâng phía đông nhất trong nhóm bốn thang. Lên tầng 2 rồi dùng thang phía nam đi xuống, sau đó dùng thang tiếp theo đi lên. Băng qua bằng bệ trượt và dùng thang cố định để lên tầng 3. Trượt lên phía bắc, chọn bệ phía bắc trong cặp bệ cạnh nhau rồi theo lối qua tầng 2 về đầu phía bắc tầng 1. Thang viền đỏ đưa bạn lên gặp Byron. Byron dùng Magneton cấp 37, Steelix cấp 38 và Bastiodon cấp 41. Chiêu Đất hiệu quả với cả ba, đặc biệt với Magneton và Bastiodon. Chiêu Nước hoặc Lửa đặc biệt giúp vượt Defense cao của Steelix. Bastiodon có Iron Defense để tăng Defense và Stone Edge đe dọa Pokémon hệ Lửa. Thắng trận nhận ₽4.920, TM91 Flash Cannon và Mine Badge. Từ đây dùng được Strength ngoài trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 82,
+            "key": "magneton",
+            "label": "Magneton",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 208,
+            "key": "steelix",
+            "label": "Steelix",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 411,
+            "key": "bastiodon",
+            "label": "Bastiodon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy Strength, thắng Byron rồi cùng Barry lên tầng trên Canalave Library. Sau vụ nổ, cuộc họp với Rowan và trợ lý dẫn tới nhiệm vụ ở các hồ. Tiếp theo quay lại Valor Lakefront."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_13"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Khủng hoảng ba hồ và Icicle Badge",
+    "description": "Điều tra Lake Valor và Lake Verity, nhặt HM08 Rock Climb ở Route 217 rồi đánh bại Candice để tới Lake Acuity.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Điều tra Lake Valor và Lake Verity, nhặt HM08 Rock Climb ở Route 217 rồi đánh bại Candice để tới Lake Acuity."
+      },
+      {
+        "heading": "1. Ứng cứu tại các hồ",
+        "text": "Về Valor Lakefront, xuống đáy hồ đã cạn. Đi vòng qua Magikarp mắc cạn để tới hang giữa hồ và đánh bại Saturn. Hắn dùng Golbat cấp 38, Bronzor cấp 38 và Toxicroak cấp 40. Dùng Fly về Twinleaf rồi đi bộ về bắc tới Lake Verity. Đánh Mars gần Rowan và trợ lý. Mars dùng Golbat cấp 38, Bronzor cấp 38 và Purugly cấp 40. Tâm linh đặc biệt hiệu quả với Toxicroak, còn Giác đấu hiệu quả với Purugly."
+      },
+      {
+        "heading": "2. Lên phía bắc lấy Rock Climb",
+        "text": "Từ Eterna theo Route 211 về phía đông vào Mt. Coronet. Dùng Strength mở đường vào nhánh bắc. Theo hang lên Route 216, rẽ tây rồi tiếp tục qua tuyết dày ở Route 217. Tìm HM08 Rock Climb sau căn nhà lẻ ở phía tây Route 217. Tiếp tục lên Acuity Lakefront rồi rẽ đông tới Snowpoint. Trong Platinum, vách đá vào hồ Acuity cần Rock Climb ngoài trận, vì vậy hãy thắng Gym trước."
+      },
+      {
+        "heading": "3. Phá cầu tuyết và thắng Candice",
+        "text": "Trượt từ các lối dốc dài để có đủ đà phá các quả cầu tuyết chắn giữa Gym. Dọn hàng chắn ở giữa từ các lối bên, rồi quay lại đường trung tâm. Candice dùng Sneasel cấp 40, Piloswine cấp 40, Abomasnow cấp 42 và Froslass cấp 44. Dùng Giác đấu cho Sneasel nhưng đề phòng Aerial Ace. Dùng Nước cho Piloswine và Lửa cho Abomasnow. Snow Warning của Abomasnow giúp Froslass né đòn nhờ Snow Cloak và dùng Blizzard chính xác trong mưa đá. Có thể đổi thời tiết hoặc dùng đòn mạnh để sớm hạ Froslass. Phần thưởng là Icicle Badge và TM72 Avalanche.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 215,
+            "key": "sneasel",
+            "label": "Sneasel",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 221,
+            "key": "piloswine",
+            "label": "Piloswine",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 460,
+            "key": "abomasnow",
+            "label": "Abomasnow",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 478,
+            "key": "froslass",
+            "label": "Froslass",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã hạ Saturn và Mars, nhặt Rock Climb và lấy Icicle Badge. Dạy Rock Climb, leo vách ở Acuity Lakefront rồi xem sự kiện Barry và Jupiter. Tiếp theo tới Galactic Warehouse ở Veilstone."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Galactic HQ, Spear Pillar và Distortion World",
+    "description": "Giải phóng các Pokémon bảo hộ hồ, chặn Cyrus trên Mt. Coronet rồi đối mặt Giratina tại Distortion World.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Giải phóng các Pokémon bảo hộ hồ, chặn Cyrus trên Mt. Coronet rồi đối mặt Giratina tại Distortion World."
+      },
+      {
+        "heading": "1. Đột nhập Galactic HQ",
+        "text": "Nói chuyện với Grunt trước tổng bộ ở đông bắc Veilstone rồi gặp Looker tại nhà kho. Looker mở cửa khóa. Theo hành lang hầm, dùng các ô dịch chuyển và cầu thang để tìm Galactic Key ở khu kho dưới đất. Ra ngoài, vào cửa chính tổng bộ và mở chốt. Theo đường dịch chuyển qua nơi Cyrus diễn thuyết và khu nghỉ đến văn phòng. Thắng Cyrus để nhận Master Ball rồi tới phòng thí nghiệm. Hạ Golbat cấp 42, Bronzor cấp 42 và Toxicroak cấp 44 của Saturn bằng Điện, Lửa và Tâm linh tương ứng. Bấm nút giải phóng các Pokémon bảo hộ."
+      },
+      {
+        "heading": "2. Lên Spear Pillar",
+        "text": "Mang Surf, Strength, Rock Smash và Rock Climb. Vào Mt. Coronet từ Route 207, dùng Surf qua hồ trong hang rồi leo vách. Theo các lối đi lên, luân phiên qua sườn núi có tuyết và các hang, cho tới khi qua nhóm Grunt cuối ở Spear Pillar. Đấu Mars và Jupiter cùng Barry. Barry hồi phục đội bạn sau trận. Khi Giratina ngắt kế hoạch của Cyrus và các Pokémon bảo hộ lao vào cổng, hãy theo Cynthia."
+      },
+      {
+        "heading": "3. Giải đố Distortion World",
+        "text": "Theo Cynthia lên các bệ di động và bước lên ô nhô để kích hoạt bệ. Lần theo các Pokémon bảo hộ xuống sâu hơn. Dùng Strength đẩy ba tảng đá xuống tầng dưới, rồi đẩy từng tảng vào lỗ mà Pokémon bảo hộ đứng cạnh. Sau khi đặt đủ đá, gặp Cynthia phía nam thang nâng và dùng bệ mới để xuống tiếp."
+      },
+      {
+        "heading": "4. Chặn Cyrus và đối mặt Giratina",
+        "text": "Cyrus có Houndoom cấp 45, Crobat và Gyarados cấp 46, Honchkrow cấp 47 và Weavile cấp 48. Dùng Đất cho Houndoom, Điện cho các Pokémon hệ Bay và Giác đấu cho Weavile. Đề phòng Thunder Fang của Houndoom, Earthquake của Gyarados và Heat Wave của Honchkrow. Thắng nhận ₽8.640. Hồi phục với Cynthia và lưu trước khi gặp Giratina Origin Forme cấp 47. Nếu muốn bắt, hạ HP rồi gây ngủ hoặc tê liệt. Giratina miễn nhiễm chiêu Thường và Giác đấu. Đánh bại Giratina cũng đưa cốt truyện đi tiếp.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 169,
+            "key": "crobat",
+            "label": "Crobat",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 461,
+            "key": "weavile",
+            "label": "Weavile",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 487,
+            "key": "giratina-altered",
+            "label": "Giratina",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã giải phóng các Pokémon bảo hộ, hạ Cyrus và xử lý trận Giratina. Ra cổng tới Sendoff Spring, sau đó báo Rowan ở Sandgem trước khi đi Route 222 tới Sunyshore."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Sunyshore, Victory Road và Pokémon League",
+    "description": "Giành Beacon Badge, dùng HM07 vượt thác rồi đánh bại Elite Four và Cynthia.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Giành Beacon Badge, dùng HM07 vượt thác rồi đánh bại Elite Four và Cynthia."
+      },
+      {
+        "heading": "1. Mở Sunyshore Gym",
+        "text": "Sau khi báo Rowan, trở lại Valor Lakefront và đi về đông qua Route 222. Gặp Flint ở Sunyshore, tìm Volkner tại Vista Lighthouse phía đông nam rồi quay lại Gym. Bấm các nút màu để xoay lối đi dạng bánh răng. Căn lối xoay thẳng với bệ cố định tiếp theo trước khi bước qua và đi hết ba phòng."
+      },
+      {
+        "heading": "2. Giành Beacon Badge",
+        "text": "Volkner dùng Jolteon và Raichu cấp 46, Luxray cấp 48, Electivire cấp 50. Cả bốn yếu trước Đất. Ice Fang của Luxray đặc biệt nguy hiểm với Torterra và các Pokémon yếu Băng tương tự. Tránh dùng Điện lên Jolteon và Electivire vì Volt Absorb và Motor Drive. Thắng nhận ₽6.000, Beacon Badge và TM57 Charge Beam. Gặp Jasmine ở bãi biển phía bắc để lấy HM07 Waterfall."
+      },
+      {
+        "heading": "3. Qua Victory Road",
+        "text": "Dùng Surf lên bắc qua Route 223 rồi dùng Waterfall để lên cửa nam League. Hồi phục và mang Surf, Waterfall, Rock Climb, Strength, Rock Smash. Từ cửa hang, qua cầu rồi leo xuống vách. Theo các lối phía trên đến phần đẩy và đập đá, sau đó dùng Surf và Waterfall trong hang dưới. Quay lên tầng chính và leo vách cuối để ra cửa bắc. Nhánh Route 224 có thể để sau khi thắng League."
+      },
+      {
+        "heading": "4. Đấu Elite Four",
+        "text": "Hồi phục và mua đồ trước khi kiểm huy hiệu. Aaron mở trận với Yanmega cấp 49, kết thúc bằng Drapion cấp 53. Dùng Lửa với Scizor và Đất với Drapion. Rhyperior cấp 55 của Bertha rất yếu trước Nước và Cỏ. Dùng Cỏ cho Whiscash và Băng cho Gliscor. Đội toàn hệ Lửa của Flint kết thúc với Magmortar cấp 57. Dùng Nước hoặc Đất và đề phòng Thunderbolt. Gặp Lucian, chuẩn bị chiêu Bóng tối hoặc Ma, đồng thời có phương án riêng cho Gallade cấp 59 vì chiêu Giác đấu của nó khắc chế Pokémon hệ Bóng tối."
+      },
+      {
+        "heading": "5. Thắng Cynthia",
+        "text": "Dùng đòn trung tính mạnh cho Spiritomb, Lửa hoặc Bay cho Roserade, Điện cho Togekiss và Milotic, Đất hoặc Lửa cho Lucario. Milotic có thể phản sát thương đặc biệt bằng Mirror Coat và dùng Ice Beam chống Pokémon hệ Cỏ. Dành chiêu Băng đáng tin cậy cho Garchomp cấp 62 có Earthquake, Dragon Rush, Flamethrower và Giga Impact. Hồi phục giữa các phòng. Thắng rồi đăng ký đội vào Hall of Fame.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 405,
+            "key": "luxray",
+            "label": "Luxray",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 466,
+            "key": "electivire",
+            "label": "Electivire",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 445,
+            "key": "garchomp",
+            "label": "Garchomp",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy Beacon Badge và Waterfall, qua Victory Road và vào Hall of Fame. Tiếp theo, kiểm tra Sinnoh Pokédex để mở các cuộc gặp hậu truyện."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_20"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "National Pokédex và Pokémon huyền thoại Sinnoh",
+    "description": "Hoàn tất danh sách đã gặp của Sinnoh rồi dùng National Pokédex để mở các nhiệm vụ huyền thoại còn lại.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Hoàn tất danh sách đã gặp của Sinnoh rồi dùng National Pokédex để mở các nhiệm vụ huyền thoại còn lại."
+      },
+      {
+        "heading": "1. Nâng cấp Pokédex",
+        "text": "Kiểm tra các mục còn thiếu trong 210 loài Sinnoh. Chỉ cần gặp hoặc nhìn thấy. Xem lại các trainer đã bỏ qua và gặp Unown tại Solaceon Ruins nếu còn thiếu. Khi đủ, gặp Rowan ở Sandgem để Oak nâng cấp Pokédex."
+      },
+      {
+        "heading": "2. Trở lại ba hồ",
+        "text": "Dùng Surf tới hang giữa Lake Acuity và Lake Valor để gặp Uxie và Azelf cấp 50. Tới hang Lake Verity và nói chuyện với Mesprit để nó bắt đầu đi lang thang ở cấp 50. Theo dõi bằng Marking Map. Đi bộ qua ranh giới giữa hai tuyến rồi kiểm tra bản đồ trước khi tìm trong cỏ trên tuyến có Mesprit. Chiêu hoặc Ability giữ đối thủ trong trận giúp bắt dễ hơn."
+      },
+      {
+        "heading": "3. Trở lại Mt. Coronet",
+        "text": "Gặp bà của Cynthia ở Celestic. Trong phần trên Mt. Coronet, dùng Waterfall đến hang chứa Adamant Orb và Lustrous Orb. Trở lại Spear Pillar. Khi mang cả hai orb, vào cổng xanh gặp Dialga cấp 70, rời khu vực rồi quay lại để gặp Palkia cấp 70 ở cổng hồng. Lưu trước từng trận. Muốn lấy Griseous Orb, vào Turnback Cave từ Sendoff Spring, tìm ba trụ trước khi đi qua 30 phòng, rồi qua cổng cuối để khám phá nhánh Distortion World. Nếu chưa bắt Giratina trong cốt truyện, hãy tìm nó tại Turnback Cave sau League."
+      },
+      {
+        "heading": "4. Mở các nhiệm vụ Pokémon lang thang",
+        "text": "Tại Canalave, thăm con của thủy thủ đang bị bệnh rồi đi tàu tới Fullmoon Island. Cresselia rời đi và để lại Lunar Wing. Đem vật phẩm về chữa cho đứa trẻ rồi theo dõi Cresselia cấp 50. Ghé Pal Park trước khi đến gặp Oak ở Eterna để Articuno, Zapdos và Moltres cấp 60 bắt đầu đi lang thang. Lưu trước khi bắt đầu và chuẩn bị nhiều bóng. Mang Regirock, Regice và Registeel tới đáy Snowpoint Temple để gặp Regigigas cấp 1. Các hang của bộ ba ở Platinum cần Regigigas sự kiện; có thể chuyển hoặc trao đổi bộ ba hợp lệ nếu thiếu Pokémon sự kiện.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 483,
+            "key": "dialga",
+            "label": "Dialga",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 484,
+            "key": "palkia",
+            "label": "Palkia",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 488,
+            "key": "cresselia",
+            "label": "Cresselia",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã nâng cấp Pokédex và chọn các nhiệm vụ huyền thoại muốn làm. Tiếp theo, đến Fight Area để khám phá Battle Frontier và tuyến dẫn tới Heatran."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_21",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_23"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Battle Zone, Stark Mountain và Battle Frontier",
+    "description": "Đến Battle Zone, hoàn tất nhiệm vụ Stark Mountain với Buck rồi chọn thử thách Battle Frontier.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đến Battle Zone, hoàn tất nhiệm vụ Stark Mountain với Buck rồi chọn thử thách Battle Frontier."
+      },
+      {
+        "heading": "1. Tới Fight Area",
+        "text": "Sau League, đi phà từ Snowpoint. Cùng Barry đấu Flint và Volkner ở lối vào Frontier. Nhận Super Rod từ người câu cá gần lối phía bắc. Khi có National Pokédex, theo Route 225 lên Survival Area, đi về đông qua Route 226, dùng Surf qua vùng nước rồi rẽ bắc vào Route 227."
+      },
+      {
+        "heading": "2. Hoàn thành Stark Mountain",
+        "text": "Mang Strength và Rock Smash. Leo Route 227, theo các gờ đá vào núi rồi đi sâu tới chỗ Buck để đồng hành. Vòng theo lối đi quanh khu nhiều tảng đá, dọn đá chắn cần thiết và tới phòng trong cùng. Xem Looker chặn Charon rồi trở lại gặp Buck ở Survival Area. Từ đây mở Battleground và các trận League mạnh hơn. Quay lại phòng trong cùng, lưu trước khi gặp Heatran cấp 50. Dùng chiêu Nước vừa sức để hạ HP, hoặc gây trạng thái và dùng đòn nhẹ hơn nếu có nguy cơ hạ gục."
+      },
+      {
+        "heading": "3. Chọn thể thức Frontier",
+        "text": "Tower đấu liên tiếp theo luật thông thường, Factory cho thuê Pokémon, Hall dùng một Pokémon đấu theo từng hệ, Arcade quay hiệu ứng và Castle yêu cầu quản lý Castle Points để hồi phục hoặc dùng dịch vụ. Khi thử Tower đấu đơn, chọn ba Pokémon bù điểm yếu cho nhau và chia vật phẩm phù hợp. Gặp Palmer ở mốc thắng 21 và 49. Dùng BP đổi thưởng hoặc học chiêu từ Move Tutor."
+      },
+      {
+        "heading": "4. Khám phá các tuyến còn lại",
+        "text": "Từ Route 226, đi về nam qua Route 228 và 229 tới Resort Area để trang trí Villa. Dùng Super Rod ở hồ để gặp Magikarp từ cấp 1 tới 100. Dùng Surf trên Route 230 để trở lại Fight Area từ Route 229.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 485,
+            "key": "heatran",
+            "label": "Heatran",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 129,
+            "key": "magikarp",
+            "label": "Magikarp",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 488,
+            "key": "cresselia",
+            "label": "Cresselia",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã mở các tuyến Battle Zone, xong nhiệm vụ Buck và có thể chọn bắt Heatran hoặc thử chuỗi thắng Frontier. Dùng chương sau để rà HM và các hoạt động đã bỏ qua."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_24",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_25",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_26"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "HM, trao đổi và các tuyến phụ Sinnoh",
+    "description": "Rà lại các mốc mở HM và chuẩn bị đội phù hợp để khám phá phần tùy chọn.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Rà lại các mốc mở HM và chuẩn bị đội phù hợp để khám phá phần tùy chọn."
+      },
+      {
+        "heading": "1. Rà đủ tám HM",
+        "text": "HM01 Cut do Cynthia trao ở Eterna, cần Forest Badge. HM02 Fly ở Galactic Warehouse, cần Cobble Badge. HM03 Surf do bà của Cynthia trao tại Celestic, cần Fen Badge. HM04 Strength do Riley trao ở Iron Island, cần Mine Badge. HM05 Defog ở Solaceon Ruins, cần Relic Badge. HM06 Rock Smash do Hiker ở Oreburgh Gate trao, cần Coal Badge. HM07 Waterfall do Jasmine trao ở Sunyshore sau Beacon Badge. HM08 Rock Climb ở sau nhà trên Route 217, cần Icicle Badge. Move Deleter ở Canalave, ngay phía bắc Poké Mart."
+      },
+      {
+        "heading": "2. Gặp Pokémon tùy chọn",
+        "text": "Sau khi trời tối, dùng Cut để vào Old Chateau trong Eterna Forest rồi kiểm tra TV tầng trên để gặp Rotom cấp 20. Muốn gặp Spiritomb, đặt Odd Keystone tại Hallowed Tower trên Route 209 rồi tích đủ 32 lượt tương tác với người chơi trong Underground. Nói chuyện với NPC bán hàng không tính. Về tháp để gặp Spiritomb cấp 25. Có thể quay lại các hang và vùng nước với Surf, Waterfall để khám phá thêm."
+      },
+      {
+        "heading": "3. Trao đổi với người dân",
+        "text": "Một người ở Oreburgh đổi Abra lấy Machop. Ở Eterna, đổi Buizel lấy Chatot. Ở Snowpoint, đổi Medicham lấy Haunter. Haunter này cầm Everstone nên vẫn ở dạng Haunter khi nhận. Các cuộc trao đổi đều tùy chọn."
+      },
+      {
+        "heading": "4. Thăm bờ biển phía đông",
+        "text": "Sau League và khi có National Pokédex, vào nhánh đông Victory Road rồi hộ tống Marley qua hang dưới. Đi tiếp đến Route 224 để gặp Pokémon và nhặt đồ. Cuối tuyến có nhánh khóa theo sự kiện. Hai vật phẩm sự kiện gốc Oak’s Letter và Member Card lần lượt mở nhiệm vụ Shaymin và Darkrai. Những nhiệm vụ này phụ thuộc vào dữ liệu lưu đã có vật phẩm.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 442,
+            "key": "spiritomb",
+            "label": "Spiritomb",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 479,
+            "key": "rotom",
+            "label": "Rotom",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 201,
+            "key": "unown",
+            "label": "Unown",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Kiểm các HM cần thiết cho điểm bạn muốn tới. Có thể tự chọn các cuộc bắt, trao đổi hay tuyến phụ. Pokémon League, Battle Zone và các cuộc săn huyền thoại chính nằm ở chương 13–15."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_23"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

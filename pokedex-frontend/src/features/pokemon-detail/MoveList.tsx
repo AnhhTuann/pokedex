@@ -4,15 +4,19 @@ import { getTypeBadgeStyle } from '../../lib/utils';
 import { detailName, usePokeResource, type DetailMove, type PokemonMetadata } from './detailData';
 import styles from '../../styles/features/PokemonDetailDialog.module.scss';
 
+const GET_LEARNSET_VERSIONS = gql`
+  query GetLearnsetVersions($id: Int!) { pokemonLearnsetVersions(id: $id) }
+`;
 const GET_VERSIONED_LEARNSET = gql`
   query GetVersionedLearnset($id: Int!, $version: String!) {
     pokemonLearnset(id: $id, version: $version) {
-      name learnMethod levelLearnedAt sourceOrder
+      name learnMethod levelLearnedAt sourceOrder enhancementLevel
+      versionProperties { type damageClass power accuracy pp priority effectSourceId effectChance categoryRule versionGroup }
     }
   }
 `;
 
-const methods: Record<string, string> = { 'level-up': 'Level up', tm: 'TM', hm: 'HM', machine: 'TM / HM', egg: 'Egg', tutor: 'Tutor' };
+const methods: Record<string, string> = { 'level-up': 'Level up', tm: 'TM', hm: 'HM', tr: 'TR', machine: 'Machine', egg: 'Egg', tutor: 'Tutor' };
 
 export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions, version, onVersion }: {
   pokemonId: number;
@@ -29,6 +33,7 @@ export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions
   const stored = useQuery<{ pokemonLearnset: DetailMove[] | null }>(GET_VERSIONED_LEARNSET, {
     variables: { id: pokemonId, version: selected }, skip: !selected,
   });
+  const available = useQuery<{ pokemonLearnsetVersions: string[] }>(GET_LEARNSET_VERSIONS, { variables: { id: pokemonId } });
   const recordedMoves = selected ? stored.data?.pokemonLearnset : null;
   const versionResource = usePokeResource<{ version_group: { name: string } }>(
     selected && !recordedMoves ? `version/${encodeURIComponent(selected)}/` : undefined,
@@ -42,14 +47,14 @@ export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions
     return metadata.moves.flatMap(({ move, version_group_details }) =>
       [...new Map(version_group_details.filter(entry => !group || entry.version_group.name === group)
         .map(entry => [`${entry.move_learn_method.name}:${entry.level_learned_at}`, entry])).values()].map(entry => ({
-        ...details.get(move.name),
+        ...(selected ? {} : details.get(move.name)),
         name: move.name,
         learnMethod: entry.move_learn_method.name,
         levelLearnedAt: entry.level_learned_at,
       })),
     );
   }, [group, metadata, moves, selected, recordedMoves]);
-  const choices = [...new Set([...versions, ...(selected ? [selected] : [])])].filter(value => value !== 'ALL');
+  const choices = [...new Set([...versions, ...(available.data?.pokemonLearnsetVersions ?? []), ...(selected ? [selected] : [])])].filter(value => value !== 'ALL');
   const availableMethods = [...new Set(versionMoves.flatMap(move => move.learnMethod ? [move.learnMethod] : []))];
   const method = availableMethods.includes(filter) ? filter : '';
   const shown = versionMoves.filter(move =>
@@ -84,7 +89,9 @@ export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions
           <table className={styles.movesTable}>
             <thead><tr>{['Move', 'Type', 'Category', 'Power', 'Acc.', 'PP'].map(label => <th key={label} scope="col">{label}</th>)}</tr></thead>
             <tbody>
-              {shown.map((move, index) => (
+              {shown.map((move, index) => {
+                const stats = selected ? move.versionProperties : move;
+                return (
                 <tr key={`${move.name}-${move.learnMethod}-${move.levelLearnedAt}-${index}`}>
                   <td>
                     {move.description || move.effect ? (
@@ -94,17 +101,18 @@ export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions
                         {move.effect && move.effect !== move.description && <p>{move.effect}</p>}
                       </details>
                     ) : <strong>{detailName(move.name)}</strong>}
-                    {move.learnMethod && <small>{methods[move.learnMethod] ?? detailName(move.learnMethod)}{move.learnMethod === 'level-up' && move.levelLearnedAt != null && ` · Lv. ${move.levelLearnedAt}`}</small>}
+                    {move.learnMethod && <small>{methods[move.learnMethod] ?? detailName(move.learnMethod)}{move.learnMethod === 'level-up' && move.levelLearnedAt != null && ` · Lv. ${move.levelLearnedAt}`}{move.enhancementLevel != null && ` · Enhancement Lv. ${move.enhancementLevel}`}</small>}
                   </td>
-                  <td>{move.type ? <span className={styles.badge} style={getTypeBadgeStyle(move.type)}>{move.type}</span> : '—'}</td>
-                  <td>{move.damageClass ? detailName(move.damageClass) : '—'}</td>
-                  <td>{move.power ?? '—'}</td><td>{move.accuracy ?? '—'}</td><td>{move.pp ?? '—'}</td>
+                  <td>{stats?.type ? <span className={styles.badge} style={getTypeBadgeStyle(stats.type)}>{stats.type}</span> : '—'}</td>
+                  <td>{stats?.damageClass ? detailName(stats.damageClass) : '—'}</td>
+                  <td>{stats?.power ?? '—'}</td><td>{stats?.accuracy ?? '—'}</td><td>{stats?.pp ?? '—'}</td>
                 </tr>
-              ))}
+                );
+              })}
             </tbody>
           </table>
         </div>
-      ) : <p className={styles.muted}>No moves match the current selection.</p>}
+      ) : <p className={styles.muted}>{selected && !versionMoves.length ? 'No learnset entries are recorded for this Pokémon and game selection.' : 'No moves match the current selection.'}</p>}
     </section>
   );
 }

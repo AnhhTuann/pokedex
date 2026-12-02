@@ -1,0 +1,120 @@
+[
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "New Bark Town và Mystery Egg",
+    "description": "Chọn Pokémon khởi đầu, tới gặp Mr. Pokémon ở Route 30 rồi mang Mystery Egg về cho Elm.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Chọn Pokémon khởi đầu, tới gặp Mr. Pokémon ở Route 30 rồi mang Mystery Egg về cho Elm."
+      },
+      {
+        "heading": "1. Bắt đầu ở phòng thí nghiệm Elm",
+        "text": "Nhận Pokégear từ mẹ rồi đến phòng thí nghiệm Elm ở tây bắc New Bark Town. Cả ba Pokémon đều cấp 5. Chọn Chikorita hệ Cỏ, Cyndaquil hệ Lửa hoặc Totodile hệ Nước. Trong các bản DS này, Pokémon đầu đội có thể đi theo bạn. Rời thị trấn về phía tây qua Route 29.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "chikorita",
+            "label": "Chikorita",
+            "id": 152,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "cyndaquil",
+            "label": "Cyndaquil",
+            "id": 155,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "totodile",
+            "label": "Totodile",
+            "id": 158,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Đi bộ đến Cherrygrove",
+        "text": "Đi về tây theo đường qua cỏ. Có thể gặp Pidgey vào ban ngày và Hoothoot vào ban đêm. Sentret là lựa chọn ban ngày sau khi có Poké Ball. Nhận lời tham quan Cherrygrove để lấy Running Shoes. Hồi phục ở Pokémon Center rồi rời thành phố về phía bắc tới Route 30. Người hướng dẫn trao Map Card khi bạn ra khỏi thành phố."
+      },
+      {
+        "heading": "3. Đến nhà Mr. Pokémon",
+        "text": "Ghé căn nhà đầu tiên trên Route 30 để lấy Apricorn Box. Đi lên bắc theo nhánh đông, qua đoạn hai trainer đang chặn nhánh tây. Tại nhà Mr. Pokémon, nhận Mystery Egg và lấy Pokédex từ Oak. Elm gọi khi bạn ra ngoài. Quay xuống Cherrygrove, hồi phục rồi chuẩn bị đấu trước khi đi về phía tây."
+      },
+      {
+        "heading": "4. Đấu đối thủ và giao trứng",
+        "text": "Đối thủ dùng một Pokémon khởi đầu cấp 5 có lợi thế hệ. Chọn Chikorita sẽ gặp Cyndaquil, chọn Cyndaquil sẽ gặp Totodile, chọn Totodile sẽ gặp Chikorita. Dùng Tackle hoặc Scratch để gây sát thương và dùng Potion nếu cần. Thắng nhận ₽500. Về phòng thí nghiệm Elm, cho cảnh sát biết tên đối thủ rồi giao Mystery Egg cho Elm. Có thể nhờ mẹ giữ lại một phần tiền thưởng."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã chọn starter, lấy Pokédex, thắng đối thủ và giao Mystery Egg. Trên Route 29, Lyra hoặc Ethan sẽ chỉ cách bắt và trao năm Poké Ball. Quay lại Route 30, lấy nhánh tây đã mở để đến Route 31 và Violet City ở chương 2."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_1",
+      "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Violet City, Sprout Tower và Falkner",
+    "description": "Tới Violet City, thắng Elder Li rồi giành Zephyr Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Tới Violet City, thắng Elder Li rồi giành Zephyr Badge."
+      },
+      {
+        "heading": "1. Qua Route 30 và 31",
+        "text": "Chọn nhánh tây Route 30 và đấu các trainer khi đi lên dốc. Tới Route 31, rẽ tây qua cửa Dark Cave để tới cổng Violet. Dark Cave là nhánh tùy chọn. Có thể bắt Bellsprout trên cỏ để đổi lấy Onix tại một nhà ở Violet City.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "bellsprout",
+            "label": "Bellsprout",
+            "id": 69,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "pidgeotto",
+            "label": "Pidgeotto",
+            "id": 17,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Leo Sprout Tower",
+        "text": "Từ thành phố đi về bắc qua các cầu. Lần theo các cầu thang đổi phía và đấu các Sage đến tầng trên cùng. Sau khi đối thủ rời đi, đấu Elder Li. Ông dùng hai Bellsprout cấp 7 có Vine Whip, Growth và một Hoothoot cấp 10 có Hypnosis, Peck, Growl. Dùng Lửa hoặc Bay cho Bellsprout và Đá cho Hoothoot. Thắng nhận ₽1.200 và TM70 Flash. Nhặt Escape Rope gần ông. Gastly xuất hiện trong tháp vào ban đêm."
+      },
+      {
+        "heading": "3. Thách đấu Falkner",
+        "text": "Hồi phục rồi dùng thang nâng trong Gym. Đi lối giữa để đấu hai Bird Keeper hoặc theo lối trong suốt bên hông thẳng tới Falkner. Pidgey cấp 9 dùng Tackle và Sand-Attack. Pidgeotto cấp 13 dùng Tackle, Gust và Roost. Rock Throw của Onix là lựa chọn tốt. Tấn công liên tục để hạn chế hồi máu từ Roost và đề phòng Gust nếu chọn Chikorita. Thắng nhận ₽1.560, Zephyr Badge và TM51 Roost. Huy hiệu mở Rock Smash ngoài trận khi đã có chiêu."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã thắng Li và Falkner, rồi nhận cuộc gọi của Elm. Chừa một ô trong đội và nhận trứng từ trợ lý tại Poké Mart. Mang theo trứng khi đi bộ để nở Togepi. Tiếp theo đi về nam theo Route 32 tới Union Cave và Azalea."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_3",
+      "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

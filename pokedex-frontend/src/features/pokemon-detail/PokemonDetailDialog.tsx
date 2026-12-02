@@ -137,9 +137,9 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
   }
 
   const tabs: Tab[] = ['Overview'];
-  if (evolutions.length > 1) tabs.push('Evolution');
+  if (evolutions.length > 1 || pokemon.evolutionConditions?.length) tabs.push('Evolution');
   if (pokemon.moves?.length || metadata.data?.moves.length) tabs.push('Moves');
-  if (pokemon.locations?.length || pokemon.gameVersions?.length) tabs.push('Locations');
+  tabs.push('Locations');
   if (forms.length) tabs.push('Forms');
   const active = tabs.includes(tab) ? tab : 'Overview';
 
@@ -224,7 +224,7 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
             {active === 'Evolution' && <EvolutionChain conditions={pokemon.evolutionConditions} evolutions={evolutions} speciesId={speciesId} currentId={pokemon.id} shiny={shiny} onSelect={onSelect} />}
             {active === 'Moves' && <MoveList pokemonId={publicId} moves={pokemon.moves ?? []} metadata={metadata.data} metadataLoading={metadata.loading}
               versions={pokemon.gameVersions ?? []} version={version} onVersion={onVersion} />}
-            {active === 'Locations' && <LocationList id={sourceId} locations={pokemon.locations ?? []} versions={pokemon.gameVersions ?? []}
+            {active === 'Locations' && <LocationList id={publicId} versions={pokemon.gameVersions ?? []}
               version={version} onVersion={onVersion} />}
             {active === 'Forms' && <section className={styles.panel}>
               <h3>Forms and variants</h3>

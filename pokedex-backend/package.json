@@ -22,6 +22,7 @@
     "data:items": "tsx scripts/sync-items.ts",
     "data:walkthrough-review": "tsx scripts/review-walkthrough.ts",
     "data:learnsets": "tsx scripts/sync-classic-learnset.ts",
+    "data:encounters": "tsx scripts/sync-encounters.ts",
     "data:evolutions": "tsx scripts/sync-evolution-conditions.ts"
   },
   "dependencies": {

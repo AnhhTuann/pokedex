@@ -1,0 +1,1470 @@
+[
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Littleroot, Pokémon đầu tiên và Petalburg",
+    "description": "Cứu Giáo sư Birch, nhận Pokémon đầu tiên và Pokédex, rồi gặp Norman và Wally tại Petalburg.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Cứu Giáo sư Birch, nhận Pokémon đầu tiên và Pokédex, rồi gặp Norman và Wally tại Petalburg."
+      },
+      {
+        "heading": "1. Littleroot và Route 101",
+        "text": "Sau khi rời xe chuyển nhà, lên phòng để đặt đồng hồ. Sang nhà hàng xóm và kiểm tra Poké Ball trong phòng trên lầu để gặp May hoặc Brendan. Ra phía bắc tới Route 101, mở túi của Birch và chọn Treecko, Torchic hoặc Mudkip để đánh lui Zigzagoon. Sau khi trở về phòng thí nghiệm, bạn giữ Pokémon vừa chọn.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "treecko",
+            "label": "Treecko",
+            "id": 252,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "torchic",
+            "label": "Torchic",
+            "id": 255,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "mudkip",
+            "label": "Mudkip",
+            "id": 258,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Trận gặp rival và Pokédex",
+        "text": "Đi qua Route 101 đến Oldale và hồi phục. Đi tiếp lên Route 103 để đấu rival, người có starter khắc chế hệ của bạn. Trở lại phòng thí nghiệm: Birch trao Pokédex, rival trao năm Poké Ball. Mẹ bạn trao Running Shoes trước khi bạn đi tiếp. Giờ có thể mua thêm bóng và bắt Pokémon.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "poke-ball",
+            "label": "Poké Ball",
+            "id": 30
+          }
+        ]
+      },
+      {
+        "heading": "3. Route 102 và Wally",
+        "text": "Từ Oldale đi về phía tây qua Route 102. Nếu muốn bắt Ralts, tìm trong cỏ và mang thêm bóng cho lượt gặp hiếm. Vào Petalburg Gym để gặp Norman. Đi cùng Wally trong đoạn hướng dẫn bắt Ralts rồi trở về Gym. Norman sẽ nhận thách đấu khi bạn có bốn huy hiệu, vì vậy hãy rời thành phố theo Route 104.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-102-area",
+            "label": "Route 102"
+          },
+          {
+            "kind": "pokemon",
+            "key": "ralts",
+            "label": "Ralts",
+            "id": 280,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã nhận starter, Pokédex, năm Poké Ball và Running Shoes. Đã đi cùng Wally và mở đường sang Route 104. Chương 2 đi qua Petalburg Woods tới Rustboro."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_1"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Petalburg Woods, Rustboro và Stone Badge",
+    "description": "Vượt Petalburg Woods, thắng Roxanne, lấy lại Devon Goods và chuẩn bị đi Dewford.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Vượt Petalburg Woods, thắng Roxanne, lấy lại Devon Goods và chuẩn bị đi Dewford."
+      },
+      {
+        "heading": "1. Route 104 và Petalburg Woods",
+        "text": "Đi về phía tây từ Petalburg đến bờ biển Route 104 rồi lên phía bắc vào rừng. Bảo vệ nhân viên Devon trước Aqua Grunt. Sau đó tiếp tục ra lối bắc, qua khu bán hoa và cầu vào Rustboro. Nếu cần Pokémon hệ Grass cho Gym, có thể tìm Shroomish trong rừng.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "shroomish",
+            "label": "Shroomish",
+            "id": 285,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "petalburg-woods-area",
+            "label": "Petalburg Woods"
+          }
+        ]
+      },
+      {
+        "heading": "2. Rustboro Gym và Roxanne",
+        "text": "Hồi phục, rồi vào Gym chuyên hệ Rock. Roxanne dùng hai Geodude cấp 12 và Nosepass cấp 15. Water và Grass đánh Geodude với hệ số 4×. Nosepass chỉ mang hệ Rock và có Rock Tomb làm giảm Speed. Nhận Stone Badge và TM39 Rock Tomb. Có thể ghé trường học nhận Quick Claw và nhà người dạy Cut để nhận HM01.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "label": "Geodude",
+            "id": 74,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "nosepass",
+            "label": "Nosepass",
+            "id": 299,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "quick-claw",
+            "label": "Quick Claw",
+            "id": 186
+          }
+        ]
+      },
+      {
+        "heading": "3. Route 116, Peeko và Devon",
+        "text": "Sau Gym, đuổi tên trộm Team Aqua theo Route 116 về phía đông vào Rusturf Tunnel. Thắng Poochyena cấp 11 để giải cứu Peeko và lấy lại Devon Goods. Quay lại Rustboro, gặp nhân viên Devon và lên gặp Mr. Stone để nhận PokéNav và Letter gửi Steven. Sau đó quay lại nhà Mr. Briney ở đoạn nam Route 104 để chuẩn bị đi Dewford.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "rusturf-tunnel-area",
+            "label": "Rusturf Tunnel"
+          },
+          {
+            "kind": "item",
+            "key": "devon-goods",
+            "label": "Devon Goods",
+            "id": 507
+          },
+          {
+            "kind": "item",
+            "key": "letter",
+            "label": "Letter",
+            "id": 521
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã nhận Stone Badge, cứu Peeko và nhận Letter cùng PokéNav. Nếu mang Pokémon có thể học Cut, kiểm tra HM01 trước khi rời Rustboro. Điểm tiếp theo là bến của Mr. Briney."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_2"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Dewford, Granite Cave và Knuckle Badge",
+    "description": "Đi thuyền tới Dewford, thắng Brawly và giao Letter cho Steven trong Granite Cave. Sau đó đi tiếp tới Slateport để giao Devon Goods.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi thuyền tới Dewford, thắng Brawly và giao Letter cho Steven trong Granite Cave. Sau đó đi tiếp tới Slateport để giao Devon Goods."
+      },
+      {
+        "heading": "1. Từ Route 104 tới Dewford",
+        "text": "Từ Rustboro quay về đoạn nam Route 104 qua Petalburg Woods. Vào nhà sát bến và nói chuyện với Mr. Briney để đi Dewford. Hồi phục ở Pokémon Center. Nếu muốn câu cá, nói chuyện với người câu cá phía đông Gym để nhận Old Rod.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "old-rod",
+            "label": "Old Rod",
+            "id": 430
+          }
+        ]
+      },
+      {
+        "heading": "2. Dewford Gym: tìm đường trong bóng tối",
+        "text": "Đi chậm trong Gym và dùng khoảng sáng quanh nhân vật để tìm lối qua các vách. Các chiến thắng trước trainer trong phòng làm rộng tầm nhìn. Khi đến Brawly, hồi HP nếu cần trước khi nói chuyện. Taillow với đòn Flying là một lựa chọn, Ralts có thể dùng đòn Psychic nếu đã luyện đủ cấp.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "taillow",
+            "label": "Taillow",
+            "id": 276,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "ralts",
+            "label": "Ralts",
+            "id": 280,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Trận Brawly",
+        "text": "Đội Emerald gồm Machop cấp 16, Meditite cấp 16 và Makuhita cấp 19. Meditite dựng Reflect và Light Screen. Tấn công đúng lượt nó chuẩn bị Focus Punch để làm chiêu thất bại. Machop và Makuhita có Guts, nên cân nhắc trước khi gây trạng thái. Đừng để Makuhita dùng Bulk Up nhiều lần hoặc đánh Reversal khi HP rất thấp. Knuckle Badge mở Flash ngoài trận và Brawly trao TM08 Bulk Up.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "label": "Machop",
+            "id": 66,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "meditite",
+            "label": "Meditite",
+            "id": 307,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "makuhita",
+            "label": "Makuhita",
+            "id": 296,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "focus-punch",
+            "label": "Focus Punch",
+            "id": 128
+          },
+          {
+            "kind": "move",
+            "key": "bulk-up",
+            "label": "Bulk Up",
+            "id": 488
+          },
+          {
+            "kind": "ability",
+            "key": "guts",
+            "label": "Guts",
+            "id": 17
+          }
+        ]
+      },
+      {
+        "heading": "4. Granite Cave và Letter",
+        "text": "Từ Dewford đi lên Route 106 rồi về phía tây tới hang. Nhận HM05 Flash từ Hiker gần cửa. Đi về phía tây tới thang xuống B1F. Ở B1F, đi đông bắc tới dốc bùn rồi vòng về đông nam để xuống B2F. Men về tây nam, lên lối cao, sau đó đi đông bắc tới thang trở lại B1F. Leo thang kế tiếp lên phần bắc 1F và vào phòng trong. Trao Letter cho Steven để nhận TM47 Steel Wing. Flash giúp nhìn đường, còn đường tới Steven có thể đi bằng lối bộ.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "granite-cave-1fsmall-room",
+            "label": "Granite Cave"
+          },
+          {
+            "kind": "item",
+            "key": "letter",
+            "label": "Letter",
+            "id": 521
+          },
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "steel-wing",
+            "label": "Steel Wing",
+            "id": 177
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn: bắt Pokémon và nhận Exp. Share",
+        "text": "Sableye xuất hiện ở tầng hầm trong Emerald. Hãy mang Poké Ball nếu muốn bắt. Sau khi giao Letter, có thể nhờ Briney quay lại Route 104, đến Devon ở Rustboro gặp Mr. Stone để lấy Exp. Share rồi trở lại bến.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "sableye",
+            "label": "Sableye",
+            "id": 302,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "exp-share",
+            "label": "Exp. Share",
+            "id": 184
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã nhận Knuckle Badge và TM08. Đã lấy HM05, trao Letter và nhận TM47. Giữ Devon Goods trong túi rồi nói chuyện với Briney để đi Slateport."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_3"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Slateport, Mauville và Dynamo Badge",
+    "description": "Giao Devon Goods cho Capt. Stern, vượt Route 110 và nhận Dynamo Badge để dùng Rock Smash ngoài trận.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Giao Devon Goods cho Capt. Stern, vượt Route 110 và nhận Dynamo Badge để dùng Rock Smash ngoài trận."
+      },
+      {
+        "heading": "1. Oceanic Museum tại Slateport",
+        "text": "Nhờ Briney đưa bạn tới Route 109. Đi lên phía bắc qua bãi biển vào Slateport. Ghé Shipyard nói chuyện với Dock, rồi sang Oceanic Museum khi nhóm Aqua đã vào trong. Lên tầng trên, gặp Stern ở phía đông nam và thắng hai Aqua Grunt liên tiếp để giao Devon Goods. Tùy chọn nói chuyện với Grunt gần cửa để nhận TM46 Thief.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "devon-goods",
+            "label": "Devon Goods",
+            "id": 507
+          }
+        ]
+      },
+      {
+        "heading": "2. Rival trên Route 110",
+        "text": "Rời Slateport về phía bắc, đi dưới Cycling Road rồi rẽ bắc tới rival. Nếu bạn chọn Treecko, đội rival gồm Wingull, Lombre và Combusken. Nếu chọn Torchic, gặp Lombre, Slugma và Marshtomp. Nếu chọn Mudkip, gặp Slugma, Wingull và Grovyle. Hai Pokémon phụ cấp 18, starter tiến hóa cấp 20. Khi đối thủ là May và bạn chọn Mudkip, Wingull ra trước Slugma. Mang Electric cho Wingull, Grass cho Marshtomp hoặc Water cho Slugma. Thắng nhận Itemfinder.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-110-area",
+            "label": "Route 110"
+          },
+          {
+            "kind": "pokemon",
+            "key": "wingull",
+            "label": "Wingull",
+            "id": 278,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "marshtomp",
+            "label": "Marshtomp",
+            "id": 259,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Chuẩn bị ở Mauville",
+        "text": "Đi tiếp vào Mauville. Nhận HM06 Rock Smash từ người đàn ông trong nhà ở đông nam. Nhận Mach Bike hoặc Acro Bike từ Rydel, có thể quay lại đổi xe. Đến trước Gym và thắng Ralts cấp 16 của Wally để vào trong.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          },
+          {
+            "kind": "pokemon",
+            "key": "ralts",
+            "label": "Ralts",
+            "id": 280,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "4. Mauville Gym và Wattson",
+        "text": "Bước lên công tắc sàn để chuyển hướng các hàng rào điện rồi tìm lối vào chỗ Wattson. Bản Emerald dùng Voltorb cấp 20, Electrike cấp 20, Magneton cấp 22 và Manectric cấp 24. Ground miễn nhiễm đòn Electric và đánh Magneton 4×. Hồi HP trước Voltorb vì Selfdestruct, và đừng dựa hoàn toàn vào miễn nhiễm Electric trước SonicBoom của Magneton. Thắng nhận Dynamo Badge và TM34 Shock Wave.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "voltorb",
+            "label": "Voltorb",
+            "id": 100,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "magneton",
+            "label": "Magneton",
+            "id": 82,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "manectric",
+            "label": "Manectric",
+            "id": 310,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "shock-wave",
+            "label": "Shock Wave",
+            "id": 306
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Trên Route 110 có thể ghé Trick House hoặc tìm vật phẩm ẩn sau khi nhận Itemfinder. Kiểm tra đã giao Devon Goods, thắng rival và Wally, nhận HM06, Dynamo Badge và TM34. Để mở đầu chương 5, dọn đá ở Route 111 rồi đi về phía Fiery Path."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_5"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Mt. Chimney, Lavaridge và Heat Badge",
+    "description": "Mở tuyến Fallarbor, ngăn Maxie ở Mt. Chimney, rồi thắng Flannery để nhận Heat Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Mở tuyến Fallarbor, ngăn Maxie ở Mt. Chimney, rồi thắng Flannery để nhận Heat Badge."
+      },
+      {
+        "heading": "1. Từ Mauville tới Meteor Falls",
+        "text": "Từ Mauville đi bắc lên Route 111 và dùng Rock Smash dọn lối. Rẽ tây qua Route 112. Khi cáp treo bị chặn, đi theo Fiery Path rồi vượt Route 113 về Fallarbor. Hồi phục trước khi đi về tây nam qua Route 114 vào Meteor Falls. Chứng kiến Team Magma lấy Meteorite và Team Aqua xuất hiện. Quay lại trạm cáp treo ở Route 112.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "fiery-path-area",
+            "label": "Fiery Path"
+          }
+        ]
+      },
+      {
+        "heading": "2. Mt. Chimney và Maxie",
+        "text": "Đi cáp treo lên đỉnh. Từ trạm đi về phía tây bắc, vượt các trận Magma rồi rẽ đông vào khu máy. Maxie dùng Mightyena cấp 24, Zubat cấp 24 và Camerupt cấp 25. Mightyena có Intimidate, nên cân nhắc đòn đặc biệt. Water đánh Camerupt 4×. Sau trận, kiểm tra máy để lấy Meteorite. Có thể trả cho Cozmo tại Fallarbor để nhận TM27 Return.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "mightyena",
+            "label": "Mightyena",
+            "id": 262,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "camerupt",
+            "label": "Camerupt",
+            "id": 323,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "meteorite",
+            "label": "Meteorite",
+            "id": 501
+          }
+        ]
+      },
+      {
+        "heading": "3. Jagged Pass và Lavaridge Gym",
+        "text": "Từ đỉnh đi xuống Jagged Pass, ra Route 112 rồi vào Lavaridge về phía tây. Hồi phục, vào Gym và dùng các ô có hơi nước để di chuyển giữa hai tầng. Nếu quay lại phòng cũ, thử ô khác và ghi nhớ điểm rơi thay vì bước lại vào cùng ô.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "jagged-pass-area",
+            "label": "Jagged Pass"
+          }
+        ]
+      },
+      {
+        "heading": "4. Flannery",
+        "text": "Đội Emerald gồm Numel cấp 24, Slugma cấp 24, Camerupt cấp 26 và Torkoal cấp 29. Dùng Water sớm trước khi Sunny Day làm yếu đòn Water. Ground là phương án trong nắng. Torkoal có White Herb để xóa lần giảm Special Attack đầu do Overheat. Thắng nhận Heat Badge để dùng Strength ngoài trận, và TM50 Overheat.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "numel",
+            "label": "Numel",
+            "id": 322,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "torkoal",
+            "label": "Torkoal",
+            "id": 324,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "white-herb",
+            "label": "White Herb",
+            "id": 182
+          },
+          {
+            "kind": "move",
+            "key": "overheat",
+            "label": "Overheat",
+            "id": 125
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Ra khỏi Gym gặp rival để nhận Go-Goggles, dùng mở tuyến tùy chọn sa mạc Route 111. Kiểm tra đã đánh bại Maxie, nhận Heat Badge, TM50 và Go-Goggles. Chương 6 quay về Petalburg thách đấu Norman sau khi đủ bốn huy hiệu.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "go-goggles",
+            "label": "Go-Goggles",
+            "id": 512
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_7"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Petalburg, Norman và Balance Badge",
+    "description": "Quay về Petalburg với bốn huy hiệu, thắng Norman và nhận Surf để mở đường sang đông Hoenn.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Quay về Petalburg với bốn huy hiệu, thắng Norman và nhận Surf để mở đường sang đông Hoenn."
+      },
+      {
+        "heading": "1. Quay về Petalburg",
+        "text": "Từ Lavaridge trở lại Route 112 và Mauville. Đi qua Verdanturf và Rusturf Tunnel để về Rustboro, rồi theo Route 104 qua Petalburg Woods về Petalburg. Nếu lối tắt Rusturf còn bị chặn, dùng Rock Smash phá tảng đá giữa hai người để mở đường và nhận HM04 Strength.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "rusturf-tunnel-area",
+            "label": "Rusturf Tunnel"
+          },
+          {
+            "kind": "move",
+            "key": "strength",
+            "label": "Strength",
+            "id": 77
+          }
+        ]
+      },
+      {
+        "heading": "2. Chọn đường trong Petalburg Gym",
+        "text": "Vào Gym khi có đủ bốn huy hiệu. Chọn một cửa, đọc tên phòng và thắng trainer để mở phòng kế. Speed, Accuracy, Confusion, Defense, Recovery và Strength là các nhánh theo chiến thuật. Bạn chỉ cần đi qua một tuyến để tới Norman. Recovery có Slakoth cấp 26, có thể dùng để luyện nhịp Truant trước trận chính.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "slakoth",
+            "label": "Slakoth",
+            "id": 287,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Norman và Balance Badge",
+        "text": "Emerald dùng Spinda cấp 27, Vigoroth cấp 27, Linoone cấp 29 và một Slaking cấp 31. Chuẩn bị cách xử lý Teeter Dance của Spinda và hạ Linoone trước khi Belly Drum làm tăng Attack. Slaking dùng Yawn và có thể phản đòn vật lý bằng Counter. Nếu có Protect, dùng vào lượt Slaking được hành động rồi tấn công vào lượt nghỉ của Truant. Norman trao Balance Badge và TM42 Facade.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "spinda",
+            "label": "Spinda",
+            "id": 327,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "linoone",
+            "label": "Linoone",
+            "id": 264,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "slaking",
+            "label": "Slaking",
+            "id": 289,
+            "artwork": true
+          },
+          {
+            "kind": "ability",
+            "key": "truant",
+            "label": "Truant",
+            "id": 135
+          },
+          {
+            "kind": "move",
+            "key": "facade",
+            "label": "Facade",
+            "id": 31
+          }
+        ]
+      },
+      {
+        "heading": "4. Nhận HM03 Surf",
+        "text": "Sau trận, cha Wally dẫn bạn sang nhà cạnh Gym và trao HM03 Surf. Dạy cho Pokémon tương thích để vượt mặt nước. Balance Badge mở Surf ngoài trận, cho phép đi về phía đông Mauville qua Route 118.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "surf",
+            "label": "Surf",
+            "id": 225
+          },
+          {
+            "kind": "location",
+            "key": "petalburg-city-area",
+            "label": "Petalburg City"
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Nếu chưa ghé sa mạc Route 111, có thể quay lại bằng Go-Goggles từ chương 5 và tìm Mirage Tower khi xuất hiện. Kiểm tra đã có Balance Badge, TM42 và HM03. Hồi phục trước khi vượt Route 118 tới Weather Institute trong chương 7.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "go-goggles",
+            "label": "Go-Goggles",
+            "id": 512
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_8"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Weather Institute, Fortree và Feather Badge",
+    "description": "Qua Route 118–119, giải cứu Weather Institute, lấy Fly và Devon Scope rồi thắng Winona.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Qua Route 118–119, giải cứu Weather Institute, lấy Fly và Devon Scope rồi thắng Winona."
+      },
+      {
+        "heading": "1. Route 118 và Weather Institute",
+        "text": "Từ Mauville đi về phía đông, dùng Surf vượt sông trên Route 118. Lên phía bắc trên Route 119, qua các đoạn cỏ cao và cầu tới Weather Institute. Trong Emerald, Team Aqua chặn tuyến. Vào viện, hồi đội ở giường tầng trệt nếu cần, lên lầu và đánh Shelly. Hai Pokémon của cô là Carvanha và Mightyena cấp 28. Đòn Fighting có lợi trước cả hai. Sau trận, chừa ô trống trong đội để nhận Castform từ nhà nghiên cứu.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-119-weather-institute",
+            "label": "Weather Institute"
+          },
+          {
+            "kind": "pokemon",
+            "key": "carvanha",
+            "label": "Carvanha",
+            "id": 318,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "castform",
+            "label": "Castform",
+            "id": 351,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Rival và HM02 Fly",
+        "text": "Qua cầu phía đông của viện rồi đi tiếp lên phía bắc để gặp rival. Starter tiến hóa của đối thủ ở cấp 31 và hai Pokémon phụ ở cấp 29, tùy starter của bạn. Chuẩn bị Electric trước Pelipper nếu có mặt, Grass trước Marshtomp hoặc Water trước Combusken. Thắng nhận HM02 Fly ngay trên Route 119. Bạn cần Feather Badge để dùng chiêu ngoài trận.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-119-area",
+            "label": "Route 119"
+          },
+          {
+            "kind": "pokemon",
+            "key": "pelipper",
+            "label": "Pelipper",
+            "id": 279,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          }
+        ]
+      },
+      {
+        "heading": "3. Devon Scope và lối vào Gym",
+        "text": "Qua Fortree rồi đi tiếp sang Route 120. Gặp Steven trên cây cầu phía bắc. Dùng cơ hội anh tạo ra để bắt hoặc thắng Kecleon đang chắn cầu và nhận Devon Scope. Quay về Fortree, kiểm tra chướng ngại vô hình ở bậc thang Gym để làm nó rời đi.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-route-120-area",
+            "label": "Route 120"
+          },
+          {
+            "kind": "pokemon",
+            "key": "kecleon",
+            "label": "Kecleon",
+            "id": 352,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "devon-scope",
+            "label": "Devon Scope",
+            "id": 510
+          }
+        ]
+      },
+      {
+        "heading": "4. Winona và Feather Badge",
+        "text": "Đẩy từng thanh chắn xoay từ phía có lối đứng để mở đường. Winona dùng Swablu cấp 29, Tropius cấp 29, Pelipper cấp 30, Skarmory cấp 31 và Altaria cấp 33. Đổi Pokémon nếu Swablu dùng Perish Song. Electric đánh Pelipper 4× nhưng Altaria có Earthquake. Dùng Ice 4× trước Altaria và tránh để nó tích Dragon Dance. Nhận Feather Badge và TM40 Aerial Ace.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "altaria",
+            "label": "Altaria",
+            "id": 334,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "skarmory",
+            "label": "Skarmory",
+            "id": 227,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "aerial-ace",
+            "label": "Aerial Ace",
+            "id": 123
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Có thể trở lại tìm những Kecleon vô hình khác khi có Devon Scope. Kiểm tra Weather Institute đã được giải cứu, bạn có HM02, Devon Scope, Feather Badge và TM40. Tiếp tục qua Route 120–121 hướng tới Mt. Pyre và Lilycove."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_11"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Mt. Pyre, hai căn cứ và Mind Badge",
+    "description": "Theo Team Aqua và Team Magma qua Mt. Pyre, hai căn cứ và Mossdeep. Lấy Mind Badge và HM08 Dive để theo tàu ngầm.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Theo Team Aqua và Team Magma qua Mt. Pyre, hai căn cứ và Mossdeep. Lấy Mind Badge và HM08 Dive để theo tàu ngầm."
+      },
+      {
+        "heading": "1. Mt. Pyre và Magma Hideout",
+        "text": "Từ Fortree đi theo Route 120 và 121 rồi xuống Route 122. Surf đến Mt. Pyre, dùng lối ra sườn núi và leo tới đỉnh. Thắng các Aqua Grunt. Archie lấy Red Orb, còn bạn nhận Magma Emblem từ người giữ đền. Quay tới Jagged Pass để Emblem mở vách đá. Trong căn cứ, mang Strength và đi xuống theo các khu dung nham đến chỗ Maxie. Hắn dùng Mightyena cấp 37, Crobat cấp 38 và Camerupt cấp 39. Dùng Electric hoặc Ice trước Crobat và Water trước Camerupt. Groudon rời hang sau khi Maxie đánh thức nó.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "mt-pyre-summit",
+            "label": "Mt. Pyre Summit"
+          },
+          {
+            "kind": "item",
+            "key": "magma-emblem",
+            "label": "Magma Emblem",
+            "id": 557
+          },
+          {
+            "kind": "pokemon",
+            "key": "camerupt",
+            "label": "Camerupt",
+            "id": 323,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "crobat",
+            "label": "Crobat",
+            "id": 169,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Vụ cướp tàu ngầm và Aqua Hideout",
+        "text": "Đến Harbor phía bắc Slateport và gặp Stern để kích hoạt cảnh Team Aqua cướp tàu ngầm. Sau đó về Lilycove, Surf tới hang ở phía đông bắc. Theo các ô dịch chuyển và cầu thang đến khu tàu ngầm, thắng Aqua Admin Matt. Archie thoát, nhưng lối biển về phía đông được mở. Tùy chọn lấy Master Ball trong phòng Archie. Từ phòng có các ô dịch chuyển nối tiếp, chọn trái, giữa, trái, trái. Master Ball là món trên trái trong cụm bốn món, hai món bên phải là Electrode.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "master-ball",
+            "label": "Master Ball",
+            "id": 2
+          },
+          {
+            "kind": "pokemon",
+            "key": "electrode",
+            "label": "Electrode",
+            "id": 101,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Mossdeep Gym và trận đôi",
+        "text": "Surf qua Route 124 để tới Mossdeep. Trong Gym, dùng công tắc và các ô chuyển hướng tới phòng hai thủ lĩnh. Tate và Liza mở đầu với Claydol và Xatu cấp 41, sau đó có Lunatone và Solrock cấp 42. Trong cơ chế trận đôi đời III, Surf đánh cả hai đối thủ. Có thể tập trung hai Pokémon vào một mục tiêu để giảm số đòn nhận mỗi lượt. Chuẩn bị đối phó Earthquake của Claydol và việc Xatu tăng chỉ số bằng Calm Mind. Thắng nhận Mind Badge và TM04 Calm Mind.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "claydol",
+            "label": "Claydol",
+            "id": 344,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "solrock",
+            "label": "Solrock",
+            "id": 338,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "calm-mind",
+            "label": "Calm Mind",
+            "id": 362
+          }
+        ]
+      },
+      {
+        "heading": "4. Space Center và Dive",
+        "text": "Sau Gym, vào Space Center, thắng các Magma Grunt rồi lên lầu trợ giúp Steven. Chọn ba Pokémon để đánh cùng đội của anh trước Maxie và Tabitha. Sau khi đẩy lùi họ, ghé nhà Steven ở Mossdeep để nhận HM08 Dive. Mind Badge cho phép lặn ở vùng nước xanh đậm.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "dive",
+            "label": "Dive",
+            "id": 204
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Trận rival chặn cửa Department Store ở Lilycove là nhánh tùy chọn nếu bạn muốn vào cửa hàng. Kiểm tra đã mở hai căn cứ, giải cứu Space Center và nhận Mind Badge cùng HM08. Chuẩn bị Surf, Dive, Rock Smash và Strength cho Seafloor Cavern."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_14"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Seafloor Cavern, Rayquaza và Rain Badge",
+    "description": "Theo Archie tới Seafloor Cavern, đánh thức Rayquaza để chấm dứt thời tiết cực đoan, rồi thắng Juan và mở Waterfall ngoài trận.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Theo Archie tới Seafloor Cavern, đánh thức Rayquaza để chấm dứt thời tiết cực đoan, rồi thắng Juan và mở Waterfall ngoài trận."
+      },
+      {
+        "heading": "1. Route 128 và Seafloor Cavern",
+        "text": "Từ Mossdeep Surf về nam qua Route 127 tới Route 128. Dùng Dive ở vùng nước sâu, tìm cửa hang dưới biển có tàu ngầm, rồi nổi lên trong hang. Mang Surf, Dive, Strength và Rock Smash. Dọn đá nứt, chỉ đẩy đá tròn khi còn chỗ đứng phía sau. Dùng các luồng nước để chuyển giữa các lối đi, và quay ra vào lại phòng nếu đã đẩy đá chắn lối. Theo các cửa dẫn sâu hơn tới phòng có sương.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "seafloor-cavern-area",
+            "label": "Seafloor Cavern"
+          },
+          {
+            "kind": "move",
+            "key": "dive",
+            "label": "Dive",
+            "id": 204
+          }
+        ]
+      },
+      {
+        "heading": "2. Archie và Kyogre",
+        "text": "Archie dùng Mightyena cấp 41, Crobat cấp 41 và Sharpedo cấp 43. Fighting có lợi trước Mightyena và Sharpedo, còn Electric hoặc Ice xử lý Crobat. Sau trận, Red Orb đánh thức Kyogre. Kyogre rời hang và thời tiết Hoenn thay đổi. Tiếp theo đi Sootopolis, thay vì tìm cách bắt Kyogre ngay trong cốt truyện.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "sharpedo",
+            "label": "Sharpedo",
+            "id": 319,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kyogre",
+            "label": "Kyogre",
+            "id": 382,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "red-orb",
+            "label": "Red Orb",
+            "id": 467
+          }
+        ]
+      },
+      {
+        "heading": "3. Sootopolis và lần đầu đến Sky Pillar",
+        "text": "Lặn quanh khối đá của Route 126, tìm lối vào dưới nước rồi nổi lên trong Sootopolis. Gặp Steven và Wallace, vào Cave of Origin và chọn Sky Pillar khi Wallace hỏi Rayquaza ở đâu. Rời thành phố và Surf qua Route 129–131 đến đảo phía bắc Route 131. Wallace mở cửa tháp. Leo lên đỉnh để đánh thức Rayquaza, rồi trở lại Sootopolis xem nó ngăn Groudon và Kyogre. Nói chuyện với Wallace trước Gym để nhận HM07 Waterfall.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sky-pillar-apex",
+            "label": "Sky Pillar Apex"
+          },
+          {
+            "kind": "pokemon",
+            "key": "rayquaza",
+            "label": "Rayquaza",
+            "id": 384,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "waterfall",
+            "label": "Waterfall",
+            "id": 218
+          }
+        ]
+      },
+      {
+        "heading": "4. Juan và Rain Badge",
+        "text": "Trong Sootopolis Gym, đi qua từng ô băng một lần để nứt toàn bộ sàn cùng tầng và mở thang. Bước lại lên ô đã nứt khiến bạn rơi xuống tầng dưới, nơi có trainer. Juan dùng Luvdisc và Whiscash cấp 41, Sealeo và Crawdaunt cấp 43, Kingdra cấp 46. Dùng Grass trước Whiscash vì nó miễn nhiễm Electric, Electric trước các mục tiêu Water phù hợp, và Dragon trước Kingdra. Chuẩn bị cho Double Team và Rest của Kingdra. Thắng nhận Rain Badge và TM03 Water Pulse.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "whiscash",
+            "label": "Whiscash",
+            "id": 340,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kingdra",
+            "label": "Kingdra",
+            "id": 230,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "water-pulse",
+            "label": "Water Pulse",
+            "id": 198
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Có thể ghé Pacifidlog về phía tây Route 131 để đăng ký điểm Fly. Kiểm tra thời tiết đã ổn định, có HM07, Rain Badge và Pokémon học được Waterfall. Sau đó Surf tới Ever Grande qua Route 128 và leo thác."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_17"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Ever Grande, Victory Road và Wallace",
+    "description": "Leo thác Ever Grande, vượt Victory Road rồi thắng Elite Four và Champion Wallace. Chuẩn bị trận Wally trong hang và năm trận League liên tiếp.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Leo thác Ever Grande, vượt Victory Road rồi thắng Elite Four và Champion Wallace. Chuẩn bị trận Wally trong hang và năm trận League liên tiếp."
+      },
+      {
+        "heading": "1. Ever Grande và Wally",
+        "text": "Từ Route 128 Surf về phía đông, leo thác bằng HM07 và hồi phục ở Pokémon Center. Mang Surf, Strength, Rock Smash, và Flash nếu muốn soi tầng ngầm. Ở 1F, đi bắc dưới các cầu, qua cầu trên gờ đá để tới trận Wally. Đội gồm Altaria 44, Delcatty 43, Roselia 44, Magneton 41 và Gardevoir 45. Dùng Ice trước Altaria, Ground trước Magneton và chuẩn bị cho Calm Mind của Gardevoir.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-victory-road-1f",
+            "label": "Victory Road"
+          },
+          {
+            "kind": "pokemon",
+            "key": "altaria",
+            "label": "Altaria",
+            "id": 334,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "gardevoir",
+            "label": "Gardevoir",
+            "id": 282,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Qua hai tầng hầm",
+        "text": "Qua Wally, tìm thang tây bắc xuống B1F. Dùng Strength và Rock Smash để mở hành lang, hướng tới thang xuống B2F. Ở B2F, dùng Surf qua hồ, qua các cầu và theo lối thác phía tây xuống nhánh dẫn về thang. Trở lại B1F, dọn các tảng đá trên đường tới thang cuối, qua cây cầu cuối ở 1F và ra phía League. Hồi phục và lưu trước khi bước vào.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "surf",
+            "label": "Surf",
+            "id": 225
+          },
+          {
+            "kind": "item",
+            "key": "full-restore",
+            "label": "Full Restore",
+            "id": 49
+          }
+        ]
+      },
+      {
+        "heading": "3. Sidney và Phoebe",
+        "text": "Sidney dùng Mightyena 46, Shiftry 48, Cacturne 46, Crawdaunt 48 và Absol 49. Fighting có lợi trước đội Dark, nhưng nhớ xử lý Sand-Attack. Phoebe dùng Dusclops 48 và 51, hai Banette 49 và Sableye 50. Normal và Fighting không đánh trúng Ghost. Dùng đòn Dark trước các mục tiêu phù hợp, đem thuốc chữa bỏng và dự trù đòn đánh trung tính trước Sableye."
+      },
+      {
+        "heading": "4. Glacia và Drake",
+        "text": "Glacia có Sealeo 50 và 52, Glalie 50 và 52, Walrein 53. Dùng Electric trước Water/Ice hoặc Fighting trước các mục tiêu Ice. Drake dùng Shelgon 52, Altaria 54, Kingdra 53, Flygon 53 và Salamence 55. Ice đánh Altaria, Flygon và Salamence 4×, còn Kingdra cần phương án khác như đòn Dragon.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "salamence",
+            "label": "Salamence",
+            "id": 373,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "ice-beam",
+            "label": "Ice Beam",
+            "id": 224
+          }
+        ]
+      },
+      {
+        "heading": "5. Champion Wallace",
+        "text": "Đội Wallace gồm Wailord 57, Tentacruel 55, Ludicolo 56, Whiscash 56, Gyarados 56 và Milotic 58. Đánh sớm để làm yếu Water Spout của Wailord. Dùng Grass trước Whiscash, Electric trước Gyarados, Flying hoặc Poison trước Ludicolo. Chuẩn bị cho Toxic và Recover của Milotic, giữ HP và PP để dứt điểm. Sau khi thắng, đi vào Hall of Fame.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "wailord",
+            "label": "Wailord",
+            "id": 321,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "milotic",
+            "label": "Milotic",
+            "id": 350,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã qua thác, thắng Wally và cả năm trận League, rồi ghi danh Hall of Fame. Nếu muốn tái đấu Wally sau League, anh ấy ở Victory Road. Các chương sau chuyển sang Pokémon huyền thoại và hậu truyện."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_19",
+      "https://www.serebii.net/emerald/elitefour.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Rayquaza, Pokémon huyền thoại và vé sự kiện",
+    "description": "Đi theo các nhánh huyền thoại của Emerald. Rayquaza có thể bắt sau khi thời tiết ổn định, còn Lati và các hang thời tiết mở sau Hall of Fame. Tách mục cần vé sự kiện khỏi tiến trình thông thường.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi theo các nhánh huyền thoại của Emerald. Rayquaza có thể bắt sau khi thời tiết ổn định, còn Lati và các hang thời tiết mở sau Hall of Fame. Tách mục cần vé sự kiện khỏi tiến trình thông thường."
+      },
+      {
+        "heading": "1. Quay lại Sky Pillar",
+        "text": "Sau khi Rayquaza dừng cuộc đối đầu tại Sootopolis, trở lại đảo phía bắc Route 131 với Mach Bike. Lấy đà trước sàn nứt để băng qua, rồi dùng các lỗ và cầu thang để tiếp tục lên đỉnh. Lưu trước trận Rayquaza cấp 70. Mang Poké Ball, đòn gây ngủ hoặc tê liệt, và chuẩn bị đối phó Rest.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rayquaza",
+            "label": "Rayquaza",
+            "id": 384,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "sky-pillar-apex",
+            "label": "Sky Pillar Apex"
+          }
+        ]
+      },
+      {
+        "heading": "2. Lati đi lang thang và hang thời tiết",
+        "text": "Sau Hall of Fame, chọn Red khi mẹ hỏi về tin TV để Latias cấp 40 đi lang thang, hoặc Blue để gặp Latios cấp 40. Khi đã thấy nó, dùng Pokédex theo dõi khu vực và chuẩn bị cách hạn chế bỏ chạy. Tại tầng trên Weather Institute, hỏi nhà nghiên cứu về thời tiết. Nắng bất thường dẫn tới Terra Cave và Groudon cấp 70. Mưa bất thường dẫn tới vùng lặn mới, Marine Cave và Kyogre cấp 70. Đến đúng route được báo, và hỏi lại nếu báo cáo đã đổi.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "latias",
+            "label": "Latias",
+            "id": 380,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "latios",
+            "label": "Latios",
+            "id": 381,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "groudon",
+            "label": "Groudon",
+            "id": 383,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kyogre",
+            "label": "Kyogre",
+            "id": 382,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "marine-cave-area",
+            "label": "Marine Cave"
+          },
+          {
+            "kind": "location",
+            "key": "terra-cave-area",
+            "label": "Terra Cave"
+          }
+        ]
+      },
+      {
+        "heading": "3. Sealed Chamber và ba Regi",
+        "text": "Chuẩn bị Wailord ở đầu đội và Relicanth ở cuối, thứ tự của Emerald. Từ Pacifidlog theo dòng xiết về Route 134 và lặn ở vùng nước sâu tĩnh. Nổi lên tại dấu Braille, dùng Dig trước dòng chữ ở phòng đầu, rồi đọc chữ trong phòng sau với đúng thứ tự đội. Ba phòng mở ra. Desert Ruins Route 111: đọc chữ, đi trái hai ô, xuống hai ô, dùng Rock Smash. Island Cave Route 105: đọc chữ rồi đi một vòng ngược chiều kim đồng hồ sát vách. Ancient Tomb Route 120: đọc chữ, đứng giữa phòng và dùng Flash. Mỗi Regi ở cấp 40.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "relicanth",
+            "label": "Relicanth",
+            "id": 369,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "wailord",
+            "label": "Wailord",
+            "id": 321,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "regirock",
+            "label": "Regirock",
+            "id": 377,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "regice",
+            "label": "Regice",
+            "id": 378,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "registeel",
+            "label": "Registeel",
+            "id": 379,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "dig",
+            "label": "Dig",
+            "id": 145
+          }
+        ]
+      },
+      {
+        "heading": "4. Nhánh vé sự kiện",
+        "text": "Eon Ticket mở Southern Island để gặp Lati còn lại. AuroraTicket mở Birth Island và Deoxys dạng Speed trong Emerald. MysticTicket mở Navel Rock với Lugia và Ho-Oh. Old Sea Map mở Faraway Island và Mew ở những bản phát hành có phân phối phù hợp. Kiểm tra vé hợp lệ của bản bạn đang chơi."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Ghi lựa chọn màu Lati, lưu trước các trận cố định, kiểm tra đã mở đủ ba phòng Regi và xem báo cáo thời tiết khi đi săn Groudon hoặc Kyogre. Ghi mục cần vé riêng. Chương 12 tiếp tục S.S. Tidal và Battle Frontier."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_%28Emerald%29",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
+      "https://www.serebii.net/emerald/regi.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Battle Frontier và khám phá hậu truyện",
+    "description": "Mở National Pokédex và S.S. Tidal, chọn thử thách Battle Frontier, rồi khám phá các khu mở sau Hall of Fame.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Mở National Pokédex và S.S. Tidal, chọn thử thách Battle Frontier, rồi khám phá các khu mở sau Hall of Fame."
+      },
+      {
+        "heading": "1. Littleroot và hành trình tàu",
+        "text": "Sau Hall of Fame, nhận S.S. Ticket từ Norman và gặp Birch để nâng cấp National Pokédex. Ra Harbor ở Slateport hoặc Lilycove. Dùng vé lên S.S. Tidal, gặp Scott trong chuyến đi đầu giữa hai cảng, rồi dùng lựa chọn Battle Frontier ở Harbor sau khi mở điểm đến. Có thể khám phá các khoang tàu và nghỉ trong cabin để kết thúc chuyến đi.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "ss-ticket",
+            "label": "S.S. Ticket",
+            "id": 427
+          }
+        ]
+      },
+      {
+        "heading": "2. Chọn cơ sở Battle Frontier",
+        "text": "Từ lối vào đảo, ghi danh tại quầy của cơ sở. Tower dùng chuỗi trận với đội của bạn. Dome dùng giải loại trực tiếp và cho xem đội đối thủ trước khi chọn. Arena chấm điểm nếu sau ba lượt chưa phân thắng bại. Palace để Pokémon tự chọn hành động theo Nature. Factory cho thuê Pokémon và đổi sau trận. Pike chọn phòng theo gợi ý và mang cách đối phó trạng thái. Pyramid đi qua nhiều tầng với túi riêng, dùng vật phẩm tìm được và để ý khả năng nhìn đường."
+      },
+      {
+        "heading": "3. Mốc Symbol bạc và vàng",
+        "text": "Theo dõi chuỗi ở đúng thể thức có Frontier Brain. Mốc bạc/vàng là Tower trận 35/70, Dome giải 5/10, Arena trận 28/56, Palace và Factory trận 21/42, Pike phòng 28/140, Pyramid tầng 21/70. Đánh bại Brain ở mốc tương ứng để nhận Symbol. Bắt đầu Factory nếu muốn thử chiến thuật với đội thuê trước khi luyện đội riêng."
+      },
+      {
+        "heading": "4. Safari, hóa thạch và Steven",
+        "text": "Sau National Pokédex, quay lại Safari Zone từ Route 121 để đi hai khu phía đông. Đến nhà Fossil Maniac trên Route 114 và đi vào Desert Underpass để tìm Ditto và hóa thạch còn lại. Ghé nhà Steven ở Mossdeep lấy Beldum. Để đấu Steven, dùng Surf và Waterfall vào sâu trong Meteor Falls. Chuẩn bị cho đội cấp 75–78 của anh, gồm Metagross cấp 78.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "hoenn-safari-zone-expansion-north",
+            "label": "Safari Zone Expansion"
+          },
+          {
+            "kind": "location",
+            "key": "meteor-falls-back",
+            "label": "Meteor Falls"
+          },
+          {
+            "kind": "pokemon",
+            "key": "beldum",
+            "label": "Beldum",
+            "id": 374,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "metagross",
+            "label": "Metagross",
+            "id": 376,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "ditto",
+            "label": "Ditto",
+            "id": 132,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist hậu truyện",
+        "text": "Xác nhận đã có National Pokédex, S.S. Ticket và điểm Battle Frontier. Ghi lại Symbol, nhánh Safari, hóa thạch còn lại và trận Steven theo mục tiêu của bạn. Dùng chương 11 cho Pokémon huyền thoại và chương 13 khi cần tìm HM hoặc vật phẩm nhiệm vụ."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_21",
+      "https://bulbapedia.bulbagarden.net/wiki/Battle_Frontier_(Generation_III)"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "emerald",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Tra cứu HM, vật phẩm nhiệm vụ và đổi NPC",
+    "description": "Dùng chương này để tìm đúng HM, huy hiệu và vật phẩm đang chặn tiến trình. Mục đổi Pokémon là nhánh tùy chọn.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Dùng chương này để tìm đúng HM, huy hiệu và vật phẩm đang chặn tiến trình. Mục đổi Pokémon là nhánh tùy chọn."
+      },
+      {
+        "heading": "1. HM01–HM04",
+        "text": "HM01 Cut: nhà Cut Master ở Rustboro, dùng với Stone Badge. HM02 Fly: thắng rival Route 119, dùng với Feather Badge. HM03 Surf: cha Wally ở Petalburg sau Norman, dùng với Balance Badge. HM04 Strength: phá đá trong Rusturf Tunnel để giúp hai người gặp nhau, dùng với Heat Badge.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          },
+          {
+            "kind": "move",
+            "key": "surf",
+            "label": "Surf",
+            "id": 225
+          },
+          {
+            "kind": "move",
+            "key": "strength",
+            "label": "Strength",
+            "id": 77
+          }
+        ]
+      },
+      {
+        "heading": "2. HM05–HM08",
+        "text": "HM05 Flash: Hiker gần cửa Granite Cave, dùng với Knuckle Badge. HM06 Rock Smash: người đàn ông ở đông nam Mauville, dùng với Dynamo Badge. HM07 Waterfall: Wallace trước Sootopolis Gym sau cảnh Rayquaza, dùng với Rain Badge. HM08 Dive: nhà Steven ở Mossdeep sau Space Center, dùng với Mind Badge.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          },
+          {
+            "kind": "move",
+            "key": "waterfall",
+            "label": "Waterfall",
+            "id": 218
+          },
+          {
+            "kind": "move",
+            "key": "dive",
+            "label": "Dive",
+            "id": 204
+          }
+        ]
+      },
+      {
+        "heading": "3. Vật phẩm tiến trình và nhánh tùy chọn",
+        "text": "Giao Letter cho Steven tại Granite Cave và Devon Goods cho Stern tại Oceanic Museum. Nhặt Meteorite từ máy trên Mt. Chimney sau Maxie nếu muốn đổi TM27 với Cozmo. Go-Goggles nhận sau Flannery. Devon Scope nhận trên cầu Route 120. Magma Emblem nhận ở Mt. Pyre và dùng tại Jagged Pass. Tùy chọn lặn trong Abandoned Ship để tìm Scanner rồi đổi với Stern lấy DeepSeaTooth hoặc DeepSeaScale.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "devon-goods",
+            "label": "Devon Goods",
+            "id": 507
+          },
+          {
+            "kind": "item",
+            "key": "go-goggles",
+            "label": "Go-Goggles",
+            "id": 512
+          },
+          {
+            "kind": "item",
+            "key": "scanner",
+            "label": "Scanner",
+            "id": 537
+          }
+        ]
+      },
+      {
+        "heading": "4. Bốn lượt đổi NPC",
+        "text": "Ở Rustboro, Ralts đổi Seedot tên DOTS. Tại Fortree, Volbeat đổi Plusle tên PLUSES. Ở Pacifidlog, Bagon đổi Horsea tên SEASOR. Tại Battle Frontier, Skitty đổi Meowth tên MEOWOW. Kiểm tra có bản dự phòng nếu muốn giữ loài đem đổi.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "rustboro-city-area",
+            "label": "Rustboro City"
+          },
+          {
+            "kind": "pokemon",
+            "key": "seedot",
+            "label": "Seedot",
+            "id": 273,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "plusle",
+            "label": "Plusle",
+            "id": 311,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "horsea",
+            "label": "Horsea",
+            "id": 116,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "meowth",
+            "label": "Meowth",
+            "id": 52,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Kiểm HM, huy hiệu và Pokémon tương thích trước khi đi. Đặt mục giao đồ cốt truyện trước nhánh Scanner, Meteorite và trao đổi. Sau khi xử lý chướng ngại, quay lại chương tiến trình tương ứng."
+      }
+    ],
+    "references": [
+      "https://www.dittobase.com/emerald/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix:Emerald_walkthrough"
+    ],
+    "verifiedOn": "2026-12-01"
+  }
+]

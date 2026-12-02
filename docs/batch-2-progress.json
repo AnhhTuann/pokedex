@@ -15515,6 +15515,2560 @@
           "blocker": "Explicit approval required for application CMS update"
         }
       ]
+    },
+    "fireredLeafgreenChapter7": {
+      "positions": [
+        7
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 8,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-7",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 7,
+          "cmsId": 209,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Fuchsia: Safari Zone and the Soul Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "4ea37195396c7315c5c947ba3522890cbd20358388319c657b5dce0e88a05321",
+          "afterSha256": "38c63dcc280e988f23e2c4954796c82d138567063d1e6ddb22aba976cb342d96",
+          "previewReviewPlanSha256": "06564f715eeb6ef9f043a9771198fa77460a01ec4242a4aa2468e6015eb9a28b",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 7,
+          "cmsId": 210,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Fuchsia: Safari Zone và Soul Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "df2e5dfb06f3645e2952713c66eb958e486c8d4baac0f088a5799f440811496c",
+          "afterSha256": "1a4518fba508cd19bbe5c68c7b08f2f20f80985cecd185395ac9c0885095c1f5",
+          "previewReviewPlanSha256": "6ae0e5a5d8fcbb3c19def45842ae83d370defcc4386fc074db5bd0257efcc65e",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 7,
+          "cmsId": 302,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Fuchsia: Safari Zone and the Soul Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "4ea37195396c7315c5c947ba3522890cbd20358388319c657b5dce0e88a05321",
+          "afterSha256": "9d27c6e270c75fee4967ba8960c43e785ccc21ef46a0109a8e3f3d84d0362165",
+          "previewReviewPlanSha256": "3a1d32bb2d57e5a8d35132cd6084f16e356f691564a8f80e0d5a9e46300be26e",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 7,
+          "cmsId": 301,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Fuchsia: Safari Zone và Soul Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "df2e5dfb06f3645e2952713c66eb958e486c8d4baac0f088a5799f440811496c",
+          "afterSha256": "91845baa0b237ce1dbfa192e3fcfa07d0a90def971c6085a1544fb08040381ec",
+          "previewReviewPlanSha256": "4277ff1bc632f51f259f2d51b2136551c76f86876f3cd8d43dc85d77094fe346",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "fireredLeafgreenChapter8": {
+      "positions": [
+        8
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 9,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-8",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 8,
+          "cmsId": 212,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Saffron: Silph Co. and the Marsh Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_11",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "00da7ed6623621ea11eb4fe213e78f8780e0dc2fbbb1ae1e5102c6daf72e8bc6",
+          "afterSha256": "cc2786fc27799b9e70784fc2f845e0c413bc44e14cf6a632aa93a65e7d1a2b45",
+          "previewReviewPlanSha256": "c2265199d47f546d9a3abfdb3ae0c8075510e63518f7f4098b05fa173868b240",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 8,
+          "cmsId": 211,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Saffron: Silph Co. và Marsh Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_11",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "3f3547d9c63c0d5577357dbcdd291fdee4c97cc2d855e6019e350466e5049fde",
+          "afterSha256": "527cb58d5b460bbfe8ba5e2f77ff82f80d032c68fd70f32cf891218810755a48",
+          "previewReviewPlanSha256": "c95e0186479262ab10dc8e24dd074f6c18a1f3aa334e700c767e7ced24e27d5c",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 8,
+          "cmsId": 303,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Saffron: Silph Co. and the Marsh Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_11",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "00da7ed6623621ea11eb4fe213e78f8780e0dc2fbbb1ae1e5102c6daf72e8bc6",
+          "afterSha256": "259d5b2b7bfbaa016a09b58027fb5f968461e8a66c0682830a945ea95a251101",
+          "previewReviewPlanSha256": "4a776706366199a7df5428fca267a8bb33d45f9f18c7ae3c31d986c6ad5549c1",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 8,
+          "cmsId": 304,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Saffron: Silph Co. và Marsh Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_11",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "3f3547d9c63c0d5577357dbcdd291fdee4c97cc2d855e6019e350466e5049fde",
+          "afterSha256": "a84b3b8e553f0929bad91deaa46eefe994a7aac1490a99ed939925a03a8a85d5",
+          "previewReviewPlanSha256": "a851c37d1a68bd3be458871b7c88d5f3d9766c88c8c990f1ad84223bbb856e8a",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "fireredLeafgreenChapter9": {
+      "positions": [
+        9
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 10,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-9",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 9,
+          "cmsId": 213,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Cinnabar: Pokémon Mansion and the Volcano Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_13",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "f5fd6f882c31a4976f61a1120a8a7ff7df0569b3cd1db2df8e939e2ce8ce7534",
+          "afterSha256": "af095149d14ff976d4383f801c5adbcadc5e9b56d1d779f8b891e724307cdde9",
+          "previewReviewPlanSha256": "c916581e6221e82a68ad231a1e5639bff1f5cbb5739f802e133d61fc94e692e9",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 9,
+          "cmsId": 214,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Cinnabar: Pokémon Mansion và Volcano Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_13",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "82e64810026190ac89f30b679626273a7530e9c95631570e858bd4ede38640f0",
+          "afterSha256": "f7f2db0cd498731d838d0d9f4bd20701514206fe8708997650f7ceae5ca3ce6d",
+          "previewReviewPlanSha256": "d387f258d0cb82268e6d68482702c75700ca91251885bf87a88a65ef7fa9620f",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 9,
+          "cmsId": 306,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Cinnabar: Pokémon Mansion and the Volcano Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_13",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "f5fd6f882c31a4976f61a1120a8a7ff7df0569b3cd1db2df8e939e2ce8ce7534",
+          "afterSha256": "9fdf78c83d3647f48766245b627dbc6f7e1df1f9e4bb5118808ca91acbd94232",
+          "previewReviewPlanSha256": "a63e38652bde47c1dd763ef3a7b60d2a60bddbd74f9c0eecaf48e4d7e249a3c5",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 9,
+          "cmsId": 305,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Cinnabar: Pokémon Mansion và Volcano Badge",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_13",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+          ],
+          "beforeSha256": "82e64810026190ac89f30b679626273a7530e9c95631570e858bd4ede38640f0",
+          "afterSha256": "b2441bc17b9ebc5385e01db6ad77aa0231c7863c3e2b38a87942847e6a3e91eb",
+          "previewReviewPlanSha256": "7e43b07a89d40fe0a809407ac86d6439a9b3b5c2cb0b31c5d83fac39e7acd97f",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "fireredLeafgreenChapter10": {
+      "positions": [
+        10
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 11,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-10",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 10,
+          "cmsId": 216,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Viridian Gym and the Pokémon League",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://raw.githubusercontent.com/pret/pokefirered/master/data/maps/ViridianCity/scripts.inc",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_16",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_17"
+          ],
+          "beforeSha256": "0365549e8cf051a0c3d71d1bd897dce83013497c755252b35e13aeb4eea852cd",
+          "afterSha256": "262879955ce51b98b1b1f53542a0d9ad70da6c11f61f532214ee26d438ecbda9",
+          "previewReviewPlanSha256": "2280546a0cde60e4fdd6678245e0746ebef8b37b8f22b6bb2208340e267b4d0d",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 10,
+          "cmsId": 215,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Viridian Gym và Pokémon League",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://raw.githubusercontent.com/pret/pokefirered/master/data/maps/ViridianCity/scripts.inc",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_16",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_17"
+          ],
+          "beforeSha256": "82490eb9940b1296c860a88686a88bdaf6d7f43c528d57f9d776ac92f542168e",
+          "afterSha256": "3ff49b1d620b219fd2f58003bfdfa47f12c3d85d19aa69fe0e1848bac93547b3",
+          "previewReviewPlanSha256": "bc50213685b65569888975d79f932a4e9529797b6347d8ce00ea5db8d8be51bc",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 10,
+          "cmsId": 307,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Viridian Gym and the Pokémon League",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://raw.githubusercontent.com/pret/pokefirered/master/data/maps/ViridianCity/scripts.inc",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_16",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_17"
+          ],
+          "beforeSha256": "0365549e8cf051a0c3d71d1bd897dce83013497c755252b35e13aeb4eea852cd",
+          "afterSha256": "88e2ae08601a2ecb919124c5c774d5e0818d63a92b1b165f5cdeb4959c6666d6",
+          "previewReviewPlanSha256": "7bc90ce4168ea02cc1e25ac3f3e0425c3258f3323b85ad412b2d6c38f7a74360",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 10,
+          "cmsId": 308,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Viridian Gym và Pokémon League",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://raw.githubusercontent.com/pret/pokefirered/master/data/maps/ViridianCity/scripts.inc",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_16",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_17"
+          ],
+          "beforeSha256": "82490eb9940b1296c860a88686a88bdaf6d7f43c528d57f9d776ac92f542168e",
+          "afterSha256": "ed05064abce0dd2ec0c4515fb98d5433c0f8d32152efca91fb38b18b9fc28178",
+          "previewReviewPlanSha256": "d662df815f4dfd2e978aa60d0bb9700711e1c2bdd1f4f4bb6994c10afd3542fc",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "fireredLeafgreenChapter11": {
+      "positions": [
+        11
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 12,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-11",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 11,
+          "cmsId": 217,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Sevii Islands: Lostelle and the Network Machine",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_18",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19"
+          ],
+          "beforeSha256": "d5e2727d523d8dc46bdb92452d4b7529abf64093d53d04f8ad1b5a1c9f669811",
+          "afterSha256": "e4f38bd98afcd63cbddfd9ebea3260db5bd7eb1250b0fc5397754b6b9795b90b",
+          "previewReviewPlanSha256": "afb60ea9ae9a464a1e4074caffb675aa4c7673f0899a8bb056d696e792a8ad7d",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 11,
+          "cmsId": 218,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Sevii Islands: Lostelle và Network Machine",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_18",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19"
+          ],
+          "beforeSha256": "2aa9809bca4b69d531f63ac048b72313f56f015fcf7ca4db7952cfe35d9602e6",
+          "afterSha256": "31ff8930b9e635fb0101cd687c2780d25b2462e1bc525622f04f766dcb211d3b",
+          "previewReviewPlanSha256": "9d0bc33c3843ae5affc717941f0f8745bfff18dd5f38f5ce9630182e996216e3",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 11,
+          "cmsId": 310,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Sevii Islands: Lostelle and the Network Machine",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_18",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19"
+          ],
+          "beforeSha256": "8f674d287b9fff64b929d571d77e410460e958be959726623ea7b87ebc54b9fd",
+          "afterSha256": "d0f34c13473c8699c7cdf90a12d165a7cf563dd15ff620d6440b7a308ce98205",
+          "previewReviewPlanSha256": "92f7fc0cf251d83651bb91c4c252fdf50511fc0c8e3b4c4df2f1fb5ff4e8bcc2",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 11,
+          "cmsId": 309,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Sevii Islands: Lostelle và Network Machine",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_18",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19"
+          ],
+          "beforeSha256": "2aa9809bca4b69d531f63ac048b72313f56f015fcf7ca4db7952cfe35d9602e6",
+          "afterSha256": "3011031850a4f32f8fd20a470da3ac196d15818fffb61af40cb4572b8af35e28",
+          "previewReviewPlanSha256": "024bac7c356edcd631beda053804252f4c057fec98ab7f6320f101c9ed3066c7",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "fireredLeafgreenChapter12": {
+      "positions": [
+        12
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 13,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-12",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 12,
+          "cmsId": 220,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "The Legendary Birds and Mewtwo",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_12",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15"
+          ],
+          "beforeSha256": "fac0f2d15f05c94f81cd15cac04a77749e7a6ed976673b6ba99c878d16de9126",
+          "afterSha256": "6338e46cb708b27a7c59a64fb979f27f3617d708e7bccd33321cd440b8ef315a",
+          "previewReviewPlanSha256": "d852ce49be799a6b1c045d36667e3e23fd6529506100a18f4156e4ea4ec240df",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 12,
+          "cmsId": 219,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Ba chim huyền thoại và Mewtwo",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_12",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15"
+          ],
+          "beforeSha256": "ac71b76d88211f71f05db9116af075d8d53ccc2cda48ffbf2943f9d1207c337a",
+          "afterSha256": "5dce7d72984ae457d5f156d952f17f55be2f39dffe69f60ae18a77189f1f0418",
+          "previewReviewPlanSha256": "91c641f06954e3adcd6826b515b83eb370da4f8f4ffae9dd4394553af2910c1c",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 12,
+          "cmsId": 312,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "The Legendary Birds and Mewtwo",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_12",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15"
+          ],
+          "beforeSha256": "fac0f2d15f05c94f81cd15cac04a77749e7a6ed976673b6ba99c878d16de9126",
+          "afterSha256": "6c284f9f0466adad22c6cf029c665e1197c9397d35d8f07ea5ea7e5972c19fa1",
+          "previewReviewPlanSha256": "43455164843c5a354dfcd8dcacf28da2569b13c3726e4b2d75d1726f12cf7801",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 12,
+          "cmsId": 311,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Ba chim huyền thoại và Mewtwo",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_12",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15"
+          ],
+          "beforeSha256": "1d5c47492c5384472302f8cdf8527df6d3ce7c31a71d0318145d758268fdbf6b",
+          "afterSha256": "09d7f6dee5871dded2465ddf1a3468e576b666eed36976a6466a7c323061b208",
+          "previewReviewPlanSha256": "26750d06c794468bccb4fc9c2b6c0fa6a7755e75a7c7926453e618ff6cdf86ed",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "fireredLeafgreenChapter13": {
+      "positions": [
+        13
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 14,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-13",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 13,
+          "cmsId": 221,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "HMs, Key Items, and In-Game Trades",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://pokemondb.net/firered-leafgreen/hms",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen"
+          ],
+          "beforeSha256": "fe7076984e2ce503dde9ebef839033491727978e040c7b3023d80538a2730519",
+          "afterSha256": "1568b1adb4f4bb40ff7f6497ef7815012d2b1b32b74eb0609f6ee050428b871b",
+          "previewReviewPlanSha256": "590fe2a0a4407e07fd4f23301186184e8a3c2135a2c0cccea8e5efb541490754",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 13,
+          "cmsId": 222,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Tra cứu HM, vật phẩm nhiệm vụ và đổi Pokémon",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://pokemondb.net/firered-leafgreen/hms",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen"
+          ],
+          "beforeSha256": "d5a8e2fa5af647d18dc002595766911a16287a8ed2f37ca4c375e39a335ecea7",
+          "afterSha256": "9a74f71463d776ea2eba60717e2f05eaaf1b7fbf762a3842336653fd71e0a2dc",
+          "previewReviewPlanSha256": "7418c746649797ac240ce2868c415dd1965035ed2e35101a7460bba79eb22383",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 13,
+          "cmsId": 314,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "HMs, Key Items, and In-Game Trades",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://pokemondb.net/firered-leafgreen/hms",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen"
+          ],
+          "beforeSha256": "4c35b1e9926e65c6811d4671d805c527cf52d4aa150bf029c1aedce110740d8c",
+          "afterSha256": "51c8ef1843fc5605958cf5456392413cc57c2eb95f8050f6cf9c5882aaace676",
+          "previewReviewPlanSha256": "30b7a22c811ffa491bb91ebbbdb4b0572f4145537e62a9278d543c9d198d7239",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 13,
+          "cmsId": 313,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Tra cứu HM, vật phẩm nhiệm vụ và đổi Pokémon",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://pokemondb.net/firered-leafgreen/hms",
+            "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen"
+          ],
+          "beforeSha256": "bf4cdc4adaebddc0f3e7fa2ba51bf667ab8f6a7f3ebaeadbd81e5a9e4cb1fe08",
+          "afterSha256": "5e43941163e059399ba44ba71c7095948e625bc79cb14c3fdb59491e92bfcd86",
+          "previewReviewPlanSha256": "cddc2be08fc620fcfee5e9b45f4713f67ef57f1254e9eebe682da0051043a7dc",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "fireredLeafgreenChapter14": {
+      "positions": [
+        14
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 15,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-14",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 14,
+          "cmsId": 223,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Rare Pokémon, Roamers, and Events",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+            "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
+            "https://www.dittobase.com/firered-and-leafgreen/version-exclusives"
+          ],
+          "beforeSha256": "a7b70ce0225641d11d47e82891347171343705500abb3fe7a6bfa7972fed9a88",
+          "afterSha256": "6a0eaa2e7e8dc2b77642b1035d4099f73cb455c007deb19736d7385d99fa567a",
+          "previewReviewPlanSha256": "160e6b98b2763f3c98498c0260b7703df031eee9422b14f6223d4ca416e10bad",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 14,
+          "cmsId": 224,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Pokémon hiếm, đi lang thang và sự kiện",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+            "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
+            "https://www.dittobase.com/firered-and-leafgreen/version-exclusives"
+          ],
+          "beforeSha256": "5b1cadda610a773ab953c4db3b739822f09a5ab7e81f357c5aba726128348890",
+          "afterSha256": "28c7bfc77bd4e0d82a51097103e3ab98c4bc4c14ae7024dd080d8f73dd240250",
+          "previewReviewPlanSha256": "20ea175a91091041d90741b1bb6bb4dc9e26505f0554e126e0ba8502a2fc47c5",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 14,
+          "cmsId": 316,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Rare Pokémon, Roamers, and Events",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+            "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
+            "https://www.dittobase.com/firered-and-leafgreen/version-exclusives"
+          ],
+          "beforeSha256": "a7b70ce0225641d11d47e82891347171343705500abb3fe7a6bfa7972fed9a88",
+          "afterSha256": "b27853dbb54dc98fba544728b15a9c07aa66ccbb3f8c32e6467fba532e24c785",
+          "previewReviewPlanSha256": "e8f79f3f5ffd2b40b100577cf08b566986f5c1ea0a71a07544d71d6165cd34ab",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 14,
+          "cmsId": 315,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Pokémon hiếm, đi lang thang và sự kiện",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+            "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
+            "https://www.dittobase.com/firered-and-leafgreen/version-exclusives"
+          ],
+          "beforeSha256": "5b1cadda610a773ab953c4db3b739822f09a5ab7e81f357c5aba726128348890",
+          "afterSha256": "a400dfa2db118971bc41958fffb894db1a8414b833ca826c045e544420c49f66",
+          "previewReviewPlanSha256": "d96672cb522fa858da38f3ccd106e09eeea1ccdf559144603ba31340660541cf",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "fireredLeafgreenChapter15": {
+      "positions": [
+        15
+      ],
+      "verifiedDrafts": 4,
+      "previewUpdates": 4,
+      "applicationUpdates": 0,
+      "proposalConflicts": 0,
+      "applyRerunChanges": 0,
+      "rollbackRestored": 4,
+      "rollbackRerunChanges": 0,
+      "chromiumWidths": [
+        1440,
+        390
+      ],
+      "chromiumPassed": 8,
+      "nextPosition": 16,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/frlg-15",
+      "reports": [
+        {
+          "gameVersion": "firered",
+          "language": "en",
+          "order": 15,
+          "cmsId": 226,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/en.json",
+          "draftTitle": "Seven Island, Trainer Tower, and the League Rematch",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19",
+            "https://bulbapedia.bulbagarden.net/wiki/Trainer_Tower",
+            "https://bulbapedia.bulbagarden.net/wiki/Rematch",
+            "https://www.serebii.net/fireredleafgreen/elitefour.shtml"
+          ],
+          "beforeSha256": "59f007b67260c486c16a7d992cb4c497415b84af19b8bcc5b27b7a9f14b4221e",
+          "afterSha256": "5a4c5725ea888d63bf2874826d6a679fa6055150c1ccedda681ca89fd504ede4",
+          "previewReviewPlanSha256": "913ef119abfcb3bac1ce291a8dbaa3ebe225db0734bd3fc4976122ea5734e57f",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "firered",
+          "language": "vi",
+          "order": 15,
+          "cmsId": 225,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/firered/vi.json",
+          "draftTitle": "Seven Island, Trainer Tower và tái đấu League",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19",
+            "https://bulbapedia.bulbagarden.net/wiki/Trainer_Tower",
+            "https://bulbapedia.bulbagarden.net/wiki/Rematch",
+            "https://www.serebii.net/fireredleafgreen/elitefour.shtml"
+          ],
+          "beforeSha256": "baf33d83062f1c74241e92bb27cd50e68b8fbae970f2ff4b26143dd9ee114e0a",
+          "afterSha256": "324259a263245a1d150942508d03e5c1de58ec24f61a6bcfb38a71d91885b1fc",
+          "previewReviewPlanSha256": "6e1111a8e9cdf62a3f85b07909ed95feb70e71122e6bc5ecd193f1538fddf229",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "en",
+          "order": 15,
+          "cmsId": 317,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/en.json",
+          "draftTitle": "Seven Island, Trainer Tower, and the League Rematch",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19",
+            "https://bulbapedia.bulbagarden.net/wiki/Trainer_Tower",
+            "https://bulbapedia.bulbagarden.net/wiki/Rematch",
+            "https://www.serebii.net/fireredleafgreen/elitefour.shtml"
+          ],
+          "beforeSha256": "59f007b67260c486c16a7d992cb4c497415b84af19b8bcc5b27b7a9f14b4221e",
+          "afterSha256": "bda13bf6ab1abf08e9ed2f0fee11da73b28241664887d9499a1a79ba2832d767",
+          "previewReviewPlanSha256": "0c5ccdd1aa10ab26df8163489ccdd1387d2fdfa4cffe9b05cae86a952f293d8a",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        },
+        {
+          "gameVersion": "leafgreen",
+          "language": "vi",
+          "order": 15,
+          "cmsId": 318,
+          "draftFile": "pokedex-backend/prisma/seeds/guides/leafgreen/vi.json",
+          "draftTitle": "Seven Island, Trainer Tower và tái đấu League",
+          "verifiedOn": "2026-12-01",
+          "sources": [
+            "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19",
+            "https://bulbapedia.bulbagarden.net/wiki/Trainer_Tower",
+            "https://bulbapedia.bulbagarden.net/wiki/Rematch",
+            "https://www.serebii.net/fireredleafgreen/elitefour.shtml"
+          ],
+          "beforeSha256": "baf33d83062f1c74241e92bb27cd50e68b8fbae970f2ff4b26143dd9ee114e0a",
+          "afterSha256": "957bc6e233c77263edeb54cfc1aca86874046792415f2607861fc5727c304179",
+          "previewReviewPlanSha256": "e46e3688b25f01216537c54abf670ff32345f541b458c131eeb8f9a76db38ed6",
+          "verified": true,
+          "previewUpdated": true,
+          "applicationUpdated": false
+        }
+      ]
+    },
+    "emeraldAudit": {
+      "checkedAt": "2026-12-01",
+      "baselineCompared": {
+        "vi": 13,
+        "en": 4
+      },
+      "applicationWrites": 0,
+      "missingEnglishPositions": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "completeFactVerifiedContent": false,
+      "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/emerald-audit",
+      "next": {
+        "position": 3,
+        "viCmsId": 781,
+        "enPositionsStillMissing": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "findings": "WALKTHROUGH_COVERAGE.md#emerald--kiểm-toán-cms-trước-khi-soạn",
+      "verifiedPositions": [
+        1,
+        2
+      ],
+      "reviewedPreview": {
+        "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview/emerald-1-2",
+        "previewUpdates": 4,
+        "applyRerunChanges": 0,
+        "rollbackRestored": 4,
+        "rollbackRerunChanges": 0,
+        "chromiumWidths": [
+          1440,
+          390
+        ],
+        "chromiumPassed": 8,
+        "reports": [
+          {
+            "gameVersion": "emerald",
+            "language": "en",
+            "order": 1,
+            "cmsId": 792,
+            "draftFile": "pokedex-backend/prisma/seeds/guides/emerald/en.json",
+            "draftTitle": "Littleroot, Your First Pokémon, and Petalburg",
+            "verifiedOn": "2026-12-01",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_1"
+            ],
+            "beforeSha256": "86bfd009369a7a4a217039557b07255bc59ffa85cb6da9d6f25d4e23aeec5f79",
+            "afterSha256": "94d1ea260a8be5db303c9f9ad4cba6eacb0c23be3c2cfc8a88815aa7bb088234",
+            "previewReviewPlanSha256": "b37d961f0761e2ecf9ab93a3aeeb71875b97684f0856dc7cda129bef88bfdf98",
+            "verified": true,
+            "previewUpdated": true,
+            "applicationUpdated": false
+          },
+          {
+            "gameVersion": "emerald",
+            "language": "en",
+            "order": 2,
+            "cmsId": 793,
+            "draftFile": "pokedex-backend/prisma/seeds/guides/emerald/en.json",
+            "draftTitle": "Petalburg Woods, Rustboro, and the Stone Badge",
+            "verifiedOn": "2026-12-01",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_2"
+            ],
+            "beforeSha256": "c7070fa34d418b0f3fedeb62a735fc484404324eed147bbf518bff97fb9af5bd",
+            "afterSha256": "5d2f98ce5be1a3f5c804d85b584c6704fa8cb5dcdf97a412f3de2242ed202cf3",
+            "previewReviewPlanSha256": "b37d961f0761e2ecf9ab93a3aeeb71875b97684f0856dc7cda129bef88bfdf98",
+            "verified": true,
+            "previewUpdated": true,
+            "applicationUpdated": false
+          },
+          {
+            "gameVersion": "emerald",
+            "language": "vi",
+            "order": 1,
+            "cmsId": 779,
+            "draftFile": "pokedex-backend/prisma/seeds/guides/emerald/vi.json",
+            "draftTitle": "Littleroot, Pokémon đầu tiên và Petalburg",
+            "verifiedOn": "2026-12-01",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_1"
+            ],
+            "beforeSha256": "ad0e731056ea046882f88b494b196bbe082a2537aa62b16c97fbde7feb5c890c",
+            "afterSha256": "f2f2d01dd8b1cf46851fefb4c9ef9f901f39e52fbb3e8a5f984afe081ab87bc8",
+            "previewReviewPlanSha256": "d61447483c57ede2447c19ee194649d53464b1e114357cab6c6493d7c8d41d6a",
+            "verified": true,
+            "previewUpdated": true,
+            "applicationUpdated": false
+          },
+          {
+            "gameVersion": "emerald",
+            "language": "vi",
+            "order": 2,
+            "cmsId": 780,
+            "draftFile": "pokedex-backend/prisma/seeds/guides/emerald/vi.json",
+            "draftTitle": "Petalburg Woods, Rustboro và Stone Badge",
+            "verifiedOn": "2026-12-01",
+            "sources": [
+              "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_2"
+            ],
+            "beforeSha256": "43e8af361ea38be53a51b22d5d2c75912d0ff994b7d916395105c791d855fb8f",
+            "afterSha256": "feb4ffe76b0c9549f03bd33d3c5445a251e78281daec21b17d4a2dc09d59bc73",
+            "previewReviewPlanSha256": "d61447483c57ede2447c19ee194649d53464b1e114357cab6c6493d7c8d41d6a",
+            "verified": true,
+            "previewUpdated": true,
+            "applicationUpdated": false
+          }
+        ]
+      },
+      "englishGapImportBlocker": "Reviewed update requires an existing CMS row. Append-only seed classifies every empty English position 3–11 as conflict while positions 12 and 13 exist."
+    },
+    "batch3a": {
+      "emerald": [
+        {
+          "position": 3,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 3,
+              "cmsId": 781,
+              "previewId": 781,
+              "draftTitle": "Dewford, Granite Cave và Knuckle Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_3"
+              ],
+              "beforeSha256": "d1e690642b422ebcf1f7fb3c8706d3f5fe6ae924074e8d5d15cdf9001f0967d8",
+              "afterSha256": "b698f44bb026e1118b3bdfb84d6de37ddcd91f7c96255144f6f95b22b63fff0e",
+              "planSha256": "7d2a9e4e8b038c6270afb92fc5f675fe62854995b91bab5f743d6570846d40b4",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 3,
+              "cmsId": null,
+              "previewId": 14,
+              "draftTitle": "Dewford, Granite Cave, and the Knuckle Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_3"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "41f97f457e1a71c122d867e16212508003a0120ce358c73d720b07efaeb96e21",
+              "planSha256": "fc4613026ae26c0fd008a497af9c22997b54f60647f0fbc6765647b00beb880d",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-3",
+          "conflictPlanSha256": "67d22db9b433b9a9761744bde3de889e4d3a6cb2d188e8d8eeb23a3d2731835f",
+          "rollbackPlanSha256": "5cc4e451a93bf39d1b18526993d67e29dd9847e82d03fcaa0288763183ba470c"
+        },
+        {
+          "position": 4,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 4,
+              "cmsId": 782,
+              "previewId": 782,
+              "draftTitle": "Slateport, Mauville và Dynamo Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_4",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_5"
+              ],
+              "beforeSha256": "ce7072a37c0c6b8315a2c1b86b5c7c62dda8714e20342308bdc2cada32d3d2a5",
+              "afterSha256": "f32f6e8b97a1a3d7c451b6eca07ab08065486ed4ecf0bd30cc023049bb7bcf2a",
+              "planSha256": "3456960b1fbf359f4ca71ebab57dc8c6ebec6544f816e1bbdd35829de62d6121",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 4,
+              "cmsId": null,
+              "previewId": 16,
+              "draftTitle": "Slateport, Mauville, and the Dynamo Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_4",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_5"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "f9b0d2743f953444b61be1210187097f621f03d5344720939ce0e8c2ff1eaf20",
+              "planSha256": "cb2493f9c63cbdc1b8b83b94f46c66fab1778fc0d149545bfa54b11cdc4a1da2",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-4",
+          "conflictPlanSha256": "6c9a84e92c6e03921ddd4adbaecbb2b2a2b17f61b770d896f5cd85730a2bb8a2",
+          "rollbackPlanSha256": "d796becd07a015cd0377591546119ddf1d826ea56785242eca1677d5315a8123"
+        },
+        {
+          "position": 5,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 5,
+              "cmsId": 783,
+              "previewId": 783,
+              "draftTitle": "Mt. Chimney, Lavaridge và Heat Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_6",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_7"
+              ],
+              "beforeSha256": "ba7697d4338dbb7427bbd77a4929a0896b01b26249420baaf00eaf7e9a826035",
+              "afterSha256": "4ce0f10e516b6dd84aafbe87e47d404b02d4059fcc8146c2a8fb09159b970e79",
+              "planSha256": "1561e7abf578e08136d4cb1eca785aed1e3fe2d356c2d6393f98b5b2569619f5",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 5,
+              "cmsId": null,
+              "previewId": 18,
+              "draftTitle": "Mt. Chimney, Lavaridge, and the Heat Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_6",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_7"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "40b636b8824d5a7a45ac859d6ee61f5aba86f55f01d0deca1e4a23253e590eb8",
+              "planSha256": "cc2ab92416a0fe9d0883a8299f4431e02d0eb397ebb9e5a0368539e39326d0d7",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-5",
+          "conflictPlanSha256": "3f81f6df59f5be1aa806e70ba6399c9bd22ea6ef9730bc3f58886f8c5159a382",
+          "rollbackPlanSha256": "490e4986e9dae2a625d216c4f15c9f2009c1315662a64919c0417ceefe6ff371"
+        },
+        {
+          "position": 6,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 6,
+              "cmsId": 784,
+              "previewId": 784,
+              "draftTitle": "Petalburg, Norman và Balance Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_8"
+              ],
+              "beforeSha256": "4ee3ef10f6556f487a540e26d47366d903840602fa87785d68ab0b91e56a59e1",
+              "afterSha256": "831866c4fbf212844eb9868868b4dd4ca5da025f934f871ede659924075abb03",
+              "planSha256": "98509658bd546aadf51065ebee3b7bb967eb6ee45485a9b42b6d37d0210ee71e",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 6,
+              "cmsId": null,
+              "previewId": 20,
+              "draftTitle": "Petalburg, Norman, and the Balance Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_8"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "ac5fd417ec2bf4ae602fa6d9b8af4bc919cc9b732e6a483d2c0c60a6f7af1def",
+              "planSha256": "b4dba034509f9844e4472c420dec437030c7ee9c1a017bb64b5e46947ea2ad8b",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-6",
+          "conflictPlanSha256": "b86734a39f2dc6bc83510986340d3c6a15c2839efd62a684eb1746954eca1fb5",
+          "rollbackPlanSha256": "e0f0f71f4beb9f281641d224273d82fb70dd1778e9cbda27753e43c7ef3375cd"
+        },
+        {
+          "position": 7,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 7,
+              "cmsId": 785,
+              "previewId": 785,
+              "draftTitle": "Weather Institute, Fortree và Feather Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_9",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_10",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_11"
+              ],
+              "beforeSha256": "06b94570d5a580bca2adc176ec6e9d20354133e53543a5aaddac10a3bae79a0a",
+              "afterSha256": "063b82caa59e66b32cd566da7a76251100d004dd3ed5242bbda894403722e8d4",
+              "planSha256": "165e610ec2bf12c8d6ef9bcdf39588c351008d9cd86f2ae4a2181b5decd84f94",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 7,
+              "cmsId": null,
+              "previewId": 22,
+              "draftTitle": "Weather Institute, Fortree, and the Feather Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_9",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_10",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_11"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "620bebc9e4524eae2f9c7c1de663c5133b18112fd332c6f0b2b3f04eecd9b7e1",
+              "planSha256": "11d3d2c4ad52ac77d5f5aefc051156cc087e90545e1cafddfd9d687a7eab8869",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-7",
+          "conflictPlanSha256": "666172c27000095cb7646a8e9d4431b9b201e58ba78e07256a5518ec520ffdb1",
+          "rollbackPlanSha256": "e0ac59d7e420ba52c6bd3946c837de35cf188d976513ce43ddad86f1cc83e770"
+        },
+        {
+          "position": 8,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 8,
+              "cmsId": 786,
+              "previewId": 786,
+              "draftTitle": "Mt. Pyre, hai căn cứ và Mind Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_12",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_13",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_14"
+              ],
+              "beforeSha256": "00d8412af8cd1bd1b3284e5eb809f25328de619647baa46d6355e2f2f44bb832",
+              "afterSha256": "860f8fcab22ea40775a745f4cd977a183e46a5f971bd34e81ef529fac5a49503",
+              "planSha256": "29c928e806e8d44e4be43d4d8d670d9a141562ec20aebbbc1d98b03e0c525009",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 8,
+              "cmsId": null,
+              "previewId": 24,
+              "draftTitle": "Mt. Pyre, Both Hideouts, and the Mind Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_12",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_13",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_14"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "eae41a8d3228a30f358929709bd67c6e470f7f2e33018286b75bda7975beff6f",
+              "planSha256": "886fe1ef15d69d6dfc768e73c05d2fa247ebf88a7bc4fb26f9a849bfb5c82d48",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-8",
+          "conflictPlanSha256": "76e118fba642911c477f735ecb9b68d4a2f11de691f1a206c7a51963ff420478",
+          "rollbackPlanSha256": "1c42d975a4262fde37157f68ae1b7f0c9cdd05bf78aa817926414d03c2a9c1c7"
+        },
+        {
+          "position": 9,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 9,
+              "cmsId": 787,
+              "previewId": 787,
+              "draftTitle": "Seafloor Cavern, Rayquaza và Rain Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_15",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_16",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_17"
+              ],
+              "beforeSha256": "67d18e257858decf484171428ad8637351e16be838054e09053cb3bf749bcad1",
+              "afterSha256": "d2fe0c14edff813fc6eccce3818e78533cc9cd04bb15cf67474363355438a97a",
+              "planSha256": "6b71834bf425b15408178d2c56fececc14ec58aec7e525f009727c95190eadec",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 9,
+              "cmsId": null,
+              "previewId": 26,
+              "draftTitle": "Seafloor Cavern, Rayquaza, and the Rain Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_15",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_16",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_17"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "884562b422f521bc57a1b1f70dd5daed4f9ad3ab28e33f438d328aab6af6d1e2",
+              "planSha256": "00844b75e22a618fe5d29b5403db88ad42a0d916600cf93fc0b2118d0fd380ca",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-9",
+          "conflictPlanSha256": "16bc1f84e349b14151d24cd457dc4994c2214dc53900e3f6eb6994656d115d0c",
+          "rollbackPlanSha256": "8f1525fc52ac3de417f6c144c7a0d324074e74e381734feb9aab7409f31cf08c"
+        },
+        {
+          "position": 10,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 10,
+              "cmsId": 788,
+              "previewId": 788,
+              "draftTitle": "Ever Grande, Victory Road và Wallace",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_19",
+                "https://www.serebii.net/emerald/elitefour.shtml"
+              ],
+              "beforeSha256": "b1447561e2fef1b96bc98846491f9865e6ac1123dbc39e612dbecbdaecb37f89",
+              "afterSha256": "d49a098a3b3a59ad4b740cfbc1469192cc5a7a72c325fb2a2870bd4821fcbb16",
+              "planSha256": "09d480a4f76cbe37087ddfef556a314ae70c67a8677289b358ff95f8d15a1b4b",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 10,
+              "cmsId": null,
+              "previewId": 28,
+              "draftTitle": "Ever Grande, Victory Road, and Wallace",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_19",
+                "https://www.serebii.net/emerald/elitefour.shtml"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "0bfbd88cc0c11ad28ef06396d4e47ef43f2bcc90204c9f461d8eac351b0c0812",
+              "planSha256": "668b1b6c26649bef845cef5c2384ef53894dcf34ad6e36e24bb9bdc35d76257b",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-10",
+          "conflictPlanSha256": "afedfbe9872a87a9f8217d4bee2f2baae04efaa82cf15d8ab4f4a9621b4f76b6",
+          "rollbackPlanSha256": "7ac5ba0e6ea0c40b9bcab7d46c7057ea714f40cb88d143753b56837837e6d58f"
+        },
+        {
+          "position": 11,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 11,
+              "cmsId": 789,
+              "previewId": 789,
+              "draftTitle": "Rayquaza, Pokémon huyền thoại và vé sự kiện",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_%28Emerald%29",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
+                "https://www.serebii.net/emerald/regi.shtml"
+              ],
+              "beforeSha256": "bf41b0c32219b0592b2ad5cb96eba2df290dd71ffe73c9736d6440fd2ee4b5f8",
+              "afterSha256": "5b0fad04c065fa0001c00d11bfe8c525da963030b026106891b6d95003cdd963",
+              "planSha256": "c9b6fe52d0da69a72feabf08b2efb4c9b592b7f36e5cf4972bf51fd597fd92b9",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 11,
+              "cmsId": null,
+              "previewId": 30,
+              "draftTitle": "Rayquaza, Legendary Pokémon, and Event Tickets",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_%28Emerald%29",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
+                "https://www.serebii.net/emerald/regi.shtml"
+              ],
+              "beforeSha256": null,
+              "afterSha256": "57bc1a1913cbd9622b06c513df2a71296737d3069a4e50b6322a699ad8f7f752",
+              "planSha256": "575f970227082dc19d54b9d062026750d40a5b269b72e38cd873e9556a019fd9",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 1,
+          "previewInserted": 1,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-11",
+          "conflictPlanSha256": "d8cef1175d407a20c6601383be3f02f04774d0494cd3acfda69f8dd9a73f899d",
+          "rollbackPlanSha256": "37c21ec7e28c5cfd8bbff655f7c9ffceed4f2d1c511601504b1aefb1749e0409"
+        },
+        {
+          "position": 12,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 12,
+              "cmsId": 790,
+              "previewId": 790,
+              "draftTitle": "Battle Frontier và khám phá hậu truyện",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_20",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_21",
+                "https://bulbapedia.bulbagarden.net/wiki/Battle_Frontier_(Generation_III)"
+              ],
+              "beforeSha256": "cd31a5f102d41ce53c9d087aa07fd8a978f18d83576491d9a9160de3034bbc14",
+              "afterSha256": "219569540e5e4856c2a18a2fbd2c5b43be79479c67bda49b0fd066bf944aa284",
+              "planSha256": "096d40f3fce142c61a5b2847b0a315101a5dd05a362da075dbae43ef0186daa9",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 12,
+              "cmsId": 794,
+              "previewId": 794,
+              "draftTitle": "Battle Frontier and Postgame Exploration",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_20",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_21",
+                "https://bulbapedia.bulbagarden.net/wiki/Battle_Frontier_(Generation_III)"
+              ],
+              "beforeSha256": "f71b525e730a1beb7eae35643d8a665ed2d1f9c1b1fce3fcaf7533ed1736101f",
+              "afterSha256": "77d9ca20b837ecdc1e055f1e33ad456327560d0e0142840e516933be9727af3f",
+              "planSha256": "ebc39575c2ada69a761dc572c491b0f5796af617fac03ed78e1986827c96ee4d",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-12"
+        },
+        {
+          "position": 13,
+          "reports": [
+            {
+              "gameVersion": "emerald",
+              "language": "vi",
+              "order": 13,
+              "cmsId": 791,
+              "previewId": 791,
+              "draftTitle": "Tra cứu HM, vật phẩm nhiệm vụ và đổi NPC",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://www.dittobase.com/emerald/hms",
+                "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix:Emerald_walkthrough"
+              ],
+              "beforeSha256": "9a415e9f829bd98dd596930fadabb32f80b81a00f9fcd8ed0829144486d2405b",
+              "afterSha256": "dd232e30f3ebc5727ea0f8cd2be25b5c1d06e199172ce66334ae10e0342e816f",
+              "planSha256": "8c1350253f2c9aded0adc2001e5c72bf22abdec2fa3ec92ae2c261b56d621887",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "emerald",
+              "language": "en",
+              "order": 13,
+              "cmsId": 795,
+              "previewId": 795,
+              "draftTitle": "HMs, Key Items, and NPC Trades",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://www.dittobase.com/emerald/hms",
+                "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix:Emerald_walkthrough"
+              ],
+              "beforeSha256": "8d61b0dc3ffa2e0684f90ed2eee593bec9b4d498540a2b1c055ce2c43351d95d",
+              "afterSha256": "f8fdd77ab9d7360e7f4fbcce83a24da0ef18eb5b8bc6592d97f1ea6ff96b1ca6",
+              "planSha256": "d278397882655361435d03bb39323c3f0d0c9e5bc5eaf746a739636bd22d46b1",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/emerald-13"
+        }
+      ],
+      "next": {
+        "gameVersion": "heartgold",
+        "position": 3,
+        "viCmsId": 263,
+        "enCmsId": 264,
+        "pairedGameVersion": "soulsilver",
+        "pairedViCmsId": 559,
+        "pairedEnCmsId": 560
+      },
+      "verifiedDraftsTotal": 126,
+      "remainingDrafts": 52,
+      "emeraldComplete": true,
+      "platinum": [
+        {
+          "position": 1,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 1,
+              "cmsId": 424,
+              "previewId": 424,
+              "draftTitle": "Twinleaf, Route 201 và Pokédex",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Section_1"
+              ],
+              "beforeSha256": "fa91bdef72feb06480639931bfc3f24323d6c35f2950b07bfce23aab4866a8f4",
+              "afterSha256": "24250f72e882ea98c1249ecc7911f77f006e09999da606c1c333a7e62027dee6",
+              "planSha256": "5ebc37e5c17a675730d3f8d47c628d38dc8c4d2c6222a017e998afd41fb87404",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 1,
+              "cmsId": 423,
+              "previewId": 423,
+              "draftTitle": "Twinleaf, Route 201, and the Pokédex",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Section_1"
+              ],
+              "beforeSha256": "ccf8b6d42f467005d23b4eff42f9a97481ad7f2ef2920d6e9924d30c8d76e4ed",
+              "afterSha256": "f34ed302806278a61c7a28e9ee691a0abd5743e6dc6c02290848d1f7378c7f20",
+              "planSha256": "d180c5f602ad7c0f2b123e7778d5c4f432252350e02832d467c180b64a40c704",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-1"
+        },
+        {
+          "position": 2,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 2,
+              "cmsId": 425,
+              "previewId": 425,
+              "draftTitle": "Jubilife, Oreburgh và Coal Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_2",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_3"
+              ],
+              "beforeSha256": "2cfa276c4dc7387ce2dbd2bb9d15a13921c03a968c53c8de3628e7f5eb42809f",
+              "afterSha256": "e242a026a26bd42a550dc98f47332d7840ebee2a1779a9738258196a4f92a729",
+              "planSha256": "2fa727d8a5a12e4997dbe950737de978fd380d0cb3d2b129af7bbd493db65350",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 2,
+              "cmsId": 426,
+              "previewId": 426,
+              "draftTitle": "Jubilife, Oreburgh, and the Coal Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_2",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_3"
+              ],
+              "beforeSha256": "cbd6900280659d8de273f27bb5cccdc2143c52e3ec9ba963b256b0d7218f647d",
+              "afterSha256": "0b0cef66ff1e5b2d08ff19de294b9efe5e27fedcfde57ad928bd0cf2c43206cf",
+              "planSha256": "16870d9cae7a8fc12b708b0537cfe7c2a6609619c34a01e63deac03f5443428b",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-2"
+        },
+        {
+          "position": 3,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 3,
+              "cmsId": 427,
+              "previewId": 427,
+              "draftTitle": "Floaroma, Works Key và Valley Windworks",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_3",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4"
+              ],
+              "beforeSha256": "8f33e400d77d2d1665bf34981e7119facc6f1feb422020c1b9f7a576c9afa405",
+              "afterSha256": "a24b312bbae26c7be429d36b63d285c8ed79a06844b9d4d80f78b3e43a205bd5",
+              "planSha256": "97183ebe634b3e853b9cee2d04e8b9644b7b056125ab9b1310ff31d9f69ffdb6",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 3,
+              "cmsId": 428,
+              "previewId": 428,
+              "draftTitle": "Floaroma, the Works Key, and Valley Windworks",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_3",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4"
+              ],
+              "beforeSha256": "bea69fb902c7939f107ed23b5ebf33e98190a01052d4459a59361c171fbe200f",
+              "afterSha256": "ad42d890fa1a5d84cdb91536b0f01f89f1898a3a130d5482c05c3d9c5db63b15",
+              "planSha256": "020b2d9af57aafbe42db9d69d9e591b395a18371bccf3428ffcf9c15fcd5d6cb",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-3"
+        },
+        {
+          "position": 4,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 4,
+              "cmsId": 429,
+              "previewId": 429,
+              "draftTitle": "Eterna Forest, Gardenia và Forest Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5"
+              ],
+              "beforeSha256": "12cec80c619e7645e6a2af6c62fc530a6631c93c92b3a0abd1e285e5b88658fa",
+              "afterSha256": "4d3309fd75be48cae70c7eb22d7f5f4e57d30e84529951f2547f48d547afa298",
+              "planSha256": "b53d3c891a0f0cd32d5f053774662e317b70badb32f3640c7bec47347afdc00e",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 4,
+              "cmsId": 430,
+              "previewId": 430,
+              "draftTitle": "Eterna Forest, Gardenia, and the Forest Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5"
+              ],
+              "beforeSha256": "3865d36f5cf52b59118e52e373c58388495990d553b3e2b40893a00efb7906c5",
+              "afterSha256": "df340ea1c652b17a5a3307d77519fb42a1c5e6cd1a87410fa1017390b47f79db",
+              "planSha256": "c8069751278d7034ba42ebb13787e22173e2f076e5d846998e973b238c3d0cec",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-4"
+        },
+        {
+          "position": 5,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 5,
+              "cmsId": 432,
+              "previewId": 432,
+              "draftTitle": "Cycling Road, Hearthome và Relic Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+                "https://www.serebii.net/platinum/gyms.shtml"
+              ],
+              "beforeSha256": "466148c558f2804bef29be157830b09ddc115754eafe49cf871196457c24372e",
+              "afterSha256": "1581ef167145ae6dbad842df09c94e2fed7d6b2ef354f6a32c2ff52c1f804a81",
+              "planSha256": "7b0e15e4a56c2b22e38a840f1e614e1babe8f8333381ed6eab122cf0b66c9487",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 5,
+              "cmsId": 431,
+              "previewId": 431,
+              "draftTitle": "Cycling Road, Hearthome, and the Relic Badge",
+              "verifiedOn": "2026-12-01",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+                "https://www.serebii.net/platinum/gyms.shtml"
+              ],
+              "beforeSha256": "af32a968a0aea40ed0a4938ddf5e19248080e2a40388d9843db3c4b7ee0e7341",
+              "afterSha256": "c02f48b0432495d2a0cb2bce1914257c6207b8701c8b563410894a8f750ab9e7",
+              "planSha256": "28aeac95cec593d3dcc54e028be372da20046c70ebca2566e7712186a0727506",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-5"
+        },
+        {
+          "position": 6,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 6,
+              "cmsId": 433,
+              "previewId": 433,
+              "draftTitle": "Solaceon Ruins, Defog và lối tới Veilstone",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_7",
+                "https://www.serebii.net/platinum/gyms.shtml",
+                "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+                "https://www.serebii.net/pokearth/sinnoh/4th/route209.shtml"
+              ],
+              "beforeSha256": "ff423c037e12d5619a86455d94a2ac542c20d8b897350f7476ba2788e83139f6",
+              "previewBeforeSha256": "f6d2c5d9a3f4bbd4322e41c15b4e9c9873ff3282a6e9377b89fc3ce0ed816774",
+              "afterSha256": "856925a5f3e581d9c6f5e34571339320a93951dd01ad6334ba3a01a9dcee4896",
+              "planSha256": "ea3382fa120110470c41f1e75cf6a907c07519cc6ec3785b7c4f1453429ac2ec",
+              "previousPlanSha256": "10c3451e2452daeefd38008c54a584d3df4e6b35bcfe51ba76e6df45950f027a",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 6,
+              "cmsId": 434,
+              "previewId": 434,
+              "draftTitle": "Solaceon Ruins, Defog, and the Road to Veilstone",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_7",
+                "https://www.serebii.net/platinum/gyms.shtml",
+                "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+                "https://www.serebii.net/pokearth/sinnoh/4th/route209.shtml"
+              ],
+              "beforeSha256": "6a9882cc1d7e0e61487049f2784ac56a23a3a1c23192d44f43712a513d9b5363",
+              "previewBeforeSha256": "96e0ab09b2bbe3b7be186b9f4a60ddbab1080f3ed673c4eab2593ace03cc9a8e",
+              "afterSha256": "351cb3022862451558cd7bc6419b17373d65a39ca1564c0c25d755db0c61e50f",
+              "planSha256": "79a38c1e2be65bd8b24ef7a3b358b6a6fd3217816ce1bc5a4568d059efa6f9e8",
+              "previousPlanSha256": "83f5929ee68c1995c80ceebc4f7f8adf8dc38010dd9042a6f2e86e177dad20bb",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-6/2026-12-02-review"
+        },
+        {
+          "position": 7,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 7,
+              "cmsId": 435,
+              "previewId": 435,
+              "draftTitle": "Veilstone Gym, Maylene và HM02 Fly",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_8",
+                "https://www.serebii.net/platinum/gyms.shtml"
+              ],
+              "beforeSha256": "76bd221442eacecf5308445e967af257b68aaa036d8d47ae8894b9b17f8e6df6",
+              "afterSha256": "94cf551ca15ad917f49efed176da9908f953256c5b06e53075e6c1e1998a895a",
+              "planSha256": "28b1cad1fd33e34095dcaaed7363d0733c5f8e03cbc47a6ccffb831d00656b68",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 7,
+              "cmsId": 436,
+              "previewId": 436,
+              "draftTitle": "Veilstone Gym, Maylene, and HM02 Fly",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_8",
+                "https://www.serebii.net/platinum/gyms.shtml"
+              ],
+              "beforeSha256": "ca25f9c90334b4c17553b61daa8205744c9dd43ef7218852ce2e0bf050bafff0",
+              "afterSha256": "3eb632ab00b328aa4287dea35f2ee6e2cbb2f736d5c1b32fd749380a631b775b",
+              "planSha256": "5f836dea29c0539aa68dd7e16b5ffe8af5e8d70611464e943fcc53529232d7d3",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-7"
+        },
+        {
+          "position": 8,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 8,
+              "cmsId": 437,
+              "previewId": 437,
+              "draftTitle": "Pastoria, Crasher Wake và SecretPotion",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_9",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_10",
+                "https://www.serebii.net/platinum/gyms.shtml",
+                "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum"
+              ],
+              "beforeSha256": "64579e2b0b0b382ec7147258996a27882930392ad475a7808ba4105587a0694b",
+              "afterSha256": "0a25f6fa78cc86ac3fdbb26331796afd05a164e018f216249c5a8dc6960403d5",
+              "planSha256": "a08b5d39eb0c19220f43560ca594d588925d309a796c3ea6e7174c5e85ccdc84",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 8,
+              "cmsId": 438,
+              "previewId": 438,
+              "draftTitle": "Pastoria, Crasher Wake, and the SecretPotion",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_9",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_10",
+                "https://www.serebii.net/platinum/gyms.shtml",
+                "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum"
+              ],
+              "beforeSha256": "b061c7c95ef80ce9367e337ee7989932ff8dc0b5578d49e88d9a158bc538fcd2",
+              "afterSha256": "866e09d7628d86b036de0f100aa3def89ca44ce7058293f05f5b39222dcb497f",
+              "planSha256": "72877c610be1a952d753dbd36b6b33c1086849644721438b8a8705c54f2560b1",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-8"
+        },
+        {
+          "position": 9,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 9,
+              "cmsId": 439,
+              "previewId": 439,
+              "draftTitle": "Route 210, Cyrus và Surf",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_11"
+              ],
+              "beforeSha256": "e5b00de82ea59f680e72ce7f20b2e740d8508f6bc07417ecf6581c240bea42e7",
+              "afterSha256": "6b1e0d37c272632a0dc39c6d4a47786316f5029222e0d0d9344d4dde6b925104",
+              "planSha256": "f51a9182e8fa65db2814f6d15da9f648c6286f8545e11b6656d5684a047cd952",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 9,
+              "cmsId": 440,
+              "previewId": 440,
+              "draftTitle": "Route 210, Cyrus, and Surf",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_11"
+              ],
+              "beforeSha256": "5dff6dd15cf1086d63bf1a8b463bc335b8d7fd4dafb61c9123e7e91a3fd43ae7",
+              "afterSha256": "a153699a82d8496c2f839cc7dd1d2403add22951a82ef16673abcd8840d24e06",
+              "planSha256": "37de6e9aecd3ff60e4382e2ee52ccd858d2d68d7e02679bef73955c1653542c6",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-9"
+        },
+        {
+          "position": 10,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 10,
+              "cmsId": 441,
+              "previewId": 441,
+              "draftTitle": "Canalave, Iron Island và Mine Badge",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_12",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_13"
+              ],
+              "beforeSha256": "382bcdff951113ed7a39bc4d45ae427a946f07fc9163b1ea35ee92918690b8f2",
+              "afterSha256": "562c46f8ea5e63e5a4fa712b8c6835debc47ca00436f6541e557f833476d0756",
+              "planSha256": "74fb0fad26bfc75151168b849809882de49c83d9a75294c2fe3de41c949c9d0f",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 10,
+              "cmsId": 442,
+              "previewId": 442,
+              "draftTitle": "Canalave, Iron Island, and the Mine Badge",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_12",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_13"
+              ],
+              "beforeSha256": "e1a8532445d900462a320cd9f1695229ce25ec98f6b270835126870e4875e690",
+              "afterSha256": "7c2f2c7d66d8cdd50b48f22d9153eda1c8302886de9918f13d18f929c9d4145c",
+              "planSha256": "34592ffcbb9b38c0a1dadaa7af1b3f7f974c93f8f703691f62243ec111ab4569",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-10"
+        },
+        {
+          "position": 11,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 11,
+              "cmsId": 444,
+              "previewId": 444,
+              "draftTitle": "Khủng hoảng ba hồ và Icicle Badge",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_14",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15"
+              ],
+              "beforeSha256": "c2484f3d9b0662829ad395ff319c7066f78edbf345a11001cd1bc0b6d2d31c41",
+              "afterSha256": "b36781dabb0edcc08fa061d14c66b53e7b2a7ed3f51254329bf954ea12198148",
+              "planSha256": "bb92dc43489be7dbb45104f07c74adba101c251271f81d85a93235d4bc99e9b1",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 11,
+              "cmsId": 443,
+              "previewId": 443,
+              "draftTitle": "The Lake Crisis and the Icicle Badge",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_14",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15"
+              ],
+              "beforeSha256": "ddef30dba0bb2fc6a69b3d3ac40adbd6d6f9fec64f21888492d32be4caf3da54",
+              "afterSha256": "a82666cd65f56fc2eda1081484afbda961bbeffe86232b15291ef45c2a618cea",
+              "planSha256": "c57f5e9a064460883b55e66c5f72902e43776de59899e719638ce17e27d228f7",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-11"
+        },
+        {
+          "position": 12,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 12,
+              "cmsId": 446,
+              "previewId": 446,
+              "draftTitle": "Galactic HQ, Spear Pillar và Distortion World",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_16",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_17",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18"
+              ],
+              "beforeSha256": "c5dbd90b693c5c907a4a26fb09dc29ddcf6bd273ec3aa8b46773387fb4de6a40",
+              "afterSha256": "52baf850756a3791786013a4d22b176ba04b04d976b8a4e00ca3148febc7af8f",
+              "planSha256": "81d46f6ba9871d9ad0b03830e66ec2cecf81b3bf76ee29dfb479e2be3721e4db",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 12,
+              "cmsId": 445,
+              "previewId": 445,
+              "draftTitle": "Galactic HQ, Spear Pillar, and Distortion World",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_16",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_17",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18"
+              ],
+              "beforeSha256": "fb693fd54f46b1cd589e9300eede75f2f9971da9d3f14998c099078a94ed8a80",
+              "afterSha256": "4767f25426229566a082f6a18c3dd4e0a19ac3360bc4f9e35168b4b0e3893e6e",
+              "planSha256": "22392e497db4b03ca6d922b2d792b441584f0049d5c0dad8260904f6d54045ea",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-12"
+        },
+        {
+          "position": 13,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 13,
+              "cmsId": 447,
+              "previewId": 447,
+              "draftTitle": "Sunyshore, Victory Road và Pokémon League",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_19",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_20"
+              ],
+              "beforeSha256": "345d8c6f69217eea0744fdca174a7384626b93803e649f7e263bdde076bba05d",
+              "afterSha256": "4e16fcc105fc29b111252ada24330df7c8a411e973cde1cf67bac626913565cd",
+              "planSha256": "dc7c31e97cf5dd59c18a2802896886d208844000a413ef4b6c6f1f8132f8295e",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 13,
+              "cmsId": 448,
+              "previewId": 448,
+              "draftTitle": "Sunyshore, Victory Road, and the Pokémon League",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_19",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_20"
+              ],
+              "beforeSha256": "62b6754d85de90334a7049aed79b546d7cd7f31350619efd7a0c9b968a08ce95",
+              "afterSha256": "498538748b812415476f7eaf316a85ba0d311b699f75a0e9dc2b6f5e93cbe348",
+              "planSha256": "9e25e6a30a82f7127be2f5752cb42d469e438bec61e77cc64d8b61979d31415d",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-13"
+        },
+        {
+          "position": 14,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 14,
+              "cmsId": 450,
+              "previewId": 450,
+              "draftTitle": "National Pokédex và Pokémon huyền thoại Sinnoh",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_21",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_22",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_23"
+              ],
+              "beforeSha256": "262ca8f210b23d1afae07a630fd38a72019f671c4cf132e2b24e686589bfb727",
+              "afterSha256": "002a969c2c2ec1aa47916d50ab1bafd119701599a6161c2258802f825ce04f09",
+              "planSha256": "036e28d75a77b2a6efa1788b73aea886ae5a56320b4adace857de81038333beb",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 14,
+              "cmsId": 449,
+              "previewId": 449,
+              "draftTitle": "National Pokédex and Sinnoh’s Legendary Pokémon",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_21",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_22",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_23"
+              ],
+              "beforeSha256": "d634647bb70cd40a9958015249a3dddc597f4fda455c45f930c8043f5d2f2a62",
+              "afterSha256": "8505d30edcfc4c6b467896f9bde8a50fb8ba2bdc94c22b63b895e2448da27bc1",
+              "planSha256": "903d81079d6d85f4bce2959e1225f794cba539461d3f0828d87f831623129e02",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-14"
+        },
+        {
+          "position": 15,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 15,
+              "cmsId": 451,
+              "previewId": 451,
+              "draftTitle": "Battle Zone, Stark Mountain và Battle Frontier",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_24",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_25",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_26"
+              ],
+              "beforeSha256": "8f69596efa6262bf4cadcfdec0f2ec960d3781f04ca0e68dfe802149a6426594",
+              "afterSha256": "c68370a00efc24ed773cea6d9abb39dcbe587627d2eb09661fd82c697400379f",
+              "planSha256": "343bc192c42f75728029219a7f4f5d6d47e43319682ea955ac1a709ab6f64d43",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 15,
+              "cmsId": 452,
+              "previewId": 452,
+              "draftTitle": "Battle Zone, Stark Mountain, and the Battle Frontier",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_24",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_25",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_26"
+              ],
+              "beforeSha256": "e125c3ae32239dcf5a6471be7fc3b9c5b61cd6594d4b5fdeedaa8ee257e35bb6",
+              "afterSha256": "6bf6661d4cde1b975c3dfb02b23776818cac3acc3c138a8822002a11d03e49e6",
+              "planSha256": "27b2abccb45d46cfc1f0d508af3d6525b6fe10f48664cae1bb82dd0021d338e9",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-15"
+        },
+        {
+          "position": 16,
+          "reports": [
+            {
+              "gameVersion": "platinum",
+              "language": "vi",
+              "order": 16,
+              "cmsId": 453,
+              "previewId": 453,
+              "draftTitle": "HM, trao đổi và các tuyến phụ Sinnoh",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_7",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_8",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_11",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_13",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_19",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_22",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_23"
+              ],
+              "beforeSha256": "1154ad5b333cc5d10874577b5eafd02043bfd8ee8b5f5b2be423df604ad77fd1",
+              "afterSha256": "0869c33f0bfe84518ece5c9e77048fd2d4ff99d23efe4b4f24823e4cb87f2050",
+              "planSha256": "5122ae4bd5c5014e37a037c04fbc7d6843223ec2e0c6626c7b952877b8bdc389",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "platinum",
+              "language": "en",
+              "order": 16,
+              "cmsId": 454,
+              "previewId": 454,
+              "draftTitle": "Field Moves, Trades, and Optional Sinnoh Routes",
+              "verifiedOn": "2026-12-02",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_7",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_8",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_11",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_13",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_19",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_22",
+                "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_23"
+              ],
+              "beforeSha256": "163e56ee217d05481c5bbeaa82b65049808152e3e30bde3b1dbb208ea715af08",
+              "afterSha256": "02d363b5a6ddcf67698c89e6b401367c3e64d3fe3bfd82c3d15130bbe1353c05",
+              "planSha256": "68fa96e7c4191c06db538409c048ebfb9b1d11fd36da2c481a1fd3403328b5ed",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/platinum-16"
+        }
+      ],
+      "heartgold": [
+        {
+          "position": 1,
+          "reports": [
+            {
+              "gameVersion": "heartgold",
+              "language": "vi",
+              "order": 1,
+              "cmsId": 260,
+              "previewId": 260,
+              "verifiedOn": "2026-12-02",
+              "draftTitle": "New Bark Town và Mystery Egg",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_1",
+                "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+              ],
+              "beforeSha256": "9acd21afe30ee5c52727633ebb188830dd5b00088864268599a4607df5f2738c",
+              "afterSha256": "9c13dc9410a1251d5ff2686bcce3bbaab614ff969037a3e940720c407b4e5187",
+              "planSha256": "35fb6f288a9e5491b7758bc3ab154329c6415c919b42804141efb4377365270e",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "heartgold",
+              "language": "en",
+              "order": 1,
+              "cmsId": 259,
+              "previewId": 259,
+              "verifiedOn": "2026-12-02",
+              "draftTitle": "New Bark Town and the Mystery Egg",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_1",
+                "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+              ],
+              "beforeSha256": "a6067e60ae280ba6ea8c3444ef4360ded16226a2bfe98495b8056ef67e806a94",
+              "afterSha256": "9dce6efa9ac54006aff5f007c9512fea1474806dbccecb3d56dcaea5e3fe98d2",
+              "planSha256": "223294fbf842a6ed3269b946c43c5366d0b0286bb0b86b2442505c1810c41935",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/heartgold-1"
+        },
+        {
+          "position": 2,
+          "reports": [
+            {
+              "gameVersion": "heartgold",
+              "language": "vi",
+              "order": 2,
+              "cmsId": 261,
+              "previewId": 261,
+              "verifiedOn": "2026-12-02",
+              "draftTitle": "Violet City, Sprout Tower và Falkner",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_3",
+                "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+              ],
+              "beforeSha256": "f88229cf8d996715c73da74f60f20dfc281245da30008b732eaa5e5490894726",
+              "afterSha256": "0191e13f16e351edbb7f6397d2abe232b938f05c5f7e765afb906419294188d4",
+              "planSha256": "4a2ab46ff11857c8be14e6517b062cf811e36d02a073002126c701037781a399",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "heartgold",
+              "language": "en",
+              "order": 2,
+              "cmsId": 262,
+              "previewId": 262,
+              "verifiedOn": "2026-12-02",
+              "draftTitle": "Violet City, Sprout Tower, and Falkner",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_3",
+                "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+              ],
+              "beforeSha256": "784ef8a0618daf48d20fd692e0363e40696cebc79def36e46bf2712ce9471f8f",
+              "afterSha256": "e042123a364baebb1028eac2bd08300fbfa19da6c32698e1afebfe4b3804d460",
+              "planSha256": "a54789fd43a857a2ef1c7d12ebc5f7aab5cc2540cfa6b45cb7c6629d8a1f188b",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/heartgold-2"
+        }
+      ],
+      "soulsilver": [
+        {
+          "position": 1,
+          "reports": [
+            {
+              "gameVersion": "soulsilver",
+              "language": "vi",
+              "order": 1,
+              "cmsId": 556,
+              "previewId": 556,
+              "verifiedOn": "2026-12-02",
+              "draftTitle": "New Bark Town và Mystery Egg",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_1",
+                "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+              ],
+              "beforeSha256": "9ab996853cf36bb02b009932bd7cc3b5d1de0a9967f7c1a7e9fecd939e98e12f",
+              "afterSha256": "9c13dc9410a1251d5ff2686bcce3bbaab614ff969037a3e940720c407b4e5187",
+              "planSha256": "6c6e6f08227204c5e8e680e1e6cc5f380159cc90b4b74b4d278fbdd904477e8d",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "soulsilver",
+              "language": "en",
+              "order": 1,
+              "cmsId": 555,
+              "previewId": 555,
+              "verifiedOn": "2026-12-02",
+              "draftTitle": "New Bark Town and the Mystery Egg",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_1",
+                "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+              ],
+              "beforeSha256": "8b9656e4672bc31a133d4334bf17c86376a3dfff76bb5036d04a65b073058a05",
+              "afterSha256": "9dce6efa9ac54006aff5f007c9512fea1474806dbccecb3d56dcaea5e3fe98d2",
+              "planSha256": "85117d8501ac75ab21b5f5a88afbb8eea62543676f97e4d9b9b48eadfe76abaa",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/soulsilver-1"
+        },
+        {
+          "position": 2,
+          "reports": [
+            {
+              "gameVersion": "soulsilver",
+              "language": "vi",
+              "order": 2,
+              "cmsId": 557,
+              "previewId": 557,
+              "verifiedOn": "2026-12-02",
+              "draftTitle": "Violet City, Sprout Tower và Falkner",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_3",
+                "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+              ],
+              "beforeSha256": "f88229cf8d996715c73da74f60f20dfc281245da30008b732eaa5e5490894726",
+              "afterSha256": "0191e13f16e351edbb7f6397d2abe232b938f05c5f7e765afb906419294188d4",
+              "planSha256": "cbaf1732caf4e802132e3e04257b0ccced179e1859ed5da24549ae95618eea4c",
+              "verified": true,
+              "applicationWrites": 0
+            },
+            {
+              "gameVersion": "soulsilver",
+              "language": "en",
+              "order": 2,
+              "cmsId": 558,
+              "previewId": 558,
+              "verifiedOn": "2026-12-02",
+              "draftTitle": "Violet City, Sprout Tower, and Falkner",
+              "sources": [
+                "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AHeartGold_and_SoulSilver_walkthrough/Section_3",
+                "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
+              ],
+              "beforeSha256": "784ef8a0618daf48d20fd692e0363e40696cebc79def36e46bf2712ce9471f8f",
+              "afterSha256": "e042123a364baebb1028eac2bd08300fbfa19da6c32698e1afebfe4b3804d460",
+              "planSha256": "eb511ce6bea0182e93be86efce07b33437804306d75bad0812781560c88a1219",
+              "verified": true,
+              "applicationWrites": 0
+            }
+          ],
+          "previewUpdated": 2,
+          "previewInserted": 0,
+          "applyRerunWrites": 0,
+          "chromiumPassed": 12,
+          "planArtifacts": "~/.local/state/pokedex-batch2d-preview/batch3a/soulsilver-2"
+        }
+      ]
     }
   },
   "continuation": {
@@ -19170,5 +21724,686 @@
       "legacyPreserved": 80194
     },
     "legacyEncountersMissingMetadata": 39067
+  },
+  "batch2f": {
+    "checkedAt": "2026-12-01",
+    "target": "127.0.0.1:55439/pokedex_security_test",
+    "applicationWrites": 0,
+    "snapshotRevision": "de6760be38b60a3024f1d9054330ff265f0dc619",
+    "artifactsDirectory": "~/.local/state/pokedex-batch2d-preview",
+    "encounters": {
+      "dryRunSha256": "36b12badcba54da49b7ae521259a7f6d9195a3ce89dc3ab30c4f37b6cc816d8f",
+      "legacyPreserved": 39067,
+      "legacyMatchedByPokemonVersionArea": 39067,
+      "verifiedSlots": 117579,
+      "methods": 64,
+      "swarmConditionSlots": 431,
+      "perVersion": {
+        "red": {
+          "source": 891,
+          "importable": 891
+        },
+        "blue": {
+          "source": 891,
+          "importable": 891
+        },
+        "yellow": {
+          "source": 877,
+          "importable": 871
+        },
+        "gold": {
+          "source": 2820,
+          "importable": 2820
+        },
+        "silver": {
+          "source": 2820,
+          "importable": 2820
+        },
+        "crystal": {
+          "source": 3183,
+          "importable": 3183
+        },
+        "ruby": {
+          "source": 1530,
+          "importable": 1530
+        },
+        "sapphire": {
+          "source": 1527,
+          "importable": 1527
+        },
+        "emerald": {
+          "source": 1647,
+          "importable": 1647
+        },
+        "firered": {
+          "source": 2117,
+          "importable": 2117
+        },
+        "leafgreen": {
+          "source": 2117,
+          "importable": 2117
+        },
+        "diamond": {
+          "source": 4392,
+          "importable": 4392
+        },
+        "pearl": {
+          "source": 4392,
+          "importable": 4392
+        },
+        "platinum": {
+          "source": 4231,
+          "importable": 4231
+        },
+        "heartgold": {
+          "source": 6215,
+          "importable": 6215
+        },
+        "soulsilver": {
+          "source": 6215,
+          "importable": 6215
+        },
+        "black": {
+          "source": 2696,
+          "importable": 2696
+        },
+        "white": {
+          "source": 2696,
+          "importable": 2696
+        },
+        "colosseum": {
+          "source": 83,
+          "importable": 83
+        },
+        "xd": {
+          "source": 104,
+          "importable": 104
+        },
+        "black-2": {
+          "source": 3850,
+          "importable": 3850
+        },
+        "white-2": {
+          "source": 3850,
+          "importable": 3850
+        },
+        "x": {
+          "source": 1470,
+          "importable": 1470
+        },
+        "y": {
+          "source": 1470,
+          "importable": 1470
+        },
+        "omega-ruby": {
+          "source": 526,
+          "importable": 526
+        },
+        "alpha-sapphire": {
+          "source": 526,
+          "importable": 526
+        },
+        "sun": {
+          "source": 891,
+          "importable": 891
+        },
+        "moon": {
+          "source": 890,
+          "importable": 890
+        },
+        "ultra-sun": {
+          "source": 1216,
+          "importable": 1216
+        },
+        "ultra-moon": {
+          "source": 1216,
+          "importable": 1216
+        },
+        "lets-go-pikachu": {
+          "source": 693,
+          "importable": 693
+        },
+        "lets-go-eevee": {
+          "source": 693,
+          "importable": 693
+        },
+        "sword": {
+          "source": 10796,
+          "importable": 10796
+        },
+        "shield": {
+          "source": 10797,
+          "importable": 10797
+        },
+        "the-isle-of-armor-sword": {
+          "source": 7150,
+          "importable": 7150
+        },
+        "the-crown-tundra-sword": {
+          "source": 5618,
+          "importable": 5618
+        },
+        "brilliant-diamond": {
+          "source": 0,
+          "importable": 0
+        },
+        "shining-pearl": {
+          "source": 0,
+          "importable": 0
+        },
+        "legends-arceus": {
+          "source": 0,
+          "importable": 0
+        },
+        "scarlet": {
+          "source": 0,
+          "importable": 0
+        },
+        "violet": {
+          "source": 0,
+          "importable": 0
+        },
+        "the-teal-mask-scarlet": {
+          "source": 0,
+          "importable": 0
+        },
+        "the-indigo-disk-scarlet": {
+          "source": 0,
+          "importable": 0
+        },
+        "red-japan": {
+          "source": 882,
+          "importable": 882
+        },
+        "green-japan": {
+          "source": 882,
+          "importable": 882
+        },
+        "blue-japan": {
+          "source": 6,
+          "importable": 6
+        },
+        "legends-za": {
+          "source": 0,
+          "importable": 0
+        },
+        "mega-dimension": {
+          "source": 0,
+          "importable": 0
+        },
+        "champions": {
+          "source": 0,
+          "importable": 0
+        },
+        "the-isle-of-armor-shield": {
+          "source": 7148,
+          "importable": 7148
+        },
+        "the-crown-tundra-shield": {
+          "source": 5571,
+          "importable": 5571
+        },
+        "the-teal-mask-violet": {
+          "source": 0,
+          "importable": 0
+        },
+        "the-indigo-disk-violet": {
+          "source": 0,
+          "importable": 0
+        }
+      },
+      "unresolved": [
+        {
+          "sourceId": "62320",
+          "sourcePokemonId": "100",
+          "versionName": "yellow",
+          "reason": "slot-version-group-conflict"
+        },
+        {
+          "sourceId": "62321",
+          "sourcePokemonId": "100",
+          "versionName": "yellow",
+          "reason": "slot-version-group-conflict"
+        },
+        {
+          "sourceId": "62322",
+          "sourcePokemonId": "100",
+          "versionName": "yellow",
+          "reason": "slot-version-group-conflict"
+        },
+        {
+          "sourceId": "62323",
+          "sourcePokemonId": "100",
+          "versionName": "yellow",
+          "reason": "slot-version-group-conflict"
+        },
+        {
+          "sourceId": "62324",
+          "sourcePokemonId": "100",
+          "versionName": "yellow",
+          "reason": "slot-version-group-conflict"
+        },
+        {
+          "sourceId": "62325",
+          "sourcePokemonId": "101",
+          "versionName": "yellow",
+          "reason": "slot-version-group-conflict"
+        }
+      ],
+      "rollbackTrial": {
+        "yellowSlotsRemovedInsideTransaction": 871,
+        "yellowSlotsAfterRollback": 871,
+        "legacyRowsAfterRollback": 39067
+      },
+      "versionsWithNoSourceRows": [
+        "brilliant-diamond",
+        "shining-pearl",
+        "legends-arceus",
+        "scarlet",
+        "violet",
+        "the-teal-mask-scarlet",
+        "the-indigo-disk-scarlet",
+        "legends-za",
+        "mega-dimension",
+        "champions",
+        "the-teal-mask-violet",
+        "the-indigo-disk-violet"
+      ]
+    },
+    "evolutions": {
+      "dryRunSha256": "68e244f74a12b3ebf6871ddbd84ccc2da7abdf65a6631eb9c73809a7da987646",
+      "preserved": 506,
+      "inserted": 196,
+      "remaining": 0,
+      "total": 702,
+      "rerunInserted": 0
+    },
+    "learnsets": {
+      "preservedVersioned": 98903,
+      "preservedLegacy": 80194,
+      "newVersioned": 566907,
+      "totalVersioned": 665810,
+      "enhancementRows": 9174,
+      "perGroup": {
+        "black-2-white-2": 41544,
+        "black-white": 33756,
+        "blue-japan": 4128,
+        "brilliant-diamond-shining-pearl": 25678,
+        "champions": 19810,
+        "colosseum": 12976,
+        "crystal": 9286,
+        "diamond-pearl": 26301,
+        "emerald": 19304,
+        "firered-leafgreen": 16486,
+        "gold-silver": 9056,
+        "heartgold-soulsilver": 32216,
+        "legends-arceus": 5449,
+        "legends-za": 23776,
+        "lets-go-pikachu-lets-go-eevee": 5776,
+        "omega-ruby-alpha-sapphire": 54392,
+        "platinum": 30897,
+        "red-blue": 4128,
+        "red-green-japan": 4128,
+        "ruby-sapphire": 13955,
+        "scarlet-violet": 54266,
+        "sun-moon": 49542,
+        "sword-shield": 44207,
+        "ultra-sun-ultra-moon": 62021,
+        "x-y": 42886,
+        "xd": 15694,
+        "yellow": 4152
+      },
+      "reviewedGroups": {
+        "black-2-white-2": {
+          "sourceRows": 41544,
+          "inserted": 41544,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 6
+          },
+          "dryRunSha256": "6f5e8032d40e37f0a02b4b48e370515d21431b9216d828841257000d89e05241"
+        },
+        "black-white": {
+          "sourceRows": 33756,
+          "inserted": 33756,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 6
+          },
+          "dryRunSha256": "3d27dd209b0e223d50bdc734b0740400e618bba52706da3d6591266d0b7f50eb"
+        },
+        "blue-japan": {
+          "sourceRows": 4128,
+          "inserted": 4128,
+          "unmatched": 0,
+          "specialMethods": {
+            "stadium-surfing-pikachu": 1
+          },
+          "dryRunSha256": "4901816bcdcb3b25595e3a69da515562d3f8c56758e7ded579d3f4d990a1c153"
+        },
+        "brilliant-diamond-shining-pearl": {
+          "sourceRows": 25678,
+          "inserted": 25678,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 6
+          },
+          "dryRunSha256": "740eb9f6ca14a2723a8966f7730dd8af9daffcd021cf0a7b76049c83ce8ff192"
+        },
+        "champions": {
+          "sourceRows": 19810,
+          "inserted": 19810,
+          "unmatched": 0,
+          "specialMethods": {
+            "train": 19810
+          },
+          "dryRunSha256": "954484c0b956e367042a99b8f7cd11d8b8ca066dbf60b3790389a709a7352d46"
+        },
+        "colosseum": {
+          "sourceRows": 12976,
+          "inserted": 12976,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "5115c4dad79da88b7a0c9130bb965beb81d62f06e85e5d1581372f6150ff23e4"
+        },
+        "crystal": {
+          "sourceRows": 9286,
+          "inserted": 9286,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "8a1ff55cac9a8896d5e62cca18830bca2d1bcd1ce469008dcf0cd4f25a399cfc"
+        },
+        "diamond-pearl": {
+          "sourceRows": 26301,
+          "inserted": 26301,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1
+          },
+          "dryRunSha256": "1f07eb2a8ce07c550b7dc9fc86beb59148449dfe2d0b470a7045af85553b3d60"
+        },
+        "gold-silver": {
+          "sourceRows": 9056,
+          "inserted": 9056,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "fc5830ae55cb040a827a8da741b59aacf431e5d0b149e03ca7ebe65d497c6727"
+        },
+        "legends-arceus": {
+          "sourceRows": 5449,
+          "inserted": 5449,
+          "unmatched": 0,
+          "specialMethods": {
+            "form-change": 6
+          },
+          "dryRunSha256": "b9584827b350aa618f2a2e4f1be29db984354793b1678f33dc374ebdc2b52dc0"
+        },
+        "legends-za": {
+          "sourceRows": 23776,
+          "inserted": 23776,
+          "unmatched": 0,
+          "specialMethods": {
+            "form-change": 1
+          },
+          "dryRunSha256": "d1b615bcf9413bf3a9fcf518847186e42571c178884e31f11dd40bdce7b6e106"
+        },
+        "lets-go-pikachu-lets-go-eevee": {
+          "sourceRows": 5776,
+          "inserted": 5776,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "5767065790894201091630601adc807d4043625a562ad797eaac68f13a7d3e77"
+        },
+        "mega-dimension": {
+          "sourceRows": 0,
+          "inserted": 0,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "56e8d4d5b69d882d9ef4146c8c489b1dfa49954d2ab305aff2559e80d37f05a9"
+        },
+        "omega-ruby-alpha-sapphire": {
+          "sourceRows": 54392,
+          "inserted": 54392,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 11
+          },
+          "dryRunSha256": "85556f662db6dc71f409c63d3545eb8e6c28a08a192b182ab33fff396d1992e0"
+        },
+        "red-blue": {
+          "sourceRows": 4128,
+          "inserted": 4128,
+          "unmatched": 0,
+          "specialMethods": {
+            "stadium-surfing-pikachu": 1
+          },
+          "dryRunSha256": "ca40a40c1d269d9c6fc92dc9518e7479c98011a4e10b687b81489c139fb76436"
+        },
+        "red-green-japan": {
+          "sourceRows": 4128,
+          "inserted": 4128,
+          "unmatched": 0,
+          "specialMethods": {
+            "stadium-surfing-pikachu": 1
+          },
+          "dryRunSha256": "f6a5e4c48bfeba361aab7cd674b68d0dced3eb31d434ccbe2d725f953a086d43"
+        },
+        "ruby-sapphire": {
+          "sourceRows": 13955,
+          "inserted": 13955,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "96c2693d1b53981e2bf1134e50129a5825d041a0450c81483a8582250655acff"
+        },
+        "scarlet-violet": {
+          "sourceRows": 54266,
+          "inserted": 54266,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 6
+          },
+          "dryRunSha256": "ec86463135a4e79ca09e942f4562b1f2722364ccd4dbe2ec3cc9e574759408df"
+        },
+        "sun-moon": {
+          "sourceRows": 49542,
+          "inserted": 49542,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 6,
+            "zygarde-cube": 25
+          },
+          "dryRunSha256": "4523375693d693ddaf862b908e886ccc6dafea39525b13cd2825c05330eac677"
+        },
+        "sword-shield": {
+          "sourceRows": 44207,
+          "inserted": 44207,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 8
+          },
+          "dryRunSha256": "3dd51ee6fa7705a95c776b06d52b594de1f1938dc7f41dd92c60cb1eff5093f4"
+        },
+        "the-crown-tundra": {
+          "sourceRows": 0,
+          "inserted": 0,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "0485e1c9d6a56ec163bb809b58af29bacc1bccbd5e2dbe816c8467578ecf9116"
+        },
+        "the-indigo-disk": {
+          "sourceRows": 0,
+          "inserted": 0,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "eed225001ee28192656ed8d43b9a908abe5f693d4e22264b0367cf4e6ea275c8"
+        },
+        "the-isle-of-armor": {
+          "sourceRows": 0,
+          "inserted": 0,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "3e492745aea00b887b299d65c188bc02b636ec09be6fe0c01c33fa29fc18eef3"
+        },
+        "the-teal-mask": {
+          "sourceRows": 0,
+          "inserted": 0,
+          "unmatched": 0,
+          "specialMethods": {},
+          "dryRunSha256": "3c6bb8da929cf5640b484f4300f483d91c6550f01b871768e6af4e7f626a126c"
+        },
+        "ultra-sun-ultra-moon": {
+          "sourceRows": 62021,
+          "inserted": 62021,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 8,
+            "zygarde-cube": 25
+          },
+          "dryRunSha256": "9cf2ad38bfe74b4e8448bb2552e2beefc46729254e15672b25bd7748d1ba1209"
+        },
+        "x-y": {
+          "sourceRows": 42886,
+          "inserted": 42886,
+          "unmatched": 0,
+          "specialMethods": {
+            "light-ball-egg": 1,
+            "form-change": 6
+          },
+          "dryRunSha256": "9ee1ca2a7e2be1f14afaab2786e610f133dd5cb59def2c368946ef24f1ab4d5e"
+        },
+        "xd": {
+          "sourceRows": 15694,
+          "inserted": 15694,
+          "unmatched": 0,
+          "specialMethods": {
+            "xd-purification": 332
+          },
+          "dryRunSha256": "b4fa0dcd139614c7faa7f22e34795fbe88d1de31a543fe553052d72f8dce11d4"
+        },
+        "yellow": {
+          "sourceRows": 4152,
+          "inserted": 4152,
+          "unmatched": 0,
+          "specialMethods": {
+            "stadium-surfing-pikachu": 1
+          },
+          "dryRunSha256": "da2c9d16763f6aeb7beb190dfc320fe4818432798232ca4623389a8351fee215"
+        }
+      },
+      "groupsWithNoSourceRows": [
+        "mega-dimension",
+        "the-crown-tundra",
+        "the-indigo-disk",
+        "the-isle-of-armor",
+        "the-teal-mask"
+      ]
+    },
+    "moveHistory": {
+      "dryRunSha256": "d4b519b2cc5b9743ff6649aa129e0c0768ba7318a08d31338bfae4fda46cc218",
+      "imported": 10015,
+      "deferredByGroup": {
+        "champions": 496,
+        "legends-arceus": 176,
+        "legends-za": 340
+      },
+      "rerunWrites": 0
+    },
+    "abilityHistory": {
+      "dryRunSha256": "29f5fa1f0c5ca60ba637de37403e6c865604736dfbd94abb9ad8841aaadc0369",
+      "inserted": 20985,
+      "deferred": 0,
+      "assignmentsPerSourceGroupId": {
+        "14": 1603,
+        "11": 1597,
+        "23": 1226,
+        "12": 514,
+        "8": 761,
+        "6": 514,
+        "7": 515,
+        "10": 768,
+        "16": 1869,
+        "9": 768,
+        "5": 514,
+        "25": 1943,
+        "17": 2135,
+        "20": 1750,
+        "18": 2158,
+        "15": 1836,
+        "13": 514
+      },
+      "rerunInserted": 0
+    },
+    "itemHistory": {
+      "dryRunSha256": "e61056d341bd96a007711f67477f383a7d40989e5ba1e728cd1e82955d1a317b",
+      "priceRows": 291,
+      "pricedItems": 24,
+      "nonPurchasableRows": 98,
+      "heldItemVersionPairs": 1611,
+      "rerunWrites": 0
+    },
+    "specialMoves": {
+      "dryRunSha256": "1d06029a7421b3ccd2eb2dc951ed9feae78c8b987d34370eb91da5908dc47e8d",
+      "references": 104,
+      "selectableOverlap": 0,
+      "rerunInserted": 0
+    },
+    "continuation": {
+      "encounters": "Đối chiếu Yellow 62320–62325 với nguồn độc lập và xác minh riêng 12 phiên bản có 0 encounter. Giữ nguyên các dòng legacy trong khi mở rộng.",
+      "evolutions": "Đã nhập 702 dòng snapshot. Chỉ gắn điều kiện vào từng bản game khi có bằng chứng ngoài version group nguồn.",
+      "learnsets": "Xác minh 5 DLC có 0 dòng pokemon_moves bằng nguồn có dữ liệu riêng. Giữ dữ liệu tập luyện Pokémon Champions và các phương thức đặc biệt trong scope đã ghi.",
+      "moveHistory": "Xác minh luật, thông số và hiệu ứng riêng của Legends: Arceus, Legends: Z-A và Pokémon Champions. Chỉ thay đổi Damage Calculator khi có bộ kiểm thử lịch sử riêng.",
+      "abilities": "Xác minh theo từng bản game ngoài phạm vi group và các form không có bằng chứng. Giữ nguyên mô tả biên tập.",
+      "items": "Bổ sung dữ liệu cửa hàng, khả dụng và giá bán ngoài 24 vật phẩm có giá nguồn. Khi thiếu dữ liệu, giữ Unknown.",
+      "teamBuilder": "Bổ sung bằng chứng chuyển Pokémon, dạng ngoài encounter và vật phẩm không xuất hiện dưới dạng held item hoang dã. Không suy ra tính hợp lệ từ thiếu kết quả."
+    },
+    "verification": {
+      "backend": [
+        "npm ci",
+        "npx prisma generate",
+        "npm run build",
+        "npm test (30/30)"
+      ],
+      "frontend": [
+        "npm ci",
+        "npm run lint",
+        "npm run build",
+        "npm test (13/13)"
+      ],
+      "httpIntegration": "1/1 trên PostgreSQL 15 loopback dùng một lần, schema-only từ preview",
+      "previewRegression": "node --import tsx --test tests/canonical-read.integration.ts (6/6)",
+      "encounterDryRunByteIdentical": true,
+      "chromium": {
+        "locationThemes": [
+          "dark",
+          "light"
+        ],
+        "locationViewportWidths": [
+          1440,
+          820,
+          390
+        ],
+        "checks": [
+          "Location Dex",
+          "Pokémon Detail",
+          "lọc encounter và learnset theo game",
+          "Evolution Chain",
+          "URL Pokémon cũ",
+          "Move Dex",
+          "Ability Dex",
+          "Item Dex",
+          "Team Builder giữ nguyên bản nháp",
+          "liên kết location từ Walkthrough"
+        ]
+      },
+      "gitDiffCheck": true
+    }
   }
 }

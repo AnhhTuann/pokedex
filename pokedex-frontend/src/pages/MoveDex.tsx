@@ -1,3 +1,4 @@
+import { GENERATION_VERSIONS } from '../App';
 import { gql, useQuery } from '@apollo/client';
 import { useSearchParams } from 'react-router-dom';
 import { Flame, LayoutGrid, List, Shield, Sparkles, Swords } from 'lucide-react';
@@ -10,6 +11,7 @@ import {
 import { catalogLimit, catalogSearch, cleanText, generationOptions, sortMoveCatalog, type MoveSort } from '../features/encyclopedia/catalog';
 import { typeIcons } from '../features/encyclopedia/typeIcons';
 import { capitalizeSlug, getTypeBadgeColor } from '../lib/utils';
+import type { VersionMoveProperties } from '../features/pokemon-detail/detailData';
 import type { Move } from '../types';
 import { TYPE_LIST } from '../utils/typeMatchups';
 import styles from '../styles/pages/MoveDex.module.scss';
@@ -28,6 +30,64 @@ const GET_MOVE_TEXT = gql`
     getAllMoves(search: $search, limit: $limit) { results { name description effect } }
   }
 `;
+
+const GET_MOVE_HISTORY = gql`
+  query GetMoveVersionProperties($name: String!, $version: String!) {
+    moveVersionProperties(name: $name, version: $version) {
+      type damageClass power accuracy pp priority effectChance categoryRule description effect effectScope
+    }
+  }
+`;
+const GET_SPECIAL_MOVES = gql`
+  query GetSpecialMoveReferences {
+    specialMoveReferences { sourceId name classification }
+  }
+`;
+type MoveReference = { sourceId: number; name: string; classification: string };
+
+function SpecialMoveCatalog({ search }: { search: string }) {
+  const [open, setOpen] = useState(false);
+  const { data, loading, error } = useQuery<{ specialMoveReferences: MoveReference[] }>(GET_SPECIAL_MOVES, { skip: !open });
+  const entries = data?.specialMoveReferences.filter(move => move.name.includes(catalogSearch(search))) ?? [];
+  return <details onToggle={event => setOpen(event.currentTarget.open)}>
+    <summary>Special move reference</summary>
+    <CatalogState loading={loading} error={!!error} empty={!entries.length} noun="reference moves">
+      <ul className={ui.detailList}>{entries.map(move => <li key={move.sourceId} className={ui.detailRow}>
+        <strong>{capitalizeSlug(move.name)}</strong><Label>{capitalizeSlug(move.classification)}</Label>
+      </li>)}</ul>
+    </CatalogState>
+  </details>;
+}
+
+function MoveHistory({ name }: { name: string }) {
+  const [version, setVersion] = useState('');
+  const { data, loading, error } = useQuery<{ moveVersionProperties: VersionMoveProperties | null }>(GET_MOVE_HISTORY, {
+    variables: { name, version }, skip: !version,
+  });
+  const entry = data?.moveVersionProperties;
+  const effect = cleanText(entry?.effect?.replaceAll('$effect_chance', String(entry?.effectChance ?? 'unknown')));
+  return <>
+    <FilterSelect label="Game version" value={version} onChange={setVersion}>
+      <option value="">Choose a game</option>
+      {GENERATION_VERSIONS.flatMap(group => group.rows.flatMap(row => row.games)).map(game =>
+        <option value={game.name} key={game.name}>{game.label}</option>)}
+    </FilterSelect>
+    {version && <DetailSection title="Version properties">
+      {loading ? <p role="status">Loading version properties…</p> : error ? <p role="alert">Could not load version properties.</p>
+        : entry ? <>
+          <p className={ui.muted}>PokéAPI snapshot and changelog · {entry.categoryRule === 'type-based' ? 'Type-based' : 'Move-based'} damage category</p>
+          <StatDisplay entries={[
+            { label: 'Type', value: entry.type && capitalizeSlug(entry.type) },
+            { label: 'Category', value: entry.damageClass && capitalizeSlug(entry.damageClass) },
+            { label: 'Power', value: entry.power }, { label: 'Accuracy', value: accuracy(entry.accuracy) },
+            { label: 'PP', value: entry.pp }, { label: 'Priority', value: entry.priority },
+          ]} />
+          {entry.description && <p>{cleanText(entry.description)}</p>}
+          <p>{entry.effectScope === 'historical-excerpt' && <strong>Historical effect excerpt. </strong>}{effect ?? 'Battle effect unrecorded.'}</p>
+        </> : <p>Version properties are unavailable in the source.</p>}
+    </DetailSection>}
+  </>;
+}
 
 const categories = { physical: Swords, special: Sparkles, status: Shield };
 const modes = [{ value: 'grid', label: 'Grid', icon: LayoutGrid }, { value: 'table', label: 'Table', icon: List }] as const;
@@ -121,10 +181,11 @@ export default function MoveDex() {
         </ResultTransition>
         {rows.length < filtered.length && <LoadMore onClick={() => setLimit(value => value + pageSize)} />}
       </CatalogState>}
+    <SpecialMoveCatalog search={search} />
     <DetailDrawer accent="move" label="Move details" title={selected && capitalizeSlug(selected.name)} onClose={() => setSelected(undefined)}
       artwork={selected && <EntryIcon icon={typeIcons[selected.type] ?? Flame} type={selected.type} />}
       metadata={selected && <><TypeBadge type={selected.type} /><ClassBadge name={selected.damageClass} />{selected.generation && <Label>Gen {selected.generation}</Label>}</>}>
-      {selected && <><MoveStats move={selected} /><MoveText name={selected.name} /></>}
+      {selected && <><MoveStats move={selected} /><MoveText name={selected.name} /><MoveHistory key={selected.name} name={selected.name} /></>}
     </DetailDrawer>
   </EncyclopediaPage>;
 }

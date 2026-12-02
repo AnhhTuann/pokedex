@@ -1,0 +1,1353 @@
+[
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Twinleaf, Route 201, and the Pokédex",
+    "description": "Leave Twinleaf with Barry, receive your starter from Rowan on Route 201, then collect the Pokédex in Sandgem and prepare for Jubilife.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Leave Twinleaf with Barry, receive your starter from Rowan on Route 201, then collect the Pokédex in Sandgem and prepare for Jubilife."
+      },
+      {
+        "heading": "1. Meet Barry and choose on Route 201",
+        "text": "After the TV scene, go downstairs and visit Barry’s house. Go upstairs, then meet him again at Twinleaf’s north exit. Rowan stops Barry from rushing into the Route 201 grass and opens his case so you can pick Turtwig, Chimchar, or Piplup. Platinum places this choice before the Lake Verity visit. Barry takes the type advantage and challenges you immediately. The story continues even if you lose.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-201-area",
+            "label": "Route 201"
+          },
+          {
+            "kind": "pokemon",
+            "key": "turtwig",
+            "label": "Turtwig",
+            "id": 387,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "chimchar",
+            "label": "Chimchar",
+            "id": 390,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "piplup",
+            "label": "Piplup",
+            "id": 393,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Running Shoes and Lake Verity",
+        "text": "Return home for the Running Shoes from your mother. Rejoin Barry on Route 201 and turn west toward Verity Lakefront. Enter the lake area for the Cyrus scene, then return to Route 201 and walk east to Sandgem. The legendary encounter comes later.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "lake-verity-before-galactic-intervention",
+            "label": "Lake Verity"
+          }
+        ]
+      },
+      {
+        "heading": "3. Sandgem’s laboratory",
+        "text": "Meet Lucas or Dawn at the lab and speak to Rowan inside. Take the Pokédex and keep your starter. Rowan gives you TM27 Return outside. His assistant shows you the Pokémon Center and Poké Mart, where you can optionally heal and buy extra Poké Balls.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "return",
+            "label": "Return",
+            "id": 39
+          },
+          {
+            "kind": "item",
+            "key": "poke-ball",
+            "label": "Poké Ball",
+            "id": 30
+          }
+        ]
+      },
+      {
+        "heading": "4. The Parcel and Route 202",
+        "text": "Return to your mother in Twinleaf for the Journal. Barry’s mother asks you to deliver a Parcel to him in Jubilife. Go back to Sandgem and take the north exit to Route 202. After the catching tutorial, prepare to face the trainers on the road to Jubilife.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "journal",
+            "label": "Journal",
+            "id": 419
+          },
+          {
+            "kind": "item",
+            "key": "parcel",
+            "label": "Parcel",
+            "id": 439
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Choose on Route 201, visit Lake Verity, collect the Pokédex and TM27, and carry the Parcel toward Jubilife. Chapter 2 starts with finding Barry in Jubilife and opening the road to Oreburgh."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix:Platinum_walkthrough/Section_1"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Jubilife, Oreburgh, and the Coal Badge",
+    "description": "Deliver the Parcel in Jubilife, get the Pokétch, find Roark in the mine, and earn the Coal Badge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Deliver the Parcel in Jubilife, get the Pokétch, find Roark in the mine, and earn the Coal Badge."
+      },
+      {
+        "heading": "1. Jubilife and the Pokétch",
+        "text": "Finish Route 202 into Jubilife. Give the Parcel to Barry at the Trainer’s School for a Town Map. Meet the Pokétch promoter near the center. Find the three clowns between the Pokémon Center and Poké Mart, outside the Pokétch Company, and outside Jubilife TV. Answer Yes to all three and exchange the coupons for your Pokétch.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "parcel",
+            "label": "Parcel",
+            "id": 439
+          }
+        ]
+      },
+      {
+        "heading": "2. Route 203 and Oreburgh Gate",
+        "text": "Leave Jubilife to the east. Barry brings level 7 Starly and his level 9 starter with the type advantage. Carry healing and use a reliable same-type attack against Starly where appropriate. Continue east into Oreburgh Gate afterward. Speak to the Hiker for HM06 Rock Smash and cross the tunnel into Oreburgh.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-203-area",
+            "label": "Route 203"
+          },
+          {
+            "kind": "pokemon",
+            "key": "starly",
+            "label": "Starly",
+            "id": 396,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          }
+        ]
+      },
+      {
+        "heading": "3. Find Roark in Oreburgh Mine",
+        "text": "The Gym leader is away. Go south into the mine and follow the passage to the lower floor. Find Roark and watch his Rock Smash demonstration before returning to the Gym. If you need an answer to Rock Pokémon, look for Machop on the nearby stretch of Route 207 north of town.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "oreburgh-mine-b1f",
+            "label": "Oreburgh Mine"
+          },
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "label": "Machop",
+            "id": 66,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "4. Roark and the Coal Badge",
+        "text": "Roark uses level 12 Geodude, level 12 Onix, and level 14 Cranidos. Water or Grass hits Geodude and Onix for quadruple damage. Cranidos is pure Rock and hits hard with Headbutt. If Onix lowered your Defense with Screech, consider switching before Cranidos enters. Win for the Coal Badge, TM76 Stealth Rock, and field Rock Smash.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "cranidos",
+            "label": "Cranidos",
+            "id": 408,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "label": "Onix",
+            "id": 95,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "stealth-rock",
+            "label": "Stealth Rock",
+            "id": 383
+          }
+        ]
+      },
+      {
+        "heading": "Optional stops and completion checklist",
+        "text": "Optionally collect the Old Rod west of Jubilife or the Quick Claw in the northeastern condominiums. Confirm the Pokétch, HM06, Coal Badge, and TM76. Return to Jubilife via Route 203 to begin Chapter 3.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "quick-claw",
+            "label": "Quick Claw",
+            "id": 186
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_3"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Floaroma, the Works Key, and Valley Windworks",
+    "description": "Open the road north from Jubilife, get the Works Key, and defeat Mars to free Valley Windworks.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Open the road north from Jubilife, get the Works Key, and defeat Mars to free Valley Windworks."
+      },
+      {
+        "heading": "1. Jubilife, Route 204, and Ravaged Path",
+        "text": "Return to Jubilife after the Coal Badge. Join Lucas or Dawn against two Galactic Grunts at the north exit. Head up Route 204, enter Ravaged Path, and use Rock Smash to open the northern passage. Continue along upper Route 204 to Floaroma.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "ravaged-path-area",
+            "label": "Ravaged Path"
+          },
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          }
+        ]
+      },
+      {
+        "heading": "2. Get the Works Key",
+        "text": "Go east from Floaroma, hear the girl’s request to rescue her father, and follow the road to Valley Windworks. Defeat the Grunt at the door. He locks it from inside, so return to Floaroma and enter the Meadow at the northwest exit. Beat both Grunts bothering the Honey seller. Pick up the Works Key and Honey, then return to unlock the plant.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "valley-windworks-area",
+            "label": "Valley Windworks"
+          },
+          {
+            "kind": "item",
+            "key": "works-key",
+            "label": "Works Key",
+            "id": 443
+          },
+          {
+            "kind": "item",
+            "key": "honey",
+            "label": "Honey",
+            "id": 88
+          }
+        ]
+      },
+      {
+        "heading": "3. Mars at Valley Windworks",
+        "text": "Get past the Grunts inside and challenge Mars. She uses level 15 Zubat and level 17 Purugly. Rock or Electric works against Zubat. Purugly is fast and can open with Fake Out, so keep enough HP for the first turn and use Fighting attacks if available. Mars leaves after losing. Charon appears in the Platinum scene without battling you.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "zubat",
+            "label": "Zubat",
+            "id": 41,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "purugly",
+            "label": "Purugly",
+            "id": 432,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Optional stops and completion checklist",
+        "text": "Try Honey on a suitable tree or return for Drifloon on a later Friday after clearing the plant. Confirm the Works Key and your win over Mars. Cross the Route 205 bridge to the north for Eterna Forest in Chapter 4.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "drifloon",
+            "label": "Drifloon",
+            "id": 425,
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Eterna Forest, Gardenia, and the Forest Badge",
+    "description": "Cross Eterna Forest with Cheryl, defeat Gardenia, use Cut to rescue the bike shop owner, and open Cycling Road.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross Eterna Forest with Cheryl, defeat Gardenia, use Cut to rescue the bike shop owner, and open Cycling Road."
+      },
+      {
+        "heading": "1. Route 205 and Eterna Forest",
+        "text": "Cross the bridge north of Valley Windworks and follow Route 205 to the forest. Cheryl joins with Chansey, turning many encounters and trainer fights into doubles and healing your team after battles. To catch a Pokémon in a wild double battle, leave only one target. Take the forest’s northeast exit and continue through eastern Route 205 to Eterna.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "eterna-forest-area",
+            "label": "Eterna Forest"
+          },
+          {
+            "kind": "pokemon",
+            "key": "chansey",
+            "label": "Chansey",
+            "id": 113,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Get Cut and solve the flower clock",
+        "text": "Visit the statue area east of town for Barry and the Cyrus scene. Cynthia gives you HM01 Cut in Eterna. Enter the Gym afterward. In Platinum, winning trainer battles rotates the flower clock hands. Walk across them to each next section until the northern path to Gardenia opens.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          }
+        ]
+      },
+      {
+        "heading": "3. Gardenia and the Forest Badge",
+        "text": "Gardenia uses level 20 Turtwig, level 20 Cherrim, and level 22 Roserade. Use Flying, Fire, or Ice. Turtwig has Reflect, Cherrim has Leech Seed, and Roserade has Grass Knot. Avoid letting the fight drag on while your party loses HP each turn. Take the Forest Badge and TM86 Grass Knot to unlock field Cut.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "cherrim",
+            "label": "Cherrim",
+            "id": 421,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "roserade",
+            "label": "Roserade",
+            "id": 407,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "grass-knot",
+            "label": "Grass Knot",
+            "id": 14
+          }
+        ]
+      },
+      {
+        "heading": "4. The Galactic building and Bicycle",
+        "text": "Use Cut outside the Galactic building. Follow the staircases upward through the floors to the captive’s room. Jupiter uses level 21 Zubat and level 23 Skuntank. Ground is effective against Skuntank, but bring healing for Night Slash. Speak to the shop owner after the fight and collect the Bicycle at his shop. Leave a party slot if you want Cynthia’s Togepi Egg.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "eterna-city-area",
+            "label": "Eterna City"
+          },
+          {
+            "kind": "pokemon",
+            "key": "skuntank",
+            "label": "Skuntank",
+            "id": 435,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "togepi",
+            "label": "Togepi",
+            "id": 175,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "bicycle",
+            "label": "Bicycle",
+            "id": 408
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Cross the forest, collect HM01, the Forest Badge, and TM86, then defeat Jupiter and collect the Bicycle. The Egg is optional. Leave town through the south Cycling Road gate for Chapter 5."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Cycling Road, Hearthome, and the Relic Badge",
+    "description": "Use the Bicycle to reach Hearthome via Cycling Road. In Platinum, defeat Fantina on this visit for your third badge before continuing toward Solaceon.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Use the Bicycle to reach Hearthome via Cycling Road. In Platinum, defeat Fantina on this visit for your third badge before continuing toward Solaceon."
+      },
+      {
+        "heading": "1. Cycling Road and Routes 207–208",
+        "text": "Ride through Eterna’s south gate and follow the elevated bike road. At Route 207, meet Lucas or Dawn for the Vs. Seeker and Dowsing Machine. Turn east through the Mt. Coronet passage linking Routes 207 and 208, then continue east to Hearthome. For optional catches, take the path beneath Cycling Road to Wayward Cave.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-206-area",
+            "label": "Route 206"
+          },
+          {
+            "kind": "location",
+            "key": "wayward-cave-b1f",
+            "label": "Wayward Cave"
+          },
+          {
+            "kind": "item",
+            "key": "bicycle",
+            "label": "Bicycle",
+            "id": 408
+          }
+        ]
+      },
+      {
+        "heading": "2. Meet Fantina at the Contest Hall",
+        "text": "Help reunite the runaway Buneary with its owner at the city entrance, then visit the Contest Hall in the north. Speak to Fantina in the lobby so she returns to the Gym. Super Contests and Amity Square are optional detours.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "buneary",
+            "label": "Buneary",
+            "id": 427,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Hearthome Gym",
+        "text": "Use your flashlight to find the symbol on the blue tile, then choose the door with the matching symbol. If you pick the wrong door, return and locate the symbol for the current room. Fantina uses level 24 Duskull and Haunter, and level 26 Mismagius. Normal and Fighting miss Ghost types. Use Dark where appropriate and keep Pokémon vulnerable to Mismagius’s Psybeam or Magical Leaf out of danger. Win the Relic Badge and TM65 Shadow Claw. The badge enables field Defog once you have the HM.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "duskull",
+            "label": "Duskull",
+            "id": 355,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "haunter",
+            "label": "Haunter",
+            "id": 93,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "mismagius",
+            "label": "Mismagius",
+            "id": 429,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "shadow-claw",
+            "label": "Shadow Claw",
+            "id": 115
+          },
+          {
+            "kind": "move",
+            "key": "defog",
+            "label": "Defog",
+            "id": 170
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Cross Cycling Road, collect the tools, meet Fantina at the Contest Hall, and earn the Relic Badge. Contests and Wayward Cave can wait. Continue out of east Hearthome toward Route 209 and Solaceon in Chapter 6."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+      "https://www.serebii.net/platinum/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Solaceon Ruins, Defog, and the Road to Veilstone",
+    "description": "With the Relic Badge in hand, heal in Hearthome, defeat Barry at the east gate, and follow Route 209 to Solaceon. Pick up HM05 Defog while you are here for later use, then follow southern Route 210 toward Veilstone.",
+    "sections": [
+      {
+        "heading": "Objectives and rival battle",
+        "text": "With the Relic Badge in hand, heal in Hearthome, defeat Barry at the east gate, and follow Route 209 to Solaceon. Pick up HM05 Defog while you are here for later use, then follow southern Route 210 toward Veilstone.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-209-area",
+            "label": "Route 209"
+          },
+          {
+            "kind": "location",
+            "key": "sinnoh-route-210-south-towards-solaceon-town",
+            "label": "Solaceon Town"
+          },
+          {
+            "kind": "move",
+            "key": "defog",
+            "label": "Defog",
+            "id": 170
+          }
+        ]
+      },
+      {
+        "heading": "1. Route 209 and Barry",
+        "text": "Barry always opens with Lv. 25 Staravia. If you picked Turtwig, he brings Lv. 23 Buizel and Roselia and Lv. 27 Monferno. If you picked Chimchar, expect Lv. 23 Roselia and Ponyta and Lv. 27 Prinplup. If you picked Piplup, expect Lv. 23 Buizel and Ponyta and Lv. 27 Grotle. Staravia’s Intimidate weakens physical attackers and Double Team makes it harder to hit, so try a special Electric attack early. Keep a Water answer for Ponyta or Monferno, and a Grass or Electric answer for Prinplup. Barry pays ₽2,700.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "staravia",
+            "label": "Staravia",
+            "id": 397,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "buizel",
+            "label": "Buizel",
+            "id": 418,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "roselia",
+            "label": "Roselia",
+            "id": 315,
+            "artwork": true
+          },
+          {
+            "kind": "ability",
+            "key": "intimidate",
+            "label": "Intimidate",
+            "id": 19
+          }
+        ]
+      },
+      {
+        "heading": "2. Solaceon Town",
+        "text": "Cross the bridges east from the gate and turn north past Lost Tower into Solaceon. The fisherman near the western end of the route gives you the optional Good Rod. In town, heal and speak to the local who gives the Pokémon History Pokétch app. Day Care and the News Press are optional. To reach the Seal Case house or the Ruins, approach the ledges from the north side of town and choose your drop before jumping. Show the boy a caught Unown for seals matching its letter.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "solaceon-ruins-1f",
+            "label": "Solaceon Town / Ruins"
+          },
+          {
+            "kind": "pokemon",
+            "key": "unown",
+            "label": "Unown",
+            "id": 201,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Solaceon Ruins and HM05 Defog",
+        "text": "Enter the Ruins from the eastern ledges. From the entrance, take these staircases in order, using the screen to orient yourself in each new room: upper-right, lower-left, upper-right, upper-left, upper-left, lower-left. Collect HM05 Defog, Nugget, Mind Plate, and Odd Incense in the final chamber. The Relic Badge already lets a Pokémon that knows Defog clear fog in the field. Encounter an Unown now for its Sinnoh Pokédex entry. Catching one and checking dead ends for hidden evolution stones are optional.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "solaceon-ruins-b5f",
+            "label": "Solaceon Ruins"
+          },
+          {
+            "kind": "pokemon",
+            "key": "unown",
+            "label": "Unown",
+            "id": 201,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "nugget",
+            "label": "Nugget",
+            "id": 70
+          },
+          {
+            "kind": "item",
+            "key": "mind-plate",
+            "label": "Mind Plate",
+            "id": 299
+          },
+          {
+            "kind": "item",
+            "key": "odd-incense",
+            "label": "Odd Incense",
+            "id": 290
+          },
+          {
+            "kind": "move",
+            "key": "defog",
+            "label": "Defog",
+            "id": 170
+          }
+        ]
+      },
+      {
+        "heading": "4. Optional Lost Tower and southern Route 210",
+        "text": "Lost Tower is a side trip south of Solaceon. You can pick up an Oval Stone on 2F and find wild Gastly and Duskull. Clear the upper-floor fog with Defog and speak to both women on 5F for Cleanse Tag and Spell Tag. Back in Solaceon, leave north and follow the path through the tall grass to Café Cabin. You can buy Moomoo Milk there for ₽500 per bottle. The Psyduck block the northern branch until the Pastoria events. Take the east turn near the café onto rainy Route 215 and follow it to the west gate of Veilstone. Chapter 7 picks up with the city and Maylene.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "lost-tower-5f",
+            "label": "Lost Tower"
+          },
+          {
+            "kind": "location",
+            "key": "sinnoh-route-210-south-towards-solaceon-town",
+            "label": "Route 210"
+          },
+          {
+            "kind": "item",
+            "key": "cleanse-tag",
+            "label": "Cleanse Tag",
+            "id": 201
+          },
+          {
+            "kind": "item",
+            "key": "spell-tag",
+            "label": "Spell Tag",
+            "id": 235
+          },
+          {
+            "kind": "location",
+            "key": "sinnoh-route-215-area",
+            "label": "Route 215"
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Required: defeat Barry, pass through Solaceon, and reach Veilstone via southern Route 210 and Route 215. Recommended now: collect HM05 Defog and see an Unown. Optional: pick up the Good Rod, use the town services, and clear Lost Tower. Leave the Psyduck branch for later."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_7",
+      "https://www.serebii.net/platinum/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum",
+      "https://www.serebii.net/pokearth/sinnoh/4th/route209.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Veilstone Gym, Maylene, and HM02 Fly",
+    "description": "Heal in Veilstone, win the Cobble Badge, then help Rowan’s assistant recover their Pokédex at the Galactic Warehouse. Pick up Fly before setting out for Pastoria.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Heal in Veilstone, win the Cobble Badge, then help Rowan’s assistant recover their Pokédex at the Galactic Warehouse. Pick up Fly before setting out for Pastoria."
+      },
+      {
+        "heading": "1. Prepare in Veilstone",
+        "text": "From the west gate, visit the Pokémon Center. An optional gift Porygon at Lv. 25 is available in the house immediately north of the Center if you have a free party slot. The Department Store stocks supplies and TMs. The Gym is in the southwest of town.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 137,
+            "key": "porygon",
+            "label": "Porygon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Clear the Gym maze",
+        "text": "Push the first punching bag right and go north through the gap beside the southeast ring. Push the next bag north twice, then send the adjacent bag north. Loop around the tires at the northeast ring and push the bag above that ring left twice. Walk south beside the benches, cross into the western half, and go to the last Black Belt in the northwest. Push the bag by him south once and east once. Move the bag just above the southwest ring up, left, down, then right. Push the far southwest bag north and east. Walk north between the benches and push the bag above them east twice to open the stairs. Fight the Black Belts as you open the passages."
+      },
+      {
+        "heading": "3. Beat Maylene for the fourth badge",
+        "text": "Meditite (Lv. 28, Pure Power) uses Fake Out, Rock Tomb, Confusion and Drain Punch. Machoke (Lv. 29, Guts) uses Karate Chop, Strength, Focus Energy and Rock Tomb. Lucario (Lv. 32, Steadfast) uses Drain Punch, Metal Claw, Bone Rush and Force Palm. Flying attacks work well on Meditite and Machoke, but Rock Tomb threatens Flying Pokémon. A Psychic attack works well against Machoke. Save Fire, Ground or Fighting coverage for Lucario. Keep a Fire-type attacker healthy for Bone Rush and avoid giving Lucario repeated turns to heal with Drain Punch. Win ₽3,840, the Cobble Badge and TM60 Drain Punch. The badge unlocks field Fly and lets traded Pokémon up to Lv. 50 obey.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 307,
+            "key": "meditite",
+            "label": "Meditite",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 67,
+            "key": "machoke",
+            "label": "Machoke",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 448,
+            "key": "lucario",
+            "label": "Lucario",
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "id": 378,
+            "key": "drain-punch",
+            "label": "Drain Punch"
+          }
+        ]
+      },
+      {
+        "heading": "4. Recover the Pokédex",
+        "text": "Outside the Gym, Lucas or Dawn asks for help. Heal, then go to the Galactic Warehouse in the northwest. Join your partner against two Grunts: each has a Lv. 24 Zubat, with Lv. 26 Stunky on one side and Lv. 26 Croagunk on the other. Electric attacks work against Zubat, Ground works against Stunky, and Psychic hits Croagunk especially hard. Avoid Earthquake if your partner is vulnerable. The Grunts return the Pokédex. Follow Looker into the warehouse and pick up HM02 Fly near the entrance. The inner door stays locked for now.",
+        "entities": [
+          {
+            "kind": "move",
+            "id": 180,
+            "key": "fly",
+            "label": "Fly"
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Earn the Cobble Badge and TM60, recover the stolen Pokédex and collect HM02 Fly. The gift Porygon and shopping are optional. Next, leave Veilstone to the south via Route 214 and head toward Pastoria."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_8",
+      "https://www.serebii.net/platinum/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Pastoria, Crasher Wake, and the SecretPotion",
+    "description": "Follow Route 214 south to Pastoria, beat Barry and Crasher Wake, then track down the Galactic Grunt to get the SecretPotion from Cynthia.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Follow Route 214 south to Pastoria, beat Barry and Crasher Wake, then track down the Galactic Grunt to get the SecretPotion from Cynthia."
+      },
+      {
+        "heading": "1. From Veilstone to Pastoria",
+        "text": "Exit Veilstone south and follow Route 214 to Valor Lakefront. Maniac Tunnel is an optional detour on Route 214. Continue through the resort to Route 213, then head west along the beach toward Pastoria. The hotel receptionist can heal your team. In Platinum’s Route 213 grass you can find East Sea Shellos at Lv. 23–26 (45%), Buizel at Lv. 23 or 25 (35%), and Wingull at Lv. 24–26 (20%). Check the beach with the Dowsing Machine for Heart Scales.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "sinnoh-route-213-area",
+            "label": "Route 213"
+          }
+        ]
+      },
+      {
+        "heading": "2. Barry and the Great Marsh",
+        "text": "Heal before approaching the Gym, where Barry challenges you for ₽3,600. His lead is Lv. 34 Staravia with Intimidate and Double Team. If you picked Turtwig, he has Lv. 32 Buizel and Roselia and Lv. 36 Monferno. Chimchar players face Lv. 32 Ponyta and Roselia and Lv. 36 Prinplup. Piplup players face Lv. 32 Buizel and Ponyta and Lv. 36 Grotle. Special Electric damage helps against Staravia. The Great Marsh safari is optional. Check the upstairs binoculars for daily encounters and consider catching Tropius, which can learn Fly."
+      },
+      {
+        "heading": "3. Set the water level",
+        "text": "Inside the Gym, go down the entry stairs, left, and up to the first yellow button. Lower the water and follow the passage on the right to green. Follow the next path to the Sailor and press blue. Walk past the original yellow switch without pressing it and go right past the two Tubers. Press the next green and descend to yellow. Follow the lowest walkway to the final blue switch to reach Wake."
+      },
+      {
+        "heading": "4. Win the Fen Badge",
+        "text": "Wake opens with Gyarados Lv. 33 (Brine, Waterfall, Bite, Twister), followed by Quagsire Lv. 34 (Rock Tomb, Water Pulse, Mud Shot, Yawn) and Floatzel Lv. 37 (Brine, Ice Fang, Crunch, Aqua Jet) holding a Sitrus Berry. Use a special Electric move to bypass Intimidate against Gyarados. Switch to Grass against Quagsire, which is immune to Electric. Use Electric against Floatzel or account for Ice Fang before using a Grass Pokémon. Heal before Brine can exploit low HP. Wake awards ₽4,440, the Fen Badge and TM55 Brine. The badge unlocks field Surf once you receive HM03 in Celestic.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 130,
+            "key": "gyarados",
+            "label": "Gyarados",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 195,
+            "key": "quagsire",
+            "label": "Quagsire",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 419,
+            "key": "floatzel",
+            "label": "Floatzel",
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "id": 196,
+            "key": "brine",
+            "label": "Brine"
+          }
+        ]
+      },
+      {
+        "heading": "5. Pursue Team Galactic",
+        "text": "After the Gym, go to the Great Marsh gate with Barry and Wake. The Grunt sets off a bomb and runs toward Route 213. Follow him east through the beach and resort, talking to him when he stops so he moves on. Beat him near Valor Lakefront, then speak to Cynthia for the SecretPotion."
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Beat Barry and Wake, collect TM55, then chase and defeat the Grunt to get the SecretPotion. Great Marsh catching and Maniac Tunnel are optional. Next, return to the Psyduck near Café Cabin on Route 210."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_10",
+      "https://www.serebii.net/platinum/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Barry_(game)/Platinum"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Route 210, Cyrus, and Surf",
+    "description": "Use Cynthia’s medicine to open northern Route 210, deliver the Old Charm, and win the battle in Celestic Ruins to receive HM03 Surf.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Use Cynthia’s medicine to open northern Route 210, deliver the Old Charm, and win the battle in Celestic Ruins to receive HM03 Surf."
+      },
+      {
+        "heading": "1. Clear the Psyduck roadblock",
+        "text": "Return to Café Cabin north of Solaceon or west of Veilstone via Route 215. Interact with the Psyduck and use the SecretPotion. Cynthia returns and asks you to deliver the Old Charm to her grandmother. Walk north through the tall grass and watch for hidden Ninja Boys."
+      },
+      {
+        "heading": "2. Cross the fog",
+        "text": "Use Defog with the Relic Badge to restore visibility and avoid fighting in fog. Follow the main path across the bridges, then work west to Celestic. The narrow bike beams are optional. Keep an Electric attack and a Ground counter ready if you face Zac and Jen, whose Gyarados and Raichu are both Lv. 36. Heal in Celestic before visiting the ruins."
+      },
+      {
+        "heading": "3. Deliver the Old Charm",
+        "text": "Talk to Cynthia’s grandmother near the Pokémon Center. Descend to the ruins and beat the Grunt guarding the entrance. He uses Houndour Lv. 32 and Golbat Lv. 30 for ₽1,200. Hand the Old Charm to the grandmother and examine the mural inside. Cyrus appears and challenges you in Platinum."
+      },
+      {
+        "heading": "4. Fight Cyrus",
+        "text": "Sneasel Lv. 34 has Screech, Ice Punch, Slash and Quick Attack. Golbat Lv. 34 has Air Cutter, Poison Fang, Supersonic and Bite. Murkrow Lv. 36 holds a Sitrus Berry and uses Night Shade, Faint Attack, Drill Peck and Astonish. Use Fighting against Sneasel, then Electric against the two Flying types. Rock coverage works on all three. Avoid trying to put Murkrow to sleep because of Insomnia. Win ₽6,840 and receive HM03 Surf from the grandmother. With the Fen Badge you can use it immediately after teaching it.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 215,
+            "key": "sneasel",
+            "label": "Sneasel",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 42,
+            "key": "golbat",
+            "label": "Golbat",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 198,
+            "key": "murkrow",
+            "label": "Murkrow",
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "id": 225,
+            "key": "surf",
+            "label": "Surf"
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Clear the Psyduck, deliver the charm, defeat Cyrus, and teach Surf to a compatible Pokémon. Optional Surf detour: pick up TM24 Thunderbolt behind Valley Windworks. Next, leave Jubilife west to cross Route 218 for Canalave."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_11"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Canalave, Iron Island, and the Mine Badge",
+    "description": "Cross Route 218 using Surf, pick up HM04 Strength on Iron Island, defeat Byron, and attend the meeting at Canalave Library.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross Route 218 using Surf, pick up HM04 Strength on Iron Island, defeat Byron, and attend the meeting at Canalave Library."
+      },
+      {
+        "heading": "1. Reach the harbor",
+        "text": "From Jubilife, leave by the west gate, use Surf to cross Route 218, then enter Canalave. Heal before crossing the city bridge. Barry leads with Staraptor Lv. 36 and also brings Heracross Lv. 37. If you chose Turtwig, he adds Floatzel and Roserade at Lv. 35 and Infernape at Lv. 38. If you chose Chimchar, he adds Rapidash and Roserade at Lv. 35 and Empoleon at Lv. 38. If you chose Piplup, he adds Floatzel and Rapidash at Lv. 35 and Torterra at Lv. 38. Use Electric against Staraptor and Flying against Heracross. Win ₽3,800."
+      },
+      {
+        "heading": "2. Sail to Iron Island",
+        "text": "Talk to the sailor at the dock on the west side of town. Take the boat to Iron Island and talk to Riley at the mine entrance for HM04 Strength. You can return to Canalave now. For the optional Riolu Egg, go inside, take the right stairs, follow the lifts to Riley’s level and team up with him and his Lucario. Defeat the Galactic Grunts blocking the exit. Leave a party slot for the Egg. The mine also contains wild Onix and Steelix."
+      },
+      {
+        "heading": "3. Take the lifts and beat Byron",
+        "text": "At 1F, take the easternmost of the four lifts. At 2F, take the lift on the south side back down, then the next one back up. Cross on the moving platform and take the stationary lift to 3F. Ride north, take the northern of the two adjacent moving platforms, and follow the route back through 2F to the north end of 1F. The red-bordered lift leads to Byron. Byron leads with Magneton Lv. 37, then Steelix Lv. 38 and Bastiodon Lv. 41. Ground attacks hit all three and are especially effective against Magneton and Bastiodon. A special Water or Fire attack helps with Steelix’s high Defense. Bastiodon can raise its Defense with Iron Defense, and Stone Edge threatens Fire Pokémon. Win ₽4,920, TM91 Flash Cannon and the Mine Badge. Strength now works in the field.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 82,
+            "key": "magneton",
+            "label": "Magneton",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 208,
+            "key": "steelix",
+            "label": "Steelix",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 411,
+            "key": "bastiodon",
+            "label": "Bastiodon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Pick up Strength, defeat Byron, and go to the upper floor of Canalave Library with Barry. The meeting with Rowan and his assistant sends you to the lakes after the explosion. Next, return to Valor Lakefront."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_13"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "The Lake Crisis and the Icicle Badge",
+    "description": "Investigate Lakes Valor and Verity, collect HM08 Rock Climb on Route 217, and beat Candice to reach Lake Acuity.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Investigate Lakes Valor and Verity, collect HM08 Rock Climb on Route 217, and beat Candice to reach Lake Acuity."
+      },
+      {
+        "heading": "1. Help at the lakes",
+        "text": "Return to Valor Lakefront and enter the drained basin. Work around the stranded Magikarp to the central cavern and defeat Saturn. He uses Golbat Lv. 38, Bronzor Lv. 38 and Toxicroak Lv. 40. Then Fly to Twinleaf and walk north to Lake Verity. Defeat Mars near Rowan and the assistant. She uses Golbat Lv. 38, Bronzor Lv. 38 and Purugly Lv. 40. Psychic is especially effective against Toxicroak and Fighting is effective against Purugly."
+      },
+      {
+        "heading": "2. Head north for Rock Climb",
+        "text": "From Eterna take Route 211 east into Mt. Coronet. Use Strength to head into the northern section. Follow the cave north to Route 216, turn west, and continue through the deep snow on Route 217. Look behind the isolated house on the west side of Route 217 for HM08 Rock Climb. Follow the route north to Acuity Lakefront, then east to Snowpoint. In Platinum the ledge at Acuity requires field Rock Climb, so deal with the Gym first."
+      },
+      {
+        "heading": "3. Break the snowballs and beat Candice",
+        "text": "Use the longest downhill slides to build enough speed to smash the snowballs that block the center. Clear the barriers in the middle from the side lanes, then return to the central approach. Candice uses Sneasel Lv. 40, Piloswine Lv. 40, Abomasnow Lv. 42 and Froslass Lv. 44. Fighting threatens Sneasel but beware Aerial Ace. Use Water against Piloswine and Fire against Abomasnow. Abomasnow’s Snow Warning helps Froslass evade attacks with Snow Cloak and makes Blizzard reliable. Try changing the weather or use a strong attack that can take Froslass out quickly. Win the Icicle Badge and TM72 Avalanche.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 215,
+            "key": "sneasel",
+            "label": "Sneasel",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 221,
+            "key": "piloswine",
+            "label": "Piloswine",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 460,
+            "key": "abomasnow",
+            "label": "Abomasnow",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 478,
+            "key": "froslass",
+            "label": "Froslass",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Beat Saturn and Mars, pick up Rock Climb, and earn the Icicle Badge. Teach Rock Climb, scale the ledge at Acuity Lakefront and watch the scene with Barry and Jupiter. Next, head to the Galactic Warehouse in Veilstone."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Galactic HQ, Spear Pillar, and Distortion World",
+    "description": "Free the lake guardians, stop Cyrus at Mt. Coronet, and face Giratina in the Distortion World.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Free the lake guardians, stop Cyrus at Mt. Coronet, and face Giratina in the Distortion World."
+      },
+      {
+        "heading": "1. Infiltrate Galactic HQ",
+        "text": "Talk to the Grunt outside the main HQ in northeast Veilstone, then meet Looker at the warehouse. He opens the locked door. Follow the basement corridor and use the warp panels and stairs to find the Galactic Key in the lower storage area. Back outside, enter HQ through the main doors and unlock the barrier. Follow the warp route past Cyrus’s speech and through the quarters to his office. After beating Cyrus, take the Master Ball, then proceed to the lab. Defeat Saturn’s Golbat Lv. 42, Bronzor Lv. 42 and Toxicroak Lv. 44. Use Electric, Fire and Psychic respectively. Press the button to free the guardians."
+      },
+      {
+        "heading": "2. Reach Spear Pillar",
+        "text": "Bring Surf, Strength, Rock Smash and Rock Climb. Enter Mt. Coronet from Route 207, surf across the interior pool and climb the wall. Take the ascending passages and outdoor ledges, alternating between the snowy exterior and caves, until the final Grunts give way to Spear Pillar. Fight Mars and Jupiter alongside Barry. He heals your team afterward. When Giratina interrupts Cyrus and the lake guardians enter the portal, follow Cynthia."
+      },
+      {
+        "heading": "3. Solve the Distortion World",
+        "text": "Follow Cynthia onto moving platforms and step on protruding tiles to activate them. Follow the guardians down through the maze. Use Strength to send three boulders to the lower floor, then push each into the hole indicated by a guardian there. When all are in place, talk to Cynthia south of the lift and ride the next platform down."
+      },
+      {
+        "heading": "4. Stop Cyrus and face Giratina",
+        "text": "Cyrus brings Houndoom Lv. 45, Crobat and Gyarados Lv. 46, Honchkrow Lv. 47 and Weavile Lv. 48. Ground works on Houndoom, Electric on his flyers and Fighting on Weavile. Watch for Houndoom’s Thunder Fang, Gyarados’s Earthquake and Honchkrow’s Heat Wave. The win pays ₽8,640. Heal with Cynthia and save before approaching Lv. 47 Origin Forme Giratina. Weaken it and inflict sleep or paralysis if you want to catch it. It is immune to Normal and Fighting attacks. Defeating it also advances the story.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 169,
+            "key": "crobat",
+            "label": "Crobat",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 461,
+            "key": "weavile",
+            "label": "Weavile",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 487,
+            "key": "giratina-altered",
+            "label": "Giratina",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Free the guardians, defeat Cyrus and resolve Giratina. Leave through the portal to Sendoff Spring, then report to Rowan in Sandgem before heading toward Sunyshore via Route 222."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Sunyshore, Victory Road, and the Pokémon League",
+    "description": "Earn the Beacon Badge, climb the waterfall with HM07, and beat the Elite Four and Cynthia.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Earn the Beacon Badge, climb the waterfall with HM07, and beat the Elite Four and Cynthia."
+      },
+      {
+        "heading": "1. Open Sunyshore Gym",
+        "text": "After reporting to Rowan, return to Valor Lakefront and take Route 222 east. In Sunyshore, speak to Flint, then find Volkner at Vista Lighthouse in the southeast and return to the Gym. Use the colored floor switches to rotate the gear walkways. Line up the walkway with the next stationary platform before crossing, and work through all three rooms."
+      },
+      {
+        "heading": "2. Earn the Beacon Badge",
+        "text": "Volkner uses Jolteon and Raichu Lv. 46, Luxray Lv. 48 and Electivire Lv. 50. All four are weak to Ground. Luxray’s Ice Fang is dangerous for Torterra and other Pokémon that are especially weak to Ice. Avoid Electric attacks on Jolteon and Electivire because of Volt Absorb and Motor Drive. Win ₽6,000, the Beacon Badge and TM57 Charge Beam. Speak to Jasmine on the north beach for HM07 Waterfall."
+      },
+      {
+        "heading": "3. Cross Victory Road",
+        "text": "Surf north on Route 223, then use Waterfall to climb to the League’s southern entrance. Heal and bring Surf, Waterfall, Rock Climb, Strength and Rock Smash. From the cave entrance cross the bridge and climb down the rock wall. Follow the upper passages to the boulder and breakable-rock puzzles, then use Surf and Waterfall through the lower cavern. Climb back to the main floor and scale the final rock wall to reach the northern exit. The side passage to Route 224 can wait until after the League."
+      },
+      {
+        "heading": "4. Fight the Elite Four",
+        "text": "Heal and stock items before the badge check. Aaron leads Yanmega at Lv. 49 and ends with Drapion Lv. 53. Bring Fire for Scizor and Ground for Drapion. Bertha’s Rhyperior Lv. 55 is especially weak to Water and Grass. Use Grass for Whiscash and Ice for Gliscor. Flint’s all-Fire team ends with Magmortar Lv. 57. Bring Water or Ground and watch for Thunderbolt. Against Lucian, keep a Dark or Ghost answer and a different counter for Gallade Lv. 59, whose Fighting moves threaten Dark Pokémon."
+      },
+      {
+        "heading": "5. Beat Cynthia",
+        "text": "Use strong neutral damage on Spiritomb, Fire or Flying on Roserade, Electric on Togekiss and Milotic, and Ground or Fire on Lucario. Milotic can return special damage with Mirror Coat and punish Grass with Ice Beam. Save a reliable Ice attack for Garchomp Lv. 62, which has Earthquake, Dragon Rush, Flamethrower and Giga Impact. Heal between rooms. After winning, register your team in the Hall of Fame.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 405,
+            "key": "luxray",
+            "label": "Luxray",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 466,
+            "key": "electivire",
+            "label": "Electivire",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 445,
+            "key": "garchomp",
+            "label": "Garchomp",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Beacon Badge, Waterfall, Victory Road and the Hall of Fame. Next, check your Sinnoh Pokédex to unlock post-game encounters."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_20"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "National Pokédex and Sinnoh’s Legendary Pokémon",
+    "description": "Finish the Sinnoh seen list and use the National Pokédex to open the remaining legendary quests.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Finish the Sinnoh seen list and use the National Pokédex to open the remaining legendary quests."
+      },
+      {
+        "heading": "1. Upgrade the Pokédex",
+        "text": "Check for missing entries among the 210 Sinnoh species. Seeing them is enough. Review skipped trainers and encounter Unown at Solaceon Ruins if it is missing. Visit Rowan in Sandgem after finishing the list to receive the upgrade from Oak."
+      },
+      {
+        "heading": "2. Visit the lake guardians",
+        "text": "Surf to the island caves at Lake Acuity and Lake Valor to battle Uxie and Azelf at Lv. 50. At Lake Verity, speak to Mesprit in its cave to start its Lv. 50 roaming encounter. Track it with the Marking Map. Cross a route boundary on foot and check the map again before searching grass on its route. A trapping move or ability helps keep it in battle."
+      },
+      {
+        "heading": "3. Revisit Mt. Coronet",
+        "text": "Speak to Cynthia’s grandmother in Celestic. Inside upper Mt. Coronet, use Waterfall to reach the cave containing the Adamant Orb and Lustrous Orb. Return to Spear Pillar. If both orbs are in your Bag, challenge Lv. 70 Dialga at the blue portal, then leave the area and reenter to access Lv. 70 Palkia at the pink portal. Save before each encounter. For Giratina’s Griseous Orb, enter Turnback Cave at Sendoff Spring and find three pillars before passing through 30 rooms. Use the portal at the end and explore the small Distortion World section. If you did not catch Giratina during the story, look for it in Turnback Cave after the League."
+      },
+      {
+        "heading": "4. Start the roaming quests",
+        "text": "In Canalave, visit the sailor’s sick child and take the boat to Fullmoon Island. Cresselia flees and leaves the Lunar Wing. Return with it to cure the child, then track the Lv. 50 roamer. Visit Pal Park, then speak to Oak in Eterna to release Articuno, Zapdos and Moltres at Lv. 60. Save before starting the quests and bring plenty of balls. For Regigigas, take Regirock, Regice and Registeel to the bottom of Snowpoint Temple. Platinum’s Regigigas is Lv. 1. The local trio’s chambers require the special event Regigigas, so use legitimate transfers or trades if you lack the event Pokémon.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 483,
+            "key": "dialga",
+            "label": "Dialga",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 484,
+            "key": "palkia",
+            "label": "Palkia",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 488,
+            "key": "cresselia",
+            "label": "Cresselia",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Upgrade the Pokédex and pick the optional legendary quests you want. Visit the Fight Area next for the Battle Frontier and the route to Heatran."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_21",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_23"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Battle Zone, Stark Mountain, and the Battle Frontier",
+    "description": "Cross to the Battle Zone, finish Buck’s Stark Mountain story, and choose a Battle Frontier challenge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross to the Battle Zone, finish Buck’s Stark Mountain story, and choose a Battle Frontier challenge."
+      },
+      {
+        "heading": "1. Arrive at Fight Area",
+        "text": "After the League, take the ferry from Snowpoint. Fight Flint and Volkner alongside Barry at the Frontier entrance. Speak to the fisherman near the north exit for the Super Rod. With the National Pokédex, take Route 225 north to the Survival Area, then go east on Route 226. Surf across the water and turn north onto Route 227."
+      },
+      {
+        "heading": "2. Finish Stark Mountain",
+        "text": "Bring Strength and Rock Smash. Climb Route 227, follow the ledges and enter the mountain. Follow the cave to the deeper room and team up with Buck. Take the walkways around the boulder field, clearing the necessary rocks, to reach the far chamber. Watch Looker stop Charon, then return to Buck in the Survival Area. This opens Battleground rematches and stronger League teams. Return to the same inner chamber and save before facing Heatran Lv. 50. Use a Water attack carefully to weaken it, or use status and a less powerful move if a knockout is likely."
+      },
+      {
+        "heading": "3. Pick a Frontier format",
+        "text": "Tower uses ordinary consecutive battles, Factory offers rental Pokémon, Hall brings a single Pokémon through type-based rounds, Arcade uses a roulette effect, and Castle makes you manage Castle Points for healing and other services. For a first Tower run, use three Pokémon with complementary matchups and items. Palmer waits at singles wins 21 and 49. Earn BP and spend it on prizes or move tutors."
+      },
+      {
+        "heading": "4. Explore the remaining routes",
+        "text": "From Route 226, Routes 228 and 229 lead south toward the Resort Area, where you can furnish the Villa. Bring the Super Rod to its pond for Magikarp ranging from Lv. 1 to 100. Route 230 links Route 229 back to the Fight Area by Surf.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 485,
+            "key": "heatran",
+            "label": "Heatran",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 129,
+            "key": "magikarp",
+            "label": "Magikarp",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 488,
+            "key": "cresselia",
+            "label": "Cresselia",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Unlock the Battle Zone routes, finish Buck’s story, and choose whether to catch Heatran or pursue Frontier streaks. Next, use the field-move and optional activity checklist to revisit areas you skipped."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_24",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_25",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_26"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "platinum",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Field Moves, Trades, and Optional Sinnoh Routes",
+    "description": "Check the field-move unlocks and revisit optional activities with a team suited to the route.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Check the field-move unlocks and revisit optional activities with a team suited to the route."
+      },
+      {
+        "heading": "1. Review all eight HMs",
+        "text": "HM01 Cut comes from Cynthia in Eterna and needs the Forest Badge. HM02 Fly is in the Galactic Warehouse and needs the Cobble Badge. HM03 Surf comes from Cynthia’s grandmother in Celestic and needs the Fen Badge. HM04 Strength comes from Riley on Iron Island and needs the Mine Badge. HM05 Defog is in Solaceon Ruins and needs the Relic Badge. HM06 Rock Smash comes from the Hiker at Oreburgh Gate and needs the Coal Badge. HM07 Waterfall comes from Jasmine in Sunyshore after the Beacon Badge. HM08 Rock Climb is behind the Route 217 house and needs the Icicle Badge. The Move Deleter is in Canalave, just north of the Poké Mart."
+      },
+      {
+        "heading": "2. Try optional encounters",
+        "text": "After dark, Cut your way to the Old Chateau in Eterna Forest, then check the upstairs television for Rotom Lv. 20. For Spiritomb, place the Odd Keystone in Route 209’s Hallowed Tower and record 32 player interactions in the Underground. Conversations with the merchant NPCs do not count. Return to the tower for the Lv. 25 encounter. Basin and cave routes are also worth revisiting with Surf and Waterfall."
+      },
+      {
+        "heading": "3. Find local trades",
+        "text": "An Oreburgh resident offers Abra for Machop. In Eterna, trade Buizel for Chatot. In Snowpoint, offer Medicham for Haunter. That Haunter holds an Everstone, so it stays a Haunter on arrival. Trades are optional."
+      },
+      {
+        "heading": "4. Revisit the eastern coast",
+        "text": "After the League and the National Pokédex, enter Victory Road’s eastern branch and escort Marley through the lower cave. Continue to Route 224 for encounters and pickups. The far end leads to an event-gated quest. The original Oak’s Letter and Member Card events respectively unlock Shaymin and Darkrai quests. Treat them as conditional on a save with the item.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 442,
+            "key": "spiritomb",
+            "label": "Spiritomb",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 479,
+            "key": "rotom",
+            "label": "Rotom",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 201,
+            "key": "unown",
+            "label": "Unown",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Make sure your field-move team can reach your chosen destinations. Finish optional catches, trades or routes at your own pace. The League, Battle Zone and major legendary hunts are covered in chapters 13–15."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum/Part_23"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

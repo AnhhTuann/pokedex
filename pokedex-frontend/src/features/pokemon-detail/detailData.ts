@@ -1,16 +1,25 @@
 import { useEffect, useState } from 'react';
 import type { Move, PokemonListItem, PokemonVariety } from '../../types';
 
+export type VersionMoveProperties = {
+  type: string | null; damageClass: string | null; power: number | null; pp: number | null;
+  accuracy: number | null; priority: number | null; effectSourceId: number | null; effectChance: number | null;
+  categoryRule: string; versionGroup: string;
+  description: string | null; effect: string | null; effectScope: string | null;
+};
+
 export type DetailMove = Omit<Move, 'type' | 'damageClass'> & {
   type?: string | null;
   damageClass?: string | null;
   learnMethod?: string | null;
   levelLearnedAt?: number | null;
   sourceOrder?: number | null;
+  versionProperties?: VersionMoveProperties | null;
+  enhancementLevel?: number | null;
 };
 export type Evolution = PokemonListItem & { minLevel?: number | null; trigger?: string | null };
 export type StoredEvolutionCondition = {
-  sourceId: number; fromId: number; toId: number; trigger: string; sourceVersionGroup: string;
+  sourceId: number; fromId: number; toId: number; fromName: string; toName: string; trigger: string; sourceVersionGroup: string;
   criteria: { key: string; value: string }[];
 };
 export interface DetailPokemon extends PokemonListItem {

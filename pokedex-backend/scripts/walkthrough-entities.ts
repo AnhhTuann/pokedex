@@ -33,7 +33,11 @@ export async function validateGuideEntities(tx: Prisma.TransactionClient, entiti
       : kind === 'item' ? await tx.item.findUnique({ where: { id, name: key }, select: { id: true } })
       : kind === 'move' ? await tx.move.findUnique({ where: { id, name: key }, select: { id: true } })
       : kind === 'ability' ? await tx.ability.findUnique({ where: { id, name: key }, select: { id: true } })
-      : await tx.encounter.findFirst({ where: { versionName: game, locationName: key }, select: { id: true } });
+      : process.env.POKEDEX_VERSIONED_ENCOUNTER_READS === '1'
+        ? (await tx.$queryRaw<{ id: number }[]>`
+            SELECT id FROM "EncounterCatalog" WHERE "versionName" = ${game} AND "locationName" = ${key} LIMIT 1
+          `)[0]
+        : await tx.encounter.findFirst({ where: { versionName: game, locationName: key }, select: { id: true } });
     if (!found) throw new Error('Guide entity does not resolve for ' + game + ' — ' + kind + '/' + key);
     if (artwork) await access(resolve('public/images/pokemon/normal', key + '.webp'));
   }

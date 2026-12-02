@@ -15,7 +15,7 @@ export type ReviewPlan = {
   conflicts: { order: number; ids: number[]; reason: string }[];
 };
 
-function parseDrafts(source: unknown, gameVersion: string, language: string) {
+export function parseDrafts(source: unknown, gameVersion: string, language: string) {
   const entities: GuideEntity[] = [];
   const drafts = parseChapters(source, gameVersion, language, entity => entities.push(entity));
   return { drafts, entities };

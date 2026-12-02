@@ -2067,5 +2067,956 @@
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_9",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10"
     ]
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Fuchsia: Safari Zone và Soul Badge",
+    "description": "Đến Fuchsia City, lấy Surf và Strength, rồi giành Soul Badge để dùng Surf ngoài trận. Bạn có thể xử lý Silph Co. và đấu Sabrina trước hoặc sau Koga.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đến Fuchsia City, lấy Surf và Strength, rồi giành Soul Badge để dùng Surf ngoài trận. Bạn có thể xử lý Silph Co. và đấu Sabrina trước hoặc sau Koga."
+      },
+      {
+        "heading": "1. Tuyến phía đông qua Route 12–15",
+        "text": "Từ Lavender Town, đi xuống lối cầu gỗ trên Route 12. Dùng Poké Flute để đánh thức Snorlax cấp 30 chắn đường. Nếu định bắt, lưu trước khi tương tác và chuẩn bị bóng. Qua chỗ Snorlax, tiếp tục Route 12 về phía nam, rồi theo Route 13 về phía tây, Route 14 về phía nam và Route 15 về phía tây vào Fuchsia. Tuyến này đi bộ được và không đòi Bicycle.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "poke-flute",
+            "label": "Poké Flute",
+            "id": 549
+          },
+          {
+            "kind": "pokemon",
+            "key": "snorlax",
+            "label": "Snorlax",
+            "id": 143,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Tuyến phía tây qua Route 16–18",
+        "text": "Từ Celadon, đi về phía tây tới Route 16 và dùng Poké Flute với Snorlax cấp 30 của tuyến này. Mang Bicycle để qua cổng Cycling Road. Xuống dốc Route 17, rồi rẽ về phía đông qua Route 18 để vào Fuchsia. Nếu chưa có Bicycle, đổi Bike Voucher nhận ở Pokémon Fan Club tại Vermilion tại cửa hàng xe đạp ở Cerulean. Nhánh tùy chọn ở Route 16 dùng Cut để đến nhà có HM02 Fly.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-route-17-area",
+            "label": "Route 17"
+          }
+        ]
+      },
+      {
+        "heading": "3. Vào Safari Zone và tìm đồ nhiệm vụ",
+        "text": "Hồi phục ở Pokémon Center rồi vào Safari Zone ở phía bắc thành phố. Để tiết kiệm bước, chuyến đầu hãy tập trung nhặt đồ. Từ khu trung tâm đi qua lối đông bắc sang Area 1. Men theo đường bộ đến lối tây bắc sang Area 2. Vượt các gờ đá theo lối đi và ra bằng lối tây nam sang Area 3. Nhặt Gold Teeth gần gờ đá, sau đó đi về phía tây tới Secret House để nhận HM03 Surf. Bạn có thể lấy cả hai trước khi đấu Koga.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-safari-zone-middle",
+            "label": "Safari Zone"
+          },
+          {
+            "kind": "item",
+            "key": "gold-teeth",
+            "label": "Gold Teeth",
+            "id": 528
+          }
+        ]
+      },
+      {
+        "heading": "4. Đổi Gold Teeth lấy Strength",
+        "text": "Ra khỏi Safari Zone và mang Gold Teeth đến nhà Warden ở đông nam Fuchsia để nhận HM04 Strength. Rainbow Badge của Erika cho phép dùng Strength ngoài trận. Nếu đã có huy hiệu này, bạn có thể thử đẩy tảng đá trong nhà Warden để lấy Rare Candy. Giữ một Pokémon biết Strength để xử lý các tảng đá ở Victory Road sau này.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "gold-teeth",
+            "label": "Gold Teeth",
+            "id": 528
+          }
+        ]
+      },
+      {
+        "heading": "5. Fuchsia Gym và Koga",
+        "text": "Trong Gym, để ý rìa các ô sàn để nhận ra vách kính và men theo lối mở vào giữa phòng. Koga dùng Koffing cấp 37, Muk cấp 39, Koffing cấp 37 và Weezing cấp 43. Chiêu Psychic có lợi trước cả đội. Ground đánh được Muk, còn hai Koffing và Weezing miễn nhiễm nhờ Levitate. Mang Antidote hoặc Full Heal vì Toxic gây sát thương tăng qua từng lượt. Thắng trận nhận Soul Badge, mở Surf ngoài trận, và TM06 Toxic.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "koffing",
+            "label": "Koffing",
+            "id": 109
+          },
+          {
+            "kind": "pokemon",
+            "key": "muk",
+            "label": "Muk",
+            "id": 89
+          },
+          {
+            "kind": "pokemon",
+            "key": "weezing",
+            "label": "Weezing",
+            "id": 110,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn: câu cá và săn Pokémon Safari",
+        "text": "Nhận Good Rod ở nhà phía đông nam thành phố. Khi quay lại Safari Zone để bắt Pokémon, tìm Pinsir trong cỏ khu trung tâm ở bản này. Scyther xuất hiện ở khu tương ứng trong bản kia. Chansey hiếm trong cỏ khu trung tâm ở cả hai bản. Tách chuyến bắt Pokémon khỏi chuyến tìm hai vật phẩm nếu cần thêm bước.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "good-rod",
+            "label": "Good Rod",
+            "id": 442
+          },
+          {
+            "kind": "pokemon",
+            "key": "pinsir",
+            "label": "Pinsir",
+            "id": 127,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Đã mở một đường qua Snorlax và tới Fuchsia. Đã lấy HM03, trả Gold Teeth và nhận HM04. Đã nhận Soul Badge và có Pokémon tương thích để học Surf. Nếu Silph Co. và Saffron Gym còn dang dở, xem chương 8. Nếu đã hoàn tất Saffron, bạn có thể chuẩn bị tới Cinnabar."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_10",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Saffron: Silph Co. và Marsh Badge",
+    "description": "Mở cổng Saffron, giải cứu chủ tịch Silph Co. và lấy Marsh Badge. Bạn có thể hoàn thành chương này trước hoặc sau Fuchsia Gym. Lộ trình, phần thưởng và các trận bắt buộc trong Saffron giống nhau ở cả hai bản.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Mở cổng Saffron, giải cứu chủ tịch Silph Co. và lấy Marsh Badge. Bạn có thể hoàn thành chương này trước hoặc sau Fuchsia Gym. Lộ trình, phần thưởng và các trận bắt buộc trong Saffron giống nhau ở cả hai bản."
+      },
+      {
+        "heading": "1. Vào Saffron bằng Tea",
+        "text": "Nếu lính gác còn chặn đường, nhận Tea từ người phụ nữ ở tầng trệt Celadon Mansion rồi đưa cho một lính gác tại cổng Saffron. Sau đó cả bốn cổng đều mở. Hồi phục ở Pokémon Center trước khi vào tòa Silph Co. ở trung tâm. Tùy chọn, ghé nhà Mr. Psychic ở đông nam thành phố để lấy TM29 Psychic.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "tea",
+            "label": "Tea",
+            "id": 555
+          }
+        ]
+      },
+      {
+        "heading": "2. Lấy Card Key tại 5F",
+        "text": "Dùng thang máy lên 5F. Tìm hành lang phía nam và Rocket Grunt cạnh ô dịch chuyển. Đánh hắn, bước lên ô rồi bước lại lên ô ở đầu kia để quay về. Đi về phía đông dọc hành lang hẹp để nhặt Card Key. Thẻ mở các cửa điện tử, giúp bạn đi thẳng đến phòng cần thiết.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "card-key",
+            "label": "Card Key",
+            "id": 463
+          }
+        ]
+      },
+      {
+        "heading": "3. Từ 3F đến rival ở 7F",
+        "text": "Quay về 3F, dùng Card Key mở phòng ở giữa rồi bước lên ô dịch chuyển trong phòng để tới gian tây bắc 7F. Rival mở đầu với Pidgeot cấp 37 và có Alakazam. Pokémon khởi đầu của bạn quyết định starter bên rival và các vị trí nước, lửa hoặc cỏ trong đội của hắn. Chuẩn bị đòn Electric hoặc Rock cho Pidgeot, đòn mạnh thuộc nhóm vật lý đời III cho Alakazam và phương án khắc chế starter của rival. Sau trận, chừa chỗ trong đội và nói chuyện với nhân viên cạnh đó để nhận Lapras cấp 25 nếu muốn.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "saffron-city-silph-co-7f",
+            "label": "Silph Co. 7F"
+          },
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "label": "Lapras",
+            "id": 131,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "alakazam",
+            "label": "Alakazam",
+            "id": 65,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "4. Giải cứu chủ tịch tại 11F",
+        "text": "Dùng ô dịch chuyển còn lại ở gian 7F để lên phía tây 11F. Hạ Rocket Grunt cuối cùng, mở cửa phòng họp bằng Card Key và thách đấu Giovanni. Đội của hắn gồm Nidorino và Rhyhorn cấp 37, Kangaskhan cấp 35 và Nidoqueen cấp 41. Water có lợi trước Rhyhorn và Nidoqueen, Fighting có lợi trước Kangaskhan. Sau khi Team Rocket rút lui, nói chuyện với chủ tịch để nhận Master Ball.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "nidoqueen",
+            "label": "Nidoqueen",
+            "id": 31,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "master-ball",
+            "label": "Master Ball",
+            "id": 2
+          }
+        ]
+      },
+      {
+        "heading": "5. Saffron Gym và Sabrina",
+        "text": "Sau khi giải phóng Silph Co., vào Gym phía đông bắc. Từ ô dịch chuyển ở cửa vào, dùng lần lượt ô góc tây bắc, tây nam, tây nam của các phòng kế tiếp để đến phòng trung tâm. Sabrina dùng Kadabra cấp 38, Mr. Mime cấp 37, Venomoth cấp 38 và Alakazam cấp 43. Đừng để Alakazam tích nhiều Calm Mind rồi hồi máu bằng Recover. Dùng đòn vật lý mạnh trước các Pokémon Psychic phòng thủ thấp và chuẩn bị Fire hoặc Flying cho Venomoth. Bạn nhận Marsh Badge và TM04 Calm Mind.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "alakazam",
+            "label": "Alakazam",
+            "id": 65,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn: hồi phục và Fighting Dojo",
+        "text": "Ở Silph Co., nhân viên trong phòng nghỉ 9F có thể hồi phục đội. Sau khi dẹp Team Rocket, ghé Fighting Dojo cạnh Gym để chọn một trong hai Pokémon cấp 25, Hitmonlee hoặc Hitmonchan, sau khi thắng võ sư. Nhận thưởng này là một lựa chọn trong cả hai phiên bản.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "saffron-city-fighting-dojo",
+            "label": "Fighting Dojo"
+          }
+        ]
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Đã đưa Tea cho lính gác, lấy Card Key, thắng rival và Giovanni, nói chuyện với chủ tịch và nhận Marsh Badge. Nếu chưa mở Surf ngoài trận, quay lại chương 7 để lấy HM03 và Soul Badge. Khi dùng được Surf, bạn có thể đi Cinnabar theo chương 9. Giữ HM04 và Rainbow Badge để dùng Strength khi tuyến đường yêu cầu."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_11",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Cinnabar: Pokémon Mansion và Volcano Badge",
+    "description": "Dùng Surf đến Cinnabar Island, tìm Secret Key trong Pokémon Mansion và nhận Volcano Badge từ Blaine. Soul Badge mở Surf ngoài trận. Bạn có thể đến Cinnabar dù chưa đấu Sabrina.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Dùng Surf đến Cinnabar Island, tìm Secret Key trong Pokémon Mansion và nhận Volcano Badge từ Blaine. Soul Badge mở Surf ngoài trận. Bạn có thể đến Cinnabar dù chưa đấu Sabrina."
+      },
+      {
+        "heading": "1. Chọn đường đến Cinnabar",
+        "text": "Đường ngắn là về Pallet Town và Surf về phía nam trên Route 21. Từ Fuchsia, có thể đi theo Route 19 rồi Route 20 qua Seafoam Islands. Nếu chọn đường qua hang, mang Pokémon biết Strength cùng Rainbow Badge để đẩy đá và xử lý dòng nước. Hồi phục và mua vật phẩm ở Cinnabar trước khi vào Mansion."
+      },
+      {
+        "heading": "2. Tìm lối xuống hầm",
+        "text": "Vào Pokémon Mansion và lên 2F bằng cầu thang ở cuối lối vào. Dùng công tắc trên tượng gần cầu thang để đổi cửa đang mở, rồi lên 3F bằng cầu thang trong phòng tây bắc. Ở 3F, bật công tắc tượng để mở cửa phía nam. Đến chỗ Scientist Braydon và nhảy từ ban công lớn bên trái. Tầng 1F ở đây tách khỏi lối chính. Đi theo cầu thang mới tới B1F."
+      },
+      {
+        "heading": "3. Lấy Secret Key",
+        "text": "Ở B1F, đi vào phòng phía nam và bật công tắc tượng. Dùng hành lang hẹp phía đông bắc để đến khu có Scientist Ivan, rồi bật công tắc tượng trong phòng đông bắc. Tìm Secret Key trên bàn trong phòng tây bắc. Có thể nhặt TM14 Blizzard ở phòng phía bắc, gần giữa tầng, và TM22 SolarBeam ở phòng phía tây. Dùng Escape Rope để rời Mansion nếu đã mang theo.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "secret-key",
+            "label": "Secret Key",
+            "id": 441
+          },
+          {
+            "kind": "location",
+            "key": "pokemon-mansion-b1f",
+            "label": "Pokémon Mansion B1F"
+          }
+        ]
+      },
+      {
+        "heading": "4. Cinnabar Gym và Blaine",
+        "text": "Mở Gym bằng Secret Key. Bạn có thể trả lời máy đố đúng để qua từng cửa hoặc đấu trainer tại đó. Blaine dùng Growlithe cấp 42, Ponyta cấp 40, Rapidash cấp 42 và Arcanine cấp 47 ở cả hai bản. Ưu tiên Water, Ground hoặc Rock và chuẩn bị vật phẩm chữa bỏng do Fire Blast. Thắng nhận Volcano Badge và TM38 Fire Blast.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rapidash",
+            "label": "Rapidash",
+            "id": 78,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "arcanine",
+            "label": "Arcanine",
+            "id": 59,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn: bắt Pokémon và hồi sinh hóa thạch",
+        "text": "Trong Mansion, Vulpix là loài gặp riêng ở bản này, còn Growlithe thuộc bản kia. Grimer xuất hiện thường xuyên hơn Koffing ở các tầng đã ghi nhận và Muk cũng có thể gặp. Ditto xuất hiện ở B1F ở cả hai bản. Ở Pokémon Lab phía tây nam Cinnabar, có thể hồi sinh Fossil từ Mt. Moon hoặc Old Amber từ Pewter Museum.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "vulpix",
+            "label": "Vulpix",
+            "id": 37,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "old-amber",
+            "label": "Old Amber",
+            "id": 117
+          }
+        ]
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Đã tới Cinnabar bằng Surf, lấy Secret Key và nhận Volcano Badge. Bill mời bạn đi One Island khi ra khỏi Gym. Nếu muốn chuẩn bị ở Kanto trước, từ chối và gặp lại Bill ở Pokémon Center sau. Chuyến đi đầu được hướng dẫn trong chương Sevii Islands. Kiểm tra các huy hiệu Kanto còn thiếu trước khi đi Viridian Gym."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_13",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Viridian Gym và Pokémon League",
+    "description": "Thắng Giovanni tại Viridian, đem đủ tám huy hiệu qua Route 23, vượt Victory Road và thắng Elite Four cùng Champion. Tuyến chính và các trận ở chương này giống nhau ở hai bản. Đội rival thay đổi theo starter của bạn.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Thắng Giovanni tại Viridian, đem đủ tám huy hiệu qua Route 23, vượt Victory Road và thắng Elite Four cùng Champion. Tuyến chính và các trận ở chương này giống nhau ở hai bản. Đội rival thay đổi theo starter của bạn."
+      },
+      {
+        "heading": "1. Viridian Gym và Earth Badge",
+        "text": "Quay lại Viridian sau khi đã thu các huy hiệu Kanto trước đó. Có thể để chuyến đi đầu với Bill tới Sevii cho chương 11. Trong Gym, dùng các ô xoay để qua những lối bị chặn và tiến đến Giovanni. Hắn dùng Rhyhorn cấp 45, Dugtrio cấp 42, Nidoqueen cấp 44, Nidoking cấp 45 và Rhyhorn cấp 50. Water rất hiệu quả với Rhyhorn, và Ice hoặc Water có thể xử lý các Pokémon Ground còn lại. Nhận Earth Badge và TM26 Earthquake.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rhyhorn",
+            "label": "Rhyhorn",
+            "id": 111,
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "key": "earthquake",
+            "label": "Earthquake",
+            "id": 100
+          }
+        ]
+      },
+      {
+        "heading": "2. Route 22 và các cổng Route 23",
+        "text": "Hồi phục rồi đi về phía tây từ Viridian qua Route 22. Rival chặn đường trước khu kiểm huy hiệu, nên chuẩn bị đối phó với Pokémon bay mở màn và starter khắc chế starter của bạn. Sau trận, theo Route 23 về phía bắc. Các trạm kiểm lần lượt yêu cầu huy hiệu. Mang Pokémon biết Surf để qua đoạn nước và Pokémon biết Strength để mở đường trong hang."
+      },
+      {
+        "heading": "3. Giải các công tắc ở Victory Road",
+        "text": "Ở 1F, đẩy tảng đá phía tây qua lối trống tới công tắc phía đông. Lên gờ đá đã mở và tìm thang góc tây bắc. Tại 2F, đẩy đá gần thang vào công tắc phía tây nam, rồi theo gờ và hành lang tới thang đông bắc. Tại 3F, đưa tảng đá khu đông bắc sang công tắc phía tây. Đi qua lối mới mở rồi đẩy tảng đá phía đông xuống lỗ. Nhảy theo và đẩy đá về phía tây vào công tắc ở tầng dưới. Lên gờ, đi qua cặp thang ở phần cuối hang và ra cửa phía đông. Có thể quay lại 1F để lấy cả Rare Candy lẫn TM02 Dragon Claw vì vị trí tảng đá khiến mỗi lượt chỉ dễ lấy một món.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "kanto-victory-road-2-1f",
+            "label": "Victory Road 1F"
+          }
+        ]
+      },
+      {
+        "heading": "4. Chuẩn bị trước khi vào League",
+        "text": "Hồi phục ở Indigo Plateau, lưu game và mua đồ hồi HP, hồi sinh, chữa trạng thái. Chuẩn bị cả đội đủ PP cho năm trận liên tiếp. Lorelei mở đầu với nhóm Water/Ice, nên dùng Electric khi phù hợp và chuẩn bị Fire hoặc đòn vật lý mạnh cho Jynx. Riêng Lapras có thể chịu đòn tốt, nên giữ Pokémon Electric đủ khỏe cho cuối trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "label": "Lapras",
+            "id": 131,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "5. Bruno, Agatha và Lance",
+        "text": "Dùng Water hoặc Grass trước hai Onix của Bruno, rồi Psychic hoặc Flying trước các Pokémon Fighting. Với Agatha, chuẩn bị phương án chữa ngủ và tránh dùng Ground trước Gengar hoặc Haunter có Levitate. Lance có Gyarados, hai Dragonair, Aerodactyl và Dragonite. Dùng Electric trước Gyarados, Ice trước Dragonair và Dragonite, và Water hoặc Electric phù hợp trước Aerodactyl.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "dragonite",
+            "label": "Dragonite",
+            "id": 149,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "6. Champion và Hall of Fame",
+        "text": "Champion là rival. Hắn luôn có Pidgeot, Alakazam và Rhydon. Ba chỗ còn lại gồm starter và hai Pokémon phụ thuộc lựa chọn ban đầu. Giữ Electric hoặc Rock cho Pidgeot, Water hoặc Grass cho Rhydon và một đòn vật lý mạnh cho Alakazam. Nếu bạn chọn Bulbasaur, chuẩn bị cho Charizard. Nếu chọn Charmander, chuẩn bị cho Blastoise. Nếu chọn Squirtle, chuẩn bị cho Venusaur. Sau trận, đi cùng Oak vào Hall of Fame."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Đã lấy Earth Badge, qua đủ cổng Route 23, giải các công tắc trong hang và thắng cả năm trận ở Indigo Plateau. Ghi lại mốc Hall of Fame. Chương 11 hướng dẫn chuyến đi đầu với Bill và các điều kiện mở phần Sevii hậu truyện."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokefirered/master/data/maps/ViridianCity/scripts.inc",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_17"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Sevii Islands: Lostelle và Network Machine",
+    "description": "Hoàn thành chuyến đầu tới One–Three Island, rồi mở Four–Seven Island và sửa Network Machine. Có thể hoàn thành chuyến đầu trước League. Phần Ruby và Sapphire cần mốc Hall of Fame và National Pokédex.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Hoàn thành chuyến đầu tới One–Three Island, rồi mở Four–Seven Island và sửa Network Machine. Có thể hoàn thành chuyến đầu trước League. Phần Ruby và Sapphire cần mốc Hall of Fame và National Pokédex."
+      },
+      {
+        "heading": "1. Chuyến đầu với Bill",
+        "text": "Gặp Bill khi rời Cinnabar Gym hoặc tại Pokémon Center của đảo nếu đã hoãn chuyến đi. Đi thuyền tới One Island và gặp Celio. Mang Meteorite sang Joyful Game Corner trên Two Island. Chủ tiệm nhờ tìm con gái Lostelle. Đi phà sang Three Island, giải tán nhóm Biker trong thị trấn rồi theo lối tây qua Bond Bridge vào Berry Forest.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "berry-forest-area",
+            "label": "Berry Forest"
+          }
+        ]
+      },
+      {
+        "heading": "2. Tìm Lostelle và về Kanto",
+        "text": "Tìm Lostelle ở góc tây bắc Berry Forest. Bắt hoặc đánh bại Hypno cấp 30. Bạn trở lại Game Corner cùng Lostelle. Đưa Meteorite cho cha cô để lấy Moon Stone, trở về One Island và gặp Bill để quay về Kanto.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "hypno",
+            "label": "Hypno",
+            "id": 97,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. National Pokédex và Ruby",
+        "text": "Sau Hall of Fame, đăng ký ít nhất 60 loài đã bắt trong Pokédex Kanto và gặp Oak ở Pallet để nâng cấp. Trở lại gặp Celio tại One Island. Đi về phía bắc qua Kindle Road tới Mt. Ember, theo lối phía đông gần cửa vào và đánh hai Rocket Grunt. Ghi nhớ mật khẩu đầu tiên, Goldeen need log. Dùng Strength trong Ruby Path, chọn nhánh nam ở ngã rẽ tầng B3F và xuống B5F lấy Ruby. Giao cho Celio để đổi Tri-Pass lấy Rainbow Pass.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "ruby",
+            "label": "Ruby",
+            "id": 578
+          },
+          {
+            "kind": "item",
+            "key": "rainbow-pass",
+            "label": "Rainbow Pass",
+            "id": 558
+          }
+        ]
+      },
+      {
+        "heading": "4. Icefall Cave và Dotted Hole",
+        "text": "Đi Four Island, vào Icefall Cave và tìm HM07 Waterfall trên gờ bên kia khu sàn băng. Học chiêu rồi trở về khu cửa vào để leo thác. Xuống thang và giúp Lorelei thắng Rocket Grunt. Sau đó đến Six Island, đi qua Water Path và Ruin Valley tới Dotted Hole. Dùng Cut trước cửa có chữ Braille. Từ B1F nhảy qua các lỗ theo thứ tự bắc, tây, đông, nam. Gideon lấy Sapphire trước bạn và để lại mật khẩu thứ hai, Yes, nah, Chansey.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "label": "Lapras",
+            "id": 131,
+            "artwork": true
+          },
+          {
+            "kind": "item",
+            "key": "sapphire",
+            "label": "Sapphire",
+            "id": 571
+          }
+        ]
+      },
+      {
+        "heading": "5. Rocket Warehouse và Celio",
+        "text": "Đi Five Island rồi theo Five Isle Meadow tới Rocket Warehouse. Dùng hai mật khẩu để vào, đi qua các băng chuyền và thắng các Rocket Admin. Tìm Gideon ở phòng đông bắc, đánh bại hắn để lấy Sapphire. Mang viên đá về Celio ở One Island để hoàn tất Network Machine.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "sapphire",
+            "label": "Sapphire",
+            "id": 571
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Khi khám phá Pattern Bush tại Six Island, tìm Spinarak trong bản này. Ledyba là lượt gặp tương ứng trong bản kia. Trước khi chuyển chương, kiểm tra Lostelle đã về nhà, National Pokédex đã mở, Rainbow Pass đã nhận và cả Ruby lẫn Sapphire đã giao. Seven Island và các mục tiêu hoàn tất hậu truyện nằm ở chương 15.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "pattern-bush-area",
+            "label": "Pattern Bush"
+          },
+          {
+            "kind": "pokemon",
+            "key": "spinarak",
+            "label": "Spinarak",
+            "id": 167,
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Ba chim huyền thoại và Mewtwo",
+    "description": "Bắt ba chim huyền thoại cấp 50 và mở đường tới Mewtwo cấp 70. Đây là các nhánh tùy chọn trong cả FireRed và LeafGreen. Vé sự kiện và Pokémon đi lang thang được trình bày riêng ở chương 14.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Bắt ba chim huyền thoại cấp 50 và mở đường tới Mewtwo cấp 70. Đây là các nhánh tùy chọn trong cả FireRed và LeafGreen. Vé sự kiện và Pokémon đi lang thang được trình bày riêng ở chương 14."
+      },
+      {
+        "heading": "1. Articuno ở Seafoam Islands",
+        "text": "Từ Fuchsia, Surf xuống Route 19 rồi đi về phía tây vào Seafoam Islands từ phía Route 20. Đẩy hai tảng đá qua các lỗ xuống những tầng dưới để chặn dòng nước mạnh. Xuống B4F, dùng Surf qua vùng nước đã yên để tới Articuno. Chuẩn bị Pokémon biết Strength cũng như Surf.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "articuno",
+            "label": "Articuno",
+            "id": 144,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "seafoam-islands-b4f",
+            "label": "Seafoam Islands B4F"
+          }
+        ]
+      },
+      {
+        "heading": "2. Zapdos ở Power Plant",
+        "text": "Từ Route 10 gần cửa Rock Tunnel, tìm lối xuống bờ nước ở phía bắc. Surf theo đường nước tới Power Plant. Men theo các phòng của nhà máy đến khu cuối, nơi Zapdos đứng gần lối ra. Một số vật trông giống Poké Ball thực ra là Electrode cấp 34.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "zapdos",
+            "label": "Zapdos",
+            "id": 145,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "kanto-power-plant-area",
+            "label": "Power Plant"
+          }
+        ]
+      },
+      {
+        "heading": "3. Moltres trên Mt. Ember",
+        "text": "Dùng phà đến One Island, Surf về phía bắc theo Kindle Road rồi lên đường núi Mt. Ember. Leo lên phần đỉnh và đẩy các tảng đá bằng Strength để tới Moltres. Có thể tới đây trong chuyến đầu của Bill nếu đã dùng được các HM cần thiết.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "moltres",
+            "label": "Moltres",
+            "id": 146,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "mt-ember-summit",
+            "label": "Mt. Ember Summit"
+          }
+        ]
+      },
+      {
+        "heading": "4. Mewtwo ở Cerulean Cave",
+        "text": "Sau Hall of Fame, hoàn tất tuyến National Pokédex và giao cả Ruby lẫn Sapphire cho Celio. Từ Cerulean, lên Nugget Bridge, vòng xuống theo bờ tây và Surf đến cửa hang. Trong hang, dùng Surf và các thang qua 1F, 2F rồi xuống B1F để tìm Mewtwo. Chuẩn bị đối phó Recover nếu muốn bắt bằng bóng thường.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "mewtwo",
+            "label": "Mewtwo",
+            "id": 150,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "cerulean-cave-b1f",
+            "label": "Cerulean Cave B1F"
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn và checklist",
+        "text": "Mang Ultra Ball, thuốc hồi phục và đòn gây ngủ hoặc tê liệt. Lưu trước từng trận cố định. Giảm HP cẩn thận và kiểm tra đội có thể sống sót đủ lâu để ném bóng. Master Ball là lựa chọn cho một trận khó. Ghi lại bốn cuộc gặp đã xử lý và các mục còn muốn quay lại.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "master-ball",
+            "label": "Master Ball",
+            "id": 2
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_15"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Tra cứu HM, vật phẩm nhiệm vụ và đổi Pokémon",
+    "description": "Dùng chương này để tìm HM hoặc vật phẩm nhiệm vụ còn thiếu và hoàn thành các cuộc đổi Pokémon với NPC. Các cuộc đổi NPC là tùy chọn, nhưng có thể giúp đủ số loài đã bắt cho National Pokédex.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Dùng chương này để tìm HM hoặc vật phẩm nhiệm vụ còn thiếu và hoàn thành các cuộc đổi Pokémon với NPC. Các cuộc đổi NPC là tùy chọn, nhưng có thể giúp đủ số loài đã bắt cho National Pokédex."
+      },
+      {
+        "heading": "1. HM01–HM04 và huy hiệu",
+        "text": "HM01 Cut do thuyền trưởng S.S. Anne trao, dùng ngoài trận với Cascade Badge. HM02 Fly ở nhà kín trên Route 16, qua cây cần Cut, và dùng với Thunder Badge. HM03 Surf ở Secret House của Safari Zone, dùng với Soul Badge. HM04 Strength do Warden ở Fuchsia trao sau khi trả Gold Teeth, dùng với Rainbow Badge. Victory Road cần cả Surf trên đường tới hang và Strength trong hang.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "cut",
+            "label": "Cut",
+            "id": 86
+          },
+          {
+            "kind": "move",
+            "key": "fly",
+            "label": "Fly",
+            "id": 180
+          },
+          {
+            "kind": "move",
+            "key": "surf",
+            "label": "Surf",
+            "id": 225
+          },
+          {
+            "kind": "move",
+            "key": "strength",
+            "label": "Strength",
+            "id": 77
+          }
+        ]
+      },
+      {
+        "heading": "2. HM05–HM07 và đường phụ",
+        "text": "HM05 Flash nhận từ trợ lý Oak trong cổng Route 2 sau khi bắt ít nhất 10 loài. Boulder Badge cho phép dùng Flash để soi Rock Tunnel. HM06 Rock Smash nhận ở Ember Spa trên Kindle Road, dùng với Marsh Badge. HM07 Waterfall nằm trong Icefall Cave trên Four Island. Volcano Badge mở khả năng leo thác để gặp Lorelei trong phần Sevii.",
+        "entities": [
+          {
+            "kind": "move",
+            "key": "flash",
+            "label": "Flash",
+            "id": 56
+          },
+          {
+            "kind": "move",
+            "key": "rock-smash",
+            "label": "Rock Smash",
+            "id": 32
+          },
+          {
+            "kind": "move",
+            "key": "waterfall",
+            "label": "Waterfall",
+            "id": 218
+          }
+        ]
+      },
+      {
+        "heading": "3. Kiểm tra vật phẩm nhiệm vụ",
+        "text": "Silph Scope mở đường qua Marowak trong Pokémon Tower, Poké Flute đánh thức Snorlax, Tea mở cổng Saffron, Card Key mở cửa Silph Co. và Secret Key mở Cinnabar Gym. Sau League, giao Ruby cho Celio để lấy Rainbow Pass, rồi lấy lại Sapphire từ Rocket Warehouse. Quay về các chương 5–11 theo mục bạn còn thiếu.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "silph-scope",
+            "label": "Silph Scope",
+            "id": 542
+          },
+          {
+            "kind": "item",
+            "key": "poke-flute",
+            "label": "Poké Flute",
+            "id": 549
+          },
+          {
+            "kind": "item",
+            "key": "card-key",
+            "label": "Card Key",
+            "id": 463
+          },
+          {
+            "kind": "item",
+            "key": "secret-key",
+            "label": "Secret Key",
+            "id": 441
+          }
+        ]
+      },
+      {
+        "heading": "4. Đổi ở phía bắc và Vermilion",
+        "text": "Ở Route 2, đổi Abra lấy Mr. Mime. Ở nhà phía tây Pokémon Center tại Cerulean, đổi Poliwhirl lấy Jynx. Ở cổng Underground Path trên Route 5, đưa Nidoran♀ để nhận Nidoran♂ trong bản này. Tại Vermilion, nhà phía bắc Gym đổi Spearow lấy Farfetch’d.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "jynx",
+            "label": "Jynx",
+            "id": 124,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "farfetchd",
+            "label": "Farfetch’d",
+            "id": 83,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "5. Route 11, Route 18 và Cinnabar",
+        "text": "Tại tầng trên của cổng Route 11, đưa Nidorina để nhận Nidorino. Ở tầng trên trạm Route 18, đưa Slowbro để nhận Lickitung. Trong Pokémon Lab trên Cinnabar, các lượt đổi chung cho hai bản là Raichu lấy Electrode, Venonat lấy Tangela và Ponyta lấy Seel.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lickitung",
+            "label": "Lickitung",
+            "id": 108,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "cinnabar-island-cinnabar-lab",
+            "label": "Cinnabar Lab"
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đối chiếu đúng HM và huy hiệu trước khi quay lại một khu bị chặn. Tách các vật phẩm cần cho tiến trình khỏi phần thưởng phụ. Nếu đi đổi Pokémon, kiểm tra đúng loài mà NPC yêu cầu trong bản này và chừa thời gian để bắt hoặc tiến hóa bản thay thế nếu muốn giữ một con."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/firered-leafgreen/hms",
+      "https://www.serebii.net/fireredleafgreen/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Pokémon hiếm, đi lang thang và sự kiện",
+    "description": "Hoàn thiện các mục Pokédex tùy chọn bằng Pokémon quà tặng, Pokémon riêng phiên bản và Pokémon đi lang thang. Phần cuối ghi riêng các cuộc gặp chỉ mở bằng vé sự kiện.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Hoàn thiện các mục Pokédex tùy chọn bằng Pokémon quà tặng, Pokémon riêng phiên bản và Pokémon đi lang thang. Phần cuối ghi riêng các cuộc gặp chỉ mở bằng vé sự kiện."
+      },
+      {
+        "heading": "1. Pokémon quà tặng có lựa chọn",
+        "text": "Vào Celadon Mansion bằng cửa sau, lên cầu thang tới căn phòng trên nóc và lấy Eevee. Nếu bỏ qua Lapras ở Silph Co., quay lại gặp nhân viên tại 7F. Fighting Dojo ở Saffron cho chọn Hitmonlee hoặc Hitmonchan sau khi thắng võ sư. Nếu muốn hoàn thành cả hai mục ngay, chuẩn bị một lượt trao đổi với người chơi khác.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "eevee",
+            "label": "Eevee",
+            "id": 133,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "label": "Lapras",
+            "id": 131,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "celadon-city-celadon-mansion",
+            "label": "Celadon Mansion"
+          }
+        ]
+      },
+      {
+        "heading": "2. Pokémon riêng phiên bản",
+        "text": "Ở bản này, tìm Magmar tại Mt. Ember. Electabuzz tại Power Plant là mục từ bản còn lại. Trong Safari Zone và quầy giải thưởng Celadon, bản này có Pinsir, còn bản kia có Scyther. Những vị trí này giúp bổ sung Pokédex trước khi lên kế hoạch trao đổi.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "magmar",
+            "label": "Magmar",
+            "id": 126,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "pinsir",
+            "label": "Pinsir",
+            "id": 127,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Pokémon đi lang thang ở Kanto",
+        "text": "Sau khi dẹp Team Rocket trên Five Island, một Pokémon cấp 50 đi lang thang ở Kanto. Chọn Bulbasaur ban đầu gặp Entei, chọn Charmander gặp Suicune, chọn Squirtle gặp Raikou. Khi đã nhìn thấy lần đầu, có thể dùng mục khu vực của Pokédex để theo dấu, vì Pokémon đổi địa điểm khi bạn đổi khu. Ở bản GBA gốc, Roar của Entei hoặc Raikou có thể làm mất cuộc gặp vĩnh viễn. Nếu còn Master Ball, ném ngay là một cách tránh rủi ro này.",
+        "entities": [
+          {
+            "kind": "item",
+            "key": "master-ball",
+            "label": "Master Ball",
+            "id": 2
+          },
+          {
+            "kind": "pokemon",
+            "key": "entei",
+            "label": "Entei",
+            "id": 244,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "suicune",
+            "label": "Suicune",
+            "id": 245,
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "raikou",
+            "label": "Raikou",
+            "id": 243,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "4. Đảo chỉ mở bằng vé sự kiện",
+        "text": "MysticTicket cho phép đi Navel Rock, nơi gặp Lugia và Ho-Oh cấp 70. AuroraTicket cho phép đi Birth Island, nơi giải câu đố tam giác để gặp Deoxys cấp 30. FireRed dùng Attack Forme, LeafGreen dùng Defense Forme. Kiểm tra vé hợp lệ trong bản phát hành đang chơi. Hai vé từng được phân phối qua sự kiện và nằm ngoài phần thưởng cốt truyện thường."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Kiểm tra quà tặng đã nhận, ghi danh sách Pokémon riêng bản còn thiếu, xác định Pokémon đi lang thang theo starter và ghi riêng mục cần vé. Nếu mục tiêu là hoàn thành hậu truyện thường, chuyển sang Seven Island và các trận tái đấu ở chương 15."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
+      "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
+      "https://www.dittobase.com/firered-and-leafgreen/version-exclusives"
+    ],
+    "verifiedOn": "2026-12-01"
+  },
+  {
+    "gameVersion": "leafgreen",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Seven Island, Trainer Tower và tái đấu League",
+    "description": "Hoàn tất các nhánh còn lại sau nhiệm vụ Ruby và Sapphire. Khám phá Seven Island, mở Tanoby Ruins, thử Trainer Tower và tái đấu Pokémon League. Đây là mục tiêu tùy chọn sau cốt truyện.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Hoàn tất các nhánh còn lại sau nhiệm vụ Ruby và Sapphire. Khám phá Seven Island, mở Tanoby Ruins, thử Trainer Tower và tái đấu Pokémon League. Đây là mục tiêu tùy chọn sau cốt truyện."
+      },
+      {
+        "heading": "1. Seven Island và Sevault Canyon",
+        "text": "Dùng Rainbow Pass đến Seven Island. Đi về phía nam từ thị trấn qua Canyon Entrance vào Sevault Canyon. Mang Surf và Strength, thêm Rock Smash nếu muốn nhặt King’s Rock sau các tảng đá ở phần giữa phía đông. Larvitar và Phanpy xuất hiện ở đây trong cả hai bản. Trong LeafGreen, Fearow cấp 50 chiếm 15% lượt gặp trong cỏ. Skarmory ở hẻm núi này thuộc FireRed.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "larvitar",
+            "label": "Larvitar",
+            "id": 246,
+            "artwork": true
+          },
+          {
+            "kind": "location",
+            "key": "sevault-canyon-area",
+            "label": "Sevault Canyon"
+          },
+          {
+            "kind": "item",
+            "key": "kings-rock",
+            "label": "King’s Rock",
+            "id": 195
+          }
+        ]
+      },
+      {
+        "heading": "2. Tanoby Key và Unown",
+        "text": "Tìm hang Tanoby Key ở phần tây bắc hẻm núi. Dùng Strength đưa cả bảy tảng đá vào bảy hốc. Giải nhóm hốc phía bắc trước, sau đó đưa đá hai bên vào các hốc dưới và giữa, chừa chỗ đứng sau mỗi tảng đá. Khi nghe tiếng động, ra khỏi hang, đi hết hẻm núi về phía nam rồi Surf tới Tanoby Ruins. Hình dạng Unown gặp được thay đổi theo từng phòng di tích.",
+        "entities": [
+          {
+            "kind": "location",
+            "key": "tanoby-ruins-area",
+            "label": "Tanoby Ruins"
+          },
+          {
+            "kind": "pokemon",
+            "key": "unown",
+            "label": "Unown",
+            "id": 201,
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Trainer Tower",
+        "text": "Đi về phía bắc thị trấn Seven Island để tới Trainer Tower. Chọn Single, Double, Knockout hoặc Mixed, rồi vượt tám tầng để lên mái. Đối thủ khớp cấp với Pokémon cấp cao nhất của bạn, nên cân bằng cấp đội hình trước khi vào. Mỗi chế độ có một phần thưởng vật phẩm nhận một lần. Các bản GBA Nhật có cơ chế e-Reader riêng."
+      },
+      {
+        "heading": "4. Tái đấu ở Indigo Plateau",
+        "text": "Sau khi giao Sapphire cho Celio và hoàn tất Sevii, trở về Indigo Plateau. Elite Four và Champion có đội mạnh hơn và một số loài mới. Chuẩn bị cho Piloswine của Lorelei, Steelix của Bruno, Crobat của Agatha và Kingdra của Lance. Duy trì đòn đánh hệ Dragon cho Kingdra và giữ vật phẩm hồi phục cho Champion. Đội Champion vẫn phụ thuộc starter."
+      },
+      {
+        "heading": "Checklist hậu truyện",
+        "text": "Đã giao Ruby và Sapphire. Đã giải Tanoby Key và kiểm tra các phòng Unown nếu muốn sưu tập. Đã thử các chế độ Trainer Tower quan tâm và đánh lại League nếu muốn. Rà phần Mewtwo ở chương 12, các mục riêng phiên bản và Pokémon đi lang thang ở chương 14. Mục cần vé sự kiện có thể theo dõi riêng."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_FireRed_and_LeafGreen/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Trainer_Tower",
+      "https://bulbapedia.bulbagarden.net/wiki/Rematch",
+      "https://www.serebii.net/fireredleafgreen/elitefour.shtml"
+    ],
+    "verifiedOn": "2026-12-01"
   }
 ]

@@ -70,6 +70,55 @@ export const typeDefs = `#graphql
     learnMethod: String!
     levelLearnedAt: Int!
     sourceOrder: Int
+    enhancementLevel: Int
+    versionProperties: MoveVersionProperties
+  }
+
+  type MoveVersionProperties {
+    versionGroup: String!
+    referenceRevision: String!
+    type: String
+    damageClass: String
+    power: Int
+    pp: Int
+    accuracy: Int
+    priority: Int
+    effectSourceId: Int
+    effectChance: Int
+    categoryRule: String!
+    description: String
+    effect: String
+    effectScope: String
+  }
+
+  type ItemVersionPrice {
+    versionGroup: String!
+    currency: String!
+    purchasePrice: Int
+    sellPrice: Int
+    purchaseState: String!
+    referenceRevision: String!
+  }
+
+  type TeamGameAbility {
+    name: String!
+    slot: Int!
+    hidden: Boolean!
+  }
+
+  type TeamGameEvidence {
+    pokemon: String!
+    form: String!
+    abilityMechanic: String!
+    abilities: [TeamGameAbility!]!
+    moves: [String!]!
+    heldItem: String!
+  }
+
+  type SpecialMoveReference {
+    sourceId: Int!
+    name: String!
+    classification: String!
   }
 
   type MoveListResponse {
@@ -103,6 +152,8 @@ export const typeDefs = `#graphql
     sourceId: Int!
     fromId: Int!
     toId: Int!
+    fromName: String!
+    toName: String!
     trigger: String!
     sourceVersionGroup: String!
     criteria: [EvolutionCriterion!]!
@@ -133,6 +184,7 @@ export const typeDefs = `#graphql
     megaEvolutions: [PokemonVariety!]
     alternativeForms: [PokemonVariety!]
     locations(version: String): [String!]
+    encounters(version: String): [EncounterListItem!]!
     speciesId: Int
   }
 
@@ -188,6 +240,14 @@ export const typeDefs = `#graphql
     minLevel: Int
     maxLevel: Int
     chance: Int
+    region: String
+    location: String
+    conditions: [String!]
+    sourceId: Int
+    sourceAreaId: Int
+    sourceSlotId: Int
+    sourceSlot: Int
+    referenceRevision: String
     pokemon: PokemonListItem
   }
 
@@ -218,10 +278,16 @@ export const typeDefs = `#graphql
     pokemon(id: Int!): PokemonDetail
     myFavorites: [Int!]!
     myTeam: [PokemonListItem!]!
+    moveVersionProperties(name: String!, version: String!): MoveVersionProperties
+    itemVersionPrices(id: Int!): [ItemVersionPrice!]!
+    teamGameEvidence(id: Int!, version: String!, item: String): TeamGameEvidence!
+    specialMoveReferences: [SpecialMoveReference!]!
+    pokemonLearnsetVersions(id: Int!): [String!]!
     pokemonLearnset(id: Int!, version: String!): [VersionedLearnsetEntry!]
     getAllMoves(gen: Int, type: String, damageClass: String, limit: Int, offset: Int, search: String): MoveListResponse!
     getAllAbilities(gen: Int, limit: Int, offset: Int, search: String): AbilityListResponse!
     getAllItems(search: String, limit: Int, offset: Int): ItemListResponse!
+    getEncounterVersions: [String!]!
     getLocations(version: String!): [String!]!
     getLocationEncounters(locationName: String!, version: String!): [EncounterListItem!]!
     getWalkthroughs(gameVersion: String!, language: String!): [Walkthrough!]!

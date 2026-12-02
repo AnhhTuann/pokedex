@@ -42,7 +42,7 @@ export function SearchInput({ label, value, onChange }: { label: string; value: 
 
 export function FilterSelect({ label, value, onChange, children }: { label: string; value: string; onChange: (value: string) => void; children: ReactNode }) {
   return <label className={styles.filter}><span>{label}</span>
-    <select value={value} onChange={event => onChange(event.target.value)}>{children}</select>
+    <select aria-label={label} value={value} onChange={event => onChange(event.target.value)}>{children}</select>
   </label>;
 }
 

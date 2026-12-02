@@ -11,23 +11,29 @@ import {
 import { catalogSearch } from '../features/encyclopedia/catalog';
 import { capitalizeSlug } from '../lib/utils';
 import type { PokemonListItem } from '../types';
+import { encounterLevel, encounterRate, type EncounterMetadata } from '../features/pokemon-detail/LocationList';
 import styles from '../styles/pages/LocationDex.module.scss';
 
+const KNOWN_GAMES = new Set(GENERATION_VERSIONS.flatMap(group => group.rows.flatMap(row => row.games.map(game => game.name))));
+const GET_ENCOUNTER_VERSIONS = gql`query GetEncounterVersions { getEncounterVersions }`;
 const GET_LOCATIONS = gql`
   query GetLocations($version: String!) { getLocations(version: $version) }
 `;
 const GET_ENCOUNTERS = gql`
   query GetLocationEncounters($locationName: String!, $version: String!) {
     getLocationEncounters(locationName: $locationName, version: $version) {
-      id versionName method minLevel maxLevel chance
+      id versionName method minLevel maxLevel chance conditions region location
       pokemon { id name types image category }
     }
   }
 `;
 
-interface Encounter {
-  id: number; versionName: string; method?: string | null; minLevel?: number | null; maxLevel?: number | null;
-  chance?: number | null; pokemon?: PokemonListItem | null;
+interface Encounter extends EncounterMetadata {
+  id: number;
+  versionName: string;
+  region?: string | null;
+  location?: string | null;
+  pokemon?: PokemonListItem | null;
 }
 
 const areaKinds = [
@@ -55,26 +61,27 @@ function Encounters({ location, version }: { location: string; version: string }
   const groups = new Map<string, Encounter[]>();
   for (const encounter of rows) {
     const method = encounter.method || 'Method unrecorded';
-    groups.set(method, [...(groups.get(method) ?? []), encounter]);
+    const slots = groups.get(method) ?? [];
+    slots.push(encounter);
+    groups.set(method, slots);
   }
   return <CatalogState loading={loading} error={!!error} empty={!rows.length} noun="encounters">
     {[...groups].map(([method, encounters]) => {
       const Icon = method.includes('rod') || method.includes('fish') ? Fish : method.includes('surf') ? Waves : method === 'walk' ? Footprints : MapPin;
       return <DetailSection key={method} title={capitalizeSlug(method)}>
         <ul className={ui.detailList}>{encounters.map(encounter => {
-          const { pokemon, minLevel, maxLevel, chance } = encounter;
-          const levels = minLevel == null && maxLevel == null ? null
-            : minLevel == null ? `Max Lv. ${maxLevel}` : maxLevel == null ? `Min Lv. ${minLevel}`
-              : `Lv. ${minLevel}${minLevel !== maxLevel ? `–${maxLevel}` : ''}`;
+          const { pokemon, conditions } = encounter;
           return <li key={encounter.id} className={ui.detailRow}>
             <Sprite src={pokemon?.image} fallback={Icon} />
             <div><strong>{pokemon ? capitalizeSlug(pokemon.name) : 'Pokémon unrecorded'}</strong>
               <span className={ui.badges}>
                 {pokemon?.types.map(type => <TypeBadge key={type} type={type} />)}
-                {levels && <Label>{levels}</Label>}
+                <Label>{encounterLevel(encounter)}</Label>
+                {conditions == null ? <Label>Conditions unrecorded</Label>
+                  : conditions.map(condition => <Label key={condition}>{capitalizeSlug(condition)}</Label>)}
               </span>
             </div>
-            <span className={styles.rate}>{chance != null ? `${chance}%` : 'Rate unrecorded'}</span>
+            <span className={styles.rate}>{encounterRate(encounter)}</span>
           </li>;
         })}</ul>
       </DetailSection>;
@@ -86,14 +93,22 @@ export default function LocationDex() {
   const [params] = useSearchParams();
   const [version, setVersion] = useState(() => {
     const requested = params.get('version');
-    return requested && GENERATION_VERSIONS.some(group => group.rows.some(row => row.games.some(game => game.name === requested)))
+    return requested && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(requested)
       ? requested : 'platinum';
   });
   const [selector, setSelector] = useState(false);
   const [search, setSearch] = useState(() => (params.get('q') ?? '').slice(0, 120));
   const [selected, setSelected] = useState<{ name: string; version: string }>();
+  const [referenceArea, setReferenceArea] = useState(() => params.get('area') ?? (params.has('version') ? params.get('q') : null));
   const { data, loading, error } = useQuery<{ getLocations: string[] }>(GET_LOCATIONS, { variables: { version } });
+  const encounterVersions = useQuery<{ getEncounterVersions: string[] }>(GET_ENCOUNTER_VERSIONS, { skip: !selector });
+  const extraVersions = encounterVersions.data?.getEncounterVersions.filter(value => !KNOWN_GAMES.has(value));
   const locations = data?.getLocations ?? [];
+  const activeArea = selected ?? (referenceArea && locations.includes(referenceArea) ? { name: referenceArea, version } : undefined);
+  function closeArea() {
+    setReferenceArea(null);
+    setSelected(undefined);
+  }
   const filtered = useMemo(() => locations.filter(name => name.toLowerCase().includes(catalogSearch(search))), [locations, search]);
   const groups = new Map<string, string[]>();
   for (const location of filtered) {
@@ -115,7 +130,7 @@ export default function LocationDex() {
       </button>
     </div>
     {!loading && !error && <Results total={filtered.length} unit="matching areas" />}
-    <CatalogState loading={loading} error={!!error} empty={!filtered.length} noun="locations">
+    <CatalogState loading={loading} error={!!error} empty={!filtered.length} noun={search ? "matching locations" : "locations recorded by the source"}>
       <ResultTransition identity={version}>
         <div className={styles.groups}>{[...areaKinds, other].filter(kind => groups.has(kind.label)).map(({ label, icon: Icon }) => <section key={label}>
           <h2><Icon size={17} aria-hidden="true" />{label}</h2>
@@ -126,10 +141,10 @@ export default function LocationDex() {
         </section>)}</div>
       </ResultTransition>
     </CatalogState>
-    {selector && <GameVersionSelector version={version} onSelect={value => { setVersion(value); setSelector(false); setSelected(undefined); }} onClose={() => setSelector(false)} allowAll={false} />}
-    <DetailDrawer accent="location" label="Encounter details" title={selected && capitalizeSlug(selected.name)} artwork={<EntryIcon icon={MapPin} />}
-      metadata={selected && <Label>{versionLabel(selected.version)}</Label>} onClose={() => setSelected(undefined)}>
-      {selected && <Encounters key={`${selected.version}:${selected.name}`} location={selected.name} version={selected.version} />}
+    {selector && <GameVersionSelector version={version} extraVersions={extraVersions} onSelect={value => { setVersion(value); setSelector(false); closeArea(); }} onClose={() => setSelector(false)} allowAll={false} />}
+    <DetailDrawer accent="location" label="Encounter details" title={activeArea && capitalizeSlug(activeArea.name)} artwork={<EntryIcon icon={MapPin} />}
+      metadata={activeArea && <Label>{versionLabel(activeArea.version)}</Label>} onClose={closeArea}>
+      {activeArea && <Encounters key={`${activeArea.version}:${activeArea.name}`} location={activeArea.name} version={activeArea.version} />}
     </DetailDrawer>
   </EncyclopediaPage>;
 }
