@@ -298,13 +298,19 @@ export function getVersionColorStyle(versionName: string) {
   };
 }
 
-const PageWrapper = ({ children }: { children: React.ReactNode }) => (
-  <Suspense fallback={<div className="route-loading" role="status" aria-label="Loading page">
-    <CollectionSkeleton count={6} />
-  </div>}>
-    {children}
-  </Suspense>
-);
+const PageWrapper = ({ children }: { children: React.ReactNode }) => {
+  const { pathname } = useLocation();
+
+  return (
+    <Suspense fallback={
+      <div className="route-loading" role="status" aria-label="Loading page">
+        <CollectionSkeleton count={6} />
+      </div>
+    }>
+      <div key={pathname} className="route-enter">{children}</div>
+    </Suspense>
+  );
+};
 
 const RequireAdmin = ({ children }: { children: React.ReactNode }) => {
   const { isAdmin, loading } = useIsAdmin();
