@@ -315,33 +315,25 @@
     "gameVersion": "moon",
     "language": "en",
     "order": 10,
-    "chapterTitle": "Grand Trial Nanu and the Raid on Aether Paradise",
-    "description": "Kahuna Nanu's Dark-type Grand Trial finishes Ula'ula Island, then the story climaxes inside Aether Paradise as Nebby evolves and Ultra Space opens.",
+    "chapterTitle": "Nanu and the Aether Paradise rescue",
+    "description": "Win the Ula’ula grand trial, then go to Aether Paradise to find Lillie and Nebby.",
     "sections": [
       {
-        "heading": "Nanu's Dark-Type Grand Trial",
-        "text": "Kahuna Nanu, the Dark-type specialist of Ula'ula Island, holds her Grand Trial at Ula'ula Beach. Her team leans on Dark-type Pokémon and status tricks, so Fighting-, Bug-, and Fairy-type moves are the classic answers — Fairy coverage is especially valuable since many Dark-types fold to it. Expect her Pokémon to be in the mid-20s by this point."
+        "heading": "Nanu at the Malie City ferry terminal",
+        "text": "After the events at Po Town and the Aether House, follow Gladion to the ferry terminal. Defeat Nanu’s Sableye (Lv. 38), Krokorok (Lv. 38) and Alolan Persian (Lv. 39). Keep a Fighting or Bug attack ready for Krokorok and Persian and respect Persian’s Dark-type Z-Move. Nanu gives Darkinium Z."
       },
       {
-        "heading": "The Ula'ula Stamp",
-        "text": "Victory earns the Ula'ula Stamp, pushing the obedience cap to level 60 and likely granting a Ghost- or Dark-related Z-Crystal. With three stamps collected, Poni Island — the final island — becomes accessible by ferry from Hau'oli Marina."
+        "heading": "Fight through Aether Paradise",
+        "text": "Travel with Gladion and Hau. Defeat employees as you advance through the facility. Fight Faba, search the lower labs and continue through the facility to President Lusamine’s mansion. Heal when you can before facing Guzma and Lusamine."
       },
       {
-        "heading": "The Aether Paradise Confrontation",
-        "text": "The story peaks on Aether Paradise: Lusamine's plan to use Ultra Wormhole energy comes to a head, Nebby (Cosmog) is revealed to have evolved into Cosmoem, and the party is drawn into Ultra Space to rescue Lillie, Lusamine, and Guzma. This sequence is story-driven with several mandatory battles — save beforehand and keep your strongest party healthy."
-      },
-      {
-        "heading": "Lunala's Evolution",
-        "text": "At the Altar of the Moone on Poni Island, the ritual with the two flutes awakens the power that transforms Nebby into Lunala. In Pokémon Moon specifically, Lunala — the Psychic/Ghost cover legendary — joins the party and must be caught in battle to continue the story."
-      },
-      {
-        "heading": "What Unlocks Next",
-        "text": "With Lusamine rescued and the island challenge nearly complete, the remaining tasks are on Poni Island: locating the second flute on Exeggutor Island, Hapu's involvement, the natural trial in Vast Poni Canyon, and the final Ultra Space battle against Ultra Necrozma."
+        "heading": "Nebby and the Ultra Wormhole",
+        "text": "Lusamine draws on Nebby to open an Ultra Wormhole. Defeat her team, then watch Lusamine and Guzma leave through it. Nebby changes from Cosmog into Cosmoem. Rejoin Lillie and take the ferry to Seafolk Village to continue on Poni Island."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon",
-      "https://www.serebii.net/sunmoon/legendary.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
+      "https://www.youtube.com/watch?v=QZ1999uoI0A"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -349,34 +341,26 @@
     "gameVersion": "moon",
     "language": "en",
     "order": 11,
-    "chapterTitle": "Poni Island: The Moon Flute on Exeggutor Island and Kahuna Hapu",
-    "description": "On Poni Island the party retrieves Lillie's Moon Flute from Exeggutor Island, crosses the Ancient Poni Path, and meets the island's new kahuna Hapu.",
+    "chapterTitle": "The Moon Flute and Kahuna Hapu",
+    "description": "Travel across Poni, retrieve the Moon Flute and earn Groundium Z before entering Vast Poni Canyon.",
     "sections": [
       {
-        "heading": "Reaching Poni Island",
-        "text": "Take the ferry from Hau'oli Marina to Seafolk Village on Poni Island, Alola's wildest and most remote island. The island has no traditional settlement — Seafolk Village is a harbor for seafarers, and Exeggutor Island is reachable by boat from its pier. Stock up before sailing; Poni's wild Pokémon are among the strongest in the region."
+        "heading": "Find Poni’s new kahuna",
+        "text": "Start from Seafolk Village. Follow Poni Wilds and Ancient Poni Path toward the Ruins of Hope. Hapu becomes the new kahuna there. Return to Seafolk Village and take the boat to Exeggutor Island."
       },
       {
-        "heading": "Finding the Moon Flute",
-        "text": "The ritual at the Altar of the Moone requires two flutes. Lillie holds the Moon Flute (in Pokémon Sun the counterpart is the Sun Flute), and its partner is hidden somewhere on Exeggutor Island itself. Explore the island's trails and talk to anyone you meet; the flute location is tied to a small exploration task rather than a battle. Once recovered, return to Seafolk Village."
+        "heading": "Pick up the second flute",
+        "text": "On Exeggutor Island, continue to the altar and get the Moon Flute. Lillie already has the Sun Flute. Return to Poni’s main island and walk back toward Vast Poni Canyon."
       },
       {
-        "heading": "Ancient Poni Path",
-        "text": "From Seafolk Village, the Ancient Poni Path leads into the island's interior — a ruined road with wild and trainer encounters, and Hapu's grandmother living in a hut along the way. Hapu, Poni's champion fighter, is encountered again here; in the original Sun/Moon story he is not yet the island kahuna — that honor comes later at the Ruins of Hope with Tapu Fini. For the trial sequence, Hapu acts as the island's final gatekeeper in a Grand Trial-style battle (his Dragon-type team makes Ice moves valuable)."
-      },
-      {
-        "heading": "Hapu's Battle",
-        "text": "Hapu's team is Dragon-type heavy — expect high-level opponents with strong physical attacks. Ice-type moves hit his Dragons super-effectively, and a party in the 40s–50s with healed Pokémon should prevail. Defeating him clears the way to Vast Poni Canyon and the Altar of the Moone."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Confirm you have the Moon Flute, have beaten Hapu, and have a party strong enough for the natural trial ahead. Vast Poni Canyon's Totem Kommo-o is the last totem of the island challenge and hits hard — arrive with full HP and your best Z-Crystals."
+        "heading": "Grand trial at the canyon entrance",
+        "text": "Hapu specializes in Ground. Her team is Alolan Dugtrio, Gastrodon and Flygon at Lv. 47, plus Mudsdale at Lv. 48. Grass hits Gastrodon hard and Ice hits Flygon hard. Win for Groundium Z, then enter the canyon."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Poni_Island",
-      "https://bulbapedia.bulbagarden.net/wiki/Vast_Poni_Canyon",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
+      "https://bulbapedia.bulbagarden.net/wiki/Hapu",
+      "https://www.youtube.com/watch?v=pcu8VVBeOas"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -384,34 +368,26 @@
     "gameVersion": "moon",
     "language": "en",
     "order": 12,
-    "chapterTitle": "Final Trial: Totem Kommo-o in Vast Poni Canyon",
-    "description": "The last island trial is a natural trial in Vast Poni Canyon with no captain — Totem Kommo-o guards the Altar of the Moone. Victory grants Dragonium Z.",
+    "chapterTitle": "Vast Poni Canyon and Totem Kommo-o",
+    "description": "Cross Vast Poni Canyon and win its natural trial to obtain Dragonium Z before reaching the Altar of the Moone.",
     "sections": [
       {
-        "heading": "The Natural Trial",
-        "text": "At the north end of Vast Poni Canyon lies Poni Island's trial site — a natural trial with no captain, said to be the first trial ever held. A tablet at the entrance explains the rules: you proceed through the canyon, are attacked by wild Jangmo-o and Hakamo-o along the way, and reach a pedestal holding the Dragonium Z-Crystal. You cannot use Charizard Glide during the trial."
+        "heading": "Cross Vast Poni Canyon",
+        "text": "After Hapu’s grand trial, follow the canyon’s caves and bridges. Hapu’s Mudsdale ride crosses rocky ground where marked. Heal as you progress and save before the trial chamber."
       },
       {
-        "heading": "Totem Kommo-o",
-        "text": "When you reach for the crystal, Totem Kommo-o attacks. This Dragon/Fighting-type totem has an aura boosting its stats and calls Hakamo-o (or Scizor if Hakamo-o falls) for backup. Ice-type moves are its key weakness — bring your strongest Ice coverage, since this is the final and toughest totem battle of the island challenge. If defeated you retry from the totem itself."
+        "heading": "Defeat Totem Kommo-o",
+        "text": "Approach the pedestal in the trial area. Level 45 Totem Kommo-o challenges you and can call allies. Its Dragon/Fighting typing makes Fairy attacks especially effective. Deal with an ally if it keeps interrupting your plan."
       },
       {
-        "heading": "Dragonium Z and the Island Challenge",
-        "text": "Defeating Totem Kommo-o completes all seven trials of the Alola island challenge and awards Dragonium Z — the final signature Z-Crystal. Combined with the four stamps, you are now eligible for the Alola Pokémon League and the game's final story sequence at the Altar of the Moone."
-      },
-      {
-        "heading": "The Altar of the Moone",
-        "text": "Beyond the canyon, the Altar of the Moone is where Lillie and the player perform the flute ceremony. Nebby is drawn into the altar's beam, evolves further, and opens the path into Ultra Space — the climax of Pokémon Moon's story."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Before the finale: heal your entire party, stock up on Revives and Max Potions, and make sure Nebby is in your party or storage as the story requires. The Ultra Space battle against Ultra Necrozma is mandatory and difficult — a level-appropriate, type-diverse party is essential."
+        "heading": "Collect Dragonium Z and reach the altar",
+        "text": "Take Dragonium Z after winning. Continue to the Altar of the Moone with Lillie and the two flutes. The ceremony begins the next story sequence."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Vast_Poni_Canyon",
-      "https://bulbapedia.bulbagarden.net/wiki/Totem_Pok%C3%A9mon",
-      "https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Moone"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
+      "https://www.youtube.com/watch?v=QZ1999uoI0A"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -419,34 +395,26 @@
     "gameVersion": "moon",
     "language": "en",
     "order": 13,
-    "chapterTitle": "Summoning Lunala and the Ultra Space Battle",
-    "description": "At the Altar of the Moone the flute ritual awakens Lunala; the party battles through Ultra Space, defeats Ultra Necrozma, and catches Lunala at level 55.",
+    "chapterTitle": "Lunala and Lusamine in Ultra Space",
+    "description": "Play the flutes, battle Lusamine after she merges with Nihilego, and catch Lunala.",
     "sections": [
       {
-        "heading": "The Flute Ceremony",
-        "text": "At the Altar of the Moone at dusk (Moon's clock is inverted relative to real time), Lillie plays the Moon Flute and the player plays its counterpart. The altar's dormant power activates: Nebby, now a Cosmoem, is drawn into the light and evolves into Lunala — in Pokémon Moon this is the Psychic/Ghost cover legendary."
+        "heading": "Play the flutes",
+        "text": "At the Altar of the Moone, take your place opposite Lillie and play the two flutes. Nebby evolves from Cosmoem into Lunala and opens an Ultra Wormhole. Travel with Lillie into Ultra Space."
       },
       {
-        "heading": "Ultra Space",
-        "text": "With Lunala's power, the party is pulled into Ultra Space — a distorted dimension filled with Ultra Wormhole energy where Lillie, Lusamine, and Guzma are trapped. The journey through Ultra Space involves several story battles against powered-up versions of characters' Pokémon; these cannot be skipped, so arrive at your strongest."
+        "heading": "Face Lusamine",
+        "text": "Follow the path to Lusamine. She merges with Nihilego and challenges you to a Trainer battle. Prepare for Clefable, Lilligant, Mismagius, Milotic and Bewear. Bring several types of coverage and heal if necessary. Lunala separates Lusamine and Nihilego after your win."
       },
       {
-        "heading": "Ultra Necrozma",
-        "text": "The climax of Ultra Space is the battle against Ultra Necrozma — the dimension-devouring Ultra Beast fused with the cover legendary's energy. In Pokémon Moon this battle features Lunala alongside the player's efforts. Ultra Necrozma hits extremely hard; stock up on healing items, use your Z-Moves wisely, and expect a long fight. Defeating it breaks the dimensional rift."
-      },
-      {
-        "heading": "Catching Lunala",
-        "text": "After the battle, Lunala at level 55 challenges the player and must be caught to finish the story — just like the cover legendaries of past generations. Bring lots of Ultra Balls or a Master Ball if you have one; catching it completes Moon's central story arc and returns the party to Alola."
-      },
-      {
-        "heading": "Post-Rescue",
-        "text": "With Lusamine and Guzma rescued and the Alola island challenge fully complete, the remaining story goal is the Alola Pokémon League in Hau'oli City. Before challenging, consider exploring the now-unlocked story areas and healing at any Pokémon Center."
+        "heading": "Catch Lunala and head to the League",
+        "text": "Back at the altar, save and catch level 55 Lunala when it challenges you. As a Psychic/Ghost Pokémon it has a severe weakness to Dark and Ghost attacks, so avoid excessive damage while weakening it. Follow the story toward Mount Lanakila from Tapu Village."
       }
     ],
     "references": [
-      "https://www.serebii.net/sunmoon/legendary.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Moone",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
+      "https://www.youtube.com/watch?v=QZ1999uoI0A",
+      "https://www.youtube.com/watch?v=xeHDZKBUXjs"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -454,33 +422,30 @@
     "gameVersion": "moon",
     "language": "en",
     "order": 14,
-    "chapterTitle": "The Alola Pokémon League and Champion Coronation",
-    "description": "The Alola Pokémon League in Hau'oli City pits the player against the island champions and kahunas in sequence, crowned by a final battle with Champion Lusamine.",
+    "chapterTitle": "Mount Lanakila Pokémon League and the battle with Professor Kukui",
+    "description": "Climb Mount Lanakila, defeat the Elite Four and win the final battle to become Alola’s first Champion.",
     "sections": [
       {
-        "heading": "League Requirements",
-        "text": "The Alola Pokémon League is the final proving ground, located in Hau'oli City on Melemele Island. You must have completed the full island challenge — all four island stamps (Melemele, Akala, Ula'ula, and Poni) — before challenging. The format is a gauntlet of consecutive battles against the island's champions and kahunas, each bringing their signature type and high-level teams."
+        "heading": "Reach the Pokémon League",
+        "text": "Approach Mount Lanakila from Tapu Village on Ula’ula Island. Climb to the summit, heal your team and stock up before entering the League."
       },
       {
-        "heading": "The Champion Battles",
-        "text": "Work through the League members in order, healing between rounds if the format allows or coming prepared with a deep party. These are the strongest trainer battles in the story — teams in the 40s–50s with coverage for each specialist type are recommended. Z-Crystals and your Poké Ride access remain available; a well-timed Z-Move can break a difficult matchup."
+        "heading": "Choose your Elite Four order",
+        "text": "You can choose the order of the four rooms. Hala specializes in Fighting, Olivia in Rock, Acerola in Ghost and Kahili in Flying. Heal your team and check remaining PP between battles."
       },
       {
-        "heading": "Champion Lusamine",
-        "text": "The final opponent is Lusamine, the founder of the Aether Foundation and Alola's reigning champion. Her team is built around extremely powerful Pokémon including her signature ace — she is the hardest story battle in the game. Bring your best six, plenty of Max Potions and Revives, and moves that cover her team's types. Victory crowns you Alola's champion."
+        "heading": "Prepare for their types and team members",
+        "text": "Bring Psychic, Fairy or Flying coverage for Hala’s Fighting team. Water or Grass can help against Rock, Dark against Ghost and Electric against much of Kahili’s team. Check each opponent’s secondary type before choosing your move."
       },
       {
-        "heading": "Becoming Champion",
-        "text": "As champion you gain the title, a trophy, and the keys to post-game Alola: the Battle Tree on Poni Island becomes the primary endgame challenge, Ultra Wormholes open for Ultra Beast hunting, and new side activities unlock. Champion status also enables the alternate-world Ultra Wormhole at the Altar of the Moone for hunting Cosmog — see the secrets chapter."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Before challenging: complete all four grand trials, have six well-trained Pokémon with diverse typing, stock healing items, and save your game. The League is a marathon — pace your team across consecutive battles rather than exhausting your ace early."
+        "heading": "Win the title battle",
+        "text": "After all four wins, take the central path to the Champion’s throne. Professor Kukui appears to challenge you. His team includes Lycanroc, Alolan Ninetales, Braviary, Magnezone, Snorlax and a fully evolved first partner Pokémon. Win to become Alola’s first Champion."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon",
-      "https://www.serebii.net/sunmoon/legendary.shtml"
+      "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
+      "https://www.youtube.com/watch?v=6plP2Y69tFI"
     ],
     "verifiedOn": "2026-12-02"
   },

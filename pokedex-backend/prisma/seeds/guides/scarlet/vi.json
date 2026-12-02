@@ -439,34 +439,26 @@
     "description": "Nhận huy hiệu thứ tám từ Grusha trên đỉnh Glaseado Mountain, rồi hoàn tất Path of Legends với Titan Đất Rung và Titan Rồng Giả.",
     "sections": [
       {
-        "heading": "Gym Glaseado (Grusha)",
-        "text": "Gym hệ Băng của Grusha nằm lẻ loi gần đỉnh Glaseado Mountain, qua Montenevera. Là cựu vận động viên trượt tuyết, Gym Test của cô là thử thách đua trượt kiểu chạy qua các cổng đánh dấu — cưỡi theo đường đua và qua từng cổng. Đội của cô hệ Băng ở cấp gym cao nhất; chiêu hệ Lửa, Cận chiến và Đá là thiết yếu. Mang đội cấp 50+."
+        "heading": "Glaseado Gym",
+        "text": "Đến Glaseado Gym trên núi và hoàn thành Snow Slope Run. Grusha dùng Pokémon hệ Ice và Terastallize Altaria thành hệ Ice. Nếu đây là huy hiệu thứ tám, tới League qua đường phía tây bắc Mesagoza khi sẵn sàng."
       },
       {
-        "heading": "Huy hiệu thứ tám",
-        "text": "Đánh bại Grusha nhận Ice Badge và hoàn tất phần gym của Victory Road. Với đủ tám huy hiệu, Pokémon đến cấp 100 đều phục tùng, và Champion Assessment tại trụ sở Paldea League ở Mesagoza mở khóa — dù hai tuyến truyện còn lại vẫn đang mở."
+        "heading": "Quaking Earth Titan",
+        "text": "Tại Asado Desert, đấu Great Tusk. Sau trận đầu, đi theo Titan để gặp Arven và đấu tiếp. Sandwich Herba Mystica giúp Koraidon mở khả năng lượn."
       },
       {
-        "heading": "Titan Đất Rung — bản Scarlet",
-        "text": "Herba Mystica thứ tư ở sa mạc Asado, được Titan Đất Rung canh giữ. Trong Pokémon Scarlet trùm cuối là Great Tusk, một Pokémon Paradox hệ Đất/Cận chiến khổng lồ — loài Paradox đặc trưng của Scarlet (bản Violet đối mặt Iron Treads). Nó chiến khoảng cấp 45; chiêu hệ Nước, Cỏ, Tiên, Bay và Siêu năng đều hiệu quả. Đánh bại nó mở khóa Lượn cho Koraidon."
+        "heading": "False Dragon Titan",
+        "text": "Đến đảo ở Casseroya Lake và tương tác với Tatsugiri lớn nói “Taitaaan!”. Đấu Dondozo, theo nó đến bờ rồi đấu lượt thứ hai cùng Arven. Tatsugiri mới là đối thủ cuối. Sandwich lần này mở khả năng leo vách cho Koraidon."
       },
       {
-        "heading": "Titan Rồng Giả",
-        "text": "Herba Mystica cuối cùng ở hồ Casseroya, được 'Titan Rồng Giả' canh giữ — một con Tatsugiri cưỡi Dondozo khổng lồ ở vùng nước nông của hồ, khoảng cấp 57. Đây là trận Titan khó nhất; hãy vào với đội cấp 55+ và độ phủ chiêu tốt. Đánh bại nó hoàn tất năm Herba Mystica."
-      },
-      {
-        "heading": "Tình trạng Path of Legends",
-        "text": "Khi cả năm cây thảo dược được tiêu thụ, Koraidon khôi phục mọi khả năng cưỡi — Chạy nhanh, Bơi, Nhảy cao, Lượn và leo vách — trừ dạng chiến đấu, và Mabosstiff của Arven hồi phục hoàn toàn. Giáo sư Sada sau đó gọi bạn đến Zero Gate phía đông nam Medali: chương truyện cuối, The Way Home, mở khi cả ba tuyến truyện hoàn thành."
-      },
-      {
-        "heading": "Truyện còn lại",
-        "text": "Victory Road vẫn cần bản thân Champion Assessment, và Starfall Street vẫn cần Đội Tiên, Đội Cận chiến cùng trận kết Cassiopeia. Cả ba phải xong trước khi Area Zero mở ra cho đoạn kết."
+        "heading": "Chốt Path of Legends",
+        "text": "Gặp Arven tại Poco Path Lighthouse và thắng trận với đội của cậu ấy để hoàn thành tuyến Titan. The Way Home yêu cầu hoàn thành cả Path of Legends, Victory Road và Starfall Street."
       }
     ],
     "references": [
       "https://www.serebii.net/scarletviolet/gyms.shtml",
-      "https://www.serebii.net/scarletviolet/titanpokemon.shtml",
-      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-all-version-exclusives"
+      "https://www.serebii.net/scarletviolet/pathoflegends.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -513,30 +505,26 @@
     "description": "Với đủ tám huy hiệu, qua vòng phỏng vấn và đánh bại Elite Four cùng Top Champion Geeta, rồi trận cuối của Nemona, để đạt hạng Champion.",
     "sections": [
       {
-        "heading": "Cấu trúc Champion Assessment",
-        "text": "Trụ sở Paldea League nằm trên đồi cạnh Naranja Academy ở Mesagoza. Với đủ tám Gym Badge bạn được vào và vượt vòng phỏng vấn — Rika của Elite Four hỏi bạn về các trận gym — trước khi Elite Test bắt đầu. Bốn thành viên Elite Four được đấu theo thứ tự cố định trong một phòng, Tera Orb được nạp lại sau mỗi chiến thắng. Sau khi cả bốn ngã, sân thượng mở cho Top Champion."
+        "heading": "Đường đến Pokémon League",
+        "text": "Khi lấy đủ tám Gym Badge, đi qua đường phía tây bắc Mesagoza tới Pokémon League. Trả lời phỏng vấn của Rika trước khi vào phòng đấu. Chuẩn bị tên Gym Leader, hệ và thành phố của Gym bạn chọn để trả lời phỏng vấn."
       },
       {
         "heading": "Elite Four",
-        "text": "Elite Four của Paldea phải đấu theo thứ tự cố định: Rika (hệ Đất), Poppy (hệ Thép), Larry (hệ Bay) và Hassel (hệ Rồng). Mỗi người dùng đội cấp cao chuyên một hệ — hãy mang độ phủ tương ứng. Đây là những trận truyện khó nhất game; đội cấp 55+ với vật phẩm và độ phủ cân bằng được khuyến nghị mạnh."
+        "text": "Đấu theo thứ tự Rika (Ground), Poppy (Steel), Larry (Flying), Hassel (Dragon) trong cùng phòng. Hồi máu và chỉnh thứ tự đội giữa các trận. Chuẩn bị đối phó các chủ lực Terastallize là Clodsire, Tinkaton, Flamigo và Baxcalibur."
       },
       {
-        "heading": "Top Champion Geeta",
-        "text": "Sau Elite Four bạn đối mặt Chủ tịch Geeta, Top Champion của Paldea, trong sảnh champion. Đội của bà là đỉnh cao của các trainer mạnh nhất vùng — vào trận với sáu Pokémon tốt nhất đã hồi đầy và ace sẵn sàng Terastallize."
+        "heading": "Geeta và Nemona",
+        "text": "Tiếp tục lên sân thượng đấu Top Champion Geeta, có Glimmora Tera Rock làm chủ lực. Sau khi đạt Champion Rank, gặp Nemona tại quảng trường trung tâm Mesagoza và thắng cô để kết thúc Victory Road."
       },
       {
-        "heading": "Trận cuối của Nemona",
-        "text": "Thắng Geeta cho bạn hạng Champion, nhưng Nemona — cuối cùng ngang hàng bạn — thách đấu một trận cuối không giữ lại. Đội của cô thuộc hàng mạnh nhất truyện; hãy dùng độ phủ tốt nhất và thời điểm Terastallize. Đánh bại cô ấy kết thúc tuyến Victory Road."
-      },
-      {
-        "heading": "Phần thưởng và mở khóa",
-        "text": "Hạng Champion hoàn tất Victory Road, nâng phục tùng tối đa, và cùng Path of Legends cùng Starfall Street là điều kiện mở The Way Home vào Area Zero. Chức năng Judge tại Pokémon Center và Academy Ace Tournament cũng trở nên khả dụng ở post-game."
+        "heading": "Bước tiếp theo",
+        "text": "Hoàn tất Path of Legends và Starfall Street nếu còn thiếu. Chỉ khi đã hoàn thành cả ba tuyến, bạn mới có thể bắt đầu The Way Home ở Zero Gate."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Elite_Four",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet",
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/"
+      "https://www.serebii.net/scarletviolet/elitefour.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)",
+      "https://www.serebii.net/scarletviolet/victoryroad.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -544,51 +532,40 @@
     "gameVersion": "scarlet",
     "language": "vi",
     "order": 16,
-    "chapterTitle": "The Way Home & Post-Game: Area Zero, Kho Báu Hủy Diệt và Star Base",
-    "description": "Hoàn tất truyện trong Area Zero trước AI Sada, rồi khám phá toàn bộ post-game: tái đấu, nhiệm vụ học viện, đền thờ Kho Báu Hủy Diệt, Pokémon Paradox và Academy Ace Tournament.",
+    "chapterTitle": "The Way Home và hậu truyện Paldea",
+    "description": "Qua bốn trạm nghiên cứu, dừng máy thời gian của AI Sada và mở các hoạt động sau phần danh đề cuối.",
     "sections": [
       {
-        "heading": "The Way Home — Area Zero",
-        "text": "Khi Victory Road, Path of Legends và Starfall Street đều hoàn thành, Arven gọi bạn đến Zero Gate phía đông nam Medali ở Đại Hố Paldea. Bên trong, Giáo sư Sada — hóa ra là bản sao AI của giáo sư thật đã biến mất vào Area Zero — đưa bạn, Nemona, Penny và Arven xuống thẳng Area Zero. Cưỡi Koraidon qua tàn tích rực sáng, chiến qua các trạm nghiên cứu được Pokémon Paradox canh giữ (bản Scarlet: phục kích Glimmora, Scream Tail và Great Tusk), và đến Zero Lab."
+        "heading": "Zero Gate và bốn trạm",
+        "text": "Xong ba tuyến truyện rồi tới Zero Gate gần Medali, gặp Arven, Nemona và Penny. Bay xuống Great Crater cùng Koraidon, sau đó đi bộ tới từng trạm nghiên cứu. Thắng các Pokémon cản đường, mở cả bốn khóa liên quan đến trạm rồi tiến xuống Zero Lab."
       },
       {
-        "heading": "Trận cuối và credits",
-        "text": "Trong Zero Lab, hình dạng thật của giáo sư AI — AI Sada — chiến với bạn hai pha: trước là đội sáu Pokémon Paradox do Roaring Moon cầm đầu, rồi chính Koraidon của bạn ở dạng chiến đấu cấp cao. Mang đội mạnh và Terastallize Koraidon cho màn kết. Chiến thắng chạy credits và khép lại truyện chính của game gốc."
+        "heading": "Trận cuối ở Zero Lab",
+        "text": "Mang Scarlet Book tới bệ máy thời gian. Đấu đội sáu Paradox Pokémon của AI Sada, với Roaring Moon là Pokémon cuối. Khi giao thức bảo vệ khóa Poké Ball, chọn Koraidon của bạn trong danh sách đội để đấu con đối phương. Khi Tera Orb sáng, Terastallize và dùng Tera Blast. Xem phần danh đề cuối."
       },
       {
-        "heading": "Bước đầu sau credits",
-        "text": "Bạn tỉnh lại ở học viện. Nói chuyện với Hiệu trưởng Clavell trong văn phòng để nhận Master Ball, và ghé Pokémon Center bất kỳ để mở chức năng Judge kiểm tra chỉ số Pokémon. La Primera (Nemona) đề nghị học sinh tranh danh hiệu Trainer mạnh nhất — nhiệm vụ post-game đầu tiên là tái đấu cả tám Gym Leader thay bà để mở Academy Ace Tournament."
+        "heading": "Master Ball và Academy Ace Tournament",
+        "text": "Gặp Clavell ở Naranja Academy nhận Master Ball. Hồi phục tại Pokémon Center để dùng Judge trong Boxes. Nemona đề xuất giải đấu, còn Geeta yêu cầu bạn tái đấu cả tám Gym Leader trước. Sau đó đăng ký Academy Ace Tournament tại sảnh học viện. Giải đấu gặp NPC và có thể chơi lại."
       },
       {
-        "heading": "Tái đấu và cơ sở huấn luyện",
-        "text": "Gym Leader có thể tái đấu ở gym với đội cấp cao; năm căn cứ Team Star giờ hoạt động như cơ sở huấn luyện với đội khoảng cấp 65; năm Titan cũng có thể đánh lại trong thế giới mở. Đây là nguồn farm EXP và tiền tốt nhất của game gốc."
+        "heading": "Bốn đền và các cọc",
+        "text": "Nhổ tám cọc đúng màu cho mỗi đền để gặp Wo-Chien (Grasswither), Chien-Pao (Icerend), Ting-Lu (Groundblight) và Chi-Yu (Firescourge). Các lớp lịch sử và tình bạn với Raifort giúp đánh dấu đền trên bản đồ, còn việc mở cửa dựa vào các cọc."
       },
       {
-        "heading": "Đền thờ Kho Báu Hủy Diệt",
-        "text": "Hoàn thành tất cả lớp Lịch sử của cô Raifort tại học viện để mở nhiệm vụ Kho Báu Hủy Diệt: bốn đền thờ (Grasswither Shrine của Wo-Chien ở Nam Tỉnh Khu vực Một, Icerend Shrine của Chien-Pao, Groundblight Shrine của Ting-Lu trên Socarrat Trail, và Firescourge Shrine của Chi-Yu ở Bắc Tỉnh Khu vực Hai) mỗi đền bị phong ấn bởi tám cọc đen điềm gở giấu khắp Paldea. Rút đủ tám cọc mỗi đền để mở khóa hộ vệ — cả bốn đều có ở cả hai phiên bản và thuộc hàng hiếm nhất game."
-      },
-      {
-        "heading": "Endgame Area Zero",
-        "text": "Quay lại Area Zero qua Zero Gate hoặc lượn xuống Đại Hố: khu vực giờ mở khám phá tự do. Bắt bảy Pokémon Paradox độc quyền Scarlet — Great Tusk, Scream Tail, Brute Bonnet, Flutter Mane, Slither Wing, Sandy Shocks và Roaring Moon — cùng một con Koraidon thứ hai bắt được khoảng cấp 72 gần rìa hố (Koraidon cưỡi của truyện không thể cho vào box hay trao đổi, còn con này thì được). Tera Raid lên tới bảy sao sau Ace Tournament, và Mass Outbreak vẫn luân phiên."
-      },
-      {
-        "heading": "Nhiệm vụ học viện và Ace Tournament",
-        "text": "La Primera giao các nhiệm vụ học viện — việc vặt ngắn để gặp hoặc giúp từng giáo viên — và Academy Awards trao giải cho lớp xuất sắc nhất cuối học kỳ. Academy Ace Tournament cho bạn đấu các đội NPC theo chủ đề lặp lại; phần thưởng giảm dần khi lặp nhưng đây là bài test đội tốt nhất post-game."
-      },
-      {
-        "heading": "Vượt ra ngoài game gốc",
-        "text": "Paldea Pokédex có 400 mục và là mục tiêu hoàn thành chính; săn shiny, breeding chỉ số với Judge, và Hyper Training (qua người đàn ông ở Montenevera) hoàn thiện các mục tiêu endgame điển hình. Lưu ý hai phần mở rộng trả phí — The Teal Mask (Kitakami) và The Indigo Disk (Blueberry) — ra mắt sau game gốc như nội dung riêng; chúng không thuộc phạm vi walkthrough này."
+        "heading": "Tái khám phá Area Zero và Tera Raids",
+        "text": "Trở lại Area Zero để bắt các Paradox Pokémon của phiên bản và Koraidon cấp 72 trên gờ đất ở tầng sâu nhất. Đây là cá thể riêng với Pokémon cưỡi. Sau khi thắng Academy Ace Tournament, làm các Tera Raid cấp cao cho đến cuộc gọi mở raid sáu sao của Jacq. Raid bảy sao xuất hiện theo sự kiện."
       },
       {
         "heading": "Checklist",
-        "text": "Hoàn thành cả ba tuyến truyện, thắng AI Sada lấy credits, nhận Master Ball, xong tái đấu gym cho Ace Tournament, học hết Lịch sử và nhặt đủ 32 cọc cho bốn đền thờ, quét Area Zero tìm Pokémon Paradox và Koraidon bắt được, rồi hướng tới hoàn thành Pokédex."
+        "text": "Kiểm tra đã xem phần danh đề cuối, nhận Master Ball, thắng các trận tái đấu Gym và thử giải đấu. Khi muốn hoàn thiện Pokédex Paldea, thu thập các Pokémon ở Area Zero và mở bốn đền. Các nội dung Kitakami, Blueberry Academy và Mochi Mayhem có mục hướng dẫn riêng."
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/scarlet-violet/14-the-way-home/",
-      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-the-great-crater-of-paldea-what-is-area-zero",
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/",
-      "https://bulbapedia.bulbagarden.net/wiki/Treasures_of_ruin"
+      "https://www.serebii.net/scarletviolet/thewayhome.shtml",
+      "https://www.serebii.net/scarletviolet/academyacetournament.shtml",
+      "https://www.serebii.net/scarletviolet/teraraidbattles.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero",
+      "https://bulbapedia.bulbagarden.net/wiki/Treasures_of_Ruin"
     ],
     "verifiedOn": "2026-12-02"
   }

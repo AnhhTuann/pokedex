@@ -472,33 +472,30 @@
     "gameVersion": "ultra-moon",
     "language": "en",
     "order": 15,
-    "chapterTitle": "The Alola Pokémon League and Champion Coronation",
-    "description": "Challenge the Alola Pokémon League in Hau'oli City, defeat the four captains, four kahunas, and the Elite Four, then face Champion Lusamine.",
+    "chapterTitle": "Mount Lanakila Pokémon League and the battle with Hau",
+    "description": "Climb Mount Lanakila, defeat the Elite Four and win the final battle to become Alola’s first Champion.",
     "sections": [
       {
-        "heading": "League Requirements",
-        "text": "The Alola Pokémon League is located in Hau'oli City on Melemele Island. To challenge it, the player must have collected all four island trial stamps — Melemele, Akala, Ula'ula, and Poni — and be ready for a gauntlet of consecutive battles with no healing between them except at prescribed points."
+        "heading": "Reach the Pokémon League",
+        "text": "Approach Mount Lanakila from Tapu Village on Ula’ula Island. Climb to the summit, heal your team and stock up before entering the League."
       },
       {
-        "heading": "The Captain and Kahuna Rounds",
-        "text": "The first round pits the player against the four island trial captains in sequence: Ilima, Lana, Kiawe, and Mallow. Each captain fields a powered-up team themed around their type specialty. After the captains, the four island kahunas — Nanu, Hapu, Olivia, and Hula — take their turn, each stronger than their grand trial versions."
+        "heading": "Choose your Elite Four order",
+        "text": "You can choose the order of the four rooms. Molayne specializes in Steel, Olivia in Rock, Acerola in Ghost and Kahili in Flying. Heal your team and check remaining PP between battles."
       },
       {
-        "heading": "The Elite Four",
-        "text": "The Elite Four in Ultra Moon consists of Kahili, Olivia, Acerola, and Molayne — a new member who replaces Hala from the original games. Each Elite Four member has a themed team and signature held items; type coverage and status management are critical."
+        "heading": "Prepare for their types and team members",
+        "text": "Bring Fire or Fighting coverage for Molayne’s Steel team. Water or Grass can help against Rock, Dark against Ghost and Electric against much of Kahili’s team. Check each opponent’s secondary type before choosing your move."
       },
       {
-        "heading": "Champion Lusamine",
-        "text": "The final battle is against Champion Lusamine, the Aether Foundation president and mother of Lillie. Her team is one of the strongest in the game, featuring powerful Pokémon with held items and coverage across many types. Defeating her crowns the player as the Alola Champion."
-      },
-      {
-        "heading": "Post-Championship",
-        "text": "Becoming Champion unlocks the true post-game: the Altar of the Moone's Ultra Wormhole, the Battle Tree, Poni Cave, Episode RR, and Ultra Warp Ride. The credits roll and the game enters its open-ended exploration phase."
+        "heading": "Win the title battle",
+        "text": "After all four wins, take the central path to the Champion’s throne. Hau appears to challenge you for the title. His roster varies with your choice of first partner. Win to become Alola’s first Champion."
       }
     ],
     "references": [
-      "https://pokemondb.net/ultra-sun-ultra-moon/kahunas-elitefour",
-      "https://www.serebii.net/ultrasunultramoon/league.shtml"
+      "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -506,38 +503,30 @@
     "gameVersion": "ultra-moon",
     "language": "en",
     "order": 16,
-    "chapterTitle": "Post-Game: Battle Tree, Episode RR, and Ultra Warp Ride",
-    "description": "After becoming Champion, tackle the Battle Tree, Poni Cave, Episode RR's Team Rainbow Rocket assault, and Ultra Warp Ride through Ultra Space.",
+    "chapterTitle": "Ultra Moon postgame: Poni Grove, Episode RR and Ultra Warp Ride",
+    "description": "Catch Stakataka, stop Team Rainbow Rocket and use both ride options to explore Ultra Space.",
     "sections": [
       {
-        "heading": "Battle Tree",
-        "text": "The Battle Tree at the end of Poni Gauntlet on Poni Island is Alola's battle facility, run by the Battle Legends Red and Blue — you must defeat one of them just to enter. It offers single, double, and multi battles in Normal and Super courses; winning streaks earn BP for rare items, TMs, and Held Items. In Ultra Sun and Ultra Moon the tree allows Legendary Pokémon and keeps your levels, but the Super courses impose level and species restrictions."
+        "heading": "Catch Stakataka in Poni Grove",
+        "text": "After becoming Champion, follow the Ultra Beast assignment with Hau to Poni Grove. The encounter in Ultra Moon is Stakataka. Prepare Beast Balls and space in your party or Boxes. Continue past the grove to the Poni areas that lead to Poni Gauntlet and the Battle Tree."
       },
       {
-        "heading": "Poni Cave and the Ultra Recon Squad",
-        "text": "Poni Cave, a new cave on Poni Island, houses the Ultra Recon Squad's post-game quests. In Ultra Moon, players can catch two Stakataka in Poni Grove using Beast Balls given by the squad, and obtain Poipole — which evolves into Naganadel — as a gift. The cave sits near the Battle Tree area."
+        "heading": "Battle Tree and Episode RR",
+        "text": "At the Battle Tree entrance, choose to face Red or Blue. The facility offers Single, Double and Multi courses. Follow the Festival Plaza incident in the postgame to start Episode RR, then go to Aether Paradise and defeat the bosses occupying the mansion, ending with Giovanni."
       },
       {
-        "heading": "Episode RR",
-        "text": "Shortly after becoming Champion, Episode RR begins: Team Rainbow Rocket — a coalition of villains from across the Pokémon world — seizes Aether Paradise and turns it into Team Rocket's Castle. Defeating each boss (who fields their signature legendary Pokémon) and the final leader earns rewards and eventually sends the villains back to their own worlds."
+        "heading": "Choose your Ultra Warp Ride mount",
+        "text": "Enter the wormhole at the Altar of the Moone. Ultra Moon’s first story ride uses the squad’s Solgaleo. After Ultra Necrozma, speak with Zossie in Ultra Megalopolis to switch between Solgaleo and Lunala for later rides. Collect orange orbs to build speed, avoid blue ones, and choose a colored wormhole. White holes lead to Ultra Beast worlds or Ultra Megalopolis."
       },
       {
-        "heading": "Ultra Warp Ride",
-        "text": "Once the story is complete, the player can use the Ultra Wormhole at the Altar of the Moone to travel through Ultra Space on Solgaleo's back. Collect orange energy orbs to build speed, avoid blue ones, and enter warp holes of different colors to reach the four Ultra Space Wilds — each home to 20 non-Alolan species and rotating legendary Pokémon. White warp holes lead to Ultra Beast homeworlds. The farther you travel, the better your odds of rare encounters and shinies."
-      },
-      {
-        "heading": "Reverse World and Altar of the Sunne",
-        "text": "The Altar of the Moone's wormhole also leads to a reverse world — a parallel Alola with the opposite day/night cycle. In Ultra Moon, this is where the Altar of the Sunne and Lake of the Sunne are accessible, allowing access to content that would otherwise be version-locked."
-      },
-      {
-        "heading": "Version Exclusives and NPC Trades",
-        "text": "Ultra Moon's version exclusives include Alolan Sandshrew, Petilil, Drampa, Oranguru, Togedemaru, and the Ultra Beasts Pheromosa, Celesteela, and Stakataka. Ultra Space legendaries exclusive to Ultra Moon include Lugia, Entei, Kyogre, Latias, Palkia, Regigigas, Zekrom, Thundurus, and Yveltal. NPC trades around Alola offer version-exclusive or rare Pokémon for those willing to hunt them down."
+        "heading": "Visit the reverse world",
+        "text": "In Ultra Moon, visit the Altar of the Moone during the day with Lunala in your party and choose the reverse-world option. The alternate world has the reverse time cycle and gives access to the lake on Ula’ula Island."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Episode_RR",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_32",
-      "https://www.smogon.com/ingame/guides/ultra_space_guide"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://bulbapedia.bulbagarden.net/wiki/Ultra_Warp_Ride",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough%3APok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_32"
     ],
     "verifiedOn": "2026-12-02"
   }

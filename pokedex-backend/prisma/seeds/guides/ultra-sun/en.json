@@ -347,34 +347,26 @@
     "gameVersion": "ultra-sun",
     "language": "en",
     "order": 11,
-    "chapterTitle": "Poni Island: Blacephalon, the Sun Flute, and Kahuna Hapu",
-    "description": "Arrive at Seafolk Village, witness the Ultra Recon Squad's Blacephalon hunt, find the Sun Flute, and defeat Kahuna Hapu on Ancient Poni Path.",
+    "chapterTitle": "Poni Island, the Sun Flute and Ruins of Hope",
+    "description": "Meet the new kahuna, collect the Sun Flute and open the path to Vast Poni Canyon.",
     "sections": [
       {
-        "heading": "Reaching Poni Island",
-        "text": "Take the ferry from Hau'oli Marina (or ride Mantine between beaches once unlocked) to Seafolk Village on Poni Island — Alola's wildest and most remote island, with no traditional Pokémon Gyms and instead a nature-focused island challenge. The island's guardian deity is Tapu Fini. Wild Pokémon here are among the strongest in the region."
+        "heading": "Travel to Poni",
+        "text": "After Aether Paradise, Gladion gives Lillie the Moon Flute and helps you reach Seafolk Village. Cross Poni Wilds and Ancient Poni Path. Hapu’s grandmother adds Machamp Shove to Ride Pager."
       },
       {
-        "heading": "The Blacephalon Hunt",
-        "text": "At Poni Grove, you and Hau arrive to help the Ultra Recon Squad capture Blacephalon — an Ultra Beast exclusive to Ultra Sun. They lend you Beast Balls and walk you through the encounter: Blacephalon bursts from an Ultra Wormhole and battles the group before being subdued. You cannot keep this one, but the scene reveals the wormhole threat that drives the plot."
+        "heading": "Meet Hapu at the Ruins of Hope",
+        "text": "Use Machamp Shove on the large blocks in the ruins. At the Ruins of Hope, Tapu Fini recognizes Hapu as the new kahuna. Her Grand Trial comes later, after Mina’s trial, on Exeggutor Island."
       },
       {
-        "heading": "Ancient Poni Path and the Sun Flute",
-        "text": "From Seafolk Village, the Ancient Poni Path leads into the island's interior — a ruined road of dense jungle with strong wild and trainer encounters. Along the way you obtain the Sun Flute, one of the two instruments needed for the altar ritual. Kahuna Hapu's grand trial site sits along this path."
-      },
-      {
-        "heading": "Battle: Kahuna Hapu",
-        "text": "Hapu's team is Dragon-type heavy, with high-level opponents and strong physical attacks. Ice-type moves hit his Dragons super-effectively, and the Totem-style boosted stats apply here too. Defeating him earns Poni Island's grand-trial stamp and the Groundium Z Z-Crystal, pushing your Pokémon's obedience cap higher."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Confirm you have the Sun Flute, have beaten Hapu, and have a party strong enough for the natural trial ahead. Vast Poni Canyon's Totem Kommo-o and the optional Dragon Trial come next, followed by the Altar of the Sunne ceremony."
+        "heading": "Retrieve the Sun Flute",
+        "text": "Return to Seafolk Village and take the boat to Exeggutor Island to collect the Sun Flute. Return to Poni’s main island and proceed toward Vast Poni Canyon. The Ultra Recon Squad intervenes before Hapu can battle you here."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_22",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_21",
-      "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://bulbapedia.bulbagarden.net/wiki/Hapu",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -452,34 +444,30 @@
     "gameVersion": "ultra-sun",
     "language": "en",
     "order": 14,
-    "chapterTitle": "The Alola Pokémon League and Champion Coronation",
-    "description": "Challenge the four Island Kahunas and the Elite Four at the Pokémon League on Mount Lanakila, then defeat Champion Lusamine to become the new ruler of Alola.",
+    "chapterTitle": "Mount Lanakila Pokémon League and the battle with Hau",
+    "description": "Climb Mount Lanakila, defeat the Elite Four and win the final battle to become Alola’s first Champion.",
     "sections": [
       {
-        "heading": "League Requirements",
-        "text": "To challenge the Pokémon League, you must have collected all the island stamps by completing each island's trials. The league is located on Mount Lanakila, the highest peak in Alola, reached via the Victory Road from the main story's end. Level your team into the high 40s to 50s before attempting it."
+        "heading": "Reach the Pokémon League",
+        "text": "Approach Mount Lanakila from Tapu Village on Ula’ula Island. Climb to the summit, heal your team and stock up before entering the League."
       },
       {
-        "heading": "Island Kahuna Battles",
-        "text": "The first round pits you against all four Island Kahunas in sequence: Hala, Olivia, Nanu, and Hapu. Each brings their signature Alolan ace plus a full team. These are rematches with stronger teams than your first encounters — treat them as Elite Four warm-ups."
+        "heading": "Choose your Elite Four order",
+        "text": "You can choose the order of the four rooms. Molayne specializes in Steel, Olivia in Rock, Acerola in Ghost and Kahili in Flying. Heal your team and check remaining PP between battles."
       },
       {
-        "heading": "The Elite Four",
-        "text": "After the Kahunas, the Elite Four await: Acerola, Kiawe, Mallow, and Sophocles — the four Trial Captains who held the island challenges. Each fields a themed team reflecting their trial's type. Their combined difficulty rivals the original games' Elite Four; stock up on healing items and consider using your Z-Crystals aggressively."
+        "heading": "Prepare for their types and team members",
+        "text": "Bring Fire or Fighting coverage for Molayne’s Steel team. Water or Grass can help against Rock, Dark against Ghost and Electric against much of Kahili’s team. Check each opponent’s secondary type before choosing your move."
       },
       {
-        "heading": "Champion Lusamine",
-        "text": "The final battle is against Lusamine herself — Alola's former champion and the Aether Foundation's director. Her team is a showcase of the game's strongest Pokémon, including pseudo-legendary powerhouses. This is the hardest trainer battle in the game; come with a balanced, well-leveled team and all your Z-Crystals charged."
-      },
-      {
-        "heading": "Becoming Champion",
-        "text": "Defeating Lusamine crowns you the new Champion of Alola. The credits roll, but the adventure continues: post-game content unlocks including the Battle Tree, Ultra Wormholes, the Solgaleo/Necrozma catch, the guardians' quests, and Rainbow Rocket's Episode RR."
+        "heading": "Win the title battle",
+        "text": "After all four wins, take the central path to the Champion’s throne. Hau appears to challenge you for the title. His roster varies with your choice of first partner. Win to become Alola’s first Champion."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_26",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_27",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s"
     ],
     "verifiedOn": "2026-12-02"
   },

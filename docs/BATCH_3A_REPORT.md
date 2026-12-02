@@ -71,3 +71,26 @@ Platinum đạt **32/32**. HeartGold và SoulSilver mỗi bản đạt **4/30**.
 Còn 52 bản Johto và toàn bộ Batch 3B–4. Tiếp tục chương 3 trong HeartGold (vi 263, en 264) và SoulSilver (vi 559, en 560). [Handoff](NEXT_SESSION.md)
 
 Kiểm tra mới tại mốc Platinum: Prisma generate, backend build, backend unit **30/30**, frontend lint, frontend build và frontend unit **13/13** đều đạt. Log ngoài Git: `platinum-final-backend.log` và `platinum-final-frontend.log` trong thư mục Batch 3A.
+
+## Checkpoint Johto 3–5 và tham chiếu Giratina
+
+HeartGold và SoulSilver đã xác minh thêm chương 3–5 vi/en, mỗi bản đạt **10/30**, Batch 3A **138/178** (69 vi, 69 en). Chương 3 phản ánh Ekans hoang dã ở Route 32–33 của SoulSilver. Bốn bản đầu chương 3 được rollback trên preview để hoàn thiện chỉ dẫn công tắc Gym và dữ liệu gặp Pokémon, sau đó áp dụng bản cuối. Có 12 cập nhật chương Johto, 12 lượt áp dụng lại ghi 0, 0 xung đột ở plan cuối và Chromium **72/72**.
+
+Đã đối chiếu catalog preview và sửa đúng liên kết cùng artwork Giratina Origin Forme, public ID **10007**, trong Platinum 12 vi **446** và en **445**. Hai plan cập nhật đúng ID và giữ SHA CMS gốc. Nội dung gameplay giữ nguyên. Chromium **12/12** cho lần sửa này. Không tính hai lần sửa vào số bản thảo mới. Không có lượt ghi vào DB ứng dụng.
+
+Còn **40** bản Johto. Tiếp tục HeartGold chương 6 (vi **269**, en **270**) và SoulSilver chương 6 (vi **566**, en **565**). Batch 3B và 4 chưa bắt đầu. [Handoff](NEXT_SESSION.md)
+
+## Checkpoint Johto chương 6–10
+
+HeartGold và SoulSilver mỗi game đạt **20/30**. Batch 3A đạt **158/178** gồm **79 vi và 79 en**. 20 bản mới đã xác minh và cập nhật trên preview theo CMS ID gốc, 0 xung đột và 20 lượt apply lại ghi 0. Không có chương thêm qua luồng chèn. Mỗi bản có tuyến riêng ở sự kiện huyền thoại: HeartGold dùng Rainbow Wing/Clear Bell cho Ho-Oh, SoulSilver dùng Silver Wing/Tidal Bell cho Lugia. Chromium **120/120** cho lô cuối sau khi sửa bộ chọn tiêu đề song ngữ ở smoke chương 7.
+
+Kiểm tra mới: Prisma generate, backend build, frontend lint/build, backend unit **30/30**, frontend unit **13/13** và `git diff --check` đạt. HTTP integration thất bại tại truy vấn fixture trên database kiểm thử đã dùng ở cổng 55441. Trên PostgreSQL loopback mới cổng 55442 chỉ phục hồi schema preview, HTTP integration đạt **1/1**. Log `johto-678-http.log` và `johto-678-http-fresh.log` nằm ngoài Git cùng các plan.
+
+Còn **20 bản Johto**, sau đó là Batch 3B và 4. Tiếp tục chương 11, HeartGold vi **279**, en **280**, SoulSilver vi **576**, en **575**. [Handoff](NEXT_SESSION.md)
+
+
+## Checkpoint hoàn tất Batch 3A
+
+Đã xác minh chương 11–15 của HeartGold và SoulSilver. Hai game đạt **30/30** mỗi game, Batch 3A đạt **178/178** (89 vi, 89 en). Preview cập nhật 20 bản theo ID, 0 xung đột, 20 lượt áp dụng lại ghi 0, Chromium **120/120**. Không tìm thấy gói `Johto_Chapters_06_08_Drafts` ở các vị trí có thể kiểm tra. Chương 6–10 đã đủ và được giữ nguyên theo manifest.
+
+Chuyển sang Batch 3B. Đã xuất chỉ đọc 90 bài Kanto Red/Blue/Yellow (15 chương mỗi game/ngôn ngữ) để đối chiếu ID và SHA. Chương 1 là điểm tiếp tục: Red vi **456**, en **455**; Blue vi **101**, en **102**; Yellow vi **749**, en **750**. [Handoff](NEXT_SESSION.md)

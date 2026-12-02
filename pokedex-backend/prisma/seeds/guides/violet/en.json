@@ -458,30 +458,22 @@
     "description": "Earn the final Ice Badge at Glaseado Mountain and defeat the False Dragon Titan — the last gym and last titan of the base game.",
     "sections": [
       {
-        "heading": "Glaseado Gym (Grusha)",
-        "text": "Glaseado Mountain's gym is the eighth and hardest, led by Gym Leader Grusha with Ice-types at levels 47–48. Bring Fire, Fighting, Rock, or Steel answers. Her badge quest is in the mountain area; complete it, pass the Gym Test, and win the Ice Badge."
+        "heading": "Glaseado Gym",
+        "text": "Head to the mountainside Glaseado Gym and clear the Snow Slope Run. Grusha runs an Ice team and Terastallizes Altaria into Ice. If this was your eighth badge, take the northwest road from Mesagoza to the League when ready."
       },
       {
         "heading": "False Dragon Titan",
-        "text": "The final Herba Mystica lies deep in the northwest (West Province Area Three / near Glaseado). The False Dragon Titan is a Dragon-type boss around level 55 — the hardest titan fight. Ice, Fairy, or strong neutral STAB moves help; heal fully and bring your best party (level ~55+ recommended)."
+        "text": "Head to the island in Casseroya Lake and interact with the large Tatsugiri shouting “Taitaaan!”. Fight Dondozo, follow it to the shore and fight again with Arven. Then defeat Tatsugiri. The last Herba Mystica sandwich lets Miraidon climb cliffs."
       },
       {
-        "heading": "All eight badges",
-        "text": "With Glaseado's badge you hold all eight Gym Badges. The Paldea League building in Levincia now accepts you for the Champion Assessment (see next chapter), and Victory Road's story portion is complete."
-      },
-      {
-        "heading": "Path of Legends status",
-        "text": "All five Titans are now defeated and all four Treasures of Ruin weakened — Wo-Chien, Chien-Pao, Ting-Lu and Chi-Yu await capture at their shrines (the stake mechanic is covered in the post-game chapter). Arven's storyline concludes with his own team and the Lab's secrets."
-      },
-      {
-        "heading": "Remaining story",
-        "text": "Only Starfall Street remains: Team Star's Fairy Crew (~level 50) and Fighting Crew (~level 55–56), then the final mission against Top Star at the Ruins of Team Star. These are the hardest optional-but-story-required fights; save before attempting."
+        "heading": "Finish Path of Legends",
+        "text": "Meet Arven at the Poco Path Lighthouse and defeat his full team to close the Titan route. Finish Victory Road and Starfall Street too before beginning The Way Home."
       }
     ],
     "references": [
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet"
+      "https://www.serebii.net/scarletviolet/gyms.shtml",
+      "https://www.serebii.net/scarletviolet/pathoflegends.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -489,34 +481,29 @@
     "gameVersion": "violet",
     "language": "en",
     "order": 14,
-    "chapterTitle": "Starfall Street Finale: Team Star's Last Stands",
-    "description": "Clear the Fairy and Fighting Crews, then confront Top Star at the Ruins of Team Star to finish the base game's main story and roll the credits.",
+    "chapterTitle": "Starfall Street Finale: Ortega, Eri, and Cassiopeia",
+    "description": "Clear the last two bases, then face Clavell and Cassiopeia at Uva Academy.",
     "sections": [
       {
-        "heading": "Team Star's Fairy Crew",
-        "text": "The Fairy Crew (~level 50) is in the far northwest of Paldea, around the Glaseado Mountain approaches / northern routes. Same mission structure: favors, member battles, then the crew boss. Their Fairy-type squads hit surprisingly hard — bring Steel and Poison coverage."
+        "heading": "Ruchbah Squad and Ortega",
+        "text": "Head to the Fairy crew’s base in North Province (Area Three). Defeat Harrison at the entrance, then use your first three Pokémon in Let’s Go mode to defeat 30 Pokémon before the timer ends. Ortega uses Azumarill, Wigglytuff, Dachsbun, and the Ruchbah Starmobile. Bring Steel or Poison coverage and beware of Dachsbun’s Well-Baked Body if relying on Fire moves."
       },
       {
-        "heading": "Team Star's Fighting Crew",
-        "text": "The Fighting Crew (~level 55–56) is the final crew, based deep in the west near Star Base's heartland / the ruins area. This is the toughest Team Star fight; come with a level 55+ party and your best coverage. Defeating the crew boss unlocks the final story mission."
+        "heading": "Caph Squad and Eri",
+        "text": "Head to North Province (Area Two). After the Star Barrage, fight Eri’s Toxicroak, Passimian, Lucario, Annihilape, and Caph Starmobile. Use coverage for the secondary types. The Starmobile’s Stamina ability raises its Defense when hit, so special attacks can help."
       },
       {
-        "heading": "The Ruins of Team Star",
-        "text": "The last mission takes you to the Ruins of Team Star in West Province (Area Three). You fight through the base's defenses and confront Top Star — revealed to be Giovanni of Team Rocket in disguise. The battle is a multi-phase fight; heal beforehand and bring a balanced team. Nemona and Arven may assist depending on story flags."
+        "heading": "Uva Academy’s two battles",
+        "text": "Once all five bases are cleared, return to Mesagoza. Fight Clavell outside Uva Academy. Choose Schoolyard at the academy terminal at night, where Penny reveals she is Cassiopeia. Defeat her six Eeveelutions, ending with her Fairy-Tera Sylveon."
       },
       {
-        "heading": "Credits and what changes",
-        "text": "Victory triggers the story epilogue: Team Star is disbanded, the 'Biotope of Abundance' mission wraps the narrative, and the credits roll. You wake back at the academy. From here the post-game opens: the director's office gives you a Master Ball, and new activities unlock."
-      },
-      {
-        "heading": "Note",
-        "text": "If you haven't yet done the Paldea League Champion Assessment, you can still do it post-credits — it is part of Victory Road but not required for the ending. Many players finish Starfall Street first because the Fighting Crew is the hardest fight in the base game."
+        "heading": "Finish Starfall Street",
+        "text": "After the schoolyard scene, follow Clavell’s invitation to the Director’s Office, then meet Penny on the academy steps. Finish Victory Road and Path of Legends as needed before going to Zero Gate. The credits come after The Way Home."
       }
     ],
     "references": [
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://gamefaqs.gamespot.com/switch/359434-pokemon-violet/faqs/80291/post-game",
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/"
+      "https://www.serebii.net/scarletviolet/starfallstreet.shtml",
+      "https://www.serebii.net/scarletviolet/thewayhome.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -528,30 +515,26 @@
     "description": "Pass Rika's interview, defeat the Elite Four in order, beat Geeta and Nemona to earn Champion Rank.",
     "sections": [
       {
-        "heading": "Champion Assessment structure",
-        "text": "The Paldea League headquarters sits on a hill beside Uva Academy in Cascarrafa. With all eight Gym Badges you may enter and pass an interview — Rika of the Elite Four questions you about your gym battles — before the Elite Test begins. The Elite Four are then faced in a fixed order in the adjacent halls."
+        "heading": "Reaching the Pokémon League",
+        "text": "After collecting all eight Gym Badges, take the northwest road from Mesagoza to the Pokémon League. Pass Rika’s interview before entering. Remember the city, leader, and type of the Gym you name in the interview."
       },
       {
-        "heading": "The Elite Four",
-        "text": "The Paldea Elite Four must be challenged in a fixed order: Rika (Ground), Poppy (Steel), Larry (Flying), and Hassel (Dragon). Each fields a high-level specialized team — bring coverage for Ground, Steel, Flying, and Dragon weaknesses respectively. These are the toughest story battles in the game; a level 60+ party is recommended."
+        "heading": "Elite Four",
+        "text": "Fight Rika (Ground), Poppy (Steel), Larry (Flying), and Hassel (Dragon) in that order in the same room. Heal and reorder your party between battles. Prepare for their Terastallizing aces, Clodsire, Tinkaton, Flamigo, and Baxcalibur."
       },
       {
-        "heading": "Top Champion Geeta",
-        "text": "After the Elite Four you face Chairwoman Geeta, Paldea's Top Champion, in the League's champion hall. Her team is the culmination of the region's strongest trainers — come fully healed with your best six and your strongest Tera-ready ace."
+        "heading": "Geeta and Nemona",
+        "text": "Continue to the rooftop to fight Top Champion Geeta, whose ace is a Rock-Tera Glimmora. After earning Champion Rank, meet Nemona in Mesagoza’s central plaza and defeat her to finish Victory Road."
       },
       {
-        "heading": "Nemona's final battle",
-        "text": "Victory over Geeta earns you Champion Rank, but Nemona — finally your equal — challenges you to one more battle with nothing held back. Her team is among the strongest in the story; use your best coverage and Terastallization timing. Defeating her concludes the Victory Road storyline."
-      },
-      {
-        "heading": "Rewards and unlocks",
-        "text": "Champion Rank completes Victory Road, raises obedience fully, and is required — along with the Path of Legends and Starfall Street — to unlock The Way Home finale into Area Zero. Judge functionality at Pokémon Centers and the Academy Ace Tournament also become available post-game."
+        "heading": "Next step",
+        "text": "Finish Path of Legends and Starfall Street if any objectives remain. All three story routes have to be complete before The Way Home begins at the Zero Gate."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Elite_Four",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet",
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/"
+      "https://www.serebii.net/scarletviolet/elitefour.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)",
+      "https://www.serebii.net/scarletviolet/victoryroad.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -559,42 +542,40 @@
     "gameVersion": "violet",
     "language": "en",
     "order": 16,
-    "chapterTitle": "Post-Game: Area Zero, Shrines and Star Base",
-    "description": "The full post-game: descend Area Zero for Paradox legendaries, unseal the Treasures of Ruin shrines, run Academy Ace Tournaments and Star Base missions.",
+    "chapterTitle": "The Way Home and Paldea post-game",
+    "description": "Cross four research stations, stop AI Turo’s time machine, and open Paldea’s post-credits activities.",
     "sections": [
       {
-        "heading": "First steps after credits",
-        "text": "After the credits, talk to Director Clavell in the academy office for a Master Ball. Pokémon Centers now offer the Judge function to check IVs. La Primera (Nemona) suggests students compete — the Academy Ace Tournament becomes available, a recurring battle format against other players' parties and NPC teams for prizes."
+        "heading": "Zero Gate and the four research stations",
+        "text": "Finish the three story routes, then meet Arven, Nemona, and Penny at the Zero Gate near Medali. Glide down into the crater together on Miraidon; from the landing point proceed on foot. Defeat the Pokémon blocking the route and deactivate the four station locks before descending to Zero Lab."
       },
       {
-        "heading": "Treasures of Ruin shrines",
-        "text": "Complete all of Ms. Raifort's History classes at the academy and progress her story; she will mark four shrine locations on your Map. Each shrine is sealed by eight ominous black stakes hidden across Paldea — find and remove all eight to unseal the shrine, then battle and catch the Treasure: Wo-Chien (Grasswither), Chien-Pao (Icerend), Ting-Lu (Groundblight), and Chi-Yu (Firescorge). Each shrine then becomes a fast-travel point."
+        "heading": "The final battles at Zero Lab",
+        "text": "Place the Violet Book in the time machine’s pedestal. Defeat AI Turo’s six Paradox Pokémon, ending with Iron Valiant. When the protection protocol locks your Poké Balls, select your own Miraidon from the party menu to battle the opposing one. Terastallize when the Tera Orb glows and use Tera Blast. Watch the credits."
       },
       {
-        "heading": "Area Zero",
-        "text": "The Great Crater's Area Zero — accessed through the Zero Gate — now allows deeper descent with your rideable Miraidon. Explore the Ruins of Remembrance floors to encounter the Paradox legendaries: in Violet, the Iron family (Iron Treads, Iron Bundle, Iron Hands, Iron Jugulis, Iron Moth, Iron Thorns) plus Iron Valiant in a hidden cave near Research Station 3. At the very bottom you can battle and catch a second, tradeable Miraidon (never Shiny)."
+        "heading": "Master Ball and Academy Ace Tournament",
+        "text": "Meet Clavell at Uva Academy for the Master Ball. Heal at a Pokémon Center to open Judge in Boxes. Nemona suggests the tournament, and Geeta asks you to rematch all eight Gym Leaders first. Enter the repeatable NPC tournament from the academy entrance hall after completing the rematches."
       },
       {
-        "heading": "Academy Ace Tournament",
-        "text": "The Ace Tournament lets you battle themed NPC and player-style parties for rewards; it can be repeated but prizes diminish. It's a good way to test your team post-game."
+        "heading": "Four shrines and their stakes",
+        "text": "Pull the eight stakes of each shrine’s color to encounter Wo-Chien (Grasswither), Chien-Pao (Icerend), Ting-Lu (Groundblight), and Chi-Yu (Firescourge). History classes and befriending Raifort can mark the shrines on the map. The stakes themselves open the shrines."
       },
       {
-        "heading": "Star Base post-game missions",
-        "text": "Team Star's Star Base continues to offer missions and rematches after the story: revisit each crew's base to rematch bosses (their teams are high-level, ~65+), and take on ongoing requests for items and battles. Star Base is also the hub for the 'Team Star' themed post-game quests."
+        "heading": "Area Zero revisits and Tera Raids",
+        "text": "Revisit Area Zero to catch your version’s Paradox Pokémon and a level 72 Miraidon on a raised ledge at the bottom. It is a separate individual from your ride Pokémon. After winning the Academy Ace Tournament, clear high-level Tera Raids until Jacq calls to unlock six-star raids. Seven-star raids are event content."
       },
       {
-        "heading": "Other post-game activities",
-        "text": "Rematch all eight Gym Leaders (now at higher levels), rematch the Titans, complete the Paldea Pokédex, hunt Mass Outbreaks and Tera Raid events (5-star raids unlock after the League), do Hyper Training at the man in Montenevera, and breed for better stats with the Judge. Visit the Ten Sights of Paldea for rewards. Note: Kitakami (Teal Mask) and Blueberry Academy (Indigo Disk) are separate paid DLC scopes — they are not part of this version's base-game checklist."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Claim the Master Ball, finish History classes and all four shrines, descend Area Zero for the Iron Paradox legendaries and the second Miraidon, run Ace Tournaments, rematch gyms/titans/crews, and work toward Pokédex completion. Save before each legendary fight."
+        "heading": "Completion checklist",
+        "text": "Watch the credits, collect the Master Ball, clear the Gym rematches, and try the tournament. For the Paldea Pokédex, catch the Area Zero Pokémon and open the four shrines. Kitakami, Blueberry Academy, and Mochi Mayhem have their own walkthrough scopes."
       }
     ],
     "references": [
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/",
-      "https://gamefaqs.gamespot.com/switch/359434-pokemon-violet/faqs/80291/post-game",
-      "https://game8.co/games/Pokemon-Scarlet-Violet/archives/397590"
+      "https://www.serebii.net/scarletviolet/thewayhome.shtml",
+      "https://www.serebii.net/scarletviolet/academyacetournament.shtml",
+      "https://www.serebii.net/scarletviolet/teraraidbattles.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero",
+      "https://bulbapedia.bulbagarden.net/wiki/Treasures_of_Ruin"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [

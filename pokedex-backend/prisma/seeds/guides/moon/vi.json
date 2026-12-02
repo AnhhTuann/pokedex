@@ -315,33 +315,25 @@
     "gameVersion": "moon",
     "language": "vi",
     "order": 10,
-    "chapterTitle": "Đại chiến Đảo chủ Nanu & Đột kích giải cứu Lillie tại Aether Paradise",
-    "description": "Grand Trial hệ Dark của Kahuna Nanu kết thúc Đảo Ula'ula, rồi cốt truyện lên cao trào trong Aether Paradise khi Nebby tiến hóa và Ultra Space mở ra.",
+    "chapterTitle": "Nanu và cuộc giải cứu ở Aether Paradise",
+    "description": "Vượt thử thách lớn của Ula’ula rồi đến Aether Paradise tìm Lillie và Nebby.",
     "sections": [
       {
-        "heading": "Grand Trial hệ Dark của Nanu",
-        "text": "Kahuna Nanu — chuyên gia Dark-type của Đảo Ula'ula — tổ chức Grand Trial tại Ula'ula Beach. Đội của bà nghiêng về Pokémon Dark và các trò status, nên chiêu Fighting-, Bug- và Fairy-type là câu trả lời kinh điển — coverage Fairy đặc biệt giá trị vì nhiều Dark-type chịu nó. Dự kiến Pokémon của bà ở tầm mid-20s vào thời điểm này."
+        "heading": "Nanu ở bến phà Malie City",
+        "text": "Sau các sự kiện ở Po Town và Aether House, đi theo Gladion đến bến phà. Hạ Sableye cấp 38, Krokorok cấp 38 và Persian dạng Alola cấp 39 của Nanu. Chuẩn bị chiêu Giác đấu hoặc Bọ cho Krokorok và Persian. Cẩn thận với Z-Move hệ Bóng tối của Persian. Nanu trao Darkinium Z."
       },
       {
-        "heading": "Con dấu Ula'ula",
-        "text": "Chiến thắng nhận Ula'ula Stamp, đẩy giới hạn nghe lệnh lên level 60 và có thể tặng Z-Crystal liên quan Ghost- hoặc Dark-type. Với ba con dấu đã gom, Đảo Poni — đảo cuối cùng — trở nên tiếp cận được bằng phà từ Hau'oli Marina."
+        "heading": "Tiến vào Aether Paradise",
+        "text": "Đi cùng Gladion và Hau. Đấu các nhân viên trên đường. Hạ Faba, lục soát phòng thí nghiệm tầng dưới rồi đi tiếp đến dinh thự của Lusamine. Hồi phục đội trước khi đối đầu Guzma và Lusamine."
       },
       {
-        "heading": "Đối đầu tại Aether Paradise",
-        "text": "Cốt truyện đạt đỉnh tại Aether Paradise: kế hoạch dùng năng lượng Ultra Wormhole của Lusamine đi đến hồi kết, Nebby (Cosmog) được tiết lộ đã tiến hóa thành Cosmoem, và cả nhóm bị kéo vào Ultra Space để giải cứu Lillie, Lusamine và Guzma. Chuỗi này do cốt truyện dẫn dắt với nhiều trận bắt buộc — hãy save trước và giữ đội mạnh nhất ở trạng thái tốt."
-      },
-      {
-        "heading": "Lunala tiến hóa",
-        "text": "Tại Altar of the Moone trên Đảo Poni, nghi lễ hai cây sáo thức tỉnh sức mạnh biến Nebby thành Lunala. Đặc thù của Pokémon Moon: Lunala — legendary Psychic/Ghost bìa game — gia nhập đội và phải bị bắt trong trận để tiếp tục cốt truyện."
-      },
-      {
-        "heading": "Điều gì mở ra tiếp theo",
-        "text": "Với Lusamine và Guzma được giải cứu cùng thử thách đảo gần như hoàn tất, nhiệm vụ cốt truyện còn lại nằm ở Đảo Poni: tìm cây sáo thứ hai trên Exeggutor Island, vai trò của Hapu, natural trial ở Vast Poni Canyon và trận Ultra Space cuối cùng chống Ultra Necrozma."
+        "heading": "Nebby và Ultra Wormhole",
+        "text": "Lusamine dùng sức mạnh của Nebby để mở Ultra Wormhole. Đánh bại đội của bà. Lusamine và Guzma đi qua cổng, còn Nebby tiến hóa từ Cosmog thành Cosmoem. Gặp lại Lillie và đi phà đến Seafolk Village trên đảo Poni."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon",
-      "https://www.serebii.net/sunmoon/legendary.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
+      "https://www.youtube.com/watch?v=QZ1999uoI0A"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -349,34 +341,26 @@
     "gameVersion": "moon",
     "language": "vi",
     "order": 11,
-    "chapterTitle": "Đảo Poni: Tìm Moon Flute tại Exeggutor Island & Grand Trial Hapu",
-    "description": "Trên Đảo Poni, nhóm lấy Moon Flute của Lillie từ Exeggutor Island, băng qua Ancient Poni Path và gặp kahuna mới của đảo — Hapu.",
+    "chapterTitle": "Moon Flute và thử thách của Kahuna Hapu",
+    "description": "Đi qua Poni, lấy Moon Flute rồi nhận Groundium Z trước khi vào Vast Poni Canyon.",
     "sections": [
       {
-        "heading": "Đến Đảo Poni",
-        "text": "Đi phà từ Hau'oli Marina đến Seafolk Village trên Đảo Poni — đảo hoang dã và xa xôi nhất Alola. Đảo không có khu định cư truyền thống — Seafolk Village là bến cảng của ngư dân, và Exeggutor Island đến được bằng thuyền từ bến tàu của làng. Hãy dự trữ trước khi khởi hành; Pokémon hoang của Poni thuộc hàng mạnh nhất vùng."
+        "heading": "Tìm kahuna mới của Poni",
+        "text": "Từ Seafolk Village, đi qua Poni Wilds và Ancient Poni Path để đến Ruins of Hope. Hapu trở thành kahuna tại đây. Về Seafolk Village và đi thuyền đến Exeggutor Island."
       },
       {
-        "heading": "Tìm Moon Flute",
-        "text": "Nghi lễ tại Altar of the Moone cần hai cây sáo. Lillie giữ Moon Flute (trong Pokémon Sun là Sun Flute), và cây còn lại được giấu đâu đó trên chính Exeggutor Island. Khám phá các đường mòn trên đảo và nói chuyện với bất kỳ ai bạn gặp; vị trí cây sáo gắn với một nhiệm vụ khám phá nhỏ chứ không phải trận đấu. Khi lấy được, quay về Seafolk Village."
+        "heading": "Lấy cây sáo còn lại",
+        "text": "Trên Exeggutor Island, đi đến bệ thờ để lấy Moon Flute. Lillie đã có Sun Flute. Quay về đảo chính Poni và đi tới Vast Poni Canyon."
       },
       {
-        "heading": "Ancient Poni Path",
-        "text": "Từ Seafolk Village, Ancient Poni Path dẫn vào nội địa đảo — con đường đổ nát với các trận hoang dã và trainer, cùng bà của Hapu sống trong một túp lều dọc đường. Hapu — nhà vô địch chiến đấu của Poni — được gặp lại tại đây; trong cốt truyện Sun/Moon gốc ông chưa phải kahuna đảo — danh dự đó đến sau tại Ruins of Hope cùng Tapu Fini. Trong chuỗi trial, Hapu đóng vai trò cổng chặn cuối của đảo trong một trận kiểu Grand Trial (đội Dragon-type của ông khiến chiêu Ice rất giá trị)."
-      },
-      {
-        "heading": "Trận đấu của Hapu",
-        "text": "Đội của Hapu thiên về Dragon-type — dự kiến đối thủ cấp cao với đòn vật lý mạnh. Chiêu Ice-type gây siêu hiệu quả vào các Dragon của ông, và một đội level 40s–50s đã hồi phục đầy đủ sẽ thắng. Đánh bại ông mở đường đến Vast Poni Canyon và Altar of the Moone."
-      },
-      {
-        "heading": "Danh sách kiểm tra",
-        "text": "Xác nhận bạn đã có Moon Flute, đã thắng Hapu, và có đội đủ mạnh cho natural trial phía trước. Totem Kommo-o ở Vast Poni Canyon là totem cuối cùng của thử thách đảo và gây sát thương lớn — hãy đến với HP đầy và Z-Crystal tốt nhất."
+        "heading": "Thử thách lớn ở lối vào hẻm núi",
+        "text": "Hapu chuyên hệ Đất. Đội gồm Dugtrio dạng Alola, Gastrodon và Flygon cấp 47, cùng Mudsdale cấp 48. Chiêu Cỏ rất mạnh trước Gastrodon, còn chiêu Băng rất mạnh trước Flygon. Thắng để nhận Groundium Z rồi vào hẻm núi."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Poni_Island",
-      "https://bulbapedia.bulbagarden.net/wiki/Vast_Poni_Canyon",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
+      "https://bulbapedia.bulbagarden.net/wiki/Hapu",
+      "https://www.youtube.com/watch?v=pcu8VVBeOas"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -384,34 +368,26 @@
     "gameVersion": "moon",
     "language": "vi",
     "order": 12,
-    "chapterTitle": "Thử thách cuối cùng: Totem Kommo-o tại Vast Poni Canyon",
-    "description": "Trial đảo cuối cùng là natural trial không đội trưởng tại Vast Poni Canyon — Totem Kommo-o canh giữ Altar of the Moone. Thắng lợi nhận Dragonium Z.",
+    "chapterTitle": "Vast Poni Canyon và Totem Kommo-o",
+    "description": "Vượt Vast Poni Canyon và thử thách tự nhiên để nhận Dragonium Z trước khi đến Altar of the Moone.",
     "sections": [
       {
-        "heading": "Natural trial",
-        "text": "Ở đầu bắc Vast Poni Canyon là khu trial của Đảo Poni — natural trial không có captain, được cho là trial đầu tiên trong lịch sử. Một tấm bia ở lối vào giải thích luật: bạn tiến qua hẻm núi, bị Jangmo-o và Hakamo-o hoang phục kích dọc đường, và đến một bệ đá giữ Dragonium Z-Crystal. Bạn không thể dùng Charizard Glide trong trial."
+        "heading": "Vượt Vast Poni Canyon",
+        "text": "Sau thử thách của Hapu, đi theo hang và cầu trong hẻm núi. Cưỡi Mudsdale ở các đoạn đường đá có chỉ dẫn. Hồi phục trên đường và lưu game trước phòng thử thách."
       },
       {
-        "heading": "Totem Kommo-o",
-        "text": "Khi bạn chạm vào tinh thể, Totem Kommo-o tấn công. Totem Dragon/Fighting này có luồng khí tăng chỉ số và gọi Hakamo-o (hoặc Scizor nếu Hakamo-o đã ngã) làm tiếp viện. Chiêu Ice-type là điểm yếu then chốt — hãy mang coverage Ice mạnh nhất vì đây là trận totem cuối cùng và khó nhất của thử thách đảo. Nếu bị đánh bại bạn sẽ thử lại từ trận totem."
+        "heading": "Hạ Totem Kommo-o",
+        "text": "Tiến đến bệ trong khu thử thách. Totem Kommo-o cấp 45 xuất hiện và có thể gọi đồng minh. Hệ Rồng/Giác đấu khiến nó đặc biệt yếu trước hệ Tiên. Xử lý đồng minh nếu nó liên tục cản chiến thuật của bạn."
       },
       {
-        "heading": "Dragonium Z và hoàn thành thử thách đảo",
-        "text": "Đánh bại Totem Kommo-o hoàn thành cả bảy trial của Alola island challenge và trao Dragonium Z — Z-Crystal chữ ký cuối cùng. Cùng bốn con dấu, bạn đã đủ điều kiện cho Alola Pokémon League và chuỗi cốt truyện kết thúc tại Altar of the Moone."
-      },
-      {
-        "heading": "Altar of the Moone",
-        "text": "Phía sau hẻm núi, Altar of the Moone là nơi Lillie và người chơi thực hiện nghi lễ sáo. Nebby bị hút vào chùm sáng của tế đàn, tiến hóa thêm, và mở đường vào Ultra Space — cao trào của cốt truyện Pokémon Moon."
-      },
-      {
-        "heading": "Danh sách kiểm tra",
-        "text": "Trước hồi kết: hồi phục toàn đội, tích trữ Revive và Max Potion, và đảm bảo Nebby ở trong đội hoặc kho theo yêu cầu cốt truyện. Trận Ultra Necrozma trong Ultra Space là bắt buộc và khó — một đội đa dạng hệ đúng cấp độ là thiết yếu."
+        "heading": "Lấy Dragonium Z và đến bệ thờ",
+        "text": "Nhận Dragonium Z sau khi thắng. Đi tiếp đến Altar of the Moone cùng Lillie và hai cây sáo để bắt đầu nghi lễ ở phần tiếp theo."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Vast_Poni_Canyon",
-      "https://bulbapedia.bulbagarden.net/wiki/Totem_Pok%C3%A9mon",
-      "https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Moone"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
+      "https://www.youtube.com/watch?v=QZ1999uoI0A"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -419,34 +395,26 @@
     "gameVersion": "moon",
     "language": "vi",
     "order": 13,
-    "chapterTitle": "Triệu hồi Lunala Thần Mặt Trăng & Trận chiến trong Ultra Space",
-    "description": "Tại Altar of the Moone, nghi lễ sáo thức tỉnh Lunala; nhóm chiến đấu xuyên Ultra Space, đánh bại Ultra Necrozma và bắt Lunala ở level 55.",
+    "chapterTitle": "Lunala và Lusamine trong Ultra Space",
+    "description": "Thổi sáo, đấu Lusamine sau khi bà hợp nhất với Nihilego, rồi bắt Lunala.",
     "sections": [
       {
-        "heading": "Nghi lễ hai cây sáo",
-        "text": "Tại Altar of the Moone vào lúc chạng vạng (đồng hồ Moon ngược với giờ thật), Lillie thổi Moon Flute và người chơi thổi cây còn lại. Sức mạnh ngủ đông của tế đàn thức tỉnh: Nebby — lúc này đã là Cosmoem — bị hút vào ánh sáng và tiến hóa thành Lunala. Đặc thù Pokémon Moon: Lunala — legendary Psychic/Ghost bìa game — xuất hiện tại đây."
+        "heading": "Thổi hai cây sáo",
+        "text": "Tại Altar of the Moone, đứng đối diện Lillie và thổi hai cây sáo. Nebby tiến hóa từ Cosmoem thành Lunala và mở Ultra Wormhole. Cùng Lillie đi vào Ultra Space."
       },
       {
-        "heading": "Ultra Space",
-        "text": "Nhờ sức mạnh của Lunala, nhóm bị kéo vào Ultra Space — chiều không gian méo mó đầy năng lượng Ultra Wormhole, nơi Lillie, Lusamine và Guzma bị mắc kẹt. Hành trình qua Ultra Space gồm nhiều trận cốt truyện chống các phiên bản Pokémon được tiếp sức mạnh của nhân vật; tất cả đều bắt buộc, nên hãy đến với đội mạnh nhất."
+        "heading": "Đối đầu Lusamine",
+        "text": "Đi theo đường đến Lusamine. Bà hợp nhất với Nihilego rồi thách đấu bằng đội Pokémon. Chuẩn bị đối phó Clefable, Lilligant, Mismagius, Milotic và Bewear. Dùng đội có nhiều hệ tấn công và hồi phục khi cần. Sau khi bạn thắng, Lunala tách Lusamine khỏi Nihilego."
       },
       {
-        "heading": "Ultra Necrozma",
-        "text": "Cao trào của Ultra Space là trận đấu chống Ultra Necrozma — Ultra Beast nuốt chửng chiều không gian dung hợp với năng lượng của cover legendary. Trong Pokémon Moon, trận này có Lunala đồng hành cùng nỗ lực của người chơi. Ultra Necrozma gây sát thương cực lớn; tích trữ vật phẩm hồi phục, dùng Z-Move khôn ngoan và dự kiến một trận kéo dài. Đánh bại nó phá vỡ khe nứt chiều không gian."
-      },
-      {
-        "heading": "Bắt Lunala",
-        "text": "Sau trận đấu, Lunala level 55 thách đấu người chơi và phải được bắt để hoàn tất cốt truyện — giống các cover legendary của thế hệ trước. Mang thật nhiều Ultra Ball hoặc Master Ball nếu có; bắt được nó hoàn thành trục cốt truyện chính của Moon và đưa nhóm trở về Alola."
-      },
-      {
-        "heading": "Sau khi giải cứu",
-        "text": "Với Lusamine và Guzma được giải cứu cùng thử thách đảo hoàn tất, mục tiêu cốt truyện còn lại là Alola Pokémon League tại Hau'oli City. Trước khi thách đấu, hãy khám phá các khu vực mới mở và hồi phục tại bất kỳ Pokémon Center nào."
+        "heading": "Bắt Lunala và đi đến League",
+        "text": "Về bệ thờ, lưu game và bắt Lunala cấp 55 khi nó thách đấu. Hệ Tâm linh/Ma khiến Lunala rất yếu trước Bóng tối và Ma, nên cẩn thận khi làm nó mất HP. Tiếp tục theo cốt truyện đến Mount Lanakila từ Tapu Village."
       }
     ],
     "references": [
-      "https://www.serebii.net/sunmoon/legendary.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Moone",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
+      "https://www.youtube.com/watch?v=QZ1999uoI0A",
+      "https://www.youtube.com/watch?v=xeHDZKBUXjs"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -454,33 +422,30 @@
     "gameVersion": "moon",
     "language": "vi",
     "order": 14,
-    "chapterTitle": "Đăng cai Alola Pokémon League & Lên ngôi vô địch",
-    "description": "Alola Pokémon League tại Hau'oli City đưa người chơi qua chuỗi trận với các nhà vô địch và kahuna của đảo, đỉnh cao là trận chung kết với Champion Lusamine.",
+    "chapterTitle": "Pokémon League ở Mount Lanakila và trận với Giáo sư Kukui",
+    "description": "Leo Mount Lanakila, vượt qua Elite Four và thắng trận cuối để trở thành Nhà vô địch Alola đầu tiên.",
     "sections": [
       {
-        "heading": "Điều kiện tham dự League",
-        "text": "Alola Pokémon League là thử thách cuối cùng, tọa lạc tại Hau'oli City trên Đảo Melemele. Bạn phải hoàn thành toàn bộ island challenge — cả bốn con dấu đảo (Melemele, Akala, Ula'ula và Poni) — trước khi được tham dự. Thể thức là chuỗi trận liên tiếp chống các nhà vô địch và kahuna của các đảo, mỗi người mang hệ đặc trưng và đội hình cấp cao."
+        "heading": "Đến Pokémon League",
+        "text": "Đến chân Mount Lanakila từ Tapu Village trên đảo Ula’ula. Đi lên đỉnh, hồi phục đội và chuẩn bị thuốc trước khi vào Pokémon League."
       },
       {
-        "heading": "Các trận champion",
-        "text": "Vượt qua các thành viên League theo thứ tự, hồi phục giữa các vòng nếu thể thức cho phép hoặc đến với đội sâu. Đây là những trận trainer mạnh nhất trong cốt truyện — đội level 40s–50s có coverage cho từng hệ chuyên môn được khuyến nghị. Z-Crystal và Poké Ride vẫn khả dụng; một Z-Move đúng lúc có thể phá thế khó xử."
+        "heading": "Chọn thứ tự đấu Elite Four",
+        "text": "Bạn được chọn thứ tự bốn phòng. Hala dùng hệ Giác đấu, Olivia dùng hệ Đá, Acerola dùng hệ Ma và Kahili dùng hệ Bay. Hồi phục đội và phân bổ PP giữa các trận."
       },
       {
-        "heading": "Champion Lusamine",
-        "text": "Đối thủ cuối cùng là Lusamine — người sáng lập Aether Foundation và champion đương nhiệm của Alola. Đội của bà dựa trên các Pokémon cực mạnh bao gồm Pokémon chủ lực của bà — bà là trận khó nhất trong cốt truyện. Mang sáu Pokémon tốt nhất, nhiều Max Potion và Revive, cùng chiêu coverage hệ của đội bà. Chiến thắng đăng quang bạn thành champion của Alola."
+        "heading": "Chuẩn bị theo hệ và Pokémon cụ thể",
+        "text": "Chuẩn bị chiêu Tâm linh, Tiên hoặc Bay cho đội của Hala. Chiêu Nước hoặc Cỏ có thể giúp trước đội hệ Đá. Chuẩn bị chiêu Bóng tối cho Pokémon hệ Ma và chiêu Điện cho phần lớn đội của Kahili. Kiểm tra hệ phụ khi chọn chiêu."
       },
       {
-        "heading": "Trở thành champion",
-        "text": "Làm champion mang lại danh hiệu, cúp và chìa khóa post-game Alola: Battle Tree trên Đảo Poni trở thành thử thách endgame chính, Ultra Wormhole mở ra để săn Ultra Beast, và nhiều hoạt động phụ mới mở khóa. Danh hiệu champion cũng cho phép Ultra Wormhole thế giới song song tại Altar of the Moone để săn Cosmog — xem chương bí mật."
-      },
-      {
-        "heading": "Danh sách kiểm tra",
-        "text": "Trước khi thách đấu: hoàn thành cả bốn grand trial, có sáu Pokémon được cày tốt đa dạng hệ, tích trữ vật phẩm hồi phục và save game. League là một cuộc marathon — phân bổ sức mạnh đội qua các trận liên tiếp thay vì kiệt sức Pokémon chủ lực từ sớm."
+        "heading": "Trận tranh danh hiệu",
+        "text": "Thắng cả bốn người rồi đi qua lối giữa sảnh đến ghế vô địch. Giáo sư Kukui xuất hiện để thử thách bạn. Đội của ông có Lycanroc, Ninetales dạng Alola, Braviary, Magnezone, Snorlax và một Pokémon khởi đầu đã tiến hóa. Thắng trận để trở thành Nhà vô địch Alola đầu tiên."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon",
-      "https://www.serebii.net/sunmoon/legendary.shtml"
+      "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
+      "https://www.youtube.com/watch?v=6plP2Y69tFI"
     ],
     "verifiedOn": "2026-12-02"
   },

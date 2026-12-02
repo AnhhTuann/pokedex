@@ -435,12 +435,12 @@
         "text": "You must capture Reshiram to proceed - weakening it and throwing a Poke Ball is mandatory story progress, not optional. Reshiram sits around level 50 with Dragon- and Fire-type pressure; bring a healthy party and plenty of Ultra/Great Balls. If your party and PC storage are completely full, Reshiram instead reappears at the top of Dragonspiral Tower after the credits."
       },
       {
-        "heading": "Defeat N",
-        "text": "With Reshiram on your side, battle N himself. His team pushes hard, so enter the fight with your strongest six and full PP. After N falls, Ghetsis makes his final stand, backed by his partner Hawk Moth, seeking to erase all human-Pokemon bonds."
+        "heading": "N and Ghetsis",
+        "text": "N leads with level 52 Zekrom. He also uses Carracosta, Vanilluxe, Archeops, Zoroark and Klinklang. Zoroark can appear disguised through Illusion. After N, Ghetsis sends out Cofagrigus, Bouffalant, Seismitoad, Bisharp, Eelektross and level 54 Hydreigon. Plan Ice or Fighting coverage for Hydreigon and remember Eelektross has Levitate."
       },
       {
-        "heading": "Ending and post-game hook",
-        "text": "Defeating Ghetsis ends Team Plasma's threat and rolls the credits. Back home in Nuvema, Cedric Juniper upgrades your Pokedex to the National Dex, letting you see and catch Pokemon from every region. Then Looker - disguised as your mother - recruits you to hunt down the remaining Six Sages, and eastern Unova opens up."
+        "heading": "After the final battle",
+        "text": "Defeat Ghetsis to reach the ending. Back in Nuvema Town, receive the National Pokédex upgrade from Cedric Juniper and hear Looker’s request to find the six Sages."
       },
       {
         "heading": "Checklist",
@@ -450,7 +450,8 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
       "https://bulbapedia.bulbagarden.net/wiki/Light_Stone",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+      "https://www.youtube.com/watch?v=6bJSKEimrB8"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [
@@ -509,34 +510,35 @@
     "gameVersion": "black",
     "language": "en",
     "order": 13,
-    "chapterTitle": "HM Guide & Unova Evolution Methods",
-    "description": "Every field move in Pokemon Black - Cut, Fly, Surf, Strength, Waterfall, Rock Smash, Defog and Flash - plus the trade, friendship and location evolution quirks.",
+    "chapterTitle": "Unova’s six HMs and special evolutions",
+    "description": "Find every original Black and White HM, remove moves safely and prepare for special evolutions.",
     "sections": [
       {
-        "heading": "The eight HMs",
-        "text": "Unova has eight HMs: Cut, Fly, Surf, Strength, Waterfall, Rock Smash, Defog and Flash. They are handed out at fixed story points rather than sold - Cut early in Striaton, Strength in a Nimbasa house north of the Battle Institute, Waterfall on Route 18, and the rest spread across the late and post-game routes. Once obtained, teach them from the party menu."
+        "heading": "Cut, Fly and Surf",
+        "text": "Fennel gives HM01 Cut in Striaton after the Trio Badge. Use Cut on the tree in the Dreamyard to advance the story. Bianca gives HM02 Fly after her battle at the western exit of Driftveil. Alder gives HM03 Surf after the battle with Cheren on Route 7 before Twist Mountain."
       },
       {
-        "heading": "What each HM opens",
-        "text": "Cut trims small trees blocking paths and item balls. Rock Smash breaks cracked boulders for items and shortcuts. Surf crosses the many rivers and seas of eastern Unova. Waterfall scales falls on Routes 14 and 18. Strength moves heavy boulders. Defog clears dark fog in caves like Mistralton Cave's lower floors. Flash lights dark areas, and Fly gives fast travel between visited towns."
+        "heading": "Strength, Waterfall and Dive",
+        "text": "Get HM04 Strength from a resident in Nimbasa. Pick up HM05 Waterfall on Route 18 and collect HM06 Dive in Undella Town to explore the Abyssal Ruins. To remove a taught HM, visit the Move Deleter in Mistralton City."
       },
       {
-        "heading": "Trade evolutions remain",
-        "text": "Gen V still requires trading for many evolutions: Slowpoke to Slowking, Seadra to Kingdra, Clamperl to Huntail or Gorebyss, Porygon to Porygon2 and onward to Porygon-Z, and the Electabuzz, Magmar, Rhydon, Chansey and Gurdurr lines among others. Plan NPC or Entralink trades accordingly - this is also how you obtain version-exclusive evolutions like Solosis and Gothita lines."
+        "heading": "Moves outside the HM list",
+        "text": "Flash is TM70 and can light dark caves. Rock Smash is TM94 and cannot replace Strength in boulder puzzles. Black and White have six HMs."
       },
       {
-        "heading": "Location and special evolutions",
-        "text": "Chargestone Cave evolves Magneton into Magnezone and Nosepass into Probopass just by leveling inside. The Moss Rock in Pinwheel Forest turns Eevee into Leafeon, and the Ice Rock at the bottom of Twist Mountain turns it into Glaceon. Feebas evolves simply by leveling up - the old beauty requirement is gone. Rotom can change forms at Plasma-charged locations around Unova."
+        "heading": "Trading evolutions",
+        "text": "Trade Boldore into Gigalith or Gurdurr into Conkeldurr. Trade Karrablast directly for Shelmet to evolve both. Feebas evolves when traded holding a Prism Scale. Trade a Slowpoke holding King’s Rock to get Slowking."
       },
       {
-        "heading": "Happiness and levels",
-        "text": "Friendship evolutions still work: keep Pokemon like Riolu, Budew, Chansey or Snorlax happy with walks, battling and berries. Standard level-up and stone evolutions are unchanged. Check each Pokemon's evolution method in your Pokedex - Unova has no move-tutor system, so moves like Iron Tail or Dragon Pulse come from TMs instead."
+        "heading": "Location-based evolutions",
+        "text": "Level up Magneton or Nosepass in Chargestone Cave. Level up Eevee near the Moss Rock in Pinwheel Forest for Leafeon or the Ice Rock in Twist Mountain for Glaceon."
       }
     ],
     "references": [
-      "https://www.psypokes.com/bw/evolution.php",
-      "https://poketools.com/how-to-evolve/eevee",
-      "https://strategywiki.org/wiki/Pok%C3%A9mon_Black_and_White/Nimbasa_City"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_%28Generation_V%29",
+      "https://bulbapedia.bulbagarden.net/wiki/Hidden_Machine",
+      "https://www.dittobase.com/black-white/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/Evolution"
     ],
     "verifiedOn": "2026-12-02"
   },

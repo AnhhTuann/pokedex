@@ -401,11 +401,11 @@
     "language": "vi",
     "order": 11,
     "chapterTitle": "Chương 11: Snowbelle City và Iceberg Badge",
-    "description": "Đi về phía bắc qua Couriway Town và các tuyến tuyết đến Snowbelle City, nhận HM05 Waterfall từ Shauna, và đánh bại Gym hệ Băng của Wulfric để lấy huy hiệu thứ tám.",
+    "description": "Đến Snowbelle qua Route 19, tìm Wulfric ở Pokémon Village và giành Huy hiệu Iceberg.",
     "sections": [
       {
         "heading": "Tuyến phía bắc — Couriway Town",
-        "text": "Sau khi đánh bại Team Flare, đi về phía bắc từ khu vực Anistar qua các tuyến núi đến Couriway Town, thị trấn tuyết làm cửa ngõ tới Snowbelle City. Route 19 (Grand Vallée Way) là trục chính; dọc đường đó, Shauna đưa bạn HM05 Waterfall trên một cây cầu. Bạn chưa dùng được cho đến khi có Iceberg Badge ở Snowbelle, nhưng món quà đến trong chặng hành trình này."
+        "text": "Rời khu Anistar theo Route 18, qua Couriway Town và băng cầu trên Route 19. Lần lượt đấu Shauna, Tierno và Trevor, rồi nhận HM05 Waterfall từ Shauna."
       },
       {
         "heading": "HM05 Waterfall",
@@ -413,11 +413,11 @@
       },
       {
         "heading": "Route 20 và Route 21",
-        "text": "Winding Woods trên Route 20 nối Couriway Town với Pokémon Village (liên quan hậu game để tìm Mewtwo). Route 21 tiếp tục lên phía bắc vào ngoại ô Snowbelle City với Pokémon hệ Băng và Rồng mạnh; nghỉ ngơi tại Couriway trước Gym cuối."
+        "text": "Từ Snowbelle, đi Route 20 qua Winding Woods đến Pokémon Village. Gặp Wulfric ở đó để ông quay lại Gym. Sau trận Gym, lối về phía tây qua Route 21 dẫn đến Victory Road."
       },
       {
         "heading": "Snowbelle Gym — Wulfric",
-        "text": "Ở Snowbelle City, Gym Leader Wulfric điều hành Gym hệ Băng với đố băng và sàn trơn trượt cùng các trận trainer. Đội hình của ông là Abomasnow cấp 56, Avalugg cấp 59 và Cryogonal cấp 55 — đều hệ Băng với hệ phụ Cỏ, Đá và Băng thuần. Đòn hệ Lửa, Đấu, Đá và Thép gây siêu hiệu quả; đây là trận Gym khó nhất, hãy đến với đội hình đã luyện kỹ."
+        "text": "Xoay các bục màu để nối lối đi trong Gym. Wulfric dùng Abomasnow (cấp 56), Cryogonal (cấp 55) và Avalugg (cấp 59). Hệ Cỏ/Băng của Abomasnow đặc biệt yếu trước Lửa. Nhận Huy hiệu Iceberg và TM13 Ice Beam."
       },
       {
         "heading": "Iceberg Badge",
@@ -425,13 +425,15 @@
       },
       {
         "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: đã đến Snowbelle City, nhận HM05 Waterfall từ Shauna, thắng Wulfric lấy Iceberg Badge — đủ tám huy hiệu. Bay hoặc đi đến Lumiose City và ra lối bắc hướng Route 23 và Victory Road."
+        "text": "Lấy HM05 Waterfall trên Route 19, gặp Wulfric ở Pokémon Village, thắng ông ở Snowbelle rồi đi về phía tây qua Route 21 để tới Victory Road."
       }
     ],
     "references": [
       "https://pokemondb.net/x-y/gymleaders-elitefour",
       "https://pokemondb.net/x-y/hms",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_13"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_13",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-29/",
+      "https://www.serebii.net/xy/gyms.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -444,7 +446,7 @@
     "sections": [
       {
         "heading": "Đến Pokémon League",
-        "text": "Với đủ tám huy hiệu, quay lại Lumiose City và đi về phía bắc ra khỏi thành phố hướng Route 23 và lối vào Victory Road. Đường phía bắc bị chặn cho đến khi hoàn thành nhiệm vụ huy hiệu. Lưu game trước khi vào — League là thử thách tối thượng."
+        "text": "Khi đủ tám huy hiệu, rời Snowbelle về phía tây theo Route 21 để tới League Gate. Qua trạm kiểm huy hiệu rồi vào Victory Road."
       },
       {
         "heading": "Victory Road",
@@ -452,7 +454,7 @@
       },
       {
         "heading": "Tứ Đại Thiên Vương — Malva",
-        "text": "Tứ Đại Thiên Vương là những nhà vô địch của Kalos: Malva (hệ Lửa), Wikstrom (hệ Thép), Drasna (hệ Rồng) và Siebold (hệ Nước). Malva mở màn với đội hình hệ Lửa — đòn hệ Nước, Đất và Đá là thiết yếu. Mang một Pokémon hệ Nước hoặc Đất trâu bò để trụ trận."
+        "text": "Bạn có thể đấu Elite Four theo bất kỳ thứ tự nào. Trước đội hệ Lửa của Malva, dùng chiêu Nước, Đất hoặc Đá tùy đối thủ. Kiểm hệ phụ trước khi chọn chiêu."
       },
       {
         "heading": "Tứ Đại Thiên Vương — Wikstrom, Drasna, Siebold",
@@ -470,7 +472,8 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_14",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_15",
-      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/after-the-league/"
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/after-the-league/",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3AX_and_Y_walkthrough/Section_14"
     ],
     "verifiedOn": "2026-12-02"
   },

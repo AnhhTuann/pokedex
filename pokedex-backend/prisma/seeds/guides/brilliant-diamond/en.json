@@ -16,11 +16,11 @@
       },
       {
         "heading": "Choose your starter",
-        "text": "Near Lake Verity on the Route 201 side of Twinleaf you meet Professor Elm, a friend of your mother, who offers three starters: Turtwig (Grass), Chimchar (Fire) or Piplup (Water). Pick one and nickname it if you like. Barry then chooses the starter with the type advantage over yours, so expect a type-disadvantage in your first rival fight."
+        "text": "At Lake Verity, Professor Rowan and his assistant Lucas/Dawn are searching the lake. After a wild Starly attacks, choose Turtwig (Grass), Chimchar (Fire), or Piplup (Water) from Rowan’s briefcase. Barry takes the starter with a type advantage over yours."
       },
       {
         "heading": "After the battle",
-        "text": "Battle Barry at the Lake Verity lakefront — his starter will hit yours super effectively, so heal up and consider a second Pokémon before pushing on. Professor Elm gives you an Egg after the battle; it hatches into a Happiny-line Pokémon later in the game. Your mother gives you the Running Shoes right after you choose your starter."
+        "text": "Battle Barry at the Lake Verity lakefront — his starter will hit yours super effectively. After the battle, return to Twinleaf Town; your mother gives you the Running Shoes and asks you to visit Professor Rowan in Sandgem Town. The Happiny Egg is a later gift from a hiker in the Route 209 gatehouse, not an opening reward."
       },
       {
         "heading": "Checklist",
@@ -354,15 +354,15 @@
       },
       {
         "heading": "Route 210 north and Celestic Town",
-        "text": "A Galactic grunt blocks part of the route — defeat him and examine the ruins. Use the Secret Medicine on the Psyduck blocking the northern stretch of Route 210, then Defog through the heavy fog. Celestic Town is a small ancient town; a Galactic grunt lurks there too."
+        "text": "Use the Secret Medicine on the Psyduck north of the Route 210 café. Head uphill into the fog and use Defog if you have it. In Celestic Town, defeat the Galactic Grunt outside the ruins."
       },
       {
         "heading": "Surf and Cynthia's grandmother",
-        "text": "Cynthia's grandmother lives in a house in Celestic Town. Talk to her and she gives you TM95 Surf. Surf joins the Hidden Moves app and becomes usable in the field only after you earn the Hearthome badge — but it opens huge areas, so prioritize it."
+        "text": "Give the Old Charm to Cynthia’s grandmother after clearing the entrance, then examine the mural inside the ruins. She gives you TM95 Surf. The Relic Badge enables field Surf through the Pokétch."
       },
       {
         "heading": "Hearthome Gym — Fantina",
-        "text": "The Hearthome gym, closed earlier in the story, is now open. Fantina's challenge is an arithmetic quiz: each room has doors labelled with numbers and you must pick the correct one to advance — wrong answers loop you back. Fantina's team is Ghost-type: Drifblim, Gengar and a third Ghost-type ace — check your version's roster since some Ghost-types are version-exclusive. Victory earns the Relic Badge and TM65 Shadow Claw."
+        "text": "In Hearthome Gym, use the numbered doors to answer each arithmetic question. The wrong doors lead to Trainers. In both versions Fantina fields Drifblim (Lv. 32), Gengar (Lv. 34) and Mismagius (Lv. 36). The rewards include the Relic Badge and TM65 Shadow Claw."
       },
       {
         "heading": "Optional activities",
@@ -379,7 +379,9 @@
     ],
     "references": [
       "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/12-celestic-town-hearthome-gym",
-      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "https://www.youtube.com/watch?v=ilC_tCOyqNA",
+      "https://www.pokeballinsider.com/pokemon-brilliant-diamond-shining-pearl-walkthrough/hearthome-city-gym/"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -447,7 +449,7 @@
       },
       {
         "heading": "Snowpoint City and Lake Acuity",
-        "text": "Snowpoint City sits beside frozen Lake Acuity. The city is quiet — check the local houses and the lakefront. Uxie, the lake guardian who protects knowledge, appears at Lake Acuity during the story; it joins your party as you continue."
+        "text": "Snowpoint City sits beside frozen Lake Acuity. Team Galactic captures the lake guardians during the story, and they are freed at the Galactic HQ. After the Spear Pillar crisis, return to Lake Acuity’s cavern to encounter Uxie; it does not automatically join your party."
       },
       {
         "heading": "Snowpoint Gym — Candice",
@@ -455,7 +457,7 @@
       },
       {
         "heading": "Checklist",
-        "text": "Mount Coronet north crossed, Route 216/217 explored, TM100 Rock Climb and Icicle Plate collected, Icicle Badge earned, TM72 Avalanche collected, Uxie met at Lake Acuity. Optional: catch Snorunt here and evolve it with a Dawn Stone later."
+        "text": "Mount Coronet north crossed, Route 216/217 explored, TM100 Rock Climb and Icicle Plate collected, Icicle Badge earned, TM72 Avalanche collected. Optional: catch Snorunt here and evolve it with a Dawn Stone later; return for Uxie after the Spear Pillar crisis."
       },
       {
         "heading": "What unlocks next",
@@ -477,7 +479,7 @@
     "sections": [
       {
         "heading": "Objective",
-        "text": "Return to Veilstone City and enter Team Galactic's headquarters beneath the Galactic Warehouse. Collect the keys, defeat Commander Saturn and Boss Cyrus, and earn the Master Ball — then finish the lake guardian quest with Mesprit."
+        "text": "Return to Veilstone City and enter Team Galactic’s headquarters beneath the Galactic Warehouse. Collect the keys, defeat Commander Saturn and Boss Cyrus, and receive the Master Ball. After the Spear Pillar crisis, visit Lake Verity’s cavern to encounter Mesprit; it flees and becomes a roaming Pokémon."
       },
       {
         "heading": "Getting the keys",
@@ -493,11 +495,11 @@
       },
       {
         "heading": "Mesprit at Fullmoon Island",
-        "text": "The third lake guardian, Mesprit, is found at Fullmoon Island — reach Verdanturf Town via Route 221 and take the boat to the island during the story sequence. It joins your party alongside Azelf's absence still felt — the guardians you rescued follow you onward toward their purpose at Spear Pillar."
+        "text": "After the Spear Pillar crisis, visit the cavern at Lake Verity and interact with Mesprit. It flees and becomes a roaming Pokémon that you can track across Sinnoh. Fullmoon Island is associated with Cresselia, not Mesprit; there is no Verdanturf-to-Route-221 boat trip for this encounter."
       },
       {
         "heading": "Checklist",
-        "text": "Storage Key and Galactic Key obtained, Saturn defeated, Cyrus defeated, Master Ball received, Mesprit met at Fullmoon Island. Optional: explore every floor of the headquarters for items and rematchable grunts."
+        "text": "Storage Key and Galactic Key obtained, Saturn defeated, Cyrus defeated, Master Ball received. After the Spear Pillar crisis, encounter Mesprit at Lake Verity; it becomes a roaming Pokémon. Optional: explore every floor of the headquarters for items and rematchable grunts."
       },
       {
         "heading": "What unlocks next",
@@ -617,11 +619,11 @@
       },
       {
         "heading": "The Elite Four",
-        "text": "The Elite Four fight in this order: Aaron (Bug), Bertha (Rock), Flint (Fire) and Lucian (Psychic) — Lucian is notably strong, so save your best counters for him. Each member fields a full six-Pokémon team; bring type coverage for every matchup."
+        "text": "The order is Aaron (Bug), Bertha (Ground), Flint (Fire) and Lucian (Psychic). Each brings five Pokémon to the first battle. Their teams can include Pokémon outside the specialty, such as Aaron’s Drapion and Flint’s Lopunny. Use recovery items between battles."
       },
       {
         "heading": "Champion Cynthia",
-        "text": "Cynthia, Sinnoh's Champion and the girl you met in Eterna City, waits in the castle with a team topping out around level 66. She is the hardest trainer in the game — her Garchomp alone demands serious preparation. Use your whole party, items and strategy. Victory earns the Champion title and enters your name in the Hall of Fame."
+        "text": "Cynthia brings Spiritomb, Roserade, Gastrodon, Lucario, Milotic and Garchomp. Her Garchomp is Lv. 66 and carries a Yache Berry that weakens the first super-effective Ice hit it receives. Plan a backup rather than relying on one Ice attack. Win to enter the Hall of Fame."
       },
       {
         "heading": "After the credits",
@@ -634,7 +636,8 @@
     ],
     "references": [
       "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/17-victory-road-pokemon-league",
-      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "https://www.youtube.com/watch?v=JZEFaE-BH9c"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -655,11 +658,11 @@
       },
       {
         "heading": "Ramanas Park",
-        "text": "Ramanas Park sits at the end of Route 221 and requires the National Pokédex, your Champion title and the game's day-one update. It is reached via Mirage Island — find it with the Poké Radar, enter the Pokémon Mansion and descend to the park. Mysterious Shards dug up in the Grand Underground are exchanged for Slates that summon Legendary and Mythical Pokémon for battle; the Discovery Slate summons the Regi trio. In Brilliant Diamond the version-exclusive legends here are Raikou, Entei, Suicune and Ho-Oh."
+        "text": "After entering the Hall of Fame and receiving the National Pokédex, go directly from Route 221 to Ramanas Park (available in game version 1.1.0 or later). The route does not use Mirage Island, the Poké Radar, or the Pokémon Mansion. Exchange Mysterious Shards from the Grand Underground for Slates to summon Legendary and Mythical Pokémon; the Discovery Slate summons the Regi trio. In Brilliant Diamond, the version-exclusive legends here are Raikou, Entei, Suicune and Ho-Oh."
       },
       {
         "heading": "Turnback Cave — Giratina",
-        "text": "Unlike the original Diamond and Pearl, Brilliant Diamond has no Distortion World: Giratina is post-game only, found deep in Turnback Cave at the end of Spring Path east of Route 214. The cave is a foggy maze — use Defog, find three pillar rooms within about 30 rooms, and the room after the third pillar holds Giratina."
+        "text": "Unlike Pokémon Platinum, Brilliant Diamond has no Distortion World: Giratina is post-game only, found deep in Turnback Cave at the end of Spring Path east of Route 214. The cave is a foggy maze — use Defog, find three pillar rooms within about 30 rooms, and the room after the third pillar holds Giratina."
       },
       {
         "heading": "Battle Tower and Battle Zone",

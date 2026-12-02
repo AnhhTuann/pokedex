@@ -347,34 +347,26 @@
     "gameVersion": "ultra-sun",
     "language": "vi",
     "order": 11,
-    "chapterTitle": "Đảo Poni: Blacephalon, Sun Flute và Kahuna Hapu",
-    "description": "Đến Seafolk Village, chứng kiến chiến dịch săn Blacephalon của Ultra Recon Squad, tìm Sun Flute, và đánh bại Kahuna Hapu trên Ancient Poni Path.",
+    "chapterTitle": "Đảo Poni, Sun Flute và Ruins of Hope",
+    "description": "Gặp kahuna mới, lấy Sun Flute và mở đường đến Vast Poni Canyon.",
     "sections": [
       {
-        "heading": "Đến đảo Poni",
-        "text": "Đi phà từ bến Hau'oli (hoặc lướt Mantine giữa các bãi biển khi đã mở) đến Seafolk Village trên đảo Poni — hòn đảo hoang dã và hẻo lánh nhất Alola, không có phòng gym truyền thống mà thay bằng thử thách đảo mang tính tự nhiên. Thần hộ vệ của đảo là Tapu Fini. Pokémon hoang nơi đây thuộc nhóm mạnh nhất vùng."
+        "heading": "Đến Poni",
+        "text": "Sau Aether Paradise, Gladion đưa Moon Flute cho Lillie và giúp bạn đến Seafolk Village. Đi qua Poni Wilds và Ancient Poni Path. Bà của Hapu thêm Machamp Shove vào Ride Pager."
       },
       {
-        "heading": "Chiến dịch săn Blacephalon",
-        "text": "Tại Poni Grove, bạn và Hau đến hỗ trợ Ultra Recon Squad bắt Blacephalon — một Ultra Beast độc quyền của Ultra Sun. Họ cho bạn mượn Beast Ball và dẫn bạn qua cuộc chạm trán: Blacephalon phá vỡ Siêu Không Gian và chiến đấu với nhóm trước khi bị khuất phục. Bạn không giữ được con này, nhưng cảnh tượng cho thấy mối đe dọa siêu không gian thúc đẩy cốt truyện."
+        "heading": "Gặp Hapu tại Ruins of Hope",
+        "text": "Dùng Machamp Shove để đẩy các khối lớn trong phế tích. Tại Ruins of Hope, Tapu Fini công nhận Hapu là kahuna mới. Thử thách lớn của Hapu diễn ra sau thử thách Mina tại Exeggutor Island."
       },
       {
-        "heading": "Ancient Poni Path và Sun Flute",
-        "text": "Từ Seafolk Village, Ancient Poni Path dẫn vào nội địa đảo — con đường đổ nát qua rừng rậm với Pokémon hoang và trainer mạnh. Dọc đường bạn nhận được Sun Flute, một trong hai nhạc cụ cần cho nghi lễ tế đàn. Địa điểm đại thử thách của Kahuna Hapu nằm trên con đường này."
-      },
-      {
-        "heading": "Trận: Kahuna Hapu",
-        "text": "Đội hình Hapu thiên về hệ Rồng, với đối thủ cấp cao và đòn vật lý mạnh. Chiêu hệ Băng đánh siêu hiệu quả lên Rồng của ông, và chỉ số kiểu Totem cũng áp dụng ở đây. Thắng trận nhận tem đảo Poni và Groundium Z, nâng giới hạn nghe lời của Pokémon."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Xác nhận bạn đã có Sun Flute, đã thắng Hapu, và đội hình đủ mạnh cho thử thách tự nhiên phía trước. Totem Kommo-o ở Vast Poni Canyon và thử thách Rồng tùy chọn tiếp theo, rồi đến nghi lễ tại Altar of the Sunne."
+        "heading": "Lấy Sun Flute",
+        "text": "Trở lại Seafolk Village, đi thuyền đến Exeggutor Island để lấy Sun Flute. Quay về đảo chính Poni rồi đi tới Vast Poni Canyon. Ultra Recon Squad can thiệp trước khi Hapu có thể đấu với bạn tại đây."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_22",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_21",
-      "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://bulbapedia.bulbagarden.net/wiki/Hapu",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -452,34 +444,30 @@
     "gameVersion": "ultra-sun",
     "language": "vi",
     "order": 14,
-    "chapterTitle": "Pokémon League Alola và đăng quang Champion",
-    "description": "Thách đấu bốn Kahuna đảo và Elite Four tại Pokémon League trên Mount Lanakila, rồi đánh bại Champion Lusamine để trở thành người cai trị mới của Alola.",
+    "chapterTitle": "Pokémon League ở Mount Lanakila và trận với Hau",
+    "description": "Leo Mount Lanakila, vượt qua Elite Four và thắng trận cuối để trở thành Nhà vô địch Alola đầu tiên.",
     "sections": [
       {
-        "heading": "Điều kiện dự League",
-        "text": "Để thách đấu Pokémon League, bạn phải thu thập đủ các tem đảo bằng cách hoàn thành đại thử thách của từng đảo. League nằm trên Mount Lanakila — đỉnh cao nhất Alola, đến được qua Victory Road sau khi kết thúc cốt truyện chính. Hãy lên cấp đội vào khoảng cuối level 40 đến 50 trước khi thử."
+        "heading": "Đến Pokémon League",
+        "text": "Đến chân Mount Lanakila từ Tapu Village trên đảo Ula’ula. Đi lên đỉnh, hồi phục đội và chuẩn bị thuốc trước khi vào Pokémon League."
       },
       {
-        "heading": "Trận các Kahuna đảo",
-        "text": "Vòng đầu đưa bạn đối đầu lần lượt cả bốn Kahuna đảo: Hala, Olivia, Nanu và Hapu. Mỗi người mang Pokémon chủ lực đặc trưng của mình cùng đội hình đầy đủ. Đây là tái đấu với đội mạnh hơn lần gặp đầu — hãy xem như khởi động cho Elite Four."
+        "heading": "Chọn thứ tự đấu Elite Four",
+        "text": "Bạn được chọn thứ tự bốn phòng. Molayne dùng hệ Thép, Olivia dùng hệ Đá, Acerola dùng hệ Ma và Kahili dùng hệ Bay. Hồi phục đội và phân bổ PP giữa các trận."
       },
       {
-        "heading": "Elite Four",
-        "text": "Sau các Kahuna, Elite Four chờ đợi: Acerola, Kiawe, Mallow và Sophocles — bốn Đội trưởng đã tổ chức các thử thách đảo. Mỗi người mang đội hình theo hệ của thử thách mình. Độ khó tổng hợp ngang Elite Four các game gốc; hãy tích trữ vật phẩm hồi phục và cân nhắc dùng mạnh Z-Crystal."
+        "heading": "Chuẩn bị theo hệ và Pokémon cụ thể",
+        "text": "Chuẩn bị chiêu Lửa hoặc Giác đấu cho đội của Molayne. Chiêu Nước hoặc Cỏ có thể giúp trước đội hệ Đá. Chuẩn bị chiêu Bóng tối cho Pokémon hệ Ma và chiêu Điện cho phần lớn đội của Kahili. Kiểm tra hệ phụ khi chọn chiêu."
       },
       {
-        "heading": "Champion Lusamine",
-        "text": "Trận cuối là đối đầu Lusamine — cựu champion của Alola và giám đốc Aether Foundation. Đội hình của bà là màn trình diễn Pokémon mạnh nhất game, gồm cả các bán huyền thoại. Đây là trận trainer khó nhất game; hãy đến với đội cân bằng, đủ cấp và mọi Z-Crystal đã nạp."
-      },
-      {
-        "heading": "Trở thành Champion",
-        "text": "Đánh bại Lusamine sẽ đăng quang bạn làm Champion mới của Alola. Credit chạy, nhưng phiêu lưu vẫn tiếp tục: nội dung hậu game mở ra gồm Battle Tree, Siêu Không Gian, việc bắt Solgaleo/Necrozma, các nhiệm vụ của các thần hộ vệ, và Episode RR của Team Rainbow Rocket."
+        "heading": "Trận tranh danh hiệu",
+        "text": "Thắng cả bốn người rồi đi qua lối giữa sảnh đến ghế vô địch. Hau xuất hiện để tranh danh hiệu. Đội của Hau thay đổi theo Pokémon khởi đầu bạn chọn. Thắng trận để trở thành Nhà vô địch Alola đầu tiên."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_26",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_27",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s"
     ],
     "verifiedOn": "2026-12-02"
   },

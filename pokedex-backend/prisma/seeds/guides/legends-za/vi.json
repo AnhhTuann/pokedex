@@ -54,12 +54,12 @@
         "text": "Sau khi chọn ngoại hình nhân vật, bạn đến ga Gare de Lumiose tại Lumiose City. Urbain hoặc Taunie (người đồng hành tương ứng ngoại hình bạn chọn) chào đón và đề nghị giúp quảng bá Hotel Z. Trước khi kịp quay video, Jett xuất hiện để giải thích dự án tái thiết đô thị, và trong lúc bạn phân tâm, một Pancham giật mất túi hành lý và bỏ chạy. Đây chính là Main Mission 1: Get Your Travel Bag Back!"
       },
       {
-        "heading": "Chọn Pokémon đồng đội",
-        "text": "Urbain/Taunie cho bạn mượn một trong ba Pokémon của họ: Chikorita (Cỏ), Totodile (Nước) hoặc Tepig (Lửa), đều ở level 5. Tương tác với từng con để chiến đấu giành quyền chọn; lựa chọn là vĩnh viễn và hai con còn lại sẽ vào đội của đối thủ sau này. Đây là chiến đấu thời gian thực: giữ nút ngắm và phím lệnh để tấn công hoặc dùng chiêu trạng thái, điều khiển vòng quanh đấu trường bằng cần trái. Nên save trước khi quyết định nếu muốn so sánh chỉ số."
+        "heading": "Chọn Pokémon đồng hành đầu tiên",
+        "text": "Sau khi đuổi theo Pancham, chọn một Pokémon do Urbain/Taunie cho mượn: Chikorita (Cỏ), Totodile (Nước) hoặc Tepig (Lửa). Bạn chọn trước khi vào trận. Giữ nút ngắm để nhắm đòn và tiếp tục di chuyển trong trận."
       },
       {
         "heading": "Andi, Andre và chiếc túi",
-        "text": "Pancham dẫn bạn đến Andi và Andre, hai cư dân kiêm đối thủ của Urbain/Taunie. Andi hứa trả túi nếu bạn thắng trận. Thắng trận và bạn lấy lại hành lý, học cách hệ thống chiến đấu thời gian thực hoạt động, và nếm thử đấu trường đường phố của Lumiose."
+        "text": "Đấu Andi và Pancham cấp 4 của cô. Thắng trận để lấy lại túi và giữ Pokémon đồng hành vừa chọn."
       },
       {
         "heading": "Đêm đầu tiên trong thành phố",
@@ -67,7 +67,7 @@
       },
       {
         "heading": "Team MZ",
-        "text": "Tại Hotel Z bạn gặp AZ, chủ khách sạn đã tồn tại hàng thế kỷ, và Floette của ông, cùng đồng đội Naveen và Lida. Bạn chính thức gia nhập Team MZ, nhóm nhỏ sẽ hỗ trợ xử lý các vụ Rogue Mega trong suốt cốt truyện. Hotel Z trở thành căn cứ: nghỉ hoặc hồi phục tại đây hay Pokémon Center, và ghé thăm đồng đội để nhận nhiệm vụ mới."
+        "text": "Tại Hotel Z, gặp AZ và Floette. Khách sạn trở thành căn cứ. Vào sáng hôm sau trong nhiệm vụ 3, bạn gặp Lida và được mời gia nhập Team MZ."
       },
       {
         "heading": "Checklist",
@@ -75,6 +75,8 @@
       }
     ],
     "references": [
+      "https://www.serebii.net/legendsz-a/mainmissions/getyourtravelbagback.shtml",
+      "https://www.serebii.net/legendsz-a/mainmissions/anewlifeinlumiosecity.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A/Part_1",
       "https://pokemondb.net/legends-z-a/missions",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A"
@@ -98,7 +100,7 @@
       },
       {
         "heading": "Thành phố trong bóng tối của Prism Tower (Mission 5)",
-        "text": "Khi khám phá, bạn sẽ liên tục thấy Prism Tower sừng sững trên Lumiose — nơi xảy ra sự cố Team Flare năm xưa. Nhiệm vụ này giới thiệu thêm các khu vực thành phố và đặt nền cho chủ đề lặp lại: quá khứ của Lumiose không bao giờ xa. Side mission (biểu tượng chấm than xanh dương) cũng bắt đầu xuất hiện từ đây; chúng tùy chọn nhưng cho vật phẩm và tiến độ Pokédex."
+        "text": "Trong nhiệm vụ 5, làm việc cùng Emma và hoàn thành nhiệm vụ phụ 1–3 để đi tiếp. Nhiều nhiệm vụ phụ sau đó là tùy chọn và cho vật phẩm hoặc giúp điền Pokédex."
       },
       {
         "heading": "Chiến đấu trong Z-A Royale (Mission 4)",
@@ -106,7 +108,7 @@
       },
       {
         "heading": "Những trận thăng hạng đầu",
-        "text": "Các đối thủ vòng loại đầu tiên là Zachary (Rank Z→Y), Yvonne (Y→X) và Xavi (X→W), trải dài qua các mission 4 đến 7 tùy tiến độ. Thắng trận thăng hạng để nhảy từng chữ cái. Thua không sao — bạn có thể thử lại, và hồi phục tại Pokémon Center hoặc Hotel Z sẽ chữa đội hình."
+        "text": "Nhiệm vụ 4 có trận thăng hạng đầu từ Rank Z lên Rank Y. Sau đó, đấu Yvon trong nhiệm vụ 6 để lên Rank X và Xavi trong nhiệm vụ 7 để lên Rank W."
       },
       {
         "heading": "Checklist ngày/đêm",
@@ -114,6 +116,8 @@
       }
     ],
     "references": [
+      "https://www.serebii.net/legendsz-a/mainmissions.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
       "https://pokemondb.net/legends-z-a/missions",
       "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/",
       "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/"
@@ -129,15 +133,15 @@
     "sections": [
       {
         "heading": "Đạt Rank V (Mission 6-8)",
-        "text": "Tiếp tục vòng lặp ban đêm: dọn Trainer trong battle zone, thu thập huy chương và thẻ thưởng, mua Challenger's Ticket và thắng trận vòng loại. Willem, một người phục vụ, là đối thủ Rank W→V của bạn khoảng mission 8. Khi hạng tăng, đối thủ có đội mạnh hơn — hãy level Pokémon đồng đội và Pokémon mới bắt được trong chu kỳ ban ngày."
+        "text": "Tiếp tục đấu Yvon trong nhiệm vụ 6 và Xavi trong nhiệm vụ 7. Kiếm Challenger’s Ticket tiếp theo rồi đấu Rintaro, một người phục vụ, trong nhiệm vụ 8 để lên từ Rank W đến Rank V."
       },
       {
         "heading": "Đuổi theo Pokémon bí ẩn (Mission 9)",
-        "text": "Sau khi đạt Rank V, một Pokémon lạ xuất hiện và dường như muốn bạn đi theo — đây là lần đầu bạn gặp Zygarde, sinh vật sẽ tái xuất hiện xuyên suốt cốt truyện. Lucario của AZ chặn bạn lại và trao Mega Ring, thiết bị Trainer dùng để Mega Tiến Hóa Pokémon. Sau đó bạn đối đầu Rogue Mega Absol trên mái nhà; dẹp yên nó và nó gia nhập phe bạn như đồng minh tạm thời."
+        "text": "Sau khi đạt Rank V, theo Pokémon bí ẩn lên mái nhà trong nhiệm vụ 9. AZ cử Lucario mang Mega Ring lên. Đánh bại Rogue Mega Absol để trấn an nó, rồi đưa Absol vào đội nếu muốn sử dụng."
       },
       {
         "heading": "Bí mật của Mega Tiến Hóa (Mission 10)",
-        "text": "Đồng đội của bạn chiến đấu với bạn để bạn tập Mega Tiến Hóa Absol bằng Mega Ring và đá Absolite. Đến văn phòng Quasartico Inc. gặp Vinnie, giám đốc phụ trách Z-A Royale, và nhận Challenger's Ticket đầu tiên cho trận thăng hạng tiếp theo. Nhiệm vụ này giải thích Mega Tiến Hóa cần Mega Ring, Mega Stone và sự gắn kết với Pokémon."
+        "text": "Trong nhiệm vụ 10, đấu đồng đội để tập Mega Evolution cho Absol bằng Mega Ring và Absolite. Tại Quasartico Inc., Vinnie sắp xếp một trận thăng hạng đặc biệt. Kiếm Challenger’s Ticket qua các trận đấu để đối đầu với ông."
       },
       {
         "heading": "Đạt Rank F — Vinnie",
@@ -149,6 +153,9 @@
       }
     ],
     "references": [
+      "https://www.serebii.net/legendsz-a/mainmissions/thesecretsofmegaevolution.shtml",
+      "https://advent.serebii.net/legendsz-a/mainmissions/chasethatmysteriouspokemon.shtml",
+      "https://www.serebii.net/legendsz-a/mainmissions.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
       "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/",
       "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/"
@@ -164,7 +171,7 @@
     "sections": [
       {
         "heading": "Cơ chế nhiệm vụ Rogue Mega",
-        "text": "Từ đây cốt truyện luân phiên hai vòng lặp. Vinnie báo cáo các vụ Rogue Mega mới tại Quasartico Inc.; Team MZ chia nhau xử lý và Urbain/Taunie gặp bạn tại mỗi con rogue, nơi bạn làm yếu và dẹp yên Pokémon Mega Tiến Hóa điên cuồng trong trận đấu đặc biệt. Đánh bại đủ ba con rogue trong một đợt sẽ mở trận thăng hạng tiếp theo. Mỗi rogue bị dẹp yên cũng rơi Mega Stone của nó."
+        "text": "Team MZ chia nhau điều tra ba báo cáo đầu. Gặp Taunie/Urbain để đấu Mega Slowbro, Lida để đấu Mega Camerupt và Naveen để đấu Mega Victreebel. Mỗi trận đã vượt qua cho Mega Stone tương ứng."
       },
       {
         "heading": "Rogue Mega Slowbro (Mission 11)",
@@ -172,15 +179,15 @@
       },
       {
         "heading": "Rogue Mega Camerupt (Mission 12)",
-        "text": "Con rogue thứ hai là Mega Camerupt hệ Lửa. Đòn hệ Đất và bố trí cẩn thận quan trọng trong các trận này. Như với Slowbro, hãy dẹp yên Pokémon thay vì chỉ hạ gục nó, và nhận Cameruptite sau đó."
+        "text": "Tại Jaune District, đấu Mega Camerupt hệ Lửa/Đất. Đòn Nước đánh vào điểm yếu của cả hai hệ. Vượt trận để nhận Cameruptite."
       },
       {
         "heading": "Rogue Mega Victreebel (Mission 13)",
-        "text": "Con rogue thứ ba là Mega Victreebel, hệ Cỏ nặng ký với sức chịu đòn cao. Hoàn thành cả ba và bạn đã chứng minh năng lực xử lý rogue của Team MZ; trận thăng hạng tiếp theo mở ra."
+        "text": "Tìm Mega Victreebel hệ Cỏ/Độc tại Magenta District. Dùng đòn Lửa, Băng, Bay hoặc Siêu năng. Xử lý ba sự cố rồi tiếp tục trận thăng hạng Rank E."
       },
       {
         "heading": "Đạt Rank E — Canari (Mission 14)",
-        "text": "Đối thủ vòng loại Rank E của bạn là Canari, một streamer nổi tiếng. Trận đấu có gimmick Nari-Quiz của cô — hãy chuẩn bị cho đội hình theo chủ đề của cô. Thắng trận giúp bạn tiến gần Rank D và giữ đà câu chuyện."
+        "text": "Trong nhiệm vụ 14, vượt Nari-Quiz để gặp Canari và hẹn trận tại Racine Construction. Thắng cô trong trận thăng hạng để đạt Rank E."
       },
       {
         "heading": "Checklist",
@@ -188,6 +195,9 @@
       }
     ],
     "references": [
+      "https://www.serebii.net/legendsz-a/mainmissions/thesecretsofmegaevolution.shtml",
+      "https://www.serebii.net/legendsz-a/mainmissions/reachingranke.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
       "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
       "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/"
@@ -199,7 +209,7 @@
     "language": "vi",
     "order": 6,
     "chapterTitle": "Công việc cho Team MZ và Rank D",
-    "description": "Main mission 15-19: nhận nhiệm vụ Team MZ, dẹp yên Mega Beedrill, Hawlucha và Banette, đạt Rank D, và khám phá bí ẩn em gái mất tích của Nivis.",
+    "description": "Nhiệm vụ 15–19: trấn an Beedrill, Hawlucha và Banette, tìm Gwynn rồi đấu Ivor để lên Rank D.",
     "sections": [
       {
         "heading": "Công việc cho Team MZ (Mission 15)",
@@ -207,26 +217,28 @@
       },
       {
         "heading": "Rogue Mega Beedrill (Mission 16)",
-        "text": "Mega Beedrill hệ Bọ đánh nhanh và mạnh. Hãy dùng khắc chế và giữ Pokémon khỏe giữa các lần thử; phần thưởng là Beedrillite. Khi số lượng rogue tăng, mức độ nghiêm trọng của mỗi trận cũng tăng."
+        "text": "Mega Beedrill thuộc hệ Bọ/Độc. Dùng đòn Lửa, Bay, Siêu năng hoặc Đá rồi nhận Beedrillite sau trận."
       },
       {
         "heading": "Rogue Mega Hawlucha (Mission 17)",
-        "text": "Mega Hawlucha là mối đe hệ Đấu/Cánh. Đòn hệ Điện, Băng hoặc Đá khắc chế tốt. Nhận Hawluchite sau khi dẹp yên nó."
+        "text": "Mega Hawlucha thuộc hệ Đấu/Bay. Đòn Điện, Băng, Bay, Siêu năng và Tiên có hiệu quả cao. Nhận Hawluchite sau trận."
       },
       {
         "heading": "Rogue Mega Banette (Mission 18)",
         "text": "Mega Banette khép bộ ba là đối thủ hệ Ma. Đòn hệ Bóng tối và Ma rất hữu ích ở đây. Sau khi xử lý cả ba rogue, câu chuyện chuyển sang trận thăng hạng."
       },
       {
-        "heading": "Đạt Rank D — Nivis và Gwynn (Mission 19)",
-        "text": "Đối thủ Rank D của bạn là Nivis thuộc Fists of Justice. Trận đấu có một twist: em gái út của Nivis là Gwynn đã mất tích, và trận đấu (cùng những gì tiếp theo) gắn với bí ẩn liên quan đến cống ngầm dưới Lumiose. Để ý hội thoại — tuyến cống ngầm này quan trọng sau này."
+        "heading": "Tìm Gwynn trước khi đấu Ivor",
+        "text": "Đối thủ Rank D là Ivor của Fist of Justice. Trước hết, tìm em gái ông là Gwynn theo manh mối nhiệm vụ 19 và vượt các trận dưới cống. Khi đã tìm được Gwynn, quay lại mục tiêu thăng hạng để đấu Ivor."
       },
       {
         "heading": "Checklist",
-        "text": "Hoàn thành nhiệm vụ Team MZ, đánh bại và dẹp yên Mega Beedrill, Hawlucha, Banette (nhận Beedrillite, Hawluchite, Banettite), thắng Nivis để đạt Rank D, và ghi nhớ manh mối cống ngầm của Gwynn."
+        "text": "Vượt Rogue Mega Beedrill, Hawlucha và Banette để nhận Mega Stone. Tìm Gwynn rồi thắng Ivor để đạt Rank D."
       }
     ],
     "references": [
+      "https://www.serebii.net/legendsz-a/mainmissions/reachingrankd.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
       "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
       "https://game8.co/games/Pokemon-Legends-Z-A/archives/556189"
@@ -238,7 +250,7 @@
     "language": "vi",
     "order": 7,
     "chapterTitle": "Rust Syndicate và Rank C",
-    "description": "Main mission 20-24: trả món nợ với Rust Syndicate, dẹp yên Mega Mawile, Barbaracle và Ampharos, đạt Rank C, và dự dạ hội Le Crésus cùng FRIM.",
+    "description": "Nhiệm vụ 20–24: làm yêu cầu của Rust Syndicate, trấn an ba Rogue Mega rồi đấu Corbeau để lên Rank C.",
     "sections": [
       {
         "heading": "Yêu cầu từ Rust Syndicate (Mission 20)",
@@ -246,7 +258,7 @@
       },
       {
         "heading": "Rogue Mega Mawile (Mission 21)",
-        "text": "Con rogue đầu tiên của arc này là Mega Mawile, hệ Thép/Hệ Tiên uy hiểm. Mang theo đòn hệ Lửa, Đất hoặc Đấu. Phần thưởng: Mawilite."
+        "text": "Mega Mawile thuộc hệ Thép/Tiên. Chọn đòn Lửa hoặc Đất rồi nhận Mawilite sau trận."
       },
       {
         "heading": "Rogue Mega Barbaracle (Mission 22)",
@@ -258,14 +270,17 @@
       },
       {
         "heading": "Đạt Rank C — Corbeau (Mission 24)",
-        "text": "Đối thủ vòng loại Rank C của bạn là Corbeau, trùm Bruiser Clan. Đây là trận thăng hạng khó nhất từ trước đến giờ, và câu chuyện cũng tiến triển qua dạ hội Le Crésus nơi bạn giao lưu với FRIM (Jacinthe và Lebanne). Hãy hồi phục đội hình và đảm bảo level phù hợp trước khi thử."
+        "text": "Kiếm Challenger’s Ticket rồi đấu Corbeau, người đứng đầu Rust Syndicate. Đội của ông gồm Arbok, Gyarados, Roserade và Mega Scolipede. Về Hotel Z sau khi thăng hạng để giải quyết món nợ."
       },
       {
         "heading": "Checklist",
-        "text": "Giải quyết yêu cầu của Rust Syndicate, dẹp yên Mawile, Barbaracle và Ampharos (nhận Mawilite, Barbaraclite, Ampharosite), chuẩn bị cho trận Rank C với Corbeau, và tham dự dạ hội Le Crésus."
+        "text": "Hoàn thành yêu cầu của Corbeau, vượt các trận Mawile, Barbaracle và Ampharos rồi thắng Corbeau để đạt Rank C. Về Hotel Z trước các sự kiện Battle Court và SBC trong chương tiếp theo."
       }
     ],
     "references": [
+      "https://www.serebii.net/legendsz-a/mainmissions/reachingrankc.shtml",
+      "https://www.serebii.net/legendsz-a/mainmissions/aninvitationfromthesbc.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
       "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
       "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/"
@@ -277,19 +292,19 @@
     "language": "vi",
     "order": 8,
     "chapterTitle": "Battle Court, SBC và Rank B",
-    "description": "Main mission 25-30: dàn xếp đối đầu tại Battle Court, nhận lời mời của SBC, dẹp yên Mega Froslass, Altaria và Venusaur, và đối đầu Jacinthe tại Grand Games.",
+    "description": "Nhiệm vụ 25–30: đấu Team MZ, nhận lời mời SBC, xử lý ba Rogue Mega rồi thắng Jacinthe để lên Rank B.",
     "sections": [
       {
         "heading": "Đối đầu tại Battle Court (Mission 25)",
-        "text": "Một cuộc đối đầu leo thang tại địa điểm Battle Court trong Lumiose. Nhiệm vụ này tiếp tục tuyến Rust Syndicate/Bruiser Clan và nâng mức cược trước trận thăng hạng tiếp theo. Đi theo biểu tượng cốt truyện trên bản đồ và chuẩn bị cho một trận trainer quan trọng."
+        "text": "Trong nhiệm vụ 25, đấu Lida và Naveen sau khi AZ trao Mega Ring và Mega Stone cho họ. Naveen có thể dùng Mega Scrafty."
       },
       {
         "heading": "Lời mời từ SBC (Mission 26)",
-        "text": "SBC — một tổ chức đấu Pokémon của Lumiose — gửi lời mời cho bạn, kéo bạn vào vòng tròn của họ cho phần giữa của câu chuyện. Nhiệm vụ gồm các cảnh cốt truyện và chuẩn bị cho các điều tra rogue tiếp theo."
+        "text": "Trong nhiệm vụ 26, gặp Lebanne tại Nouveau Café, ghé cửa hàng trên Verdant Avenue rồi đến Hotel Richissime theo lời mời của SBC. Cuộc gọi của Vinnie đưa Team MZ đi xử lý ba Rogue Mega trước giải đấu."
       },
       {
         "heading": "Rogue Mega Froslass (Mission 27)",
-        "text": "Mega Froslass là hệ Băng/Ma. Đòn hệ Lửa, Đấu, Đá và Thép đều gây áp lực tốt. Phần thưởng: Froslassite."
+        "text": "Mega Froslass thuộc hệ Băng/Ma. Dùng đòn Lửa, Đá, Thép, Ma hoặc Bóng tối. Nó miễn nhiễm đòn Đấu. Phần thưởng: Froslassite."
       },
       {
         "heading": "Rogue Mega Altaria (Mission 28)",
@@ -300,15 +315,19 @@
         "text": "Mega Venusaur khép bộ ba là tường hệ Cỏ/Độc. Đòn hệ Lửa, Băng, Bay và Siêu năng khắc chế tốt nhất. Phần thưởng: Venusaurite."
       },
       {
-        "heading": "Đạt Rank B — Jacinthe (Mission 30)",
-        "text": "Đối thủ Rank B của bạn là Jacinthe thuộc FRIM tại giải Grand Games. Đây là trận đấu trọng đại với một bất ngờ lớn trong cốt truyện — hãy vào trận với đội hình mạnh, đã hồi phục đầy đủ, và đừng bỏ qua đoạn cutscene."
+        "heading": "Jacinthe và giải đấu SBC",
+        "text": "Trong nhiệm vụ 30, thắng Lebanne rồi tham gia giải SBC tại Hotel Richissime. Đấu Canari, Ivor và Corbeau. Sau sự kiện với L và Zygarde, thắng đội của Jacinthe và Mega Clefable để đạt Rank B."
       },
       {
         "heading": "Checklist",
-        "text": "Dàn xếp đối đầu tại Battle Court, nhận lời mời của SBC, đánh bại Froslass, Altaria và Venusaur (nhận Froslassite, Altarianite, Venusaurite), và thắng trận Rank B của Jacinthe tại Grand Games."
+        "text": "Đấu Lida và Naveen, nhận lời mời SBC, vượt các trận Froslass, Altaria và Venusaur rồi thắng Jacinthe để đạt Rank B."
       }
     ],
     "references": [
+      "https://www.serebii.net/legendsz-a/mainmissions/ashowdownonthebattlecourt.shtml",
+      "https://www.serebii.net/legendsz-a/mainmissions/aninvitationfromthesbc.shtml",
+      "https://www.serebii.net/legendsz-a/mainmissions/reachingrankb.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
       "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
       "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/"
@@ -320,7 +339,7 @@
     "language": "vi",
     "order": 9,
     "chapterTitle": "Lời triệu của Vinnie và những Rogue cuối cùng",
-    "description": "Main mission 31-35: đáp ứng triệu tập của Vinnie, dẹp yên Mega Dragonite, Tyranitar và Starmie, rồi truy đuổi Cendro đến Lysandre Labs để đạt Rank A.",
+    "description": "Nhiệm vụ 31–35: xử lý Dragonite, Tyranitar và Starmie, điều tra Lysandre Labs rồi đấu Grisham để lên Rank A.",
     "sections": [
       {
         "heading": "Lời triệu của Vinnie (Mission 31)",
@@ -339,15 +358,18 @@
         "text": "Mega Starmie là hệ Nước/Siêu năng nhanh nhẹn. Đòn hệ Điện, Cỏ, Bọ và Ma gây áp lực tốt. Phần thưởng: Starminite. Đây là ba Pokémon Rogue Mega cuối cùng của cốt truyện chính."
       },
       {
-        "heading": "Đạt Rank A — Cendro (Mission 35)",
-        "text": "Đối thủ vòng loại Rank A của bạn là Cendro thuộc Neo Team Flare. Cuộc truy đuổi dẫn thẳng đến Lysandre Labs, nơi danh tính của L — được tiết lộ là Lysandre của Team Flare — trở nên rõ ràng. Nhiệm vụ này là đường đà cho cao trào câu chuyện; hãy chuẩn bị cho trận thăng hạng cuối cùng đầy thử thách."
+        "heading": "Grisham và trận Rank A",
+        "text": "Đối thủ Rank A là Grisham của Team Flare Nouveau. Hỏi Emma ở Looker Bureau, gặp Mable rồi tới Nouveau Café. Theo Grisham và Griselle đến Lysandre Café và phòng thí nghiệm. Trở về Hotel Z, kiếm Challenger’s Ticket rồi đấu Grisham để đạt Rank A."
       },
       {
         "heading": "Checklist",
-        "text": "Đáp ứng lời triệu của Vinnie, đánh bại Dragonite, Tyranitar và Starmie (nhận Dragoninite, Tyranitarite, Starminite), theo Cendro đến Lysandre Labs, và chuẩn bị cho trận đối đầu Rank A."
+        "text": "Vượt qua Dragonite, Tyranitar và Starmie để nhận Mega Stone. Hoàn thành điều tra trong nhiệm vụ 35 rồi thắng trận thăng hạng Rank A."
       }
     ],
     "references": [
+      "https://www.serebii.net/legendsz-a/mainmissions/reachingranka.shtml",
+      "https://www.serebii.net/legendsz-a/mainmissions/reachingrankb.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
       "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A"
@@ -393,34 +415,30 @@
     "gameVersion": "legends-za",
     "language": "vi",
     "order": 11,
-    "chapterTitle": "Hậu game: Điều ước, Z-A Royale vô tận và thế lực thiên nhiên",
-    "description": "Main mission 38-42: quyết định tương lai Lumiose, vào Z-A Royale vô tận, hoàn thành nhiệm vụ Alpha Pokémon cho Xerneas và Yveltal, và đối đầu L cùng Zygarde lần cuối.",
+    "chapterTitle": "Hậu truyện: Infinite Z-A Royale, Xerneas, Yveltal và Zygarde",
+    "description": "Hoàn thành nhiệm vụ 38–42 và các mục tiêu riêng cho Pokémon huyền thoại.",
     "sections": [
       {
-        "heading": "Tương lai của Lumiose City (Mission 38)",
-        "text": "Sau credits, cuộc sống trở lại bình thường ở Lumiose. Đến sảnh Hotel Z để nghe Urbain/Taunie nói, rồi tập hợp Vinnie và những người khác tại Centrico Plaza. Nhiệm vụ hỏi bạn và đồng đội sẽ làm gì với những điều ước đạt được khi lên Rank A — và hoàn thành nó là điều kiện để mở khóa DLC Mega Dimension."
+        "heading": "Nhiệm vụ 38–39",
+        "text": "Sau phần danh đề cuối, theo các mục tiêu ở Hotel Z và Centrico Plaza để chọn cách dùng điều ước Rank A. Hoàn thành nhiệm vụ 38 sẽ mở Infinite Z-A Royale. Kiếm 50.000 điểm tại battle zone để nhận Challenger’s Ticket và dùng vé tham gia trận thưởng. Zach là đối thủ đầu tiên. King’s Rock là một phần thưởng có thể nhận."
       },
       {
-        "heading": "Z-A Royale vô tận (Mission 39)",
-        "text": "Centrico Plaza cũng khởi động Z-A Royale vô tận, chế độ không hồi kết cho phép bạn tiếp tục kiếm Challenger's Ticket (mỗi vé trị giá 50.000 điểm) để thách đấu lại các đối thủ cũ tại Quasartico Inc. Trận thưởng đầu tiên là Zach vẫn dùng đội level thấp ban đầu, và đánh bại anh ta nhận King's Rock. Lặp lại để cày phần thưởng và tái đấu."
+        "heading": "Nhiệm vụ 40: The One That Gives",
+        "text": "Nghe thông tin từ L rồi nói chuyện với Mable. Xử lý Alpha Steelix ở Wild Zone 3, Alpha Gallade ở Wild Zone 5 và Alpha Pangoro ở Wild Zone 9. Báo lại rồi đến Wild Zone 11 để đấu và bắt Xerneas."
       },
       {
-        "heading": "Kẻ Ban cho và Kẻ Nhận lấy (Mission 40-41)",
-        "text": "Quay lại Hotel Z, Lida cần bạn gấp. Mable giao các nhiệm vụ nghiên cứu đặc biệt: tìm và đánh bại hoặc bắt những Pokémon Alpha cụ thể liên quan đến thế lực huyền thoại — ví dụ Alpha Steelix ở một Wild Zone sớm và Alpha Gallade ở khu sâu hơn. Hoàn thành các mission này cho phép bạn gặp và bắt Xerneas cùng Yveltal."
+        "heading": "Nhiệm vụ 41: The One That Takes",
+        "text": "Gặp Vinnie và hoàn thành các trận mô phỏng Rogue Mega Victreebel, Hawlucha và Tyranitar. Tìm Yveltal trên mái Galerie de la Lune ở Rouge Sector 2 rồi bắt nó."
       },
       {
-        "heading": "Giữ cân bằng thế giới (Mission 42)",
-        "text": "Sau khi xử lý Xerneas và Yveltal, quay lại Hotel Z để bắt đầu mission cuối. Bạn đối đầu L lần cuối rồi chiến đấu với Zygarde dưới chân Prism Tower, giải quyết câu hỏi về những gì con người và Pokémon nên làm để giữ gìn vẻ đẹp thế giới. Đây là phần khép lại arc hậu game của cốt truyện chính."
-      },
-      {
-        "heading": "Checklist hậu game",
-        "text": "Hoàn thành mission 38 để mở DLC, cày Z-A Royale vô tận lấy thưởng, hoàn thành nhiệm vụ Alpha để bắt Xerneas và Yveltal, và phá mission 42 để bắt Zygarde."
+        "heading": "Nhiệm vụ 42: To Keep the World in Balance",
+        "text": "Sau khi bắt Xerneas và Yveltal, đấu L rồi theo Zygarde về phía Wild Zone 20. Vượt qua các dạng 10%, 50% và Complete Forme rồi bắt nó cuối trận. Bạn có thể hoàn thành riêng nhiệm vụ 39 và trận thưởng đầu."
       }
     ],
     "references": [
-      "https://www.thonky.com/pokemon-legends-z-a/post-game",
-      "https://game8.co/games/Pokemon-Legends-Z-A/archives/556189",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A"
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
+      "https://www.serebii.net/legendsz-a/z-aroyale.shtml",
+      "https://www.serebii.net/legendsz-a/legendary.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -542,37 +560,21 @@
     "language": "vi",
     "order": 15,
     "chapterTitle": "DLC Mega Dimension: Hyperspace Lumiose",
-    "description": "Gói mở rộng Mega Dimension: các vết nứt không gian trên Lumiose, cổng của Ansha và Hoopa, các đợt khảo sát Hyperspace Lumiose cùng Korrina, và cuộc săn Mega Rayquaza.",
+    "description": "Mở Mega Dimension ở Hotel Z sau nhiệm vụ 38, rồi chọn hướng dẫn riêng của DLC.",
     "sections": [
       {
-        "heading": "Mở khóa DLC",
-        "text": "DLC Mega Dimension mở khóa sau khi bạn hoàn thành Main Mission 38 (Tương lai của Lumiose City) ở hậu game. Nó bắt đầu với side mission 120, Donuts of Unworldly Deliciousness — Ansha nhờ Team MZ làm bánh donut cho bạn cô ấy là Hoopa, dẫn bạn đến một vết nứt không gian tại Coulant Waterway và chuyến đi đầu tiên vào Hyperspace Lumiose."
+        "heading": "Mở bản mở rộng",
+        "text": "Cài Mega Dimension cho Legends: Z-A và hoàn thành nhiệm vụ 38, The Future of Lumiose City, sau phần danh đề cuối. Trở về Hotel Z khi được nhắc rồi làm Side Mission 120, Donuts of Unworldly Deliciousness!, với Ansha và Hoopa."
       },
       {
-        "heading": "Hyperspace Lumiose và Korrina",
-        "text": "Hyperspace Lumiose là một chiều không gian túi nối với Lumiose qua các vết nứt không gian — kể cả một vết trên đống đổ nát Prism Tower. Pokémon ngoại lai không có ở Kalos xuất hiện ở đó, và không quá ba người được vào cùng lúc. Korrina gia nhập Team MZ điều tra sau một lần đối đầu ban đầu."
-      },
-      {
-        "heading": "Nhiệm vụ khảo sát",
-        "text": "Hyperspace Mission (đánh số riêng với 42 mission gốc) xoay quanh công tác khảo sát: vào Hyperspace Lumiose, hoàn thành nhiệm vụ tích điểm (mức yêu cầu tăng từ 7.000 lên 50.000 điểm qua các đợt), rồi đánh bại boss Rogue Mega. Hãy chuẩn bị cho các trận rogue level cao gồm Mega Absol Z, Staraptor, Tatsugiri, Meowstic, Heatran và Darkrai khi khảo sát tiến triển."
-      },
-      {
-        "heading": "Mục tiêu của Ansha và Rayquaza",
-        "text": "Ansha là con gái của Diantha, đang tìm một Rayquaza trong Hyperspace để làm quà. Cốt truyện cũng giới thiệu các Mega Tiến Hóa mới Mega Raichu X và Mega Raichu Y, mỗi loại dùng một Mega Stone khác nhau. Vật phẩm bơ kiếm được trong DLC cho phép mở cổng mạnh hơn sâu vào Hyperspace."
-      },
-      {
-        "heading": "Kết thúc và xa hơn",
-        "text": "Cốt truyện DLC đỉnh ở Hyperspace Newmoon Nightmare và trận chiến với Darkrai level 200 — đầu tiên dạng thường, rồi Mega Tiến Hóa với trận hai giai đoạn. Bắt Darkrai nhận Darkranite. Các mission cuối đưa bạn đi săn Mega Rayquaza sau vết nứt lục bảo; đòn hệ Băng là điểm yếu then chốt của nó. Hyperspace Mission hậu credits tiếp tục nội dung."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Hoàn thành Mission 38 trước, bắt đầu side mission 120 để làm donut, phá từng đợt khảo sát Hyperspace và Rogue Mega của nó, chuẩn bị đòn hệ Băng cho Rayquaza, và nhớ chỉ ba thành viên được vào Hyperspace cùng lúc."
+        "heading": "Xem tiếp hướng dẫn DLC",
+        "text": "Chọn Mega Dimension trong danh sách hướng dẫn để xem các khảo sát Hyperspace, trận Rogue Mega và tuyến hậu truyện của Groudon, Kyogre và Rayquaza. Hyperspace Missions có số thứ tự riêng."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Mega_Dimension",
-      "https://www.dexerto.com/wikis/pokemon-legends-z-a/all-main-story-missions-walkthrough-in-mega-dimension-dlc/",
-      "https://game8.co/games/Pokemon-Legends-Z-A/archives/570326"
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -581,37 +583,26 @@
     "language": "vi",
     "order": 16,
     "chapterTitle": "Hướng dẫn hoàn thiện: Pokédex, phần thưởng và những gì còn lại",
-    "description": "Checklist endgame cho Legends: Z-A: hoàn thành Pokédex ở cả khu vực game chính và DLC, cày Z-A Royale vô tận, dọn side mission và bắt mọi Pokémon quà tặng.",
+    "description": "Theo dõi hai Pokédex, các nhiệm vụ phụ được đánh số và hoạt động cuối game tùy chọn.",
     "sections": [
       {
-        "heading": "Mục tiêu Pokédex",
-        "text": "Legends: Z-A có Pokédex vùng rất lớn — số liệu cộng đồng ước khoảng 360 loài cho cả game gốc lẫn Mega Dimension, với khoảng 230 loài có ở Lumiose City và phần còn lại trong Hyperspace. Dùng chức năng đăng ký Pokédex trong game và checklist Wild Zone để theo dõi lỗ hổng; nhiều loài chỉ xuất hiện ở khu hoặc khu vực DLC cụ thể."
+        "heading": "Hai danh sách Pokédex",
+        "text": "Pokédex Lumiose có 232 mục, còn Pokédex Hyperspace của Mega Dimension có 132 mục. Theo dõi riêng từng danh sách. Kiểm tra Wild Zone, nhiệm vụ phụ, quà tặng và các nhiệm vụ huyền thoại hậu truyện để tìm loài còn thiếu."
       },
       {
-        "heading": "Sưu tầm mọi Pokémon quà tặng",
-        "text": "Một số Pokémon là phần thưởng cốt truyện hoặc nhiệm vụ chứ không phải bắt hoang dã: starter Johto bạn chọn, hai starter còn lại ở Wild Zone 20, starter Kalos từ ba side mission sau Mission 6, Mega Absol (chiêu mộ trong Mission 9), các Pokémon huyền thoại Xerneas, Yveltal và Zygarde từ mission hậu game, và huyền thoại DLC như Darkrai và Rayquaza. Bản quà tặng của một số loài không thể Shiny, nhưng bản hoang dã của chúng thì có thể."
+        "heading": "Nhiệm vụ phụ và Mega Stone",
+        "text": "Nhiệm vụ phụ game gốc được đánh số 1–119, cộng EX1 và EX2. Mega Dimension thêm 120–200 cùng EX3. Mở nhật ký nhiệm vụ và tìm yêu cầu mới khi tiến triển cốt truyện. Theo dõi Mega Stone cùng Pokémon tương thích, gồm cả đá nhận từ các trận Rogue Mega."
       },
       {
-        "heading": "Phần thưởng Z-A Royale vô tận",
-        "text": "Z-A Royale vô tận hậu game cho phép bạn tái đấu vô hạn để kiếm thưởng — mỗi lượt Challenger's Ticket có thể cho vật phẩm như King's Rock. Đây là cách tốt nhất để cày vật phẩm hiếm và tái đấu mọi đối thủ từ Rank Z đến Rank A."
-      },
-      {
-        "heading": "Side mission và dọn dẹp",
-        "text": "Với hơn hai trăm side mission trong bản gốc (cộng thêm từ DLC), hãy chờ đợi một đuôi dài nhiệm vụ tùy chọn. Ưu tiên nhiệm vụ cho vật phẩm, Poké Ball hoặc mục Pokédex, và quay lại các khu vực trước — nhiệm vụ và nhân vật mới xuất hiện khi cốt truyện tiến triển."
-      },
-      {
-        "heading": "Hoàn thiện Mega Stone",
-        "text": "Khoảng chín mươi vị trí Mega Stone tồn tại khắp game. Rogue cốt truyện bao phủ bộ giữa game; DLC thêm đá như Darkranite và đá Raichu. Quét vật phẩm nhặt trong thành phố, thưởng Z-A Royale và Wild Zone để hoàn thiện bộ sưu tập — Pokémon có thể Mega Tiến Hóa mà bạn chưa bắt thường là lý do một viên đá nằm im."
-      },
-      {
-        "heading": "Checklist cuối",
-        "text": "Hoàn thành mission 1-42 cùng Hyperspace Mission của Mega Dimension, dọn mọi side mission, đăng ký đủ mọi mục Pokédex, sưu tầm mọi Pokémon quà tặng, và tối đa hóa Z-A Royale vô tận. Không có chương 'new game+' hậu game truyền thống, nên lần chơi thứ hai với ngoại hình khác (Urbain thay Taunie) và starter khác là cách tự nhiên để xem các biến thể cốt truyện còn lại."
+        "heading": "Hoạt động có thể lặp lại",
+        "text": "Quay lại Infinite Z-A Royale để tham gia các trận thưởng khi đã mở. Hoàn thành nhiệm vụ 38–42 cho hậu truyện game gốc và chuyển sang hướng dẫn Mega Dimension để xem Hyperspace Missions cùng các cuộc gặp cuối DLC."
       }
     ],
     "references": [
-      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
-      "https://pokemondb.net/legends-z-a/missions",
-      "https://www.thonky.com/pokemon-legends-z-a/post-game"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A",
+      "https://www.serebii.net/legendsz-a/hyperspacepokedex.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
+      "https://www.serebii.net/legendsz-a/z-aroyale.shtml"
     ],
     "verifiedOn": "2026-12-02"
   }

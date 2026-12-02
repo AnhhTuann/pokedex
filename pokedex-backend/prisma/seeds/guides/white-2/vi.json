@@ -319,33 +319,29 @@
     "language": "vi",
     "order": 10,
     "chapterTitle": "Đột kích Plasma Frigate",
-    "description": "Lên tàu Plasma Frigate ở Seaside Cave cùng Hugh, đánh xuyên Team Plasma, giải mật mã đặc trưng của White 2 và đối đầu Zinzolin để biết sự thật về Kyurem.",
+    "description": "Lên Plasma Frigate gần Seaside Cave sau khi thắng Marlon, giải rào chắn và tìm đường đến Giant Chasm.",
     "sections": [
       {
-        "heading": "Lên tàu Frigate",
-        "text": "Plasma Frigate neo ở Seaside Cave, có thể vào sau khi đánh bại Marlon. Với sự giúp đỡ của Marlon, bạn và Hugh lên tàu. Ngay lập tức lính Team Plasma tấn công — Hugh chiến đấu cùng bạn chống Watchog và Garbodor. Nội thất con tàu là mê cung hành lang, hơi nước và khu vực do Plasma kiểm soát."
+        "heading": "Đến bãi biển",
+        "text": "Từ Humilau, đi theo Route 21 về Seaside Cave. Dùng Colress Machine lên Crustle chặn lối ra để đến bãi biển. Gặp Hugh và lên tàu sau khi Marlon giúp hạ cầu."
       },
       {
-        "heading": "Hạ rào chắn — phiên bản White 2",
-        "text": "Ở White 2, rào chắn phía trước cần nhập mật mã — điểm khác biệt phiên bản quan trọng so với Black 2 nơi bạn tìm công tắc ẩn. Bạn cần Plasma Card, lấy được bằng cách đánh bại một Grunt cụ thể ở khu vực bàn phía dưới. Gợi ý mật mã rải khắp khu vực; Grunt bị đánh bại có thể tiết lộ chúng. Mật mã là một trong các chuỗi số (1101, 2202, v.v.) hoặc liên quan đến Reshiram, Zekrom hay Kyurem — hãy khám phá kỹ để thu thập đủ gợi ý trước khi nhập."
+        "heading": "Hạ rào chắn",
+        "text": "Trong White 2, lần lên tàu tại Seaside Cave dùng bàn nhập mật mã. Hạ thành viên Plasma trong phòng ăn để lấy Plasma Card. Đấu và hỏi các thành viên khác để thu thập gợi ý rồi nhập mật mã cho bản lưu của bạn."
       },
       {
-        "heading": "Khám phá Frigate",
-        "text": "Tầng dưới có sáu phòng với bố cục khác Black 2. Một số phòng có giường hồi phục, số khác có Grunt mạnh với Weezing, Drapion, Krokorok và Raticate. Một vật phẩm Electrizer giấu trong phòng lớn. Grunt thêm Reshiram và Zekrom vào Pokédex cũng ở đây — nói chuyện với họ để nhận Eon phù hợp phiên bản."
+        "heading": "Zinzolin và Giant Chasm",
+        "text": "Qua rào chắn, phối hợp với Hugh đấu Zinzolin và một thành viên Plasma. Sau trận, Shadow Triad đưa bạn khỏi tàu. Nói chuyện với Cheren và đi qua Humilau cùng Route 22 về Giant Chasm."
       },
       {
-        "heading": "Đối đầu Zinzolin",
-        "text": "Sau khi hạ rào chắn, bạn đến Frigate Cage nơi Zinzolin tiết lộ sự thật: Team Plasma đã bắt Kyurem và giam nó trên tàu. Bạn và Hugh cùng chiến đấu Zinzolin — ông dùng Cryogonal và Weavile trong khi đồng minh Grunt gửi Scolipede và Watchog. Zinzolin chế giễu Hugh về Purrloin của em gái cậu và tiết lộ họ sẽ sớm dùng DNA Splicers lên Kyurem. Shadow Triad đưa hai bạn rời tàu, và Frigate bay đi."
-      },
-      {
-        "heading": "Sau Frigate",
-        "text": "Bạn và Hugh bị bỏ lại trên bãi biển gần Seaside Cave. Cheren đến và suy ra Frigate đã đến Giant Chasm. Đi Humilau City, rồi Route 22 đến góc tây bắc để tìm lối vào Giant Chasm — khu vực cốt truyện cuối trước Pokémon League."
+        "heading": "Lần lên tàu kế tiếp",
+        "text": "Khi lên tàu lần nữa tại Giant Chasm, White 2 dùng các ô dịch chuyển và công tắc."
       }
     ],
     "references": [
-      "https://www.thonky.com/pokemon-black-2-white-2/plasma-frigate",
-      "https://www.thonky.com/pokemon-black-2-white-2/seaside-cave",
-      "https://www.serebii.net/black2white2/"
+      "https://bulbapedia.bulbagarden.net/wiki/Plasma_Frigate",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3ABlack_2_and_White_2_walkthrough/Section_14",
+      "https://www.youtube.com/watch?v=aPt11BumJFc"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -444,11 +440,11 @@
       },
       {
         "heading": "Marshal — hệ Đấu",
-        "text": "Marshal dùng Pokémon hệ Đấu: Throh, Sawk, Mienshao và Conkeldurr. Hệ Đấu yếu Bay, Siêu năng và Tiên — một Pokémon Siêu năng hoặc Bay mạnh như Garchomp hoặc Salamence xử lý tốt. Coi chừng sức mạnh thô của Conkeldurr."
+        "text": "Marshal dùng Throh, Sawk, Mienshao và Conkeldurr. Trong Thế hệ V, dùng chiêu hệ Bay hoặc Tâm linh để đánh vào điểm yếu hệ Giác đấu. Sawk có Sturdy, vì vậy chuẩn bị đánh thêm một lượt nếu nó còn đầy HP."
       },
       {
         "heading": "Nhà vô địch Iris — chuyên gia Rồng",
-        "text": "Iris, cựu thủ lĩnh Opelucid Gym, là Nhà vô địch — chuyên gia hệ Rồng với Hydreigon, Druddigon, Aggron, Archeops, Lapras và Haxorus cấp 57–59. Đội cô đa dạng gồm Thép, Đá, Nước/Băng và Rồng — mang chiêu phủ cho tất cả. Chiêu Băng tàn phá Rồng của cô, còn Đấu xử lý Thép và Bóng tối xử lý Siêu năng. Đánh bại cô để trở thành Nhà vô địch Unova và vào Hall of Fame."
+        "text": "Iris có Hydreigon, Druddigon, Aggron, Archeops, Lapras và Haxorus. Ở Normal Mode, năm Pokémon đầu cấp 57 và Haxorus cấp 59, cầm Focus Sash. Dùng chiêu Băng trước các Pokémon Rồng và Giác đấu trước Aggron hoặc Lapras. Chừa một đòn kết liễu Haxorus sau khi Focus Sash kích hoạt."
       },
       {
         "heading": "Sau Nhà vô địch",

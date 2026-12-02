@@ -435,12 +435,12 @@
         "text": "Bạn phải bắt Reshiram để đi tiếp - làm nó suy yếu rồi ném Poké Ball là bước bắt buộc của cốt truyện, không phải tùy chọn. Reshiram ở khoảng cấp 50 với áp lực hệ Rồng và Lửa; mang theo đội hình khỏe và nhiều Ultra Ball/Great Ball. Nếu đội hình và PC đầy hoàn toàn, Reshiram sẽ xuất hiện lại trên đỉnh Dragonspiral Tower sau phần credit."
       },
       {
-        "heading": "Đánh bại N",
-        "text": "Với Reshiram về phe bạn, hãy đấu với chính N. Đội của cậu ấy rất mạnh, nên vào trận với sáu Pokémon mạnh nhất và đầy PP. Sau khi N ngã, Ghetsis thực hiện đòn cuối, được Hawk Moth trợ giúp, nhằm xóa bỏ mọi ranh giới giữa con người và Pokémon."
+        "heading": "N và Ghetsis",
+        "text": "N mở trận bằng Zekrom cấp 52. Đội còn có Carracosta, Vanilluxe, Archeops, Zoroark và Klinklang. Zoroark có thể xuất hiện dưới dạng Pokémon khác do Illusion. Sau N, Ghetsis đưa ra Cofagrigus, Bouffalant, Seismitoad, Bisharp, Eelektross và Hydreigon cấp 54. Chuẩn bị chiêu Băng hoặc Giác đấu cho Hydreigon và nhớ Eelektross có Levitate."
       },
       {
-        "heading": "Kết thúc và manh mối hậu game",
-        "text": "Đánh bại Ghetsis chấm dứt mối đe dọa của Team Plasma và phần credit chạy. Về nhà ở Nuvema, Cedric Juniper nâng cấp Pokédex của bạn thành National Dex, cho phép gặp và bắt Pokémon mọi vùng. Sau đó Looker - giả dạng mẹ bạn - chiêu mộ bạn đi truy tìm nốt Six Sages, và đông Unova mở ra."
+        "heading": "Sau trận cuối",
+        "text": "Đánh bại Ghetsis để đến phần kết. Khi quay lại Nuvema Town, nhận nâng cấp National Pokédex từ Cedric Juniper và nghe yêu cầu tìm sáu Sage từ Looker."
       },
       {
         "heading": "Danh sách kiểm tra",
@@ -450,7 +450,8 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
       "https://bulbapedia.bulbagarden.net/wiki/Light_Stone",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+      "https://www.youtube.com/watch?v=6bJSKEimrB8"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [
@@ -509,34 +510,35 @@
     "gameVersion": "black",
     "language": "vi",
     "order": 13,
-    "chapterTitle": "HM Guide & Tiến hóa đặc thù Unova",
-    "description": "Tất cả HM trong Pokémon Black - Cut, Fly, Surf, Strength, Waterfall, Rock Smash, Defog và Flash - cùng các phương thức tiến hóa qua trao đổi, tình bạn và vị trí.",
+    "chapterTitle": "Sáu HM và tiến hóa đặc biệt ở Unova",
+    "description": "Tìm các HM gốc của Black và White, kiểm cách gỡ chiêu và chuẩn bị những tiến hóa đặc biệt.",
     "sections": [
       {
-        "heading": "Tám HM",
-        "text": "Unova có tám HM: Cut, Fly, Surf, Strength, Waterfall, Rock Smash, Defog và Flash. Chúng được trao ở các điểm cố định trong cốt truyện chứ không bán - Cut sớm ở Striaton, Strength trong một ngôi nhà ở Nimbasa phía bắc Battle Institute, Waterfall trên Route 18, còn lại rải rác ở các route cuối và hậu game. Sau khi có, dạy từ menu đội hình."
+        "heading": "Cut, Fly và Surf",
+        "text": "Fennel cho HM01 Cut ở Striaton sau Trio Badge. Phải dùng Cut trên cây ở Dreamyard để tiếp tục cốt truyện. Bianca cho HM02 Fly sau trận đấu tại lối ra phía tây của Driftveil. Alder cho HM03 Surf sau trận với Cheren ở Route 7 trước Twist Mountain."
       },
       {
-        "heading": "Mỗi HM mở gì",
-        "text": "Cut cắt cây nhỏ chặn đường và item ball. Rock Smash phá đá nứt để lấy item và đường tắt. Surf băng qua nhiều sông và biển ở đông Unova. Waterfall leo thác trên Route 14 và 18. Strength đẩy tảng đá nặng. Defog xóa sương mù trong hang động như tầng dưới Mistralton Cave. Flash soi khu vực tối, còn Fly cho phép dịch chuyển nhanh giữa các thị trấn đã ghé."
+        "heading": "Strength, Waterfall và Dive",
+        "text": "Lấy HM04 Strength từ người trong nhà ở Nimbasa. Nhặt HM05 Waterfall trên Route 18 và lấy HM06 Dive ở Undella Town để khám phá Abyssal Ruins. Nếu cần gỡ HM đã dạy, gặp Move Deleter tại Mistralton City."
       },
       {
-        "heading": "Tiến hóa qua trao đổi vẫn còn",
-        "text": "Gen V vẫn yêu cầu trao đổi cho nhiều tiến hóa: Slowpoke thành Slowking, Seadra thành Kingdra, Clamperl thành Huntail hoặc Gorebyss, Porygon thành Porygon2 rồi Porygon-Z, cùng các dòng Electabuzz, Magmar, Rhydon, Chansey và Gurdurr trong số khác. Hãy lên kế hoạch giao dịch NPC hoặc Entralink - đây cũng là cách có các tiến hóa độc quyền phiên bản như dòng Solosis và Gothita."
+        "heading": "Các chiêu ngoài danh sách HM",
+        "text": "Flash là TM70 và có thể chiếu sáng hang tối. Rock Smash là TM94 và không thay thế Strength trong các câu đố đá. Black và White có sáu HM."
       },
       {
-        "heading": "Tiến hóa theo vị trí và đặc biệt",
-        "text": "Chargestone Cave cho Magneton tiến hóa thành Magnezone và Nosepass thành Probopass chỉ cần lên cấp bên trong. Moss Rock ở Pinwheel Forest biến Eevee thành Leafeon, còn Ice Rock ở đáy Twist Mountain biến Eevee thành Glaceon. Feebas tiến hóa đơn giản bằng lên cấp - yêu cầu 'vẻ đẹp' cũ đã bị bỏ. Rotom có thể đổi form ở các địa điểm nhiễm Plasma trong Unova."
+        "heading": "Tiến hóa khi trao đổi",
+        "text": "Đổi Boldore để tiến hóa thành Gigalith, Gurdurr thành Conkeldurr. Đổi Karrablast trực tiếp lấy Shelmet để cả hai tiến hóa. Feebas tiến hóa khi được trao đổi trong lúc cầm Prism Scale. Slowpoke cầm King’s Rock tiến hóa thành Slowking khi trao đổi."
       },
       {
-        "heading": "Tình bạn và cấp độ",
-        "text": "Tiến hóa theo tình bạn vẫn hoạt động: giữ các Pokémon như Riolu, Budew, Chansey hay Snorlax vui vẻ bằng đi bộ, chiến đấu và berry. Tiến hóa theo cấp và đá không đổi. Kiểm tra phương thức tiến hóa của từng Pokémon trong Pokédex - Unova không có hệ thống move tutor, nên các chiêu như Iron Tail hay Dragon Pulse đến từ TM."
+        "heading": "Tiến hóa tại địa điểm",
+        "text": "Tăng cấp Magneton hoặc Nosepass trong Chargestone Cave. Tăng cấp Eevee gần Moss Rock ở Pinwheel Forest để được Leafeon hoặc gần Ice Rock ở Twist Mountain để được Glaceon."
       }
     ],
     "references": [
-      "https://www.psypokes.com/bw/evolution.php",
-      "https://poketools.com/how-to-evolve/eevee",
-      "https://strategywiki.org/wiki/Pok%C3%A9mon_Black_and_White/Nimbasa_City"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_%28Generation_V%29",
+      "https://bulbapedia.bulbagarden.net/wiki/Hidden_Machine",
+      "https://www.dittobase.com/black-white/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/Evolution"
     ],
     "verifiedOn": "2026-12-02"
   },

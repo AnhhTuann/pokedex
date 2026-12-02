@@ -335,33 +335,29 @@
     "language": "en",
     "order": 10,
     "chapterTitle": "Storming the Plasma Frigate",
-    "description": "Board the Neo Team Plasma airship with Hugh, solve the randomized password doors, battle Colress and Zinzolin, and sail toward Giant Chasm.",
+    "description": "Board the Plasma Frigate near Seaside Cave after defeating Marlon, lower its barrier and find the way to Giant Chasm.",
     "sections": [
       {
-        "heading": "Story Setup",
-        "text": "After the Wave Badge, Neo Team Plasma resurfaces. Hugh and a small crew board the Plasma Frigate — Team Plasma's massive flying battleship — to stop them before they reach their goal. This is the story's climax: the ship sails across Unova while you fight through its decks."
+        "heading": "Reach the beach",
+        "text": "From Humilau, reach Seaside Cave via Route 21. Use the Colress Machine on the Crustle blocking the exit to reach the beach. Meet Hugh and board after Marlon helps lower the gangway."
       },
       {
-        "heading": "Password Doors",
-        "text": "Many doors on the Frigate are locked behind passwords that are randomized for every save file — copying a password from the internet will not work. Instead, talk to the Plasma grunts you defeat: each one gives a hint about the current password. Collect hints and enter the answer at the doors as you go."
+        "heading": "Lower the barrier",
+        "text": "In Black 2, the Seaside Cave visit uses warp panels. Take the top-left panel in the northwest, east and southwest rooms and the bottom-right panel in the southeast room. Activate all four switches, then warp to the command center."
       },
       {
-        "heading": "Battles Aboard",
-        "text": "Expect scripted battles with Plasma executives as you push deeper: Colress (the former scientist) and Zinzolin (leader of the new Neo Team Plasma) both fight you on the ship. TM67 Retaliate is found aboard. Stock up on healing items — the Frigate has long stretches without a Pokémon Center."
+        "heading": "Zinzolin and Giant Chasm",
+        "text": "Beyond the barrier, join Hugh in a Double Battle against Zinzolin and a Plasma Grunt. Afterward, the Shadow Triad removes you from the ship. Speak to Cheren and go through Humilau and Route 22 toward Giant Chasm."
       },
       {
-        "heading": "The Voyage to Giant Chasm",
-        "text": "As the Frigate crosses the region, the story reveals what Neo Team Plasma wants: to use the dragon Pokémon Kyurem as part of their plan involving the plasma researcher N. The ship eventually docks at Giant Chasm, a forested crater in the mountains that becomes the stage for the final confrontation."
-      },
-      {
-        "heading": "What Unlocks Next",
-        "text": "At Giant Chasm you fight through Plasma forces in the forest, face Kyurem itself, then N, and finally the mastermind Ghetsis. Winning opens Route 23 and Victory Road — the final road to the Pokémon League."
+        "heading": "The next boarding",
+        "text": "When you reboard at Giant Chasm, Black 2 uses a Plasma Card and password instead. Collect the card and hints in the lower rooms."
       }
     ],
     "references": [
-      "https://pokemonblack2.org/walkthrough/humilau-city/",
-      "https://www.serebii.net/black2white2/gyms.shtml",
-      "https://www.thonky.com/pokemon-black-2-white-2/"
+      "https://bulbapedia.bulbagarden.net/wiki/Plasma_Frigate",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3ABlack_2_and_White_2_walkthrough/Section_14",
+      "https://www.youtube.com/watch?v=aPt11BumJFc"
     ],
     "verifiedOn": "2026-12-02"
   },

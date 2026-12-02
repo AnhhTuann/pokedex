@@ -55,11 +55,11 @@
       },
       {
         "heading": "Choosing your partner",
-        "text": "After the trial you pick one of your caught Pokémon as your first partner — the species you choose matters little mechanically, but it will be the face of your team for the opening hours. Report back to Cyllene to confirm your place with the Galaxy Team and receive your first Survey Corps rank."
+        "text": "Before leaving Jubilife Village for the entry trial, choose one of Professor Laventon’s three Pokémon as your first partner: Rowlet, Cyndaquil, or Oshawott. Then catch a Bidoof, Starly, and Shinx in the Obsidian Fieldlands to complete the trial; those three catches are separate from your chosen partner."
       },
       {
         "heading": "Survey Corps ranks and time",
-        "text": "Hisui runs on a day/night cycle with changing weather, and many activities are time-sensitive. Your Survey Corps rank is your progression meter: completing Pokédex research and main missions raises your star rank, which unlocks new crafting recipes, new areas of the region, and eventually the next zone. Treat rank-ups as milestones — they gate the story rather than raw levels."
+        "text": "Pokédex Research Levels run from 0 to 10. Completing research tasks earns Research Points; report your findings to Laventon, then speak with Cyllene when you have enough points to receive a Survey Corps star rank. Missions do not directly award star ranks. Higher ranks unlock rewards, obedience thresholds, and story-zone access."
       },
       {
         "heading": "Getting around Hisui",
@@ -125,11 +125,11 @@
     "sections": [
       {
         "heading": "Fieldwork begins",
-        "text": "With the basics mastered, the Galaxy Team assigns you fieldwork across the Obsidian Fieldlands, Hisui's first zone. These missions send you to specific landmarks: honing a sharp edge at Whetstone Hill, excavating a buried relic at the Dig Site, pushing through Grandtree Arena, investigating disturbances at Gapejaw Bog, and reporting on conditions around the Aeon Volcano. Follow the markers, photograph what the Galaxy Team asks for, and return to base camp to report."
+        "text": "Fieldwork teaches you to complete Pokédex research tasks in the Obsidian Fieldlands: catch Pokémon, observe their behavior, and fulfill species-specific objectives. There are no camera or photo-assignment missions at Whetstone Hill, the Dig Site, Grandtree Arena, Gapejaw Bog, or an “Aeon Volcano.” Report completed research to Laventon to earn Research Points."
       },
       {
         "heading": "Learning to observe",
-        "text": "Fieldwork doubles as research training. The Galaxy Team wants photos and observations, not just captures — use the camera to document Pokémon behaviors and environments. Watching a species perform its signature move, eat, or interact with others often completes research tasks faster than battling. Take the Poké Ball camera out often; it is one of the game's most underrated tools."
+        "text": "Research tasks are listed in the Pokédex and can include catching a species, seeing it use a move, or observing other behaviors. Complete the listed objectives and report your findings to Laventon; Legends: Arceus has no Poké Ball camera or photo-documentation system."
       },
       {
         "heading": "Alpha Pokémon and outbreaks",
@@ -141,7 +141,7 @@
       },
       {
         "heading": "Reaching the first survey star",
-        "text": "Your survey star rank is calculated from completed Pokédex research. Finishing fieldwork plus research on common fieldlands species should push you toward your first rank-up. Rank-ups reward you with new recipes and items, and the Galaxy Team will eventually send you beyond the fieldlands — the Crimson Mirelands becomes accessible as your rank grows."
+        "text": "Your first Survey Corps star comes from earning enough Research Points through Pokédex tasks and reporting them to Cyllene. Completing a main mission or doing generic fieldwork alone does not grant a star. Reach the required point total and report to Cyllene; then continue through the intervening story missions until the Crimson Mirelands access mission."
       },
       {
         "heading": "Checklist and what unlocks next",
@@ -258,7 +258,7 @@
       },
       {
         "heading": "Space-time distortions go live",
-        "text": "With two nobles calm, space-time distortions — shimmering rifts that spawn across Hisui — become reliably available. Entering one warps you to an anomalous version of a region filled with rare items and Pokémon that cannot be found elsewhere, including Unown and later some legendary species. Distortions also spawn Alpha Pokémon and are dangerous: enemies inside hit harder, so enter prepared."
+        "text": "Space-time distortions can begin appearing after Mission 7, “The Frenzy of the Lord of the Woods”; they are not gated behind calming two nobles. Watch for the field notification and distortion forming, then enter before it closes to find its special Pokémon and items. Unown are not distortion-exclusive; they are scattered at fixed locations across Hisui."
       },
       {
         "heading": "Requests and preparation",
@@ -301,7 +301,7 @@
       },
       {
         "heading": "The rescued Growlithe",
-        "text": "A pivotal story beat: the Miss Fortunes kidnap a Hisuian Growlithe pup. Its father — a noble Arcanine — charges to the rescue, and in the chaos evolves into its noble form. Warden Palina, who nursed the pup, is devastated. What follows is the setup for the next frenzied noble: the space-time rift's lightning strikes the evolved Arcanine, sending the Lord of the Isles into frenzy at the Molten Arena."
+        "text": "The Miss Fortune sisters kidnap a Hisuian Growlithe pup. Its older brother—the new Lord Arcanine and son of the previous Lord, who died saving the pup from drowning—evolves while protecting it. Rift lightning then strikes the newly evolved Arcanine and drives it into a frenzy at Molten Arena."
       },
       {
         "heading": "Checklist and what unlocks next",
@@ -375,7 +375,7 @@
       },
       {
         "heading": "The Lord of the Hollow",
-        "text": "The fourth noble crisis centers on Hisuian Electrode — the Lord of the Hollow — driven frenzied at Moonview Arena. Warden Melli, tasked by Diamond Clan leader Adaman, helps craft balms for the battle. Electrode is an Electric-type: its speed and discharge attacks make it chaotic, so prioritize speed control and burst damage in the weakening phase."
+        "text": "The fourth noble crisis centers on Hisuian Electrode, the Lord of the Hollow, at Moonview Arena. Warden Melli helps prepare balms. Hisuian Electrode is Electric/Grass-type, not pure Electric; account for both types when planning Pokémon matchups."
       },
       {
         "heading": "Battle and balm at Moonview Arena",
@@ -414,7 +414,7 @@
       },
       {
         "heading": "Avalugg's frenzy",
-        "text": "The final noble crisis: Hisuian Avalugg — the Lord of the Tundra — stirs at the Icepeak Arena. Warden Gaeric is initially reluctant, arguing the massive Ice/Ground-type has hurt no one, but agrees once he understands the frenzy must end. Avalugg is the largest noble in the game — several times a normal Avalugg's size — and hits with devastating Ice attacks."
+        "text": "The final noble crisis takes place at Icepeak Arena. Warden Gaeric initially resists quelling Hisuian Avalugg, but agrees once he understands the danger. Hisuian Avalugg is Ice/Rock-type, not Ice/Ground; plan around its actual weaknesses, including Fighting, Steel, Water, Grass, and Ground."
       },
       {
         "heading": "The final balm battle",
@@ -445,23 +445,23 @@
     "sections": [
       {
         "heading": "Sudden Changes",
-        "text": "After Avalugg falls calm, the mission 'Sudden Changes' signals that the endgame is near. The Galaxy Team learns that Volo — the Aether Foundation executive who has shadowed your survey — is preparing something at Mount Coronet. Rumors of the space-time rift deepen, and the clans mobilize. Prepare your strongest party: what follows is the game's climax."
+        "text": "After Avalugg is calmed, return to Jubilife Village and report to Commander Kamado. The space-time crisis leads to your banishment and then to the lake trials; Volo is not revealed as the endgame villain here. The Volo and Giratina confrontation belongs to the postgame Plate quest."
       },
       {
         "heading": "The Trials of the Lakes",
-        "text": "Three missions test you at Lake Verity, Lake Valor, and Lake Acuity — each guarded by a powerful trial opponent tied to the lake's element. These battles are mandatory and level with your progress, so enter with a full, healed party and your best team. Between trials, explore the surrounding ruins; the lakes are also tied to the ancient history the story has been hinting at."
+        "text": "After your banishment, the lake trials begin as separate missions: Verity (Mesprit), Valor (Azelf), then Acuity (Uxie). Each cavern has its own encounter and trial; these are not three elemental boss battles. Complete all three trials to obtain the lake guardians’ materials needed to forge the Red Chain."
       },
       {
         "heading": "The Red Chain and the Ancient Retreat",
-        "text": "Following the Red Chain — a trail of disturbances linked to space-time distortions — leads you through Hisui's wildest areas to the Ancient Retreat, an old sanctuary where you meet Cogita, a being tied to the region's legends. Cogita explains the lore behind Arceus, the ten companions, and the rift, framing the final confrontation and the post-game questline that follows."
+        "text": "Bring Mesprit’s Plume, Azelf’s Fang, and Uxie’s Claw from the lake trials to Cogita at the Ancient Retreat. These materials are used to forge the Red Chain. The Red Chain is not a trail to follow through the regions; after it is made, return to Jubilife and continue the Temple of Sinnoh mission."
       },
       {
         "heading": "Choosing your clan at the summit",
-        "text": "The ascent of Mount Coronet forces a choice: you align with either the Diamond Clan or the Pearl Clan — Hisui's two factions — and their leader joins your push to the summit. This choice matters: it determines which of the creation deities, Dialga or Palkia, you face first, and in what form. Both paths converge at the rift, but the battles and the order of events differ."
+        "text": "At the Temple of Sinnoh, choose whether Adaman or Irida accompanies you. This choice determines which of Dialga or Palkia you encounter first; it does not make you join an entire clan or change the overall mission sequence."
       },
       {
         "heading": "Volo and the Origin Ball",
-        "text": "At the summit the truth emerges: Volo has been channeling the space-time rift through an artifact called the Origin Ball, catching and empowering Pokémon — including attempts on the legendary beasts. The climax involves battle after battle as the rift destabilizes, and you must stop Volo's scheme while the deities Dialga and Palkia collide in their Origin forms."
+        "text": "The main-story Temple climax is not a battle against Volo. Use the Red Chain to catch the first almighty Sinnoh; after it is caught, the counterpart appears. In the next mission, obtain Origin Ore and use it to create the Origin Ball for the second legendary encounter. Volo’s reveal, six-Pokémon battle, Giratina battles, and final Plate are postgame events in the Plate quest."
       },
       {
         "heading": "Checklist and what unlocks next",
@@ -479,38 +479,29 @@
     "gameVersion": "legends-arceus",
     "language": "en",
     "order": 13,
-    "chapterTitle": "Chapter 13: Temple of Sinnoh and the Festival",
-    "description": "Reach the Temple of Sinnoh, settle the Origin Ball and Volo's fate, witness the Banishment, celebrate at the Great Festival in Jubilife, and roll the credits into post-game Hisui.",
+    "chapterTitle": "Chapter 13: Temple of Sinnoh and the Origin Ball",
+    "description": "Clear Missions 17–18, catch Dialga and Palkia in the order set by your ally, and open the post-game.",
     "sections": [
       {
-        "heading": "The Temple of Sinnoh",
-        "text": "The story's final missions take you to the Temple of Sinnoh at Mount Coronet's summit — a sacred site tied to the creation deities and Arceus itself. Here the Origin Ball's role resolves: the second of Dialga or Palkia is recovered, the rift's threat is contained, and the deities' true nature is revealed through battles and story scenes."
+        "heading": "At the Temple of Sinnoh",
+        "text": "Ascend Mount Coronet and confront Commander Kamado at the temple. Bring Poké Balls and catch the first legendary. If you chose Adaman at the Ancient Retreat, you catch Dialga first. If you chose Irida, you catch Palkia first."
       },
       {
-        "heading": "Defeating Volo",
-        "text": "Volo's endgame plays out in the temple — his plans for the Origin Ball and the deities come to a head in battle. Defeat his team, recover what was stolen, and watch the consequences land: Volo is banished from Hisui, removed from the region he tried to conquer. This 'Banishment' closes the main villain arc and returns power to the Galaxy Team and the clans."
+        "heading": "The Origin Ball",
+        "text": "Retreat after the second legendary appears. Follow Mission 18 into the Primeval Grotto, defeat the Miss Fortune sisters to get Origin Ore, and report to Professor Laventon so the Origin Ball can be made. Prepare for the return to the temple."
       },
       {
-        "heading": "The Great Festival",
-        "text": "After the climax, Jubilife hosts the Great Festival — a celebration marking the Galaxy Team's survey and Hisui's return to calm. Story scenes wrap up the threads: the nobles at peace, the ride mounts accepted, the clans reconciled, and Professor Laventon's research vindicated. The festival also unlocks the game's post-story free-roam state."
-      },
-      {
-        "heading": "The credits and open Hisui",
-        "text": "The credits roll, but Hisui remains fully open. Returning to the field reveals how much the game has grown: space-time distortions now spawn regularly, mass outbreaks intensify, and new missions and Requests appear. The story is over, but the Pokédex is not — Hisui's 242-species regional dex still has entries to complete, and the true endgame waits for those who finish it."
+        "heading": "Quell the second legendary",
+        "text": "Bring the legendary you caught in your party. Use dodges to avoid the Origin Forme boss’s attacks and throw balms during openings. The Origin Ball catches the boss in the story sequence. The credits close the space-time rift story."
       },
       {
         "heading": "First steps after the credits",
-        "text": "Talk to Captain Cyllene at Galaxy Hall, then visit Professor Laventon — he has new dialogue and, once the credits are done, will hand you the starter Pokémon you did not choose at the game's start, so you can complete the trio without trading. Check your quest log: post-game missions involving plates, the Turnback Cave, and the forces of nature now appear."
-      },
-      {
-        "heading": "Checklist and what unlocks next",
-        "text": "Checklist: finish the Temple of Sinnoh missions, defeat Volo, witness the Banishment and Great Festival, and collect your second starter from Laventon. Next chapter covers the post-game: space-time distortion legendaries, Giratina, Enamorus, and the final Arceus encounter."
+        "text": "Return to Jubilife Village and talk to Laventon for both starter Pokémon you did not choose. Continue to A New Day Dawns and The Researcher of Myths. The plate search and Volo’s battle come after this ending."
       }
     ],
     "references": [
-      "https://samurai-gamers.com/pokemon-legends-arceus/post-game-unlockables-24/",
-      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+      "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
+      "https://www.serebii.net/legendsarceus/missions.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -518,38 +509,30 @@
     "gameVersion": "legends-arceus",
     "language": "en",
     "order": 14,
-    "chapterTitle": "Chapter 14: Post-Game — Distortions and the Legends",
-    "description": "After the credits, hunt space-time distortion legendaries (Uxie, Azelf, Mesprit, Heatran, Cresselia, Regigigas, Tornadus, Thundurus, Landorus), recover Giratina at the Turnback Cave, summon Enamorus, and finally face Arceus.",
+    "chapterTitle": "Chapter 14: Plates, Giratina, and Arceus",
+    "description": "Find the plates, defeat Volo, complete the Giratina and Enamorus requests, and meet Arceus.",
     "sections": [
       {
-        "heading": "Post-game missions unlock",
-        "text": "Beating the main story unlocks a full post-game mission chain. Space-time distortions now reliably spawn legendaries of other eras — Uxie, Azelf, and Mesprit; Heatran; Cresselia; Regigigas; and the Forces of Nature trio Tornadus, Thundurus, and Landorus — usually at high levels. These battles are mandatory story steps toward the final deity, so expect serious fights."
+        "heading": "Plate missions",
+        "text": "In The Researcher of Myths, work with Volo and Cogita. Follow Cogita’s leads to the three lakes for the lake guardians, Firespit Island for Heatran, Moonview Arena for Cresselia, Snowpoint Temple for Regigigas, and Prelude Beach for a rematch with Kamado. These are fixed encounters tied to missions."
       },
       {
-        "heading": "Seeking the plates",
-        "text": "A post-game missionline sends you recovering plates across Hisui — at the lakes, Firespit Island, Moonview Arena, the Snowpoint Temple, the beachside, and finally the last plate. These plate quests tie into Giratina's storyline and lead back toward Mount Coronet, where Volo's lingering threat must be settled before the final act."
+        "heading": "Volo and Giratina",
+        "text": "After collecting the remaining plates, go to the Temple of Sinnoh for Mission 26. Prepare for Volo’s six Pokémon and Giratina’s two forms in consecutive fights. Afterward, follow Request 91 to catch Giratina separately in Turnback Cave in the Cobalt Coastlands."
       },
       {
-        "heading": "Giratina at the Turnback Cave",
-        "text": "After the plate quests and a return to Mount Coronet, the Request 'On the Trail of Giratina' sends you to the Turnback Cave in the Cobalt Coastlands. Giratina appears in its Origin Forme — the very being behind the space-time rift that drove Hisui's nobles to frenzy. Defeat and catch it to claim the Griseous Core, which lets Giratina change between its two forms."
+        "heading": "Incarnate Forces of Hisui",
+        "text": "For Request 94, seek Tornadus in the Alabaster Icelands during a blizzard, Thundurus in the Cobalt Coastlands during a thunderstorm, and Landorus on Ramanas Island in the Obsidian Fieldlands. Show Cogita all three entries at research level 10, then seek Enamorus at Scarlet Bog in the Crimson Mirelands."
       },
       {
-        "heading": "Enamorus in the Scarlet Bog",
-        "text": "The Request 'Incarnate Forces of Hisui' requires showing Cogita at the Ancient Retreat the completed Pokédex entries of Tornadus, Thundurus, and Landorus. Once proven, Enamorus — the Mythical 'incarnation of knowledge' — appears in the Scarlet Bog of the Crimson Mirelands. This is a true Mythical encounter and a long-term completion goal."
-      },
-      {
-        "heading": "Arceus: the final encounter",
-        "text": "The ultimate post-game mission, 'The Deified Pokémon', requires a nearly complete Pokédex: catch every species except Arceus itself and a handful of unobtainable Mythicals (Darkrai and Shaymin cannot be obtained in this game). Once your Pokédex is full, return to the Temple of Sinnoh, play the Azure Flute, and face Arceus in a high-level battle at its dais. Defeating it completes the game's true ending — and unlocks the Legendary Plate, letting Arceus change type."
-      },
-      {
-        "heading": "Checklist and what unlocks next",
-        "text": "Checklist: complete the distortion legendaries, finish the plate quests, catch Giratina and Enamorus, and complete the Pokédex to face Arceus. With the story fully closed, the remaining content is the free Daybreak in Hisui update, hundreds of Requests, and completionist goals — covered next."
+        "heading": "The Deified Pokémon",
+        "text": "Catch every required species before playing the Azure Flute at the Temple of Sinnoh. Arceus does not require research level 10 for each species, and Manaphy, Phione, Shaymin, and Darkrai are optional for this encounter. Shaymin and Darkrai can be obtained through separate save-data bonus requests. Win the Arceus encounter to receive Arceus and the Legend Plate."
       }
     ],
     "references": [
-      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
-      "https://samurai-gamers.com/pokemon-legends-arceus/post-game-unlockables-24/",
-      "https://bulbapedia.bulbagarden.net/wiki/Space-time_distortion"
+      "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
+      "https://legends.arceus.pokemon.com/en-us/shop/bonus-3/",
+      "https://www.serebii.net/legendsarceus/missions.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -558,37 +541,28 @@
     "language": "en",
     "order": 15,
     "chapterTitle": "Chapter 15: Daybreak in Hisui and More Requests",
-    "description": "The free Daybreak in Hisui update adds a post-game story with Mai and Munchlax, massive mass outbreaks, a raised level cap, and dozens of new Requests — plus noble rematches at level 70.",
+    "description": "Follow Mai and Munchlax through the Daybreak requests, survey massive mass outbreaks, and unlock new challenges.",
     "sections": [
       {
-        "heading": "What Daybreak added",
-        "text": "The 'Daybreak in Hisui' free update (released after launch) expanded the post-game substantially. It adds a new story missionline — 'The Researcher of Myths' — in which Mai of the Diamond Clan and her partner Munchlax investigate mysterious phenomena sweeping Hisui. Completing main-story content is the gateway to this update's quests."
+        "heading": "A New Anomaly",
+        "text": "With Daybreak installed and the credits complete, meet Mai at Heights Camp in the Obsidian Fieldlands to start Request 95. Investigate Munchlax’s unusual behavior and follow the request chain across Hisui. The Researcher of Myths is a separate base-game mission."
       },
       {
         "heading": "Massive mass outbreaks",
-        "text": "Daybreak introduces massive mass outbreaks: unlike normal outbreaks that gather one species, these events pull many different Pokémon together in one area, often accompanied by rainstorms. They are the update's signature hunting grounds — excellent for completing Pokédex research, finding rare items, and encountering Alpha variants at scale."
+        "text": "When a massive mass outbreak appears, check the region map for outbreak symbols. Feed Munchlax five Aguav Berries when prompted to reveal which species are present. Clear groups by catching or defeating Pokémon, and watch for a second wave. The event can end when the storm clears."
       },
       {
-        "heading": "New Requests and raised level cap",
-        "text": "The update adds roughly two dozen new Requests tied to its story, and raises the level cap so post-game legendaries and rematches hit harder. Many Requests now require the mechanics introduced by Daybreak, so check the Requests board in Jubilife after finishing its missionline."
+        "heading": "Finish the outbreaks and try the challenges",
+        "text": "Follow the regional investigations through Request 101 in the Alabaster Icelands and Request 102, Daybreak. Check Jubilife’s Training Grounds for Path of Solitude and Path of Tenacity challenges. Try the optional noble rematches at their arenas."
       },
       {
-        "heading": "Noble rematches",
-        "text": "Post-game, each warden offers a rematch against their noble Pokémon at its arena — now at level 70 with full effort levels, timed for personal records. These are superb battles for testing your team and a natural bridge between story completion and Pokédex completion."
-      },
-      {
-        "heading": "Filling in the gaps",
-        "text": "Use the update's content to finish what the base game left: complete remaining Pokédex entries (including distortion-only species), hunt Unown forms, and work through Requests you skipped. The day/night cycle and weather still gate some activities, so play across different times."
-      },
-      {
-        "heading": "Checklist and what unlocks next",
-        "text": "Checklist: unlock and progress the Daybreak missionline, survive a massive mass outbreak, attempt at least one noble rematch, and clear new Requests. With post-game content underway, the final push is pure completion — covered in the next chapter."
+        "heading": "Completion checklist",
+        "text": "Clear Request 102 to finish the Daybreak story. Check your log for additional requests and return to outbreaks to collect species or complete research tasks. For another challenge after meeting Arceus, look into Eternal Battle Reverie."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Daybreak",
-      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
-      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon"
+      "https://legends.arceus.pokemon.com/en-us/update/",
+      "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -597,37 +571,26 @@
     "language": "en",
     "order": 16,
     "chapterTitle": "Chapter 16: Completing Hisui — Pokédex, Shinies and 100%",
-    "description": "The completionist endgame: finish all 242 Hisui Pokédex entries to four research stars, collect 28 Unown, earn Spiritomb's 107 wisps, hunt shinies and alphas, and see the game through to 100%.",
+    "description": "Track the 242-species Hisui Pokédex, research milestones, 28 Unown forms, and Spiritomb’s 107 wisps.",
     "sections": [
       {
-        "heading": "The Pokédex finish line",
-        "text": "Hisui's regional Pokédex holds 242 species. Completing every entry to its highest research level is the game's biggest challenge — tasks range from simple catches to obscure actions like using a move in battle or evolving a species. Use the Pokédex's task list as your checklist, and prioritize distortion-only and outbreak-only species early since they are the hardest to schedule."
+        "heading": "Research entries and the Shiny Charm",
+        "text": "Hisui’s Pokédex contains 242 species. Report tasks to Laventon to raise an entry’s research level. Reach level 10 for Arceus and the non-Mythical species, then speak to Cyllene for the Shiny Charm. Phione, Manaphy, Shaymin, and Darkrai are optional for the charm. A Perfect entry is a separate milestone that requires every task for that species."
       },
       {
-        "heading": "Unown and the wisps",
-        "text": "Two famous collectibles remain: the 28 Unown forms (found via the Unown Research Notes, caught by throwing Poké Balls at them — they cannot be battled) and Spiritomb, which requires collecting 107 stray wisps hidden across every zone. Both are tedious but straightforward; the Unown hints are written in Unown script, and the wisps glow at night."
+        "heading": "Unown and Spiritomb",
+        "text": "Use the Unown Research Notes to find the 28 hidden forms and throw Poké Balls at them. For Request 22, collect 107 wisps for Vessa and follow the final objective to the Shrouded Ruins in the Crimson Mirelands to encounter Spiritomb. Wisps are easiest to spot at night."
       },
       {
-        "heading": "Shiny hunting and alphas",
-        "text": "Shiny hunting in Hisui rewards patience: shinies can appear in the wild, in outbreaks, and inside distortions. Mass and massive mass outbreaks are the most efficient shiny farms, especially with the Shiny Charm earned late in completion. Alpha Pokémon — oversized, glowing variants — appear during outbreaks and are superb research and battle targets."
-      },
-      {
-        "heading": "Money, items and quality of life",
-        "text": "Money comes from completed research, Requests, and selling surplus items; it buys vitamins, rare balls, and recipe materials. The Ursaluna ride's treasure radar and the excavation sites are the best ways to find valuable hidden items. Revisit base camps often — they heal your party and unlock fast travel as you discover them."
-      },
-      {
-        "heading": "The 100% checklist",
-        "text": "A full completion means: all Pokédex entries researched, all three starters owned, all legendaries and Mythicals obtained (including Arceus with its Legendary Plate), 28 Unown, Spiritomb's wisps, all Requests cleared, all noble plates and ride plates collected, and ideally a living dex of shinies. Hisui is a survey game — treat completion as the final survey report."
-      },
-      {
-        "heading": "Beyond completion",
-        "text": "After the credits and completion, Hisui remains playable — rematches, outbreaks, and distortions continue indefinitely. There is no 'new game+' in the traditional sense, but a finished save stands as one of the most complete open-world Pokémon experiences on Switch. Congratulations, surveyor — the Hisui region is yours."
+        "heading": "Optional collection work",
+        "text": "Check space-time distortions for species you rarely encounter elsewhere and track mass outbreaks for shiny targets. Use Grit items to raise effort levels for battle challenges. Keep gift, request, and save-data bonus Pokémon on a separate collection checklist."
       }
     ],
     "references": [
-      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
-      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus/Unown_locations"
+      "https://bulbapedia.bulbagarden.net/wiki/Research_task_(Legends:_Arceus)",
+      "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
+      "https://legends.arceus.pokemon.com/en-us/shop/bonus-3/",
+      "https://www.serebii.net/legendsarceus/shinypokemon.shtml"
     ],
     "verifiedOn": "2026-12-02"
   }

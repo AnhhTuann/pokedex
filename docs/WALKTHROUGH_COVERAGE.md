@@ -1,71 +1,63 @@
 # Ma trận walkthrough
 
-Có **795 chương** trong PostgreSQL, gồm **413 vi** và **382 en**. Số chương đã thẩm định thực tế trong đợt này: **0**. Cả 795 chương hiện có cần rà soát, gồm nội dung, link, cơ chế, hậu truyện và độ tương đương bản dịch. Chưa có game nào được đánh dấu hoàn chỉnh.
+## Số liệu đối soát ngày 2026-12-02
 
-Trong 46 phạm vi có 14 phạm vi không có chương ở cả hai ngôn ngữ, gồm sáu game đã xuất hiện trong bộ chọn. Phát hiện sáu dòng trùng vị trí trong cùng game/ngôn ngữ, không thấy tiêu đề trùng hoặc vị trí dưới 1. DLC có hàng riêng theo phạm vi nội dung; chương nhúng vào game cha cần đọc lại để xác nhận. Trạng thái trong bộ chọn được đọc từ reader hiện hành. Không dùng số chương làm bằng chứng về nội dung được bao phủ.
+Có **1224 bản thảo duy nhất** khớp SHA xác minh lịch sử hoặc plan duyệt mới và khớp nội dung preview. Seed gồm **609 vi** và **615 en**. Trong đó **250 bản thảo** được rà soát dữ kiện theo mục tiêu trong đợt này, gồm 44 DLC. Các bản khác giữ bằng chứng từ đợt trước. Phạm vi tổng thể vẫn chờ duyệt thực tế theo từng chương.
 
-| Game / phạm vi | Có bộ chọn | VI | EN | Vị trí/tựa đề trùng hoặc thứ tự ≤ 0 (VI/EN) |
-| --- | --- | ---: | ---: | --- |
-| red | Có | 15 | 15 | 0/0/0 · 0/0/0 |
-| blue | Có | 15 | 15 | 0/0/0 · 0/0/0 |
-| yellow | Có | 15 | 15 | 0/0/0 · 0/0/0 |
-| gold | Có | 17 | 15 | 2/0/0 · 0/0/0 |
-| silver | Có | 17 | 15 | 2/0/0 · 0/0/0 |
-| crystal | Có | 17 | 15 | 2/0/0 · 0/0/0 |
-| ruby | Có | 13 | 5 | 0/0/0 · 0/0/0 |
-| sapphire | Có | 13 | 5 | 0/0/0 · 0/0/0 |
-| emerald | Có | 13 | 4 | 0/0/0 · 0/0/0 |
-| firered | Có | 15 | 15 | 0/0/0 · 0/0/0 |
-| leafgreen | Có | 15 | 15 | 0/0/0 · 0/0/0 |
-| diamond | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| pearl | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| platinum | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| heartgold | Có | 15 | 15 | 0/0/0 · 0/0/0 |
-| soulsilver | Có | 15 | 15 | 0/0/0 · 0/0/0 |
-| black | Có | 17 | 17 | 0/0/0 · 0/0/0 |
-| white | Có | 17 | 17 | 0/0/0 · 0/0/0 |
-| black-2 | Có | 17 | 17 | 0/0/0 · 0/0/0 |
-| white-2 | Có | 17 | 17 | 0/0/0 · 0/0/0 |
-| x | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| y | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| omega-ruby | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| alpha-sapphire | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| sun | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| moon | Có | 16 | 16 | 0/0/0 · 0/0/0 |
-| ultra-sun | Có | 0 | 0 | 0/0/0 · 0/0/0 |
-| ultra-moon | Có | 0 | 0 | 0/0/0 · 0/0/0 |
-| lets-go-pikachu | Có | 1 | 1 | 0/0/0 · 0/0/0 |
-| lets-go-eevee | Có | 1 | 1 | 0/0/0 · 0/0/0 |
-| sword | Có | 0 | 0 | 0/0/0 · 0/0/0 |
-| shield | Có | 0 | 0 | 0/0/0 · 0/0/0 |
-| brilliant-diamond | Có | 1 | 1 | 0/0/0 · 0/0/0 |
-| shining-pearl | Có | 1 | 1 | 0/0/0 · 0/0/0 |
-| legends-arceus | Có | 1 | 1 | 0/0/0 · 0/0/0 |
-| scarlet | Có | 0 | 0 | 0/0/0 · 0/0/0 |
-| violet | Có | 0 | 0 | 0/0/0 · 0/0/0 |
-| legends-za | Có | 1 | 1 | 0/0/0 · 0/0/0 |
-| green | Chưa | 0 | 0 | 0/0/0 · 0/0/0 |
-| blue-japan | Chưa | 0 | 0 | 0/0/0 · 0/0/0 |
-| the-isle-of-armor | Chưa | 0 | 0 | 0/0/0 · 0/0/0 |
-| the-crown-tundra | Chưa | 0 | 0 | 0/0/0 · 0/0/0 |
-| the-teal-mask | Chưa | 0 | 0 | 0/0/0 · 0/0/0 |
-| the-indigo-disk | Chưa | 0 | 0 | 0/0/0 · 0/0/0 |
-| mochi-mayhem | Chưa | 0 | 0 | 0/0/0 · 0/0/0 |
-| mega-dimension | Chưa | 0 | 0 | 0/0/0 · 0/0/0 |
+Preview có **1236 hàng ở 1230 vị trí**, gồm sáu vị trí tiếng Việt có hai bài gốc. CMS ứng dụng có **795 hàng ở 789 vị trí**, và **0 bản thảo mới** đã xuất bản. Có 783 vị trí đề xuất cập nhật và 441 vị trí đề xuất thêm mới, còn chờ duyệt nội dung và phê duyệt ghi riêng. Sáu vị trí trùng cần quyết định biên tập trước mọi ghi.
 
-## Theo dõi các đợt
+Fast-track ghi 938 lượt trên 29 game. Violet ghi hai lượt cho mỗi vị trí ở cả hai ngôn ngữ, tức 32 lượt lặp. Fast-track có **906 vị trí duy nhất**. Cộng thêm 274 vị trí duy nhất từ các đợt trước cho **1.180 vị trí có bằng chứng lịch sử**. Seed lúc bắt đầu có 1.174 vì thiếu sáu chương mở đầu Gold/Silver/Crystal đã nằm trong plan cũ. Đã khôi phục đúng sáu bản thảo từ plan đó. 44 chương DLC làm tổng hiện tại thành 1224.
 
-| Đợt | Trạng thái | Hạng mục |
-| --- | --- | --- |
-| 1 | Đã kiểm kê, thử ghi cô lập | Snapshot PostgreSQL và PokéAPI, mô tả Ability, WebP, ma trận trò chơi, công cụ lập phương án và import append-only. |
-| 2 | Chưa duyệt | FireRed/LeafGreen, Emerald, Platinum và HeartGold/SoulSilver: lập outline từng bản, đối chiếu Gym, HM, rival, Elite Four, hậu truyện và nội dung độc quyền. Ưu tiên vi rồi en tương đương. |
-| 3 | Chưa duyệt | Generation I–V còn lại: tách Red/Green/Blue Nhật, Crystal và các phần mở rộng hậu truyện; lập bản đồ HM và khác biệt từng phiên bản. |
-| 4 | Chưa duyệt | Generation VI–VII: Gym hoặc trials theo đúng bản, Delta Episode, Ultra và Let’s Go. |
-| 5 | Chưa duyệt | Generation VIII và DLC: Sword/Shield, Isle of Armor, Crown Tundra, BDSP, Arceus và nội dung hậu truyện. |
-| 6 | Chưa duyệt | Generation IX: Scarlet/Violet, hai DLC, epilogue, Z-A và Mega Dimension; phân biệt tuyến đề xuất và điều kiện mở bắt buộc. |
-| 7 | Chưa duyệt | Kiểm toàn bộ dữ kiện, link, thực thể, thứ tự, bản dịch; dry-run theo game/ngôn ngữ, thử render, rà soát điều kiện nhập. |
+| Game hoặc DLC | Seed vi / en | Preview khớp seed vi / en | Số hàng CMS vi / en | Chờ duyệt cập nhật vi / en | Chờ duyệt thêm vi / en |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| alpha-sapphire | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| black-2 | 17 / 17 | 17 / 17 | 17 / 17 | 17 / 17 | 0 / 0 |
+| black | 17 / 17 | 17 / 17 | 17 / 17 | 17 / 17 | 0 / 0 |
+| blue | 15 / 15 | 15 / 15 | 15 / 15 | 15 / 15 | 0 / 0 |
+| brilliant-diamond | 16 / 16 | 16 / 16 | 1 / 1 | 1 / 1 | 15 / 15 |
+| crystal | 13 / 15 | 13 / 15 | 17 / 15 | 13 / 15 | 0 / 0 |
+| diamond | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| emerald | 13 / 13 | 13 / 13 | 13 / 4 | 13 / 4 | 0 / 9 |
+| firered | 15 / 15 | 15 / 15 | 15 / 15 | 15 / 15 | 0 / 0 |
+| gold | 13 / 15 | 13 / 15 | 17 / 15 | 13 / 15 | 0 / 0 |
+| heartgold | 15 / 15 | 15 / 15 | 15 / 15 | 15 / 15 | 0 / 0 |
+| leafgreen | 15 / 15 | 15 / 15 | 15 / 15 | 15 / 15 | 0 / 0 |
+| legends-arceus | 16 / 16 | 16 / 16 | 1 / 1 | 1 / 1 | 15 / 15 |
+| legends-za-mega-dimension | 4 / 4 | 4 / 4 | 0 / 0 | 0 / 0 | 4 / 4 |
+| legends-za | 16 / 16 | 16 / 16 | 1 / 1 | 1 / 1 | 15 / 15 |
+| lets-go-eevee | 16 / 16 | 16 / 16 | 1 / 1 | 1 / 1 | 15 / 15 |
+| lets-go-pikachu | 16 / 16 | 16 / 16 | 1 / 1 | 1 / 1 | 15 / 15 |
+| moon | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| omega-ruby | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| pearl | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| platinum | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| red | 15 / 15 | 15 / 15 | 15 / 15 | 15 / 15 | 0 / 0 |
+| ruby | 13 / 13 | 13 / 13 | 13 / 5 | 13 / 5 | 0 / 8 |
+| sapphire | 13 / 13 | 13 / 13 | 13 / 5 | 13 / 5 | 0 / 8 |
+| scarlet-violet-indigo-disk | 4 / 4 | 4 / 4 | 0 / 0 | 0 / 0 | 4 / 4 |
+| scarlet-violet-mochi-mayhem | 2 / 2 | 2 / 2 | 0 / 0 | 0 / 0 | 2 / 2 |
+| scarlet-violet-teal-mask | 3 / 3 | 3 / 3 | 0 / 0 | 0 / 0 | 3 / 3 |
+| scarlet | 16 / 16 | 16 / 16 | 0 / 0 | 0 / 0 | 16 / 16 |
+| shield | 16 / 16 | 16 / 16 | 0 / 0 | 0 / 0 | 16 / 16 |
+| shining-pearl | 16 / 16 | 16 / 16 | 1 / 1 | 1 / 1 | 15 / 15 |
+| silver | 13 / 15 | 13 / 15 | 17 / 15 | 13 / 15 | 0 / 0 |
+| soulsilver | 15 / 15 | 15 / 15 | 15 / 15 | 15 / 15 | 0 / 0 |
+| sun | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| sword-shield-crown-tundra | 5 / 5 | 5 / 5 | 0 / 0 | 0 / 0 | 5 / 5 |
+| sword-shield-isle-of-armor | 4 / 4 | 4 / 4 | 0 / 0 | 0 / 0 | 4 / 4 |
+| sword | 16 / 16 | 16 / 16 | 0 / 0 | 0 / 0 | 16 / 16 |
+| ultra-moon | 16 / 16 | 16 / 16 | 0 / 0 | 0 / 0 | 16 / 16 |
+| ultra-sun | 16 / 16 | 16 / 16 | 0 / 0 | 0 / 0 | 16 / 16 |
+| violet | 16 / 16 | 16 / 16 | 0 / 0 | 0 / 0 | 16 / 16 |
+| white-2 | 17 / 17 | 17 / 17 | 17 / 17 | 17 / 17 | 0 / 0 |
+| white | 17 / 17 | 17 / 17 | 17 / 17 | 17 / 17 | 0 / 0 |
+| x | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| y | 16 / 16 | 16 / 16 | 16 / 16 | 16 / 16 | 0 / 0 |
+| yellow | 15 / 15 | 15 / 15 | 15 / 15 | 15 / 15 | 0 / 0 |
 
-Xem [nguồn xác nhận bản phát hành](DATA_SOURCES.md) và [quy trình kiểm duyệt](WALKTHROUGH_CONTENT_GUIDELINES.md).
+Các vị trí vi 12–13 của Gold, Silver và Crystal có bản dịch đề xuất lưu ngoài Git. Seed và preview hiện hành còn chờ chọn bài chính. Mỗi bản dịch có plan xung đột riêng. Hai scope lịch sử `green` và `blue-japan` có 0 chương ở cả hai ngôn ngữ và chưa có trong bộ chọn. Thứ tự đọc Sword 6–9 chờ duyệt một hoán vị giữ ID.
+
+Tệp JSON kiểm tra cuối ghi từng scope, số lỗi kỹ thuật và danh sách bản được duyệt dữ kiện trong đợt này. Bản kê đủ từng vị trí, hash, ID CMS, ID preview, tình trạng dịch, nguồn và biên nhận nằm trong `~/.local/state/pokedex-batch2d-preview/finalization/current-audit.json`. [Báo cáo máy đọc](walkthrough-final-validation.json) · [Xung đột CMS](WALKTHROUGH_CMS_CONFLICTS.md)
 
 ## Batch 2 — sáu game cổ điển
 
@@ -252,5 +244,48 @@ Emerald đạt **26/26 bản thảo**. Batch 3A thêm chín bản en 3–11, c�
 | --- | --- | --- | --- |
 | 1 | New Bark Town, Mystery Egg và trận đối thủ đầu tiên | 260 / 259 | 556 / 555 |
 | 2 | Violet City, Sprout Tower và Falkner | 261 / 262 | 557 / 558 |
+| 3 | Route 32–33, Slowpoke Well, Proton và Bugsy | 263 / 264 | 559 / 560 |
+| 4 | Ilex Forest, Goldenrod và Whitney | 266 / 265 | 562 / 561 |
+| 5 | Sudowoodo, Burned Tower, Surf và Morty | 268 / 267 | 563 / 564 |
 
-Tiếp tục chương **3** ở cả hai bản. [Manifest](batch-2-progress.json)
+| 6 | Olivine Lighthouse, Cianwood, Chuck và Fly | 269 / 270 | 566 / 565 |
+| 7 | Jasmine, Mineral Badge và Lake of Rage | 272 / 271 | 568 / 567 |
+| 8 | Rocket HQ, Whirlpool và Pryce | 274 / 273 | 570 / 569 |
+| 9 | Goldenrod Radio Tower, Ice Path và Clair | 275 / 276 | 572 / 571 |
+| 10 | Kimono Girls, Ho-Oh hoặc Lugia | 277 / 278 | 573 / 574 |
+
+| 11 | Indigo Plateau, Elite Four và Lance | 279 / 280 | 576 / 575 |
+| 12 | Tám Gym Kanto, Mt. Silver và Red | 281 / 282 | 577 / 578 |
+| 13 | HM, vật phẩm và trao đổi | 284 / 283 | 580 / 579 |
+| 14 | Pokémon huyền thoại Johto/Kanto | 285 / 286 | 581 / 582 |
+| 15 | Battle Frontier và tái đấu | 288 / 287 | 583 / 584 |
+
+Batch 3A hoàn tất theo chỉ tiêu bản thảo. Batch 3B bắt đầu với Red, Blue và Yellow ở Pallet Town. [Manifest](batch-2-progress.json)
+
+## Batch 3B — Red, Blue và Yellow
+
+| Chương | Nội dung | Red vi / en | Blue vi / en | Yellow vi / en |
+| --- | --- | --- | --- | --- |
+| 1 | Pallet Town, starter và Oak’s Parcel | 456 / 455 | 101 / 102 | 749 / 750 |
+| 2 | Viridian Forest và Brock | 457 / 458 | 104 / 103 | 752 / 751 |
+| 3 | Mt. Moon; Misty ở Red/Blue, Jessie và James ở Yellow | 459 / 460 | 106 / 105 | 754 / 753 |
+| 4 | Red/Blue Bill, S.S. Anne, Surge; Yellow Bill, quà starter, Misty | 461 / 462 | 108 / 107 | 756 / 755 |
+| 5 | Red/Blue Rock Tunnel và Erika; Yellow S.S. Anne, Surge và Squirtle | 464 / 463 | 109 / 110 | 758 / 757 |
+| 6 | Red/Blue Silph Scope, Pokémon Tower và Snorlax; Yellow Rock Tunnel và Erika | 465 / 466 | 111 / 112 | 760 / 759 |
+| 7 | Red/Blue Safari Zone và Koga; Yellow Silph Scope, Pokémon Tower và Snorlax | 467 / 468 | 114 / 113 | 761 / 762 |
+| 8 | Red/Blue Silph Co. và Sabrina; Yellow Safari Zone và Koga | 469 / 470 | 116 / 115 | 764 / 763 |
+| 9 | Red/Blue Cinnabar và Blaine; Yellow Silph Co. và Sabrina | 472 / 471 | 118 / 117 | 765 / 766 |
+| 10 | Red/Blue Giovanni và Route 22; Yellow Cinnabar và Blaine | 474 / 473 | 119 / 120 | 767 / 768 |
+| 11 | Red/Blue Indigo League; Yellow Giovanni và Route 22 | 476 / 475 | 122 / 121 | 769 / 770 |
+| 12 | Red/Blue chim huyền thoại và Cerulean Cave; Yellow Indigo League | 478 / 477 | 124 / 123 | 771 / 772 |
+| 13 | HM, vật phẩm và trao đổi theo phiên bản | 479 / 480 | 125 / 126 | 773 / 774 |
+| 14 | Pokémon hiếm, chim huyền thoại và Mewtwo | 482 / 481 | 127 / 128 | 776 / 775 |
+| 15 | Hậu truyện Kanto và bằng Pokédex | 483 / 484 | 129 / 130 | 777 / 778 |
+
+## Batch 3B — Gold, Silver và Crystal
+
+| Chương | Nội dung | Gold vi / en | Silver vi / en | Crystal vi / en |
+| --- | --- | --- | --- | --- |
+| 1 | New Bark Town, Route 29–30 và Mystery Egg | 227 / 228 | 523 / 524 | 134 / 133 |
+
+Tiếp tục chương 2, Violet City, Sprout Tower và Falkner. Các vị trí 12 và 13 tiếng Việt của cả ba game có hai ID trong CMS. Đối chiếu phạm vi các bài trùng trước khi lập plan của chúng. [Manifest](batch-2-progress.json)

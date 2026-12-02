@@ -335,33 +335,29 @@
     "language": "vi",
     "order": 10,
     "chapterTitle": "Đột kích tàu chiến Plasma Frigate",
-    "description": "Lên tàu bay Neo Team Plasma cùng Hugh, giải mật mã các cửa ngẫu nhiên, đánh Colress và Zinzolin, rồi theo tàu về hướng Giant Chasm.",
+    "description": "Lên Plasma Frigate gần Seaside Cave sau khi thắng Marlon, giải rào chắn và tìm đường đến Giant Chasm.",
     "sections": [
       {
-        "heading": "Bối cảnh cốt truyện",
-        "text": "Sau Huy hiệu Sóng, Neo Team Plasma tái xuất. Hugh và một nhóm nhỏ lên Plasma Frigate — thiết giáp hạm bay khổng lồ của Team Plasma — để ngăn chúng trước khi đạt mục tiêu. Đây là cao trào của cốt truyện: con tàu bay ngang Unova trong khi bạn chiến đấu qua từng boong."
+        "heading": "Đến bãi biển",
+        "text": "Từ Humilau, đi theo Route 21 về Seaside Cave. Dùng Colress Machine lên Crustle chặn lối ra để đến bãi biển. Gặp Hugh và lên tàu sau khi Marlon giúp hạ cầu."
       },
       {
-        "heading": "Cửa mật mã",
-        "text": "Nhiều cửa trên Frigate khóa bằng mật mã được tạo ngẫu nhiên cho mỗi file save — chép mật mã từ internet sẽ không dùng được. Thay vào đó, hãy nói chuyện với lính Plasma bạn đánh bại: mỗi người đưa một gợi ý về mật mã hiện tại. Thu thập gợi ý và nhập đáp án tại cửa khi cần."
+        "heading": "Hạ rào chắn",
+        "text": "Trong Black 2, lần lên tàu tại Seaside Cave dùng các ô dịch chuyển để bật bốn công tắc. Dùng ô góc trên trái trong các phòng tây bắc, phía đông và tây nam, cùng ô góc dưới phải trong phòng đông nam. Khi rào chắn hạ, dùng ô dịch chuyển đến phòng chỉ huy."
       },
       {
-        "heading": "Các trận chiến trên tàu",
-        "text": "Hãy chuẩn bị các trận battle theo kịch bản với lãnh đạo Plasma khi bạn đẩy sâu vào trong: Colress (nhà khoa học cũ) và Zinzolin (thủ lĩnh Neo Team Plasma mới) đều đánh bạn trên tàu. TM67 Retaliate nằm trên tàu. Tích trữ vật phẩm hồi phục — Frigate có những đoạn dài không có Pokémon Center."
+        "heading": "Zinzolin và Giant Chasm",
+        "text": "Qua rào chắn, phối hợp với Hugh đấu Zinzolin và một thành viên Plasma. Sau trận, Shadow Triad đưa bạn khỏi tàu. Nói chuyện với Cheren và đi qua Humilau cùng Route 22 về Giant Chasm."
       },
       {
-        "heading": "Hải trình tới Giant Chasm",
-        "text": "Khi Frigate băng qua vùng, cốt truyện tiết lộ mục tiêu của Neo Team Plasma: dùng Pokémon rồng Kyurem trong kế hoạch liên quan tới nhà nghiên cứu plasma N. Con tàu cuối cùng cập bến tại Giant Chasm — hố rừng trên núi trở thành sân khấu cho đối đầu cuối cùng."
-      },
-      {
-        "heading": "Điều mở khóa tiếp theo",
-        "text": "Tại Giant Chasm bạn chiến đấu qua lực lượng Plasma trong rừng, đối mặt Kyurem, rồi N, và cuối cùng là kẻ chủ mưu Ghetsis. Chiến thắng mở Route 23 và Victory Road — con đường cuối tới Pokémon League."
+        "heading": "Lần lên tàu kế tiếp",
+        "text": "Khi lên tàu lần nữa tại Giant Chasm, Black 2 dùng Plasma Card và mật mã. Tìm thẻ và gợi ý trong các khoang."
       }
     ],
     "references": [
-      "https://pokemonblack2.org/walkthrough/humilau-city/",
-      "https://www.serebii.net/black2white2/gyms.shtml",
-      "https://www.thonky.com/pokemon-black-2-white-2/"
+      "https://bulbapedia.bulbagarden.net/wiki/Plasma_Frigate",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3ABlack_2_and_White_2_walkthrough/Section_14",
+      "https://www.youtube.com/watch?v=aPt11BumJFc"
     ],
     "verifiedOn": "2026-12-02"
   },

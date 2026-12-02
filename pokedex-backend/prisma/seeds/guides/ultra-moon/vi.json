@@ -472,33 +472,30 @@
     "gameVersion": "ultra-moon",
     "language": "vi",
     "order": 15,
-    "chapterTitle": "Alola Pokémon League và lễ đăng quang Champion",
-    "description": "Thách đấu Alola Pokémon League ở Hau'oli City, đánh bại bốn captain, bốn kahuna và Elite Four, rồi đối mặt Champion Lusamine.",
+    "chapterTitle": "Pokémon League ở Mount Lanakila và trận với Hau",
+    "description": "Leo Mount Lanakila, vượt qua Elite Four và thắng trận cuối để trở thành Nhà vô địch Alola đầu tiên.",
     "sections": [
       {
-        "heading": "Điều kiện tham gia League",
-        "text": "Alola Pokémon League nằm ở Hau'oli City trên Melemele Island. Để thách đấu, người chơi phải thu thập đủ bốn tem thử thách đảo — Melemele, Akala, Ula'ula và Poni — và sẵn sàng cho chuỗi trận liên tiếp không hồi phục giữa chừng ngoài các điểm quy định."
+        "heading": "Đến Pokémon League",
+        "text": "Đến chân Mount Lanakila từ Tapu Village trên đảo Ula’ula. Đi lên đỉnh, hồi phục đội và chuẩn bị thuốc trước khi vào Pokémon League."
       },
       {
-        "heading": "Vòng captain và kahuna",
-        "text": "Vòng đầu đưa người chơi đối đầu bốn trial captain của các đảo theo thứ tự: Ilima, Lana, Kiawe và Mallow. Mỗi captain mang đội hình tăng cường theo chủ đề hệ của mình. Sau các captain, bốn kahuna đảo — Nanu, Hapu, Olivia và Hula — lần lượt ra trận, mỗi người mạnh hơn phiên bản grand trial của họ."
+        "heading": "Chọn thứ tự đấu Elite Four",
+        "text": "Bạn được chọn thứ tự bốn phòng. Molayne dùng hệ Thép, Olivia dùng hệ Đá, Acerola dùng hệ Ma và Kahili dùng hệ Bay. Hồi phục đội và phân bổ PP giữa các trận."
       },
       {
-        "heading": "Elite Four",
-        "text": "Elite Four trong Ultra Moon gồm Kahili, Olivia, Acerola và Molayne — thành viên mới thay thế Hala từ các game gốc. Mỗi thành viên Elite Four có đội hình theo chủ đề và vật phẩm cầm tay đặc trưng; coverage hệ và quản lý trạng thái là tối quan trọng."
+        "heading": "Chuẩn bị theo hệ và Pokémon cụ thể",
+        "text": "Chuẩn bị chiêu Lửa hoặc Giác đấu cho đội của Molayne. Chiêu Nước hoặc Cỏ có thể giúp trước đội hệ Đá. Chuẩn bị chiêu Bóng tối cho Pokémon hệ Ma và chiêu Điện cho phần lớn đội của Kahili. Kiểm tra hệ phụ khi chọn chiêu."
       },
       {
-        "heading": "Champion Lusamine",
-        "text": "Trận cuối cùng là với Champion Lusamine, chủ tịch Aether Foundation và mẹ của Lillie. Đội hình của bà là một trong những đội mạnh nhất game, gồm các Pokémon mạnh với vật phẩm cầm tay và coverage đa hệ. Đánh bại bà sẽ đăng quang người chơi làm Champion của Alola."
-      },
-      {
-        "heading": "Sau khi đăng quang",
-        "text": "Trở thành Champion mở khóa post-game thực sự: Ultra Wormhole tại Altar of the Moone, Battle Tree, Poni Cave, Episode RR và Ultra Warp Ride. Credits chạy và game bước vào giai đoạn khám phá mở."
+        "heading": "Trận tranh danh hiệu",
+        "text": "Thắng cả bốn người rồi đi qua lối giữa sảnh đến ghế vô địch. Hau xuất hiện để tranh danh hiệu. Đội của Hau thay đổi theo Pokémon khởi đầu bạn chọn. Thắng trận để trở thành Nhà vô địch Alola đầu tiên."
       }
     ],
     "references": [
-      "https://pokemondb.net/ultra-sun-ultra-moon/kahunas-elitefour",
-      "https://www.serebii.net/ultrasunultramoon/league.shtml"
+      "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -506,38 +503,30 @@
     "gameVersion": "ultra-moon",
     "language": "vi",
     "order": 16,
-    "chapterTitle": "Post-game: Battle Tree, Episode RR và Ultra Warp Ride",
-    "description": "Sau khi đăng quang Champion, chinh phục Battle Tree, Poni Cave, đợt tấn công Team Rainbow Rocket của Episode RR và Ultra Warp Ride qua Ultra Space.",
+    "chapterTitle": "Hậu truyện Ultra Moon: Poni Grove, Episode RR và Ultra Warp Ride",
+    "description": "Bắt Stakataka, chặn Team Rainbow Rocket và dùng hai lựa chọn cưỡi để khám phá Ultra Space.",
     "sections": [
       {
-        "heading": "Battle Tree",
-        "text": "Battle Tree ở cuối Poni Gauntlet trên Poni Island là cơ sở chiến đấu của Alola, do hai Battle Legend Red và Blue điều hành — người chơi phải đánh bại một trong hai mới vào được. Tháp cung cấp các trận đấu đơn, đôi và đa ở hai hạng mục Normal và Super; chuỗi thắng liên tiếp kiếm BP để đổi vật phẩm hiếm, TM và Held Item. Ở Ultra Sun và Ultra Moon, tháp cho phép cả Pokémon Legendary và giữ nguyên cấp độ, nhưng hạng mục Super áp giới hạn cấp độ và loài."
+        "heading": "Bắt Stakataka ở Poni Grove",
+        "text": "Sau khi trở thành Nhà vô địch, theo nhiệm vụ Ultra Beast cùng Hau đến Poni Grove. Bản Ultra Moon gặp Stakataka. Chuẩn bị Beast Ball và chỗ trống trong đội hoặc Box. Đi xa hơn qua các khu Poni để đến Poni Gauntlet và Battle Tree."
       },
       {
-        "heading": "Poni Cave và Ultra Recon Squad",
-        "text": "Poni Cave, một hang động mới trên Poni Island, là nơi đặt các nhiệm vụ post-game của Ultra Recon Squad. Ở Ultra Moon, người chơi có thể bắt hai con Stakataka trong Poni Grove bằng Beast Ball do squad tặng, và nhận Poipole — tiến hóa thành Naganadel — làm quà. Hang động nằm gần khu vực Battle Tree."
+        "heading": "Battle Tree và Episode RR",
+        "text": "Tại lối vào Battle Tree, chọn đấu Red hoặc Blue. Cơ sở có các thể thức Đơn, Đôi và Multi. Theo sự kiện Festival Plaza ở hậu truyện để bắt đầu Episode RR, rồi đến Aether Paradise và đánh bại các thủ lĩnh chiếm dinh thự, cuối cùng là Giovanni."
       },
       {
-        "heading": "Episode RR",
-        "text": "Ngay sau khi đăng quang Champion, Episode RR bắt đầu: Team Rainbow Rocket — liên minh các phản diện từ khắp thế giới Pokémon — chiếm Aether Paradise và biến nó thành Team Rocket Castle. Đánh bại từng boss (ai cũng mang Legendary đặc trưng của mình) và thủ lĩnh cuối cùng mang về phần thưởng và cuối cùng đưa các phản diện về thế giới của họ."
+        "heading": "Chọn Pokémon cưỡi cho Ultra Warp Ride",
+        "text": "Vào cổng ở Altar of the Moone. Chuyến cưỡi cốt truyện đầu tiên của Ultra Moon dùng Solgaleo của Ultra Recon Squad. Sau Ultra Necrozma, gặp Zossie ở Ultra Megalopolis để đổi giữa Solgaleo và Lunala cho các chuyến sau. Nhặt quả cầu cam để tăng tốc, tránh quả cầu xanh và chọn cổng màu. Cổng trắng dẫn đến thế giới Ultra Beast hoặc Ultra Megalopolis."
       },
       {
-        "heading": "Ultra Warp Ride",
-        "text": "Khi cốt truyện hoàn tất, người chơi có thể dùng Ultra Wormhole tại Altar of the Moone để du hành qua Ultra Space trên lưng Solgaleo. Thu thập quả cầu năng lượng cam để tăng tốc, tránh quả cầu xanh, và đi vào warp hole nhiều màu để đến bốn Ultra Space Wilds — mỗi nơi là nhà của 20 loài ngoài Alola và các Legendary Pokémon xuất hiện luân phiên. Warp hole trắng dẫn đến quê hương của Ultra Beast. Càng đi xa, cơ hội gặp Pokémon hiếm và shiny càng tốt."
-      },
-      {
-        "heading": "Reverse World và Altar of the Sunne",
-        "text": "Wormhole của Altar of the Moone cũng dẫn đến reverse world — một Alola song song với chu kỳ ngày/đêm ngược lại. Ở Ultra Moon, đây là nơi Altar of the Sunne và Lake of the Sunne có thể truy cập, cho phép tiếp cận nội dung vốn bị khóa theo phiên bản."
-      },
-      {
-        "heading": "Version exclusive và NPC trades",
-        "text": "Version exclusive của Ultra Moon gồm Alolan Sandshrew, Petilil, Drampa, Oranguru, Togedemaru và các Ultra Beast Pheromosa, Celesteela và Stakataka. Legendary trong Ultra Space độc quyền Ultra Moon gồm Lugia, Entei, Kyogre, Latias, Palkia, Regigigas, Zekrom, Thundurus và Yveltal. NPC trades khắp Alola trao đổi các Pokémon độc quyền hoặc hiếm cho những ai sẵn sàng săn chúng."
+        "heading": "Thăm thế giới đảo ngược",
+        "text": "Trong Ultra Moon, đến Altar of the Moone vào ban ngày với Lunala trong đội và chọn đi đến thế giới đảo ngược. Thế giới này có chu kỳ ngày đêm ngược lại và có đường đến hồ trên đảo Ula’ula."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Episode_RR",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_32",
-      "https://www.smogon.com/ingame/guides/ultra_space_guide"
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://bulbapedia.bulbagarden.net/wiki/Ultra_Warp_Ride",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough%3APok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_32"
     ],
     "verifiedOn": "2026-12-02"
   }

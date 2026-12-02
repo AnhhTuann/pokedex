@@ -199,30 +199,31 @@
     "language": "vi",
     "order": 6,
     "chapterTitle": "Opal và Huy hiệu Tiên",
-    "description": "Đi về phía nam đến thị trấn rừng Ballonlea cho thử thách Gym hệ Tiên của Opal trong Glimwood Tangle.",
+    "description": "Sau Huy hiệu Đấu, băng qua Glimwood Tangle đến Ballonlea rồi dự buổi thử vai hệ Tiên của Opal để lấy huy hiệu thứ năm.",
     "sections": [
       {
         "heading": "Tìm đến Ballonlea",
-        "text": "Ballonlea là thị trấn nhỏ phía nam Turffield, bao quanh bởi Glimwood Tangle - khu rừng rậm nhiều Pokémon hoang. Cả đường bộ lẫn tàu đều dẫn đến đây; bản thân thị trấn yên tĩnh, mang đậm chất nông thôn."
+        "text": "Rời Stow-on-Side qua lối đông bắc rồi đi theo đường mòn qua Glimwood Tangle. Theo các cụm nấm phát sáng xuyên rừng tới Ballonlea."
       },
       {
         "heading": "Thử thách Gym của Opal",
-        "text": "Opal là Gym Leader hệ Tiên tại sân vận động Ballonlea. Tiên yếu trước Độc và Thép, nên mang theo hai hệ này. Đội của cô gồm các Pokémon hệ Tiên kháng tốt các chiêu như Rồng và Đấu - đừng trông chờ vào chúng."
+        "text": "Nhiệm vụ gồm các trận đấu xen câu hỏi làm thay đổi chỉ số. Trả lời Độc hoặc Thép, Annette và trứng ốp la kiểu omelet. Khi đấu Opal, trả lời The Wizard, màu tím và 16 tuổi. Bà dùng Galarian Weezing (cấp 36), Mawile (36), Togekiss (37) và Gigantamax Alcremie (38). Chuẩn bị chiêu Đất hoặc Lửa cho Mawile hệ Thép/Tiên."
       },
       {
         "heading": "Glimwood Tangle",
         "text": "Khu rừng quanh Ballonlea rất lý tưởng để cày cấp và săn Pokémon hoang hiếm. Hãy tận dụng cỏ cao nhưng cẩn thận với những 'Pokémon mạnh' xuất hiện mỗi ngày."
       },
       {
-        "heading": "Rotom Bike",
-        "text": "Để ý các dịch vụ Rotom Bike - chiếc xe đạp giúp di chuyển qua các route nhanh hơn nhiều và cần thiết để vượt một số khu vực như Route 9 Tunnel. Kiểm tra dịch vụ ở các thị trấn khi đi qua."
+        "heading": "Về Hammerlocke",
+        "text": "Sau khi thắng Gym, cùng Opal trở về Hammerlocke rồi tiếp tục sang phía đông hướng Route 7."
       },
       {
         "heading": "Phần thưởng",
-        "text": "Huy hiệu Tiên, đồng phục hệ Tiên, một TM và giới hạn bắt lại tăng lên. Bạn đã có một nửa số huy hiệu."
+        "text": "Với huy hiệu thứ năm, bạn nhận đồng phục hệ Tiên và TM87 Draining Kiss, đồng thời có thể bắt Pokémon hoang dã đến cấp 45."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://gamerant.com/pokemon-sword-shield-gym-leaders-guide-teams-weaknesses-rewards/",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
@@ -242,22 +243,24 @@
       },
       {
         "heading": "Thử thách Gym của Gordie",
-        "text": "Gordie là Gym Leader hệ Đá (độc quyền Sword). Đá yếu trước Nước, Cỏ, Đấu, Đất và Thép - hãy chọn hai trong số đó để khắc chế. Đội của ông trâu và có thể Dynamax, nên giữ sẵn Pokémon khắc chế sẵn sàng Dynamax."
+        "text": "Dùng cảm biến của nhiệm vụ để tìm đường an toàn qua nền có thể sụp. Đi chậm ở khu cuối bị che tầm nhìn. Gordie dùng Barbaracle (cấp 40), Shuckle (40), Stonjourner (41) và Gigantamax Coalossal (42). Chiêu Nước và Đất khai thác điểm yếu của Coalossal hệ Đá/Lửa."
       },
       {
-        "heading": "Marnie ở Circhester",
-        "text": "Marnie, chị gái Piers và nhân vật quan trọng trong cốt truyện, có liên quan đến sân vận động Circhester. Hãy dự kiến các cảnh truyện quanh tham vọng của cô trong chặng đường này."
+        "heading": "Sonia và Hop",
+        "text": "Gặp Sonia và Hop tại nhà hàng Bob’s Your Uncle để xem tấm thảm. Tiếp tục cuộc trò chuyện ở Hero’s Bath rồi đấu Hop theo cốt truyện."
       },
       {
         "heading": "Route 8 và Route 9",
-        "text": "Circhester nối xuống phía nam với Route 8 và về phía đông tới Route 9, Spikemuth. Khu vực có phế tích đá phía nam thành phố trên Route 8 đáng khám phá để tìm vật phẩm và Pokémon."
+        "text": "Từ Hammerlocke, đi qua Route 7 và Route 8 để tới Circhester. Sau khi xong Gym và các cảnh cốt truyện trong thành phố, rời theo Route 9 về phía nam để tới vịnh Circhester."
       },
       {
         "heading": "Phần thưởng",
-        "text": "Huy hiệu Đá, đồng phục hệ Đá, một TM và giới hạn bắt Wild Area cao hơn. Với năm huy hiệu, bạn có thể bắt phần lớn Pokémon Wild Area tầm trung."
+        "text": "Huy hiệu Đá là huy hiệu thứ sáu. Bạn nhận đồng phục hệ Đá và TM48 Rock Tomb, đồng thời giới hạn bắt Pokémon hoang dã tăng lên cấp 50."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://www.serebii.net/swordshield/hop.shtml",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://pokemon.fandom.com/wiki/Gym_Leader",
       "https://bulbapedia.bulbagarden.net/wiki/Galar_Route_8"
@@ -269,30 +272,32 @@
     "language": "vi",
     "order": 8,
     "chapterTitle": "Piers và Huy hiệu Bóng tối",
-    "description": "Lên phía bắc đến Spikemuth cho thử thách Gym hệ Bóng tối của Piers qua Route 9 và đường hầm Route 9 Tunnel dài.",
+    "description": "Sau Circhester, băng qua Route 9 và vịnh Circhester, tìm lối vào Spikemuth cùng Marnie rồi thách đấu Piers để lấy huy hiệu thứ bảy.",
     "sections": [
       {
         "heading": "Spikemuth",
-        "text": "Spikemuth là thành phố hẹp xếp chồng dọc con phố, nhà của Piers - anh trai Marnie và chuyên gia hệ Bóng tối. Đến đây từ Circhester qua Route 9, hoặc từ phía tây qua đường hầm Route 9 Tunnel."
+        "text": "Rời Circhester theo Route 9 về phía nam. Đuổi Team Yell đang làm khó vị bác sĩ để mở chế độ đi trên nước của Rotom Bike, rồi băng qua vịnh Circhester đến Outer Spikemuth."
       },
       {
-        "heading": "Route 9 Tunnel",
-        "text": "Route 9 Tunnel là đường hầm ngầm dài giữa Route 7 và Route 9, đầy huấn luyện viên. Đi sẽ dễ hơn nhiều với Rotom Bike nâng cấp - hãy nâng cấp nếu chưa làm."
+        "heading": "Vào Spikemuth",
+        "text": "Cửa chính đang đóng. Gặp và thắng Marnie để cô dẫn vào bằng lối khác. Nhiệm vụ Gym diễn ra ngay trên phố. Lần lượt thắng các thành viên Team Yell để vượt qua rào chắn của Mr. Mime."
       },
       {
         "heading": "Thử thách Gym của Piers",
-        "text": "Piers là Gym Leader hệ Bóng tối. Bóng tối yếu trước Đấu, Bọ và Tiên - một Pokémon hệ Đấu hoặc Tiên mạnh là lý tưởng. Đội của ông có thể Dynamax và đánh rất đau, nên mang theo đồ hồi phục và đội hình phù hợp cấp độ."
+        "text": "Cả hai bên đều không thể Dynamax ở Spikemuth. Piers dùng Scrafty (cấp 44), Malamar (45), Skuntank (45) và Obstagoon (46). Chiêu Tiên đặc biệt hiệu quả trước Scrafty, chiêu Đất đánh mạnh vào Skuntank và chiêu Đấu đánh mạnh vào Obstagoon. Cẩn thận với Counter của Obstagoon khi dùng chiêu vật lý."
       },
       {
         "heading": "Cốt truyện Marnie",
-        "text": "Mối quan hệ giữa Piers và Marnie là một phần của cốt truyện chính. Các sự kiện quanh Spikemuth và tham vọng của hai anh em ảnh hưởng đến Champion Cup và kết thúc của Team Yell."
+        "text": "Marnie giải thích Team Yell đóng cổng để giúp cô có lợi thế. Sau trận, Piers đề nghị Marnie tiếp quản Gym, nhưng cô vẫn muốn tranh chức Vô địch."
       },
       {
         "heading": "Phần thưởng",
-        "text": "Huy hiệu Bóng tối, đồng phục hệ Bóng tối, một TM và giới hạn bắt tăng thêm. Chỉ còn hai thử thách Gym."
+        "text": "Huy hiệu Bóng tối là huy hiệu thứ bảy và nâng giới hạn bắt lên cấp 55. Bạn còn nhận đồng phục hệ Bóng tối và TM85 Snarl. Rời Spikemuth rồi đi tắt qua Route 9 Tunnel về Hammerlocke, nơi có Gym cuối cùng của Raihan."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_13",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_routes",
       "https://game8.co/games/pokemon-sword-shield/archives/272802"
@@ -304,30 +309,32 @@
     "language": "vi",
     "order": 9,
     "chapterTitle": "Bea và Huy hiệu Đấu",
-    "description": "Gym độc quyền của Sword: thử thách hệ Đấu của Bea tại sân vận động Stow-on-Side.",
+    "description": "Sau Huy hiệu Lửa, đến Stow-on-Side qua Route 6 rồi thách đấu Bea để lấy huy hiệu thứ tư của Sword trước khi vào Glimwood Tangle.",
     "sections": [
       {
         "heading": "Stow-on-Side",
-        "text": "Stow-on-Side là thị trấn nhỏ trên Route 6 giữa các tuyến đường phía tây và Hammerlocke. Trong Sword, thử thách tại sân vận động do Bea - chuyên gia hệ Đấu - phụ trách; ở bản Shield cùng vị trí là leader hệ Ma khác."
+        "text": "Từ Motostoke, băng qua phía bắc Wild Area vào Hammerlocke rồi ra cổng tây đến Route 6. Leo các thang tới Stow-on-Side và thắng Hop. Opal đưa League Card của Bea trước khi bạn vào Gym."
       },
       {
         "heading": "Thử thách Gym của Bea",
-        "text": "Bea là Gym Leader hệ Đấu độc quyền Sword. Đấu yếu trước Bay, Tâm linh và Tiên, nên hãy mang một trong các hệ đó. Đội của cô hung hãn và có thể Dynamax - một Pokémon hệ Bay hoặc Tâm linh trâu với khả năng hồi phục sẽ xử lý tốt."
+        "text": "Xoay cần điều khiển để lái cốc xuống dốc, tận dụng găng đấm để đổi hướng. Thắng các huấn luyện viên trước khi gặp Bea. Cô dùng Hitmontop (cấp 34), Pangoro (34), Sirfetch’d (35) và Gigantamax Machamp (36). Chiêu Tiên đặc biệt hiệu quả trước Pangoro, còn hệ Bóng tối của nó miễn nhiễm với chiêu Tâm linh."
       },
       {
         "heading": "Lưu ý phiên bản",
         "text": "Đây là một trong hai Gym khác nhau theo phiên bản: người chơi Sword đấu Bea ở đây và Gordie ở Circhester; người chơi Shield đấu Allister và Melony. Dù sao bạn vẫn cần đủ tám huy hiệu để vào Champion Cup."
       },
       {
-        "heading": "Route 6",
-        "text": "Route 6 nối Stow-on-Side về phía Hammerlocke qua các vách đá. Hãy tích trữ đồ trước khi tiến về Gym cuối cùng."
+        "heading": "Sau khi lấy huy hiệu",
+        "text": "Lên chỗ bức bích họa và thắng Bede. Sau cảnh phát hiện các bức tượng, đi về phía bắc qua Glimwood Tangle tới Ballonlea để lấy huy hiệu thứ năm."
       },
       {
         "heading": "Phần thưởng",
-        "text": "Huy hiệu Đấu, đồng phục hệ Đấu, một TM và giới hạn bắt cao hơn. Chỉ còn một thử thách Gym trước Champion Cup."
+        "text": "Bạn nhận Huy hiệu Đấu, đồng phục hệ Đấu và TM42 Revenge. Huy hiệu nâng giới hạn bắt Pokémon hoang dã lên cấp 40."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://www.pokemon-france.com/en/guides/sword-shield/sword-shield-walkthrough-chapter-5-hammerlocke-stow-on-side/",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://gamerant.com/pokemon-sword-shield-gym-leaders-guide-teams-weaknesses-rewards/",
       "https://pokemon.fandom.com/wiki/Gym_Leader"
@@ -347,22 +354,23 @@
       },
       {
         "heading": "Thử thách Gym của Raihan",
-        "text": "Raihan là Gym Leader hệ Rồng - huy hiệu cuối cùng. Rồng yếu trước Băng, Rồng và Tiên. Đội của ông rất mạnh và có thể Dynamax, nên hãy mang Pokémon hệ Tiên hoặc Băng khắc chế cùng đầy đủ đồ hồi phục."
+        "text": "Thắng các trận đôi theo chủ đề thời tiết tại Vault của Hammerlocke. Raihan cũng đấu đôi. Đội Gym của anh gồm Gigalith (cấp 46), Flygon (47), Sandaconda (46) và Gigantamax Duraludon (48). Chuẩn bị đối phó bão cát và mang chiêu Đấu hoặc Đất cho Duraludon."
       },
       {
         "heading": "Huy hiệu thứ tám",
-        "text": "Đánh bại Raihan nhận Huy hiệu Rồng và hoàn tất bộ tám huy hiệu. Điều này mở khóa Champion Cup tại sân vận động Wyndon và các trận Tower Battle thưởng BP tại mỗi sân vận động."
+        "text": "Huy hiệu thứ tám hoàn tất Gym Challenge và gỡ giới hạn cấp khi bắt Pokémon hoang dã. Raihan còn tặng TM99 Breaking Swipe và đồng phục hệ Rồng."
       },
       {
         "heading": "Về phía Wyndon",
         "text": "Wyndon - thành phố lấp lánh phía bắc - là nơi tổ chức Champion Cup. Route 10 và ga White Hill Station nối khu vực Hammerlocke với Wyndon; tàu cũng chạy giữa các thành phố lớn."
       },
       {
-        "heading": "Tower Battle",
-        "text": "Khi đã có đủ huy hiệu, mỗi sân vận động mở thêm Tower Battle - các trận thưởng Battle Points (BP) cho Battle Tower hậu game. Hãy làm khi bạn có thời gian."
+        "heading": "Chuẩn bị dự Champion Cup",
+        "text": "Hồi phục và mua vật tư ở Hammerlocke trước khi lên tàu. Route 10 phủ tuyết với nhiều huấn luyện viên nằm giữa ga White Hill và Wyndon."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://game8.co/games/pokemon-sword-shield/archives/272802",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
@@ -374,15 +382,15 @@
     "language": "vi",
     "order": 11,
     "chapterTitle": "Champion Cup",
-    "description": "Chung kết Liên đoàn Galar tại sân Wyndon: bán kết với Marnie và Hop, đoạn đường vòng qua Tháp Rose, và chung kết với Calem và Bea.",
+    "description": "Thắng Marnie và Hop ở bán kết, điều tra Rose Tower rồi gặp Bede, Nessa, Bea và Raihan trước khi trận tranh chức Vô địch bị gián đoạn.",
     "sections": [
       {
         "heading": "Đăng ký dự Cup",
-        "text": "Với tám huy hiệu, hãy đăng ký Champion Cup tại sân vận động Wyndon - đấu trường hàng đầu của Galar. Đây là giải đấu đơn - mang theo đội hình tốt nhất của bạn theo thể thức được công bố."
+        "text": "Sau huy hiệu thứ tám, đi tàu từ Hammerlocke tới ga White Hill, băng qua Route 10 đến Wyndon và đăng ký tại sân vận động. Chuẩn bị đủ đội hình cho các trận đơn."
       },
       {
         "heading": "Bán kết: Marnie",
-        "text": "Đối thủ bán kết đầu tiên là Marnie, người muốn chứng minh mình không cần Team Yell. Cô mang đội hệ Bóng tối và có thể Gigantamax con Grimmsnarl - mối đe dọa lớn, nên hãy chuẩn bị Pokémon khắc chế Bóng tối và Dynamax của riêng mình."
+        "text": "Marnie mở đầu vòng bán kết và Gigantamax Grimmsnarl. Chuẩn bị chiêu Thép, Độc hoặc Tiên để đối phó Pokémon Bóng tối/Tiên, đồng thời giữ Dynamax đến lúc cần hạ Pokémon cuối của cô."
       },
       {
         "heading": "Bán kết: Hop",
@@ -394,7 +402,7 @@
       },
       {
         "heading": "Chung kết",
-        "text": "Chung kết đưa bạn đối đầu các đối thủ Galar khác Calem và Bea trong các trận riêng. Thắng cả hai để giành quyền thách đấu nhà vô địch Leon."
+        "text": "Bede chen vào trước khi vòng đấu chính thức bắt đầu. Sau khi thắng Bede, lần lượt đấu Nessa, Bea và Raihan. Pokémon cuối của họ lần lượt là Gigantamax Drednaw, Machamp và Duraludon. Thắng cả ba để giành quyền tranh chức Vô địch với Leon."
       },
       {
         "heading": "Rose can thiệp",
@@ -403,6 +411,8 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/championcup.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.serebii.net/swordshield/marnie.shtml",
       "https://www.serebii.net/swordshield/hop.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_16"
     ],
@@ -425,11 +435,11 @@
       },
       {
         "heading": "Nhà máy Năng lượng",
-        "text": "Đến Nhà máy Năng lượng ở Hammerlocke để đối đầu Rose và chặn Eternatus đang cuồng nộ. Hãy dự kiến các trận truyện và đoạn phim ở đây - đây là cao trào của câu chuyện."
+        "text": "Tại sân vận động Hammerlocke, Oleana hướng dẫn bạn tới Energy Plant. Đi thang máy xuống, thắng đội hệ Thép của Rose rồi lên đỉnh tháp giúp Leon đối mặt với Eternatus."
       },
       {
         "heading": "Eternamax và trận raid",
-        "text": "Sau chiến thắng đầu tiên, Eternatus hấp thụ năng lượng Galar và biến thành Eternamax Eternatus. Hop gia nhập bạn trong một trận Max Raid chống lại nó, nhưng không gì có tác dụng cho đến khi bạn dùng Rusted Sword và Shield triệu hồi Zacian và Zamazenta trợ giúp."
+        "text": "Sau khi thua trận đầu, Eternatus chuyển sang dạng Eternamax. Các đòn đánh đầu trận kiểu raid đều thất bại. Tiếp tục qua các lượt theo cốt truyện cho đến khi hai báu vật triệu hồi Zacian và Zamazenta tới giúp bạn và Hop hạ HP của Eternatus."
       },
       {
         "heading": "Bắt Eternatus",
@@ -441,6 +451,7 @@
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
       "https://bulbapedia.bulbagarden.net/wiki/Darkest_Day",
       "https://bulbapedia.bulbagarden.net/wiki/Hop",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_19"
@@ -460,29 +471,29 @@
       },
       {
         "heading": "Về nhà và Master Ball",
-        "text": "Về Postwick, mẹ bạn cho biết Giáo sư Magnolia đã đến thăm - bà trao cho bạn Master Ball, loại bóng bắt mọi Pokémon hoang chắc chắn. Kiểm tra phòng Leon để nhận quà ông để lại cho bạn."
+        "text": "Sau phần danh đề, Giáo sư Magnolia ghé nhà bạn ở Postwick và tặng Master Ball. Kiểm tra phòng Leon trong nhà Hop để nhận Charmander."
       },
       {
         "heading": "Quay lại Weald",
-        "text": "Cổng vào Slumbering Weald đã mở lại. Đi sâu vào trong cùng Hop để tìm hai con thú huyền thoại trong truyền thuyết - Zacian và Zamazenta."
+        "text": "Quay lại bàn thờ trong Slumbering Weald, đấu với Hop rồi thử trả lại hai báu vật. Sordward và Shielbert can thiệp. Theo cuộc điều tra Power Spot của Sonia, dẹp các Pokémon Dynamax tại sân vận động rồi trở lại Energy Plant ở Hammerlocke."
       },
       {
         "heading": "Bắt Zacian",
-        "text": "Trong Sword, bạn làm suy yếu và bắt Zacian - anh hùng mascot của phiên bản gắn với Rusted Sword của bạn. Hop sẽ bắt Zamazenta trong lần ghé sau. Hãy đấu thử sức mạnh của Zacian."
+        "text": "Thắng Sordward tại Hammerlocke, trấn áp Zamazenta đang nổi loạn rồi đấu Zacian. Zacian là Pokémon bạn có thể bắt trong Sword. Lưu game trước và mang Poké Ball phù hợp hoặc dùng Master Ball."
       },
       {
         "heading": "Trận cuối của Hop",
-        "text": "Hop thách đấu bạn thêm hai lần với các đội mạnh, gồm một đội có thể Dynamax. Sau trận cuối cậu quyết định trở thành nhà nghiên cứu Pokémon dưới sự hướng dẫn của Sonia."
+        "text": "Trở lại Slumbering Weald để đấu với Hop và Zamazenta của cậu ấy. Sau trận, Hop quyết định theo đuổi nghiên cứu Pokémon cùng Sonia."
       },
       {
-        "heading": "Lộ thân phận Sonia",
-        "text": "Sonia tiết lộ mình là Giáo sư Pokémon mới và tặng bạn bản sách có chữ ký của bà. Bạn cũng nhận Rare League Card của Hop. Đến đây, cốt truyện chính của Pokémon Sword hoàn tất - nội dung hậu game tự do khám phá đang chờ."
+        "heading": "Khép lại nhiệm vụ hậu game",
+        "text": "Hoàn tất cuộc gặp tại bàn thờ và nhận Rare League Card của Hop. Từ đây bạn có thể hoàn thành Pokédex, đấu Battle Tower và khám phá Wild Area theo nhịp riêng."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Hop",
       "https://bulbapedia.bulbagarden.net/wiki/Slumbering_Weald",
-      "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/"
+      "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/",
+      "https://bulbapedia.bulbagarden.net/wiki/Hop"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -499,11 +510,11 @@
       },
       {
         "heading": "Type:Null và các Memory",
-        "text": "Một nhân viên đang chăm sóc một con Type:Null - nó sẽ thuộc về bạn, cùng bộ Memory cho phép nó đổi hệ. Đây là một trong những Pokémon linh hoạt nhất cuối game."
+        "text": "Nói chuyện với nhân viên đứng cạnh Type: Null ở sảnh. Cô ấy tặng Type: Null và các Memory. Tăng tình bạn rồi lên cấp để tiến hóa thành Silvally, có RKS System đổi hệ theo Memory đang cầm."
       },
       {
         "heading": "Hạng, BP và Leon",
-        "text": "Chiến thắng tích lũy BP để mua vật phẩm hiếm, vitamin và hàng liên quan Bottle Cap tại hai cửa hàng. Leo hạng mở các tầng; trước mỗi tầng mới bạn phải đối đầu chính Leon."
+        "text": "Chiến thắng và các mốc xếp hạng cho BP. Dùng BP ở các quầy để mua vật phẩm chiến đấu hoặc Mint, và chuẩn bị đối phó Gigantamax Charizard của Leon tại các mốc thăng hạng. Trận đơn dùng ba Pokémon, còn trận đôi dùng bốn."
       },
       {
         "heading": "Đội thuê",
@@ -511,14 +522,15 @@
       },
       {
         "heading": "Dịch vụ rèn luyện",
-        "text": "Tháp còn cung cấp Hyper Training cho Pokémon cấp 100 bằng Bottle Cap, dịch vụ nhắc lại chiêu đã quên, và cách hiệu quả để luyện EV bằng BP. Hãy tiêu BP ở đây trước khi săn vật phẩm hiếm nơi khác."
+        "text": "Đem Pokémon cấp 100 và Bottle Cap đến gặp nhân viên Hyper Training. Có thể dùng Mint để đổi tác động của Nature lên chỉ số. Dịch vụ nhớ lại chiêu nằm tại Pokémon Center."
       },
       {
-        "heading": "Tower Battle tại các sân vận động",
-        "text": "Mỗi sân vận động Gym cũng có Tower Battle - các trận thưởng Battle Points - một cách nhanh để tích BP song song với tháp chính."
+        "heading": "Nơi tiêu BP",
+        "text": "Xem các quầy tại tháp để tìm Mint và vật phẩm cầm chiến đấu. Quầy BP trong Pokémon Center trung tâm của Hammerlocke có danh mục khác, gồm các vật phẩm rèn luyện."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/battletower.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_25",
       "https://www.thonky.com/pokemon-sword-shield/post-game",
       "https://www.inverse.com/article/61328-pokemon-sword-shield-battle-tower-guide-team-type-null-leon-hyper-training"
@@ -530,11 +542,11 @@
     "language": "vi",
     "order": 15,
     "chapterTitle": "Vùng Hoang dã Wild Area",
-    "description": "Săn Pokémon hậu game ở Wild Area: hang Max Raid, huyền thoại lang thang, Pokémon Camp và các sự kiện raid đặc biệt.",
+    "description": "Quay lại Wild Area sau khi thành Nhà vô địch để đánh Max Raid, bắt Pokémon hoang dã mạnh và khám phá Pokémon Camp.",
     "sections": [
       {
         "heading": "Hang Max Raid",
-        "text": "Các hang phát sáng trong Wild Area chứa trận Max Raid chống Pokémon Dynamax và Gigantamax. Dọn hang cùng NPC hoặc người chơi khác để nhận thưởng; một số hang luôn chứa huyền thoại hoặc dạng Gigantamax hiếm."
+        "text": "Tương tác với hang đang có cột sáng. Chọn một Pokémon rồi chơi cùng người khác qua Y-Comm hoặc bắt đầu với đồng đội NPC. Dùng Wishing Piece ở hang chưa sáng để mở cuộc chạm trán. Danh sách Pokémon thay đổi theo từng hang."
       },
       {
         "heading": "Giới hạn cấp và huy hiệu",
@@ -542,22 +554,25 @@
       },
       {
         "heading": "Pokémon 'mạnh' lang thang",
-        "text": "Những Pokémon hoang mạnh - gồm cả dạng tiến hóa cuối và vài huyền thoại - lang thang khắp khu vực và xuất hiện lại mỗi ngày. Truy tìm chúng để bắt chắc chắn; các con thú huyền thoại gắn với truyền thuyết Calyrex cũng có thể xuất hiện ở đây."
+        "text": "Pokémon tiến hóa cuối có thể đi lại ngoài bãi cỏ. Quay lại các khu khi thời tiết thay đổi, kiểm tra loài còn thiếu rồi mang Poké Ball và chiêu giảm HP hoặc gây trạng thái."
       },
       {
-        "heading": "Sự kiện Gigantamax Snorlax",
-        "text": "Sau khi hoàn thành Pokédex Galar, một sự kiện raid Gigantamax Snorlax trở nên khả dụng trong Wild Area - một trong những phần thưởng đáng săn nhất của bản gốc."
+        "heading": "Kiểm tra phân phối raid",
+        "text": "Gigantamax Snorlax từng xuất hiện đợt Wild Area News. Phần thưởng hoàn thành Pokédex Galar không mở cuộc chạm trán sự kiện. Kiểm tra phân phối raid đang lưu trên máy trước khi săn loài sự kiện."
       },
       {
         "heading": "Pokémon Camp và NPC",
-        "text": "Pokémon Camp cho phép bạn cắm trại cùng đội hình để tăng tình bạn và tìm vật phẩm. Wild Area còn có huấn luyện viên NPC và các sự kiện chiến đấu đặc biệt đáng làm để nhận BP và gặp Pokémon hiếm."
+        "text": "Mở Pokémon Camp để chơi với đội và nấu curry. Tìm Watt Trader ở Wild Area khi cần Wishing Piece hoặc vật tư khác."
       },
       {
         "heading": "Checklist",
-        "text": "Checklist Wild Area hậu game: dọn hang để lấy hóa thạch/vật phẩm Gigantamax, săn huyền thoại lang thang, hoàn thành Pokédex Galar để mở sự kiện Snorlax, và quay lại các khu vực mà huy hiệu giờ đã cho phép."
+        "text": "Quay lại khu cần khám phá khi gặp thời tiết phù hợp, kiểm tra hang đang hoạt động, dùng Watt mua vật tư và xem các Pokémon có trong phân phối raid trên máy."
       }
     ],
     "references": [
+      "https://swordshield.pokemon.com/en-au/gameplay/max-raid-battles/how-to-max-raid/",
+      "https://swordshield.pokemon.com/en-us/pokemon-galar-region/gigantamax-snorlax/max-raid-battle/",
+      "https://swordshield.pokemon.com/en-gb/gameplay/wild-area/",
       "https://www.gamerguides.com/pokemon-sword-and-shield/guide/intro-and-gameplay/traveling-in-galar/the-wild-area",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_25",
       "https://pokemondb.net/sword-shield/exclusive"
@@ -577,11 +592,11 @@
       },
       {
         "heading": "Hoàn thành Pokédex Galar",
-        "text": "Pokédex Galar gồm 400 loài. Điền đầy nó qua Wild Area, trao đổi với người chơi Shield để có Pokémon độc quyền, và các hang raid - hoàn thành nó cũng mở khóa sự kiện Gigantamax Snorlax."
+        "text": "Pokédex Galar bản gốc có 400 loài. Trao đổi giữa hai phiên bản, ấp trứng và tiến hóa để bổ sung ô thiếu. Cho đạo diễn game tại Hotel Ionia ở Circhester xem Pokédex đã hoàn thành để nhận Shiny Charm."
       },
       {
         "heading": "Săn shiny",
-        "text": "Sword hỗ trợ săn shiny thông thường: săn hang khi các đợt xuất hiện, dùng vật phẩm Catcher/Encounter Power từ Battle Tower, và reset các điểm gặp cố định như thú huyền thoại."
+        "text": "Để săn shiny theo cách có thể lặp lại, lấy Shiny Charm rồi ấp trứng từ hai Pokémon tương thích đến từ game khác ngôn ngữ. Bạn cũng có thể săn một loài có trong các cuộc chạm trán hoang dã thông thường."
       },
       {
         "heading": "Lưu ý Expansion Pass",
@@ -593,6 +608,8 @@
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Galar_Pok%C3%A9dex",
+      "https://bulbapedia.bulbagarden.net/wiki/Masuda_method",
       "https://pokemondb.net/sword-shield/exclusive",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_Galar_Pok%C3%A9dex_number",
       "https://www.pokemon.com/us/pokemon-video-games/pokemon-sword-and-pokemon-shield"

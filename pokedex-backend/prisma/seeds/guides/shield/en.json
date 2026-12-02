@@ -4,30 +4,32 @@
     "language": "en",
     "order": 1,
     "chapterTitle": "Arrival in Postwick",
-    "description": "Your journey to the Galar region begins at Postwick Port: a demonstration battle with Leon, the nursery, and meeting your new rival.",
+    "description": "Start at home in Postwick, meet Hop and Leon, and choose your first partner Pokémon.",
     "sections": [
       {
-        "heading": "Getting to Galar",
-        "text": "After the opening boat ride, create your character and head ashore at Postwick Port. The local lead Professor is Magnolia, and the Professor's son is Hop, who quickly becomes your rival for the Galar Pokémon League. Leon, the undefeated Champion of Galar, is also on the docks."
+        "heading": "Home in Postwick",
+        "text": "After the opening stadium scene, you take control at home in Postwick. Talk to Hop, get your bag and hat from your room, and head outside."
       },
       {
-        "heading": "Battling Leon",
-        "text": "On the way into town, Leon challenges you to a battle to test your potential. Treat it as a first taste of real battles rather than something to win; a balanced team of a few trained Pokémon is enough. After the fight, Leon leaves you to continue your adventure."
+        "heading": "Meet Leon at the station",
+        "text": "Visit Hop’s house, then take the direct Route 1 path north to Wedgehurst. Stay on the path until you have a Pokémon. Meet Hop’s brother Leon at the railway station."
       },
       {
-        "heading": "The nursery and Yamper",
-        "text": "The player's house sits next to the Pokémon Nursery in Postwick, where Hop is staying while studying with Professor Magnolia. A young Yamper has wandered into the nursery and is adopted as your partner; it fights beside you and can be used to clear debris blocking paths and doors around Galar."
+        "heading": "Choose your partner",
+        "text": "Return to Hop and Leon’s yard in Postwick. Choose Grookey (Grass), Scorbunny (Fire), or Sobble (Water). Hop chooses the starter weak to yours, and Leon looks after the remaining Pokémon."
       },
       {
-        "heading": "What to do next",
-        "text": "Explore Postwick, talk to the residents, and check the local Pokémon Center and Poké Mart for supplies. When you are ready, leave town southward through the tall grass into the Slumbering Weald, Galar's forested region, where your first serious catches and battles await."
+        "heading": "The first rival battle",
+        "text": "The next day, meet Hop outside and battle near his house. Beat his Wooloo first so your starter can learn its first move of its own type, then use that move against Hop’s starter."
       },
       {
-        "heading": "Checklist",
-        "text": "Defeat Leon's demonstration battle, get Yamper as your partner, buy a few healing items and Poké Balls at the Poké Mart, and confirm your Bag and options menus work before leaving Postwick."
+        "heading": "Next stop",
+        "text": "After the battle, follow Hop to the open gate at the edge of Postwick to look for the missing Wooloo."
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_1",
+      "https://www.pokemon.com/us/features/top-tips-to-begin-your-pokemon-sword-or-pokemon-shield-adventure",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],
@@ -38,34 +40,36 @@
     "language": "en",
     "order": 2,
     "chapterTitle": "Slumbering Weald and Wedgehurst",
-    "description": "Cross Galar's great forest, battle your first rival, and choose your starter Pokémon at Rowe's house in Wedgehurst.",
+    "description": "Search the Slumbering Weald for Wooloo, then meet Sonia in Wedgehurst and receive the Pokédex.",
     "sections": [
       {
         "heading": "Entering the Slumbering Weald",
-        "text": "Head south from Postwick into the Slumbering Weald, a dense forest full of tall grass. Wild Pokémon here include early Galar species; catch a handful so you have options before your first real trainer battles. Keep an eye on your party's health and use the items you bought in Postwick if needed."
+        "text": "Go through the open gate with Hop and follow the forest trail. Defeat the wild Skwovet and Rookidee encountered on the path."
       },
       {
-        "heading": "First rival battle",
-        "text": "Rival Hop appears during the forest sequence and challenges you to a battle. This fight is a good gauge of how your early team performs; winning is satisfying but the story continues either way."
+        "heading": "A figure in the fog",
+        "text": "Continue through the scripted encounter with the mysterious Pokémon. Your attacks pass through it, so keep taking turns until the scene ends and Leon finds you."
       },
       {
-        "heading": "Reaching Wedgehurst",
-        "text": "Exit the forest eastward into Wedgehurst, a small town with a Pokémon Center, Poké Mart, and the local dojo run by a martial artist named Rowe. Rest at the Pokémon Center to heal your team before continuing."
+        "heading": "Back to Route 1",
+        "text": "Leave the forest for Postwick and speak to your mother before setting out again. Head north toward Wedgehurst. Wooloo block the straight path, so take the grass detour."
       },
       {
-        "heading": "Choosing your starter",
-        "text": "Rowe is impressed by your progress and invites you into his house, where you choose your first partner Pokémon from three options: Grookey the Grass-type, Scorbunny the Fire-type, or Rookidee the Flying-type. Whichever you pick becomes a cornerstone of your party, though in this game you can still catch other Galar starters later through trades or special encounters, so choose the one you like."
+        "heading": "Wedgehurst Research Lab",
+        "text": "Meet Leon and visit the lab on the east side of town. Sonia gives you the Pokédex and asks you to see Professor Magnolia at her home beyond Route 2."
       },
       {
-        "heading": "After the choice",
-        "text": "Battle Rowe himself for a test of your new starter, then leave Wedgehurst. The road north leads toward Galar Route 1 and the wider Galar region; the Pokémon Center in Wedgehurst remains your healing hub for the early game."
+        "heading": "Restock in town",
+        "text": "Visit the Pokémon Center to heal. Use the shop counter if you need supplies before continuing toward Route 2."
       },
       {
         "heading": "Checklist",
-        "text": "Catch several wild Pokémon in the Slumbering Weald, beat Hop and Rowe's battles, pick your starter, and restock Potions and Poké Balls before heading to Route 1."
+        "text": "Search the Weald, return to Postwick, cross Route 1, get the Pokédex, and head toward Route 2."
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_2",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],
@@ -76,34 +80,37 @@
     "language": "en",
     "order": 3,
     "chapterTitle": "Routes 1-2 and the Wild Area Gate",
-    "description": "Travel north through Galar's first routes, meet Professor Magnolia, and unlock the vast Wild Area at the city's edge.",
+    "description": "Finish the first routes, visit Magnolia for the Gym Challenge endorsement and Dynamax Band, and reach Motostoke through the Wild Area.",
     "sections": [
       {
-        "heading": "Route 1 north",
-        "text": "From Wedgehurst, follow the road north onto Galar Route 1. The route winds through rolling fields with tall grass, berry trees, and a few optional trainer battles you can avoid or take. Stock up on Poké Balls and healing items at the last town before the Wild Area; once you enter it there are no shops until you reach a town inside."
+        "heading": "Route 1 recap",
+        "text": "Route 1 connects Postwick in the south to Wedgehurst in the north. If you already reached the Wedgehurst lab and have the Pokédex, continue from town toward Route 2."
       },
       {
         "heading": "Route 2",
-        "text": "Route 2 continues the journey through more grassland and a small river area before the Wild Area Station, where Professor Magnolia and Hop await you with directions for what comes next."
+        "text": "Meet Hop by the grass and collect Poké Balls from Leon. Follow Route 2 past the young trainers to the house beside the lake. Lotad can appear in Shield’s random grass encounters here."
       },
       {
-        "heading": "Professor Magnolia and the lab",
-        "text": "Meet Professor Magnolia properly at the research lab. She explains the Galar League and the Gym Challenge system: defeat eight Gym Leaders across the region to earn Badges, then compete in the Champion Cup. She also gives you the expedition-grade supplies that mark the next stage of your journey."
+        "heading": "Magnolia’s house",
+        "text": "Speak to Professor Magnolia, then battle Hop outside for Leon’s endorsement. After the Wishing Stars fall and you stay overnight, Magnolia gives you the Dynamax Band."
       },
       {
-        "heading": "Unlocking the Wild Area",
-        "text": "The Wild Area is a huge shared outdoor zone where wild Pokémon roam in visible overworld encounters at levels far higher than route grass. Use the camera to spot them, sneak up for an advantage, or trigger battles by walking into them. Weather changes affect which species appear, and Max Raid dens scattered around the area offer powerful Dynamax battles for rare items and Pokémon."
+        "heading": "Train to the Wild Area",
+        "text": "Return to Wedgehurst Station and board the train with Hop. Get off at Wild Area Station when Wooloo block the tracks to Motostoke."
       },
       {
-        "heading": "Arriving in Motostoke",
-        "text": "Cross the Wild Area westward to reach Motostoke, the industrial city that serves as the hub for the first stretch of the Gym Challenge. The city has a Pokémon Center and Poké Mart; heal and restock here before the story events with Team Yell unfold."
+        "heading": "Walk to Motostoke",
+        "text": "Cross the southern Wild Area toward the large brick city gates ahead. If you explore en route, be careful around strong wandering Pokémon. You can inspect an active den for a Max Raid."
       },
       {
         "heading": "Checklist",
-        "text": "Finish Routes 1-2, meet Professor Magnolia at the lab, enter the Wild Area for the first time, and reach Motostoke with a stocked Bag."
+        "text": "Receive the endorsement and Dynamax Band, board at Wedgehurst, disembark at the Wild Area and reach Motostoke on foot."
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_3",
+      "https://www.pokemon.com/us/features/top-tips-to-begin-your-pokemon-sword-or-pokemon-shield-adventure",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://www.serebii.net/swordshield/ss.shtml"
     ],
@@ -114,34 +121,36 @@
     "language": "en",
     "order": 4,
     "chapterTitle": "Motostoke and Team Yell",
-    "description": "Team Yell's ceremony in Motostoke goes wrong, pushing you toward Route 3 and the Galar Mine.",
+    "description": "Register in Motostoke, deal with Team Yell at the inn, attend the opening ceremony, and leave for Galar Mine via Route 3.",
     "sections": [
       {
-        "heading": "The opening ceremony",
-        "text": "Motostoke hosts the Gym Challenge opening ceremony, where Chairman Rose introduces himself and the stakes of the season's competition. Team Yell, the region's most powerful faction, arrives in force to cheer on their champion."
+        "heading": "Register for the challenge",
+        "text": "Meet Sonia around the Pokémon Center, then take the lift to the upper city. Enter Motostoke Stadium, show the endorsement and register for the Gym Challenge."
       },
       {
-        "heading": "Chaos and escape",
-        "text": "During the ceremony, Team Yell's supporters and Pokémon cause a commotion that disrupts the event. The player is swept up in the chaos and must escape Motostoke with the help of local allies while Team Yell's true intentions begin to surface."
+        "heading": "Team Yell at Budew Drop Inn",
+        "text": "Go west to the inn from the stadium. Beat the first two grunts, then team up with Hop for the next battle. Marnie intervenes and you can check in for the night."
+      },
+      {
+        "heading": "Opening ceremony",
+        "text": "Return to the stadium the next morning and attend the opening ceremony. Afterward you gain access to Flying Taxi. Follow the signs toward the west exit."
       },
       {
         "heading": "Route 3",
-        "text": "The only way onward runs through Galar Route 3, a long route east of Motostoke blocked partway by a tired Corviknight that forces you onto detours through grass. The route has berry trees, a flying taxi stop, and optional trainers; an Escape Rope key item is given along the way to exit dungeons quickly."
-      },
-      {
-        "heading": "Heading for the mine",
-        "text": "Route 3 leads directly into Galar Mine, a multi-part dungeon that is mandatory for the story. Heal at the Pokémon Center or a camp along the route before entering; the mine's interior has trainers and narrow paths."
+        "text": "Battle Hop near the exit, then travel west along Route 3. Sonia gives you the Escape Rope along the way. Speak to the healer outside Galar Mine if your party needs rest."
       },
       {
         "heading": "What this unlocks",
-        "text": "Clearing the mine opens Route 4 and the road to Turffield, where the first Gym Badge awaits. Keep collecting items and leveling along the way since Gym battles enforce catch and training level caps."
+        "text": "The mine takes you to Route 4 and Turffield, where your first Gym Badge awaits."
       },
       {
         "heading": "Checklist",
-        "text": "Watch the opening ceremony events, escape Motostoke, cross Route 3, and arrive at Galar Mine ready for the dungeon segment."
+        "text": "Register, clear the inn battles, attend the ceremony, defeat Hop and reach the mine entrance."
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_5",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],
@@ -152,32 +161,33 @@
     "language": "en",
     "order": 5,
     "chapterTitle": "Galar Mine No. 1 and Route 4",
-    "description": "Fight through the Galar Mine's first section, meet its guardian, and exit onto Route 4 toward Turffield Stadium.",
+    "description": "Follow the tracks through Galar Mine, defeat Bede by the exit, then follow Route 4 north to Turffield.",
     "sections": [
       {
         "heading": "Entering the mine",
-        "text": "Galar Mine No. 1 is reached at the east end of Route 3. Follow the mine tracks north through narrow passages with optional trainer battles. Stock up on Repels or use careful movement to avoid unnecessary fights if your party is weak."
+        "text": "Enter Galar Mine from the west end of Route 3. Follow the tracks through the tunnels, battling trainers along the way. Detour west before the exit for TM26 Scary Face if you want it."
       },
       {
-        "heading": "The mine's guardians",
-        "text": "Deep in the mine you encounter the area's ancient guardian Pokémon defending its territory; the encounter escalates into a real battle you must win to proceed. This is also a good place to look for Galarian Slowpoke, whose evolved forms are notable collectors' targets in this game."
+        "heading": "Bede’s challenge",
+        "text": "Bede challenges you just before the far exit. He uses Solosis at level 13, Gothita at 15 and Hatenna at 16. Use Dark, Ghost or Bug moves if available, but watch for Hatenna’s Fairy coverage."
       },
       {
         "heading": "Exit and Route 4",
-        "text": "After the guardian battle, leave the mine via its far exit onto Galar Route 4. The route leads south to Turffield, home of the first Gym in the region. Heal and check your team level before the Stadium."
+        "text": "Speak to the healer just outside the mine, then follow Route 4 north to Turffield. Explore the fields away from the main road for optional battles and items."
       },
       {
-        "heading": "Gym Challenge basics",
-        "text": "In Galar, each Gym Leader enforces catch and training level limits so challengers cannot overlevel. After earning a Badge you can catch Pokémon up to a higher level and train party members further, so the first Badge meaningfully changes how you play."
+        "heading": "Prepare for Milo",
+        "text": "Heal and bring moves that work against Grass Pokémon. The first badge raises the wild catch cap. Check Milo’s mission and team in the next chapter."
       },
       {
         "heading": "Checklist",
-        "text": "Clear Galar Mine No. 1 including the guardian battle, exit to Route 4, reach Turffield, and arrive at the Stadium with a healthy team under the current level cap."
+        "text": "Follow the mine tracks, beat Bede, exit on Route 4, heal and enter Turffield."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
-      "https://www.serebii.net/swordshield/gyms.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_5",
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -416,23 +426,23 @@
     "sections": [
       {
         "heading": "Route 9",
-        "text": "From Circhester, take Route 9 east toward Spikemuth, a factory town built on steel and industry. The route has strong trainers and useful items; a tunnel cuts through the mountains later, but for now follow the main road."
+        "text": "Take Route 9 south from Circhester. Drive off Team Yell near the doctor to unlock Water Mode on the Rotom Bike, then cross Circhester Bay to Outer Spikemuth."
       },
       {
         "heading": "Spikemuth",
-        "text": "Spikemuth is dominated by Team Yell-aligned industry and has a Pokémon Center and Poké Mart for resupply. Story events here advance the Team Yell plot before the Gym battle."
+        "text": "After you cross the bay and reach Outer Spikemuth, the main shutters are closed. Beat Marnie in battle at the side entrance and follow her into town."
       },
       {
         "heading": "Gym Leader Piers",
-        "text": "Piers leads Spikemuth Stadium with a Dark-type team, the same in both game versions. Fairy-type moves hit Dark super-effectively, so a Fairy-type ace from Ballonlea is valuable here; he Dynamaxes his signature Pokémon in the finale."
+        "text": "Neither side can Dynamax in Spikemuth. Piers uses Scrafty (44), Malamar (45), Skuntank (45) and Obstagoon (46). Fairy attacks are especially effective against Scrafty, Ground hits Skuntank’s Poison typing and Fighting hits Obstagoon hard. Watch for Obstagoon’s Counter if you rely on physical attacks."
       },
       {
         "heading": "Mission structure",
-        "text": "As with the other Gyms, complete the Stadium's mission to reach Piers. Work through the required sections methodically and keep your team healed; the Dark-type fight rewards preparation more than raw levels."
+        "text": "Street battles are the gym mission. Defeat the Team Yell trainers who appear along the route. After their final battle, follow Marnie to Piers at the end of the street."
       },
       {
         "heading": "Rewards and onward",
-        "text": "The Dark Badge is the seventh Badge. To reach the final Gym, you must return through the Route 9 Tunnel, cross back over Route 7, and re-enter Hammerlocke for Raihan's Dragon-type challenge."
+        "text": "The Dark Badge is your seventh and raises the catch cap to level 55. You also receive the Dark Uniform and TM85 Snarl. Leave Spikemuth and use the Route 9 Tunnel shortcut toward Hammerlocke for Raihan’s final gym."
       },
       {
         "heading": "Checklist",
@@ -441,6 +451,7 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_13",
       "https://pokemondb.net/sword-shield/gymleaders",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
     ],
@@ -493,7 +504,7 @@
     "sections": [
       {
         "heading": "Route 10",
-        "text": "With eight Badges in hand, take Route 10 east from Hammerlocke toward Wyndon, Galar's capital and crown jewel of the region. The route is long and trainer-dense; heal and top off your team before the city."
+        "text": "With all eight badges, take the train from Hammerlocke to White Hill Station. Travel north along the snowy Route 10 to Wyndon, healing when needed."
       },
       {
         "heading": "Wyndon",
@@ -501,7 +512,7 @@
       },
       {
         "heading": "The semifinals",
-        "text": "The Champion Cup begins with semifinals against the region's elite trainers, including rivals and champions from other parts of Galar. Each opponent fields a high-level team with no catch cap, so enter with your best six and a plan for type coverage."
+        "text": "Face Marnie first and Hop second in Wyndon Stadium. Marnie Gigantamaxes Grimmsnarl, while Hop Dynamaxes his starter. Prepare Steel or Poison for Grimmsnarl and a counter to Hop’s starter based on the Pokémon you picked at the beginning."
       },
       {
         "heading": "Preparation tips",
@@ -509,14 +520,16 @@
       },
       {
         "heading": "What comes next",
-        "text": "Win both semifinals to advance to the finals, where Champion Leon awaits atop Rose Tower. Losing sends you back to the bracket to retry, so treat each loss as a chance to adjust your lineup."
+        "text": "After the semifinal, meet Hop for dinner at the hotel. Leon does not arrive, and the story takes you into a search for the Rose Tower key before the official finals."
       },
       {
         "heading": "Checklist",
-        "text": "Reach Wyndon via Route 10, heal and finalize your team, win both semifinal matches, and prepare for Leon in the finals."
+        "text": "Reach Wyndon, heal and finalize your team, defeat Marnie and Hop, then meet Hop at the hotel."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/championcup.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://www.serebii.net/swordshield/battletower.shtml"
     ],
@@ -526,35 +539,38 @@
     "gameVersion": "shield",
     "language": "en",
     "chapterTitle": "Rose Tower, Leon and Eternatus",
-    "description": "Face Chairman Rose and Champion Leon, stop Eternatus, and decide the fate of Galar.",
+    "description": "Search Wyndon for the Rose Tower key, clear the Shield finals, stop the Darkest Day at Hammerlocke, and then challenge Leon.",
     "order": 15,
     "sections": [
       {
-        "heading": "The finals",
-        "text": "The Champion Cup finals take place in Wyndon Stadium against Champion Leon, who fields a full team of his own ace Pokémon. This is the hardest single battle of the main story; heal before entering and be ready to retry with adjusted moves."
-      },
-      {
         "heading": "Rose Tower",
-        "text": "After the finals, Chairman Rose reveals his true plan at Rose Tower in Wyndon. Team Yell's role and the legend behind the tower unfold as the story moves toward its climax; follow the on-screen guidance through the tower's events."
+        "text": "Follow Piers and Marnie to find the League Staff member carrying the key around Wyndon. Beat him as he moves between hiding spots, then go to Rose Tower. Pair with Hop against Macro Cosmos staff in the elevator and defeat Oleana at the top."
       },
       {
-        "heading": "The Energy Plant and Eternatus",
-        "text": "The climax sends you through the Energy Plant in Hammerlocke to stop the ancient Pokémon Eternatus, which Rose has drawn power from to attempt Dynamaxing it. Battles here are story-critical and feature Dynamax mechanics at full force."
+        "heading": "The Shield finals",
+        "text": "Return to the stadium. Bede interrupts first. After him, beat Nessa, Allister and Raihan in order. Their aces are Gigantamax Drednaw, Gengar and Duraludon. Rose interrupts before the title match and announces the Darkest Day."
       },
       {
-        "heading": "Rescuing Galar",
-        "text": "Defeat Eternatus to halt Rose's plan and restore Galar. The ending includes league ceremony scenes and sets up the post-game; make sure to save after the credits so post-game content is unlocked."
+        "heading": "Relics and the Energy Plant",
+        "text": "Head back to the altar in the Slumbering Weald with Hop. Take the Rusted Shield while Hop takes the Rusted Sword. Go to Hammerlocke Stadium, take the elevator to the Energy Plant and beat Rose’s Steel-type team."
       },
       {
-        "heading": "Version note",
-        "text": "In Pokémon Shield, the cover Legendary is Zamazenta, which becomes available to encounter after the main story in the Slumbering Weald; see the post-game chapter for details."
+        "heading": "Eternatus",
+        "text": "Go to the tower summit and win the first Eternatus battle. Keep going through the scripted turns in the Eternamax battle until Zacian and Zamazenta answer the relics. Fight alongside them and Hop, then throw a ball to catch Eternatus."
+      },
+      {
+        "heading": "The title match",
+        "text": "Return to Wyndon after the crisis and defeat Leon. Aegislash, Dragapult and Haxorus are always on his team. The pair that follows depends on your starter. Save an answer for his Gigantamax Charizard, whose Fire, Flying, Grass and Rock attacks can punish a poor switch."
       },
       {
         "heading": "Checklist",
-        "text": "Win the finals against Leon, clear Rose Tower's story events, defeat Eternatus at the Energy Plant, watch the ending, and save to unlock post-game content."
+        "text": "Recover the tower key, defeat Oleana, win the finals, retrieve the relics, stop Rose and catch Eternatus, then return to Wyndon and defeat Leon."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/championcup.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.serebii.net/swordshield/hop.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],
@@ -569,15 +585,15 @@
     "sections": [
       {
         "heading": "The Battle Tower",
-        "text": "Back home, Leon has rebuilt Rose Tower into the Battle Tower, a ranked battle facility. Instead of fixed floors, you climb tiers from Beginning through Poké Ball, Great Ball, Ultra Ball, and Master Ball based on wins; losses drop your placement, so build a resilient six-Pokémon team. Leon himself guards the higher ranks with teams exclusive to him, including a Gigantamax Charizard rematch-style battle."
+        "text": "Enter Wyndon’s Battle Tower after the credits. Register three Pokémon for Singles or four for Doubles and try a rental team if yours is not ready. Earn BP and face Leon’s Gigantamax Charizard at rank checkpoints; the lobby offers Type: Null and Hyper Training."
       },
       {
         "heading": "Zamazenta and the Slumbering Weald",
-        "text": "Your cover Legendary Zamazenta waits in the Slumbering Weald after the main story. Defeating or capturing it is a personal goal rather than a requirement; Professor Magnolia also gives a Master Ball after you return home, usable once on any Pokémon."
+        "text": "Get the Master Ball from Professor Magnolia at home, then return to the Slumbering Weald altar to battle Hop and try to return the relics. Follow Sordward and Shielbert’s quest through the stadiums to Hammerlocke. Defeat Shielbert there, subdue Zacian and catch Zamazenta."
       },
       {
         "heading": "Max Raid dens",
-        "text": "The Wild Area's dens keep spawning powerful Dynamax Pokémon every day. Raid with other players or NPCs to earn rare items, Ability Patches, and event Pokémon; some dens feature version-exclusive or event-only species worth hunting."
+        "text": "Check active dens and raid with NPCs or other players for rewards including Exp. Candy and TRs. For an Ability Patch in Sword or Shield, use the Crown Tundra’s Dynite Ore exchange, a separate DLC activity."
       },
       {
         "heading": "Version exclusives",
@@ -585,7 +601,7 @@
       },
       {
         "heading": "Pokédex completion and side content",
-        "text": "Post-game goals include finishing the Galar Pokédex, breeding at the Day Care for Egg moves and shinies, visiting Pokémon Camp for bonding, and checking the Rotom that appears in the Slumbering Weald. Higher-level rematches with Gym Leaders also become available through the League Card album system."
+        "text": "Complete the Galar Pokédex, breed at the Pokémon Nursery and visit Camp to build friendship. Return to Wyndon Stadium and speak to the receptionist to enter post-game Champion Cup tournaments."
       },
       {
         "heading": "Scope note",
@@ -598,6 +614,11 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/battletower.shtml",
+      "https://swordshield.pokemon.com/en-au/gameplay/max-raid-battles/how-to-max-raid/",
+      "https://swordshield.pokemon.com/en-us/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Slumbering_Weald",
+      "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/",
+      "https://www.serebii.net/swordshield/championcup.shtml",
       "https://pokemondb.net/sword-shield/exclusive",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],

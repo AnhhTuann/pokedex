@@ -63,42 +63,35 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 2,
-    "chapterTitle": "Thành phố Violet & Huy hiệu Zephyr của Falkner",
-    "description": "Đi về phía tây qua Route 29-31 tới Violet City, làm nhiệm vụ cho Mr. Pokemon, đánh bại Falkner để nhận Huy hiệu Zephyr, leo Sprout Tower lấy HM05 Flash và nhận Trứng Togepi.",
+    "chapterTitle": "Violet City: Sprout Tower và Huy hiệu Zephyr",
+    "description": "Đến Violet City, lấy Flash ở Sprout Tower và đánh bại Falkner để nhận huy hiệu đầu tiên của Johto.",
     "sections": [
       {
-        "heading": "Đường đến Violet City",
-        "text": "Sau khi nhận Giày Chạy từ đối thủ ở Thành phố Cherrygrove, hãy đi về phía tây vào Route 29 nơi có bụi cỏ cao. Vượt qua lần lượt Route 29, 30 và 31, nâng cấp Pokémon khởi đầu và hồi phục tại các Pokémon Center trên đường. Route 29 và Route 30 có nhiều vật phẩm và đường câu cá phía nam về New Bark. Khi đến Route 31, đi tiếp về phía bắc vào Violet City."
+        "heading": "Đến Violet City",
+        "text": "Sau khi đưa Mystery Egg về cho Elm ở chương 1, đi qua Cherrygrove và tiếp tục lên phía bắc theo Route 30. Từ Route 31, đi về phía tây vào Violet City. Dark Cave là nhánh tùy chọn."
       },
       {
-        "heading": "Nhiệm vụ cho Mr. Pokemon",
-        "text": "Giáo sư Elm nhờ bạn tìm người bạn của ông, nickname là Mr. Pokemon, chuyên nghiên cứu Pokémon và thường gửi email cho giáo sư những phát hiện kỳ lạ. Trong chuyến đi bạn sẽ nhận được một Quả Trứng lạ từ Mr. Pokemon và gặp những người tò mò khác. Giữ kỹ Quả Trứng này - nó quan trọng ở Violet City."
+        "heading": "Sprout Tower",
+        "text": "Qua cầu phía bắc thành phố để vào tháp. Đánh các Sage dọc đường. Khi đối thủ rời tầng trên cùng, đánh bại Elder để nhận HM05 Flash."
       },
       {
-        "heading": "Gym Violet - Falkner",
-        "text": "Nhà thi đấu nằm phía đông Pokémon Center, sau một quảng trường nhỏ. Gym Leader Falkner dùng các Pokémon hệ Flying như Pidgey, Spearow và con mạnh nhất Dodrio. Chiêu đặc trưng Gust của hắn đánh xuyên được cả Fly, nên hãy cẩn thận. Đánh bại hắn để nhận Huy hiệu Zephyr và tiền thưởng hậu hĩnh."
+        "heading": "Đội hệ Bay của Falkner",
+        "text": "Tại Violet Gym, Falkner dùng Pidgey (cấp 7) và Pidgeotto (cấp 9). Cả hai dùng Mud-Slap làm giảm độ chính xác, còn Pidgeotto có thêm Gust. Hồi máu trước trận và chuẩn bị Pokémon dự phòng nếu độ chính xác tụt thấp. Thắng trận nhận Huy hiệu Zephyr và TM31 Mud-Slap. Huy hiệu cho phép dùng Flash ngoài trận."
       },
       {
-        "heading": "Phần thưởng sau huy hiệu",
-        "text": "Có hai điều mở ra ở Violet City sau Falkner. Thứ nhất, quay lại Pokémon Center và nói chuyện với trợ lý của giáo sư Elm: cô sẽ nhận Quả Trứng lạ bạn mang theo và trả lại cho bạn một Trứng Togepi, nở ra thành Togepi. Thứ hai, với Huy hiệu Zephyr bạn đã có thể dùng HM05 Flash ngoài chiến đấu."
+        "heading": "Trứng Togepi và lối ra phía nam",
+        "text": "Sau trận, chừa một chỗ trống trong đội rồi gặp trợ lý Elm tại Pokémon Center để nhận trứng nở thành Togepi. Nếu muốn, đổi Bellsprout lấy Onix với NPC trong thành phố. Sau khi có huy hiệu, đi xuống Route 32 hướng tới Union Cave."
       },
       {
-        "heading": "Sprout Tower - HM05 Flash",
-        "text": "Phía bắc nhà thi đấu là Sprout Tower, một võ đường ba tầng toàn Bellsprout và Gastly. Leo lên 3F và đánh bại cao tăng Sage Li đang huấn luyện Bellsprouts. Ông thưởng cho bạn HM05 Flash, dùng để soi sáng các hang động tối như Burned Tower và Ruins of Alph về sau."
-      },
-      {
-        "heading": "Điểm tùy chọn",
-        "text": "Nếu muốn luyện thêm, Ruins of Alph nằm phía đông Violet City nhưng cần Flash và giải đố - hoàn toàn tùy chọn. Bạn cũng có thể ấp trứng Togepi ở bất cứ đâu sau vài nghìn bước đi."
-      },
-      {
-        "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: Pokémon khởi đầu ~lv15+, đã có Giày Chạy, đã nhận Huy hiệu Zephyr, đã có Trứng Togepi, đã có HM05 Flash trong túi. Tiếp theo: đi lên phía bắc qua Route 31/32 về Azalea Town để gặp Slowpoke Well và Huy hiệu Hive của Bugsy, hoặc rẽ sang Route 33 để bắt đầu hướng về Goldenrod."
+        "heading": "Checklist",
+        "text": "Lấy Flash, nhận Huy hiệu Zephyr và TM31, nhận trứng, rồi đi về phía Union Cave."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Crystal/Part_1",
-      "https://www.serebii.net/crystal/tmhm.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_II"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VioletGym.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/SproutTower3F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VioletPokecenter1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -106,38 +99,37 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 3,
-    "chapterTitle": "Slowpoke Well & Huy hiệu Hive của Bugsy",
-    "description": "Đuổi Team Rocket khỏi Slowpoke Well ở Azalea Town, giúp Kurt tìm lại Farfetch'd lạc trong Ilex Forest để nhận HM01 Cut, và đánh bại Bugsy để nhận Huy hiệu Hive.",
+    "chapterTitle": "Azalea Town: Slowpoke Well và Huy hiệu Hive",
+    "description": "Vượt Union Cave, đuổi Team Rocket khỏi Slowpoke Well rồi mở đường qua Ilex Forest bằng Cut.",
     "sections": [
       {
-        "heading": "Azalea Town và Slowpoke Well",
-        "text": "Tiếp tục về phía tây/bắc qua Route 33 vào Azalea Town, một thị trấn nhỏ yên tĩnh chuyên nung than. Team Rocket đã chiếm Slowpoke Well ở phía đông và đang cắt đuôi những con Slowpoke được nuôi như thú cưng của thị trấn. Nói chuyện với Kurt - thợ làm Poké Ball ở nhà phía tây bắc - rồi theo ông vào giếng."
+        "heading": "Từ Violet đến Azalea",
+        "text": "Đi về phía nam theo Route 32, vượt Union Cave để ra Route 33 rồi đi về phía tây vào Azalea. Hồi máu trước khi xuống giếng."
       },
       {
-        "heading": "Đánh bại lũ grunt",
-        "text": "Tầng B1F của Slowpoke Well có nhiều Rocket Grunt với Pokémon Normal và Poison yếu. Đánh bại hết bọn chúng, chúng sẽ bỏ chạy và Slowpoke được giải thoát. Kurt cảm ơn bạn và đưa bạn về nhà. Tầng dưới của giếng còn có TM18 Rain Dance, một King's Rock và một Full Heal ẩn, nhưng để vào được cần Surf và Strength mà bạn chưa có - hãy đánh dấu quay lại sau."
+        "heading": "Slowpoke Well",
+        "text": "Gặp Kurt tại nhà rồi theo ông đến giếng ở đầu phía đông thị trấn. Xuống giếng, nói chuyện với Kurt rồi đánh các lính Team Rocket để giải cứu Slowpoke. Kurt trở về nhà và tặng bạn Lure Ball."
       },
       {
-        "heading": "Nghề làm Poké Ball của Kurt",
-        "text": "Sau khi giếng sạch bóng, Kurt tặng bạn một Lure Ball để câu cá. Quan trọng hơn, Kurt sẽ chế tạo Poké Ball Apricorn: tìm cây Apricorn trên các route như Azalea Town, Route 37 và Route 42, đưa ông các quả, ông sẽ biến chúng thành bóng đặc biệt. Ở Crystal, ông có thể làm nhiều bóng cùng một màu mỗi lần, rất tiện để tích trữ Heavy Ball, Level Ball hay Fast Ball."
+        "heading": "Đội hệ Bọ của Bugsy",
+        "text": "Sau khi Team Rocket rời đi, thách đấu Bugsy. Đội của Bugsy gồm Metapod (cấp 14), Kakuna (cấp 14) và Scyther (cấp 16). Fury Cutter của Scyther mạnh dần nếu đánh trúng liên tiếp. Chiêu hệ Lửa hoặc Bay có lợi thế. Thắng trận nhận Huy hiệu Hive để dùng Cut ngoài trận và TM49 Fury Cutter."
       },
       {
-        "heading": "Ilex Forest - HM01 Cut",
-        "text": "Phía tây Azalea là Ilex Forest, rừng rậm tối đen. Vào từ phía Azalea và tìm con Farfetch'd bỏ trốn của người thợ than. Đuổi nó quanh các đường vòng cho đến khi nó chịu quay về chỗ chủ; ông thưởng cho bạn HM01 Cut. Với Huy hiệu Hive, bạn giờ có thể dùng Cut ngoài chiến đấu - lưu ý nhiệm vụ Farfetch'd này không cần Cut, chỉ cần kiên nhẫn."
+        "heading": "Ilex Forest",
+        "text": "Hồi máu trước khi rời Azalea về phía tây vì đối thủ sẽ chặn bạn gần cổng. Trong rừng, tiếp cận Farfetch’d từ hướng khiến nó chạy về phía người học việc. Người đốt than trao HM01 Cut sau khi bạn đưa Farfetch’d về. Dạy Cut cho Pokémon tương thích để chặt cây nhỏ chắn đường chính, rồi đi lên phía bắc qua Route 34 đến Goldenrod City. Nếu chơi bản quốc tế, ghé Day Care ở Route 34 để nhận Odd Egg."
       },
       {
-        "heading": "Gym Bugsy - Huy hiệu Hive",
-        "text": "Quay lại Azalea, nhà thi đấu là mê cung Bug Catcher và Twin dẫn tới Gym Leader Bugsy. Đội của hắn toàn hệ Bug: Scyther, Beedrill và Pinsir là điển hình. Chiêu Fire, Flying và Rock rất mạnh ở đây; một Quilava hay Pidgeotto sẽ giúp ích nhiều. Đánh bại Bugsy để nhận Huy hiệu Hive - mở khóa Cut ngoài chiến đấu - và TM49 Fury Cutter làm phần thưởng."
-      },
-      {
-        "heading": "Trận tái đấu và bước tiếp theo",
-        "text": "Thử rời Azalea và đối thủ sẽ chặn bạn lại cho một trận tái đấu khó hơn với Zubat, Gastly và Pokémon khởi đầu đã tiến hóa - thắng hắn để lấy thêm tiền. Với Huy hiệu Hive bạn đã có thể qua các cây chặn trên Route 34 về Day Care và Route 35/36 về Goldenrod. Route 34 cũng là nơi, riêng Crystal, ông chủ Day Care tặng bạn Odd Egg."
+        "heading": "Checklist",
+        "text": "Giải cứu Slowpoke, nhận Huy hiệu Hive và TM49, hạ đối thủ, lấy Cut và đến Route 34."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Crystal/Part_2",
-      "https://dexvoyage.com/walkthrough/gold-silver-crystal/05-azalea-town-slowpoke-well-bugsy/",
-      "https://bulbapedia.bulbagarden.net/wiki/Ilex_Forest"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/AzaleaTown.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/SlowpokeWellB1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/AzaleaGym.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/IlexForest.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/DayCare.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -145,38 +137,27 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 4,
-    "chapterTitle": "Goldenrod City & Huy hiệu Plain của Whitney",
-    "description": "Đi qua Route 35-37 tới Goldenrod City, vào Underground bằng Flash, đánh bại Miltank Rollout của Whitney để nhận Huy hiệu Plain, và nhận Odd Egg ở Day Care Route 34.",
+    "chapterTitle": "Goldenrod City và Huy hiệu Plain của Whitney",
+    "description": "Qua Route 34, hạ Whitney rồi chuẩn bị mở đường qua Sudowoodo.",
     "sections": [
       {
-        "heading": "Đường đến Goldenrod",
-        "text": "Từ Azalea, đi Route 33 lên phía bắc tới Route 34, rồi qua Route 35 cạnh National Park. Route 35 có nhiều trận trainer và vật phẩm TM04 Rollout. Trên Route 36 bạn sẽ gặp cây lạ chặn đường: xịt nó bằng SquirtBottle (nhặt ở Route 35) để đấu Sudowoodo, sau đó một người đàn ông trên route tặng bạn TM08 Rock Smash. Route 36 cũng giáp National Park, nơi tổ chức Bug-Catching Contest vào thứ Ba, Năm và Bảy. Route 37 dẫn tới Goldenrod; các cây Apricorn ở đây cho quả Red, Blue và Black Apricorn cho Kurt."
+        "heading": "Vào thành phố",
+        "text": "Từ Ilex Forest theo Route 34 về phía bắc, đi qua Day Care. Hồi máu ở Pokémon Center và mua đồ tại Department Store. Gym nằm ở một tòa nhà riêng."
       },
       {
-        "heading": "Goldenrod City",
-        "text": "Goldenrod là thành phố lớn nhất Johto. Các tòa nhà đáng chú ý: Pokémon Center, Department Store với quầy TM ở tầng trên bán TM lấy tiền xu, Game Corner, và lối vào Underground gần Department Store. Underground cần HM05 Flash để vào - bạn đã có Flash từ Sprout Tower nên hãy khám phá vật phẩm và Pokémon hoang, nhưng cửa hàng vẫn đóng vì Team Rocket đang kiểm soát."
+        "heading": "Đấu Whitney",
+        "text": "Whitney mở trận bằng Clefairy (cấp 18), sau đó dùng Miltank (cấp 20). Chiêu hệ Giác đấu có lợi thế. Miltank hồi máu bằng Milk Drink, có thể làm Pokémon khác giới mất lượt bằng Attract và tăng sát thương Rollout khi đánh trúng liên tiếp. Giữ Pokémon dự phòng và tìm cách ngắt chuỗi Rollout."
       },
       {
-        "heading": "Gym Whitney - Huy hiệu Plain",
-        "text": "Gym của Whitney có một câu đố sàn nhà cùng Miltank hệ Normal dùng Rollout - con bài tủ của bà. Rollout của Miltank khởi đầu yếu rồi tăng gấp đôi mỗi lượt, nên đừng hoảng khi đầu trận yếu - hãy dùng đòn vật lý mạnh hoặc chiêu status. Không có khắc hệ đặc biệt ở đây; coverage Fighting và Rock là lý tưởng. Đánh bại bà để nhận Huy hiệu Plain - mở khóa HM04 Strength ngoài chiến đấu."
-      },
-      {
-        "heading": "Odd Egg (riêng Crystal)",
-        "text": "Nếu bạn đã ghé Day Care ở Route 34, ông chủ Day Care sẽ tặng bạn Odd Egg - quà tặng độc quyền của Crystal. Nó nở ra thành một trong các Pokémon con: Pichu, Cleffa, Igglybuff, Smoochum, Magby, Elekid hoặc Tyrogue, đứa nào cũng biết Dizzy Punch. Bản phát hành phương Tây có tỷ lệ nhỏ nở ra shiny - phần thưởng thú vị nếu bạn giữ nó."
-      },
-      {
-        "heading": "Cửa hàng, Game Corner và nội dung tùy chọn",
-        "text": "Tiêu tiền xu ở Game Corner để đổi giải thưởng; phá đảo có thể nhận được các loại Poké Ball hiếm. Underground bán vật phẩm hữu ích khi mở lại. Bạn cũng có thể ghé Radio Tower lúc này, nhưng đừng lên các tầng trên - Team Rocket chưa hành động và tháp hầu như đóng cửa với khách."
-      },
-      {
-        "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: đã nhận Huy hiệu Plain, đã nhận Odd Egg (hoặc đang ấp), đã có Flash cho khu vực tối, đã tích trữ Apricorn. Tiếp theo: đi tiếp lên phía bắc Route 35 về Ecruteak City để gặp Burned Tower, lấy HM Surf, và Huy hiệu Fog của Morty - hoặc rẽ sang Route 42 và Mahogany để tới Lake of Rage."
+        "heading": "Nhận huy hiệu và điểm đến tiếp theo",
+        "text": "Khi Whitney ngừng khóc, nói chuyện lại để nhận Huy hiệu Plain và TM45 Attract. Đi theo Route 35 qua National Park và gặp Floria bên cây lạ ở Route 36. Quay lại tiệm hoa Goldenrod, nói chuyện với Floria rồi hỏi chị cô để lấy SquirtBottle."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Crystal/Part_4",
-      "https://retrogameindex.com/games/pokemon-crystal/walkthrough/",
-      "https://dexvoyage.com/walkthrough/gold-silver-crystal/"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/GoldenrodGym.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/GoldenrodFlowerShop.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/Route36.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -184,38 +165,28 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 5,
-    "chapterTitle": "Ecruteak City & Bộ ba Thần Thú Thức Tỉnh",
-    "description": "Gặp Bill và sửa Time Capsule, đánh bại năm Kimono Girl để lấy HM03 Surf, khám phá Burned Tower đánh thức Raikou, Entei và Suicune, đồng thời nhận Huy hiệu Fog của Morty.",
+    "chapterTitle": "Ecruteak City: Surf, Burned Tower và Morty",
+    "description": "Mở Route 36, thả ba thần thú và lấy Huy hiệu Fog để dùng Surf.",
     "sections": [
       {
-        "heading": "Bill và Time Capsule",
-        "text": "Ecruteak City nằm ở cuối Route 35-37. Pokémon Center đóng cửa lúc đầu vì Bill - nhà phát minh của Pokémon Storage PC - đang ở đó sửa Time Capsule, thiết bị cho phép Johto trao đổi với các game Kanto. Nói chuyện với anh ấy để bắt đầu sửa; khi xong, chờ khoảng một ngày trước khi dùng. Sau đó, ghé nhà Bill ở Goldenrod: Bill tặng bạn một Eevee lv20, và chị gái anh ấy cho bạn số điện thoại để truy cập PC Storage từ mọi nơi. Ở Crystal, cha của Bill chính là Move Tutor - hữu ích cho hậu game."
+        "heading": "Mở đường Route 36",
+        "text": "Dùng SquirtBottle lên Sudowoodo (cấp 20). Hãy bắt nếu muốn giữ nó, rồi đi lên phía bắc qua Route 37 đến Ecruteak."
       },
       {
-        "heading": "Dance Theater - HM03 Surf",
-        "text": "Khác với Gold và Silver, Crystal giới thiệu Surf dưới dạng HM03. Đến Dance Theater ở Ecruteak và đánh bại cả năm nữ trainer Kimono Girl, mỗi người dùng một tiến hóa của Eevee. Người đàn ông ăn mặc lịch lãm xem buổi biểu diễn sẽ tặng bạn HM03 Surf. Bạn cần Huy hiệu Fog để dùng nó ngoài chiến đấu - Morty sẽ cung cấp ngay sau đây, nên đây là tấm vé cho mọi đường nước ở Johto."
+        "heading": "Hai điểm dừng ở Ecruteak",
+        "text": "Ở Dance Theater, đánh bại năm Kimono Girls rồi nói với khán giả đi cùng Rhydon để lấy HM03 Surf. Ở Burned Tower, đánh bại đối thủ, xuống tầng hầm và đến gần ba Pokémon huyền thoại để chúng rời tháp. Trong Crystal, Eusine xuất hiện trong tháp, sàn sập đưa bạn xuống tầng hầm sau trận đối thủ. Hãy hoàn tất sự kiện thả ba thần thú để mở Ecruteak Gym."
       },
       {
-        "heading": "Burned Tower",
-        "text": "Phía tây bắc thị trấn là Burned Tower, nơi đặt Gym hệ Fire. Vào trong và đối thủ sẽ thách đấu bạn với Haunter, Magnemite, Zubat và Pokémon khởi đầu đã tiến hóa - thắng hắn để lấy tiền thưởng. Khám phá các tầng (Rock Smash giúp phá đá nứt), rồi nhảy xuống hố chính giữa tới tầng hầm. Ở đó, Raikou, Entei và Suicune đang ngủ say; chúng thức tỉnh và bỏ chạy, từ đó cả ba Thần Thú lang thang khắp các route của Johto. Đây là bước ngoặt cốt truyện của Crystal: Suicune là huyền thoại của game này."
-      },
-      {
-        "heading": "Gym Morty - Huy hiệu Fog",
-        "text": "Gym đóng cửa cho đến khi bạn đi qua Burned Tower. Gym Leader Morty dùng hệ Ghost: Gastly, Haunter và Gengar. Chiêu Dark và Psychic rất lý tưởng; một dòng Drowzee hoặc Umbreon của Eevee sẽ giúp ích. Đánh bại hắn để nhận Huy hiệu Fog và TM30 Shadow Ball. Huy hiệu này mở khóa Surf ngoài chiến đấu."
-      },
-      {
-        "heading": "Eusine và những lần Suicune xuất hiện",
-        "text": "Một nhân vật mới, Eusine, xuất hiện ở Burned Tower: người đàn ông đã dành một thập kỷ săn đuổi Suicune và muốn đấu với bạn để giành sự chú ý của nó. Bạn sẽ thấy Suicune lang thang ở những điểm cố định theo thứ tự: đầu tiên phía bắc Cianwood City, rồi Route 42 gần Mt. Mortar, rồi Route 36 cạnh cổng National Park - nó luôn nhảy đi khi bị nhìn thấy và sự kiện lặp lại cho tới Tin Tower. Hãy nhớ vị trí từng lần gặp; bạn sẽ cần chuỗi này về sau."
-      },
-      {
-        "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: Time Capsule đã sửa, đã có Eevee, đã nhận HM03 Surf, đã có Huy hiệu Fog, ba Thần Thú đã thức tỉnh. Tiếp theo: đi về phía tây qua Route 39-41 tới Olivine City để làm nhiệm vụ Lighthouse và Huy hiệu Mineral của Jasmine, rồi lướt sóng sang Cianwood để lấy Huy hiệu Storm của Chuck."
+        "heading": "Morty và Huy hiệu Fog",
+        "text": "Đi theo lối an toàn qua sàn tối của Gym. Morty dùng Gastly (21), Haunter (21), Gengar (25) và Haunter (23). Gengar có Hypnosis, Shadow Ball và Dream Eater. Thắng để nhận Huy hiệu Fog và TM30 Shadow Ball, rồi dùng được Surf ngoài trận. Rời thành phố về phía tây để đến Olivine."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Burned_Tower",
-      "https://www.serebii.net/crystal/eusine.shtml",
-      "https://retrogameindex.com/games/pokemon-crystal/tms-and-hms/"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/EcruteakGym.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/DanceTheater.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/BurnedTower1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/BurnedTowerB1F.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -223,38 +194,29 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 6,
-    "chapterTitle": "Hải đăng Olivine & Gym Chuck ở Cianwood",
-    "description": "Leo Hải đăng Olivine tìm Ampharos Amphy bị bệnh, mua SecretPotion từ hiệu thuốc Cianwood, lướt sóng giữa hai thành phố, và đánh bại Chuck để nhận Huy hiệu Storm cùng HM02 Fly.",
+    "chapterTitle": "Hải đăng Olivine, Cianwood và Huy hiệu Storm",
+    "description": "Lấy SecretPotion ở Cianwood, hạ Chuck và nhận Fly.",
     "sections": [
       {
-        "heading": "Đường tới Olivine",
-        "text": "Từ Ecruteak, đi Route 40 về phía tây và Route 39 xuống phía nam tới Olivine City. Hải đăng nằm ở phía đông. Bên trong, Gym Leader Jasmine của Olivine vắng mặt - bà đang chăm sóc Ampharos Amphy bị bệnh, con Pokémon cung cấp năng lượng cho hải đăng. Leo các tầng của hải đăng, đánh trainer và rơi xuống các lỗ, để lên tới đỉnh gặp bà."
+        "heading": "Gặp Jasmine",
+        "text": "Từ Ecruteak đi về phía tây qua Route 38–39. Leo hải đăng Olivine để gặp Jasmine và Ampharos đang ốm tên Amphy. Jasmine nhờ bạn lấy thuốc từ Cianwood."
       },
       {
-        "heading": "Nhiệm vụ SecretPotion",
-        "text": "Jasmine nhờ bạn đi qua biển tới Cianwood City và mua SecretPotion ở hiệu thuốc để chữa cho Amphy. Giờ bạn đã có Surf từ Ecruteak và có thể vượt biển qua Route 40 và Route 41. Nhận thuốc ở Cianwood rồi mang về trả cho Jasmine trên đỉnh hải đăng."
+        "heading": "Vượt biển",
+        "text": "Mang theo Pokémon biết Surf. Vượt Route 40–41 đến Cianwood rồi ghé hiệu thuốc lấy SecretPotion. Nếu cần Strength để đẩy đá trong Gym của Chuck, lấy HM04 Strength từ thủy thủ ở Olivine Café."
       },
       {
-        "heading": "Cianwood City và lần gặp Suicune đầu tiên",
-        "text": "Cianwood là thị trấn cảng nhỏ. Ngay phía bắc thị trấn, trên một bờ đất, bạn sẽ thấy Suicune lần đầu tiên kể từ Burned Tower; nó bỏ chạy qua mặt nước và Eusine xuất hiện thách đấu bạn. Đây là lần gặp thứ 1 trong 3 trước Tin Tower - hãy ghi nhớ và đi tiếp. Thị trấn cũng có Gym hệ Fighting cần Strength để đẩy tảng đá trong câu đố."
-      },
-      {
-        "heading": "Gym Chuck - Huy hiệu Storm",
-        "text": "Thách đấu Gym Leader Chuck, người dùng các Pokémon hệ Fighting như Machop, Hitmonlee và Hitmonchan. Chiêu đặc trưng DynamicPunch là đòn Fighting mạnh có thể gây confuse - hãy đề phòng. Mang theo coverage Flying hoặc Psychic. Đánh bại Chuck để nhận Huy hiệu Storm, TM01 DynamicPunch, và - từ người vợ của ông ấy đứng ngoài gym - HM02 Fly."
-      },
-      {
-        "heading": "HM02 Fly và cách dùng",
-        "text": "Với Huy hiệu Storm, HM02 Fly cho phép dịch chuyển giữa các thị trấn đã ghé, tiết kiệm rất nhiều thời gian quay lại. Nó cũng mở đường tắt như Goldenrod sang Ecruteak và Cianwood sang Olivine. Hãy dạy nó cho một Pokémon trâu sớm."
-      },
-      {
-        "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: Amphy đã khỏi, SecretPotion đã giao, đã nhận Huy hiệu Storm, đã có HM02 Fly, đã ghi nhận lần gặp Suicune thứ 1. Còn lại: Huy hiệu Mineral của Jasmine - quay lại Olivine Gym sau khi hải đăng được sửa. Tiếp theo: thách đấu Jasmine, rồi đi về phía đông qua Route 42 tới Mahogany và Lake of Rage."
+        "heading": "Chuck và Fly",
+        "text": "Chuck dùng Primeape (cấp 27) và Poliwrath (cấp 30). Chuẩn bị đối phó Hypnosis, Surf và DynamicPunch của Poliwrath. Thắng trận nhận Huy hiệu Storm và TM01 DynamicPunch, sau đó gặp vợ Chuck bên ngoài để nhận HM02 Fly. Dạy Fly cho Pokémon tương thích hoặc dùng Surf để mang thuốc về Olivine. Ở phía bắc Cianwood, bạn có thể gặp Suicune và đấu với Eusine sau khi Suicune chạy đi."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Olivine_Lighthouse",
-      "https://bulbapedia.bulbagarden.net/wiki/Amphy",
-      "https://guidestrats.com/pokemon-crystal-hm02-fly/"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/OlivineLighthouse6F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/OlivineCafe.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodPharmacy.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodGym.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodCity.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -262,38 +224,28 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 7,
-    "chapterTitle": "Huy hiệu Mineral của Jasmine & Gyarados Đỏ ở Lake of Rage",
-    "description": "Quay lại Olivine đánh bại Jasmine để nhận Huy hiệu Mineral, rồi đi về phía đông qua Route 42-43 tới Lake of Rage gặp Gyarados đỏ và lời cảnh báo của Lance về Team Rocket.",
+    "chapterTitle": "Huy hiệu Mineral của Jasmine và Lake of Rage",
+    "description": "Chữa bệnh cho Amphy, đấu Jasmine và tìm Gyarados đỏ.",
     "sections": [
       {
-        "heading": "Gym Jasmine - Huy hiệu Mineral",
-        "text": "Sau khi Amphy khỏi bệnh, Jasmine quay lại Olivine Gym. Cô là cô gái nhút nhát dùng Pokémon hệ Steel, nổi bật nhất là con Steelix, cùng Onix. Chiêu Fighting và Ground là câu trả lời kinh điển; một attacker Fire hoặc Fighting mạnh sẽ rất hiệu quả. Cô thưởng cho bạn Huy hiệu Mineral - mở khóa HM04 Strength ngoài chiến đấu - và TM23 Iron Tail."
+        "heading": "Chữa bệnh cho Amphy",
+        "text": "Mang SecretPotion lên hải đăng và đưa cho Jasmine. Sau khi Amphy hồi phục, thách đấu Jasmine ở Olivine Gym."
       },
       {
-        "heading": "HM04 Strength",
-        "text": "Bạn đã nhận HM04 Strength từ một thủy thủ ở Olivine Café trước đó. Giờ đã có Huy hiệu Plain nên nó hoạt động ngoài chiến đấu - dùng nó cho các câu đố tảng đá ở Cianwood Gym (nếu bạn bỏ qua), và sau này ở Ice Path cùng Victory Road."
+        "heading": "Gym hệ Thép",
+        "text": "Jasmine dùng hai Magnemite (đều cấp 30) và Steelix (cấp 35). Chiêu hệ Đất đặc biệt hiệu quả trước Magnemite. Dùng chiêu hệ Nước, Lửa hoặc chiêu khắc hệ khác với Steelix. Thắng để nhận Huy hiệu Mineral và TM23 Iron Tail."
       },
       {
-        "heading": "Route 42 - lần gặp Suicune thứ 2",
-        "text": "Phía đông Ecruteak, Route 42 chạy qua Mt. Mortar về phía Mahogany. Gần các cây Apricorn cạnh lối ra Mt. Mortar, bạn sẽ thấy Suicune trốn trong một rừng nhỏ bị chặn bởi cây có thể chặt - chặt nó bằng HM01 Cut và Suicune bỏ chạy. Đây là lần gặp thứ 2 trong 3."
-      },
-      {
-        "heading": "Lake of Rage - Gyarados đỏ",
-        "text": "Phía bắc Mahogany, Route 43 dẫn tới Lake of Rage. Một người đàn ông trên route đang chặn đường về phía đông, và một người khác bán RageCandyBar - xử lý họ sau. Lướt sóng vào giữa hồ và bạn sẽ gặp một Gyarados có màu đỏ đặc trưng. Đây là Red Gyarados nổi tiếng, một trận gặp đặc biệt được tạo ra bởi sóng phát thanh của Team Rocket. Hãy save trước khi chiến đấu: nếu đánh ngất nó bạn vẫn nhận được Red Scale sau đó, nhưng bắt được nó là phần thưởng tốt hơn."
-      },
-      {
-        "heading": "Red Scale và Lance",
-        "text": "Dù bạn bắt hay đánh bại nó, bạn đều nhận được một Red Scale. Bạn có thể đổi món này với Mr. Pokemon lấy một Experience Share - vật phẩm rất hữu ích chia EXP cho Pokémon dự bị. Sau đó, một người đàn ông khoác áo choàng tên Lance xuất hiện trên bờ và tiết lộ Team Rocket có căn cứ bí mật ở Mahogany Town, gây ra hiện tượng Gyarados đỏ bằng cách ép Magikarp tiến hóa."
-      },
-      {
-        "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: đã nhận Huy hiệu Mineral, HM04 Strength đã hoạt động, đã ghi nhận lần gặp Suicune thứ 2, Red Scale đã đổi hoặc giữ lại. Tiếp theo: vào Mahogany Town, tìm căn cứ Team Rocket và dọn sạch cùng Lance để nhận Huy hiệu Glacier cùng HM06 Whirlpool."
+        "heading": "Lake of Rage",
+        "text": "Quay lại Ecruteak, đi về phía đông theo Route 42 tới Mahogany rồi đi lên Route 43 đến hồ. Dùng Surf ra chỗ Gyarados đỏ (cấp 30). Sau trận, nhận Red Scale, gặp Lance trên bờ và đồng ý giúp anh. Theo Lance đến cửa hàng tại Mahogany. Trên Route 42 có thêm một cảnh gặp Suicune gần các cây Apricorn."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Lake_of_Rage",
-      "https://bulbapedia.bulbagarden.net/wiki/Red_Gyarados",
-      "https://bulbapedia.bulbagarden.net/wiki/Jasmine"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/OlivineLighthouse6F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/OlivineGym.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/LakeOfRage.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/Route42.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -301,38 +253,29 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 8,
-    "chapterTitle": "Căn cứ Rocket ở Mahogany & Huy hiệu Glacier của Pryce",
-    "description": "Cùng Lance dẹp căn cứ Team Rocket ở Mahogany, tắt máy phát sóng, nhận HM06 Whirlpool từ Pryce, và mở đường tới Ice Path cùng Blackthorn.",
+    "chapterTitle": "Căn cứ Team Rocket ở Mahogany và Huy hiệu Glacier",
+    "description": "Tắt máy phát ở Mahogany, nhận Whirlpool và hạ Pryce.",
     "sections": [
       {
-        "heading": "Mahogany Town",
-        "text": "Quay lại phía nam tới Mahogany Town, thị trấn khai mỏ phía đông Ecruteak. Một thành viên Team Rocket đang chặn cửa gym - đừng cố ép họ lúc này. Thay vào đó, đi về phía bắc thị trấn tới Route 44; Ice Path dẫn tới Blackthorn, nhưng hiện tại hãy tập trung vào căn cứ Rocket mà Lance đã tiết lộ."
+        "heading": "Tìm căn cứ",
+        "text": "Vào cửa hàng Mahogany sau khi đồng ý giúp Lance. Theo anh xuống cầu thang bí mật. Tượng Persian gọi lính canh cho tới khi bạn tắt hệ thống an ninh bằng máy tính."
       },
       {
-        "heading": "Căn cứ Team Rocket",
-        "text": "Căn cứ nằm trong khu hang động gần Mahogany. Lance hợp sức với bạn dọn sạch từng tầng, đánh Rocket Grunt, Scientist và các cấp trên. Mục tiêu là các tầng dưới nơi một máy phát chạy bằng Electrode đang phát sóng âm - chính những sóng đó đã ép Magikarp ở Lake of Rage tiến hóa. Đánh bại lính canh và vô hiệu hóa máy."
+        "heading": "Mật khẩu và máy phát",
+        "text": "Hạ lính Rocket ở các tầng dưới rồi nói chuyện với họ để lấy mật khẩu phòng chỉ huy. Hạ Executive và nói chuyện với Murkrow để biết mật khẩu phòng máy phát. Quay lại cửa phòng máy, đánh Executive trong khi Lance lo tên Rocket còn lại, rồi xử lý ba Electrode (cấp 23) ở phía bạn. Lance trao HM06 Whirlpool."
       },
       {
-        "heading": "Phần thưởng và HM06 Whirlpool",
-        "text": "Sau khi căn cứ sụp đổ, Lance tặng bạn HM06 Whirlpool - chiêu xóa vòng xoáy chặn đường nước, cần Huy hiệu Glacier để dùng ngoài chiến đấu. Team Rocket cũng rơi vật phẩm hữu ích trong căn cứ, và tên Rocket chặn cửa gym biến mất."
-      },
-      {
-        "heading": "Gym Pryce - Huy hiệu Glacier",
-        "text": "Giờ hãy thách đấu Gym Leader Pryce ở gym Mahogany. Ông dùng Pokémon hệ Ice như Dewgong, Cloyster và con mạnh nhất Piloswine. Chiêu Fire là khắc hệ rõ ràng; hãy coi chừng đội có phòng thủ cao của ông. Đánh bại Pryce để nhận Huy hiệu Glacier và TM16 Icy Wind. Đây là huy hiệu thứ bảy của Johto - và là chìa khóa kích hoạt sự kiện cốt truyện tiếp theo."
-      },
-      {
-        "heading": "Route 44 và cổng chặn",
-        "text": "Khi mối đe dọa Rocket biến mất, người đàn ông chặn Route 44 phía đông Mahogany rời đi, và một sĩ quan ở cổng trên route tặng bạn TM36 Sludge Bomb. Giờ bạn có thể đi về phía đông qua Route 44 tới Ice Path, dẫn tới Blackthorn City và Dragon's Den của Clair - nhưng gym của Clair hiện đang đóng vì khủng hoảng Radio Tower mà bạn sắp đối mặt."
-      },
-      {
-        "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: căn cứ Rocket đã dọn sạch, đã có HM06 Whirlpool, đã nhận Huy hiệu Glacier (tổng 7 huy hiệu), Route 44 đã mở. Tiếp theo: với đủ bảy huy hiệu trước Clair, quay lại Goldenrod cho trận đánh Radio Tower, Clear Bell, và Suicune ở Tin Tower."
+        "heading": "Pryce",
+        "text": "Trượt qua sàn băng ở Mahogany Gym. Pryce dùng Seel (27), Dewgong (29) và Piloswine (31). Chiêu Điện hiệu quả trước Seel và Dewgong. Đổi phương án gặp Piloswine vì hệ Đất miễn nhiễm Điện. Huy hiệu Glacier cho phép dùng Whirlpool ngoài trận. Bạn cũng nhận TM16 Icy Wind."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Crystal/Part_12",
-      "https://bulbapedia.bulbagarden.net/wiki/Goldenrod_Radio_Tower",
-      "https://retrogameindex.com/games/pokemon-crystal/tms-and-hms/"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/MahoganyMart1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/TeamRocketBaseB1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/TeamRocketBaseB2F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/TeamRocketBaseB3F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/MahoganyGym.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -340,42 +283,33 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 9,
-    "chapterTitle": "Giải phóng Goldenrod, Suicune ở Tin Tower & Clair",
-    "description": "Với bảy huy hiệu và đủ điều kiện, giải phóng Goldenrod Radio Tower khỏi Team Rocket, nhận Clear Bell, chiến đấu Suicune ở Tin Tower, và đánh bại Clair để nhận Huy hiệu Rising.",
+    "chapterTitle": "Goldenrod Radio Tower, Ice Path và Clair",
+    "description": "Giải cứu giám đốc Radio Tower, vượt Ice Path và lấy Huy hiệu Rising.",
     "sections": [
       {
-        "heading": "Khi Rocket ra tay",
-        "text": "Khi bạn đã chữa Amphy, dọn căn cứ Mahogany và có bảy huy hiệu, Team Rocket chiếm Goldenrod Radio Tower. Đây là yêu cầu cốt truyện: cho đến khi tháp được giải phóng, gym Dragon's Den của Clair ở Blackthorn vẫn đóng. Bay tới Goldenrod và đi tới Radio Tower."
+        "heading": "Giải phóng Radio Tower",
+        "text": "Sau khi có bảy huy hiệu và dẹp căn cứ Mahogany, quay về Goldenrod khi Elm gọi. Hạ giám đốc giả trên đài để lấy Basement Key. Mở cửa trong Underground, đánh bại đối thủ trước khi xử lý các công tắc cửa chớp, rồi giải cứu giám đốc thật trong Warehouse để lấy Card Key. Quay lại Radio Tower, mở cửa khóa và hạ các Executive còn lại. Giám đốc trao Clear Bell. Ở Ecruteak, bạn có thể dùng Clear Bell để đến Tin Tower, vượt ba nhà hiền triết và gặp Suicune cấp 40."
       },
       {
-        "heading": "Các tầng Radio Tower",
-        "text": "Chiến đấu qua tháp từng tầng. Các tầng đầu có Rocket Grunt và Scientist; ở 3F một cánh cửa khóa cần Card Key mà bạn chưa có, nên hãy đi cầu thang phía tây lên 5F nơi một kẻ mạo danh - thực chất là Rocket Executive giả làm Giám đốc - chiến đấu với bạn. Đánh bại hắn để nhận Basement Key và biết Giám đốc thật đang bị giam trong Underground Warehouse."
+        "heading": "Vượt Ice Path",
+        "text": "Từ Mahogany đi về phía đông theo Route 44. Trong Ice Path, nhặt HM07 Waterfall. Dùng Strength đẩy các tảng đá xuống lỗ để tạo điểm dừng trên băng ở tầng dưới. Ra khỏi hang để đến Blackthorn."
       },
       {
-        "heading": "Underground Warehouse",
-        "text": "Quay lại Goldenrod Underground (vào từ phía bắc để tránh grunt canh giữ), dùng Basement Key mở cửa niêm phong, đi xuống tầng và đánh bại lính canh Warehouse bao gồm Silver. Tìm Giám đốc thật - ông ấy tặng bạn Card Key. Ông cũng giải thích kế hoạch của Rocket và nhờ bạn kết thúc chúng."
-      },
-      {
-        "heading": "Kết thúc ở tháp",
-        "text": "Quay lại Radio Tower, dùng Card Key mở cửa 3F để lên các tầng trên. Đánh các grunt, Scientist còn lại và hai Rocket Executive ở 4F, rồi Executive cuối cùng canh phòng phát sóng. Đánh bại hắn là Team Rocket tan rã; Giám đốc biết ơn tặng bạn Clear Bell và nhắc đến Tin Tower ở Ecruteak. Bonus: có một Pink Bow và TM11 Sunny Day trong tháp."
-      },
-      {
-        "heading": "Lần gặp Suicune thứ 3 và Tin Tower",
-        "text": "Trên đường tới Ecruteak, hãy ghé Route 36 cạnh cổng National Park - đây là lần gặp Suicune thứ 3 trong 3. Rồi đến Tin Tower, tòa tháp bạc đối lập với Burned Tower. Wise Trio (Sage Ken, Raoh và Shu) chặn đường; mỗi người thử bạn bằng trận Pokémon gồm Noctowl và một tiến hóa Eevee. Với Clear Bell họ cho bạn đi qua. Bên trong tháp, trên đỉnh, chờ Suicune: lần này nó không bỏ chạy và chiến đấu với bạn ở level 40. Hãy save trước, làm nó yếu đi mà đừng đánh ngất, rồi bắt nó - nếu không bắt được cũng không khóa vĩnh viễn, nhưng hãy lên kế hoạch kỹ vì huyền thoại không hồi sinh trong game này."
-      },
-      {
-        "heading": "Gym Clair - Huy hiệu Rising",
-        "text": "Khi Rocket bị giải tán, Clair quay lại gym Blackthorn trong Dragon's Den. Cô là chuyên gia hệ Dragon và huy hiệu cuối cùng của Johto - đội hình có thể rất khó, nên hãy đến khi đã hồi phục đầy và có coverage cho Dragon. Đánh bại cô để nhận Huy hiệu Rising, hoàn tất tám huy hiệu Johto. Giáo sư Elm sau đó tặng bạn S.S. Ticket và Master Ball."
-      },
-      {
-        "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: Radio Tower đã giải phóng, đã dùng Clear Bell, Suicune đã bắt (khuyến nghị), đủ 8 huy hiệu Johto, đã có S.S. Ticket và Master Ball. Tiếp theo: đi tới Victory Road qua các route phía đông, hoặc đi phà S.S. Anne từ Olivine sang Kanto để khám phá tùy chọn trước khi kết thúc Johto."
+        "heading": "Clair và Dragon’s Den",
+        "text": "Dùng đá trong Blackthorn Gym để bắc đường qua dung nham. Clair dùng ba Dragonair cấp 37 và Kingdra cấp 40. Chiêu Băng hữu ích trước Dragonair. Sau trận, dùng Surf và Whirlpool để đến Dragon Shrine trong Dragon’s Den rồi hoàn thành câu hỏi của trưởng lão để nhận Huy hiệu Rising. Gặp Clair gần lối ra để lấy TM24 DragonBreath. Quay lại gặp trưởng lão để nhận Dratini nếu còn chỗ trong đội, và trả lời đúng ngay lần đầu để Dratini biết ExtremeSpeed."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Goldenrod_Radio_Tower",
-      "https://www.serebii.net/crystal/eusine.shtml",
-      "https://pokemonlp.fandom.com/wiki/Appendix:Pok%C3%A9mon_Crystal_Walkthrough/Part_13"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/RadioTower5F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/GoldenrodUndergroundWarehouse.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/IcePath1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/BlackthornGym1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/DragonsDenB1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/GoldenrodUnderground.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/GoldenrodUndergroundSwitchRoomEntrances.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/TinTower1F.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/DragonShrine.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -383,38 +317,24 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 10,
-    "chapterTitle": "Thác Tohjo Falls & Con đường Victory Road",
-    "description": "Vượt Thác Tohjo Falls bằng Whirlpool, vượt qua hang Victory Road dài dùng đủ mọi HM ngoài chiến đấu, tới Indigo Plateau và chuẩn bị cho Elite Four.",
+    "chapterTitle": "Tohjo Falls và Victory Road",
+    "description": "Dùng Waterfall tại Tohjo Falls rồi hạ đối thủ ở Victory Road.",
     "sections": [
       {
-        "heading": "Thác Tohjo Falls",
-        "text": "Với Huy hiệu Rising, đi về phía đông từ Blackthorn qua Route 45 và Route 46 về phía bờ biển. Thác Tohjo Falls chặn đường nước giữa Route 40 và Route 41; bạn cần HM06 Whirlpool và một Pokémon biết Surf để lướt theo dòng nước ngược lên thác. Whirlpool có được từ Lance sau nhiệm vụ Mahogany - hãy dạy nó cho Pokémon hệ Water ngay nếu chưa."
+        "heading": "Quay về New Bark",
+        "text": "Sau khi có tám huy hiệu Johto, về New Bark Town. Dùng Surf về phía đông ra Route 27 rồi vào Tohjo Falls. Pokémon biết Waterfall có thể leo thác khi bạn có Huy hiệu Rising. Vượt hang, tiếp tục về phía đông trên Route 27 rồi rẽ lên Route 26."
       },
       {
-        "heading": "Đường tới Victory Road",
-        "text": "Từ phía bắc thác, đi tiếp dọc bờ biển và về phía đông qua các route phía nam Johto tới Route 22 và Route 23. Lối vào Victory Road nằm trên Route 23, đánh dấu bằng cửa hang. Tích trữ Repel, vật phẩm hồi phục và Poké Ball trước khi vào - hang động rất dài."
-      },
-      {
-        "heading": "Victory Road - cần đủ HM ngoài chiến đấu",
-        "text": "Victory Road là cửa ải cuối cùng trước Liên đoàn Johto. Bạn sẽ cần Cut cho lối vào và các nhánh rẽ, Strength cho câu đố tảng đá, Surf cho đoạn nước, và Flash cho phòng tối - bạn đã có tất cả nếu đã nhặt đủ HM. Hãy mang một Pokémon biết mỗi HM cùng đội hình đa dạng. Pokémon hoang ở đây rất mạnh; hãy kỳ vọng gặp trận cấp cao."
-      },
-      {
-        "heading": "Indigo Plateau",
-        "text": "Sau Victory Road là Indigo Plateau, chuỗi năm đảo nổi với Pokémon Center giữa các đảo. Hồi phục và save trước mỗi trận. Năm gym leader chờ trên các đảo; phía sau họ là tòa nhà Pokémon League với Elite Four."
-      },
-      {
-        "heading": "Elite Four - Will, Koga, Bruno, Karen, Lance",
-        "text": "Elite Four Johto theo thứ tự: Will (Psychic), Koga (Poison - giờ là Koga thật sau Radio Tower), Bruno (Fighting), Karen (Dark), và nhà vô địch Lance (Dragon). Đội hình đa dạng và đánh rất đau; chiêu status, coverage hệ tốt và hồi phục đầy giữa mỗi trận là thiết yếu. Rồng của Lance là bức tường cuối cùng - mang theo coverage Ice hoặc điểm yếu của Dragon và kháng chế phù hợp."
-      },
-      {
-        "heading": "Phần thưởng nhà vô địch và bước tiếp theo",
-        "text": "Đánh bại Lance biến bạn thành nhà vô địch Johto và ghi tên vào Hall of Fame. Cốt truyện chưa kết thúc: tàn dư Team Rocket vẫn cần dọn ở nhiều nơi, và cuộc phiêu lưu thật sự tiếp tục ở Kanto. Giờ bạn đã có đủ tám huy hiệu Johto cùng S.S. Ticket từ giáo sư Elm để đi tới Pallet Town."
+        "heading": "Victory Road",
+        "text": "Qua trạm kiểm huy hiệu tại League Reception Gate. Trong Victory Road, có thể rẽ lấy TM26 Earthquake. Hồi máu trước khi gần lối ra vì đối thủ chặn bạn tại đây. Đội hình của đối thủ phụ thuộc Pokémon khởi đầu bạn đã chọn. Vào Indigo Plateau và hồi máu trước khi thách đấu Liên đoàn."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Crystal/Part_15",
-      "https://retrogameindex.com/games/pokemon-crystal/tms-and-hms/",
-      "https://dexvoyage.com/walkthrough/gold-silver-crystal/"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/TohjoFalls.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/Route26.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VictoryRoad.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/IndigoPlateauPokecenter1F.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -422,38 +342,43 @@
     "gameVersion": "crystal",
     "language": "vi",
     "order": 11,
-    "chapterTitle": "Indigo Plateau - Elite Four Johto",
-    "description": "Chinh phục Victory Road, chiến đấu Will, Koga, Bruno, Karen và nhà vô địch Lance trên Indigo Plateau, và giành ngôi vương Johto.",
+    "chapterTitle": "Indigo Plateau: Elite Four và Champion Lance",
+    "description": "Chuẩn bị cho năm trận đấu, vào Hall of Fame và lấy S.S. Ticket.",
     "sections": [
       {
-        "heading": "Ôn lại Victory Road",
-        "text": "Bạn đến Victory Road sau Huy hiệu Rising của Clair với đủ mọi HM ngoài chiến đấu: Cut, Fly, Surf, Strength, Flash, Whirlpool và Waterfall (Waterfall nhặt ở Ice Path trước Blackthorn nếu bạn bỏ lỡ). Dọn hang động từng tầng, hồi phục tại Pokémon Center giữa đường. Hãy kỳ vọng gặp Pokémon hoang mạnh và trận trainer."
+        "heading": "Chuẩn bị tại Indigo Plateau",
+        "text": "Hồi máu, mua đồ hồi phục và chữa trạng thái, rồi chuẩn bị các chiêu khắc hệ cho năm đối thủ liên tiếp. Các cấp sau đây áp dụng cho Pokémon Crystal."
       },
       {
-        "heading": "Liên hệ Thác Tohjo",
-        "text": "Nếu bạn chưa vượt Thác Tohjo Falls, hãy nhớ nó cần Whirlpool cộng Surf để lướt ngược dòng từ Route 40 lên Route 41; thác nối bờ biển Olivine/Cianwood với các route phía nam dẫn tới Victory Road."
+        "heading": "Will",
+        "text": "Xatu 40, Jynx 41, Exeggutor 41, Slowbro 41, Xatu 42. Dùng nhiều chiêu để khai thác các hệ phụ. Chuẩn bị đối phó Lovely Kiss của Jynx."
       },
       {
-        "heading": "Will - hệ Psychic",
-        "text": "Thành viên Elite Four đầu tiên là Will, chuyên gia Psychic. Hãy chờ đợi các mối đe dọa dòng Alakazam và Psychic STAB mạnh. Chiêu Dark và Ghost là câu trả lời lý tưởng; vì Johto cho Dark-type hạn chế, Umbreon, Houndour hoặc một Tyranitar được train tốt từ Kanto sẽ giúp ích."
+        "heading": "Koga",
+        "text": "Ariados 40, Venomoth 41, Forretress 43, Muk 42, Crobat 44. Mang đồ chữa trạng thái. Chiêu Lửa đặc biệt hiệu quả trước Forretress, Pokémon có thể dùng Explosion."
       },
       {
-        "heading": "Koga, Bruno, Karen",
-        "text": "Koga mang Pokémon hệ Poison như Weezing và Muk - chiêu Ground và Psychic tỏa sáng. Bruno mang hệ Fighting như Hitmonlee, Hitmonchan và Machamp - coverage Flying, Psychic và Ghost thắng. Karen dùng hệ Dark như Umbreon và Houndoom - chiêu Fighting khai thác điểm yếu của chúng. Hồi phục đầy giữa mỗi thành viên."
+        "heading": "Bruno",
+        "text": "Hitmontop 42, Hitmonlee 42, Hitmonchan 42, Onix 43, Machamp 46. Dùng chiêu Tâm linh hoặc Bay trước các Pokémon Giác đấu và chiêu Nước hoặc Cỏ trước Onix. Machamp có Rock Slide."
       },
       {
-        "heading": "Lance - nhà vô địch",
-        "text": "Lance là bức tường cuối cùng với các Pokémon hệ Dragon: Dragonair, Dragonite, Tyranitar và có thể cả sức mạnh cấp Salamence tùy máy. Coverage Ice Beam là câu trả lời kinh điển, cùng các đòn trung lập mạnh. Coi chừng Dragon Rage và chỉ số Attack cao - giữ các Pokémon chịu đòn khỏe."
+        "heading": "Karen",
+        "text": "Umbreon 42, Vileplume 42, Gengar 45, Murkrow 44, Houndoom 47. Đổi chiêu khắc hệ theo từng đối thủ và cẩn thận Destiny Bond khi Gengar sắp gục."
       },
       {
-        "heading": "Sau Hall of Fame",
-        "text": "Chiến thắng ghi tên bạn vào Hall of Fame với danh hiệu nhà vô địch Johto. Cốt truyện chưa kết thúc: tàn dư Team Rocket vẫn cần dọn ở nhiều nơi, và cuộc phiêu lưu thật sự tiếp tục ở Kanto. Giờ bạn đã có đủ tám huy hiệu Johto cùng S.S. Ticket từ giáo sư Elm để đi tới Pallet Town."
+        "heading": "Lance và Hall of Fame",
+        "text": "Gyarados 44, hai Dragonite 47, Aerodactyl 46, Charizard 46, Dragonite 50. Chiêu Điện hiệu quả với Gyarados và chiêu Băng hiệu quả với Dragonite. Hai Dragonite cấp 47 lần lượt có Thunder và Blizzard. Sau Hall of Fame, gặp Elm để lấy S.S. Ticket cho chương tiếp theo."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Crystal/Part_16",
-      "https://www.serebii.net/crystal/eusine.shtml",
-      "https://dexvoyage.com/walkthrough/gold-silver-crystal/"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/WillsRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/KogasRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/BrunosRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/KarensRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/LancesRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/HallOfFame.asm",
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/ElmsLab.asm"
     ],
     "verifiedOn": "2026-12-02"
   },

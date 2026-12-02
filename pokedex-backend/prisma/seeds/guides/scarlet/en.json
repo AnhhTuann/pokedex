@@ -439,34 +439,26 @@
     "description": "Earn the eighth badge from Grusha atop Glaseado Mountain, then finish the Path of Legends with the Quaking Earth and False Dragon Titans.",
     "sections": [
       {
-        "heading": "Glaseado Gym (Grusha)",
-        "text": "Grusha's Ice-type gym sits alone near the summit of Glaseado Mountain, past Montenevera. As a former snowboarder, her Gym Test is a snowboarding time-trial style challenge — ride the marked course and hit the gates. Her team is Ice-type at the highest gym level; Fire, Fighting, and Rock answers are essential. Bring a level 50+ party."
+        "heading": "Glaseado Gym",
+        "text": "Head to the mountainside Glaseado Gym and clear the Snow Slope Run. Grusha runs an Ice team and Terastallizes Altaria into Ice. If this was your eighth badge, take the northwest road from Mesagoza to the League when ready."
       },
       {
-        "heading": "The eighth badge",
-        "text": "Beating Grusha earns the Ice Badge and completes Victory Road's gym portion. With all eight badges, Pokémon up to level 100 will obey, and the Champion Assessment at the Paldea League headquarters in Levincia unlocks — though the remaining two storylines are still open."
-      },
-      {
-        "heading": "Quaking Earth Titan — Scarlet version",
-        "text": "The fourth Herba Mystica is in the Asado Desert, guarded by the Quaking Earth Titan. In Pokémon Scarlet this boss is Great Tusk, a colossal Ground/Fighting Paradox Pokémon — one of Scarlet's signature Paradox species (Violet faces Iron Treads instead). It fights around level 45; Water, Grass, Fairy, Flying, and Psychic moves work well. Defeating it unlocks Gliding for Koraidon."
+        "heading": "Quaking Earth Titan",
+        "text": "Find Great Tusk in Asado Desert. After the first encounter, follow the Titan and battle alongside Arven. The Herba Mystica sandwich lets Koraidon glide."
       },
       {
         "heading": "False Dragon Titan",
-        "text": "The final Herba Mystica is at Casseroya Lake, guarded by the 'False Dragon Titan' — a Tatsugiri riding a giant Dondozo in the lake shallows, around level 57. This is the hardest Titan fight; come with a level 55+ party and strong coverage. Defeating it completes the five Herba Mystica."
+        "text": "Head to the island in Casseroya Lake and interact with the large Tatsugiri shouting “Taitaaan!”. Fight Dondozo, follow it to the shore and fight again with Arven. Then defeat Tatsugiri. The last Herba Mystica sandwich lets Koraidon climb cliffs."
       },
       {
-        "heading": "Path of Legends status",
-        "text": "With all five herbs consumed, Koraidon regains every ride ability — Dashing, Swimming, High Jumping, Gliding, and cliff-climbing — except battle form, and Arven's Mabosstiff makes a full recovery. Professor Sada then calls you to the Zero Gate southeast of Medali: the final story chapter, The Way Home, opens once all three storylines are finished."
-      },
-      {
-        "heading": "Remaining story",
-        "text": "Victory Road still needs the Champion Assessment itself, and Starfall Street still needs the Fairy and Fighting crews plus the Cassiopeia finale. All three must be complete before Area Zero opens for the ending."
+        "heading": "Finish Path of Legends",
+        "text": "Meet Arven at the Poco Path Lighthouse and defeat his full team to close the Titan route. Finish Victory Road and Starfall Street too before beginning The Way Home."
       }
     ],
     "references": [
       "https://www.serebii.net/scarletviolet/gyms.shtml",
-      "https://www.serebii.net/scarletviolet/titanpokemon.shtml",
-      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-all-version-exclusives"
+      "https://www.serebii.net/scarletviolet/pathoflegends.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -513,30 +505,26 @@
     "description": "With all eight badges, pass the interview and defeat the Elite Four and Top Champion Geeta, then Nemona's final battle, to earn Champion Rank.",
     "sections": [
       {
-        "heading": "Champion Assessment structure",
-        "text": "The Paldea League headquarters sits on a hill beside Naranja Academy in Mesagoza. With all eight Gym Badges you may enter and pass an interview — Rika of the Elite Four questions you about your gym battles — before the Elite Test begins. The four Elite Four members are then faced in a fixed order in a single room, with your Tera Orb recharged after each victory. After all four fall, the roof opens for the Top Champion."
+        "heading": "Reaching the Pokémon League",
+        "text": "After collecting all eight Gym Badges, take the northwest road from Mesagoza to the Pokémon League. Pass Rika’s interview before entering. Remember the city, leader, and type of the Gym you name in the interview."
       },
       {
-        "heading": "The Elite Four",
-        "text": "The Paldea Elite Four must be challenged in a fixed order: Rika (Ground), Poppy (Steel), Larry (Flying), and Hassel (Dragon). Each fields a high-level specialized team — bring coverage for Ground, Steel, Flying, and Dragon weaknesses respectively. These are the toughest story battles in the game; a level 55+ party with held items and a balanced type spread is strongly recommended."
+        "heading": "Elite Four",
+        "text": "Fight Rika (Ground), Poppy (Steel), Larry (Flying), and Hassel (Dragon) in that order in the same room. Heal and reorder your party between battles. Prepare for their Terastallizing aces, Clodsire, Tinkaton, Flamigo, and Baxcalibur."
       },
       {
-        "heading": "Top Champion Geeta",
-        "text": "After the Elite Four you face Chairwoman Geeta, Paldea's Top Champion, in the League's champion hall. Her team is the culmination of the region's strongest trainers — come fully healed with your best six and your strongest Tera-ready ace."
+        "heading": "Geeta and Nemona",
+        "text": "Continue to the rooftop to fight Top Champion Geeta, whose ace is a Rock-Tera Glimmora. After earning Champion Rank, meet Nemona in Mesagoza’s central plaza and defeat her to finish Victory Road."
       },
       {
-        "heading": "Nemona's final battle",
-        "text": "Victory over Geeta earns you Champion Rank, but Nemona — finally your equal — challenges you to one more battle with nothing held back. Her team is among the strongest in the story; use your best coverage and Terastallization timing. Defeating her concludes the Victory Road storyline."
-      },
-      {
-        "heading": "Rewards and unlocks",
-        "text": "Champion Rank completes Victory Road, raises obedience fully, and is required — along with the Path of Legends and Starfall Street — to unlock The Way Home finale into Area Zero. Judge functionality at Pokémon Centers and the Academy Ace Tournament also become available post-game."
+        "heading": "Next step",
+        "text": "Finish Path of Legends and Starfall Street if any objectives remain. All three story routes have to be complete before The Way Home begins at the Zero Gate."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Elite_Four",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet",
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/"
+      "https://www.serebii.net/scarletviolet/elitefour.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)",
+      "https://www.serebii.net/scarletviolet/victoryroad.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -544,51 +532,40 @@
     "gameVersion": "scarlet",
     "language": "en",
     "order": 16,
-    "chapterTitle": "The Way Home & Post-Game: Area Zero, Treasures of Ruin and Star Base",
-    "description": "Finish the story in Area Zero against AI Sada, then explore the full post-game: rematches, Academy quests, the Treasures of Ruin shrines, Paradox Pokémon and the Academy Ace Tournament.",
+    "chapterTitle": "The Way Home and Paldea post-game",
+    "description": "Cross four research stations, stop AI Sada’s time machine, and open Paldea’s post-credits activities.",
     "sections": [
       {
-        "heading": "The Way Home — Area Zero",
-        "text": "Once Victory Road, Path of Legends and Starfall Street are all complete, Arven calls you to the Zero Gate southeast of Medali at the Great Crater. Inside, Professor Sada — revealed as an AI copy of the real professor who disappeared into Area Zero — sends you, Nemona, Penny and Arven down into Area Zero itself. Ride Koraidon through the glowing ruins, fight through research stations guarded by Paradox Pokémon (in Scarlet: Glimmora's ambush, Scream Tail, and Great Tusk), and reach the Zero Lab."
+        "heading": "Zero Gate and the four research stations",
+        "text": "Finish the three story routes, then meet Arven, Nemona, and Penny at the Zero Gate near Medali. Glide down into the crater together on Koraidon; from the landing point proceed on foot. Defeat the Pokémon blocking the route and deactivate the four station locks before descending to Zero Lab."
       },
       {
-        "heading": "The final battle and credits",
-        "text": "Inside the Zero Lab, the AI Professor's true form — AI Sada — battles you in two phases: first a team of six Paradox Pokémon led by Roaring Moon, then your own Koraidon in battle form at high level. Bring a strong team and Terastallize Koraidon for the finish. Victory rolls the credits and concludes the base game's main story."
+        "heading": "The final battles at Zero Lab",
+        "text": "Place the Scarlet Book in the time machine’s pedestal. Defeat AI Sada’s six Paradox Pokémon, ending with Roaring Moon. When the protection protocol locks your Poké Balls, select your own Koraidon from the party menu to battle the opposing one. Terastallize when the Tera Orb glows and use Tera Blast. Watch the credits."
       },
       {
-        "heading": "First steps after credits",
-        "text": "You wake back at the academy. Talk to Director Clavell in the office for a Master Ball, and visit any Pokémon Center to unlock the Judge function for checking Pokémon stats. La Primera (Nemona) suggests students compete for the strongest Trainer title — your first post-game task is rematching all eight Gym Leaders on her behalf to unlock the Academy Ace Tournament."
+        "heading": "Master Ball and Academy Ace Tournament",
+        "text": "Meet Clavell at Naranja Academy for the Master Ball. Heal at a Pokémon Center to open Judge in Boxes. Nemona suggests the tournament, and Geeta asks you to rematch all eight Gym Leaders first. Enter the repeatable NPC tournament from the academy entrance hall after completing the rematches."
       },
       {
-        "heading": "Rematches and training facilities",
-        "text": "Gym Leaders can be rematched at their gyms at high levels; Team Star's five bases now operate as training facilities with roughly level 65 teams; the five Titans can also be refought in the overworld. These are the best EXP and money farms in the base game."
+        "heading": "Four shrines and their stakes",
+        "text": "Pull the eight stakes of each shrine’s color to encounter Wo-Chien (Grasswither), Chien-Pao (Icerend), Ting-Lu (Groundblight), and Chi-Yu (Firescourge). History classes and befriending Raifort can mark the shrines on the map. The stakes themselves open the shrines."
       },
       {
-        "heading": "Treasures of Ruin shrines",
-        "text": "Complete all of Ms. Raifort's History classes at the academy to unlock the Treasures of Ruin quest: four shrines (Wo-Chien's Grasswither Shrine in South Province Area One, Chien-Pao's Icerend Shrine, Ting-Lu's Groundblight Shrine on the Socarrat Trail, and Chi-Yu's Firescourge Shrine in North Province Area Two) each sealed by eight ominous black stakes hidden across Paldea. Pull all eight stakes per shrine to unseal the guardian — all four are available in both versions and are among the game's rarest catches."
+        "heading": "Area Zero revisits and Tera Raids",
+        "text": "Revisit Area Zero to catch your version’s Paradox Pokémon and a level 72 Koraidon on a raised ledge at the bottom. It is a separate individual from your ride Pokémon. After winning the Academy Ace Tournament, clear high-level Tera Raids until Jacq calls to unlock six-star raids. Seven-star raids are event content."
       },
       {
-        "heading": "Area Zero endgame",
-        "text": "Return to Area Zero through the Zero Gate or by gliding into the Great Crater: it is now open for free exploration. Catch the seven Scarlet-exclusive Paradox Pokémon — Great Tusk, Scream Tail, Brute Bonnet, Flutter Mane, Slither Wing, Sandy Shocks and Roaring Moon — plus a second, catchable Koraidon at roughly level 72 near the crater's edge (the rideable story Koraidon cannot be traded or boxed, but this one can). Tera Raids scale up to seven stars after the Ace Tournament, and Mass Outbreaks continue rotating."
-      },
-      {
-        "heading": "Academy quests and the Ace Tournament",
-        "text": "La Primera assigns academy quests — short errands to visit or help individual teachers — and the Academy Awards competition rewards top classes at semester's end. The Academy Ace Tournament itself pits you against themed NPC parties repeatedly; prizes diminish on repeats but it is the best post-game team test."
-      },
-      {
-        "heading": "Beyond the base game",
-        "text": "The Paldea Pokédex has 400 entries and is the main completionist goal; shiny hunting, breeding for stats with the Judge, and Hyper Training (via the man in Montenevera) round out typical endgame goals. Note that two paid expansion stories — The Teal Mask (Kitakami) and The Indigo Disk (Blueberry) — released after the base game as separate content; they are not part of this walkthrough's scope."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Finish all three storylines, beat AI Sada for the credits, claim the Master Ball, clear gym rematches for the Ace Tournament, run History classes and collect all 32 stakes for the four shrines, sweep Area Zero for Paradox Pokémon and the catchable Koraidon, and push toward Pokédex completion."
+        "heading": "Completion checklist",
+        "text": "Watch the credits, collect the Master Ball, clear the Gym rematches, and try the tournament. For the Paldea Pokédex, catch the Area Zero Pokémon and open the four shrines. Kitakami, Blueberry Academy, and Mochi Mayhem have their own walkthrough scopes."
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/scarlet-violet/14-the-way-home/",
-      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-the-great-crater-of-paldea-what-is-area-zero",
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/",
-      "https://bulbapedia.bulbagarden.net/wiki/Treasures_of_ruin"
+      "https://www.serebii.net/scarletviolet/thewayhome.shtml",
+      "https://www.serebii.net/scarletviolet/academyacetournament.shtml",
+      "https://www.serebii.net/scarletviolet/teraraidbattles.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero",
+      "https://bulbapedia.bulbagarden.net/wiki/Treasures_of_Ruin"
     ],
     "verifiedOn": "2026-12-02"
   }

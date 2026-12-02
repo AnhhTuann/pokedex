@@ -423,38 +423,35 @@
     "gameVersion": "white",
     "language": "vi",
     "order": 13,
-    "chapterTitle": "Toàn tập HM và tiến hóa đặc thù Unova",
-    "description": "Vị trí cả sáu Hidden Machine, các chiêu field chỉ là TM chiến đấu, và các phương pháp tiến hóa đặc biệt của Unova.",
+    "chapterTitle": "Sáu HM và tiến hóa đặc biệt ở Unova",
+    "description": "Tìm các HM gốc của Black và White, kiểm cách gỡ chiêu và chuẩn bị những tiến hóa đặc biệt.",
     "sections": [
       {
-        "heading": "HM01 Cut",
-        "text": "HM01 Cut nhận được tại Striaton City từ Fennel sau khi giành Trio Badge. Nó chặt những cây nhỏ chặn các khu vực tùy chọn và là HM duy nhất bắt buộc để hoàn thành cốt truyện chính. Hãy dạy nó cho Pokémon không phải đấu chính, vì HM không thể xóa sau khi dạy."
+        "heading": "Cut, Fly và Surf",
+        "text": "Fennel cho HM01 Cut ở Striaton sau Trio Badge. Phải dùng Cut trên cây ở Dreamyard để tiếp tục cốt truyện. Bianca cho HM02 Fly sau trận đấu tại lối ra phía tây của Driftveil. Alder cho HM03 Surf sau trận với Cheren ở Route 7 trước Twist Mountain."
       },
       {
-        "heading": "HM02 Fly và HM03 Surf",
-        "text": "HM02 Fly do Bianca trao tại Driftveil City sau khi bạn đánh bại cô ấy ở lối ra phía tây thành phố sau Quake Badge. HM03 Surf do Giáo sư Alder trao gần Twist Mountain sau khi xong trận cốt truyện yêu cầu. Surf mở ra nhiều route mặt nước và cần thiết cho phía đông Unova hậu game cùng vài đường tắt hang động."
+        "heading": "Strength, Waterfall và Dive",
+        "text": "Lấy HM04 Strength từ người trong nhà ở Nimbasa. Nhặt HM05 Waterfall trên Route 18 và lấy HM06 Dive ở Undella Town để khám phá Abyssal Ruins. Nếu cần gỡ HM đã dạy, gặp Move Deleter tại Mistralton City."
       },
       {
-        "heading": "HM04 Strength, HM05 Waterfall, HM06 Dive",
-        "text": "HM04 Strength nằm trong một tòa nhà ở góc trên-trái Nimbasa City. HM05 Waterfall nằm trên Route 18 ở các route phía tây hậu game. HM06 Dive do NPC địa phương trao tại Undella Town sau credits và cho phép vào Abyssal Ruins dưới Undella Bay. Cả ba mở rộng đáng kể khả năng di chuyển khi đã mở khóa."
+        "heading": "Các chiêu ngoài danh sách HM",
+        "text": "Flash là TM70 và có thể chiếu sáng hang tối. Rock Smash là TM94 và không thay thế Strength trong các câu đố đá. Black và White có sáu HM."
       },
       {
-        "heading": "Các chiêu không phải HM",
-        "text": "Khác với các thế hệ trước, Black và White chỉ có sáu HM. Rock Smash chỉ tồn tại dưới dạng TM94 và không có công dụng field ở Unova, Flash là TM thường, và Rock Climb cùng Headbutt không có chức năng ngoài thế giới ở thế hệ này. Hãy lập kế hoạch khám phá quanh sáu HM và đừng mong đợi chiêu field kiểu Gen IV."
+        "heading": "Tiến hóa khi trao đổi",
+        "text": "Đổi Boldore để tiến hóa thành Gigalith, Gurdurr thành Conkeldurr. Đổi Karrablast trực tiếp lấy Shelmet để cả hai tiến hóa. Feebas tiến hóa khi được trao đổi trong lúc cầm Prism Scale. Slowpoke cầm King’s Rock tiến hóa thành Slowking khi trao đổi."
       },
       {
-        "heading": "Tiến hóa qua giao dịch",
-        "text": "Tiến hóa giao dịch đặc trưng của Unova là Boldore thành Gigalith; đổi lại sẽ trở về Boldore. Các giao dịch cầm vật phẩm từ thế hệ trước vẫn hoạt động: Politoed với King's Rock, Slowking với King's Rock, Steelix với Metal Coat, Seadra với Dragon Scale, Scizor với Metal Coat, Weavile với Razor Claw, và Clamperl với Deep Sea Tooth hoặc Scale. Mantyke chỉ tiến hóa khi được đổi trong khi đã biết Water Stone."
-      },
-      {
-        "heading": "Các phương pháp đặc biệt khác",
-        "text": "Feebas tiến hóa thành Milotic dựa trên độ đẹp thay vì cấp độ. Sliggoo tiến hóa thành Goodra khi lên cấp dưới mưa. Dòng Tynamo tiến hóa qua friendship cao, như Happiny, Munchlax và Riolu. Deerling và Sawsbuck đổi hình theo mùa, Basculin có dạng sọc đỏ và xanh, Zen Mode của Darmanitan được kích hoạt bằng vật phẩm RageCandyBar trên các tượng Desert Resort, và hoa văn cánh của Vivillon được xác định bởi địa điểm nó được nhận."
+        "heading": "Tiến hóa tại địa điểm",
+        "text": "Tăng cấp Magneton hoặc Nosepass trong Chargestone Cave. Tăng cấp Eevee gần Moss Rock ở Pinwheel Forest để được Leafeon hoặc gần Ice Rock ở Twist Mountain để được Glaceon."
       }
     ],
     "references": [
-      "https://www.smogon.com/ingame/guides/bw-tms",
-      "https://pokemondb.net/black-white/hms",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_V"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_%28Generation_V%29",
+      "https://bulbapedia.bulbagarden.net/wiki/Hidden_Machine",
+      "https://www.dittobase.com/black-white/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/Evolution"
     ],
     "verifiedOn": "2026-12-02"
   },

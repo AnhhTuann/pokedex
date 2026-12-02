@@ -199,30 +199,31 @@
     "language": "en",
     "order": 6,
     "chapterTitle": "Opal and the Fairy Badge",
-    "description": "Travel south to the forest town of Ballonlea for Opal's Fairy-type Gym Challenge in the Glimwood Tangle.",
+    "description": "After the Fighting Badge, cross Glimwood Tangle to Ballonlea and take Opal’s Fairy-type audition for your fifth badge.",
     "sections": [
       {
         "heading": "Finding Ballonlea",
-        "text": "Ballonlea is a small town south of Turffield, surrounded by the Glimwood Tangle, a dense forest full of wild Pokémon. Routes and the train both lead there; the town itself is quiet and rural."
+        "text": "Leave Stow-on-Side by its northeast exit and take the forest trail through Glimwood Tangle. Follow the luminous mushrooms through the woods to Ballonlea."
       },
       {
         "heading": "Opal's Gym Challenge",
-        "text": "Opal is the Fairy-type Gym Leader at Ballonlea Stadium. Fairy is weak to Poison and Steel, so bring those types. Her team includes Fairy Pokémon that resist common attacks like Dragon and Fighting - don't rely on those."
+        "text": "The mission is a series of battles with quiz questions that change your stats. Answer Poison or Steel, Annette and omelets. In Opal’s fight, answer The Wizard, purple and 16. She uses Galarian Weezing (36), Mawile (36), Togekiss (37) and Gigantamax Alcremie (38). Bring Ground or Fire coverage for the Steel/Fairy Mawile."
       },
       {
         "heading": "Glimwood Tangle",
         "text": "The forest around Ballonlea is excellent for grinding levels and hunting rare wild Pokémon. Use tall grass wisely and watch for strong Pokémon that appear daily."
       },
       {
-        "heading": "Rotom Bike",
-        "text": "Keep an eye out for Rotom Bike services - the bike dramatically speeds up travel across Galar's routes and is needed to cross certain areas such as Route 9 Tunnel. Check town services as you go."
+        "heading": "Return to Hammerlocke",
+        "text": "After the Gym, return to Hammerlocke with Opal and continue east toward Route 7."
       },
       {
         "heading": "Rewards",
-        "text": "The Fairy Badge, a Fairy uniform, a TM, and your catch cap rises again. Half your badges are collected."
+        "text": "The fifth badge gives you the Fairy Uniform and TM87 Draining Kiss. You can now catch wild Pokémon up to level 45."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://gamerant.com/pokemon-sword-shield-gym-leaders-guide-teams-weaknesses-rewards/",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
@@ -242,22 +243,24 @@
       },
       {
         "heading": "Gordie's Gym Challenge",
-        "text": "Gordie is the Rock-type Gym Leader (Sword exclusive). Rock is weak to Water, Grass, Fighting, Ground, and Steel - pick two of those for coverage. Expect a bulky Rock team that can Dynamax, so keep a strong counter Dynamax-ready."
+        "text": "Use the mission sensors to find safe paths across the collapsing floor. Slow down when the final area obscures your view. Gordie uses Barbaracle (40), Shuckle (40), Stonjourner (41) and Gigantamax Coalossal (42). Water and Ground exploit Coalossal’s Rock/Fire typing."
       },
       {
-        "heading": "Marnie in Circhester",
-        "text": "Marnie, Piers's sister and a central story character, is connected to Circhester Stadium. Expect story scenes around her ambitions during this leg of the journey."
+        "heading": "Sonia and Hop",
+        "text": "Meet Sonia and Hop at the Bob’s Your Uncle restaurant to see the tapestry. Continue the conversation at the Hero’s Bath and battle Hop as the story directs."
       },
       {
         "heading": "Route 8 and Route 9",
-        "text": "Circhester links south to Route 8 and east toward Route 9 and Spikemuth. The area has rocky ruins south of the city on Route 8 worth exploring for items and Pokémon."
+        "text": "Approach Circhester via Routes 7 and 8 from Hammerlocke. After finishing the city’s gym and story scenes, leave south by Route 9 toward Circhester Bay."
       },
       {
         "heading": "Rewards",
-        "text": "The Rock Badge, a Rock uniform, a TM, and a higher Wild Area catch cap. With five badges you can catch most mid-level Wild Area Pokémon."
+        "text": "The Rock Badge is your sixth. You receive the Rock Uniform and TM48 Rock Tomb, and the wild catch cap rises to level 50."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://www.serebii.net/swordshield/hop.shtml",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://pokemon.fandom.com/wiki/Gym_Leader",
       "https://bulbapedia.bulbagarden.net/wiki/Galar_Route_8"
@@ -269,30 +272,32 @@
     "language": "en",
     "order": 8,
     "chapterTitle": "Piers and the Dark Badge",
-    "description": "North to Spikemuth for Piers's Dark-type Gym Challenge via Route 9 and the long Route 9 Tunnel.",
+    "description": "After Circhester, cross Route 9 and Circhester Bay, find another entrance to Spikemuth with Marnie, and challenge Piers for your seventh badge.",
     "sections": [
       {
         "heading": "Spikemuth",
-        "text": "Spikemuth is a narrow city stacked along its street, home to Piers, Marnie's older brother and a Dark-type specialist. Reach it from Circhester via Route 9, or from the west through Route 9 Tunnel."
+        "text": "Take Route 9 south from Circhester. Drive off Team Yell near the doctor to unlock Water Mode on the Rotom Bike, then cross Circhester Bay to Outer Spikemuth."
       },
       {
-        "heading": "Route 9 Tunnel",
-        "text": "Route 9 Tunnel is a lengthy underground path between Route 7 and Route 9, packed with trainers. It is much easier with the upgraded Rotom Bike - plan on it if you haven't upgraded yet."
+        "heading": "Entering Spikemuth",
+        "text": "The main shutters are closed. Meet Marnie, beat her in a battle and follow her inside. Here the gym mission takes place along the street. Defeat the Team Yell trainers in sequence so Mr. Mime’s barriers no longer block your way."
       },
       {
         "heading": "Piers's Gym Challenge",
-        "text": "Piers is the Dark-type Gym Leader. Dark is weak to Fighting, Bug, and Fairy - a strong Fighting or Fairy Pokémon is ideal. His team can Dynamax, and he hits hard, so bring recovery items and a level-appropriate team."
+        "text": "Neither side can Dynamax in Spikemuth. Piers uses Scrafty (44), Malamar (45), Skuntank (45) and Obstagoon (46). Fairy attacks are especially effective against Scrafty, Ground hits Skuntank’s Poison typing and Fighting hits Obstagoon hard. Watch for Obstagoon’s Counter if you rely on physical attacks."
       },
       {
         "heading": "Marnie subplot",
-        "text": "Piers's relationship with Marnie is part of the main story. Events around Spikemuth and the brothers' ambitions feed into the Champion Cup and Team Yell's endgame."
+        "text": "Marnie explains that Team Yell shut the entrance to give her an advantage. After the match, Piers offers Marnie his position as Gym Leader, but she still wants to compete for the Champion title."
       },
       {
         "heading": "Rewards",
-        "text": "The Dark Badge, a Dark uniform, a TM, and another catch-cap increase. Two Gym Challenges remain."
+        "text": "The Dark Badge is your seventh and raises the catch cap to level 55. You also receive the Dark Uniform and TM85 Snarl. Leave Spikemuth and use the Route 9 Tunnel shortcut toward Hammerlocke for Raihan’s final gym."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_13",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_routes",
       "https://game8.co/games/pokemon-sword-shield/archives/272802"
@@ -304,30 +309,32 @@
     "language": "en",
     "order": 9,
     "chapterTitle": "Bea and the Fighting Badge",
-    "description": "The Sword-exclusive Gym: Bea's Fighting-type challenge at Stow-on-Side Stadium.",
+    "description": "After the Fire Badge, reach Stow-on-Side by Route 6 and challenge Bea for Sword’s fourth badge before entering Glimwood Tangle.",
     "sections": [
       {
         "heading": "Stow-on-Side",
-        "text": "Stow-on-Side is a small town on Route 6 between the western routes and Hammerlocke. In Sword its Stadium challenge is led by Bea, a Fighting-type specialist - in Shield the same spot hosts a different Ghost-type leader."
+        "text": "From Motostoke, cross the northern Wild Area into Hammerlocke and leave through the western exit for Route 6. Climb the ladders to Stow-on-Side and beat Hop. Opal provides Bea’s League Card before the gym."
       },
       {
         "heading": "Bea's Gym Challenge",
-        "text": "Bea is the Fighting-type Gym Leader exclusive to Sword. Fighting is weak to Flying, Psychic, and Fairy, so bring one of those. Her team is aggressive and can Dynamax - a bulky Flying or Psychic Pokémon with recovery handles it well."
+        "text": "Rotate the control stick to guide the cup down each slope and use the punching gloves to change course. Beat the trainers before reaching Bea. Her team is Hitmontop (34), Pangoro (34), Sirfetch’d (35) and Gigantamax Machamp (36). Fairy is particularly good against Pangoro, whose Dark typing makes Psychic moves ineffective."
       },
       {
         "heading": "Version note",
         "text": "This is one of two version-specific Gyms: Sword players face Bea here and Gordie at Circhester; Shield players face Allister and Melony instead. Your eight badges are still required for the Champion Cup regardless."
       },
       {
-        "heading": "Route 6",
-        "text": "Route 6 connects Stow-on-Side toward Hammerlocke through rocky cliffs. Stock up before pushing toward the final Gym."
+        "heading": "After the badge",
+        "text": "Go up to the mural and defeat Bede. After the scene revealing the statues, take the path north through Glimwood Tangle toward Ballonlea for the fifth badge."
       },
       {
         "heading": "Rewards",
-        "text": "The Fighting Badge, a Fighting uniform, a TM, and a higher catch cap. One Gym Challenge left before the Champion Cup."
+        "text": "You receive the Fighting Badge, Fighting Uniform and TM42 Revenge. The badge raises the wild catch cap to level 40."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://www.pokemon-france.com/en/guides/sword-shield/sword-shield-walkthrough-chapter-5-hammerlocke-stow-on-side/",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://gamerant.com/pokemon-sword-shield-gym-leaders-guide-teams-weaknesses-rewards/",
       "https://pokemon.fandom.com/wiki/Gym_Leader"
@@ -347,22 +354,23 @@
       },
       {
         "heading": "Raihan's Gym Challenge",
-        "text": "Raihan is the Dragon-type Gym Leader - the final badge. Dragon is weak to Ice, Dragon, and Fairy. His team is strong and can Dynamax, so come prepared with a Fairy or Ice counter and full healing items."
+        "text": "Win the weather-themed Double Battles in the Hammerlocke Vault. Raihan also fights in Doubles. His gym team is Gigalith (46), Flygon (47), Sandaconda (46) and Gigantamax Duraludon (48). Prepare for sandstorm and bring Fighting or Ground coverage for Duraludon."
       },
       {
         "heading": "Eighth badge",
-        "text": "Defeating Raihan earns the Dragon Badge and completes your set of eight. This unlocks the Champion Cup at Wyndon Stadium and the Tower Battle bonus battles at each Stadium."
+        "text": "The eighth badge completes the Gym Challenge and removes the wild catch level restriction. Raihan also gives you TM99 Breaking Swipe and the Dragon Uniform."
       },
       {
         "heading": "Toward Wyndon",
         "text": "Wyndon, the gleaming city in the north, hosts the Champion Cup. Route 10 and White Hill Station connect Hammerlocke's area toward Wyndon; trains also run between major cities."
       },
       {
-        "heading": "Tower Battles",
-        "text": "With all badges earned, each Stadium now offers Tower Battle - optional challenge battles that reward Battle Points (BP) for the post-game Battle Tower. Do them when you have time."
+        "heading": "Prepare for the Champion Cup",
+        "text": "Heal and stock up in Hammerlocke before the train ride. The snowy Route 10 and its trainers lie between White Hill Station and Wyndon."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://game8.co/games/pokemon-sword-shield/archives/272802",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
@@ -374,15 +382,15 @@
     "language": "en",
     "order": 11,
     "chapterTitle": "The Champion Cup",
-    "description": "The Galar League finals at Wyndon Stadium: semifinals against Marnie and Hop, the Rose Tower detour, and the finals versus Calem and Bea.",
+    "description": "Defeat Marnie and Hop in the semifinals, investigate Rose Tower, then face Bede, Nessa, Bea and Raihan before the title match is interrupted.",
     "sections": [
       {
         "heading": "Registering for the Cup",
-        "text": "With eight badges, register for the Champion Cup at Wyndon Stadium, Galar's premier battle venue. This is a single-battle tournament - bring your best three-to-six depending on the format shown."
+        "text": "After the eighth badge, take the train from Hammerlocke to White Hill Station, cross Route 10 to Wyndon, and register at the stadium. Prepare a full party for the single battles."
       },
       {
         "heading": "Semifinal: Marnie",
-        "text": "Your first semifinal opponent is Marnie, who wants to prove she does not need Team Yell's help. She fields a Dark-type team and can Gigantamax her Grimmsnarl - a huge threat, so prepare Dark counters and Dynamax of your own."
+        "text": "Marnie opens the semifinals with Gigantamax Grimmsnarl. Plan for dual Dark/Fairy typing with Steel, Poison or Fairy moves and save your Dynamax for when it can break through her last Pokémon."
       },
       {
         "heading": "Semifinal: Hop",
@@ -394,7 +402,7 @@
       },
       {
         "heading": "The finals",
-        "text": "The finals pit you against fellow Galarian rivals Calem and Bea in separate battles. Win both to earn the right to challenge champion Leon."
+        "text": "Bede interrupts before the official bracket. After defeating him, face Nessa, Bea and Raihan in that order. Their last Pokémon are Gigantamax Drednaw, Machamp and Duraludon, respectively. Win to earn the title match against Leon."
       },
       {
         "heading": "Rose interrupts",
@@ -403,6 +411,8 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/championcup.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.serebii.net/swordshield/marnie.shtml",
       "https://www.serebii.net/swordshield/hop.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_16"
     ],
@@ -425,11 +435,11 @@
       },
       {
         "heading": "The Energy Plant",
-        "text": "Head to the Energy Plant in Hammerlocke to confront Rose and stop the rampaging Eternatus. Expect story battles and cutscenes here - this is the story's climax."
+        "text": "At Hammerlocke Stadium, Oleana directs you to the Energy Plant. Ride the elevator down and defeat Rose’s Steel-type team, then go up to the tower summit to help Leon face Eternatus."
       },
       {
         "heading": "Eternamax and the raid",
-        "text": "After your first victory, Eternatus absorbs Galar's energy and becomes Eternamax Eternatus. Hop joins you in a Max Raid Battle against it, but nothing works until you use the Rusted Sword and Shield to call Zacian and Zamazenta to your aid."
+        "text": "After losing the first battle, Eternatus enters its Eternamax form. Attacks initially fail in the four-person-style battle. Continue through the scripted turns until the relics call Zacian and Zamazenta, who join you and Hop to lower its HP."
       },
       {
         "heading": "Catching Eternatus",
@@ -441,6 +451,7 @@
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
       "https://bulbapedia.bulbagarden.net/wiki/Darkest_Day",
       "https://bulbapedia.bulbagarden.net/wiki/Hop",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_19"
@@ -460,29 +471,29 @@
       },
       {
         "heading": "Home and the Master Ball",
-        "text": "Back in Postwick, your mother mentions Professor Magnolia has come to visit - she gives you the Master Ball, which catches any wild Pokémon with certainty. Check Leon's room for a gift Pokémon he left for you."
+        "text": "After the credits, Professor Magnolia visits your home in Postwick and gives you the Master Ball. Check Leon’s room in Hop’s house for the Charmander gift."
       },
       {
         "heading": "Revisiting the Weald",
-        "text": "The Slumbering Weald gate is open again. Head deep inside with Hop to find the two legendary beasts from the legends - Zacian and Zamazenta."
+        "text": "Return to the altar in the Slumbering Weald, battle Hop and attempt to return the relics. Sordward and Shielbert intervene. Follow Sonia’s Power Spot investigation, respond to the Dynamax attacks at stadiums and return to Hammerlocke’s Energy Plant."
       },
       {
         "heading": "Catching Zacian",
-        "text": "In Sword, you weaken and catch Zacian, the version mascot hero bonded to your Rusted Sword. Hop catches Zamazenta on a later visit. Battle Zacian to test its power."
+        "text": "Defeat Sordward at Hammerlocke, subdue the rampaging Zamazenta and then battle Zacian. Zacian is the one you can catch in Sword. Save beforehand and bring appropriate Poké Balls or use the Master Ball."
       },
       {
         "heading": "Hop's final battles",
-        "text": "Hop challenges you twice more with strong teams, including a Dynamax-capable squad. After his last battle he decides to become a Pokémon researcher under Sonia."
+        "text": "Return to the Slumbering Weald to face Hop and his Zamazenta. After the battle, Hop decides to pursue Pokémon research with Sonia."
       },
       {
-        "heading": "Sonia revealed",
-        "text": "Sonia reveals herself as the new Pokémon Professor and gives you a signed copy of her book. You also receive Hop's Rare League Card. With that, the main story of Pokémon Sword is complete - free-roam post-game content awaits."
+        "heading": "Closing the post-game quest",
+        "text": "Finish the reunion at the altar and receive Hop’s Rare League Card. From here you can work on the Pokédex, the Battle Tower and the Wild Area at your own pace."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Hop",
       "https://bulbapedia.bulbagarden.net/wiki/Slumbering_Weald",
-      "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/"
+      "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/",
+      "https://bulbapedia.bulbagarden.net/wiki/Hop"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -499,11 +510,11 @@
       },
       {
         "heading": "Type:Null and its Memories",
-        "text": "One staff member is caring for a Type:Null - it becomes yours, along with a set of Memories that let it change type. It is one of the most flexible endgame Pokémon in the game."
+        "text": "Talk to the staff member with Type: Null in the lobby. She gives you Type: Null and its Memories. Raise friendship and level it up to evolve it into Silvally, whose RKS System changes its type according to the held Memory."
       },
       {
         "heading": "Ranks, BP, and Leon",
-        "text": "Victories earn BP spent in two shops on rare items, vitamins, and bottle-cap-related goods. Climbing ranks unlocks tiers; before each new tier you face Leon himself as a gatekeeper battle."
+        "text": "Wins and rank milestones award BP. Use the lobby shops for battle items or mints, and prepare for Leon’s Gigantamax Charizard at rank checkpoints. Single Battles use three Pokémon and Double Battles use four."
       },
       {
         "heading": "Rental teams",
@@ -511,14 +522,15 @@
       },
       {
         "heading": "Training services",
-        "text": "The tower also offers Hyper Training for level-100 Pokémon using Bottle Caps, a move reminder for moves a Pokémon forgot, and BP-efficient ways to train EVs. Spend BP here before hunting rare items elsewhere."
+        "text": "Bring a level-100 Pokémon and Bottle Caps to the Hyper Training attendant. You can also use Mints to modify the stat effects of a nature. The move reminder is available at Pokémon Centers."
       },
       {
-        "heading": "Tower Battles at Stadiums",
-        "text": "Each Gym Stadium also offers Tower Battle bonus fights that pay out BP - a quick way to stock up alongside the main tower."
+        "heading": "Where to spend BP",
+        "text": "Check the Tower counters for Mints and competitive held items. The BP shop in Hammerlocke’s central Pokémon Center carries a different selection, including training items."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/battletower.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_25",
       "https://www.thonky.com/pokemon-sword-shield/post-game",
       "https://www.inverse.com/article/61328-pokemon-sword-shield-battle-tower-guide-team-type-null-leon-hyper-training"
@@ -530,11 +542,11 @@
     "language": "en",
     "order": 15,
     "chapterTitle": "The Wild Area",
-    "description": "Post-game Wild Area hunting: Max Raid dens, roaming legendaries, Pokémon Camp, and special raid events.",
+    "description": "Revisit the Wild Area after becoming Champion to tackle Max Raid dens, catch strong wild Pokémon and explore Pokémon Camp.",
     "sections": [
       {
         "heading": "Max Raid dens",
-        "text": "Dens glow in the Wild Area and host Max Raid Battles against Dynamax and Gigantamax Pokémon. Clear dens with NPCs or other players for rewards; some dens always hold legendaries or rare Gigantamax forms."
+        "text": "Interact with active dens marked by a pillar of light. Pick a Pokémon, then join other players through Y-Comm or start with NPC partners. Use a Wishing Piece at an unlit den to start another encounter. Encounter pools vary by den."
       },
       {
         "heading": "Catch levels and badges",
@@ -542,22 +554,25 @@
       },
       {
         "heading": "Roaming 'strong' Pokémon",
-        "text": "Powerful wild Pokémon - including fully evolved species and some legendaries - roam the area and respawn daily. Track them down for guaranteed catches; the legendary beasts tied to Calyrex's legend can also appear here."
+        "text": "Strong fully evolved Pokémon may roam outside the grass. Revisit zones in different weather, check the species you still need and arrive with Poké Balls and ways to reduce HP or inflict status."
       },
       {
-        "heading": "Gigantamax Snorlax event",
-        "text": "After completing the Galar Pokédex, a Gigantamax Snorlax raid event becomes available in the Wild Area - one of the most sought-after rewards in the base game."
+        "heading": "Check raid distributions",
+        "text": "Gigantamax Snorlax was promoted through Wild Area News. The Galar Pokédex completion reward does not unlock an event encounter. Check the raid distribution saved on your console before targeting an event species."
       },
       {
         "heading": "Pokémon Camp and NPCs",
-        "text": "Pokémon Camp lets you picnic with your team to build friendship and find items. The Wild Area also has NPC trainers and special battle events worth doing for BP and rare encounters."
+        "text": "Set up Pokémon Camp to play with the party and cook curry. Look for Watt Traders in the Wild Area when you need Wishing Pieces or other supplies."
       },
       {
         "heading": "Checklist",
-        "text": "Post-game Wild Area checklist: clear dens for Gigantamax fossils/items, hunt roaming legendaries, complete the Galar Pokédex for the Snorlax event, and revisit zones your badges now allow."
+        "text": "Revisit key areas in suitable weather, inspect active dens, spend Watts on supplies and check which encounters are available through the raid distribution on your console."
       }
     ],
     "references": [
+      "https://swordshield.pokemon.com/en-au/gameplay/max-raid-battles/how-to-max-raid/",
+      "https://swordshield.pokemon.com/en-us/pokemon-galar-region/gigantamax-snorlax/max-raid-battle/",
+      "https://swordshield.pokemon.com/en-gb/gameplay/wild-area/",
       "https://www.gamerguides.com/pokemon-sword-and-shield/guide/intro-and-gameplay/traveling-in-galar/the-wild-area",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_25",
       "https://pokemondb.net/sword-shield/exclusive"
@@ -577,11 +592,11 @@
       },
       {
         "heading": "Completing the Galar Pokédex",
-        "text": "The Galar Pokédex holds 400 species. Fill it via the Wild Area, trades with Shield players for exclusives, and raid dens - completing it also unlocks the Gigantamax Snorlax event."
+        "text": "The base Galar Pokédex contains 400 species. Use version trades, breeding and evolution for missing entries. Show the completed Pokédex to the game director at the Hotel Ionia in Circhester to receive the Shiny Charm."
       },
       {
         "heading": "Shiny hunting",
-        "text": "Sword supports standard shiny hunting: catch Mass Outbreak-style dens when they appear, use the Catcher/Encounter Power items from the Battle Tower, and soft-reset desirable static encounters like the legendary beasts."
+        "text": "For a repeatable shiny hunt, obtain the Shiny Charm and hatch eggs using compatible parents from games with different languages. You can also target a species available in ordinary wild encounters."
       },
       {
         "heading": "Expansion pass note",
@@ -593,6 +608,8 @@
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Galar_Pok%C3%A9dex",
+      "https://bulbapedia.bulbagarden.net/wiki/Masuda_method",
       "https://pokemondb.net/sword-shield/exclusive",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_Galar_Pok%C3%A9dex_number",
       "https://www.pokemon.com/us/pokemon-video-games/pokemon-sword-and-pokemon-shield"

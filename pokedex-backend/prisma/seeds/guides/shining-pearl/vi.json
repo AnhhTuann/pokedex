@@ -16,11 +16,11 @@
       },
       {
         "heading": "Chọn Pokémon khởi đầu",
-        "text": "Gần Hồ Verity, phía Route 201, bạn gặp Giáo sư Elm — bạn của mẹ — người đưa ra ba lựa chọn: Turtwig (Cỏ), Chimchar (Lửa) hoặc Piplup (Nước). Chọn một con và đặt biệt danh nếu muốn. Barry sẽ chọn Pokémon có ưu thế hệ khắc chế bạn, nên trận đầu tiên với cậu ấy khá khó khăn."
+        "text": "Tại Hồ Verity, Giáo sư Rowan và trợ lý Lucas/Dawn đang khảo sát hồ. Sau khi một Starly hoang tấn công, hãy chọn Turtwig (Cỏ), Chimchar (Lửa) hoặc Piplup (Nước) trong chiếc cặp của Rowan. Barry chọn Pokémon khởi đầu có lợi thế hệ trước Pokémon của bạn."
       },
       {
         "heading": "Sau trận chiến",
-        "text": "Đánh bại Barry tại bờ hồ Verity — Pokémon khởi đầu của cậu ấy sẽ gây sát thương siêu hiệu quả lên bạn, nên hãy hồi phục và cân nhắc bắt thêm một Pokémon trước khi đi tiếp. Giáo sư Elm tặng bạn một Quả Trứng; nó sẽ nở thành Pokémon dòng Happiny sau này. Mẹ bạn tặng Giày Chạy ngay sau khi bạn chọn Pokémon khởi đầu."
+        "text": "Đấu với Barry ở bờ Hồ Verity — Pokémon khởi đầu của cậu ấy có lợi thế hệ trước bạn. Sau trận đấu, trở về Twinleaf Town; mẹ bạn tặng Giày Chạy và bảo bạn đến gặp Giáo sư Rowan ở Sandgem Town. Trứng Happiny là quà tặng về sau từ một người leo núi trong nhà cổng Route 209, không phải phần thưởng mở đầu."
       },
       {
         "heading": "Danh sách kiểm tra",
@@ -354,15 +354,15 @@
       },
       {
         "heading": "Route 210 phía bắc và Celestic",
-        "text": "Một grunt Galactic chặn một phần route — đánh bại và khám phá phế tích. Dùng Thuốc Bí Mật lên Psyduck chặn đoạn bắc Route 210, rồi Defog xuyên qua màn sương dày. Celestic là thị trấn cổ nhỏ; cũng có một grunt Galactic ở đây."
+        "text": "Dùng Secret Medicine cho đàn Psyduck ở phía bắc quán cà phê Route 210. Đi lên dốc vào vùng sương mù và dùng Defog nếu đã có. Tại Celestic Town, hạ lính Galactic trước cửa phế tích."
       },
       {
         "heading": "Surf và bà của Cynthia",
-        "text": "Bà của Cynthia sống trong một ngôi nhà ở Celestic. Nói chuyện với bà ấy và nhận TM95 Surf. Surf vào Chiêu Ẩn và chỉ dùng ngoài thực địa sau Huy hiệu Hearthome — nhưng nó mở ra vùng rộng lớn, nên hãy ưu tiên."
+        "text": "Sau khi dọn lối vào, đưa Old Charm cho bà của Cynthia rồi xem bức phù điêu trong phế tích. Bà trao TM95 Surf. Huy hiệu Relic mở Surf ngoài trận qua Pokétch."
       },
       {
         "heading": "Phòng Gym Hearthome — Fantina",
-        "text": "Phòng gym Hearthome, từng đóng cửa, giờ đã mở. Thử thách của Fantina là câu đố số học: mỗi phòng có cửa gắn số và bạn phải chọn đúng để tiến lên — chọn sai sẽ quay lại. Đội Fantina hệ Ma: Drifblim, Gengar và Mismagius — Mismagius là Pokémon độc quyền của Shining Pearl, người chơi Brilliant Diamond sẽ gặp một Pokémon hệ Ma thứ ba khác. Chiến thắng nhận Huy hiệu Di Tích và TM65 Shadow Claw."
+        "text": "Trong Hearthome Gym, chọn cửa có số đúng với từng phép tính. Cửa sai dẫn đến trận với Trainer. Trong cả hai phiên bản, Fantina dùng Drifblim (cấp 32), Gengar (cấp 34) và Mismagius (cấp 36). Phần thưởng gồm Huy hiệu Relic và TM65 Shadow Claw."
       },
       {
         "heading": "Hoạt động tùy chọn",
@@ -379,7 +379,9 @@
     ],
     "references": [
       "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/12-celestic-town-hearthome-gym",
-      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "https://www.youtube.com/watch?v=ilC_tCOyqNA",
+      "https://www.pokeballinsider.com/pokemon-brilliant-diamond-shining-pearl-walkthrough/hearthome-city-gym/"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -447,7 +449,7 @@
       },
       {
         "heading": "Snowpoint City và Hồ Acuity",
-        "text": "Snowpoint nằm cạnh Hồ Acuity đóng băng. Thành phố yên tĩnh — kiểm tra các nhà và bờ hồ. Uxie — hộ vệ hồ bảo vệ tri thức — xuất hiện tại Hồ Acuity trong cốt truyện; nó gia nhập đội bạn khi bạn tiếp tục."
+        "text": "Snowpoint City nằm cạnh Hồ Acuity đóng băng. Trong cốt truyện, Team Galactic bắt các hộ vệ hồ và chúng được giải thoát tại tổng bộ Galactic. Sau biến cố ở Spear Pillar, trở lại hang Hồ Acuity để gặp Uxie; Pokémon này không tự động gia nhập đội của bạn."
       },
       {
         "heading": "Phòng Gym Snowpoint — Candice",
@@ -455,7 +457,7 @@
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Đã vượt Núi Coronet phía bắc, khám phá Route 216/217, lấy TM100 Rock Climb và Đĩa Băng, giành Huy hiệu Băng Giá, lấy TM72 Avalanche, gặp Uxie tại Hồ Acuity. Không bắt buộc: bắt Snorunt ở đây và tiến hóa bằng Đá Bình Minh sau."
+        "text": "Đã vượt Núi Coronet phía bắc, khám phá Route 216/217, lấy TM100 Rock Climb và Icicle Plate, giành Icicle Badge, lấy TM72 Avalanche. Không bắt buộc: bắt Snorunt ở đây và tiến hóa bằng Dawn Stone sau; quay lại gặp Uxie sau biến cố ở Spear Pillar."
       },
       {
         "heading": "Mở khóa tiếp theo",
@@ -477,7 +479,7 @@
     "sections": [
       {
         "heading": "Mục tiêu",
-        "text": "Quay lại Thành phố Veilstone và vào tổng bộ Team Galactic bên dưới Kho hàng Galactic. Thu thập chìa khóa, đánh bại Chỉ huy Saturn và trùm Cyrus, giành Master Ball — rồi hoàn tất nhiệm vụ hộ vệ hồ với Mesprit."
+        "text": "Quay lại Veilstone City và vào tổng bộ Team Galactic bên dưới Galactic Warehouse. Thu thập chìa khóa, đánh bại Chỉ huy Saturn và trùm Cyrus để nhận Master Ball. Sau biến cố ở Spear Pillar, đến hang Hồ Verity gặp Mesprit; nó bỏ chạy và trở thành Pokémon lang thang."
       },
       {
         "heading": "Lấy chìa khóa",
@@ -493,11 +495,11 @@
       },
       {
         "heading": "Mesprit tại Đảo Fullmoon",
-        "text": "Hộ vệ hồ thứ ba, Mesprit, ở Đảo Fullmoon — tới Thị trấn Verdanturf qua Route 221 và đi thuyền tới đảo trong chuỗi cốt truyện. Nó gia nhập đội bạn bên cạnh Uxie, trong khi sự vắng mặt của Azelf vẫn ám ảnh — các hộ vệ bạn cứu sẽ dẫn tới Spear Pillar."
+        "text": "Sau biến cố ở Spear Pillar, đến hang Hồ Verity và tương tác với Mesprit. Nó bỏ chạy và trở thành Pokémon lang thang để bạn truy tìm khắp Sinnoh. Fullmoon Island gắn với Cresselia, không phải Mesprit; không có chuyến thuyền từ Verdanturf qua Route 221 cho cuộc gặp này."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Đã lấy Chìa Khóa Kho và Chìa Khóa Galactic, đánh bại Saturn, đánh bại Cyrus, nhận Master Ball, gặp Mesprit tại Đảo Fullmoon. Không bắt buộc: khám phá mọi tầng tổng bộ tìm vật phẩm và grunt đấu lại."
+        "text": "Đã lấy Storage Key và Galactic Key, đánh bại Saturn và Cyrus, nhận Master Ball. Sau biến cố ở Spear Pillar, gặp Mesprit tại Hồ Verity; nó trở thành Pokémon lang thang. Không bắt buộc: khám phá mọi tầng tổng bộ để tìm vật phẩm và các grunt có thể đấu lại."
       },
       {
         "heading": "Mở khóa tiếp theo",
@@ -617,11 +619,11 @@
       },
       {
         "heading": "Elite Four",
-        "text": "Elite Four đánh theo thứ tự: Aaron (hệ Bọ), Bertha (hệ Đá), Flint (hệ Lửa) và Lucian (hệ Tâm Linh) — Lucian đặc biệt mạnh, nên hãy giữ chiêu khắc chế tốt nhất cho ông ấy. Mỗi người dùng đội sáu Pokémon đầy đủ; mang chiêu khắc chế mọi cặp hệ."
+        "text": "Thứ tự là Aaron (Bọ), Bertha (Đất), Flint (Lửa) và Lucian (Tâm linh). Mỗi người dùng năm Pokémon trong lần đấu đầu. Họ có thể dùng Pokémon ngoài hệ chuyên môn, chẳng hạn Drapion của Aaron và Lopunny của Flint. Dùng đồ hồi phục giữa các trận."
       },
       {
         "heading": "Champion Cynthia",
-        "text": "Cynthia — Champion của Sinnoh và cô gái bạn gặp ở Eterna — chờ trong lâu đài với đội mạnh nhất khoảng cấp 66. Cô ấy là huấn luyện viên khó nhất game — riêng Garchomp của cô ấy cũng đòi hỏi chuẩn bị nghiêm túc. Dùng toàn đội, vật phẩm và chiến thuật. Chiến thắng nhận danh hiệu Champion và ghi tên bạn vào Đại Sảnh Danh Vọng."
+        "text": "Cynthia dùng Spiritomb, Roserade, Gastrodon, Lucario, Milotic và Garchomp. Garchomp cấp 66 mang Yache Berry giảm sát thương của đòn Băng siêu hiệu quả đầu tiên trúng nó. Chuẩn bị phương án dự phòng nếu một đòn Băng chưa đủ. Thắng trận để vào Hall of Fame."
       },
       {
         "heading": "Sau phần kết",
@@ -634,7 +636,8 @@
     ],
     "references": [
       "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/17-victory-road-pokemon-league",
-      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "https://www.youtube.com/watch?v=JZEFaE-BH9c"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -655,11 +658,11 @@
       },
       {
         "heading": "Ramanas Park",
-        "text": "Ramanas Park nằm ở cuối Route 221 và cần Pokédex Quốc Gia, danh hiệu Champion và bản cập nhật đầu tiên của game. Đến đó qua Đảo Mirage — tìm bằng Poké Radar, vào Pokémon Mansion và đi xuống công viên. Mảnh Kỳ Bí đào được trong Grand Underground đổi lấy Phiến Đá triệu hồi Legendary và Mythical Pokémon; Discovery Slate triệu hồi bộ ba Regi. Ở Shining Pearl, Legendary độc quyền phiên bản ở đây là Articuno, Zapdos, Moltres và Lugia."
+        "text": "Sau khi vào Hall of Fame và nhận National Pokédex, đi thẳng từ Route 221 đến Ramanas Park (khả dụng từ phiên bản game 1.1.0 trở lên). Đường đi không qua Mirage Island, Poké Radar hay Pokémon Mansion. Đổi Mysterious Shards đào được ở Grand Underground lấy Slates để triệu hồi Pokémon Legendary và Mythical; Discovery Slate triệu hồi bộ ba Regi. Trong Shining Pearl, các Legendary độc quyền phiên bản tại đây là Articuno, Zapdos, Moltres và Lugia."
       },
       {
         "heading": "Turnback Cave — Giratina",
-        "text": "Khác với Diamond và Pearl gốc, Shining Pearl không có Distortion World: Giratina chỉ có hậu game, nằm sâu trong Turnback Cave ở cuối Đường Mầm phía đông Route 214. Hang là mê cung sương mù — dùng Defog, tìm ba phòng trụ trong khoảng 30 phòng, phòng ngay sau trụ thứ ba chứa Giratina."
+        "text": "Khác với Pokémon Platinum, Shining Pearl không có Distortion World: Giratina chỉ xuất hiện ở hậu game, nằm sâu trong Turnback Cave ở cuối Spring Path phía đông Route 214. Hang là mê cung sương mù — dùng Defog, tìm ba phòng có trụ trong khoảng 30 phòng; phòng ngay sau trụ thứ ba có Giratina."
       },
       {
         "heading": "Battle Tower và Battle Zone",

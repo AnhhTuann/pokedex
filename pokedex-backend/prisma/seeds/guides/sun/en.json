@@ -458,34 +458,30 @@
     "gameVersion": "sun",
     "language": "en",
     "order": 14,
-    "chapterTitle": "Inaugurating the Alola Pokémon League and Champion Coronation",
-    "description": "With the Island Challenge complete, climb Mount Lanakila to enter the Alola Pokémon League — a gauntlet of elite trainers ending with champion Lusamine to claim the Alola crown.",
+    "chapterTitle": "Mount Lanakila Pokémon League and the battle with Professor Kukui",
+    "description": "Climb Mount Lanakila, defeat the Elite Four and win the final battle to become Alola’s first Champion.",
     "sections": [
       {
-        "heading": "Mount Lanakila and the Alola Pokémon League",
-        "text": "After finishing the Island Challenge, you are invited to the summit of Mount Lanakila, home of the Alola Pokémon League — the game's final trial, far harder than anything before. You face a gauntlet of powerful trainers, including rematches against the island captains and kahunas with significantly upgraded teams."
+        "heading": "Reach the Pokémon League",
+        "text": "Approach Mount Lanakila from Tapu Village on Ula’ula Island. Climb to the summit, heal your team and stock up before entering the League."
       },
       {
-        "heading": "The League Gauntlet",
-        "text": "The League runs through a series of battles: local trainers first, then the trial captains (Ilima, Lana, Kiawe, Mallow, Sophocles, Acerola) and finally the island kahunas (Hala, Olivia, Nanu, Hapu) in rematches with stronger teams. Every fight is a genuine challenge — arrive fully healed with a diverse, well-leveled roster."
+        "heading": "Choose your Elite Four order",
+        "text": "You can choose the order of the four rooms. Hala specializes in Fighting, Olivia in Rock, Acerola in Ghost and Kahili in Flying. Heal your team and check remaining PP between battles."
       },
       {
-        "heading": "The Final against Lusamine",
-        "text": "The final battle is against Lusamine — president of the Aether Foundation and Alola's reigning champion. Lusamine fields an extremely strong Psychic-type team featuring Legendary and Ultra Beast Pokémon. This is the hardest fight in the game, demanding perfect tactics, well-timed Z-Moves, and patience. Defeat her to be crowned Alola's champion!"
+        "heading": "Prepare for their types and team members",
+        "text": "Bring Psychic, Fairy or Flying coverage for Hala’s Fighting team. Water or Grass can help against Rock, Dark against Ghost and Electric against much of Kahili’s team. Check each opponent’s secondary type before choosing your move."
       },
       {
-        "heading": "Post-Champion Unlocks",
-        "text": "After the credits roll, extensive post-game content opens: the Battle Tree at Poni Gauntlet against Red and Blue; the Battle Agency at Festival Plaza; Tapu guardians in the island ruins; Zygarde assembly; a gift Type: Null from Gladion; a second Cosmog at the Lake of the Sunne; and Ultra Beast missions from Looker. You can also revisit trials for extra items and team upgrades."
-      },
-      {
-        "heading": "Chapter 14 Checklist",
-        "text": "Completed: reach Mount Lanakila; clear the Alola Pokémon League; defeat Lusamine in the final; become Alola's champion; watch the credits. Next: explore post-game content — Ultra Beasts, Tapu guardians, Zygarde, and more secrets."
+        "heading": "Win the title battle",
+        "text": "After all four wins, take the central path to the Champion’s throne. Professor Kukui appears to challenge you. His team includes Lycanroc, Alolan Ninetales, Braviary, Magnezone, Snorlax and a fully evolved first partner Pokémon. Win to become Alola’s first Champion."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_25",
-      "https://bulbapedia.bulbagarden.net/wiki/Alola_Pok%C3%A9mon_League",
-      "https://bulbapedia.bulbagarden.net/wiki/Lusamine"
+      "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
+      "https://www.youtube.com/watch?v=6plP2Y69tFI"
     ],
     "verifiedOn": "2026-12-02"
   },

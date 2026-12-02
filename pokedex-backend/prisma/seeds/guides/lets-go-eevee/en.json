@@ -263,7 +263,7 @@
       },
       {
         "heading": "Saffron Gym: Sabrina",
-        "text": "With Silph Co. liberated, the Saffron Gym opens. Sabrina's Psychic-type team is your toughest Gym fight so far — Ghost, Dark and Bug attacks are effective, and Calm Mind can boost her sweepers, so plan around it. Psychic floor panels warp you between rooms as you navigate to the top. Victory earns the Marsh Badge and TM33 Calm Mind; the badge raises traded-Pokémon obedience to level 60."
+        "text": "With Silph Co. liberated, the Saffron Gym opens. Sabrina's Psychic-type team is your toughest Gym fight so far — Ghost, Dark and Bug attacks are effective, and Calm Mind can boost her sweepers, so plan around it. Psychic floor panels warp you between rooms as you navigate to the top. Victory earns the Marsh Badge and TM33 Calm Mind; the badge raises traded-Pokémon obedience to level 70."
       }
     ],
     "references": [
@@ -293,7 +293,7 @@
       },
       {
         "heading": "Fuchsia Gym: Koga",
-        "text": "Koga's Gym requires at least 50 different species registered in your Pokédex before you can enter — not necessarily caught, but seen or caught per the registration rules. If you are short, backtrack to earlier routes or use GO Park transfers. Inside, the Gym is a maze of invisible walls and smoke that hides the correct path; look for faint outlines in the mist. Koga's team is Poison-types such as Weezing and Muk — Ground and Psychic attacks work well. Victory grants the Soul Badge and TM27 Toxic; traded-Pokémon obedience rises to level 70."
+        "text": "Koga's Gym requires at least 50 different species registered in your Pokédex before you can enter — not necessarily caught, but seen or caught per the registration rules. If you are short, backtrack to earlier routes or use GO Park transfers. Inside, the Gym is a maze of invisible walls and smoke that hides the correct path; look for faint outlines in the mist. Koga's team is Poison-types such as Weezing and Muk — Ground and Psychic attacks work well. Victory grants the Soul Badge and TM27 Toxic; traded-Pokémon obedience rises to level 60."
       },
       {
         "heading": "Checklist before Cinnabar",
@@ -350,15 +350,15 @@
     "sections": [
       {
         "heading": "Viridian City's changed Gym",
-        "text": "After Cinnabar, Viridian City's gym — long shuttered under Team Rocket's influence — is reopened under Blue's leadership. The gym stays closed until you hold the other seven badges, so if you arrive early you cannot enter. Once eligible, enter and fight through Blue's team as a story battle; he is now a respected trainer rather than a villain, and his party is strong — come in around level 45+."
+        "text": "After Cinnabar, Viridian City's gym — long shuttered under Team Rocket's influence — is reopened with Giovanni as its Gym Leader. The gym stays closed until you hold the other seven badges, so if you arrive early you cannot enter. Once eligible, enter and battle Giovanni; his party is strong — come in around level 45+."
       },
       {
         "heading": "Giovanni's ambush",
-        "text": "After Blue's battle, Giovanni himself crashes the gym, having tracked you down. This is his proper boss fight — stronger than his Rocket Hideout team and fought at the climax of the badge quest. His Ground-type-heavy team can be answered with Water, Grass, Ice or Flying attacks; watch for coverage moves that punish your lead. This is your last required story battle before the League."
+        "text": "Giovanni is the Viridian Gym Leader; this is his proper boss fight — stronger than his Rocket Hideout team and fought at the climax of the badge quest. His Ground-type-heavy team can be answered with Water, Grass, Ice or Flying attacks; watch for coverage moves that punish your lead. This is your last required story battle before the League."
       },
       {
         "heading": "The Earth Badge",
-        "text": "Defeating Giovanni earns the Earth Badge and TM41 Earthquake, completing the badge set. All traded Pokémon now obey you up to level 90, effectively removing obedience issues for the rest of the game. More importantly, the Pokémon League gate at Indigo Plateau opens — Route 22 now leads to Victory Road."
+        "text": "Defeating Giovanni earns the Earth Badge and TM41 Earthquake, completing the badge set. All traded Pokémon now obey you up to level 100, effectively removing obedience issues for the rest of the game. More importantly, the Pokémon League gate at Indigo Plateau opens — Route 22 now leads to Victory Road."
       },
       {
         "heading": "Mega Evolution unlocked",
@@ -430,7 +430,7 @@
       },
       {
         "heading": "Green's intervention",
-        "text": "After you defeat Mewtwo, a mysterious girl named Green appears and demands it — she battles you for the Pokémon. Defeat her team and she leaves; afterward you can battle her again at Cerulean Cave for her Mega Stones, Mewtwonite X and Mewtwonite Y, which let you Mega Evolve Mewtwo into its two forms. She is one of the game's most memorable post-game characters."
+        "text": "After catching Mewtwo, leave Cerulean Cave and speak with Trace outside. Re-enter to find Green at Mewtwo's former location; she challenges you and awards Mewtwonite X and Mewtwonite Y when defeated. Her later rematches take place in Cerulean City. She is one of the game's most memorable post-game characters."
       },
       {
         "heading": "Checklist",
@@ -495,7 +495,7 @@
       },
       {
         "heading": "Finishing the Pokédex",
-        "text": "The games contain the first 150 Kanto species plus the 18 Alolan forms and 15 Mega Evolutions. With both versions' exclusives, GO Park transfers and trading, every species is obtainable. Track your missing entries in the Pokédex's completion list; GO Park covers most gaps, while the 4 trade-evolution lines (Kadabra, Machoke, Graveler, Haunter) need a trade partner or GO transfer to evolve — you can trade them back afterward if you want to keep the same Pokémon."
+        "text": "The games support 153 Pokémon species: the 150 Kanto species plus Mew, Meltan, and Melmetal. The 18 Alolan forms and 15 Mega Evolutions are forms, not additional species. With both versions' exclusives, GO Park transfers and trading, every species is obtainable. Track your missing entries in the Pokédex's completion list; GO Park covers most gaps, while the four trade-evolution lines (Kadabra, Machoke, Graveler, and Haunter) must be traded to evolve in these games. Pokémon transferred from Pokémon GO can arrive already evolved."
       },
       {
         "heading": "Evolution stones reminder",
@@ -522,7 +522,7 @@
     "sections": [
       {
         "heading": "Secret Techniques vs Hidden Machines",
-        "text": "Let's Go replaces all HMs with Secret Techniques taught by NPCs — they do not take move slots. Confirmed examples include Sea Skim for traveling on water, Poké Flute for luring hidden Pokémon from trees (earned from Mr. Fuji atop the Pokémon Tower) and Chop Down for clearing brambles (learned on the S.S. Anne). Additional techniques are granted through the story and unlock areas such as the Pokémon Tower's dark rooms and boulder puzzles, so revisit old locations whenever you learn something new and watch for NPC hints."
+        "text": "Let's Go replaces all HMs with Secret Techniques taught by NPCs — they do not take move slots. The five Secret Techniques are Chop Down for cutting small trees (learned on the S.S. Anne), Sky Dash for flying to visited locations (learned in Celadon City), Strong Push for moving heavy boulders (learned in Fuchsia City), Sea Skim for traveling on water (learned in Fuchsia City), and Light Up for lighting dark caves (learned on Route 2). The Poké Flute is a separate story item received from Mr. Fuji, not a Secret Technique."
       },
       {
         "heading": "Hidden items and partner reactions",

@@ -4,30 +4,32 @@
     "language": "vi",
     "order": 1,
     "chapterTitle": "Đến Postwick",
-    "description": "Hành trình đến vùng Galar bắt đầu tại cảng Postwick: trận đấu thử với Leon, nhà trẻ và gặp đối thủ của bạn.",
+    "description": "Bắt đầu tại nhà ở Postwick, gặp Hop và Leon rồi chọn Pokémon đồng hành đầu tiên.",
     "sections": [
       {
-        "heading": "Đến vùng Galar",
-        "text": "Sau đoạn phim mở đầu trên thuyền, hãy tạo nhân vật và lên bờ tại cảng Postwick. Giáo sư của vùng là Magnolia, và con trai bà là Hop — người nhanh chóng trở thành đối thủ của bạn trong Liên đoàn Pokémon Galar. Leon, nhà Vô địch bất bại của Galar, cũng đang có mặt tại bến tàu."
+        "heading": "Nhà ở Postwick",
+        "text": "Sau cảnh mở đầu tại sân vận động, bạn điều khiển nhân vật tại nhà ở Postwick. Nói chuyện với Hop, lấy túi và mũ trong phòng rồi ra ngoài."
       },
       {
-        "heading": "Trận đấu với Leon",
-        "text": "Trên đường vào thị trấn, Leon sẽ thách đấu bạn để thử tiềm năng. Hãy coi đây là trải nghiệm chiến đấu thực tế đầu tiên chứ không phải trận phải thắng; một đội hình cân bằng với vài Pokémon đã được huấn luyện là đủ. Sau trận đấu, Leon rời đi để bạn tự do tiếp tục."
+        "heading": "Gặp Leon tại ga",
+        "text": "Ghé nhà Hop rồi đi theo đường thẳng của Route 1 về phía bắc đến Wedgehurst. Tránh bãi cỏ khi chưa có Pokémon. Gặp Leon, anh trai của Hop, tại ga tàu."
       },
       {
-        "heading": "Nhà trẻ và Yamper",
-        "text": "Nhà của nhân vật nằm cạnh Nhà trẻ Pokémon ở Postwick, nơi Hop đang ở trong thời gian học tập với Giáo sư Magnolia. Một chú Yamper nhỏ đã lang thang vào nhà trẻ và được nhận nuôi làm bạn đồng hành; nó sẽ chiến đấu cùng bạn và có thể phá các vật cản chặn đường hoặc cửa trong toàn vùng Galar."
+        "heading": "Chọn Pokémon đồng hành",
+        "text": "Về sân nhà Hop và Leon ở Postwick. Chọn Grookey (Cỏ), Scorbunny (Lửa) hoặc Sobble (Nước). Hop chọn Pokémon có hệ bất lợi trước Pokémon của bạn, còn Leon chăm sóc Pokémon còn lại."
       },
       {
-        "heading": "Việc cần làm tiếp theo",
-        "text": "Khám phá Postwick, nói chuyện với cư dân, và ghé Trung tâm Pokémon cùng Cửa hàng Poké để mua vật phẩm. Khi đã sẵn sàng, rời thị trấn về phía nam qua bãi cỏ cao vào Rừng Slumbering Weald — khu rừng của Galar, nơi những trận bắt và chiến đấu nghiêm túc đầu tiên đang chờ bạn."
+        "heading": "Trận đầu với đối thủ",
+        "text": "Sáng hôm sau, gặp Hop bên ngoài rồi đấu gần nhà cậu ấy. Thắng Wooloo trước để Pokémon của bạn học chiêu đầu cùng hệ rồi dùng chiêu đó với Pokémon khởi đầu của Hop."
       },
       {
-        "heading": "Danh sách kiểm tra",
-        "text": "Thắng trận biểu diễn với Leon, nhận Yamper làm bạn đồng hành, mua vài vật phẩm hồi phục và Poké Ball tại Cửa hàng Poké, và kiểm tra Túi đồ cùng các menu tùy chọn trước khi rời Postwick."
+        "heading": "Đi tiếp",
+        "text": "Sau trận, theo Hop tới cánh cổng đã mở ở rìa Postwick để tìm Wooloo mất tích."
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_1",
+      "https://www.pokemon.com/us/features/top-tips-to-begin-your-pokemon-sword-or-pokemon-shield-adventure",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],
@@ -38,34 +40,36 @@
     "language": "vi",
     "order": 2,
     "chapterTitle": "Rừng Slumbering Weald và Wedgehurst",
-    "description": "Vượt qua khu rừng lớn của Galar, đấu đối thủ đầu tiên và chọn Pokémon khởi đầu tại nhà Rowe ở Wedgehurst.",
+    "description": "Tìm Wooloo trong Slumbering Weald rồi gặp Sonia ở Wedgehurst để nhận Pokédex.",
     "sections": [
       {
-        "heading": "Vào Rừng Slumbering Weald",
-        "text": "Từ Postwick, đi về phía nam vào Rừng Slumbering Weald — khu rừng rậm rạp với cỏ cao. Pokémon hoang ở đây là các loài Galar đầu game; hãy bắt vài con để có lựa chọn trước những trận đấu thực sự. Chú ý sức khỏe đội hình và dùng vật phẩm đã mua ở Postwick khi cần."
+        "heading": "Vào Slumbering Weald",
+        "text": "Cùng Hop đi qua cổng mở rồi theo đường mòn trong rừng. Thắng Skwovet và Rookidee hoang dã gặp dọc đường."
       },
       {
-        "heading": "Trận đấu với đối thủ đầu tiên",
-        "text": "Đối thủ Hop xuất hiện trong chuỗi sự kiện khu rừng và thách đấu bạn. Trận này là thước đo tốt cho đội hình đầu game; thắng hay thua câu chuyện vẫn tiếp tục."
+        "heading": "Bóng dáng trong sương",
+        "text": "Tiếp tục trận gặp Pokémon bí ẩn theo kịch bản. Các đòn đánh xuyên qua nó, nên cứ đi qua các lượt cho tới khi cảnh kết thúc và Leon tìm thấy bạn."
       },
       {
-        "heading": "Đến Wedgehurst",
-        "text": "Ra khỏi rừng về phía đông là Wedgehurst, một thị trấn nhỏ có Trung tâm Pokémon, Cửa hàng Poké và võ đường do võ sĩ Rowe điều hành. Hồi phục tại Trung tâm Pokémon trước khi đi tiếp."
+        "heading": "Trở lại Route 1",
+        "text": "Rời rừng về Postwick và nói chuyện với mẹ trước khi lên đường. Đi về phía bắc hướng Wedgehurst. Wooloo chặn lối thẳng, nên vòng qua bãi cỏ."
       },
       {
-        "heading": "Chọn Pokémon khởi đầu",
-        "text": "Rowe ấn tượng với tiến trình của bạn và mời vào nhà, nơi bạn chọn Pokémon đầu tiên từ ba lựa chọn: Grookey hệ Cỏ, Scorbunny hệ Lửa, hoặc Rookidee hệ Bay. Con bạn chọn sẽ là trụ cột đội hình, dù trong game này bạn vẫn có thể bắt các starter Galar khác qua trao đổi hoặc gặp gỡ đặc biệt, nên hãy chọn con bạn thích."
+        "heading": "Phòng nghiên cứu Wedgehurst",
+        "text": "Gặp Leon và ghé phòng nghiên cứu ở phía đông thị trấn. Sonia đưa Pokédex rồi nhờ bạn tới nhà Giáo sư Magnolia ở cuối Route 2."
       },
       {
-        "heading": "Sau khi chọn",
-        "text": "Đấu với chính Rowe để thử sức với starter mới, rồi rời Wedgehurst. Con đường phía bắc dẫn tới Galar Route 1 và toàn vùng Galar; Trung tâm Pokémon ở Wedgehurst vẫn là điểm hồi phục cho giai đoạn đầu."
+        "heading": "Bổ sung vật tư",
+        "text": "Ghé Pokémon Center để hồi phục. Mua thêm vật tư tại quầy nếu cần trước khi đi Route 2."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Bắt vài Pokémon hoang trong Slumbering Weald, thắng các trận với Hop và Rowe, chọn starter, và mua lại vật phẩm trước khi đến Route 1."
+        "text": "Tìm kiếm trong Weald, về Postwick, vượt Route 1, nhận Pokédex rồi hướng tới Route 2."
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_2",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],
@@ -76,34 +80,37 @@
     "language": "vi",
     "order": 3,
     "chapterTitle": "Route 1-2 và cổng Wild Area",
-    "description": "Đi về phía bắc qua những tuyến đường đầu tiên của Galar, gặp Giáo sư Magnolia và mở khóa Wild Area rộng lớn.",
+    "description": "Hoàn tất các tuyến đường đầu, tới gặp Magnolia để lấy giấy giới thiệu dự Gym Challenge và Dynamax Band, rồi qua Wild Area tới Motostoke.",
     "sections": [
       {
-        "heading": "Route 1 phía bắc",
-        "text": "Từ Wedgehurst, theo đường phía bắc lên Galar Route 1. Tuyến đường uốn qua đồng cỏ với cỏ cao, cây mọng và vài trận đấu tập luyện có thể né hoặc nhận. Mua đầy đủ Poké Ball và vật phẩm hồi phục ở thị trấn cuối trước Wild Area; một khi đã vào đó sẽ không có cửa hàng nào cho đến khi đến một thị trấn bên trong."
+        "heading": "Nhắc lại Route 1",
+        "text": "Route 1 nối Postwick ở phía nam với Wedgehurst ở phía bắc. Nếu đã ghé phòng nghiên cứu Wedgehurst và nhận Pokédex, tiếp tục từ thị trấn đến Route 2."
       },
       {
         "heading": "Route 2",
-        "text": "Route 2 tiếp tục hành trình qua thêm đồng cỏ và khu vực sông nước trước Trạm Wild Area, nơi Giáo sư Magnolia và Hop chờ bạn với hướng dẫn cho giai đoạn tiếp theo."
+        "text": "Gặp Hop cạnh bãi cỏ và nhận Poké Ball từ Leon. Đi qua các huấn luyện viên trẻ trên Route 2 tới căn nhà bên hồ. Lotad có thể xuất hiện khi chạm trán ngẫu nhiên trong cỏ ở bản Shield."
       },
       {
-        "heading": "Giáo sư Magnolia và phòng thí nghiệm",
-        "text": "Gặp Giáo sư Magnolia chính thức tại phòng thí nghiệm. Bà giải thích về Liên đoàn Pokémon Galar và hệ thống Thử thách Gym: đánh bại tám Gym Leader khắp vùng để lấy Huy hiệu, rồi tham gia Champion Cup. Bà cũng trao vật tư cho chặng đường mới của bạn."
+        "heading": "Nhà của Magnolia",
+        "text": "Nói chuyện với Giáo sư Magnolia rồi ra ngoài đấu Hop để được Leon giới thiệu. Sau khi Wishing Star rơi xuống và bạn nghỉ qua đêm, Magnolia tặng Dynamax Band."
       },
       {
-        "heading": "Mở khóa Wild Area",
-        "text": "Wild Area là một khu vực ngoài trời chung rộng lớn nơi Pokémon hoang xuất hiện trực tiếp trên bản đồ ở cấp độ cao hơn nhiều so với cỏ tuyến đường. Dùng camera để phát hiện, lén đến gần để có lợi thế, hoặc kích hoạt trận đấu bằng cách đi vào. Thời tiết thay đổi ảnh hưởng loài xuất hiện, và các hang động Max Raid rải khắp khu vực mở ra những trận chiến Dynamax mạnh mẽ cho vật phẩm hiếm và Pokémon quý."
+        "heading": "Đi tàu tới Wild Area",
+        "text": "Quay lại ga Wedgehurst và lên tàu cùng Hop. Xuống tại ga Wild Area khi Wooloo chặn đường ray tới Motostoke."
       },
       {
-        "heading": "Đến Motostoke",
-        "text": "Băng qua Wild Area về phía tây để đến Motostoke — thành phố công nghiệp làm trung tâm cho phần đầu của Thử thách Gym. Thành phố có Trung tâm Pokémon và Cửa hàng Poké; hãy hồi phục và mua đồ ở đây trước các sự kiện cốt truyện với Team Yell."
+        "heading": "Đi bộ tới Motostoke",
+        "text": "Băng qua phần nam Wild Area về phía cổng gạch lớn của thành phố. Nếu khám phá dọc đường, cẩn thận với Pokémon mạnh đi lại ngoài cỏ. Bạn có thể kiểm tra một hang đang sáng để vào Max Raid."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Hoàn thành Route 1-2, gặp Giáo sư Magnolia tại phòng thí nghiệm, lần đầu vào Wild Area, và đến Motostoke với Túi đồ đầy đủ."
+        "text": "Nhận giấy giới thiệu và Dynamax Band, lên tàu tại Wedgehurst, xuống ở Wild Area rồi đi bộ đến Motostoke."
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_3",
+      "https://www.pokemon.com/us/features/top-tips-to-begin-your-pokemon-sword-or-pokemon-shield-adventure",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://www.serebii.net/swordshield/ss.shtml"
     ],
@@ -114,34 +121,36 @@
     "language": "vi",
     "order": 4,
     "chapterTitle": "Motostoke và Team Yell",
-    "description": "Lễ khai mạc của Team Yell ở Motostoke gặp biến cố, đẩy bạn đến Route 3 và Galar Mine.",
+    "description": "Đăng ký tại Motostoke, xử lý Team Yell ở nhà trọ, dự lễ khai mạc rồi rời thành phố qua Route 3 để tới Galar Mine.",
     "sections": [
       {
-        "heading": "Lễ khai mạc",
-        "text": "Motostoke tổ chức lễ khai mạc Thử thách Gym, nơi Chủ tịch Rose giới thiệu bản thân cùng tầm quan trọng của mùa giải. Team Yell — thế lực mạnh nhất vùng — kéo đến ủng hộ nhà vô địch của họ."
+        "heading": "Đăng ký dự Gym Challenge",
+        "text": "Gặp Sonia gần Pokémon Center rồi đi thang nâng lên khu trên của thành phố. Vào sân vận động Motostoke, đưa giấy giới thiệu và đăng ký dự Gym Challenge."
       },
       {
-        "heading": "Hỗn loạn và thoát thân",
-        "text": "Trong buổi lễ, người ủng hộ và Pokémon của Team Yell gây náo động phá hỏng sự kiện. Nhân vật bị cuốn vào hỗn loạn và phải thoát khỏi Motostoke với sự giúp đỡ của đồng minh địa phương, trong khi ý đồ thực sự của Team Yell bắt đầu lộ rõ."
+        "heading": "Team Yell tại Budew Drop Inn",
+        "text": "Từ sân vận động, đi về phía tây tới nhà trọ. Thắng hai thành viên đầu rồi phối hợp với Hop ở trận kế. Marnie can thiệp và bạn có thể nhận phòng qua đêm."
+      },
+      {
+        "heading": "Lễ khai mạc",
+        "text": "Sáng hôm sau trở lại sân vận động dự lễ khai mạc. Sau lễ, bạn có thể dùng Flying Taxi. Đi theo biển chỉ dẫn tới lối ra phía tây."
       },
       {
         "heading": "Route 3",
-        "text": "Đường duy nhất đi tiếp nằm qua Galar Route 3 — tuyến đường dài phía đông Motostoke bị chặn một phần bởi một con Corviknight mệt mỏi buộc bạn đi vòng qua cỏ. Tuyến đường có cây mọng, trạm taxi bay và các trận đấu tùy chọn; vật phẩm Escape Rope được trao dọc đường để thoát khỏi dungeon nhanh chóng."
+        "text": "Đấu Hop gần lối ra rồi đi về phía tây theo Route 3. Sonia tặng Escape Rope dọc đường. Nếu đội cần hồi phục, nói với người đứng ngoài Galar Mine."
       },
       {
-        "heading": "Hướng tới mỏ",
-        "text": "Route 3 dẫn thẳng vào Galar Mine — một dungeon nhiều phần bắt buộc cho cốt truyện. Hãy hồi phục tại Trung tâm Pokémon hoặc trại dọc đường trước khi vào; bên trong mỏ có các trainer và đường đi hẹp."
-      },
-      {
-        "heading": "Mở khóa gì",
-        "text": "Vượt qua mỏ sẽ mở Route 4 và con đường đến Turffield, nơi chờ Huy hiệu Gym đầu tiên. Hãy tiếp tục nhặt vật phẩm và lên cấp dọc đường vì các trận Gym có giới hạn cấp độ bắt và huấn luyện."
+        "heading": "Điều gì mở khóa",
+        "text": "Qua mỏ, bạn tới Route 4 và Turffield, nơi có Huy hiệu Gym đầu tiên."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Xem các sự kiện lễ khai mạc, thoát khỏi Motostoke, vượt qua Route 3, và đến Galar Mine sẵn sàng cho phần dungeon."
+        "text": "Đăng ký, thắng các trận ở nhà trọ, dự lễ, thắng Hop và tới cửa mỏ."
       }
     ],
     "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_5",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],
@@ -152,32 +161,33 @@
     "language": "vi",
     "order": 5,
     "chapterTitle": "Galar Mine số 1 và Route 4",
-    "description": "Đấu xuyên qua phần đầu của Galar Mine, gặp vệ thần của nó và ra Route 4 hướng về Turffield Stadium.",
+    "description": "Theo đường ray qua Galar Mine, thắng Bede gần lối ra rồi đi theo Route 4 về phía bắc đến Turffield.",
     "sections": [
       {
         "heading": "Vào mỏ",
-        "text": "Galar Mine số 1 nằm ở cuối phía đông Route 3. Đi theo đường ray của mỏ về phía bắc qua các lối hẹp với các trận đấu tùy chọn. Chuẩn bị Repel hoặc di chuyển cẩn thận để tránh trận không cần thiết nếu đội hình yếu."
+        "text": "Vào Galar Mine ở cuối phía tây Route 3. Theo đường ray qua các đường hầm và đấu các huấn luyện viên dọc đường. Có thể rẽ về phía tây trước lối ra để lấy TM26 Scary Face."
       },
       {
-        "heading": "Vệ thần của mỏ",
-        "text": "Sâu trong mỏ, bạn gặp vệ thần Pokémon cổ đại của khu vực đang bảo vệ lãnh thổ; cuộc gặp gỡ leo thang thành trận chiến thực sự phải thắng để đi tiếp. Đây cũng là nơi tốt để tìm Galarian Slowpoke — dạng tiến hóa của nó là mục tiêu sưu tầm đáng chú ý trong game này."
+        "heading": "Thách đấu của Bede",
+        "text": "Bede thách đấu ngay trước lối ra phía bên kia. Cậu dùng Solosis cấp 13, Gothita cấp 15 và Hatenna cấp 16. Dùng chiêu Bóng tối, Ma hoặc Bọ nếu có, nhưng đề phòng chiêu Tiên của Hatenna."
       },
       {
         "heading": "Lối ra và Route 4",
-        "text": "Sau trận với vệ thần, rời mỏ qua lối xa về Galar Route 4. Tuyến đường dẫn về phía nam đến Turffield — quê nhà của Gym đầu tiên trong vùng. Hồi phục và kiểm tra cấp đội hình trước khi vào Stadium."
+        "text": "Nói với người hồi phục đứng ngay ngoài mỏ rồi theo Route 4 về phía bắc tới Turffield. Khám phá các cánh đồng ngoài đường chính để tìm trận đấu phụ và vật phẩm."
       },
       {
-        "heading": "Cơ bản về Thử thách Gym",
-        "text": "Ở Galar, mỗi Gym Leader áp giới hạn cấp độ bắt và huấn luyện để người thách đấu không thể cày cấp. Sau khi lấy Huy hiệu, bạn có thể bắt Pokémon cấp cao hơn và huấn luyện đội hình xa hơn, nên Huy hiệu đầu tiên thay đổi cách chơi một cách có ý nghĩa."
+        "heading": "Chuẩn bị đấu Milo",
+        "text": "Hồi phục rồi mang theo chiêu hiệu quả trước Pokémon Cỏ. Huy hiệu đầu tiên nâng giới hạn cấp bắt Pokémon hoang dã. Xem nhiệm vụ và đội của Milo ở chương tiếp theo."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Vượt qua Galar Mine số 1 kể cả trận vệ thần, ra Route 4, đến Turffield, và vào Stadium với đội hình khỏe mạnh dưới giới hạn cấp hiện tại."
+        "text": "Theo đường ray, thắng Bede, ra Route 4, hồi phục rồi vào Turffield."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
-      "https://www.serebii.net/swordshield/gyms.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_5",
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -416,23 +426,23 @@
     "sections": [
       {
         "heading": "Route 9",
-        "text": "Từ Circhester, đi Route 9 về phía đông hướng đến Spikemuth — thị trấn nhà máy xây trên thép và công nghiệp. Tuyến đường có trainer mạnh và vật phẩm hữu ích; một đường hầm xuyên núi sẽ hữu dụng sau, nhưng hiện tại hãy đi theo đường chính."
+        "text": "Rời Circhester theo Route 9 về phía nam. Đuổi Team Yell đang làm khó vị bác sĩ để mở chế độ đi trên nước của Rotom Bike, rồi băng qua vịnh Circhester đến Outer Spikemuth."
       },
       {
         "heading": "Spikemuth",
-        "text": "Spikemuth bị chi phối bởi công nghiệp nghiêng về Team Yell và có Trung tâm Pokémon cùng Cửa hàng Poké để tiếp tế. Các sự kiện cốt truyện ở đây tiến triển âm mưu của Team Yell trước trận Gym."
+        "text": "Qua vịnh tới Outer Spikemuth, bạn sẽ thấy cửa chính đang đóng. Thắng Marnie ở lối vào phụ rồi theo cô vào thị trấn."
       },
       {
         "heading": "Gym Leader Piers",
-        "text": "Piers dẫn Spikemuth Stadium với đội hình hệ Bóng tối — giống nhau ở cả hai phiên bản game. Chiêu hệ Tiên đánh siêu hiệu quả lên Bóng tối, nên một Pokémon hệ Tiên từ Ballonlea rất giá trị ở đây; ông Dynamax Pokémon chủ lực ở chặng cuối."
+        "text": "Cả hai bên đều không thể Dynamax ở Spikemuth. Piers dùng Scrafty (cấp 44), Malamar (45), Skuntank (45) và Obstagoon (46). Chiêu Tiên đặc biệt hiệu quả trước Scrafty, chiêu Đất đánh mạnh vào Skuntank và chiêu Đấu đánh mạnh vào Obstagoon. Cẩn thận với Counter của Obstagoon khi dùng chiêu vật lý."
       },
       {
         "heading": "Cấu trúc nhiệm vụ",
-        "text": "Như các Gym khác, hãy hoàn thành nhiệm vụ của Stadium để gặp Piers. Làm việc qua các phần bắt buộc có hệ thống và giữ đội hình hồi phục; trận Bóng tối thưởng cho sự chuẩn bị hơn cấp độ thô."
+        "text": "Nhiệm vụ Gym là các trận đấu dọc đường phố. Thắng những thành viên Team Yell xuất hiện dọc đường. Sau trận cuối, theo Marnie đến gặp Piers ở cuối phố."
       },
       {
         "heading": "Phần thưởng và đường đi tiếp",
-        "text": "Huy hiệu hệ Bóng tối là Huy hiệu thứ bảy. Để đến Gym cuối cùng, bạn phải quay lại qua Đường hầm Route 9, băng lại qua Route 7 và vào lại Hammerlocke cho thử thách hệ Rồng của Raihan."
+        "text": "Huy hiệu Bóng tối là huy hiệu thứ bảy và nâng giới hạn bắt lên cấp 55. Bạn còn nhận đồng phục hệ Bóng tối và TM85 Snarl. Rời Spikemuth rồi đi tắt qua Route 9 Tunnel về Hammerlocke, nơi có Gym cuối cùng của Raihan."
       },
       {
         "heading": "Danh sách kiểm tra",
@@ -441,6 +451,7 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_13",
       "https://pokemondb.net/sword-shield/gymleaders",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
     ],
@@ -493,7 +504,7 @@
     "sections": [
       {
         "heading": "Route 10",
-        "text": "Với tám Huy hiệu trong tay, đi Route 10 về phía đông từ Hammerlocke đến Wyndon — thủ đô và biểu tượng của vùng Galar. Tuyến đường dài và đầy trainer; hồi phục và nạp đầy đội hình trước khi vào thành phố."
+        "text": "Khi đủ tám huy hiệu, đi tàu từ Hammerlocke tới ga White Hill. Đi về phía bắc theo Route 10 phủ tuyết đến Wyndon, hồi phục khi cần."
       },
       {
         "heading": "Wyndon",
@@ -501,7 +512,7 @@
       },
       {
         "heading": "Vòng bán kết",
-        "text": "Champion Cup bắt đầu với vòng bán kết chống các trainer tinh anh của vùng, bao gồm đối thủ và các nhà vô địch từ khắp Galar. Mỗi đối thủ dẫn đội hình cấp độ cao không giới hạn bắt, nên hãy vào trận với sáu Pokémon tốt nhất và kế hoạch độ phủ hệ."
+        "text": "Đấu Marnie trước rồi tới Hop tại Wyndon Stadium. Marnie dùng Gigantamax Grimmsnarl, còn Hop Dynamax Pokémon khởi đầu. Chuẩn bị chiêu Thép hoặc Độc cho Grimmsnarl và chọn phương án khắc chế Pokémon khởi đầu của Hop theo lựa chọn đầu game của bạn."
       },
       {
         "heading": "Mẹo chuẩn bị",
@@ -509,14 +520,16 @@
       },
       {
         "heading": "Chuyện gì tiếp theo",
-        "text": "Thắng cả hai trận bán kết để vào chung kết, nơi Champion Leon đang chờ trên đỉnh Rose Tower. Thua sẽ đưa bạn quay lại nhánh đấu để thử lại, nên coi mỗi thất bại là cơ hội điều chỉnh đội hình."
+        "text": "Sau bán kết, gặp Hop để ăn tối tại khách sạn. Leon không đến, và cốt truyện chuyển sang cuộc tìm chìa khóa Rose Tower trước vòng chung kết chính thức."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Đến Wyndon qua Route 10, hồi phục và hoàn thiện đội hình, thắng cả hai trận bán kết, và chuẩn bị cho Leon ở chung kết."
+        "text": "Tới Wyndon, hồi phục và chốt đội hình, thắng Marnie và Hop rồi gặp Hop ở khách sạn."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/championcup.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://www.serebii.net/swordshield/battletower.shtml"
     ],
@@ -527,34 +540,37 @@
     "language": "vi",
     "order": 15,
     "chapterTitle": "Rose Tower, Leon và Eternatus",
-    "description": "Đối mặt Chủ tịch Rose và Champion Leon, ngăn Eternatus và quyết định số phận của Galar.",
+    "description": "Tìm chìa khóa Rose Tower tại Wyndon, vượt qua chung kết bản Shield, ngăn Ngày Đen Tối tại Hammerlocke rồi thách đấu Leon.",
     "sections": [
       {
-        "heading": "Trận chung kết",
-        "text": "Chung kết Champion Cup diễn ra tại Wyndon Stadium chống Champion Leon — người dẫn đội hình đầy đủ Pokémon chủ lực của mình. Đây là trận chiến đơn lẻ khó nhất của cốt truyện chính; hồi phục trước khi vào và sẵn sàng thử lại với chiêu thức đã điều chỉnh."
-      },
-      {
         "heading": "Rose Tower",
-        "text": "Sau chung kết, Chủ tịch Rose hé lộ kế hoạch thực sự tại Rose Tower ở Wyndon. Vai trò của Team Yell và truyền thuyết đằng sau tòa tháp mở ra khi câu chuyện tiến đến cao trào; hãy đi theo hướng dẫn trên màn hình qua các sự kiện trong tháp."
+        "text": "Theo Piers và Marnie tìm nhân viên Liên đoàn giữ chìa khóa quanh Wyndon. Thắng hắn ở các chỗ ẩn rồi tới Rose Tower. Phối hợp với Hop đấu nhân viên Macro Cosmos trong thang máy và thắng Oleana ở tầng trên cùng."
       },
       {
-        "heading": "Nhà máy Điện và Eternatus",
-        "text": "Cao trào đưa bạn qua Nhà máy Điện ở Hammerlocke để ngăn Pokémon cổ đại Eternatus — thứ mà Rose đã rút sức mạnh để cố Dynamax nó. Các trận đấu ở đây là trọng yếu cho cốt truyện và có cơ chế Dynamax ở toàn lực."
+        "heading": "Chung kết bản Shield",
+        "text": "Quay về sân vận động. Bede chen vào trước. Sau khi thắng Bede, lần lượt thắng Nessa, Allister và Raihan. Các Pokémon chủ lực lần lượt là Gigantamax Drednaw, Gengar và Duraludon. Rose chen ngang trước trận tranh chức Vô địch và công bố Ngày Đen Tối."
       },
       {
-        "heading": "Cứu Galar",
-        "text": "Đánh bại Eternatus để chặn kế hoạch của Rose và khôi phục Galar. Kết thúc bao gồm các cảnh lễ trao giải và thiết lập nội dung hậu game; hãy chắc chắn lưu sau phần credits để mở khóa hậu game."
+        "heading": "Báu vật và Energy Plant",
+        "text": "Cùng Hop trở về bàn thờ trong Slumbering Weald. Bạn lấy Rusted Shield còn Hop lấy Rusted Sword. Đến sân vận động Hammerlocke, đi thang máy xuống Energy Plant và thắng đội hệ Thép của Rose."
       },
       {
-        "heading": "Ghi chú phiên bản",
-        "text": "Trong Pokémon Shield, Legendary trên bìa là Zamazenta — có thể gặp sau khi kết thúc cốt truyện chính ở Rừng Slumbering Weald; xem chương hậu game để biết chi tiết."
+        "heading": "Eternatus",
+        "text": "Lên đỉnh tháp và thắng trận Eternatus đầu tiên. Tiếp tục qua các lượt theo cốt truyện trong trận Eternamax cho đến khi Zacian và Zamazenta đáp lời hai báu vật. Chiến đấu cùng chúng và Hop rồi ném bóng để bắt Eternatus."
+      },
+      {
+        "heading": "Trận tranh chức Vô địch",
+        "text": "Quay lại Wyndon sau cuộc khủng hoảng và thắng Leon. Aegislash, Dragapult và Haxorus luôn có trong đội của anh. Hai Pokémon tiếp theo thay đổi theo Pokémon khởi đầu của bạn. Chuẩn bị đối phó Gigantamax Charizard với các đòn Lửa, Bay, Cỏ và Đá."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Thắng chung kết chống Leon, vượt qua các sự kiện cốt truyện của Rose Tower, đánh bại Eternatus tại Nhà máy Điện, xem kết thúc và lưu game để mở hậu game."
+        "text": "Lấy chìa khóa tháp, thắng Oleana và vòng chung kết, lấy hai báu vật, ngăn Rose và bắt Eternatus rồi trở lại Wyndon thắng Leon."
       }
     ],
     "references": [
+      "https://www.serebii.net/swordshield/championcup.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.serebii.net/swordshield/hop.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],
@@ -569,15 +585,15 @@
     "sections": [
       {
         "heading": "Battle Tower",
-        "text": "Về nhà, Leon đã cải tạo Rose Tower thành Battle Tower — một cơ sở chiến đấu theo bảng xếp hạng. Thay vì các tầng cố định, bạn leo hạng từ Beginning qua Poké Ball, Great Ball, Ultra Ball và Master Ball dựa trên số trận thắng; thua sẽ tụt hạng, nên hãy xây đội hình sáu Pokémon chống chịu tốt. Chính Leon canh giữ các hạng cao với đội hình độc quyền của ông, bao gồm trận Gigantamax Charizard."
+        "text": "Vào Battle Tower ở Wyndon sau phần danh đề. Đăng ký ba Pokémon cho trận đơn hoặc bốn cho trận đôi, hoặc dùng đội thuê nếu chưa có đội phù hợp. Kiếm BP và đối phó Gigantamax Charizard của Leon ở các mốc thăng hạng. Sảnh tháp có Type: Null và dịch vụ Hyper Training."
       },
       {
         "heading": "Zamazenta và Slumbering Weald",
-        "text": "Legendary trên bìa của bạn — Zamazenta — đang chờ ở Rừng Slumbering Weald sau cốt truyện chính. Đánh bại hoặc bắt nó là mục tiêu cá nhân chứ không bắt buộc; Giáo sư Magnolia cũng trao một Master Ball sau khi bạn về nhà, dùng một lần cho bất kỳ Pokémon nào."
+        "text": "Nhận Master Ball từ Giáo sư Magnolia tại nhà, rồi quay lại bàn thờ trong Slumbering Weald để đấu với Hop và thử trả lại báu vật. Theo nhiệm vụ của Sordward và Shielbert qua các sân vận động tới Hammerlocke. Thắng Shielbert, trấn áp Zacian và bắt Zamazenta."
       },
       {
         "heading": "Max Raid dens",
-        "text": "Các hang động trong Wild Area tiếp tục xuất hiện Pokémon Dynamax mạnh mỗi ngày. Raid cùng người chơi khác hoặc NPC để kiếm vật phẩm hiếm, Ability Patch và Pokémon sự kiện; một số hang có loài độc quyền phiên bản hoặc chỉ xuất hiện sự kiện đáng săn."
+        "text": "Kiểm tra hang đang hoạt động và đánh raid cùng NPC hoặc người chơi khác để nhận thưởng như Exp. Candy và TR. Muốn có Ability Patch trong Sword hoặc Shield, đổi Dynite Ore tại Crown Tundra, hoạt động thuộc DLC riêng."
       },
       {
         "heading": "Pokémon độc quyền phiên bản",
@@ -585,7 +601,7 @@
       },
       {
         "heading": "Hoàn thành Pokédex và nội dung phụ",
-        "text": "Mục tiêu hậu game gồm hoàn thành Pokédex Galar, nhân giống tại Day Care để lấy Egg move và shiny, ghé Pokémon Camp để gắn kết, và kiểm tra Rotom xuất hiện ở Rừng Slumbering Weald. Các trận tái đấu cấp cao với Gym Leader cũng mở qua hệ thống League Card album."
+        "text": "Hoàn thành Pokédex Galar, ấp trứng tại Pokémon Nursery và mở Camp để tăng tình bạn. Quay lại Wyndon Stadium và nói chuyện với lễ tân để dự các giải Champion Cup hậu game."
       },
       {
         "heading": "Ghi chú phạm vi",
@@ -598,6 +614,11 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/battletower.shtml",
+      "https://swordshield.pokemon.com/en-au/gameplay/max-raid-battles/how-to-max-raid/",
+      "https://swordshield.pokemon.com/en-us/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Slumbering_Weald",
+      "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/",
+      "https://www.serebii.net/swordshield/championcup.shtml",
       "https://pokemondb.net/sword-shield/exclusive",
       "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
     ],

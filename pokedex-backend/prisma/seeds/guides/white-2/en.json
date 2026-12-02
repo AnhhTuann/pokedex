@@ -319,33 +319,29 @@
     "language": "en",
     "order": 10,
     "chapterTitle": "Storming the Plasma Frigate",
-    "description": "Board the Plasma Frigate at Seaside Cave with Hugh's help, battle through Team Plasma, solve the password puzzle unique to White 2, and confront Zinzolin to learn the truth about Kyurem.",
+    "description": "Board the Plasma Frigate near Seaside Cave after defeating Marlon, lower its barrier and find the way to Giant Chasm.",
     "sections": [
       {
-        "heading": "Boarding the Frigate",
-        "text": "The Plasma Frigate is moored at Seaside Cave, accessible after beating Marlon. With Marlon's help, you and Hugh board the ship. Immediately, Team Plasma Grunts attack — Hugh battles alongside you against Watchog and Garbodor. The ship's interior is a maze of corridors, steam vents, and Plasma-controlled areas."
+        "heading": "Reach the beach",
+        "text": "From Humilau, reach Seaside Cave via Route 21. Use the Colress Machine on the Crustle blocking the exit to reach the beach. Meet Hugh and board after Marlon helps lower the gangway."
       },
       {
-        "heading": "Lowering the Barrier — White 2 Version",
-        "text": "In White 2, the barrier ahead requires a password input — this is a key version difference from Black 2, where you find hidden switches instead. You need a Plasma Card, obtained by defeating a specific Grunt in the lower level's table area. Password hints are scattered throughout the area; defeated Grunts may reveal them. The password is one of several patterns (1101, 2202, etc.) or related to Reshiram, Zekrom, or Kyurem — explore thoroughly to gather all hints before attempting the input."
+        "heading": "Lower the barrier",
+        "text": "In White 2, the Seaside Cave visit uses a password terminal. Defeat the Grunt in the dining area for the Plasma Card. Battle and speak to the other Grunts for hints, then enter the password for your save."
       },
       {
-        "heading": "Frigate Exploration",
-        "text": "The lower level has six rooms with different layouts than Black 2. Some rooms contain healing beds, others have powerful Grunts with Weezing, Drapion, Krokorok, and Raticate. An Electrizer item is hidden in the big room. The Grunt who adds Reshiram and Zekrom to your Pokédex is also here — talk to them for the version-appropriate Eon."
+        "heading": "Zinzolin and Giant Chasm",
+        "text": "Beyond the barrier, join Hugh in a Double Battle against Zinzolin and a Plasma Grunt. Afterward, the Shadow Triad removes you from the ship. Speak to Cheren and go through Humilau and Route 22 toward Giant Chasm."
       },
       {
-        "heading": "Confronting Zinzolin",
-        "text": "After lowering the barrier, you reach the Frigate Cage where Zinzolin reveals the truth: Team Plasma has captured Kyurem and imprisoned it aboard the ship. You and Hugh battle Zinzolin together — he fields Cryogonal and Weavile while his Grunt ally sends Scolipede and Watchog. Zinzolin taunts Hugh about his sister's Purrloin and reveals they will use the DNA Splicers on Kyurem soon. The Shadow Triad takes you off the ship, and the Frigate flies away."
-      },
-      {
-        "heading": "After the Frigate",
-        "text": "You and Hugh are left on the beach near Seaside Cave. Cheren arrives and deduces the Frigate went to Giant Chasm. Head to Humilau City, then Route 22 to the northwest corner to find the Giant Chasm entrance — the final story area before the Pokémon League."
+        "heading": "The next boarding",
+        "text": "When you reboard at Giant Chasm, White 2 uses warp panels and switches."
       }
     ],
     "references": [
-      "https://www.thonky.com/pokemon-black-2-white-2/plasma-frigate",
-      "https://www.thonky.com/pokemon-black-2-white-2/seaside-cave",
-      "https://www.serebii.net/black2white2/"
+      "https://bulbapedia.bulbagarden.net/wiki/Plasma_Frigate",
+      "https://bulbapedia.bulbagarden.net/wiki/Appendix%3ABlack_2_and_White_2_walkthrough/Section_14",
+      "https://www.youtube.com/watch?v=aPt11BumJFc"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -444,11 +440,11 @@
       },
       {
         "heading": "Marshal — Fighting Type",
-        "text": "Marshal fields Fighting-type Pokémon: Throh, Sawk, Mienshao, and Conkeldurr. Fighting types are weak to Flying, Psychic, and Fairy — a strong Psychic or Flying Pokémon like Garchomp or Salamence handles this well. Watch for Conkeldurr's raw power."
+        "text": "Marshal uses Throh, Sawk, Mienshao and Conkeldurr. In Generation V, use Flying or Psychic attacks against Fighting Pokémon. Sawk’s Sturdy can leave it standing after a hit from full HP, so plan for a follow-up."
       },
       {
         "heading": "Champion Iris — Dragon Specialist",
-        "text": "Iris, the former Opelucid Gym Leader, is the Champion — a Dragon-type specialist with Hydreigon, Druddigon, Aggron, Archeops, Lapras, and Haxorus at Level 57–59. Her team is diverse with Steel, Rock, Water/Ice, and Dragon types — bring coverage for all of them. Ice moves devastate her Dragons, while Fighting handles the Steels and Dark handles the Psychics. Defeat her to become the Unova Champion and enter the Hall of Fame."
+        "text": "Iris uses Hydreigon, Druddigon, Aggron, Archeops, Lapras and Haxorus. On Normal Mode, the first five are level 57 and Haxorus is level 59 with a Focus Sash. Use Ice against the Dragons and Fighting against Aggron or Lapras. Have a follow-up ready after Haxorus’s Focus Sash activates."
       },
       {
         "heading": "Post-Champion",
