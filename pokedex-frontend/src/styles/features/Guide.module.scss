@@ -12,6 +12,42 @@
   box-shadow: var(--shadow-sm);
 }
 
+.readerHero {
+  --reader-ink: #F8FAFC;
+  min-height: 204px;
+  border-color: var(--hero-border);
+  background: var(--hero-background);
+  box-shadow: none;
+
+  .eyebrow, .gameMeta, .heroCopy > p:not(.eyebrow) { color: var(--hero-stat); }
+  h1 { color: var(--reader-ink); }
+  .heroCopy { max-width: 76%; }
+  .scope label { color: var(--hero-stat); }
+  .scope select {
+    min-height: 44px;
+    color: var(--reader-ink);
+    color-scheme: dark;
+    background: var(--hero-surface);
+    border-color: var(--hero-action-border);
+  }
+  .heroArtwork {
+    color: color-mix(in srgb, var(--guide-color) 48%, var(--hero-stat));
+    background: none;
+  }
+  .heroSeal {
+    border-width: 2px;
+    border-color: color-mix(in srgb, currentColor 32%, transparent);
+    background: none;
+    transform: rotate(0);
+
+    &::before {
+      inset: 34%;
+      border-width: 2px;
+      background: var(--hero-surface);
+    }
+  }
+}
+
 .heroCopy { min-width: 0; max-width: 75%; z-index: 1; }
 .eyebrow { color: var(--text-secondary); display: flex; align-items: center; gap: var(--space-2); margin: 0 0 var(--space-1); font-size: var(--text-caption); font-weight: 750; }
 .hero h1 { margin: 0; font: 800 var(--text-page)/1.08 var(--font-display); letter-spacing: -.04em; }
@@ -65,6 +101,7 @@
 .prose {
   --reading-size: 1rem;
   min-width: 0;
+  max-inline-size: 72ch;
   color: var(--text-primary);
   font-family: var(--font-sans);
   font-size: var(--reading-size);
@@ -121,6 +158,9 @@
   .heroArtwork > svg { width: 70px; height: 70px; margin-inline-end: 8px; }
   .heroSeal { inset-inline-end: 3px; width: 100px; }
   .scope label { flex: 1 1 125px; }
+  .readerHero .heroCopy { max-width: 100%; }
+  .readerHero .heroCopy > :is(h1, p, .gameMeta) { max-width: 100%; }
+  .readerHero .heroArtwork { display: none; }
 }
 
 .prose {

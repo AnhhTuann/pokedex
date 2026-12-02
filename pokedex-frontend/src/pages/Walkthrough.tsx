@@ -143,7 +143,7 @@ export default function Walkthrough() {
       controls={<GuideScope game={game} language={language} dlcScopes={dlcScopes} onGame={changeGame} onLanguage={changeLanguage}
         retryScopes={scopesError ? () => void refetchScopes().catch(() => {}) : undefined} />} />
     <div className={styles.actions}>
-      {active && <button className={styles.mobileChapters} aria-haspopup="dialog" onClick={() => setDrawer(true)}><List size={16} />{labels.chapters}</button>}
+      {chapters.length > 1 && <button className={styles.mobileChapters} aria-haspopup="dialog" onClick={() => setDrawer(true)}><List size={16} />{labels.chapters}</button>}
       <button type="button" aria-pressed={focus} onClick={() => setPrefs(current => ({...current, focus: !focus}))}><Maximize2 size={15} />{labels.focus}</button>
       <label>{labels.font}<select value={font} onChange={event => setPrefs(current => ({...current, font: event.target.value as Font}))}>
         {(['small','standard','large'] as const).map(size => <option value={size} key={size}>{labels[size]}</option>)}
@@ -153,17 +153,21 @@ export default function Walkthrough() {
     {scopePending || loading ? <p role="status" className={styles.notice}>{labels.loading}</p> :
       error ? <div role="alert" className={styles.notice}>{labels.failed} <button onClick={() => void refetch()}>{labels.retry}</button></div> :
       !active || !prepared ? <div className={styles.notice}>{labels.empty} <button onClick={() => changeLanguage(language === 'vi' ? 'en' : 'vi')}>{labels.other}</button></div> :
-      <div className={styles.workspace} data-focus={focus}>
-        <nav className={styles.chapters} aria-label={labels.chapters}><h2><BookOpen size={16} />{labels.chapters}</h2>{chapterLinks()}</nav>
+      <div className={styles.workspace} data-focus={focus} data-chapters={chapters.length > 1} data-outline={prepared.headings.length > 0}>
+        {chapters.length > 1 && <nav className={styles.chapters} aria-label={labels.chapters}><h2><BookOpen size={16} />{labels.chapters}</h2>{chapterLinks()}</nav>}
         <motion.article ref={article} key={active.id} tabIndex={-1} className={styles.article}
           initial={{opacity: reduced ? 1 : 0}} animate={{opacity: 1}} transition={{duration: reduced ? 0 : .22}}>
           <header>
+            <div className={styles.readingProgress}>
+              <span id="guide-progress-label">{labels.progress} <strong>{progress}%</strong></span>
+              <progress aria-labelledby="guide-progress-label" max={100} value={progress} />
+            </div>
             <p className={styles.chapterMeta}>{labels.chapter} {active.order} <span aria-hidden="true">/</span> {dlc?.label ?? guideGames.find(version => version.name === game)?.label}</p>
             <h2>{guidePlainText(active.chapterTitle)}</h2>
             {active.description && <p>{guidePlainText(active.description)}</p>}
             <GuideCover src={active.coverImage} alt={labels.cover} />
           </header>
-          <details className={styles.inlineContents}><summary>{labels.contents}</summary>{toc()}</details>
+          {prepared.headings.length > 0 && <details className={styles.inlineContents}><summary>{labels.contents}</summary>{toc()}</details>}
           <GuideContent html={prepared.html} font={font} />
           <footer className={styles.footer}>
             {previous && <button onClick={() => remember(previous)}><ArrowLeft size={16} /><span>{labels.previous}<strong>{guidePlainText(previous.chapterTitle)}</strong></span></button>}
@@ -171,16 +175,11 @@ export default function Walkthrough() {
             <button className={styles.top} onClick={() => goTo(top.current)}><ArrowUp size={15} />{labels.top}</button>
           </footer>
         </motion.article>
-        <aside className={styles.outline} aria-label={labels.contents}>
-          <div className={styles.readingProgress}>
-            <span id="guide-progress-label">{labels.progress} <strong>{progress}%</strong></span>
-            <progress aria-labelledby="guide-progress-label" max={100} value={progress} />
-          </div>
+        {prepared.headings.length > 0 && <aside className={styles.outline} aria-label={labels.contents}>
           <h2><ArrowDownRight size={15} />{labels.contents}</h2>{toc()}
-        </aside>
-        <progress className={styles.compactProgress} aria-label={labels.progress} max={100} value={progress} />
+        </aside>}
       </div>}
-    {drawer && <Dialog label={labels.chapters} placement="left" onClose={() => setDrawer(false)} className={styles.drawer}>
+    {drawer && chapters.length > 1 && <Dialog label={labels.chapters} placement="left" onClose={() => setDrawer(false)} className={styles.drawer}>
       <motion.nav aria-label={labels.chapters} className={styles.drawerNav} initial={{opacity: 0, x: reduced ? 0 : -10}} animate={{opacity: 1, x: 0}} transition={{duration: reduced ? 0 : .18}}>
         <header><h2>{labels.chapters}</h2><button data-dialog-focus aria-label={labels.close} onClick={() => setDrawer(false)}><X size={20} /></button></header>
         {chapterLinks()}

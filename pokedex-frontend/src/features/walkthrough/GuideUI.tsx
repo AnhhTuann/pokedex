@@ -74,7 +74,7 @@ export function GuideHero({ game, dlc, language, chapterCount, controls, editor 
   });
   const asset = data?.pokemonList.results.find(row => row.id === id);
 
-  return <header className={styles.hero} style={{ '--guide-color': color } as CSSProperties}>
+  return <header className={`${styles.hero} ${!editor ? styles.readerHero : ''}`} style={{ '--guide-color': color } as CSSProperties}>
     <div className={styles.heroCopy}>
       <p className={styles.eyebrow}><BookOpen size={15} aria-hidden="true" />{editor ? 'Guide editor' : labels.guide}</p>
       <h1>{editor ? 'Walkthrough CMS' : dlc?.label ?? `Pokémon ${metadata?.label ?? game}`}</h1>
@@ -92,8 +92,8 @@ export function GuideHero({ game, dlc, language, chapterCount, controls, editor 
         aria-hidden="true" initial={{ opacity: 0, x: reduced ? 0 : 8 }} animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0 }} transition={{ duration: reduced ? 0 : .24 }}>
         <span className={styles.heroSeal} />
-        {asset && slug ? <GuideArt key={asset.id} local={assetUrl(`/images/pokemon/normal/${slug}.webp`)}
-          fallback={assetUrl(safeGuideUrl(asset.image, 'image'))} /> : <Compass size={94} strokeWidth={1.1} />}
+        {slug ? <GuideArt key={asset?.id ?? slug} local={assetUrl(`/images/pokemon/normal/${slug}.webp`)}
+          fallback={asset ? assetUrl(safeGuideUrl(asset.image, 'image')) : undefined} /> : <Compass size={94} strokeWidth={1.1} />}
       </motion.div>
     </AnimatePresence>
   </header>;
