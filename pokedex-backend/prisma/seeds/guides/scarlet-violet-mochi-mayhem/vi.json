@@ -1,0 +1,77 @@
+[
+  {
+    "gameVersion": "scarlet-violet-mochi-mayhem",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Mythical Pecha Berry và chuyến trở lại Kitakami",
+    "description": "Mở hậu truyện, tập hợp bạn bè Paldea và điều tra Mossui Town.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Hoàn thành The Teal Mask và The Indigo Disk, gồm việc bắt Terapagos, rồi hoàn thành Academy Ace Tournament lần đầu. Mở Poké Portal, chọn Mystery Gift rồi Get via Internet để nhận Mythical Pecha Berry. Đây là Key Item và có thể nhận trước khi đủ điều kiện cốt truyện."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Tại Peachy’s ở Mossui Town, tương tác với vật trang trí lạ để bắt đầu. Sau cuộc gọi của Arven, về nhà ở Cabo Poco. Đọc lời mời của Kieran cùng Arven, Penny và Nemona, rồi gặp cả nhóm ở cổng nam Mesagoza để đi Kitakami."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Ghé nhà Kieran tại Mossui Town rồi theo nhóm tới Community Center. Khi Nemona ra ngoài và chưa trở về, tìm điều khiển TV rồi cùng Kieran ra ngoài và thắng hai dân làng trong Multi Battle."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/au/news-and-articles/heres-how-to-play-the-epilogue-to-the-hidden-treasure-of-area-zero-dlc-for-pokemon-scarlet-or-pokemon/",
+      "https://sv-news.pokemon.co.jp/en/page/171.html",
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-mochi-mayhem",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Loyalty Plaza và Pecharunt",
+    "description": "Tìm Nemona, phá sự khống chế của Pecharunt và mở các lượt ghé League Club mới.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Tới Kitakami Hall và đấu với ông bà Kieran. Quay về Mossui Town khi Arven gọi. Thắng Arven và Penny sau khi họ ăn mochi rồi theo Kieran tới Loyalty Plaza."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Thắng Nemona trong lúc Kieran cản những người còn lại. Chủ lực của Nemona là dạng tiến hóa cuối của Pokémon khởi đầu cô đã chọn, và đội thay đổi theo lựa chọn ấy ở cả Scarlet và Violet. Sau đó thách đấu Pecharunt cấp 88 hệ Poison/Ghost. Chuẩn bị đối phó Malignant Chain và Toxic, rồi bắt khi trò chơi đưa ra lượt bắt chắc chắn.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 1025,
+            "key": "pecharunt",
+            "label": "Pecharunt",
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "id": 798,
+            "key": "malignant-chain",
+            "label": "Malignant Chain"
+          },
+          {
+            "kind": "ability",
+            "id": 284,
+            "key": "poison-puppeteer",
+            "label": "Poison Puppeteer"
+          }
+        ]
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Xem xong cuộc gặp lại bên ngoài Community Center. Khi về Blueberry Academy, có thể mời Nemona, Arven và Penny làm Special Coach. Kieran và Carmine cũng có thể ghé League Club Room."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/au/news-and-articles/heres-how-to-play-the-epilogue-to-the-hidden-treasure-of-area-zero-dlc-for-pokemon-scarlet-or-pokemon/",
+      "https://sv-news.pokemon.co.jp/en/page/171.html",
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

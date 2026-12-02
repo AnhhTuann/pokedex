@@ -1,0 +1,618 @@
+[
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "A New Home in Vaniville Town",
+    "description": "Start Pokémon X: move into Vaniville Town, meet your friends, choose your Kalos starter in Aquacorde Town, and set out on Route 1.",
+    "sections": [
+      {
+        "heading": "Moving into Vaniville Town",
+        "text": "Pokémon X begins in Vaniville Town, a small village of three houses in southern Kalos inspired by Normandy. After changing clothes in front of the mirror, you go downstairs and meet your neighbors: one of them is your rival for the whole game — Calem if you play as Serena, or Serena if you play as Calem — together with Shauna. Professor Sycamore has chosen the group for a special mission, and Shauna leads everyone down the Vaniville Pathway to Aquacorde Town. The path is only a short walk with no wild Pokémon or Trainers."
+      },
+      {
+        "heading": "Three starters in Aquacorde Town",
+        "text": "Aquacorde Town has no Pokémon Center — a woman in the house at the top right heals your Pokémon instead. At a table you meet Tierno, the dancer, and Trevor, the Pokédex enthusiast. After a debate about your nickname, Tierno presents the three starter Pokémon entrusted to you by Professor Sycamore: Chespin (Grass), Fennekin (Fire) and Froakie (Water), all at level 5. Chespin becomes Grass/Fighting, Fennekin becomes Fire/Psychic and Froakie becomes Water/Dark."
+      },
+      {
+        "heading": "The starter choice and first battle",
+        "text": "Shauna picks the starter at a disadvantage against yours, and your rival picks the one that beats yours — the classic triangle still applies. Right after receiving your Pokémon, Shauna challenges you to a practice battle at level 5 that earns 500 Poké Dollars. Then Trevor gives you the Pokédex and Tierno hands you a letter from the Professor for your mother. Tip: Fennekin is the easiest start against the Bug-type first Gym, Froakie is the fastest and strongest long-term, and Chespin is the sturdiest."
+      },
+      {
+        "heading": "Back home with supplies",
+        "text": "Return to Vaniville Town and give the letter to your mother. She packs your bag: you receive the Kalos Town Map, a Potion and the Holo Caster, the device that displays holographic messages from your friends and important information throughout the adventure. Your family's Rhyhorn says goodbye as the adventure begins — you will ride it later on Route 9 and Route 17."
+      },
+      {
+        "heading": "Version note and what comes next",
+        "text": "In Pokémon X the mascot legendary is Xerneas, the Fairy-type Life Pokémon, and the logo uses blue tones; the Y version swaps in Yveltal and red. The story, gyms and starters are identical between versions. Your next destination is Route 2 and Santalune Forest, where you will learn to catch wild Pokémon — Serena or Calem teaches you the basics with a Bunnelby."
+      },
+      {
+        "heading": "Checklist before leaving",
+        "text": "Make sure you have: a nickname chosen for your starter, the Pokédex registered, the Holo Caster, your Town Map and at least one Potion. It is also worth catching a few extra Pokémon on Route 2 so Shauna's healing in Santalune Forest keeps your team topped up for the Bug Badge."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-1/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/getting-started/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/differences-x-y/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "The First Badge: Bug Badge at Santalune",
+    "description": "Cross Route 2 and Santalune Forest, reach Santalune City, earn Roller Skates from Grace, and defeat Viola for the Bug Badge.",
+    "sections": [
+      {
+        "heading": "Route 2 — first tall grass",
+        "text": "Route 2 is your introduction to tall-grass encounters. Pidgey, Fletchling, Scatterbug, Zigzagoon, Weedle and Caterpie appear between levels 2 and 4. Your rival and friends give you ten Poké Balls for the trip, and the first trainer battles on the route teach you the basics of type matchups. Catch a few Pokémon here — Bug, Flying and Normal types are useful early, while a Fire-type like Pansear later becomes valuable against the first Gym."
+      },
+      {
+        "heading": "Santalune Forest",
+        "text": "The forest recalls Viridian Forest from the Kanto games and hosts the full original Bug roster: Caterpie, Weedle, Kakuna, Metapod, Pikachu and the three elemental monkeys Pansage, Pansear and Panpour. Version differences are minor but real: in X, Weedle is more common and Kakuna appears in the grass, while in Y Caterpie is more common and Metapod appears instead. Pikachu is the standout catch. Shauna travels with you and heals your team whenever you talk to her, and she gives you a Paralyze Heal."
+      },
+      {
+        "heading": "Route 3 and Santalune City",
+        "text": "On Route 3 your friends announce their dreams and your rival hands you the Adventure Guide for beginners. Bidoof, Azurill, Burmy and the rarer Dunsparce appear, plus early fishing options. In Santalune City you get your first Pokémon Center — note the Poké Mart is now built into every Center, a new feature of this generation. The Trainers' School teacher gives you an X Attack and an X Defense, and the clothing store opens your first fashion options."
+      },
+      {
+        "heading": "Two side activities",
+        "text": "Two worthwhile detours in Santalune City: a Hiker in the southwestern house trades his Farfetch'd, nicknamed Quacklin', for a Bunnelby — a strong early NPC trade you should not miss. And before the Gym, Roller Skater Grace blocks the exit to Route 4; defeat her to receive the Roller Skates, which auto-equip and let you glide much faster than running. Journalist Alexa, Viola's sister, is waiting beyond the Gym exit."
+      },
+      {
+        "heading": "Santalune Gym — the spider web",
+        "text": "The Gym is reached through a photo gallery: stand in the center and press A to be lowered onto a giant spider web, where you can only walk on thick enough threads. Follow the water drops to reach Gym Leader Viola while optionally fighting three trainers for experience. Her team is Surskit and Vivillon, both Bug types; Fire, Flying, Rock and Electric moves work well, and a Pansear or Fletchling from the forest is ideal reinforcement."
+      },
+      {
+        "heading": "Bug Badge and Exp. Share",
+        "text": "Viola awards the Bug Badge and TM83 Infestation. On the way out, Alexa finally introduces herself as a journalist from Lumiose City and gives you the Exp. Share, which shares experience with the whole party even when Pokémon do not battle — toggle it in the Bag if the game feels too easy. With the badge earned, Route 4 opens toward Lumiose City and Professor Sycamore's lab."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-2/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-3/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-4/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Kanto Starters and the Power of Mega Evolution",
+    "description": "Cross Route 4's flower gardens, meet Professor Sycamore in Lumiose City, pick a Kanto starter with its Mega Stone, and learn how Mega Evolution works.",
+    "sections": [
+      {
+        "heading": "Route 4 — Parterre Way",
+        "text": "Route 4 is a symmetrical garden walk of hedges, mazes and the Pearl Fountain with no tall grass — wild Pokémon live in yellow and red flower beds instead. This is where you discover the new Fairy type through Flabébé, whose flower color matches its bed; Florges will become one of Kalos's best Fairy Pokémon. Also found here: Skitty, Budew, Ledyba, Combee and the rarer Ralts. The hedge mazes hide Repel, Honey jars and evolution items. At the end, Professor Sycamore's assistants Sina and Dexio guide you to the lab; Dexio gives you TM27 Return."
+      },
+      {
+        "heading": "Lumiose City under the outage",
+        "text": "Lumiose City is still partly closed by a power outage — you can only access South Boulevard and Vernal Avenue for now. The rest of the city, including Prism Tower and most shops, opens up much later after Team Flare is driven from the Power Plant. At Café Soleil you meet Diantha, a famous actress interested in Mega Evolution, and get your first glimpse of the mysterious Lysandre, a friend of the Professor."
+      },
+      {
+        "heading": "Professor Sycamore's lab battle",
+        "text": "On the second floor of the lab, your rival and Shauna join you while Professor Sycamore offers a waiting-game battle with his three Kanto starter Pokémon at level 10: Bulbasaur, Charmander and Squirtle. Whatever the result, he then lets you choose one of them at level 10 — pick the one that covers your own starter's weakness (Charmander with Chespin, Squirtle with Fennekin, Bulbasaur with Froakie)."
+      },
+      {
+        "heading": "Your Mega Stone",
+        "text": "Sycamore also gives you the Mega Stone matching your choice: Venusaurite for Bulbasaur, Blastoisinite for Squirtle, and for Charmander either Charizardite X in Pokémon X or Charizardite Y in Pokémon Y. Charizardite X is exclusive to this version — it turns Mega Charizard into a Fire/Dragon physical powerhouse. The other two Kanto stones are sold later at the Stone Emporium in Lumiose City for large sums. The stone is useless until you earn the Mega Ring at the Tower of Mastery."
+      },
+      {
+        "heading": "How Mega Evolution works",
+        "text": "Mega Evolution is Kalos's headline feature: a Pokémon holding its Mega Stone transforms for the duration of a battle if its Trainer wears a Mega Ring and shares a strong bond with it. Only one Mega Evolution is allowed per battle, the transformation can change type and Ability, and it lasts even if the Pokémon switches out. The first Mega Ring is earned mid-game, and more Mega Stones are scattered across Kalos or sold — many only appear between 8 and 9 p.m. after your Mega Ring is upgraded post-game."
+      },
+      {
+        "heading": "Lab bonuses and checklist",
+        "text": "The lab also stocks useful items: a Scientist gives 5 Luxury Balls, and another gives TM54 False Swipe once you have seen 20 Pokémon in the Central Kalos Pokédex; the Poké Radar chain rewards range from Ultra Ball to Rare Candy. Before leaving, note the Shalour City direction — Route 5, Camphrier Town and the road toward the Tower of Mastery where Mega Evolution will truly be revealed."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-5/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/mega-evolution/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/version-exclusives/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "The Cliff Badge: Cyllage City's Climbing Gym",
+    "description": "Meet Korrina on Route 5, earn the Poké Flute at Parfum Palace, wake Snorlax on Route 7, explore the caves and coast, and defeat Grant in Cyllage City.",
+    "sections": [
+      {
+        "heading": "Route 5 and Korrina's Lucario",
+        "text": "Route 5, Versant Road, introduces horde encounters — sometimes five wild Pokémon burst out at once, which Tierno explains before challenging you. Trevor gives you 3 jars of Honey to spread in tall grass and attract hordes; watch out, it is five against one, so area moves like Surf help later. The skate park teaches ramp tricks and hides TM01 Hone Claws, while a Delinquent in Camphrier Town gives TM46 Thief. The twins Éva and Lyn offer the game's first Double Battle."
+      },
+      {
+        "heading": "Camphrier Town and Shabboneau Castle",
+        "text": "Camphrier Town hosts the new Pokémon storage system (manager Olivier) and the Name Rater at the Pokémon Center. The Castle Inn gives a Full Heal and daily O-Powers, and a northwest house gives you one Berry a day for showing the requested Pokémon type. At Shabboneau Castle, Shauna dismisses rumors of Mega Evolution as a scam — the truth arrives later at the Tower of Mastery."
+      },
+      {
+        "heading": "Parfum Palace and the Poké Flute",
+        "text": "Route 6's Palais Lane features a new ambush trick: Pokémon leap from bushes as you walk the grass strips. The palace itself costs 1,000 Poké Dollars to enter; inside, an Amulet Coin hides in a fireplace (doubles prize money when held) and the garden maze holds HM01 Cut. The owner's missing Furfrou leads to a reunion celebrated with fireworks, and the butler lends you the Poké Flute plus TM17 Protect."
+      },
+      {
+        "heading": "Route 7 — Snorlax, Day Care and Battle Chateau",
+        "text": "Back on Route 7, the Poké Flute wakes the Snorlax blocking the bridge — a level 15 encounter you get only once before the League; if it faints or flees, it returns after each League victory. Also here: the Pokémon Day Care for breeding Eggs, the Berry Field you take over (5 Oran and 5 Pecha Berries plus a Sprinklotad), and the Battle Chateau where the butler names you Baron or Baroness. A Multi Battle pitting you and your rival against Tierno and Trevor precedes the exit."
+      },
+      {
+        "heading": "Caves, coast and the first Team Flare sighting",
+        "text": "Connecting Cave holds Zubat, Whismur, Meditite and rare Axew (future Haxorus), with TM21 Frustration inside. Route 8's Muraille Coast gives you the Coastal Kalos Pokédex from Sina and Dexio, plus Zangoose in X — an exclusive — while Y gets Seviper instead; Absol and the rare Bagon are also here. A Swimmer gives you the Dowsing Machine for hidden items, and Ambrette Town's aquarium yields the Old Rod fishing rod plus TM94 Rock Smash and TM96 Nature Power."
+      },
+      {
+        "heading": "Glittering Cave — Team Flare's debut",
+        "text": "Route 9 requires riding Rhyhorn across the spikes passage to reach Glittering Cave. Inside, Team Flare Grunts try to steal the fossils for resale; your rival joins you for a Multi Battle. At the back, choose one of two fossils — the Jaw Fossil becomes Tyrunt or the Sail Fossil becomes Amaura — while your rival takes the other. Back in Ambrette Town the Fossil Lab revives your choice at level 20 and a Scientist gives you Aerodactylite."
+      },
+      {
+        "heading": "Cyllage City and Grant's Gym",
+        "text": "As the 10,001st customer at the Bike Shop you choose a yellow or green Bicycle — a permanent choice. Climb the cycling track and Grant gives you HM04 Strength after a race. The seaside hotel holds the Destiny Knot for breeding and TMs 44 and 88; a Cyllage City resident trades a level 20 Steelix for a Luvdisc you can fish with the Old Rod. Note: in X this house gives Whipped Dream, in Y it gives Sachet — evolution items for different Pokémon. The Gym is a giant climbing wall with four trainers; Grant fields the two Kalos fossils, Amaura and Tyrunt at level 25. He awards the Cliff Badge and TM39 Rock Tomb."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-6/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-7/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-8/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-9/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-10/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-11/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "The Rumble Badge and the Mega Ring",
+    "description": "Cross the menhir routes, learn the truth of Mega Evolution at the Tower of Mastery, defeat Korrina for the Rumble Badge, and claim the Mega Ring.",
+    "sections": [
+      {
+        "heading": "Route 10 — Menhir Trail",
+        "text": "Rows of standing stones grow taller toward Geosenge Town, where Carnac's famous alignments inspired the scenery. Team Flare Grunts attack among the stones — remember them. Eevee appears here for Sylveon, and Houndour is exclusive to X while Electrike belongs to Y. A Strength-powered boulder puzzle leads to TM73 Thunder Wave, and various plates and stones are hidden along the way."
+      },
+      {
+        "heading": "Geosenge Town and Korrina's ambush",
+        "text": "Geosenge Town centers on three great curved menhirs that supposedly emit mysterious energy — residents whisper about strange comings and goings. The Pokémon Center's old man gives TM66 Payback and a Scientist gives an Everstone for breeding. At the east exit, Korrina — the Shalour Gym Leader you met on Route 5 — blocks your path for an unscheduled battle with two level 25 Lucario, the first time a Gym Leader fights you outside their Gym."
+      },
+      {
+        "heading": "Route 11 and Reflection Cave",
+        "text": "Route 11's crystal peaks hide Dedenne, Hariyama, Staravia and Chingling; Sawk is X-exclusive while Throh is Y's. TM69 Rock Polish needs Cut. Reflection Cave's polished walls reflect everything — Trainers spot you in mirrors first. Tierno gives you TM70 Flash, and a Scientist offers the Reveal Glass if a Forces-of-Nature legendary is in your party (they cannot be caught in Kalos). The second basement hides a mirror-only secret passage with TM74 Gyro Ball."
+      },
+      {
+        "heading": "Shalour City and the Tower of Mastery",
+        "text": "Shalour City is Saint-Malo by the sea; the Tower of Mastery on the beach recalls Mont-Saint-Michel. Tierno gives you an Intriguing Stone that a Hiker trades for a Sun Stone. The City offers an Eviolite from a Scientist (shown the Coastal Kalos Pokédex), a conditional Soothe Bell, and Stardust for Psychic or Flying types. Inside the tower, Gurkinn explains Mega Evolution's true secret — Mega Stone, Mega Ring and bond — and your rival battles you for the single ring he owns."
+      },
+      {
+        "heading": "Shalour Gym — the skate rink",
+        "text": "The Gym is a giant roller-skate ramp where defeating Roller Skaters assembles bridge segments to Korrina. Her team: Mienfoo and Machoke with Power-Up Punch, plus Hawlucha the Flying Press threat. Flying, Psychic and Fairy types excel. She awards the Rumble Badge and TM98 Power-Up Punch."
+      },
+      {
+        "heading": "Mega Ring and Mega Lucario",
+        "text": "At the tower's summit Korrina gives you Gurkinn's Mega Ring and lends you a Lucario bonded with you — your first Mega Evolution. You duel her own Mega Lucario holding its Lucarionite; the battle grants no experience and losing has no penalty, so experiment freely. Afterwards you keep the Lucario and Lucarionite. Leaving town east, your rival gives you HM03 Surf — water travel finally opens up."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-12/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-13/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-14/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-15/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "The Plant Badge and Team Flare's Power Plant",
+    "description": "Get the free Lapras gift, surf Azure Bay, earn HM Fly in Coumarine City, defeat Ramos for the Plant Badge, and drive Team Flare from the Kalos Power Plant.",
+    "sections": [
+      {
+        "heading": "Lapras and Route 12 — Fourrage Road",
+        "text": "At the west entrance of Route 12, a Breeder gives you a level 30 Lapras if you have the Rumble Badge and a free party slot — one of the game's best gifts, an Ice/Water type that learns Surf and counters Dragons. The Skiddo Ranch lends you a mount that jumps ledges and crosses grass encounter-free; it reaches a Whipped Dream, a Shiny Stone and hidden items. Tauros and Miltank graze here, and Pinsir is X-exclusive while Heracross is Y's. A girl gives TM45 Attract and Cut reveals Leftovers, the ideal defensive held item."
+      },
+      {
+        "heading": "Azure Bay and the Sea Spirit's Den",
+        "text": "With HM03 Surf, Azure Bay's islets open up — the English Channel of Kalos. An old man on the first island gives you Ampharosite, Ampharos's Mega Stone. The bay centers on the Sea Spirit's Den, a cave that stays empty until after the League when your version's legendary bird settles there. The southwest islet holds TM81 X-Scissor plus the Deep Sea Tooth and Deep Sea Scale for evolving Clawitzer or Dragalge."
+      },
+      {
+        "heading": "Coumarine City and HM Fly",
+        "text": "Coumarine City splits into a port below and a hilltop town above, linked by monorail. A Fisherman gives the Good Rod, the Pier Hotel's girl gives a Lucky Egg for a bonded first Pokémon, and a daily quiz awards one of TMs 62, 63, 92 or 100. At Coastal Station, Professor Sycamore and Diantha discuss Mega Evolution and Sycamore gives you HM02 Fly — fast travel to every visited town. Your rival then battles you before the Gym."
+      },
+      {
+        "heading": "Ramos and the Plant Badge",
+        "text": "Coumarine Gym hides inside a giant tree reached by climbing vines and swinging across them, with four Pokémon Rangers to beat. Ramos fields Jumpluff, Weepinbell and Gogoat — Fire, Ice, Poison, Flying and Bug all work well. He awards the Plant Badge and TM86 Grass Knot, and Sina and Dexio add the Mountain Kalos Pokédex, completing the regional Pokédex."
+      },
+      {
+        "heading": "Route 13 — Lumiose Badlands",
+        "text": "The desert route hides wild Pokémon in moving dust clouds that vanish if you stand still; Repels do not work. Gible is the prize — it becomes Garchomp, able to Mega Evolve with a stone found later on Victory Road. This is the only Kalos route where Magneton and Nosepass evolve simply by leveling. A Team Flare Grunt guards the Power Plant Pass, hidden nearby and revealed by the Dowsing Machine. TM57 Charge Beam, the Flame Plate and a Rare Candy are tucked around the rocks."
+      },
+      {
+        "heading": "Kalos Power Plant — lights back on",
+        "text": "Inside the solar power plant, Team Flare openly admits diverting Lumiose City's electricity; roughly eight Grunts, a Boss and scientist Aliana (whose Mightyena hits hard with Intimidate) stand in your way. After victory, Dexio gives Full Heals, a Worker gives TM43 Flame Charge and a Scientist gives a Magnet. The Lumiose Gate reopens — but a cryptic Holo Caster message from Lysandre hints the true threat is far bigger than the Power Plant."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-16/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-17/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-18/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "The Voltage Badge: Clemont's Prism Tower",
+    "description": "Return to fully powered Lumiose City, solve Bonnie's silhouette quiz on the way up Prism Tower, and defeat Clemont for the Voltage Badge.",
+    "sections": [
+      {
+        "heading": "Lumiose City, fully powered",
+        "text": "With the Power Plant reclaimed, Lumiose City finally opens completely. Meet Shauna at Centrico Plaza for the Prism Tower relighting ceremony, then explore a metropolis inspired by Paris: South and North Boulevards ringed by Vernal, Estival, Autumnal and Hibernal Avenues, plus alleys of colorful plazas. Taxis and Gogoat Shuttles move you around, random alley Trainers give extra battles, and Pokémon Centers are spread throughout the city."
+      },
+      {
+        "heading": "Shops, restaurants and sights",
+        "text": "The Poké Ball Boutique on Autumnal Avenue is the only shop selling Premier Balls individually; the Stone Emporium sells evolution stones; fashion boutiques unlock at higher style levels; the Lumiose Museum is free (or 200 for the audio guide); and the Grand Hotel Richissime awaits post-game. The battle restaurants let you fight between courses for Big and Tiny Mushrooms — the three-star venues open only after the League. Don't miss the spooky encounter on North Boulevard's second floor, where a former Saffron City Dojo Master named Koichi runs a new dojo."
+      },
+      {
+        "heading": "Bonnie's silhouette quiz",
+        "text": "The Lumiose Gym occupies Prism Tower. Each floor, Bonnie shows a Pokémon silhouette and you pick the matching elevator — but every choice triggers a Trainer battle, so wrong answers cost extra fights. The answers in order: Pikachu is 3, Fletchling is 1, Panpour is 3, and among three butterflies Vivillon is 2. Deliberately answering wrong first is a clever way to farm extra trainer battles on each floor."
+      },
+      {
+        "heading": "Clemont and the Voltage Badge",
+        "text": "At the top, Clemont fields Emolga (Electric/Flying — immune to Ground), Magneton (four times weak to Ground but with Sturdy) and Heliolisk, the dangerous sweeper with Thunderbolt and Grass Knot. Dugtrio or Gible-line Ground types are ideal, though Emolga dodges them and Heliolisk's Dry Skin punishes Water. Clemont awards the Voltage Badge and TM24 Thunderbolt, one of the best TMs in the game."
+      },
+      {
+        "heading": "The Lysandre Café",
+        "text": "After the Gym, Professor Sycamore calls you to the Lysandre Café near Magenta Plaza — a café decorated entirely in red, matching its owner. Sycamore and Lysandre discuss Mega Evolution at length; Lysandre then delivers a rambling speech about Kalos's history and his worldview before apologizing and giving you a King's Rock. This meeting is the first strong hint that Lysandre is far more than the Professor's friend — keep it in mind for later."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-19/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-20/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "The Fairy Badge and the Poké Ball Factory",
+    "description": "Battle your rival on Route 14, defeat Valerie in Laverre City's dollhouse Gym for the Fairy Badge, then storm the Poké Ball Factory with Team Flare inside.",
+    "sections": [
+      {
+        "heading": "Route 14 — Laverre Nature Trail",
+        "text": "Route 14's abandoned playground and crooked trees lead north through swamps that pull you in — wiggle the stick to escape. Your rival awaits immediately for a rematch with fully evolved starters at level 37. The 'haunted house' is just a storytelling gag. Pokémon to catch: Goomy (becomes the excellent Dragon Goodra at level 50 in rain), Haunter, Stunfisk, Quagsire, Carnivine, and the trade-locked Karrablast/Shelmet pair. A Hex Maniac gives TM06 Toxic and TM61 Will-O-Wisp hides behind a Cut bush."
+      },
+      {
+        "heading": "Laverre City — city of mushrooms",
+        "text": "Laverre City grows in the shade of giant mushrooms, recalling Lille. Highlights: a boy gives TM41 Torment near the Route 14 exit; the Poké Doll clerk gives a doll daily for a Pokémon under 30 cm and a woman gives another for one over 3 m; the Poké Fan Club rates your first Pokémon's affection; and a Hex Maniac in front of the Fan Club gives you Gengarite — Gengar's Mega Stone, a long before its time."
+      },
+      {
+        "heading": "Valerie and the Fairy Badge",
+        "text": "Laverre Gym is a dollhouse where you progress through battling trainers. Valerie fields Mawile, Mr. Mime and Sylveon — Poison and Steel moves handle Mawile, Ghost and Steel pressure Sylveon. She awards the Fairy Badge and TM99 Dazzling Gleam, the best Fairy TM available."
+      },
+      {
+        "heading": "The Poké Ball Factory assault",
+        "text": "Shauna and Trevor ask you to meet them at the Poké Ball Factory north of Laverre — and Team Flare has occupied it. You enter with your rival and Tierno while your friends distract the guards. Inside, conveyor belts move you through maze-like sections; a computer in the southwest controls their direction. About four Grunts, a Team Flare Boss and two scientists, Bryony and Mable, stand between you and the exit — the final fight is a Multi Battle where Liepard's speed and Manectric's Lightning Rod demand Focus Swords or smart targeting."
+      },
+      {
+        "heading": "Master Ball and spoils",
+        "text": "After freeing the factory, its director rewards you with a Master Ball — the only guaranteed-catch ball in the game — plus a Big Nugget. Save the Master Ball for truly hard legendaries later; the post-game birds and Zygarde are catchable without it. The factory also yields TM56-area loot: a Quick Ball, Metal Coat, Timer Ball, Max Ether and Max Revive are scattered through the belts."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-21/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-22/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "The Psychic Badge: Olympia's Sundial Gym",
+    "description": "Push through Routes 15-17 and the Lost Hotel, save the Abomasnow in Frost Cavern, and defeat Olympia in Anistar City's celestial Gym.",
+    "sections": [
+      {
+        "heading": "Route 15 and the Lost Hotel",
+        "text": "Route 15's autumn leaves hide items and Rangers; Lysandre comments on Sycamore's Mega Evolution research over the Holo Caster. Watch for Pawniard (future Bisharp), Klefki and — X-exclusive — Mightyena. Route 16 is a famous fishing spot: the Super Rod comes from the hut fisherman, who also rewards 20 Dive Balls for catching more than seven in a row. The ruined Lost Hotel harbors Hoodlums and a first-of-its-kind mechanic: wild Pokémon burst from trash cans — Trubbish/Garbodor daily, and every Tuesday Rotom in all its forms, the only Rotom catch in Kalos. The 'roller king' at the back teaches the cosmoflip trick."
+      },
+      {
+        "heading": "Dendemille Town and Frost Cavern",
+        "text": "Dendemille Town's Move House hosts the Move Reminder (Heart Scales) and Move Deleter — the only way to forget HMs. An elder gives the Shell Bell if you've seen 70 Mountain Kalos Pokédex entries; a kid pays a Big Nugget for a Super-size Gourgeist. Frost Cavern's frozen floors make you slide until hitting an obstacle — plan each room first. Bergmite, Avalugg and rare Cryogonal live inside. Team Flare has cornered an Abomasnow for its energy; after beating Grunt and scientist Celosia's Houndoom, the Abomasnow gives you Abomasite. Post-game Scizorite hides behind it between 8 and 9 p.m."
+      },
+      {
+        "heading": "Route 17 — Mamoswine Road",
+        "text": "Deep snow forces you onto the grateful Mamoswine's back, which smashes blocking rocks. Wild Pokémon emerge only from under your mount: Sneasel, Snover, Delibird and very rarely a wild Abomasnow. The far north holds the Icicle Plate, the far south a Calcium, and a Rare Candy waits before Anistar City."
+      },
+      {
+        "heading": "Anistar City and the Kalos legend",
+        "text": "Sina gives you 10 Repeat Balls and takes you to a legendary Pokémon specialist who explains the Kalos myth: Xerneas, the Life Pokémon, or Yveltal, the Destruction Pokémon — your version's mascot. The giant sundial recalls Strasbourg's astronomical clock and will matter after the League. The Hex Maniac hands out a different TM by time slot (Double Team, Flamethrower, Psych Up, Substitute), and a Psychic gives TM10 Hidden Power. Your rival battles with an Eevee evolution matched to your starter."
+      },
+      {
+        "heading": "Olympia's celestial Gym",
+        "text": "Anistar Gym's simple exterior hides a spherical starry maze with three colored path layers linked by teleporters — only Psychic Lionel is unavoidable. Psychic Lionel, Keith and Patrick, Hex Maniacs Helia and Colette guard the way to Olympia, who fields Sigilyph, Slowking and Meowstic. Bug, Ghost and Dark are her team's weaknesses. She awards the Psychic Badge — Kalos's seventh — and TM04 Calm Mind."
+      },
+      {
+        "heading": "Lysandre's reveal",
+        "text": "The moment you leave, every Holo Caster in Kalos blares Lysandre's message: he is Team Flare's leader and plans to use the ultimate weapon to 'purify' the world. Workers seal the exit to Route 18, forcing you back to Lumiose City — where the truth about Mega Evolution's dark side awaits in the Lysandre Labs."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-23/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-24/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-25/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Clashing with Team Flare and Capturing Xerneas",
+    "description": "Storm the Lysandre Labs, stop the ultimate weapon, infiltrate Team Flare's Secret HQ beneath Geosenge Town, and capture Xerneas.",
+    "sections": [
+      {
+        "heading": "The secret passage beneath the café",
+        "text": "Back in Lumiose City, the Lysandre Café's waiters are Team Flare Grunts — defeat them, then push the shelf at the back of the café to reveal the Labs' entrance. In the basement, Lysandre himself challenges you with Mienfoo, Murkrow, Pyroar and a level 49 Gyarados, then sends you after the Lift Key that opens the elevator deeper down. Sina and Dexio join you with 3 Revives."
+      },
+      {
+        "heading": "The Labs and AZ's cell",
+        "text": "The first basement is a maze of teleporters and spinning arrow tiles surrounding the locked elevator. Four scientists guard the surrounding rooms — Aliana (Mightyena/Druddigon), Mable (Manectric/Drapion), Bryony (Liepard/Bisharp) and Celosia (Houndoom/Weavile); Celosia drops the Lift Key in the east office, and a Grunt gives TM12 Taunt in the dormitory. On the second basement, you meet AZ in his cell, who reveals the legend of a king, a lost Floette, and a machine built to bring it back — now weaponized by Lysandre."
+      },
+      {
+        "heading": "Xerosic and the two buttons",
+        "text": "On the third basement, Xerosic commands Crobat and Malamar — Malamar's Contrary ability makes Superpower strengthen it, but any Bug move hits four times super effectively. Before you stand two giant buttons: red activates the ultimate weapon, blue dooms it. Either way, Xerosic triggers it remotely — a gigantic crystal flower erupts from the ground in Geosenge Town, and Team Flare's HQ opens beneath the town."
+      },
+      {
+        "heading": "Team Flare Secret HQ",
+        "text": "Fly to Geosenge Town and enter the HQ through the crater in the northwest. Lysandre battles you again — same team, levels up. Your rival joins for Double Battles through the corridors against Dark-heavy Admins and Grunts; Fighting and Fairy moves shine. At the heart of the complex, Xerneas is held prisoner at level 50, its Fairy Aura empowering every Fairy move on the field and Geomancy charging three stats."
+      },
+      {
+        "heading": "Catching Xerneas",
+        "text": "Save before the encounter, weaken it with resisted hits, then sleep or paralyze it and throw Ultra Balls or Timer Balls — it is catchable without the Master Ball, and if it faints it reappears immediately. As X's mascot, Xerneas is a superb addition: Fairy STAB plus near-universal coverage makes it a top-tier attacker for the rest of the game and the post-game legendaries."
+      },
+      {
+        "heading": "Mega Gyarados and the crater",
+        "text": "Defeating the wild Xerneas does not end it — Lysandre returns wearing a Mega Ring, fielding Mienshao, Honchkrow, Pyroar and a level 53 Gyarados holding Gyaradosite. Mega Gyarados becomes Water/Dark with Mold Breaker, losing its Flying type and becoming immune to Psychic. After Lysandre falls, the weapon's remaining energy destroys the HQ itself, leaving a crater in Geosenge Town; AZ is freed and his Floette finally returns. Professor Sycamore calls — Route 18 and the road to the eighth badge are open."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-26/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-27/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/team-flare/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "The Iceberg Badge: Wulfric's Frozen Gym",
+    "description": "Cross Route 18 and Couriway Town, battle your friends on Routes 19-20, find Wulfric in Pokémon Village, and earn the eighth badge.",
+    "sections": [
+      {
+        "heading": "Route 18 — Vallée Étroite Way",
+        "text": "With Team Flare gone, the workers' blockade lifts and Anistar City's exit opens. The mining gorge features abandoned carts, three Terminus Cave entrances (optional but rich in items — and post-game home of Zygarde) and an Inverse Battle house where Jeremiah flips weaknesses once a daily. Durant bursts from bushes with its predator Heatmor; Lairon is X-exclusive while Pupitar is Y's. A Strength puzzle leads to TM73 Thunder Wave."
+      },
+      {
+        "heading": "Couriway Town and Sycamore's test",
+        "text": "Couriway Town is Molsheim with Alsatian waterfalls. The station gives TM89 U-turn and hides Professor Sycamore's time capsule on a bench; the Belvedere Hotel offers TM55 Scald by quiz; a southwest house quizzes you on your starter for a Miracle Seed, Charcoal or Mystic Water. Sycamore then challenges you with all three fully evolved Kanto starters at level 50 — Venusaur, Charizard and Blastoise. Afterwards, a waterfall climb yields TM80 Rock Slide and a hidden Gyaradosite (8-9 p.m. only, post-upgrade)."
+      },
+      {
+        "heading": "Route 19 — Grande Vallée Way",
+        "text": "Rain and marsh give way to a suspension bridge where Shauna, Tierno and Trevor each battle you in sequence with teams around level 49-52. Shauna's reward is HM05 Waterfall — the last HM, unlocking every waterfall shortcut and leftover item in Kalos. The route also holds TM36 Sludge Bomb, the Toxic Plate and a PP Up for surf explorers."
+      },
+      {
+        "heading": "Route 20 and Pokémon Village",
+        "text": "Winding Woods is a forest maze to Pokémon Village, where wild Zoroark — master of illusions — rarely appears; the Mossy Rock nearby evolves Eevee into Leafeon. In the village, Gym Leader Wulfric explains he protects Pokémon too strong or mistreated to live elsewhere, then returns to his Gym. Ditto lives among the flowers for breeding, trash cans hide Garbodor (Banette on Thursdays), and a cave stays sealed until the Hall of Fame — Mewtwo waits inside post-game."
+      },
+      {
+        "heading": "Snowbelle City",
+        "text": "The frozen town recalls Belfort. The Move Tutor teaches Frenzy Plant, Blast Burn and Hydro Cannon to fully evolved starter Pokémon — a permanent upgrade worth the detour. A girl gives TM08 Bulk Up; a trade offers a level 50 Bisharp for a Jigglypuff; an elder trades a Revive for a Pokémon knowing Mat Block; and showing Shaymin earns a Gracidea."
+      },
+      {
+        "heading": "The Iceberg Gym and eighth badge",
+        "text": "Inside the golden gym, an enormous iceberg is surrounded by sliding platforms in four colors — step on switches to rotate paths, each guarded by an unavoidable Ace Trainer. Wulfric fields Abomasnow (hates Fire four times over), Cryogonal and the physical wall Avalugg at levels 56-59. He awards the Iceberg Badge — Kalos's eighth and final — plus TM13 Ice Beam. Route 21 and Victory Road await."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-28/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-29/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-30/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Victory Road, the Elite Four and Champion Diantha",
+    "description": "Cross Route 21, survive Victory Road's veteran gauntlet, beat your rival one last time, and conquer the Elite Four and Diantha.",
+    "sections": [
+      {
+        "heading": "Route 21 — Dernière Way",
+        "text": "The final preparation route features a Move Tutor who teaches Draco Meteor to a Dragon-type Pokémon with high friendship (reachable by Surf or Strength), Dratini and Dragonair fishing for Dragonite, and a rock puzzle requiring all three traversal HMs for TM22 Solar Beam. Ace Trainers and Elders gate the path; the Insect Plate hides north of the Snowbelle exit while surfing."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Victory Road alternates four caves and four outdoor areas amid medieval ruins, packed with over twenty elite Trainers including Veterans and Elders — stock up on Hyper Potions and Revives. Outdoor ground shadows hide ambushing Fearow and Skarmory, rarely Hydreigon. Caves hold Zweilous (evolves at level 64), Druddigon, Lickitung, Gurdurr and ceiling-dropping Noibat. Key pickups: TM03 Psyshock (Rock Smash room), TM02 Dragon Claw (waterfall dead end), Dragon Fang, Carbos and Max Revives."
+      },
+      {
+        "heading": "The last rival battle",
+        "text": "Between the second and third caves, your rival fields five Pokémon — Meowstic, an Eevee evolution and Absol around levels 57-59, Altaria and their fully evolved starter at level 61. Ice hits Altaria for four times damage. Winning earns 2 Max Revives and a final send-off before the League palace."
+      },
+      {
+        "heading": "The Pokémon League",
+        "text": "The palace has its own Pokémon Center and Poké Mart — restock before entering, because there is no healing between battles. Four chambers can be challenged in any order: Wikstrom's Steel team (Klefki, Probopass, Aegislash, Scizor — Fire wrecks it), Malva's Fire team (Pyroar, Torkoal, Chandelure, Talonflame — a Team Flare member still bitter about Geosenge), Drasna's Dragon team (Dragalge, Altaria, Noivern, Druddigon — Ice or Fairy cleans up) and Siebold's Water team (Clawitzer, Barbaracle, Gyarados, Starmie — Grass and Electric shine). Recommended level: 63-68."
+      },
+      {
+        "heading": "Diantha, the Champion",
+        "text": "The Radiant Chamber holds the League Champion — Diantha, the actress from Café Soleil and Coumarine City. Her team: Hawlucha, Aurorus (four times weak to Fighting/Steel), Tyrantrum, Goodra, Gourgeist and a level 68 Gardevoir holding Gardevoirite that Mega Evolves into a Fairy monster weak to Poison, Ghost and Steel. Bring a Poison or Steel answer ready. Victory enters you into the Hall of Fame."
+      },
+      {
+        "heading": "Hall of Fame rewards",
+        "text": "After the credits, an old man south of Anistar Gym offers a Comet Shard if you lend him a Pokémon of level 5 or lower — breed or catch a fresh low-level Pokémon beforehand. The League also unlocks: the post-game legendaries, the upgraded Mega Ring stones, Battle Maison BP TMs, and repeated Snorlax chances on Route 7's bridge."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-31/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-32/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/elite-four-diantha/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Post-Game: Kiloude City, Battle Maison and the Looker Bureau",
+    "description": "Enjoy the Lumiose parade, battle AZ, ride the TMV to Kiloude City, farm BP at the Battle Maison, hunt in the Friend Safari, and upgrade the Mega Ring.",
+    "sections": [
+      {
+        "heading": "The parade and AZ",
+        "text": "Lumiose City throws a parade in your honor and Professor Sycamore presents the Honor of Kalos. Then AZ — the former king imprisoned in the Labs — challenges you to finally understand what a Trainer is: Torkoal, Golurk and Sigilyph at level 60. A defeat has no consequences. When he falls, his Floette returns after three thousand years, closing the main story of X and Y."
+      },
+      {
+        "heading": "Kiloude City and the Battle Maison",
+        "text": "The free TMV from Lumiose Station reaches Kiloude City, Kalos's southernmost city. A Gentleman gives the Vs. Recorder; the house east of the Center gives TM91 Flash Cannon; the northwest house gives TM58 Sky Drop. The Battle Maison replaces the Battle Tower: Pokémon are scaled to level 50, Bag items are banned, and every win earns BP — you can stop and resume anytime. Four formats (Singles/Nita, Doubles/Evelyn, Triples/Dana, Rotation/Morgan) each feature a Chatelaine at battle 20 and a stronger Super-line rematch with legendaries at battle 50. Friends Shauna, Tierno and Trevor can join as Multi partners."
+      },
+      {
+        "heading": "Your rival and Absolite",
+        "text": "After your first Battle Maison win, your rival waits in Kiloude's north park for a daily rematch team featuring Clefable, an Eevee evolution, Altaria, Mega-capable Absol and their starter up to level 70. The first victory awards Absolite — Absol's Mega Stone. You can battle them once per day afterward."
+      },
+      {
+        "heading": "The Friend Safari",
+        "text": "In Kiloude City, each friend on your 3DS friend list creates a typed zone with two catchable Pokémon — a third unlocks if that friend beat the League while online with you. No entry fee, no Safari Balls: normal battles at level 30 with at least two perfect IVs, boosted Shiny odds, and Hidden Abilities once all three are unlocked — including Kanto and Kalos starters found nowhere else in the wild. Since the 3DS online shutdown in April 2024, no new friends can be added; existing zones remain."
+      },
+      {
+        "heading": "Upgrading the Mega Ring",
+        "text": "After beating your rival in Kiloude, visit the sundial in Anistar City where Sycamore strengthens your Mega Ring. From then on, between 8 and 9 p.m., hidden Mega Stones glow across Kalos: Alakazite (Reflection Cave), Banettite (Chamber of Emptiness), Garchompite (Victory Road), Medichamite (Laverre well), Scizorite (Frost Cavern), Kangaskhanite (Glittering Cave), Gyaradosite (Couriway Town), Mawilite (Shabboneau Castle), and version-split stones — Manectite in X vs Houndoominite in Y on Route 16, Pinsirite in X vs Heracronite in Y in Santalune Forest, Tyranitarite in X vs Aggronite in Y in Cyllage Gym."
+      },
+      {
+        "heading": "The Looker Bureau",
+        "text": "A Holo Caster call directs you to a blue-porched house near Rouge Plaza in Lumiose City — the Looker Bureau, run by the detective from Platinum and Black/White with assistant Emma. Across several investigations you face the mysterious Essentia, shadowed by Xerosic and even Malva's help, culminating in a Final Case at the Lysandre Café with battles up to level 75. It is the most story-rich post-game content in the game."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-33/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/after-the-league/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/battle-maison/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/friend-safari/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-35/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "All Five HMs and Essential Competitive Items",
+    "description": "A complete guide to Kalos's five HMs, where each is earned, plus the held items, TMs and systems that matter for competitive play.",
+    "sections": [
+      {
+        "heading": "The five HMs",
+        "text": "HM01 Cut comes from the Parfum Palace butler after the Furfrou reunion; it clears small trees across Kalos. HM02 Fly is given by Professor Sycamore at Coumarine City's Coastal Station after the Plant Badge; it returns you to any visited town. HM03 Surf is handed over by your rival leaving Shalour City after the Rumble Badge. HM04 Strength is Grant's consolation prize atop Cyllage's cycling track after the Cliff Badge. HM05 Waterfall is Shauna's reward after the three friend battles on Route 19 — the last HM, unlocking every waterfall and leftover item. Only the Move Deleter in Dendemille Town can remove an HM move, so assign them to one or two 'carrier' Pokémon."
+      },
+      {
+        "heading": "TMs that never wear out",
+        "text": "Generation VI TMs are single-use but teach the move to your entire party — one copy is enough. Must-haves during the adventure: TM24 Thunderbolt (Clemont), TM13 Ice Beam (Wulfric), TM35 Flamethrower (Anistar time slots), TM98 Power-Up Punch (Korrina), TM99 Dazzling Gleam (Valerie), TM94 Rock Smash, TM65 Shadow Claw and TM74 Gyro Ball on the west coast, and TM89 U-turn in Couriway. Many TMs are sold at Pokémon Centers for 10,000-90,000 Poké Dollars; a further set is exchanged for BP at the Battle Maison desk after the League."
+      },
+      {
+        "heading": "Key held items",
+        "text": "Leftovers from Route 12's Cut area is the classic defensive item; Eviolite from Shalour City boosts unevolved Pokémon; the Destiny Knot from Cyllage's hotel aids breeding; Amulet Coin from Parfum Palace doubles prize money; the Lucky Egg from Coumarine's Pier Hotel boosts experience by half. The Battle Maison's BP shop sells competitive held items and rare TMs — farm BP streaks there. Plates and Gems are scattered across routes for type-specific move boosts."
+      },
+      {
+        "heading": "Progression systems",
+        "text": "Three systems define Gen VI training: Pokémon-Amie raises affection (needed for Soothe Bell and evolution stones like King's Rock and Reaper Cloth), Super Training lets you minigame your way to raised individual stats, and O-Powers — granted around town and at the Castle Inn — temporarily boost stats like accuracy, critical capture or experience gain. The Exp. Share shares all experience and can be toggled if it makes the game too easy."
+      },
+      {
+        "heading": "Breeding and the Day Care",
+        "text": "The Route 7 Day Care produces Eggs; the Destiny Knot passes down natures and, at high friendship, IVs. Everstone from Geosenge Town locks natures, and Masuda-method breeding (trading with a foreign-language game) yields Shinies — very relevant for the Friend Safari's bonus odds. Rosa/blueberry-style held items like the Silk Scarf, Black Sludge and various Berries round out defensive and status sets."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/tm-hm/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/battle-maison/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/battle-chateau/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Secrets of Ultra-Rare Encounters and Legendary Beasts",
+    "description": "Post-game hunting guide: Zygarde, Mewtwo and the roaming bird, plus Zoroark, Hydreigon, Rotom, hordes, fossils and gift Pokémon.",
+    "sections": [
+      {
+        "heading": "Zygarde in Terminus Cave",
+        "text": "After the League, the Trainer blocking Terminus Cave on Route 18 steps aside. Descend to the bottom: Zygarde waits at level 70 in its 50% Forme — Dragon/Ground, guardian of the ecosystem. The cave's dead ends also hide the Adamant, Lustrous and Griseous Orbs (held items that empower corresponding move types) plus a Big Nugget."
+      },
+      {
+        "heading": "Mewtwo in the Unknown Dungeon",
+        "text": "In Pokémon Village, a man guards a cave until you become Champion — surf over and enter the single-chamber Unknown Dungeon, a nod to Cerulean Cave. Mewtwo stands at level 70 in the middle. After catching it, its version's Mega Stone appears where it stood: Mewtwonite X in Pokémon X (Fighting-type Mega Mewtwo) or Mewtwonite Y in Y — the other requires trading. An Oval Stone hides on a stalagmite."
+      },
+      {
+        "heading": "The roaming legendary bird",
+        "text": "The Kanto bird you receive depends on your starter: Articuno for Chespin, Zapdos for Fenneken, Moltres for Froakie. It roams Kalos's tall grass and flees on sight — after ten such encounters (the first appearance doesn't count), it settles in Azure Bay's Sea Spirit's Den at level 70. Fly between towns and grind grass; it always runs, so just count encounters."
+      },
+      {
+        "heading": "Ultra-rare wild encounters",
+        "text": "Beyond the legendaries: Zoroark rarely hides in Route 20's grass; ground shadows in Victory Road ambush Fearow and Skarmory but very rarely Hydreigon; Rotom appears only from Lost Hotel trash cans on Tuesdays; wild Abomasnow appears rarely under Route 17's mount; and a Super-size Pumpkaboo pays a Big Nugget in Dendemille Town. Horde Encounters — five Pokémon at once — are triggered by Honey and give huge experience."
+      },
+      {
+        "heading": "Fossils and version-exclusive stones",
+        "text": "Rock Smash in Glittering Cave and post-League caves yields fossils: Omanyte/Kabuto lines, Lileep/Anorith, Cranidos/Shieldon, Tirtouga/Archen, Tyrunt/Amaura, and — version-locked — Root and Claw fossils in X versus Dome and Helix fossils in Y. Revive them all at Ambrette Town's Fossil Lab. The upgraded Mega Ring's 8-9 p.m. stones include X-exclusive Manectite, Pinsirite and Tyranitarite where Y gets Houndoominite, Heracronite and Aggronite."
+      },
+      {
+        "heading": "Gift and one-time Pokémon checklist",
+        "text": "Don't miss: Lapras on Route 12, Lucario with Lucarionite from the Tower of Mastery, Snorlax's single pre-League chance on Route 7 (it returns after League wins if missed), Shauna's evolved starter trade in Vaniville Town after Champion, and Diantha's Ralts holding Gardevoirite at Café Soleil. The three Mythical Pokémon — Diancie, Hoopa, Volcanion — were event distributions only and cannot be obtained in-game."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-34/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/legendary-mythical/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/gift-unique-pokemon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Complete NPC Trade Guide",
+    "description": "Every in-game Pokémon trade in Pokémon X: who wants what, where to find them, and the recurring hotel trades.",
+    "sections": [
+      {
+        "heading": "How NPC trades work",
+        "text": "Kalos residents offer one-time trades: you give a specific Pokémon and receive theirs — complete with a nickname and the original Trainer's name and ID. Traded Pokémon cannot be traded again or released. Plan ahead: some requests are for Pokémon that only appear in certain areas or after certain badges."
+      },
+      {
+        "heading": "Early-game trades",
+        "text": "Santalune City: a Hiker in the house southwest of the fountain trades his Farfetch'd Quacklin' for a Bunnelby — do it early, Quacklin' has max Speed IVs. Cyllage City: in the Pokémon Center, Farris trades a level 20 Steelix Thumper for a Luvdisc, which you can fish right there with the Old Rod. Snowbelle City: Punky in the northwestern house trades a level 50 Bisharp Pierce for a Jigglypuff found on Route 20 or 29 — bring one."
+      },
+      {
+        "heading": "Post-Champion trades",
+        "text": "Vaniville Town: after becoming Champion, Shauna appears outside your house and trades an unevolved Kanto starter for any Pokémon — she gives the one your own starter is strong against (Froakie if you picked Chespin, Chespin if Fennekin, Fennekin if Froakie). Lumiose City: after Champion, Diantha appears at Café Soleil and trades a level 5 Ralts holding Gardevoirite for any Pokémon — an extremely valuable trade for Mega Gardevoir."
+      },
+      {
+        "heading": "The hotel trades",
+        "text": "In the Kalos hotels (Camphrier Town's Castle Inn and Coumarine's Pier Hotel), passing guests offer trades after several days of conversation. A Hiker named Caveat trades a level 5 Magikarp Carpe Diem for a Gyarados — bring a strong one. A Maid named Elena trades a level 5 Eevee Stevie holding a Rare Candy for any Pokémon. Both appear repeatedly, so talk to them daily until the trade triggers."
+      },
+      {
+        "heading": "Version note and tips",
+        "text": "The trade list is identical in X and Y — no version exclusives among the traded Pokémon themselves. Priorities for completionists: Diantha's Gardevoirite Ralts and Shauna's free starter are the two post-game must-dos; the rest can wait until you have spare commons like Bunnelby, Luvdisc and Jigglypuff. The hotel trades require patience — check in daily."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/xy/ingametrade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/gift-unique-pokemon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

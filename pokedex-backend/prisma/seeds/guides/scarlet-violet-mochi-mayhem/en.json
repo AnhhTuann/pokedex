@@ -1,0 +1,77 @@
+[
+  {
+    "gameVersion": "scarlet-violet-mochi-mayhem",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "The Mythical Pecha Berry and the return to Kitakami",
+    "description": "Unlock the epilogue, gather your Paldean friends, and investigate Mossui Town.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Finish The Teal Mask and The Indigo Disk, including catching Terapagos, and complete the first Academy Ace Tournament. Open Poké Portal, select Mystery Gift and Get via Internet, and claim the Mythical Pecha Berry. It is a Key Item and can be claimed before meeting the story requirements."
+      },
+      {
+        "heading": "Main objective",
+        "text": "At Peachy’s in Mossui Town, interact with the unusual decoration to start the story. After Arven’s call, return home in Cabo Poco. Read Kieran’s invitation with Arven, Penny, and Nemona, then meet the group at Mesagoza’s south gate for the trip to Kitakami."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Visit Kieran’s house in Mossui Town and follow the group to the Community Center. When Nemona goes out and does not return, find the TV remote, then leave the building with Kieran and defeat the two villagers outside in a Multi Battle."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/au/news-and-articles/heres-how-to-play-the-epilogue-to-the-hidden-treasure-of-area-zero-dlc-for-pokemon-scarlet-or-pokemon/",
+      "https://sv-news.pokemon.co.jp/en/page/171.html",
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-mochi-mayhem",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Loyalty Plaza and Pecharunt",
+    "description": "Track Nemona, break Pecharunt’s control, and unlock new League Club visits.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Go to Kitakami Hall and battle Kieran’s grandparents. Return to Mossui Town when Arven calls. Defeat Arven and Penny after they eat the mochi, then follow Kieran toward Loyalty Plaza."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Defeat Nemona while Kieran holds off the others. Her ace is the final evolution of her original starter choice, and the team changes with that choice in both Scarlet and Violet. Then challenge Pecharunt, a level 88 Poison/Ghost Pokémon. Prepare for Malignant Chain and Toxic, and catch it when the game gives you the guaranteed capture prompt.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 1025,
+            "key": "pecharunt",
+            "label": "Pecharunt",
+            "artwork": true
+          },
+          {
+            "kind": "move",
+            "id": 798,
+            "key": "malignant-chain",
+            "label": "Malignant Chain"
+          },
+          {
+            "kind": "ability",
+            "id": 284,
+            "key": "poison-puppeteer",
+            "label": "Poison Puppeteer"
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Finish the reunion outside the Community Center. Back at Blueberry Academy, you can invite Nemona, Arven, and Penny as special coaches. Kieran and Carmine can also visit the League Club Room."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/au/news-and-articles/heres-how-to-play-the-epilogue-to-the-hidden-treasure-of-area-zero-dlc-for-pokemon-scarlet-or-pokemon/",
+      "https://sv-news.pokemon.co.jp/en/page/171.html",
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

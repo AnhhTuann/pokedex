@@ -1,0 +1,689 @@
+[
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Twinleaf Town and Lake Verity",
+    "description": "Begin your Sinnoh journey in Shining Pearl: name yourself and your rival Barry, choose a starter, meet Professor Elm and get your first Egg.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "This is the opening of the game. Professor Rowan introduces you to the world of Pokémon and you choose your name, your appearance and your childhood friend/rival's name (Barry by default). The goal is simple: meet Barry, pick your starter near Lake Verity, and begin training."
+      },
+      {
+        "heading": "Twinleaf Town",
+        "text": "The story opens in your home in Twinleaf Town, the small village in northern Sinnoh where you grew up. After the intro scenes, leave your house and head north toward Route 201 and Lake Verity. Your mother warns you about wild Pokémon in tall grass."
+      },
+      {
+        "heading": "Choose your starter",
+        "text": "Near Lake Verity on the Route 201 side of Twinleaf you meet Professor Elm, a friend of your mother, who offers three starters: Turtwig (Grass), Chimchar (Fire) or Piplup (Water). Pick one and nickname it if you like. Barry then chooses the starter with the type advantage over yours, so expect a type-disadvantage in your first rival fight."
+      },
+      {
+        "heading": "After the battle",
+        "text": "Battle Barry at the Lake Verity lakefront — his starter will hit yours super effectively, so heal up and consider a second Pokémon before pushing on. Professor Elm gives you an Egg after the battle; it hatches into a Happiny-line Pokémon later in the game. Your mother gives you the Running Shoes right after you choose your starter."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Starter chosen and nicknamed, first rival battle done, Egg received, Running Shoes received. Optional: catch a few Starly or Bidoof on Route 201 to build your party."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "Head east along Route 201 to Sandgem Town, where Professor Rowan's laboratory waits and the Pokédex is yours to claim."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/01-twinleaf-lake-verity",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/02-sandgem-route-202",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Sandgem Town and Jubilife City",
+    "description": "Travel Route 201 and 202, claim the Pokédex from Professor Rowan in Sandgem, and collect the Pokétch and useful gifts in Jubilife City.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Reach Sandgem Town to receive the Pokédex from Professor Rowan, then continue to Jubilife City — Sinnoh's first big city — to collect essential tools: the Town Map, the Pokétch, the Old Rod and the Quick Claw."
+      },
+      {
+        "heading": "Route 201 and Sandgem Town",
+        "text": "Walk east from Twinleaf along Route 201. Grass encounters here are Starly and Bidoof at low levels. In Sandgem Town, enter Professor Rowan's laboratory on the north side and talk to him to receive the Pokédex."
+      },
+      {
+        "heading": "Back to Twinleaf",
+        "text": "Return to Twinleaf Town. Your mother gives you the Guidebook, which records your journey day by day. Barry's mother then asks for him; she gives you a Parcel to deliver to Barry, who has probably gone on to Jubilife City."
+      },
+      {
+        "heading": "Route 202",
+        "text": "Route 202 leads north into Jubilife City. A staff member demonstrates catching a Pokémon and then hands you 20 Poké Balls — spend a few on the grass here (Starly, Bidoof, Kricketot and Shinx appear)."
+      },
+      {
+        "heading": "Jubilife City errands",
+        "text": "In Jubilife: deliver the Parcel to Barry at the Trainers' School and defeat the two school-kid battles to earn the Work Up TM (TM10) and the Town Map. Collect coupons from the three clowns around town — with all three you can claim the Pokétch from its inventor, which tracks steps, friendship, hidden moves and more. A girl in the Jubilife Condominiums lobby gives a Quick Claw, and a fisherman on the west side gives you the Old Rod for fishing in streams and lakes."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Pokédex received, Guidebook received, Parcel delivered, Town Map and Work Up TM earned, Pokétch obtained, Quick Claw and Old Rod collected. Optional: visit the Poké Mart and Department Store, and use the Pokétch apps as you unlock them."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "Leave Jubilife east along Route 203 toward Oreburgh Gate — your rival Barry waits for a rematch there, and the first Gym Leader Roark is waiting in Oreburgh City."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/02-sandgem-route-202",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/03-jubilife-city",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/grandunderground.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Oreburgh City and the Coal Badge",
+    "description": "Cross Route 203, win the first badge from Gym Leader Roark, and meet Roark himself inside Oreburgh Mine.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Travel east from Jubilife City along Route 203 to Oreburgh Gate and Oreburgh City, locate Gym Leader Roark in Oreburgh Mine, then challenge the Oreburgh Gym for the Coal Badge — Sinnoh badge number one of eight."
+      },
+      {
+        "heading": "Route 203 and Oreburgh Gate",
+        "text": "Route 203 has several trainer battles; Barry challenges you here with his own team, so heal beforehand. At Oreburgh Gate you receive TM98 Rock Smash and the Hidden Moves app appears in your Pokétch — Rock Smash cannot be used in the field until you have the Coal Badge."
+      },
+      {
+        "heading": "Oreburgh City",
+        "text": "Oreburgh City is a mining town built around the huge Oreburgh Mine. Do the local errands first: the Poké Mart, the museum and the houses. Check your Pokétch Clock and step counter; Oreburgh's underground areas hide items."
+      },
+      {
+        "heading": "Find Roark in the Mine",
+        "text": "Gym Leader Roark is not at his gym at first — he is deep inside Oreburgh Mine. Enter the mine, fight through the Galactic grunt who tries to stop you and the miners' complaints, and talk to Roark at the bottom. He returns to the gym and challenges you there."
+      },
+      {
+        "heading": "Oreburgh Gym",
+        "text": "The gym is short: two trainers can be bypassed by taking the stairs. Roark's team is all Rock-type, topped out around level 14 — expect Geodude, Onix and a baby Rock-type such as Shieldon in Shining Pearl (Cranidos in Brilliant Diamond). Weaknesses to Fighting, Ground, Steel, Water, Grass or Ice help a lot. Victory earns the Coal Badge and TM76 Stealth Rock."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Route 203 rematch with Barry done, TM98 Rock Smash received, Roark found in the mine, Coal Badge earned, TM76 Stealth Rock collected. Optional: explore the rest of Oreburgh Mine and the gated areas for items and wild Pokémon."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "With the Coal Badge you can now use Rock Smash in the field. Return toward Jubilife and head north on Route 204 to Floaroma Town, where Team Galactic makes its first real move."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/04-route-203-oreburgh-gate",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/05-oreburgh-gym-roark",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Floaroma Town and Valley Windworks",
+    "description": "Head north through Route 204, clear Team Galactic's blockade at Floaroma Meadow and defeat Commander Mars at Valley Windworks.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Travel north from Jubilife via Route 204 to Floaroma Town. Team Galactic grunts block the meadow north of town — beat them, take the Works Key, and confront Commander Mars inside Valley Windworks."
+      },
+      {
+        "heading": "Route 204",
+        "text": "Route 204 connects Oreburgh/Jubilife to Floaroma. Expect Zubat, Starly, Bidoof, Kricketot, Shinx and Budew in the grass. The route also has water areas for fishing once you have the Old Rod."
+      },
+      {
+        "heading": "Floaroma Meadow",
+        "text": "Team Galactic grunts stand in the meadow blocking the way to Floaroma Town's north exit. Defeat them in battle; afterwards you receive the Works Key and a jar of Honey — the Honey can be used on certain trees for Apricorn-type interactions later."
+      },
+      {
+        "heading": "Valley Windworks",
+        "text": "The Works Key opens the gate at Valley Windworks, the geothermal power plant that supplies Sinnoh's energy. Fight Galactic grunts inside and then face Commander Mars herself in the control room. Mars fields a low-level team; this is your first real Team Galactic boss fight."
+      },
+      {
+        "heading": "Floaroma Town errands",
+        "text": "While in town, a girl in the house next to the flower and berry shop gives you Pluck TMs (TM88). The Poké Mart sells useful mid-game items; stock up on Potions and Antidotes."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Route 204 crossed, meadow grunts defeated, Works Key and Honey received, Mars defeated, Pluck TM collected. Optional: search the Windworks floors and nearby cave for items and wild Pokémon."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "Continue east through Route 205 into Eterna Forest — the biggest forest in Sinnoh — with Cheryl joining you as a partner who heals your party after battles."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/06-floaroma-valley-windworks",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Eterna Forest and Eterna City",
+    "description": "Cross Eterna Forest with Cheryl, earn the Forest Badge from Gardenia, unlock the Grand Underground and claim the Cut TM.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Travel from Floaroma through Route 205 into Eterna Forest, reach Eterna City, earn the Forest Badge from Gym Leader Gardenia, and pick up the key Sinnoh tools: the Explorer Kit for the Grand Underground and the Cut TM."
+      },
+      {
+        "heading": "Eterna Forest",
+        "text": "Your friend Cheryl joins you inside the forest. She fights alongside you in double battles and automatically heals your party after each fight, which makes this long, confusing forest much easier. The forest is full of grass and trainers. Version note: Shining Pearl players may encounter Misdreavus and the Cascoon line here, while Brilliant Diamond players may find Murkrow and the Silcoon line."
+      },
+      {
+        "heading": "Eterna City",
+        "text": "Exit north onto Route 205 North, then east into Eterna City — a city famous for its underground tunnels and the Eterna statue. Check the city thoroughly: the Poké Mart, the Department Store, the Condominiums and the Pokémon Center all hold useful NPCs."
+      },
+      {
+        "heading": "Eterna City gifts",
+        "text": "Cynthia — a fellow Trainer you meet here for the first time — gives you the Cut TM (TM93); Cut joins the Hidden Moves app in your Pokétch but cannot be used in the field until you have the Forest Badge. The Underground Man in the house next to the Pokémon Center gives you the Explorer Kit, unlocking the Grand Underground beneath Sinnoh — a huge cave network with its own Pokémon, items and secret bases. You can also trade a Buizel for a Chatot, and the second floor of the Eterna Condominiums offers a Recycle TM (TM67)."
+      },
+      {
+        "heading": "Eterna Gym",
+        "text": "Gardenia's gym is a greenhouse maze. She will not battle until you defeat the four trainers hidden in the grass; each defeated trainer gives a hint about the others' positions. Gardenia's team is Grass-type — Cherubi, Turtwig and Roserade — so Fire, Flying, Poison, Bug or Ice attacks work well. Victory earns the Forest Badge and TM86 Grass Knot."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Eterna Forest crossed with Cheryl, Cynthia met, Cut TM and Explorer Kit collected, Buizel/Chatot trade done (optional), Forest Badge earned, TM86 Grass Knot collected. Optional: start exploring the Grand Underground entrances near the city."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "With the Forest Badge, Cut works in the field. Enter the Team Galactic Eterna Building — Commander Jupiter waits on the fourth floor — and after that claim the Bicycle to speed up travel."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/07-eterna-forest-eterna-gym",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/grandunderground.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Team Galactic Building, Bicycle and Hearthome",
+    "description": "Defeat Commander Jupiter, get the Bicycle, cross Mount Coronet and arrive in Hearthome City for Lost Tower and its Strength TM.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Storm the Team Galactic building in Eterna City, defeat Commander Jupiter, claim the Bicycle from the Cycle Shop, bike south along Route 206 to Route 207, cross the west side of Mount Coronet and reach Hearthome City."
+      },
+      {
+        "heading": "Team Galactic Eterna Building",
+        "text": "The Galactic building looms over Eterna City. Fight up through the floors of grunts to the fourth floor where Commander Jupiter waits. She is the second of Team Galactic's three commanders you face. Inside the building you can also inspect the strange Pokémon statue resembling both Dialga and Palkia — a hint of the legendaries tied to Mount Coronet."
+      },
+      {
+        "heading": "The Bicycle",
+        "text": "After Jupiter falls, the Cycle Shop owner in Eterna City gives you the Bicycle, stored in your Key Items. It drastically speeds up travel on routes — a welcome upgrade before the long trek south."
+      },
+      {
+        "heading": "Route 206 and Route 207",
+        "text": "Bike south along the Cycling Road (Route 206) to Route 207. Here you receive two key items: the Vs. Seeker, which lets you rematch trainers who ask to battle again, and the Dowsing Machine, which locates hidden items. Route 207 connects to the west entrance of Mount Coronet."
+      },
+      {
+        "heading": "Mount Coronet west and Route 208",
+        "text": "A cave inside Mount Coronet leads through to the east side and Route 208. Expect mid-level wild Pokémon and trainers inside — Dratini can be found by fishing in the cavern's water."
+      },
+      {
+        "heading": "Hearthome City and Lost Tower",
+        "text": "Route 208 leads into Hearthome City, Sinnoh's cozy main city. Visit the Contest Hall (where Super Contests take place later), then challenge Barry on the road south of town. On Route 209 a hiker gives you an Egg that hatches into Happiny, and a fisherman on the pier gives you the Good Rod. Climb Lost Tower to the top floor — the old ladies there give you the Strength TM (TM96), needed to push boulders later in the game. Version note: Shining Pearl players may find Bonsly on Route 209 where Brilliant Diamond has Mime Jr."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Jupiter defeated, Bicycle obtained, Vs. Seeker and Dowsing Machine collected, Mount Coronet crossed once, Barry's Hearthome battle done, Happiny Egg received, Good Rod collected, Strength TM earned. Optional: enter Lost Tower fully and fight its trainers."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "Head to Solaceon Town and its ruins, then continue to Veilstone City — home of the third Gym Leader, Maylene, and of Team Galactic's warehouse."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/08-galactic-building-cycling-road",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/09-hearthome-lost-tower",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Solaceon Ruins and Veilstone City",
+    "description": "Cross Solaceon and reach Veilstone, earn the Cobble Badge from Maylene, and pick up Fly and Defog TMs plus the Galactic Warehouse.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Travel from Hearthome through Solaceon Town and Route 209/210/215 to Veilstone City, earn the Cobble Badge from Gym Leader Maylene, and deal with the Galactic Warehouse confrontation on the way."
+      },
+      {
+        "heading": "Solaceon Town",
+        "text": "Solaceon Town sits beside the ancient Solaceon Ruins. Talking with locals unlocks the Pokémon History app in your Pokétch. The direct route north on Route 210 is blocked by Psyducks at this stage, so continue via Route 215 to Veilstone instead."
+      },
+      {
+        "heading": "Veilstone City",
+        "text": "Veilstone City is a large modern city — the biggest on the east side of Sinnoh. The Veilstone Department Store's second floor gives you the Counter Pokétch app. A girl in the city gives you a Nasty Plot TM (TM63). Don't miss the Galactic Warehouse in the southeast of town — grunts there can be fought, and TM94 Fly is inside; Fly joins the Pokétch's Hidden Moves and becomes usable in the field once you earn the Cobble Badge."
+      },
+      {
+        "heading": "Veilstone Gym — Maylene",
+        "text": "Maylene's gym is a double-battle gym: she challenges you to 2v2 battles. The puzzle is pushing wall panels sideways to open the path. Maylene's team is Fighting-type — Meditite, Machoke and Lucario — so Flying, Psychic and Fairy attacks are strong choices, and Lucario's Steel typing resists many things; bring coverage. Victory earns the Cobble Badge and TM60 Drain Punch."
+      },
+      {
+        "heading": "After the badge",
+        "text": "With the Cobble Badge you can Fly from any Pokémon Center. Route 214 north of Veilstone leads toward Pastoria; alternatively go back through Hearthome and Route 212. A trainer near the Great Marsh entrance in Pastoria gives the Defog TM (TM97), usable after the next badge."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Solaceon visited, Route 215 detour taken, Fly TM collected in the Galactic Warehouse, Cobble Badge earned, TM60 Drain Punch collected. Optional: rematch Warehouse grunts and trainers with the Vs. Seeker."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "Continue to Pastoria City and its famous Great Marsh to face Crasher Wake — the fourth Gym Leader — in a water-themed gym."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/10-solaceon-veilstone-maylene",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/11-galactic-warehouse-pastoria-wake",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Pastoria City and Crater Wake",
+    "description": "Reach Pastoria City, hunt through the Great Marsh for the Fen Badge, and face a stronger rematch with Barry.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Travel to Pastoria City, earn the Fen Badge from Gym Leader Crasher Wake in the Pastoria Gym, and survive the mandatory rival rematch that follows."
+      },
+      {
+        "heading": "Getting to Pastoria",
+        "text": "From Veilstone take Route 214 and Route 213, or go back through Hearthome and Route 212 — either path reaches Pastoria City. Pastoria is a canal city built around water; stock up at its Poké Mart before the gym."
+      },
+      {
+        "heading": "Great Marsh",
+        "text": "North of Pastoria lies the Great Marsh, a huge wetland with unusual Pokémon. A trainer near the marsh entrance gives you the Defog TM (TM97) — Defog clears fog on later routes but only works in the field after you earn the Pastoria badge. Explore the marsh for rare finds; its contents can rotate."
+      },
+      {
+        "heading": "Pastoria Gym — Crasher Wake",
+        "text": "Crasher Wake's gym is Water-type and its puzzle uses coloured floor buttons that raise and lower platforms and water levels to open the path to him. Wake's team tops out around level 30 — bring your strongest six and Electric or Grass coverage. Victory earns the Fen Badge and TM55 Brine."
+      },
+      {
+        "heading": "Barry's rematch",
+        "text": "Immediately after Wake, Barry challenges you in Pastoria with an evolved, stronger team. This is your toughest rival fight so far — heal and enter with a full, leveled party."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Routes 213/214 or 212 taken, Defog TM collected, Great Marsh explored (optional), Fen Badge earned, TM55 Brine collected, Barry's Pastoria rematch beaten."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "With Defog now usable, head back north on Route 210 (using the Secret Medicine on the blocking Psyduck) through the fog to Celestic Town — Cynthia's grandmother lives there."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/11-galactic-warehouse-pastoria-wake",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Celestic Town and Fantina",
+    "description": "Cross foggy Route 210 to Celestic Town, claim Surf from Cynthia's grandmother, and take the Relic Badge in Hearthome's reopened gym.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "After Pastoria, Team Galactic activity sends you via Route 213 to Valor Lakefront and back north on Route 210. Clear the fog, reach Celestic Town, get the Surf TM from Cynthia's grandmother, then return to Hearthome City for the fifth badge."
+      },
+      {
+        "heading": "Route 210 north and Celestic Town",
+        "text": "A Galactic grunt blocks part of the route — defeat him and examine the ruins. Use the Secret Medicine on the Psyduck blocking the northern stretch of Route 210, then Defog through the heavy fog. Celestic Town is a small ancient town; a Galactic grunt lurks there too."
+      },
+      {
+        "heading": "Surf and Cynthia's grandmother",
+        "text": "Cynthia's grandmother lives in a house in Celestic Town. Talk to her and she gives you TM95 Surf. Surf joins the Hidden Moves app and becomes usable in the field only after you earn the Hearthome badge — but it opens huge areas, so prioritize it."
+      },
+      {
+        "heading": "Hearthome Gym — Fantina",
+        "text": "The Hearthome gym, closed earlier in the story, is now open. Fantina's challenge is an arithmetic quiz: each room has doors labelled with numbers and you must pick the correct one to advance — wrong answers loop you back. Fantina's team is Ghost-type: Drifblim, Gengar and Mismagius — Mismagius is a Shining Pearl exclusive, so Brilliant Diamond players will meet a different third Ghost. Victory earns the Relic Badge and TM65 Shadow Claw."
+      },
+      {
+        "heading": "Optional activities",
+        "text": "While in Hearthome, try the Super Contests at the Contest Hall — dress your Pokémon in Ponchos and contest attributes like Coolness, Beauty, Cutie, Smartness and Toughness for accessories and prizes. The Amity Square lets walking Pokémon appear for interaction."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Route 210 cleared with Secret Medicine and Defog, Celestic Town explored, Surf TM obtained, Relic Badge earned, TM65 Shadow Claw collected. Optional: Super Contests, Amity Square, Poké Radar chain-catching."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "Surf now works — cross the water west of Jubilife on Route 218 to reach Canalave City, home of Gym Leader Byron."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/12-celestic-town-hearthome-gym",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Canalave City, Byron and Lake Valor",
+    "description": "Surf to Canalave City, earn the Mine Badge from Byron, visit Iron Island for Riolu, and witness Saturn's attack at Lake Valor.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Cross the water west of Jubilife on Route 218 with Surf to reach Canalave City. Earn the Mine Badge from Byron, pick up the Move Deleter, optionally visit Iron Island for Riolu, and then head to Lake Valor for a major story event."
+      },
+      {
+        "heading": "Route 218 and Canalave City",
+        "text": "Route 218's long water crossing is only passable with Surf. Canalave City is a port town; a rival battle triggers near the central bridge when you arrive. The Move Deleter lives in a house near the Canalave Poké Mart — useful for managing movesets."
+      },
+      {
+        "heading": "Canalave Gym — Byron",
+        "text": "Byron's gym puzzle is riding moving platforms between floors while avoiding trainers. His team is Steel-type — Aron line and Steelix-style Pokémon — so Fighting and Ground moves are effective. Victory earns the Mine Badge and TM91 Flash Cannon, and unlocks Strength for field use (needed to push boulders on later routes)."
+      },
+      {
+        "heading": "Iron Island and Riolu",
+        "text": "Optional but recommended: take the sailor's ferry from the Canalave dock to Iron Island. Helping Riley there earns you a Riolu egg — Riolu evolves into Lucario, a powerful Fighting/Steel Pokémon and a great addition to any team. Iron Island also has a side event tied to the Heatran egg."
+      },
+      {
+        "heading": "Lake Valor — Azelf captured",
+        "text": "After Byron, head to Lake Valor. Commander Saturn waits in Valor Cavern surrounded by Galactic grunts. When you reach him, Team Galactic has already captured Azelf, one of Sinnoh's three lake guardian legends. You fight Saturn but are too late — Azelf is taken. This loss pushes the story toward Team Galactic's headquarters."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Route 218 crossed, Canalave explored, Mine Badge earned, TM91 Flash Cannon collected, Move Deleter found, Barry's Canalave battle done. Optional: Iron Island ferry, Riley's quest and Riolu egg, Heatran event."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "With Strength now usable, head north through Mount Coronet's upper routes to Snowpoint City — Gym Leader Candice's icy domain awaits."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/13-canalave-city-byron",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/14-lake-valor-snowpoint-candice",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Mount Coronet North and Snowpoint",
+    "description": "Cross the northern half of Mount Coronet, take the Icicle Badge from Candice, and find Uxie at Lake Acuity.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "After Lake Valor, traverse the northern section of Mount Coronet using Surf, Rock Smash and Defog to reach Route 216 and Route 217, then earn the Icicle Badge from Candice in Snowpoint City and visit Lake Acuity."
+      },
+      {
+        "heading": "Mount Coronet north",
+        "text": "The northern half of Mount Coronet requires HM moves: Surf across cave lakes, Rock Smash cracked walls and Defog through fog. The path exits onto Route 216, which leads north to Route 217. Stock up — the cave has strong wild Pokémon including Dratini lines and high-level encounters."
+      },
+      {
+        "heading": "Route 217 and Route 218 west",
+        "text": "On Route 217 a hiker's house hides TM100 Rock Climb behind it, and the hiker gives you an Icicle Plate — a held item that boosts Ice moves, useful against Candice. Rock Climb becomes usable in the field only after the Snowpoint badge."
+      },
+      {
+        "heading": "Snowpoint City and Lake Acuity",
+        "text": "Snowpoint City sits beside frozen Lake Acuity. The city is quiet — check the local houses and the lakefront. Uxie, the lake guardian who protects knowledge, appears at Lake Acuity during the story; it joins your party as you continue."
+      },
+      {
+        "heading": "Snowpoint Gym — Candice",
+        "text": "Candice's gym puzzle involves sliding on ice floors and smashing snowballs that block the path — bring a Pokémon that knows Rock Smash or simply slide carefully. Her team is Ice-type topped out around level 42 — Snover, Sneasel and Froslass-style Pokémon; Fire, Fighting, Rock and Steel attacks hit hard. Victory earns the Icicle Badge and TM72 Avalanche."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Mount Coronet north crossed, Route 216/217 explored, TM100 Rock Climb and Icicle Plate collected, Icicle Badge earned, TM72 Avalanche collected, Uxie met at Lake Acuity. Optional: catch Snorunt here and evolve it with a Dawn Stone later."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "With seven badges, fly to Veilstone City and infiltrate Team Galactic's headquarters beneath the Galactic Warehouse — the story's biggest confrontation."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/14-lake-valor-snowpoint-candice",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Team Galactic Headquarters",
+    "description": "Storm the Veilstone Galactic HQ, defeat Saturn and Cyrus, claim the Master Ball, and find Mesprit at Fullmoon Island.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Return to Veilstone City and enter Team Galactic's headquarters beneath the Galactic Warehouse. Collect the keys, defeat Commander Saturn and Boss Cyrus, and earn the Master Ball — then finish the lake guardian quest with Mesprit."
+      },
+      {
+        "heading": "Getting the keys",
+        "text": "After Candice, go to Lake Acuity, then Fly to Veilstone City. A Galactic grunt loiters outside the headquarters and leaves behind a Storage Key when defeated. The Storage Key opens a locked door inside the Galactic Warehouse where the Galactic Key waits; the Galactic Key opens the locked doors inside the headquarters proper."
+      },
+      {
+        "heading": "Inside the headquarters",
+        "text": "Fight through Galactic trainers floor by floor. Commander Saturn guards the upper levels with a Psychic/Steel team including Kadabra, Bronzor and Toxicroak — Dark and Ground coverage helps. Prepare potions and revives; this is one of the longest dungeon sequences in the game."
+      },
+      {
+        "heading": "Cyrus and the Master Ball",
+        "text": "At the top you face Boss Cyrus himself — a strong team featuring Murkrow, Golbat and a strong Normal-type ace in Shining Pearl. Defeating Cyrus ends Team Galactic's scheme in Sinnoh and rewards you with the Master Ball, the rarest Poké Ball in the game."
+      },
+      {
+        "heading": "Mesprit at Fullmoon Island",
+        "text": "The third lake guardian, Mesprit, is found at Fullmoon Island — reach Verdanturf Town via Route 221 and take the boat to the island during the story sequence. It joins your party alongside Uxie, while Azelf's absence is still felt — the guardians you rescued lead onward toward Spear Pillar."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Storage Key and Galactic Key obtained, Saturn defeated, Cyrus defeated, Master Ball received, Mesprit met at Fullmoon Island. Optional: explore every floor of the headquarters for items and rematchable grunts."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "With Team Galactic broken, climb Mount Coronet to its summit — Spear Pillar, where Palkia awaits in Shining Pearl."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/15-galactic-headquarters",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Spear Pillar and Palkia",
+    "description": "Reach the summit of Mount Coronet, survive the final Team Galactic battles and catch Palkia — Shining Pearl's version mascot.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Climb Mount Coronet's summit using Surf and Rock Climb to reach Spear Pillar. Fight the remaining Galactic commanders, face Cyrus one last time, and encounter Palkia — the Legendary Pokémon of space — which you can catch or defeat."
+      },
+      {
+        "heading": "The climb",
+        "text": "From the Hearthome side, cross Route 208 into Mount Coronet and work upward through the summit caves. Surf across underground lakes and Rock Climb up walls; stock up on Repels, Potions and Max Revives — wild Pokémon here are strong."
+      },
+      {
+        "heading": "Spear Pillar battles",
+        "text": "At the summit, Commanders Mars and Jupiter ambush you together in a double battle, followed by a rematch with Cyrus. Heal completely before each fight — these are high-level teams. Bring your strongest six with varied coverage."
+      },
+      {
+        "heading": "Palkia",
+        "text": "After the Cyrus fight, the Legendary Pokémon Palkia appears at Spear Pillar in Shining Pearl (Dialga appears instead in Brilliant Diamond). Palkia is the deity of space — catch it with a strong Poké Ball if you want it for your Pokédex, or defeat it to send it back. Either way the story continues."
+      },
+      {
+        "heading": "Lustrous Orb",
+        "text": "At the north end of Spear Pillar you pick up the Lustrous Orb in Shining Pearl (the Adamant Orb in Brilliant Diamond) — held items that boost the matching Legendary's power. Palkia holds the Lustrous Orb."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Mount Coronet summit reached, Mars/Jupiter double battle won, Cyrus rematch won, Palkia caught or defeated, Lustrous Orb collected. Optional: catch a high-level Dratini or other rare cave Pokémon on the way."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "Descend to Route 222 and head east to Sunyshore City — the final Gym Leader Volkner waits at the lighthouse for the Beacon Badge."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/16-spear-pillar-sunyshore-volkner",
+      "https://www.thegamer.com/pokemon-brilliant-diamond-shining-pearl-spear-pillar-dialga-palkia-guide/",
+      "https://diamondpearl.pokemon.com/en-us/story/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Sunyshore City and Volkner",
+    "description": "Reach Sunyshore, earn the eighth and final badge — the Beacon Badge — from Volkner at the lighthouse.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "From Spear Pillar descend to Route 222 and travel east to Sunyshore City. Volkner waits at the lighthouse in the southeast before you enter the Sunyshore Gym. Earning the Beacon Badge completes all eight Sinnoh badges."
+      },
+      {
+        "heading": "Route 222",
+        "text": "Route 222 connects the mountain summit to Sunyshore. A man on the route gives Fling TMs — collect them for your Move Tutor experiments later. Wild Pokémon here include version exclusives; Shining Pearl players may find Purugly on this stretch."
+      },
+      {
+        "heading": "Sunyshore City",
+        "text": "Sunyshore is Sinnoh's resort city on the coast. Before the gym, talk to Volkner at the lighthouse in the southeast — he challenges you to a battle there first. Stock up at the Poké Mart and heal your team; this is the last badge before the Pokémon League."
+      },
+      {
+        "heading": "Sunyshore Gym — Volkner",
+        "text": "Volkner's gym puzzle uses coloured spots that turn gears to move the walkways — study the mechanism and plan your route. His team is Electric-type topped out around level 49, with a Pikachu line and Electivire-style Pokémon — Ground-type attacks are super effective. Victory earns the Beacon Badge and TM57 Charge Beam."
+      },
+      {
+        "heading": "After the badge",
+        "text": "With all eight badges, Jasmine on the Sunyshore beach gives you TM99 Waterfall once Volkner is beaten. Beyond Sunyshore, Route 223 runs north with Surf and Waterfall to the cave entrance of Victory Road — the path to the Pokémon League."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Route 222 crossed, Fling TMs collected, Volkner's lighthouse battle done, Beacon Badge earned, TM57 Charge Beam collected, Jasmine's Waterfall TM received, all 8 badges complete."
+      },
+      {
+        "heading": "What unlocks next",
+        "text": "Take the north route through Victory Road's cave system to the Pokémon League — the Elite Four and Champion Cynthia await."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/16-spear-pillar-sunyshore-volkner",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/17-victory-road-pokemon-league",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Victory Road and the Pokémon League",
+    "description": "Battle through Victory Road, defeat the Elite Four and Champion Cynthia to become Sinnoh's Champion.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "With all eight badges, enter Victory Road from the north of Sunyshore via Route 223. Cross the cave gauntlet, challenge the Elite Four in order — Aaron, Bertha, Flint and Lucian — and finally face Champion Cynthia."
+      },
+      {
+        "heading": "Route 223 and Victory Road",
+        "text": "Route 223 requires Surf and Waterfall to reach the Victory Road entrance — a long cave with strong wild Pokémon and a few trainers. Stock up heavily on Potions, Full Restores and Revives before entering; the Elite Four will test everything."
+      },
+      {
+        "heading": "Barry's final challenge",
+        "text": "At the Pokémon League entrance, Barry challenges you one last time with his strongest team. Beat him to proceed — this is the last rival fight of the story."
+      },
+      {
+        "heading": "The Elite Four",
+        "text": "The Elite Four fight in this order: Aaron (Bug), Bertha (Rock), Flint (Fire) and Lucian (Psychic) — Lucian is notably strong, so save your best counters for him. Each member fields a full six-Pokémon team; bring type coverage for every matchup."
+      },
+      {
+        "heading": "Champion Cynthia",
+        "text": "Cynthia, Sinnoh's Champion and the girl you met in Eterna City, waits in the castle with a team topping out around level 66. She is the hardest trainer in the game — her Garchomp alone demands serious preparation. Use your whole party, items and strategy. Victory earns the Champion title and enters your name in the Hall of Fame."
+      },
+      {
+        "heading": "After the credits",
+        "text": "The main story ends here. The game continues with the National Pokédex, Ramanas Park, the Battle Tower and many rematches — covered in the next chapter."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Victory Road crossed, Barry's League battle won, all four Elite Four defeated, Cynthia defeated, Hall of Fame recorded."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/17-victory-road-pokemon-league",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Post-Game: National Dex, Ramanas Park and Beyond",
+    "description": "Complete the National Pokédex, unlock Ramanas Park, Turnback Cave and the Battle Tower, and revisit every gym and the Elite Four.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "After the Hall of Fame the game opens up completely: complete the National Pokédex by seeing every Sinnoh Pokédex Pokémon, unlock Ramanas Park for Legendary hunts, explore the Battle Zone and Turnback Cave for Giratina, and take on endless rematches."
+      },
+      {
+        "heading": "National Pokédex",
+        "text": "The National Pokédex unlocks once you have seen (not necessarily caught) every Pokémon in the Sinnoh Pokédex. It gates several post-game features and makes the Grand Underground spawn rarer Pokémon, including past-generation starters."
+      },
+      {
+        "heading": "Ramanas Park",
+        "text": "Ramanas Park sits at the end of Route 221 and requires the National Pokédex, your Champion title and the game's day-one update. It is reached via Mirage Island — find it with the Poké Radar, enter the Pokémon Mansion and descend to the park. Mysterious Shards dug up in the Grand Underground are exchanged for Slates that summon Legendary and Mythical Pokémon for battle; the Discovery Slate summons the Regi trio. In Shining Pearl the version-exclusive legends here are Articuno, Zapdos, Moltres and Lugia."
+      },
+      {
+        "heading": "Turnback Cave — Giratina",
+        "text": "Unlike the original Diamond and Pearl, Shining Pearl has no Distortion World: Giratina is post-game only, found deep in Turnback Cave at the end of Spring Path east of Route 214. The cave is a foggy maze — use Defog, find three pillar rooms within about 30 rooms, and the room after the third pillar holds Giratina."
+      },
+      {
+        "heading": "Battle Tower and Battle Zone",
+        "text": "Take the ship from Snowpoint City to the Battle Zone/Fight Area. The Battle Tower there offers single-player battle challenges. A fisherman by the Route 225 gate gives you the Super Rod; the National Pokédex is needed to continue to Route 225."
+      },
+      {
+        "heading": "Grand Underground post-game",
+        "text": "The Grand Underground grows richer after the League: new cavern areas open, rare Pokémon appear, Diglett and Dugtrio leave Glossy Stones, you can build and decorate Secret Bases, and online features let you visit other players' bases. Mass Outbreaks via the Poké Radar bring daily swarms of one species."
+      },
+      {
+        "heading": "Rematches and version exclusives",
+        "text": "All eight Gym Leaders offer stronger six-Pokémon rematch teams, and the Elite Four and Cynthia have two harder sets each. Barry has an optional rematch at the Fight Area. Shining Pearl version-exclusive Pokémon to seek include Glameow/Purugly, the Shieldon line, Misdreavus/Mismagius and the birds Articuno, Zapdos and Moltres plus Lugia — trade with Brilliant Diamond players for the rest."
+      },
+      {
+        "heading": "Checklist",
+        "text": "National Pokédex goal set, Ramanas Park unlocked and slates earned, Turnback Cave solved for Giratina, Battle Tower challenges attempted, Super Rod obtained, rematches done. Completionists: finish the Pokédex, master Super Contests and decorate a Secret Base."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/18-after-the-hall-of-fame",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/grandunderground.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Turnback_Cave",
+      "https://www.polygon.com/pokemon-brilliant-diamond-shining-pearl-guide/22783614/version-exclusives-list-dialga-palkia-legendary/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

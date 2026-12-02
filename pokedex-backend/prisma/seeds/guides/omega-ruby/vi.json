@@ -1,0 +1,649 @@
+[
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Chương 1: Chuyển đến Littleroot Town và chọn Pokémon khởi đầu",
+    "description": "Nhập học tại Littleroot Town, giải cứu Giáo sư Birch trên Route 101, chọn Treecko, Torchic hoặc Mudkip và vượt qua Petalburg Woods.",
+    "sections": [
+      {
+        "heading": "Ngày đầu tiên ở Littleroot Town",
+        "text": "Pokémon Omega Ruby mở đầu bằng cảnh bạn chuyển đến sống tại Littleroot Town thuộc vùng Hoenn. Bạn chọn đóng vai Brendan hoặc May, còn hàng xóm kiêm đối thủ thuở nhỏ là người còn lại. Phòng thí nghiệm của Giáo sư Birch nằm phía nam thị trấn, nhưng bản thân ông đang đi bắt Pokémon trên Route 101."
+      },
+      {
+        "heading": "Giải cứu Birch và chọn Pokémon khởi đầu",
+        "text": "Đi về phía bắc trên Route 101 (Littleroot Path), bạn thấy Birch đang bị một Pokémon hoang dã đuổi theo trong lúc ông cố bắt nó. Ông đưa bạn ba quả Poké Ball và bảo chọn một: Treecko (Hệ Cỏ), Torchic (Hệ Lửa) hoặc Mudkip (Hệ Nước), mỗi con cấp 5. Lựa chọn này cố định cho cả file save. Hãy dùng Pokémon khởi đầu đánh bại con hoang dã tấn công, sau đó Birch đưa bạn về phòng thí nghiệm."
+      },
+      {
+        "heading": "Oldale Town và trận đấu đầu tiên với đối thủ",
+        "text": "Nói chuyện với nhân viên cửa hàng ở Oldale Town; cô ấy giải thích về Cửa hàng Pokémon và Trung tâm Pokémon, đồng thời tặng bạn 10 Bình HP. Tiếp tục đến Route 103, nơi đối thủ của bạn — người đã chọn con khắc chế con bạn — thách đấu bằng một Pokémon duy nhất. Vì chỉ có một con, hãy tránh dùng chiêu cùng hệ với con khởi đầu của bạn và tận dụng điểm yếu của nó. Thắng xong quay lại phòng thí nghiệm của Birch để nhận Pokédex và Poké Ball."
+      },
+      {
+        "heading": "Route 102 và Petalburg City",
+        "text": "Từ Oldale Town, đi theo Route 102 về phía tây đến Petalburg City — quê hương của bố bạn, nơi có nhà thi đấu của Norman. Wally, người bạn của bạn, đang cố bắt một con Ralts và nhờ sự giúp đỡ; việc chiến đấu và bắt Pokémon lúc này giúp ghi dữ liệu vào Pokédex."
+      },
+      {
+        "heading": "Petalburg Woods và Exp. Share",
+        "text": "Petalburg Woods nối Petalburg City với Rustboro City. Một thuộc hạ của Team Magma (Team Aqua trong Alpha Sapphire) phục kích một nhà nghiên cứu Devon và cướp tài liệu của ông. Đánh bại thuộc hạ đó, nhà nghiên cứu sẽ tặng bạn Exp. Share — bật nó trong mục Key Items để Pokémon đi đầu nhận kinh nghiệm kể cả khi không ra trận."
+      },
+      {
+        "heading": "Route 104 đến Rustboro",
+        "text": "Từ Petalburg City đi lên phía bắc theo Route 104 — con đường có cửa hàng hoa, bụi quả mọng và nhiều trainer. Route này dẫn thẳng vào Rustboro City, nơi chờ huy hiệu đầu tiên của bạn. Trước khi đi, nên mua sẵn Bình HP và Poké Ball ở các cửa hàng ở Petalburg hoặc Rustboro và cày cho Pokémon khởi đầu lên vài cấp."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Bạn cần có: một Pokémon khởi đầu cấp 5, Pokédex và Poké Ball từ Birch, 10 Bình HP từ nhân viên Oldale, Exp. Share, và Ralts của Wally trong đội. Có thể ghé thêm cỏ cao trên Route 102 và 104 để ghi thêm loài trước khi lên phía bắc đến Rustboro."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/01-littleroot-town-route-101-route-103/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/02-route-102-petalburg-city-petalburg-woods/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Chương 2: Huy hiệu Đá của Roxanne và vụ cướp linh kiện Devon",
+    "description": "Học Cut ở Rustboro City, đánh bại Roxanne để lấy Stone Badge, rồi đuổi theo thuộc hạ Team Magma qua Rusturf Tunnel để lấy lại linh kiện Devon bị cướp.",
+    "sections": [
+      {
+        "heading": "Đến Rustboro City",
+        "text": "Rustboro City là thị trấn nhỏ xây quanh tập đoàn nghiên cứu Pokédex của Devon Corporation. Đối thủ của bạn sẽ gặp bạn ở Cửa hàng Pokémon sớm; nghe theo lời khuyên và đến căn nhà ngay bên trái Trung tâm Pokémon, nơi người đàn ông bên trong tặng bạn HM01 Cut."
+      },
+      {
+        "heading": "Chuẩn bị cho Roxanne",
+        "text": "Nhà thi đấu của Roxanne chuyên hệ Đá, nên các chiêu Hệ Nước, Cỏ, Đấu, Đất và Thép gây sát thương siêu hiệu quả. Cửa hàng Pokémon ở Rustboro bán TM54 False Swipe — rất hữu ích để làm suy yếu Pokémon hoang dã mà không đánh gục. Giáo viên ở Trainers' School gần đó tặng một Quick Claw, vật phẩm cầm tay rất đáng dùng."
+      },
+      {
+        "heading": "Đánh bại Roxanne",
+        "text": "Đánh bại các trainer trong nhà thi đấu để gặp Roxanne. Đội của bà xoay quanh Geodude và Nosepass, cả hai đều thuần hệ Đá và yếu trước Nước, Cỏ, Đấu, Đất và Thép. Đánh bại bà sẽ nhận Stone Badge và TM39 Rock Tomb. Từ đây bạn có thể dùng Cut ngoài thực địa để phá cây nhỏ chặn đường."
+      },
+      {
+        "heading": "Vụ cướp linh kiện Devon",
+        "text": "Ngay sau trận nhà thi đấu, một thuộc hạ Team Magma cướp lô linh kiện Devon và chạy về phía đông vào Rusturf Tunnel, bắt cả Peeko của ông Briney theo. Đuổi theo vào Rusturf Tunnel trên Route 116 và đánh bại thuộc hạ đó để lấy lại linh kiện và Peeko."
+      },
+      {
+        "heading": "Phần thưởng ở Rustboro",
+        "text": "Quay lại Devon Corporation ở Rustboro: nhà nghiên cứu Devon tặng bạn một Great Ball, còn ông Stone đưa cho bạn lá thư gửi Steven ở Dewford Town — tấm vé đến huy hiệu thứ hai. Ngoài ra, nhớ Darrell — cậu bé trong căn nhà ngay phía đông nhà thi đấu — sẽ đổi Makuhita của cậu lấy một con Slakoth của bạn; Slakoth có thể bắt trong Petalburg Woods."
+      },
+      {
+        "heading": "Mốc kiểm tra và điều mở khóa tiếp theo",
+        "text": "Bạn hiện có Stone Badge, HM01 Cut, một Great Ball, TM39 Rock Tomb và lá thư gửi Steven. Có thể luyện thêm ở cỏ Route 115 và 116 phía đông Rustboro trước khi đi Dewford Town bằng thuyền từ Petalburg City."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/03-rustboro-city-roxanne-rusturf-tunnel/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Chương 3: Qua biển đến Dewford Town để lấy Knuckle Badge",
+    "description": "Đi phà của ông Briney đến Dewford Town, nhận Old Rod và đánh bại nhà thi đấu hệ Đấu của Brawly để lấy Knuckle Badge.",
+    "sections": [
+      {
+        "heading": "Chuyến phà đến Dewford Town",
+        "text": "Sau khi trả lại linh kiện Devon, nói chuyện với ông Briney ở bến tàu Petalburg City. Ông chở bạn qua biển đến Dewford Town — thị trấn cảng nơi chờ huy hiệu thứ hai. Toàn bộ đoạn Route 109 được bỏ qua nhờ chuyến phà."
+      },
+      {
+        "heading": "Đồ miễn phí ở Dewford Town",
+        "text": "Ngư dân đứng cạnh nhà thi đấu trong Dewford Town tặng bạn Old Rod, cho phép câu các Pokémon hệ Nước nhất định ở vũng nước lấp lánh. Dewford Town cũng có Cửa hàng Pokémon và Trung tâm Pokémon để tiếp tế."
+      },
+      {
+        "heading": "Đánh bại Brawly",
+        "text": "Nhà thi đấu Dewford Town là của Brawly, chuyên hệ Đấu. Bạn phải đánh bại các trainer bên trong trước khi gặp ông ấy. Chiêu hệ Bay, Siêu và Tiên gây sát thương siêu hiệu quả lên hệ Đấu — một con chim hệ Bay hoặc Pokémon hệ Siêu sẽ tỏa sáng; giai đoạn đầu, chỉ cần đánh trung lập cũng thắng được vì đội của Brawly không lớn. Đánh bại ông ấy nhận Knuckle Badge và TM08 Bulk Up."
+      },
+      {
+        "heading": "Granite Cave và lá thư gửi Steven",
+        "text": "Ra khỏi nhà thi đấu, đi vào Granite Cave ở phía đông thị trấn qua Route 107. Ngay tầng 1 bạn có thể đưa lá thư của ông Stone cho Steven; ông ấy thưởng bạn TM51 Steel Wing. Một người đi bộ đường dài gần lối vào hang cũng tặng TM70 Flash. Các tầng sâu hơn của hang cần Mach Bike — thứ bạn sẽ có ở Mauville City — nên chuyến này chỉ dừng ở tầng 1."
+      },
+      {
+        "heading": "Quay về và luyện tập tùy chọn",
+        "text": "Ông Briney sẽ chở bạn về Petalburg City bất cứ khi nào bạn nói chuyện với ông. Cỏ trên Route 107 và 108 quanh Dewford có loài khác với phía tây Hoenn, hữu ích để lên cấp trước khi đến Slateport. Giữ Old Rod: nó sẽ là cần câu chính cho đến khi có Good Rod và Super Rod."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Số huy hiệu: 2 (Đá, Khớp). Vật phẩm chính: Old Rod. TM mới: TM08 Bulk Up, TM51 Steel Wing, TM70 Flash. Điểm đến lớn tiếp theo là Slateport City qua Route 108, nơi bạn hoàn tất việc giao linh kiện Devon tại Bảo tàng Hải dương."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/04-dewford-town-granite-cave-slateport-city/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Chương 4: Giao hàng ở Slateport, huy hiệu Dynamo của Wattson và tiệm xe đạp",
+    "description": "Giao linh kiện Devon tại Bảo tàng Hải dương ở Slateport, chọn xe đạp ở Mauville City và đánh bại Wattson để lấy Dynamo Badge.",
+    "sections": [
+      {
+        "heading": "Hoàn tất giao hàng Devon Parts",
+        "text": "Từ Dewford Town đi theo Route 108 và 109 lên phía bắc đến Slateport City. Tại Bảo tàng Hải dương, đưa linh kiện Devon cho Thuyền trưởng Stern để hoàn tất — nhưng thuộc hạ Team Magma (Team Aqua trong Alpha Sapphire) tấn công ngay lúc giao hàng. Đánh bại họ và một thuộc hạ ở tầng trệt bảo tàng sẽ tặng bạn TM46 Thief."
+      },
+      {
+        "heading": "Route 110 và Dowsing Machine",
+        "text": "Đối thủ của bạn đợi bạn ở phía bắc chỗ Youngster Timmy trên Route 110 và thách đấu; thắng sẽ nhận Dowsing Machine — công cụ chỉ hướng đến vật phẩm ẩn dưới đất. Đoạn Seaside Cycling Road trên Route 110 cần Bicycle nên để dành cho sau."
+      },
+      {
+        "heading": "Ralts của Wally và Rock Smash",
+        "text": "Đến Mauville City — thành phố sa mạc trên Route 111. Trên đường đến nhà thi đấu, Wally thách đấu bạn bằng Ralts của cậu; bạn có thể từ chối, nhưng HM06 Rock Smash chỉ nhận được sau khi thắng. Chú của Wally sau đó tặng bạn HM06 Rock Smash, dùng được ngoài thực địa khi đã có huy hiệu của Wattson."
+      },
+      {
+        "heading": "Chọn xe đạp",
+        "text": "Tiệm xe đạp ở Mauville cho bạn chọn giữa Mach Bike (nhanh trên đường bằng) và Acro Bike (leo được dốc dựng đứng). Bạn có thể đổi loại bất cứ lúc nào bằng cách nói chuyện lại với tiệm — rất cần thiết cho Jagged Pass về sau."
+      },
+      {
+        "heading": "Đánh bại Wattson",
+        "text": "Nhà thi đấu của Wattson chuyên hệ Điện, nên chiêu hệ Đất gây sát thương lớn và Pokémon hệ Đất miễn nhiễm đòn tấn công của ông ấy. Đội của ông gồm Magnemite, Voltorb và Magneton; hệ Lửa cũng hiệu quả. Đánh bại Wattson nhận Dynamo Badge và TM72 Volt Switch, đồng thời mở khóa Rock Smash ngoài thực địa."
+      },
+      {
+        "heading": "Vật phẩm mới ở Mauville",
+        "text": "Crooner's Cafe bán TM48 Round, còn Cửa hàng Pokémon có TM58 Sky Drop. Các tầng dưới của Granite Cave giờ đã mở với Mach Bike, chứa encounter mạnh hơn cùng Pokémon độc quyền phiên bản — Mawile xuất hiện ở đây trong Omega Ruby."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Huy hiệu: 3 (Đá, Khớp, Dynamo). HM hiện có: Cut, Rock Smash (đã dùng ngoài thực địa). Vật phẩm chính: Dowsing Machine. Đã có xe đạp. Tiếp theo: Route 111 phía bắc qua cổng sa mạc — dùng Rock Smash phá tảng đá, nhưng sa mạc bị bão cát chặn phải đợi đến khi có Heat Badge."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/04-dewford-town-granite-cave-slateport-city/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/05-mauville-city-wattson/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Chương 5: Bị đè bẹp ở Mt. Chimney — Maxie và Heat Badge",
+    "description": "Xuyên qua Route 111, giải cứu Giáo sư Cozmo ở Meteor Falls, đi cáp treo đánh bại Maxie, rồi nhận Heat Badge của Flannery ở Lavaridge Town.",
+    "sections": [
+      {
+        "heading": "Đi lên phía bắc từ Mauville",
+        "text": "Dùng Rock Smash trên Route 111 để phá các tảng đá chặn đường phía bắc. Sa mạc phía sau tạm thời bị bão cát phong tỏa nên hãy đi vòng sang Route 112. Ở đó đối thủ hoặc hàng xóm của bạn sẽ hồi phục đội hình và tặng HM04 Strength — chỉ dùng ngoài thực địa sau khi có Heat Badge."
+      },
+      {
+        "heading": "Route 111 phía bắc, Route 113 và Fallarbor Town",
+        "text": "Trên đoạn Route 111 phía bắc, Aarune giải thích về Secret Base và tặng bạn TM94 Secret Power. Ở Fallarbor Town bạn biết Giáo sư Cozmo bị Team Magma bắt cóc vì mảnh thiên thạch — đối thủ dẫn đường theo dấu bọn chúng. Chủ Glass Workshop trên Route 113 tặng bạn Soot Sack để bắt Pokémon hoang dã."
+      },
+      {
+        "heading": "Trận đấu đồng đội ở Meteor Falls",
+        "text": "Trên Route 114, cậu bé ở cửa nhà Fossil Maniac tặng TM28 Dig và một người đàn ông phía tây tặng TM05 Roar. Bên trong Meteor Falls bạn chiến đấu cùng đối thủ trong một trận tag battle chống Admin Tabitha của Team Magma (Mightyena và Numel trong Omega Ruby). Giải cứu Cozmo xong, quay lại Fallarbor ông ấy tặng TM23 Smack Down."
+      },
+      {
+        "heading": "Cáp treo Mt. Chimney",
+        "text": "Sau khi dọn xong Meteor Falls, cáp treo trên Route 112 mở. Lên đỉnh và đánh Tabitha lần nữa, rồi đến thủ lĩnh Maxie — Mightyena, Golbat và Camerupt. Maxie bị gọi đi Mt. Pyre giữa cuộc đối đầu và bạn nhận được Meteorite, vật phẩm quan trọng cho về sau."
+      },
+      {
+        "heading": "Jagged Pass và Lavaridge Town",
+        "text": "Đi xuống các bậc một chiều của Jagged Pass về phía nam đến Lavaridge Town; cần Acro Bike để leo ngược lại nên hãy đổi xe ở Mauville nếu định quay về. Một bà cụ tặng bạn một Quả trứng Pokémon — hãy để trống một ô trong đội. Một võ sĩ Black Belt ngoài cửa hàng tặng TM75 Swords Dance và người bán thảo dược tặng Charcoal."
+      },
+      {
+        "heading": "Flannery và Heat Badge",
+        "text": "Nhà thi đấu Lavaridge Town là của Flannery, chuyên hệ Lửa; chiêu hệ Nước, Đất và Đá rất hữu ích. Đánh bại bà nhận Heat Badge và TM50 Overheat, mở khóa Strength ngoài thực địa. Đối thủ sau đó tặng bạn Go-Goggles và cùng bạn đến Petalburg City để đối mặt bố bạn — Norman."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Huy hiệu: 4 (Đá, Khớp, Dynamo, Nhiệt). HM: Cut, Rock Smash, Strength. Vật phẩm chính mới: Meteorite, Soot Sack, Go-Goggles. Sa mạc trên Route 111 giờ đã đi được. Tùy chọn: Solrock là Pokémon độc quyền Omega Ruby gặp ở Meteor Falls."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/06-route-111-fallarbor-town-meteor-falls/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/07-mt-chimney-jagged-pass-lavaridge-flannery/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Chương 6: Balance Badge của Norman và HM03 Surf",
+    "description": "Quay lại Petalburg City đánh bại bố bạn Norman, nhận Surf, cứu Pokémon Eon trên Southern Island và đoạt lại Viện nghiên cứu thời tiết.",
+    "sections": [
+      {
+        "heading": "Đối mặt bố bạn",
+        "text": "Cùng đối thủ đồng hành, quay lại Petalburg City và vào nhà thi đấu. Bạn phải đánh bại các trainer bên trong trước khi gặp Norman, người có đội xoay quanh Slaking và Vigoroth — nhớ Slaking có đặc tính Truant nên chỉ hành động cách lượt. Đánh bại Norman nhận Balance Badge và TM67 Retaliate."
+      },
+      {
+        "heading": "HM03 Surf",
+        "text": "Bên ngoài nhà thi đấu, Wally và một người thân tặng bạn HM03 Surf, dùng được ngoài thực địa khi đã có Balance Badge. Surf mở khóa Route 118, Route 119 và vô số tuyến biển khắp Hoenn."
+      },
+      {
+        "heading": "Southern Island và Mega Bracelet",
+        "text": "Surf về phía đông qua Route 118 thì Steven chặn bạn lại: một con Latios hoảng sợ (Pokémon Eon của Omega Ruby; là Latias trong Alpha Sapphire) cần giúp đỡ. Steven dẫn hai người bay đến Southern Island, nơi Admin Courtney của Team Magma cùng một thuộc hạ đang giam giữ Latias trong trận multi battle. Đánh bại họ và Latios gia nhập đội hình mang theo Latiosite; Steven tặng bạn Mega Bracelet — thiết bị Mega Tiến hóa đầu tiên."
+      },
+      {
+        "heading": "Đoạt lại Viện nghiên cứu thời tiết",
+        "text": "Trên Route 119, thuộc hạ Team Magma chiếm giữ Viện nghiên cứu thời tiết. Đánh bại họ rồi đến Admin Courtney, người dùng một con Camerupt. Một nhà nghiên cứu tặng bạn Castform và một nhà khoa học tặng Rocky Helmet."
+      },
+      {
+        "heading": "Trận đấu với đối thủ và HM02 Fly",
+        "text": "Sau khi dọn viện nghiên cứu, đối thủ thách đấu bạn trên Route 119 bằng đội mạnh nhất từ trước đến nay. Thắng sẽ nhận HM02 Fly — dùng được ngoài thực địa khi đã có Feather Badge, thứ bạn sẽ lấy ở Fortree City."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Huy hiệu: 5 (Đá, Khớp, Dynamo, Nhiệt, Cân bằng). HM: Cut, Rock Smash, Strength, Surf, Fly (chờ huy hiệu). Vật phẩm chính mới: Mega Bracelet, Go-Goggles. Latios vào đội kèm Latiosite. Điểm đến tiếp: Fortree City trên Route 120, nơi một con Kecleon vô hình chặn nhà thi đấu cho đến khi Steven đưa Devon Scope."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/08-petalburg-gym-norman-southern-island-route-119/",
+      "https://bulbapedia.bulbagarden.net/wiki/Southern_Island"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Chương 7: Devon Scope, Mega Stone và Feather Badge của Winona",
+    "description": "Gặp Steven trên Route 120 để nhận Devon Scope và Mega Stone của Pokémon khởi đầu, rồi đánh bại đội toàn hệ Bay của Winona ở Fortree City.",
+    "sections": [
+      {
+        "heading": "Kecleon vô hình",
+        "text": "Đến Fortree City — thành phố cây trên Route 120 (bay hoặc đi bộ đều được). Nhà thi đấu Fortree dường như bị một con Kecleon vô hình chặn; không có Devon Scope bạn không thể nhìn hay vượt qua nó. Steven đi về phía đông Route 120 để giúp."
+      },
+      {
+        "heading": "Devon Scope và Mega Stone đầu tiên",
+        "text": "Trên Route 120 Steven cho bạn thấy một con Kecleon hữu hình và tặng Devon Scope để xuyên qua ảo ảnh. Ông ấy cũng đưa Mega Stone tương ứng với Pokémon khởi đầu của bạn: Sceptilite cho Treecko, Blazikenite cho Torchic, hoặc Swampertite cho Mudkip. Pokémon tiến hóa cuối của nhánh khởi đầu giờ đã có thể Mega Tiến hóa trong trận đấu qua Mega Bracelet."
+      },
+      {
+        "heading": "Đánh bại Winona",
+        "text": "Nhà thi đấu Fortree City là đội toàn hệ Bay của Winona: Swellow, Pelipper, Skarmory và Altaria. Chiêu hệ Điện và Băng cực kỳ hiệu quả, còn hệ Đá khắc chế gần hết đội. Đánh bại Winona nhận Feather Badge và TM19 Roost — và giờ HM02 Fly đã dùng được ngoài thực địa."
+      },
+      {
+        "heading": "TM10 Hidden Power",
+        "text": "Ở Fortree City, một bà cụ trong nhà cây chơi trò đoán với bạn; thắng sẽ tặng TM10 Hidden Power — TM có hệ thay đổi theo Pokémon của bạn."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Huy hiệu: 6 (Đá, Khớp, Dynamo, Nhiệt, Cân bằng, Lông vũ). HM dùng ngoài thực địa: Cut, Rock Smash, Strength, Surf, Fly. Mega Tiến hóa đã mở cho nhánh khởi đầu. Tiếp theo: Route 121 phía đông đến Mt. Pyre, nơi Team Magma nhắm đến một quả cầu, rồi vụ trộm tàu ngầm ở bến Slateport."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/09-fortree-city-route-120-winona/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Chương 8: Đột kích căn cứ Magma Hideout và Mind Badge của Tate & Liza",
+    "description": "Leo Mt. Pyre, đuổi theo tàu ngầm bị trộm đến Lilycove City, đánh chiếm căn cứ mê cung warp-tile của Team Magma để lấy Master Ball, rồi đánh bại Tate & Liza ở Mossdeep City.",
+    "sections": [
+      {
+        "heading": "Mt. Pyre và quả cầu",
+        "text": "Từ Fortree City đi về phía đông theo Route 121 hướng đến Mt. Pyre; Route 122 là tuyến biển ngắn chỉ đi được bằng Surf nằm phía nam nó. Ở tầng 1 một bà cụ tặng Cleanse Tag. Leo lên tầng 3, rẽ hành lang phía nam ra lối ngoài trời và đi theo con đường đó lên đỉnh — dùng Dowsing Machine tìm vật phẩm ẩn gần đỉnh."
+      },
+      {
+        "heading": "Trận đấu trên đỉnh",
+        "text": "Trên đỉnh núi, thuộc hạ Team Magma chặn bạn; thủ lĩnh lấy một quả cầu rồi bỏ chạy còn Admin Courtney ở lại chiến đấu với một con Camerupt (cấp 38 trong Omega Ruby). Sau đó các trưởng lão trao cho bạn quả cầu còn lại."
+      },
+      {
+        "heading": "Vụ trộm tàu ngầm",
+        "text": "Bay về Slateport. Gần lối vào Route 110, Team Magma trộm tàu ngầm; hai thuộc hạ tấn công bạn, và sau trận đánh Thuyền trưởng Stern chở bạn đến Lilycove City — thị trấn cảng bên kia biển."
+      },
+      {
+        "heading": "Trận đấu đối thủ và nửa bắc Lilycove",
+        "text": "Ở cầu thang phía bắc Trung tâm Pokémon Lilycove, đối thủ thách đấu bạn bằng đội mạnh nhất từ trước đến nay (khoảng cấp 37, Pokémon cuối gần cấp 39). Thắng sẽ mở nửa bắc thị trấn, gồm cửa hàng bách hóa và Move Deleter. Cho một con Altaria xem với người đàn ông trong căn nhà phía đông Trung tâm Pokémon để nhận Altarianite."
+      },
+      {
+        "heading": "Mê cung căn cứ và Master Ball",
+        "text": "Surf về phía đông bắc từ bãi biển Lilycove vào vịnh nhỏ để vào căn cứ của Team Magma — mê cung warp-tile. Gần cuối đường có một đám 5 thuộc hạ dùng Poochyena cấp 18 tấn công. Admin chờ ở cuối; thủ lĩnh trốn bằng tàu ngầm. Trước trận đánh admin, lấy Master Ball trong phòng thủ lĩnh — hai quả bóng bên cạnh là Electrode hoang dã. TM97 Dark Pulse cũng nằm trong căn cứ. Đánh bại Courtney (Camerupt, cấp 39) sẽ dọn đường."
+      },
+      {
+        "heading": "Route 124 đến Mossdeep City",
+        "text": "Rời căn cứ và Surf về phía đông dọc Route 124 vào Mossdeep City. Trong cửa hàng, một cô gái tặng TM60 Quash; nhà một ngư dân tặng Super Rod; và một thủy thủ trên tầng 1 Space Center tặng Sun Stone."
+      },
+      {
+        "heading": "Tate & Liza và HM07 Dive",
+        "text": "Nhà thi đấu Mossdeep City là trận double với hai anh em Tate và Liza dùng Lunatone và Solrock — chiêu hệ Bóng tối, Ma, Sâu bọ và Thép rất hiệu quả. Đánh bại họ nhận Mind Badge và TM04 Calm Mind. Sau đó một vụ náo động gần Route 128 kéo Steven đi; tại nhà ông ấy, ông tặng bạn HM07 Dive và Devon Scuba Gear."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Huy hiệu: 7 (thiếu Rain). HM: Cut, Rock Smash, Strength, Surf, Fly, Dive (Dive dùng được với Mind Badge). Đã có Master Ball. Tiếp theo: Route 127/128 xuống phía nam đến Seafloor Cavern — cao trào của game đang đến gần."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/10-mt-pyre-slateport-harbor-lilycove-city/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/11-lilycove-hideout-mossdeep-city-tate-and-liza/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Chương 9: Primal Groudon thức tỉnh và Rain Badge của Wallace",
+    "description": "Lặn xuống Seafloor Cavern, đánh bại Maxie lần cuối, chiến đấu với Primal Groudon trong Cave of Origin, nhận Rain Badge ở Sootopolis và nâng cấp Pokédex Quốc gia.",
+    "sections": [
+      {
+        "heading": "Vào Seafloor Cavern",
+        "text": "Từ Mossdeep City đi Route 127 xuống phía nam đến Route 128 và dùng HM07 Dive vào vùng nước tối quanh hòn đảo hình vòng để vào Seafloor Cavern. Dowsing Machine không hoạt động dưới nước nên hãy dựa vào bản đồ."
+      },
+      {
+        "heading": "Hành trình xuống hang",
+        "text": "Đẩy các tảng đá và đi theo dòng hải lưu để lặn xuống. TM55 Scald nằm trên một hòn đảo nhỏ và TM26 Earthquake được tìm thấy trước đoạn lặn cuối. Hãy chuẩn bị đầy đủ Bình HP và vật phẩm hồi phục — đây là khu vực bắt buộc khó nhất của game."
+      },
+      {
+        "heading": "Trận cuối với Maxie",
+        "text": "Trong phòng cuối bạn đối đầu Maxie lần cuối: Mightyena, Weezing, Crobat và Camerupt cầm Cameruptite — Mega Tiến hóa giữa trận. Mega Camerupt vẫn là hệ Lửa/Đất nên chiêu hệ Nước mạnh vẫn gây sát thương gấp bốn lần."
+      },
+      {
+        "heading": "Primal Groudon và Cave of Origin",
+        "text": "Sau khi Maxie ngã, Groudon thức tỉnh và tự động Primal Revert, phủ bóng khô hạn lên toàn Hoenn. Đi ngược lên Route 127, rồi sang tây bắc đến Route 126; Surf đến phía nam miệng núi lửa trung tâm, Dive và trồi lên trong Sootopolis City. Trước Cave of Origin bạn được tặng Magma Suit (Alpha Sapphire là Aqua Suit). Đi xuống đáy — hãy lưu game trước vì có cửa quay lại lối ra nếu chưa sẵn sàng. Chiến đấu và bắt Primal Groudon cấp 45; sau đó bạn nhận quả cầu dùng cho Primal Reversion và Steven tặng Eon Flute. Thời tiết trở lại bình thường."
+      },
+      {
+        "heading": "Nhà thi đấu băng của Wallace",
+        "text": "Surf đến đảo trung tâm Sootopolis City để vào nhà thi đấu. Bước lên từng ô băng và đánh các trainer; trượt khỏi ô sẽ rơi xuống tầng dưới nên phải đi hết mọi ô. Đánh bại Wallace nhận Rain Badge và HM05 Waterfall — đủ cả tám huy hiệu."
+      },
+      {
+        "heading": "Nâng cấp Pokédex Quốc gia",
+        "text": "Sau sự kiện Cave of Origin, bay về Littleroot Town và nói chuyện với Giáo sư Birch để nâng cấp lên National Pokédex, mở rộng phạm vi tìm kiếm sang mọi vùng."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Đủ 8 huy hiệu. HM mới: Waterfall (leo thác nước khổng lồ đến Ever Grande City). Vật phẩm chính mới: Magma Suit, quả cầu Primal, Eon Flute. Cốt truyện chính kết thúc sau Victory Road và Tứ Đại Thiên Vương; Delta Episode diễn ra sau phần credits."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/12-seafloor-cavern-sootopolis-city-wallace/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Chương 10: Victory Road và Tứ Đại Thiên Vương Hoenn",
+    "description": "Leo thác nước Ever Grande, vượt Victory Road với trận cuối của Wally, rồi đối đầu Sidney, Phoebe, Glacia, Drake và Champion Steven trong chuỗi năm trận liên tiếp.",
+    "sections": [
+      {
+        "heading": "Ever Grande City",
+        "text": "Dùng HM05 Waterfall leo thác nước khổng lồ phía bắc Sootopolis City để đến Ever Grande City. Nghỉ ngơi ở Trung tâm Pokémon trên đỉnh thác, rồi vào Victory Road ở phía bắc — hang động cuối cùng trước Liên đoàn Pokémon."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Victory Road yêu cầu Surf, Strength và Waterfall dọc các tầng, cùng điều hướng cẩn thận qua đám trainer. Chiến lợi phẩm đáng giá gồm TM29 Psychic, TM35 Flamethrower, TM81 X-Scissor và một Full Restore; Dawn Stone để dành cho sau trận cuối."
+      },
+      {
+        "heading": "Trận cuối của Wally",
+        "text": "Ở cuối Victory Road, Wally chặn đường bằng đội mạnh nhất của cậu: Altaria, Delcatty, Roselia, Magneton và một con Gallade Mega Tiến hóa giữa trận. Đánh bại cậu ấy, cậu ấy tặng Dawn Stone và mở đường đến Liên đoàn Pokémon."
+      },
+      {
+        "heading": "Chuỗi thử thách bắt đầu",
+        "text": "Vào Liên đoàn Pokémon ở Ever Grande City. Không có Trung tâm Pokémon giữa các trận nhưng vật phẩm vẫn dùng bình thường. Mua đầy đủ đồ hồi phục trước khi bắt đầu — năm trận liên tiếp là một cuộc chạy marathon."
+      },
+      {
+        "heading": "Sidney, Phoebe, Glacia và Drake",
+        "text": "Đánh bốn Thiên Vương theo thứ tự: Sidney chuyên hệ Bóng tối, Phoebe chuyên hệ Ma, đội Băng/Nước của Glacia, và đội hệ Rồng của Drake. Hãy mang chiêu khắc chế chủ đề của họ — Đấu/Sâu bọ/Tiên cho Bóng tối và Rồng, Bóng tối/Ma/Thép cho Ma, Lửa/Đá/Điện/Băng cho Băng và Nước, cùng Băng/Rồng/Tiên/Đá cho rồng của Drake."
+      },
+      {
+        "heading": "Mốc kiểm tra và chuẩn bị",
+        "text": "Trước khi thách đấu nhà vô địch, hãy hồi phục đội hình và đảm bảo Pokémon Mega mạnh nhất của bạn đã học chiêu hệ. Victory Road cũng có đồ nhặt thêm nếu bạn muốn quay lại lấy TM trước khi lao vào. Sau khi Drake ngã, chỉ còn Champion Steven Stone."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Chương 11: Lên ngôi Champion Steven Stone và cao trào Mega Metagross",
+    "description": "Đánh bại đội đa dạng của Champion Steven Stone kết thúc bằng Mega Metagross, vào Sảnh Danh vọng và mở khóa hậu game với tái đấu và Delta Episode.",
+    "sections": [
+      {
+        "heading": "Đội vô địch của Steven",
+        "text": "Champion Steven Stone dùng đội đa dạng xoay quanh hệ Thép, Đá và Đất — gồm Aron/Aggron, Claydol, Cradily và Armaldo — được thiết kế để thử độ phủ hệ của bạn. Chiêu hệ Đất đe dọa các Pokémon hệ Thép; hệ Băng và Đấu khắc chế lõi Đá/Thép của ông ấy."
+      },
+      {
+        "heading": "Cao trào Mega Metagross",
+        "text": "Pokémon cuối của Steven là Metagross cầm Metagrossite; nó Mega Tiến hóa khi HP xuống thấp, biến phần cuối trận thành cuộc đua sát thương bùng nổ. Đây là màn trình diễn Mega Tiến hóa của game — Pokémon khởi đầu Mega được hoặc một đòn tấn công trung lập mạnh thường quyết định kết quả."
+      },
+      {
+        "heading": "Sảnh Danh vọng và credits",
+        "text": "Đánh bại Steven sẽ ghi tên bạn vào Sảnh Danh vọng, phong bạn làm tân vô địch Hoenn và chạy phần credits. Đây là kết thúc đầu tiên — câu chuyện tiếp tục với Delta Episode."
+      },
+      {
+        "heading": "Trận cuối của đối thủ",
+        "text": "Sau credits, đối thủ thách đấu bạn một trận giao hữu cuối cùng trên Route 103. Một đoạn phim kết thúc bằng dòng chữ 'To be continued' — lưu và tải lại game sẽ bắt đầu Delta Episode ngay trong phòng ngủ Littleroot của bạn."
+      },
+      {
+        "heading": "Mở khóa hậu game",
+        "text": "Sau khi vào Sảnh Danh vọng, các trận tái đấu ở Tứ Đại Thiên Vương và Victory Road tăng độ khó, và Battle Resort mở như cơ sở hậu game ở Pacifidlog Town. Bạn cũng có thể tiếp tục chơi tự do để hoàn thành Pokédex — National Pokédex đã được nâng cấp qua Giáo sư Birch."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Đã đạt danh hiệu nhà vô địch. Vật phẩm chính đang giữ: Eon Flute, Mega Bracelet, Devon Scope, đủ tám HM. Cốt truyện bắt buộc đã hoàn thành; các chương 12 trở đi trình bày Delta Episode và nội dung hậu game."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Chương 12: Delta Episode — Rayquaza và Deoxys",
+    "description": "Sau credits, Zinnia cướp Key Stone, một thiên thạch đe dọa Trái Đất, và bạn phải bắt Mega Rayquaza trên Sky Pillar rồi đối mặt Deoxys ngoài vũ trụ.",
+    "sections": [
+      {
+        "heading": "Cách Delta Episode bắt đầu",
+        "text": "Delta Episode chỉ kích hoạt sau lần đầu vào Sảnh Danh vọng và trận cuối của đối thủ trên Route 103. Lần tải game tiếp theo, bạn tỉnh dậy trong phòng ngủ Littleroot; bố bạn Norman đưa Pair of Tickets đi xem chương trình sao ở Mossdeep và gợi ý mang theo đối thủ. Ngoài cửa, Zinnia tiếp cận bạn — cô ấy biết bạn là tân vô địch Liên đoàn và bậc thầy Mega Tiến hóa. Đối thủ tiết lộ Key Stone của họ đã bị đánh cắp."
+      },
+      {
+        "heading": "Petalburg City: vụ trộm Key Stone",
+        "text": "Đến Petalburg City. Tại nhà Wally, một admin của Team Magma đòi Key Stone của Wally; đánh bại admin (khoảng cấp 53 trong Omega Ruby). Sau đó Steven gọi bạn đến Devon Corporation ở Rustboro City."
+      },
+      {
+        "heading": "Meteorite Shards",
+        "text": "Steven và bố ông giải thích một thiên thạch đang lao vào Trái Đất gần Route 131. Bạn cần Meteorite Shard: mảnh thứ nhất nằm trong phòng tranh hang động ở Granite Cave, nơi bạn đánh Zinnia (Tyrantrum, Altaria và Salamence, khoảng cấp 55-57); mảnh thứ hai ở phòng trong cùng của Meteor Falls — dùng Waterfall, leo thang, thắng trận double với cặp vợ chồng già và gặp Steven trên đỉnh."
+      },
+      {
+        "heading": "Mossdeep Space Center",
+        "text": "Thuộc hạ Team Magma tấn công Devon Corporation rồi Mossdeep Space Center: trận horde chống năm thuộc hạ, sau đó trận double với admin và một thuộc hạ nơi Steven hỗ trợ bạn."
+      },
+      {
+        "heading": "Căn cứ ẩn và Cameruptite",
+        "text": "Đi qua mê cung warp-tile của căn cứ Lilycove lần nữa. Sau đoạn phim, Maxie tặng bạn Cameruptite (Alpha Sapphire là Sharpedonite), cho phép Camerupt Mega Tiến hóa — hữu ích chống các đội hệ Rồng của tập này."
+      },
+      {
+        "heading": "Sky Pillar và Rayquaza",
+        "text": "Wallace bảo bạn đến Sky Pillar và thách đấu bạn ở lối vào Route 131. Leo tháp trong khi Zinnia kể lịch sử tộc Rồng. Trên đỉnh, Rayquaza được triệu hồi và nuốt Meteorite; nó từ chối Zinnia và thách đấu bạn ở cấp 70. Bạn bắt buộc phải bắt nó để tiếp tục — nếu đội hình đầy hãy gửi một Pokémon về PC. Ngay sau khi bắt, Zinnia dạy nó Dragon Ascent rồi thách đấu bạn lần hai để chứng minh sức mạnh với Mega Rayquaza."
+      },
+      {
+        "heading": "Deoxys ngoài vũ trụ",
+        "text": "Cho Rayquaza bay vào vũ trụ để phá hủy thiên thạch; nó Mega Tiến hóa cho chuyến bay. Từ mảnh vỡ, Deoxys xuất hiện ở cấp 80 và bạn có thể chiến đấu hoặc bắt nó — lưu ý Rayquaza của bạn bắt đầu trận đã Mega Tiến hóa nên không Pokémon nào khác Mega được trong trận đó. Bắt Deoxys là tùy chọn nhưng nên làm; đây là Pokémon mạnh và hiếm."
+      },
+      {
+        "heading": "Hậu quả và phần thưởng",
+        "text": "Khi quay về, Whismur của Zinnia mang đến lá thư từ biệt của cô ấy. Về nhà ở Littleroot Town bạn nhận S.S. Ticket, và mẹ bạn tặng Latiasite trong Omega Ruby (Latiosite trong Alpha Sapphire). Giáo sư Birch trên Route 101 sau đó mời starter Johto, rồi đến starter Unova — những mục tiêu sưu tầm hậu game khổng lồ."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Hoàn tất Delta Episode: đã bắt Rayquaza với Dragon Ascent (Mega Tiến hóa không cần đá), Deoxys có thể bắt, nhận Cameruptite, S.S. Ticket và Latiasite. Đội hình nên ở khoảng cấp 60+ cho tập này."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/14-delta-episode/",
+      "https://www.pokemon-france.com/en/guides/omega-ruby-alpha-sapphire/delta-episode/",
+      "https://www.gamerguides.com/pokemon-omega-ruby-alpha-sapphire/guide/walkthrough/post-credits-the-delta-episode/the-summoning"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Chương 13: Bay lượn bầu trời Hoenn và các Mirage Spot",
+    "description": "Dùng Eon Flute bay trên Latios, khám phá Mirage Spot hằng ngày và có điều kiện, và lấy Eon Ticket để bắt Pokémon Eon thứ hai trên Southern Island.",
+    "sections": [
+      {
+        "heading": "Nhận Eon Flute",
+        "text": "Steven tặng bạn Eon Flute ở Sootopolis City ngay sau sự kiện Cave of Origin, trước nhà thi đấu của Wallace. Thổi nó sẽ triệu hồi Pokémon Eon của bạn — Latios trong Omega Ruby (Latias trong Alpha Sapphire) — và cho bạn bay tự do trên bầu trời Hoenn."
+      },
+      {
+        "heading": "Cách bay hoạt động",
+        "text": "Khi đang bay, bạn điều khiển Latios bằng các nút vai: tăng tốc, giảm tốc và biểu diễn. Bạn có thể hạ cánh ở bất kỳ thị trấn, route hay đảo nào đã từng đến, khiến đây là cách nhanh nhất để quay lại các khu vực. Va vào đàn chim hoang dã sẽ kích hoạt trận đấu với Pokémon hệ Bay như Taillow, Wingull, Murkrow, Swablu và Drifloon."
+      },
+      {
+        "heading": "Giải thích Mirage Spot",
+        "text": "Khi bay bạn sẽ thấy các beacon đỏ đánh dấu Mirage Spot — những địa điểm dị thường xuất hiện rồi biến mất. Mỗi ngày thực có một Mirage Spot mới (cũng nhận qua StreetPass), và tất cả Mirage Spot hiện tại biến mất vào cuối ngày. Hạ cánh lên chúng sẽ lộ ra các đảo, rừng và hang chứa Pokémon không có ở Hoenn, gồm cả huyền thoại sau các cổng dịch chuyển."
+      },
+      {
+        "heading": "Mirage Island, Mirage Forest và Mirage Cave",
+        "text": "Mirage Island có thể xuất hiện phía tây Route 104, phía tây Dewford Town, phía bắc Route 113, phía bắc Route 124, phía bắc Route 125, phía nam Pacifidlog Town, phía nam Route 132 và phía nam Route 134. Mirage Forest xuất hiện phía tây Route 105, phía nam Route 109, phía bắc Route 111, phía tây Route 114, phía bắc Lilycove City, phía bắc Route 124, phía đông Mossdeep City và phía nam Route 132. Mirage Cave xuất hiện phía nam Route 107, phía bắc Fallarbor Town, phía tây Route 115 và các điểm cố định khác — mỗi loại có bảng loài riêng."
+      },
+      {
+        "heading": "Cổng huyền thoại trong Mirage Spot",
+        "text": "Một số Mirage Spot giấu cổng đến các huyền thoại, nhiều cái bị khóa bởi điều kiện: Nameless Cavern gần Sootopolis chứa Uxie, Mesprit hoặc Azelf theo khung giờ trong ngày và cần ba Pokémon trong đội có Happiness tối đa; một vết nứt phía nam Dewford Town dẫn đến Dialga/Palkia (rồi Giratina khi có cả hai); Pathless Plain gần Pacifidlog Town chứa ba Forces of Nature vào các ngày trong tuần cố định và cần ba Pokémon có EV tối đa; Fabled Cave đông nam Mauville chứa Reshiram (Zekrom trong Alpha Sapphire) với một Pokémon cấp 100 trong đội; Gnarled Den gần Fallarbor dẫn đến Kyurem — yêu cầu cả Reshiram lẫn Zekrom trong đội cùng DNA Splicers tìm bằng Dowsing Machine (Zekrom độc quyền Alpha Sapphire nên cần trao đổi trong Omega Ruby); Crescent Isle — Mirage hằng ngày phía nam Ever Grande City — dẫn đến Cresselia; và Scorched Slab mở ra Heatran sau khi bạn xử lý Primal Groudon."
+      },
+      {
+        "heading": "Eon Ticket và Latias",
+        "text": "Sau Delta Episode bạn có thể nhận Eon Ticket qua sự kiện hoặc StreetPass. Cho Norman ở nhà thi đấu Petalburg City xem vé; ông ấy giải thích và chở bạn bằng phà đến Southern Island, nơi bạn có thể bắt Latias — Pokémon Eon độc quyền Alpha Sapphire — ở cấp 30. Soul Dew nằm trên mặt đất sau đó."
+      },
+      {
+        "heading": "Mốc kiểm tra",
+        "text": "Đã mở khóa bay. Mirage Spot làm mới mỗi ngày — vào game mỗi ngày để bắt cái mới. Thu thập Eon Ticket để bắt Pokémon Eon thứ hai. Việc săn huyền thoại chi tiết tiếp tục ở chương sau."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/omegarubyalphasapphire/soar.shtml",
+      "https://www.gamerguides.com/pokemon-omega-ruby-alpha-sapphire/guide/walkthrough/new-horizons/soaring-in-hoenn",
+      "https://bulbapedia.bulbagarden.net/wiki/Mirage_spot"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Chương 14: Toàn tập HM và vật phẩm cạnh tranh",
+    "description": "Chương tham khảo: mọi HM trong Omega Ruby kèm vị trí nhận, cùng các vật phẩm, TM và trang bị Battle Points cần thiết cho lối chơi cạnh tranh.",
+    "sections": [
+      {
+        "heading": "Toàn bộ bảy HM",
+        "text": "HM01 Cut — căn nhà bên trái Trung tâm Pokémon Rustboro City. HM02 Fly — đối thủ trên Route 119 sau Viện nghiên cứu thời tiết, dùng ngoài thực địa cần Feather Badge. HM03 Surf — Wally và một người thân ngoài nhà thi đấu Petalburg, dùng ngoài thực địa với Balance Badge. HM04 Strength — đối thủ/hàng xóm trên Route 112 phía nam, dùng ngoài thực địa sau Heat Badge. HM05 Waterfall — phần thưởng Rain Badge của Wallace, dùng leo thác nước đến Ever Grande City. HM06 Rock Smash — chú của Wally ở Mauville City sau khi thắng Ralts của Wally, dùng ngoài thực địa sau Dynamo Badge. HM07 Dive — Steven tại nhà ông ấy sau căn cứ Lilycove, dùng ngoài thực địa với Mind Badge."
+      },
+      {
+        "heading": "Vật phẩm chính cần nhớ",
+        "text": "Exp. Share (nhà nghiên cứu Petalburg Woods), Dowsing Machine (đối thủ trên Route 110), Soot Sack (Glass Workshop trên Route 113), Devon Scope (Route 120), Cleanse Tag (tầng 1 Mt. Pyre), Magma Suit (trước Cave of Origin trong Omega Ruby), Eon Flute (Steven, sau Cave of Origin), Mega Bracelet (Steven, Southern Island) cùng Mega Stone của khởi đầu, Latiosite, Altarianite và Cameruptite."
+      },
+      {
+        "heading": "Battle Resort và Battle Points",
+        "text": "Battle Resort là cơ sở hậu game trên Battle Island ở Pacifidlog Town, mở sau khi vào Sảnh Danh vọng. Battle Maison và Battle Institute trao Battle Points (BP) cho chuỗi thắng ở các thể thức Single, Double, Triple và Rotation. Exchange Service Corner bán vitamin (HP Up, Protein, Iron, Calcium, Zinc, Carbos — 2 BP mỗi loại), Power item như Power Bracer/Belt/Lens/Band/Anklet/Weight (16 BP), vật phẩm tiến hóa (Protector, Up-Grade, Dubious Disc, Electirizer, Magmarizer, Reaper Cloth, Whipped Dream, Sachet — 32 BP), Rare Candy (48 BP) và Ability Capsule (200 BP). Quầy bên phải bán vật phẩm cầm tay: Flame Orb, Toxic Orb, Weakness Policy, White Herb, Red Card, Air Balloon, Assault Vest, Choice Band, Choice Scarf, Choice Specs, Focus Sash, Life Orb, Expert Belt và nhiều món khác giá 16-48 BP."
+      },
+      {
+        "heading": "Move Tutor và dịch vụ khác",
+        "text": "Bốn Move Tutor ở Battle Resort dạy các chiêu Pokémon không học được trong Generation VI với giá BP — gồm đấm hệ nguyên tố, Knock Off, Super Fang, Outrage, Superpower và nhiều chiêu khác. Cửa hàng bách hóa Lilycove có Move Deleter, và một Move Tutor ở Mauville (Lt. Surly) dạy chiêu lên cấp với phí nhỏ. Nhớ: Move Reminder ở mọi Trung tâm Pokémon dạy lại chiêu level-up miễn phí."
+      },
+      {
+        "heading": "Vật phẩm cạnh tranh thiết yếu",
+        "text": "Cho lối chơi OU, ưu tiên: một Pokémon quét dọn cầm Choice Scarf hoặc Choice Band, một Pokémon setup trâu cầm Leftovers hoặc Weakness Policy, và TM khắc chế như Earthquake, Ice Beam, Thunderbolt, Hidden Power và Roost. Dạy chiêu hệ qua TM khi có thể và qua Battle Resort tutor cho phần còn lại. Luyện EV: vitamin để tăng chỉ số nhanh, và quả mọng tìm được qua chức năng tìm vật phẩm của DexNav cho các chỉ số EV."
+      },
+      {
+        "heading": "Mẹo DexNav",
+        "text": "DexNav trên Pokédex Nav của bạn có thể tìm kiếm Pokémon cụ thể và cả vật phẩm ẩn trong khu vực — cực kỳ hữu ích để hoàn thành National Pokédex và săn vật phẩm cầm tay hậu game."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
+      "https://oraswiki.com/misc-info/shop-inventories/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Chương 15: Bí mật các thần thú siêu hiếm và huyền thoại bạo liệt",
+    "description": "Vị trí tìm mọi Pokémon huyền thoại và cận thần thoại trong Omega Ruby: Primal Groudon, Rayquaza, Deoxys, ba Regis, bộ ba hồ, bộ ba thú và nhiều hơn nữa.",
+    "sections": [
+      {
+        "heading": "Huyền thoại cốt truyện",
+        "text": "Primal Groudon là huyền thoại chính của bạn, bắt ở cấp 45 trong Cave of Origin; nó không thể là Shiny. Nếu bạn đánh gục hoặc bỏ chạy sau cốt truyện chính, nó sẽ xuất hiện lại trong Cave of Origin lần sau khi bạn vào Sảnh Danh vọng. Kyogre độc quyền Alpha Sapphire — trong Omega Ruby bạn không thể có nó trừ khi trao đổi. Rayquaza bắt ở cấp 70 trong Delta Episode trên Sky Pillar với Dragon Ascent, cho phép Mega Tiến hóa không cần đá. Deoxys xuất hiện ở cấp 80 ngoài vũ trụ trong Delta Episode và có thể bắt; các dạng khác của nó được đổi bằng thiên thạch."
+      },
+      {
+        "heading": "Ba Regis và Regigigas",
+        "text": "Regirock, Regice và Registeel nằm trong Desert Ruins ở sa mạc Route 111 (sau khi vào Sảnh Danh vọng). Với cả ba con, Regigigas có thể được thách đấu trong Island Cave: mang bộ ba vào ban ngày, cho Regice một nickname và một vật phẩm cầm tay đóng băng (Castelia Cone, Snowball hoặc Never-Melt Ice), và nghe câu chuyện của cô gái trong căn nhà đông bắc Pacifidlog Town để biết nghi thức chính xác."
+      },
+      {
+        "heading": "Ho-Oh, Heatran và bộ đôi Eon",
+        "text": "Sau khi xử lý Primal Groudon, tìm Scanner trong tầng hầm Sea Mauville và đưa cho Thuyền trưởng Stern ở Slateport để nhận Clear Bell (Omega Ruby); cộng hưởng nó trên boong Sea Mauville để mở cổng đến Ho-Oh cấp 50. Heatran chờ trong Scorched Slab sau sự kiện Primal — đi xuống cổng ở đáy hang. Bộ đôi Eon: bạn đã có Latios (quà cấp 30) và có thể bắt Latias trên Southern Island bằng Eon Ticket."
+      },
+      {
+        "heading": "Bộ ba hồ và bộ ba thú",
+        "text": "Khi mang Lugia hoặc Ho-Oh trong đội trong lúc bay, Trackless Forest xuất hiện gần Rustboro City — Raikou, Entei và Suicune có thể tìm thấy ở đó. Lưu ý Lugia bản thân nó độc quyền Alpha Sapphire trong game này; Ho-Oh là huyền thoại Omega Ruby của bạn cho mục đích mở khóa này."
+      },
+      {
+        "heading": "Bộ ba Forces of Nature và bộ ba thời tiết",
+        "text": "Uxie, Mesprit và Azelf sống trong Nameless Cavern gần Sootopolis (tùy khung giờ trong ngày, cần ba Pokémon trong đội có Happiness tối đa). Với cả ba trong đội, một vết nứt phía nam Dewford Town mở ra cho Palkia (Omega Ruby) hoặc Dialga; quay lại với cả hai mascot sẽ triệu hồi Giratina. Pathless Plain gần Pacifidlog Town chứa Virizion, Cobalion và Terrakion vào các ngày trong tuần cố định với ba Pokémon có EV tối đa. Gần Fortree City, một đám mây sét xuất hiện với Castform cho Tornadus và Thundurus, còn Landorus đến sau khi bạn có cả hai."
+      },
+      {
+        "heading": "Thần thoại và những gì KHÔNG có trong game",
+        "text": "Cresselia xuất hiện trên Crescent Isle — Mirage hằng ngày phía nam Ever Grande City. Jirachi và Victini chỉ có qua phát hành giới hạn thời gian. Celebi, Darkrai, Shaymin, Arceus và Mewtwo không thể kiếm được trong encounter hoang dã hay cốt truyện của Omega Ruby — đừng săn chúng trong game. Manaphy và Phione cũng không có qua lối chơi bình thường."
+      },
+      {
+        "heading": "Mẹo săn huyền thoại",
+        "text": "Hầu hết huyền thoại đứng yên và sau cổng ở cấp 45-80 — hãy đến với đội hình khoảng cấp 55+. False Swipe kết hợp chiêu gây trạng thái giúp bắt dễ hơn nhiều so với sức mạnh thuần. Lưu game trước khi tương tác với cổng vì một số chỉ xuất hiện một lần."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
+      "https://pokemondb.net/omega-ruby-alpha-sapphire/exclusive",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "omega-ruby",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Chương 16: Cẩm nang giao dịch NPC — Toàn tập giao dịch trong game",
+    "description": "Omega Ruby chỉ có đúng ba giao dịch NPC. Vị trí từng người đổi, Pokémon họ muốn và Pokémon có nature cố định họ đưa lại.",
+    "sections": [
+      {
+        "heading": "Tổng quan",
+        "text": "Khác với Ruby và Sapphire nguyên bản, Omega Ruby và Alpha Sapphire chỉ chứa ba giao dịch NPC trong toàn bộ game. Mỗi Pokémon nhận được đều có nickname, nature, ability và vật phẩm cầm tay cố định, và Pokémon trao đổi không thể là Shiny."
+      },
+      {
+        "heading": "Giao dịch 1: Darrell ở Rustboro City",
+        "text": "Vị trí: căn nhà ngay phía đông nhà thi đấu Rustboro. Cậu bé Darrell đổi Makuhita của cậu — nickname Makit, cấp 9, đực, nature Dũng cảm, ability Guts, cầm X Attack — lấy một con Slakoth bất kỳ. Slakoth bắt được trong Petalburg Woods nên giao dịch này có rất sớm; bạn có thể đổi lại một Slakoth cấp cao hơn nếu muốn."
+      },
+      {
+        "heading": "Giao dịch 2: Elyssa ở Fortree City",
+        "text": "Vị trí: nhà cây ngay bên phải Trung tâm Pokémon Fortree. Cô gái Elyssa đổi Skitty của cô — nickname Skitit, cấp 30, cái, nature Liều lĩnh, ability Cute Charm, cầm Magost Berry — lấy một con Spinda bất kỳ. Spinda phổ biến nhất ở Route 113."
+      },
+      {
+        "heading": "Giao dịch 3: Lane ở Pacifidlog Town",
+        "text": "Vị trí: căn nhà đông nam Pacifidlog Town, phía nam Trung tâm Pokémon. Bà Lane đổi Corsola của bà — nickname Coroso, cấp 50, cái, nature Điềm tĩnh, ability Regenerator, cầm Heart Scale — lấy một con Bellossom bất kỳ. Lấy Bellossom bằng cách tiến hóa Gloom với Sun Stone; Gloom hoang dã gặp ở Route 119-123 và Sun Stone được một thủy thủ ở tầng 1 Space Center Mossdeep City tặng."
+      },
+      {
+        "heading": "Tại sao nên đổi và cần lưu ý gì",
+        "text": "Pokémon nhận được có nature có lợi cố định và vật phẩm cầm tay — Corsola cấp 50 với Regenerator và Heart Scale là món đáng chú ý nhất. Vì chúng không thể Shiny và chỉ ngẫu nhiên IV, hãy tự breed hoặc reset để săn bản Shiny."
+      },
+      {
+        "heading": "Ngoài giao dịch NPC",
+        "text": "Để trao đổi thêm, hãy dùng tính năng Link của game: trao đổi trực tiếp với bạn bè sở hữu phiên bản đối lập để có Pokémon độc quyền phiên bản như Kyogre (Alpha Sapphire), Lugia, Dialga, Zekrom, Sableye, Seviper, Lunatone và nhánh Lotad. Eon Ticket cũng cho phép bắt Latias trên Southern Island để hoàn thiện bộ đôi Eon."
+      }
+    ],
+    "references": [
+      "https://oraswiki.com/misc-info/in-game-trades/",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire",
+      "https://pokemondb.net/omega-ruby-alpha-sapphire/exclusive"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

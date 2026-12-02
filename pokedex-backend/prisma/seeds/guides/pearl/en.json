@@ -1,0 +1,582 @@
+[
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "The Snowy Dawn in Twinleaf Town",
+    "description": "Begin your journey in Twinleaf Town: name your character and rival, rescue Pokémon from an abandoned briefcase at Lake Verity, choose your starter, and reach Professor Rowan's lab in Sandgem Town.",
+    "sections": [
+      {
+        "heading": "Opening and naming",
+        "text": "Pokémon Pearl opens with Professor Rowan introducing himself over the touch screen; he asks for a tutorial on controls and whether you want to play as the boy (Lucas) or the girl (Dawn). Whichever you do not pick becomes Rowan's assistant. You then name your character (up to 7 characters, case toggled with Select) and name your childhood friend and rival (canonically Barry, though you can enter your own name)."
+      },
+      {
+        "heading": "Twinleaf Town and Route 201",
+        "text": "In your house, your mother tells you Barry is looking for you; find him outside, then go to his house in the northwest corner of town. Follow him north onto Route 201. He wants to check out Lake Verity after a TV report about a red Gyarados, and he insists you accompany him, warning you not to step into tall grass."
+      },
+      {
+        "heading": "Lake Verity and the starter choice",
+        "text": "At Verity Lakefront, enter Lake Verity with Barry. Rowan and his assistant pass by, and a briefcase is left behind. Two wild Starly attack, and one of the three Poké Balls inside holds your starter. In Pearl the starters are Chimchar (Fire), Piplup (Water), and Turtwig (Grass); note that Chimchar matters extra in Pearl because Fire-types are scarce in Sinnoh and Piplup's early game is slower than the other two. You immediately battle a level 2 wild Starly to prove the Pokémon works."
+      },
+      {
+        "heading": "Back to Twinleaf and Sandgem Town",
+        "text": "Rowan appears and lets you keep the Pokémon after a brief check. Your mother gives you the Running Shoes, which let you hold B to run faster. Return to Sandgem Town, visit Professor Rowan's lab, and receive the Sinnoh Pokédex. Rowan will let you keep your starter; the rival leaves to pursue his own goals, and the adventure in Sinnoh begins."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: name character and rival, follow Barry to Lake Verity, pick a starter and win the wild Starly battle, receive Running Shoes, reach Sandgem Town and get the Pokédex. Next you travel east through Route 202 to Jubilife City, where the Pokétch quest blocks progress until completed."
+      }
+    ],
+    "references": [
+      "https://marriland.com/diamond-pearl/walkthrough/coal-badge/twinleaf-town/",
+      "https://marriland.com/diamond-pearl/walkthrough/coal-badge/introduction/",
+      "https://pokemondb.net/diamond-pearl"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Coal Badge - Roark's Oreburgh Gym",
+    "description": "Cross Route 202 into Jubilife City, complete the Pokétch clown quest, learn Rock Smash in Oreburgh Gate, explore the mine, and defeat Gym Leader Roark for the Coal Badge.",
+    "sections": [
+      {
+        "heading": "Jubilife City and the Pokétch",
+        "text": "From Sandgem Town take Route 202 east into Jubilife City. Deliver the Parcel Barry is waiting for at the Trainers' School (it contains Town Maps, one for you and one for Barry). The east exit to Route 203 is blocked by the Pokétch creator: find the three clowns hiding around town, answer their quiz questions, and collect Coupons 1-3 to receive the Pokétch. It starts with Digital Watch, Calculator, Pedometer, and Pokémon List apps, and many more apps unlock later in the game."
+      },
+      {
+        "heading": "Bonus finds in Jubilife",
+        "text": "Optional but useful: a hidden Parlyz Heal is found by pressing A on a wall just below the stairs into town, the two Trainers' School kids each have an Abra and beating both earns TM10 Hidden Power, and the left-hand Poké Mart clerk sells Air Mail and Heal Balls. The Global Trade Station building is closed until you earn your first Gym Badge."
+      },
+      {
+        "heading": "Route 203 and Oreburgh Gate",
+        "text": "With the Pokétch in hand, head east on Route 203 (a rival battle waits at the exit), then north through Oreburgh Gate. A Hiker gives you HM06 Rock Smash, which you can use in battle immediately but only smash breakable rocks in the field after earning the Coal Badge. Check the cave's dead-end paths later with Rock Smash."
+      },
+      {
+        "heading": "Oreburgh City and the Mine",
+        "text": "Oreburgh City is a mining town with an apartment complex and Poké Mart. The Oreburgh Gym's leader Roark is not in the gym; he is inside the Oreburgh Mine, guarded by Team Galactic Grunts. Fight through the mine, deal with the Galactic presence, and reach Roark. Optional trades here include a girl who trades her Abra (holding an Oran Berry) for your Machop; Machop can be found on Route 207 to the northwest."
+      },
+      {
+        "heading": "Oreburgh Gym - Coal Badge",
+        "text": "Defeat Roark's Rock-type team in the Oreburgh Gym to earn the Coal Badge. The badge lets you use Rock Smash on breakable rocks in the field, opens up new areas such as Ravaged Path, and raises the level of Pokémon that will obey you. Return to Jubilife afterward; Team Galactic's influence grows and the road north leads toward Floaroma Town."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Deliver Parcel to Barry, find all three clowns and claim Coupons, get the Pokétch, pick up HM06 Rock Smash, clear the Oreburgh Mine, beat Roark, then head north through Route 204 toward Floaroma Town."
+      }
+    ],
+    "references": [
+      "https://marriland.com/diamond-pearl/walkthrough/coal-badge/jubilife-city/",
+      "https://marriland.com/diamond-pearl/walkthrough/coal-badge/oreburgh-gate/",
+      "https://marriland.com/diamond-pearl/walkthrough/coal-badge/oreburgh-city/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Floaroma Town & Valley Windworks",
+    "description": "Travel north through Route 204 and Ravaged Path to Floaroma Town, rescue the kidnapped father at Valley Windworks from Team Galactic, and learn about the Galactic Warehouse in Veilstone.",
+    "sections": [
+      {
+        "heading": "Route 204 and Ravaged Path",
+        "text": "Leave Oreburgh City north along Route 204. The Coal Badge's Rock Smash ability now opens breakable rocks along the way, including shortcuts through Ravaged Path. Expect trainer battles and wild Pokémon; stock up on Potions at the towns you pass."
+      },
+      {
+        "heading": "Floaroma Town",
+        "text": "Floaroma Town is a small flower-themed town with a Poké Mart, Pokémon Center, houses, and honey trees that attract wild Pokémon when slathered with Honey. Several NPCs offer tips and trades; a girl here is involved in the Valley Windworks incident. This is a good place to heal and restock before the Galactic confrontation."
+      },
+      {
+        "heading": "Valley Windworks rescue",
+        "text": "Southwest of town on Route 205 stands the Valley Windworks, a wind-power plant that Team Galactic has seized. Fight through Galactic Grunts, pursue their submarine, and rescue the father who was kidnapped. Once the area is safe, the blocked route continues and Floaroma Meadow opens up. Pay attention to any information Galactic members let slip - a Cipher Key connected to Veilstone's warehouse becomes relevant later."
+      },
+      {
+        "heading": "Aftermath and Route 205",
+        "text": "With the Windworks secured, explore Floaroma Meadow and the surrounding grass for wild Pokémon (Buizel appears on these routes). Head back through Route 205 toward Eterna Forest. Stock up: the Eterna segment features Cheryl, Team Galactic's Eterna Building, and the second badge."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Cross Ravaged Path with Rock Smash, reach Floaroma Town, complete the Valley Windworks rescue mission, secure Floaroma Meadow, then proceed toward Eterna Forest on Route 205."
+      }
+    ],
+    "references": [
+      "https://marriland.com/diamond-pearl/walkthrough/",
+      "https://www.supercheats.com/guides/pokemon-diamond/",
+      "https://pokemondb.net/diamond-pearl"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Forest Badge - Gardenia's Eterna Gym",
+    "description": "Cross Eterna Forest with Cheryl's help, meet Cynthia in Eterna City, clear the Team Galactic Eterna Building, and defeat Grass-type Gym Leader Gardenia for the Forest Badge.",
+    "sections": [
+      {
+        "heading": "Eterna Forest and Cheryl",
+        "text": "Route 205 leads into Eterna Forest, a maze of tall trees. A girl named Cheryl joins you, afraid of Team Galactic; she heals your party after battles and helps you find trainers. Wild paired Pokémon here are easier to catch once separated. The forest's center trail has soft soil patches with Berries that require Cut - a later revisit."
+      },
+      {
+        "heading": "Eterna City and HM01 Cut",
+        "text": "Cross the bridge north of the forest into Eterna City, the bicycling capital of Sinnoh with a large statue of Palkia (the Pearl mascot; it is Dialga in Diamond version). Cynthia stops you near the north exit and gives you HM01 Cut. Note you cannot use Cut in the field until you earn the Forest Badge. Pick up a bicycle from the bike shop clerk once available - it is essential for Cycling Road later."
+      },
+      {
+        "heading": "The Eterna Gallery quest",
+        "text": "Optional but story-relevant: a girl at the Eterna Gallery asks you to find someone lost in the tunnels. Tracking down the man and reporting back earns her gratitude and is part of the city's character quests; the Gallery also connects to local events."
+      },
+      {
+        "heading": "Team Galactic Eterna Building",
+        "text": "Team Galactic has barricaded the building with Cut-able plants; use HM01's move inside battle is not possible yet, but Cynthia's gift lets you clear the way once you have... in practice the building opens after the story beats here - battle through the building, confront Commander Jupiter, and drive Galactic out so the Gym becomes accessible."
+      },
+      {
+        "heading": "Eterna Gym - Forest Badge",
+        "text": "Eterna Gym is a Grass-type gym where defeated trainers reveal clues to the next opponent; defeat all of them to challenge Gardenia. Beat her Grass team for the Forest Badge. The badge unlocks field use of Cut (Berry patches in Eterna Forest, the Old Chateau's trees, and more) and raises obedience levels."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Cross Eterna Forest (optionally with Cheryl), get HM01 Cut from Cynthia, clear the Team Galactic Eterna Building, beat Gardenia for the Forest Badge, and grab a bicycle before heading east."
+      }
+    ],
+    "references": [
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Eterna_City",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_6",
+      "https://marriland.com/diamond-pearl/walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Cycling Road & Hearthome City",
+    "description": "Ride east on Cycling Road (Route 206), explore Wayward Cave, push through Mt. Coronet's south section, and reach Hearthome City - Sinnoh's first major city with Amity Square and Pokéathlon.",
+    "sections": [
+      {
+        "heading": "Cycling Road (Route 206)",
+        "text": "East of Eterna City, Cycling Road is a long straight path designed for your new bicycle; several trainers line the road and you can battle or dodge them. The upper and lower sections connect via Route 207. Wild Pokémon here include route-typical Sinnoh species; stock Potions before long trainer streaks."
+      },
+      {
+        "heading": "Wayward Cave and Mt. Coronet (South)",
+        "text": "Wayward Cave off the road holds items and Pokémon; later it gains a deeper secret area. Mt. Coronet's southern section is partially blocked by Team Galactic - you can pass through the lower route toward Route 208. Expect strong wild Pokémon and trainer battles in the cave systems."
+      },
+      {
+        "heading": "Hearthome City - first visit",
+        "text": "Hearthome City is Sinnoh's first big city: a Poké Mart, Pokémon Center, Department Store, and the maniac-looking local atmosphere. Key locations include Amity Square (where the Wayfarer can reward you later) and the Pokéathlon, an optional mini-game stadium where joining gives rewards. Heal and restock here; the city becomes important again for its Gym."
+      },
+      {
+        "heading": "Onward to Solaceon",
+        "text": "From Hearthome, Route 209 leads toward Solaceon Town (home of the Pokémon Day Care and Solaceon Ruins), and Route 210 south holds the Lost Tower, where HM04 Strength is found on the fifth floor - needed later to move boulders in Mt. Coronet and elsewhere. The next badge, Cobble, awaits in Veilstone City via Route 215."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Ride Cycling Road east, clear Wayward Cave, traverse Mt. Coronet's south section, reach Hearthome City, optionally try the Pokéathlon and visit Amity Square, then head to Solaceon Town."
+      }
+    ],
+    "references": [
+      "https://marriland.com/diamond-pearl/walkthrough/",
+      "https://www.supercheats.com/guides/pokemon-diamond/",
+      "https://pokemondb.net/diamond-pearl"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Solaceon Ruins & The Road to Veilstone",
+    "description": "Explore Solaceon Town and its Day Care, delve into Solaceon Ruins for Unown and items, deal with Team Galactic's expanding presence, and take Route 215 into Veilstone City.",
+    "sections": [
+      {
+        "heading": "Solaceon Town",
+        "text": "Solaceon Town is a quiet town with a Pokémon Center, Poké Mart, and the Pokémon Day Care where you can leave two compatible Pokémon to produce an Egg. Several NPCs hint at local history; the Ruins to the east are the main attraction. Team Galactic activity in the region foreshadows bigger events ahead."
+      },
+      {
+        "heading": "Solaceon Ruins",
+        "text": "The Solaceon Ruins are an ancient cave system filled with wild Unown and other Pokémon, items scattered across chambers, and occasional Team Galactic encounters. The deeper rooms reward exploration; bring a Pokémon that can handle varied types. The Ruins also tie into local legends about the lake guardians who will matter later at Spear Pillar."
+      },
+      {
+        "heading": "Team Galactic's expansion",
+        "text": "By this point Team Galactic controls key facilities across Sinnoh - the Eterna Building is cleared but agents still appear. Watch for Galactic Grunts and agents in optional areas; some hold useful items. The Cipher Key obtained around Floaroma opens the Galactic Warehouse in Veilstone later."
+      },
+      {
+        "heading": "Route 215 to Veilstone",
+        "text": "Route 215 connects Solaceon to Veilstone City, Sinnoh's largest city. Expect strong trainers and wild Pokémon; heal before entering the city. Veilstone hosts the third badge, multiple side activities (Game Corner, Department Store, Pokéathlon is in Hearthome instead - Veilstone has its own attractions), and the Gym of Fighting-type leader Maylene."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Visit Solaceon Town, leave Pokémon at the Day Care if desired, explore Solaceon Ruins thoroughly, then take Route 215 north into Veilstone City and prepare for the Cobble Badge."
+      }
+    ],
+    "references": [
+      "https://marriland.com/diamond-pearl/walkthrough/",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough",
+      "https://pokemondb.net/diamond-pearl"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Cobble Badge - Maylene's Veilstone Gym",
+    "description": "Battle through Veilstone City's attractions, take down the Galactic Warehouse guards for HM02 Fly, and defeat Fighting-type Gym Leader Maylene for the Cobble Badge.",
+    "sections": [
+      {
+        "heading": "Veilstone City",
+        "text": "Veilstone City is Sinnoh's biggest city: a large Poké Mart, Pokémon Center, Department Store with a bargain counter, Game Corner, and the Veilstone Palace. It's a hub for trainers - grind levels here if struggling. Route 212 south leads toward Pastoria (needed for the Fen Badge), and Route 212's rainy areas hide rare Pokémon including Scraggy."
+      },
+      {
+        "heading": "Galactic Warehouse and HM02 Fly",
+        "text": "Using the Cipher Key, enter the Team Galactic Warehouse in Veilstone. Battle the two Galactic Grunts (with your rival Dawn/Lucas assisting in a double battle) to clear it; HM02 Fly is found just inside the entrance, and the warehouse holds other useful items. Fly becomes usable in the field once you earn the Cobble Badge."
+      },
+      {
+        "heading": "Veilstone Gym - Cobble Badge",
+        "text": "Gym Leader Maylene specializes in Fighting-type Pokémon; her team typically includes Machop and Meditite lines. Defeat her for the Cobble Badge. In Diamond and Pearl the Cobble and Fen Badges can be earned in either order, but you need both before the Hearthome Gym's Relic Badge can be challenged."
+      },
+      {
+        "heading": "After the badge",
+        "text": "With Cobble in hand you can use Fly to fast-travel between discovered towns and have more obedience from your party. Next major goal: Route 212 south through the rain to Pastoria City and the Great Marsh for the Fen Badge - or if you've already done Pastoria, head back toward Hearthome via Celestic Town."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Explore Veilstone City, clear the Galactic Warehouse for HM02 Fly, beat Maylene for the Cobble Badge, then choose Route 212 south to Pastoria or continue the story toward Celestic/Hearthome."
+      }
+    ],
+    "references": [
+      "https://www.smogon.com/ingame/guides/dp-tms",
+      "https://marriland.com/diamond-pearl/walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/Badge_sequence"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Pastoria Great Marsh & Fen Badge",
+    "description": "Travel Route 212 through the rain to Pastoria City, play the Safari-style Great Marsh catching game, earn HM05 Defog, and defeat Crasher Wake for the Fen Badge.",
+    "sections": [
+      {
+        "heading": "Route 212 and Pastoria City",
+        "text": "South of Veilstone, Route 212 crosses rainy areas and cycling roads before reaching Pastoria City, a resort town on Valor Lake. Stock up on Potions and status healers - wild Pokémon here hit hard and the Gym is Water-type. Pastoria has a large Poké Mart, Pokémon Center, and the Great Marsh north of town."
+      },
+      {
+        "heading": "The Great Marsh",
+        "text": "The Pastoria Great Marsh is a Safari Zone-style area: you pay for a set of steps and Safari Balls, cannot battle wild Pokémon, and instead throw Bait and Mud to make catches easier. Each day features a rare 'Pokémon of the day', and the Marsh hosts Pokémon unobtainable elsewhere. Watch your steps - running out ends the session."
+      },
+      {
+        "heading": "HM05 Defog and exploration",
+        "text": "A boy at the Marsh entrance gives you HM05 Defog, used to clear deep fog in the field - usable once you have the Fen Badge. Scour the different areas for rare catches; the binoculars at the observatory (costs 100) can hint at the Pokémon of the day. This is one of Sinnoh's best optional hunting grounds."
+      },
+      {
+        "heading": "Pastoria Gym - Fen Badge",
+        "text": "Gym Leader Crasher Wake hides behind a mask and specializes in Water-type Pokémon. Defeat his team for the Fen Badge. In Diamond and Pearl, Cobble and Fen can be earned in either order, but both are required before you can challenge the Hearthome Gym for the Relic Badge."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Take Route 212 south through the rain, reach Pastoria City, play the Great Marsh safari game (aim for the Pokémon of the day), get HM05 Defog, beat Crasher Wake for the Fen Badge, then head to Celestic Town for the story events at the Ruins."
+      }
+    ],
+    "references": [
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Pastoria_Great_Marsh",
+      "https://marriland.com/diamond-pearl/walkthrough/",
+      "https://pokemondb.net/diamond-pearl/hms"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Hearthome Gym & Relic Badge",
+    "description": "Return to Hearthome City, explore Celestic Town and the Ruins where the lake guardians appear, complete Cynthia's grandmother's request for HM03 Surf, and defeat Fantina for the Relic Badge.",
+    "sections": [
+      {
+        "heading": "Celestic Town and the Ruins",
+        "text": "North of Pastoria via Route 213 lies Celestic Town, gateway to the Celestic Ruins. Explore the Ruins - in Pearl, the vision here foreshadows Palkia (Dialga in Diamond version). The ancient lake guardians Uxie, Mesprit, and Azelf make their first appearance, setting up the Spear Pillar climax."
+      },
+      {
+        "heading": "Cynthia's grandmother and HM03 Surf",
+        "text": "In Celestic Town, Cynthia's grandmother asks for help (the Old Charm request). Complete it and she rewards you with HM03 Surf, letting you cross water once you have the Relic Badge. This also opens the path deeper into Sinnoh's waterways and toward Canalave."
+      },
+      {
+        "heading": "Back to Hearthome",
+        "text": "Return to Hearthome City. The Gym Leader Fantina is a Ghost-type specialist; her team includes Gengar-line threats, so bring Dark or Psychic coverage. Both the Cobble and Fen Badges are required before she can be challenged."
+      },
+      {
+        "heading": "Relic Badge and what it unlocks",
+        "text": "Defeat Fantina for the Relic Badge. Surf becomes usable in the field, opening Canalave City, Iron Island, and the lake routes. With five badges total you can now challenge the Mine Badge in Canalave - and the story pushes toward Team Galactic's Spear Pillar plan."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Reach Celestic Town, explore Celestic Ruins and meet the lake guardians, finish Cynthia's grandmother's request for HM03 Surf, return to Hearthome City, and beat Fantina for the Relic Badge."
+      }
+    ],
+    "references": [
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough",
+      "https://pokemondb.net/diamond-pearl/hms",
+      "https://marriland.com/diamond-pearl/walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Canalave Harbor & Byron's Mine Gym",
+    "description": "Surf to Canalave City, explore Iron Island for HM04 Strength and rare Pokémon, and defeat Steel/Rock-type Gym Leader Byron for the Mine Badge.",
+    "sections": [
+      {
+        "heading": "Route 218 and Canalave City",
+        "text": "With Surf, cross from Celestic/Pastoria waters to Canalave City, Sinnoh's harbor town. It has a large Poké Mart, Pokémon Center, a library with move-tutor services, and the Mine Badge Gym. Route 218's coast and the harbor area hold Water-type wilds; stock up before the Gym."
+      },
+      {
+        "heading": "Iron Island",
+        "text": "Iron Island is a small island south of Canalave reachable by boat; it houses wild Pokémon like Togepi-line species and important post-badge content. In Diamond/Pearl, HM04 Strength is actually found atop the Lost Tower's fifth floor (the old woman there) - pick it up on a Hearthome revisit; it lets you move boulders in Mt. Coronet and Victory Road."
+      },
+      {
+        "heading": "Canalave Gym - Mine Badge",
+        "text": "Gym Leader Byron uses Steel and Rock-type Pokémon. Defeat him for the Mine Badge, which unlocks field use of Strength. The Move Deleter also becomes available in Canalave City around this stage - essential for removing HM moves you no longer want."
+      },
+      {
+        "heading": "Canalave Library and side content",
+        "text": "The Canalave Library offers move tutors and a bargain area; check it for services that improve your team. Optional areas around the lakes (Valor, Verity, Acuity) hide items and Pokémon - some require Surf or field HMs you now have."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Surf to Canalave City, grab HM04 Strength from Lost Tower 5F if not done, explore Iron Island, beat Byron for the Mine Badge, learn about the Move Deleter, then head north toward the lakes and Snowpoint."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/diamond-pearl/hms",
+      "https://www.smogon.com/ingame/guides/dp-tms",
+      "https://marriland.com/diamond-pearl/walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Lake Siege & Candice's Icicle Gym",
+    "description": "Push north through Route 217 and the lake routes, fight Team Galactic at Lake Acuity's warehouse, and defeat Ice-type Gym Leader Candice in Snowpoint City for the Icicle Badge.",
+    "sections": [
+      {
+        "heading": "Route 217 and the lakes",
+        "text": "North of Canalave, Route 217 connects the lake region; HM08 Rock Climb is found near the hiker's house on this route and becomes usable after the Icicle Badge. The lakes Valor, Verity, and Acuity each have shorelines with items and rare spawns - the legendary lake guardians are tied to these waters."
+      },
+      {
+        "heading": "The lake guardian incident",
+        "text": "As you trek toward Snowpoint, the lake guardians Uxie, Mesprit, and Azelf attack near Mt. Coronet's north section - Team Galactic is manipulating events. You are swept away and must regroup; this is the 'lake siege' moment pushing you toward Acuity and the Galactic Warehouse. Heal and prepare a strong party."
+      },
+      {
+        "heading": "Lake Acuity and the Galactic Warehouse",
+        "text": "Lake Acuity's western shore holds the Team Galactic Warehouse, blocked until you use the Cipher Key. Inside, battle the guards, then head to Veilstone's Galactic HQ (accessed via the city) - clearing these facilities is required story progress before Spear Pillar. Stock up on items; the fights here are among the hardest before the Elite Four."
+      },
+      {
+        "heading": "Snowpoint City and Icicle Badge",
+        "text": "Snowpoint City is a winter resort town; its Gym Leader Candice uses Ice-type Pokémon (her team typically includes abomasnow-style threats and a Froslass). Defeat her for the Icicle Badge, unlocking Rock Climb in the field - required for Victory Road and Mt. Coronet's summit."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Take Route 217 north, survive the lake guardian incident, clear the Lake Acuity Galactic Warehouse and Veilstone Galactic HQ, reach Snowpoint City, pick up HM08 Rock Climb on Route 217, and beat Candice for the Icicle Badge."
+      }
+    ],
+    "references": [
+      "https://www.supercheats.com/guides/pokemon-diamond/mt-coronet-spear-pillar",
+      "https://pokemondb.net/diamond-pearl/hms",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Veilstone HQ Raid & Palkia at Spear Pillar",
+    "description": "Storm Team Galactic's Veilstone headquarters, climb Mt. Coronet to Spear Pillar, battle Mars, Jupiter, and Cyrus as the lake guardians intervene, and face Palkia - Pearl's version mascot.",
+    "sections": [
+      {
+        "heading": "Team Galactic HQ in Veilstone",
+        "text": "With story progress, infiltrate Team Galactic's Veilstone headquarters - a multi-floor base beneath the city. Fight through Grunts and Commanders to reach the core; this raid is a mandatory story step and yields useful items plus progress toward confronting Cyrus at Spear Pillar."
+      },
+      {
+        "heading": "Mt. Coronet north and Spear Pillar",
+        "text": "Return to Mt. Coronet's northern section and climb to the Spear Pillar, the mountain's summit. The path is guarded by Galactic forces; stock up and ensure your party can handle strong opponents - this is the game's climax approach."
+      },
+      {
+        "heading": "The Commander battles",
+        "text": "At the pillar you face double battles against Commanders Mars and Jupiter, with your rival joining you for support, then a solo rematch against Team Galactic's boss Cyrus. Save beforehand and heal - these are among the toughest story battles in the game."
+      },
+      {
+        "heading": "Palkia and the lake guardians",
+        "text": "Cyrus attempts to control the legendary of space. In Pokémon Pearl, Palkia (Water/Dragon, creator of space) awakens - in Diamond it is Dialga instead. The lake guardians Uxie, Mesprit, and Azelf intervene, shattering the Red Chain binding the legendary. Battle Palkia; you may catch it, defeat it, or run - if you defeat it, you can return later."
+      },
+      {
+        "heading": "Aftermath",
+        "text": "If you captured Palkia, claim the Lustrous Orb (Diamond players get the Adamant Orb instead) to boost its power. The lake guardians then scatter to their lakes - Uxie to Lake Acuity, Azelf to Lake Valor, Mesprit roams Sinnoh - all catchable later. Head to Sunyshore City for the Beacon Badge, then Victory Road and the Pokémon League."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Clear the Veilstone Galactic HQ, climb Mt. Coronet north to Spear Pillar, beat Mars/Jupiter and Cyrus, decide whether to catch Palkia and claim the Lustrous Orb, then proceed to Sunyshore City."
+      }
+    ],
+    "references": [
+      "https://www.supercheats.com/guides/pokemon-diamond/mt-coronet-spear-pillar",
+      "https://www.psypokes.com/dp/walkthrough.php?part=8",
+      "https://pokemondb.net/diamond-pearl/exclusive"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Victory Road, Elite Four & Champion Cynthia",
+    "description": "Earn the Beacon Badge from Volkner in Sunyshore, traverse Victory Road using your field HMs, then defeat your rival, the Elite Four, and Champion Cynthia to become Sinnoh's champion.",
+    "sections": [
+      {
+        "heading": "Sunyshore City and Beacon Badge",
+        "text": "After Spear Pillar, head to Sunyshore City via Route 222. Gym Leader Volkner uses Electric-type Pokémon; defeat him for the Beacon Badge, which unlocks HM07 Waterfall (given by Jasmine on the beach afterward). Waterfall is required for Victory Road's final stretch and various cave exits."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Route 223 leads from Sunyshore to the Pokémon League; Victory Road is the long gauntlet before the Elite Four. Bring a healed, leveled party and ensure your team has field HMs where needed - Rock Climb sections, Strength boulders, and the waterfall exit. Wild Pokémon here are strong; train beforehand if possible."
+      },
+      {
+        "heading": "The Elite Four",
+        "text": "Inside the Pokémon League building, your rival battles you first, then the Elite Four in order: Aaron (Bug), Bertha (Ground), Flint (Fire), and Lucian (Psychic). Bring type coverage - Ground and Fire teams hit hard, and Lucian's Psychic types fear Dark and Ghost. Heal between battles using the building's facilities."
+      },
+      {
+        "heading": "Champion Cynthia",
+        "text": "After the Elite Four, Cynthia awaits as Sinnoh's Champion. Her team typically features Garchomp, Roserade, Lucario, and Milotic at high levels - one of the strongest champion teams in the series. Defeat her to become Champion and see the credits; the story's main conflict is resolved but Sinnoh opens up for post-game exploration."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Beat Volkner for Beacon Badge and HM07 Waterfall, clear Victory Road, win the rival battle and all four Elite Four members, defeat Cynthia, then return to Sandgem Town to begin post-game unlocks."
+      }
+    ],
+    "references": [
+      "https://pokedream.com/games/diamondpearl/walkthrough/18-pokemonleague.php",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Victory_Road",
+      "https://pokemondb.net/diamond-pearl"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Rare & Legendary Pokémon Secrets",
+    "description": "Post-game legendaries and secrets in Pearl: version exclusives, Giratina's Origin Forme in Turnback Cave, the lake guardians, Regis and Regigigas, Manaphy egg and Phione, and event-only mythicals.",
+    "sections": [
+      {
+        "heading": "Version exclusives",
+        "text": "Pearl's exclusive wild Pokémon differ from Diamond's: Pearl has Slowpoke/Slowbro/Slowking, Pinsir, Misdreavus/Mismagius, Houndour/Houndoom, Stantler, the Spheal line, the Bagon line, Shieldon/Bastiodon, Glameow/Purugly, and Palkia - versus Diamond's Dialga, Cranidos line, Stunky line, Aron line, Larvitar line, Kecleon, Seel, Scyther, Murkrow, and Poochyena lines. Trading with a Diamond owner completes your Pokédex."
+      },
+      {
+        "heading": "Giratina in Turnback Cave",
+        "text": "After the Spear Pillar events, the Turnback Cave in Mt. Coronet's north connects deeper into the mountain and houses Giratina in its Origin Forme - the Pokémon that twisted the distortion of space. Bring a strong Dark/Ghost-resistant plan; this is one of Pearl's hardest optional legendaries."
+      },
+      {
+        "heading": "Lake guardians and the Regis",
+        "text": "Uxie waits at Lake Acuity, Azelf at Lake Valor, and Mesprit roams Sinnoh - all three are catchable post-game. The Regis: Regirock on Route 206 (requires the Relic Badge to move the boulder), Regice in a Route 217 cave (requires Icicle Badge), and Registeel on Route 228. Catch all three, then Regigigas can be challenged in Snowpoint Temple."
+      },
+      {
+        "heading": "Manaphy egg and Phione",
+        "text": "Trading with a specific NPC yields the Manaphy Egg; hatch it to get Manaphy, which cannot breed - instead, breeding produces Phione eggs. This egg is Pearl/Diamond-era content available through the in-game trade."
+      },
+      {
+        "heading": "Event-only and absent mythicals",
+        "text": "Jirachi (via event Wish Egg), Arceus, Darkrai, Shaymin, and Heatran are not normally catchable in Pearl - Darkrai/Shaymin/Heatran's main story content is Platinum-exclusive, and Rotom/Cresselia were event distributions in D/P. Don't expect Stark Mountain content in Pearl."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Trade for Diamond exclusives, catch Giratina in Turnback Cave, catch Uxie/Azelf and find Mesprit, collect the Regis for Regigigas, get the Manaphy egg and breed Phione."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/diamond-pearl/exclusive",
+      "https://marriland.com/diamond-pearl/walkthrough/post-game/",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Post-game Battle Frontier & Trophy Garden",
+    "description": "Sinnoh's post-game: the National Dex via Pal Park and PokéRadar, Routes 219-221, the Trophy Garden, the Great Marsh's deeper hunts, and the five-facility Battle Frontier.",
+    "sections": [
+      {
+        "heading": "National Dex, Pal Park, and PokéRadar",
+        "text": "After beating the Elite Four and seeing all 150 Sinnoh Pokédex entries (the Celestic Town old woman can show you the version-exclusive legendary's picture if needed), return to Professor Rowan in Sandgem Town. Professor Oak appears and gives you the National Dex, unlocking Pal Park (migrate Pokémon from GBA games via the DS slot) and the PokéRadar for finding rare grass encounters."
+      },
+      {
+        "heading": "Routes 219-221 and post-game areas",
+        "text": "New routes open in the post-game with additional wild Pokémon; explore them for species not available earlier. The Sinnoh Underground also lets you dig for items, spheres, and fossils."
+      },
+      {
+        "heading": "Trophy Garden",
+        "text": "Behind Veilstone's Game Corner, the Trophy Garden awards Pokémon based on your Game Coins; its lineup rotates and differs between Diamond and Pearl versions. Earn Game Coins at the Game Corner's slots to collect its residents."
+      },
+      {
+        "heading": "Battle Frontier",
+        "text": "In Snowpoint City, the Battle Frontier hosts five facilities - Battle Tower, Battle Arcade, Battle Factory, Battle Hall, and Battle Castle - where you battle AI trainers for Battle Points. Earn BP to buy items, TMs, and move tutors, and climb each facility's ranks. This is Pearl's main post-game challenge."
+      },
+      {
+        "heading": "Great Marsh and Fight Area",
+        "text": "Return to the Pastoria Great Marsh for deeper safari sessions and the Pokémon of the day; the Fight Area near it hosts optional trainer battles. Both reward repeated visits with rare catches."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Get the National Dex from Rowan/Oak, use Pal Park and PokéRadar, explore post-game routes and the Underground, visit the Trophy Garden, climb the Battle Frontier ranks, and revisit the Great Marsh."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/diamond-pearl",
+      "https://marriland.com/diamond-pearl/walkthrough/post-game/",
+      "https://gamefaqs.gamespot.com/ds/925602-pokemon-pearl-version/faqs/54062"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "pearl",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Complete HMs, Quest Items & In-Game Trades",
+    "description": "A reference chapter for Pearl: every HM's location and required badge, the four NPC trades, key quest items like the Pokétch apps, and tips for team building.",
+    "sections": [
+      {
+        "heading": "HM locations and badge requirements",
+        "text": "HM01 Cut: Cynthia in Eterna City (needs Forest Badge in field). HM02 Fly: Veilstone Galactic Warehouse after beating the two Grunts (needs Cobble Badge). HM03 Surf: Cynthia's grandmother in Celestic Town after her request (needs Relic Badge). HM04 Strength: old woman on Lost Tower 5F in D/P (needs Mine Badge). HM05 Defog: boy at Great Marsh entrance (needs Fen Badge). HM06 Rock Smash: Hiker at Oreburgh Gate (needs Coal Badge). HM07 Waterfall: Jasmine in Sunyshore after Volkner (needs Beacon Badge). HM08 Rock Climb: Route 217 near the hiker's house (needs Icicle Badge)."
+      },
+      {
+        "heading": "In-game trades",
+        "text": "Four NPC trades exist in Pearl: Oreburgh City - trade Machop for an Abra (holding Oran Berry); Eterna City - trade Buizel for a Chatot; Snowpoint City - trade Medicham for a Haunter (it holds an Everstone, so remove it before trading onward if you want Gengar); Sea Route 226 - trade Finneon for a Magikarp. Traded Pokémon gain bonus experience but may disobey without enough badges."
+      },
+      {
+        "heading": "Pokétch and key items",
+        "text": "The Pokétch (from the Jubilife clown quest) hosts 25 apps in total - highlights include Dowsing Machine (item finder), Berry Searcher, Marking Map, Chain Counter, Day Care Checker, and a step counter. Other key items: Town Map and Running Shoes (early game), Parcel (Jubilife), the Cipher Key (Floaroma/Veilstone warehouse), and the Move Deleter in Canalave City for removing HM moves."
+      },
+      {
+        "heading": "Team and progression tips",
+        "text": "Type coverage matters more than levels: bring answers to Rock/Ground (Flying, Water, Grass), Fire (Water, Ground), and Psychic (Dark, Ghost). Teach HM moves to a dedicated 'HM buddy' like Bidoof/Bibarel rather than your main battler, and use the Move Deleter once unlocked. Pearl's version exclusives - especially the Spheal and Bagon lines - are worth catching for the National Dex."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Collect all eight HMs at their listed locations, complete the four NPC trades, finish the Pokétch app collection, visit the Move Deleter, and keep a balanced team for Victory Road and the Battle Frontier."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/diamond-pearl/hms",
+      "https://www.smogon.com/ingame/guides/dp-tms",
+      "https://www.pokemon-france.com/en/guides/diamond-pearl-platinum/gift-unique-pokemon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

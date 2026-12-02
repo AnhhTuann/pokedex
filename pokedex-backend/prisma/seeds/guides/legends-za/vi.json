@@ -1,0 +1,618 @@
+[
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Thành phố Lumiose và Dự án tái thiết đô thị",
+    "description": "Giới thiệu Pokémon Legends: Z-A: Lumiose City tương lai, dự án tái thiết của Quasartico Inc., Wild Zone, giải đấu Z-A Royale và bí ẩn Mega Tiến Hóa Hoang Dã.",
+    "sections": [
+      {
+        "heading": "Một thành phố được tái thiết quanh Pokémon",
+        "text": "Pokémon Legends: Z-A diễn ra tại Lumiose City, thủ phủ của vùng Kalos, khoảng năm năm sau sự kiện Pokémon X và Y. Một sự cố thảm khốc liên quan đến Team Flare và vũ khí tối thượng năm năm trước đã phá hủy một phần thành phố, và một dự án tái thiết đô thị quy mô lớn đang được triển khai để khôi phục nó. Lần này bản thân thành phố là thế giới mở: mọi khu phố, con phố và mái nhà của Lumiose đều có thể khám phá bằng chân ban ngày, và bố cục thành phố thay đổi mạnh sau khi mặt trời lặn."
+      },
+      {
+        "heading": "Quasartico Inc. và Jett",
+        "text": "Dự án tái thiết do Quasartico Inc. đứng đầu, một tập đoàn tư nhân với CEO hào nhoáng Jett — người chào đón bạn tại ga Gare de Lumiose ngay khi đến nơi. Jett giải thích tầm nhìn: thay vì những con phố vắng vẻ, Pokémon giờ sống trong các khu vực kín đặc biệt gọi là Wild Zone rải rác khắp thành phố, được bảo vệ bởi rào chắn ba chiều. Quasartico cũng tài trợ Z-A Royale, giải đấu Pokémon toàn thành phố làm xương sống của câu chuyện."
+      },
+      {
+        "heading": "Wild Zone",
+        "text": "Wild Zone là những khu vực nhỏ được rào lại nơi Pokémon hoang dã sinh sống bên trong Lumiose City. Mỗi khu có quần xã và loài khác nhau; một số mở khóa theo tiến trình cốt truyện, bắt đầu với Wild Zone 1 trong main mission thứ ba. Pokémon Alpha khổng lồ cũng xuất hiện trong các khu và rơi vật phẩm giá trị khi bị đánh bại. Ban ngày bạn khám phá thành phố, vào Wild Zone và bắt hoặc chiến đấu với Pokémon; ban đêm cùng những con phố đó biến thành đấu trường cho Z-A Royale."
+      },
+      {
+        "heading": "Z-A Royale",
+        "text": "Z-A Royale là câu trả lời của Lumiose City cho các trận đấu Pokémon cạnh tranh. Mỗi đêm, các battle zone mở ra ở các khu vực thành phố, nơi bạn đánh bại Trainer để nhận huy chương và thẻ thưởng, rồi dùng điểm để mua Challenger's Ticket tham gia trận vòng loại với đối thủ có hạng. Người chơi leo từ Rank Z (thấp nhất) qua các chữ cái lên đến Rank A, hạng cao nhất. Đạt Rank A giúp người thắng nhận một điều ước do Quasartico ban tặng."
+      },
+      {
+        "heading": "Mega Tiến Hóa Hoang Dã",
+        "text": "Sáu tháng trước khi game bắt đầu, Pokémon ở Lumiose City bắt đầu tự Mega Tiến Hóa mà không cần Trainer — hiện tượng gọi là Rogue Mega Evolution. Chúng tấn công người và Pokémon vô tội vạ, và trở thành mối đe dọa trung tâm của câu chuyện. Mega Tiến Hóa trở lại series sau khi vắng mặt kể từ thế hệ VI, giờ gắn với Mega Ring và Mega Stone do Trainer mang theo."
+      },
+      {
+        "heading": "Bóng ma Team Flare",
+        "text": "Thành phố vẫn còn vết sẹo của cuộc tấn công của Team Flare năm năm trước, và tàn dư tổ chức vẫn hoạt động ở Lumiose. Một nhân vật bí ẩn chỉ được gọi là L xuất hiện quanh các sự kiện, còn Pokémon huyền thoại Zygarde ngày càng quan tâm đến bạn khi bạn xử lý các trận Rogue Mega. Một số tổ chức cũng quan trọng với cốt truyện: Team MZ (nhóm ở Hotel Z mà bạn gia nhập), Rust Syndicate, Fists of Justice, FRIM và Neo Team Flare."
+      },
+      {
+        "heading": "Bạn sẽ làm gì",
+        "text": "Bạn đóng vai một lữ khách đến Lumiose City với chiếc túi bị đánh cắp, người đồng hành mới tên Urbain hoặc Taunie tùy ngoại hình nhân vật chọn, và một Pokémon đồng đội đầu tiên chọn từ Chikorita, Totodile hoặc Tepig. Mục tiêu của bạn là leo hạng trong Z-A Royale, giúp dẹp yên các Pokémon Rogue Mega trước khi chúng gây hại, và cuối cùng khám phá nguồn gốc hiện tượng cùng cứu thành phố."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Nhập cảnh, chiếc túi bị đánh cắp và đồng đội đầu tiên",
+    "description": "Main mission 1-2: gặp Urbain/Taunie, đuổi theo Pancham ăn cắp túi, chọn Chikorita, Totodile hoặc Tepig, và thoát khỏi battle zone ban đêm để đến Hotel Z.",
+    "sections": [
+      {
+        "heading": "Bước xuống tàu",
+        "text": "Sau khi chọn ngoại hình nhân vật, bạn đến ga Gare de Lumiose tại Lumiose City. Urbain hoặc Taunie (người đồng hành tương ứng ngoại hình bạn chọn) chào đón và đề nghị giúp quảng bá Hotel Z. Trước khi kịp quay video, Jett xuất hiện để giải thích dự án tái thiết đô thị, và trong lúc bạn phân tâm, một Pancham giật mất túi hành lý và bỏ chạy. Đây chính là Main Mission 1: Get Your Travel Bag Back!"
+      },
+      {
+        "heading": "Chọn Pokémon đồng đội",
+        "text": "Urbain/Taunie cho bạn mượn một trong ba Pokémon của họ: Chikorita (Cỏ), Totodile (Nước) hoặc Tepig (Lửa), đều ở level 5. Tương tác với từng con để chiến đấu giành quyền chọn; lựa chọn là vĩnh viễn và hai con còn lại sẽ vào đội của đối thủ sau này. Đây là chiến đấu thời gian thực: giữ nút ngắm và phím lệnh để tấn công hoặc dùng chiêu trạng thái, điều khiển vòng quanh đấu trường bằng cần trái. Nên save trước khi quyết định nếu muốn so sánh chỉ số."
+      },
+      {
+        "heading": "Andi, Andre và chiếc túi",
+        "text": "Pancham dẫn bạn đến Andi và Andre, hai cư dân kiêm đối thủ của Urbain/Taunie. Andi hứa trả túi nếu bạn thắng trận. Thắng trận và bạn lấy lại hành lý, học cách hệ thống chiến đấu thời gian thực hoạt động, và nếm thử đấu trường đường phố của Lumiose."
+      },
+      {
+        "heading": "Đêm đầu tiên trong thành phố",
+        "text": "Khi đêm buông, Lumiose thay đổi: battle zone kích hoạt ở các khu vực và Trainer thù địch xuất hiện trên đường phố. Main Mission 2 yêu cầu bạn thoát khỏi battle zone với sự giúp đỡ của Urbain/Taunie và đến nơi an toàn là Hotel Z. Hãy nắm sớm nhịp ngày/đêm — phần lớn tiến trình cốt truyện và khám phá Wild Zone diễn ra ban ngày, còn Z-A Royale và đấu đường phố diễn ra ban đêm."
+      },
+      {
+        "heading": "Team MZ",
+        "text": "Tại Hotel Z bạn gặp AZ, chủ khách sạn đã tồn tại hàng thế kỷ, và Floette của ông, cùng đồng đội Naveen và Lida. Bạn chính thức gia nhập Team MZ, nhóm nhỏ sẽ hỗ trợ xử lý các vụ Rogue Mega trong suốt cốt truyện. Hotel Z trở thành căn cứ: nghỉ hoặc hồi phục tại đây hay Pokémon Center, và ghé thăm đồng đội để nhận nhiệm vụ mới."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Chọn starter sau khi so sánh ba lựa chọn, lấy lại túi từ Andi, học điều khiển chiến đấu thời gian thực (tấn công, chiêu trạng thái, né tránh), sống sót đêm đầu tiên và đến Hotel Z, đồng thời đăng ký Pokémon đồng đội vào Pokédex."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A/Part_1",
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Ổn định cuộc sống và những trận Z-A Royale đầu tiên",
+    "description": "Main mission 3-5: học vòng lặp trong thành phố, ghé Pokémon Center, bắt Pokémon Wild Zone đầu tiên và bắt đầu leo hạng Z-A Royale.",
+    "sections": [
+      {
+        "heading": "Cuộc sống mới ở Lumiose (Mission 3)",
+        "text": "Urbain/Taunie chỉ cho bạn những điều cơ bản: chiến đấu với họ trước khách sạn, ghé Pokémon Center gần Gare de Lumiose để học cách hồi phục và đăng ký, rồi vào một Wild Zone bắt Pokémon hoang dã đầu tiên. Nhiệm vụ yêu cầu bạn bắt Fletchling, làm yếu Bunnelby trước khi ném Poké Ball, và đăng ký ít nhất năm loài vào Pokédex."
+      },
+      {
+        "heading": "Wild Zone vận hành thế nào",
+        "text": "Wild Zone là các khu vực kín nơi Pokémon hoang dã lang thang trong những quần xã khác nhau. Tiếp cận lặng lẽ, làm yếu hoặc đánh bất ngờ mục tiêu rồi ném Poké Ball — quy tắc thời gian thực áp dụng cho việc bắt giống như chiến đấu. Các khu đầu game có Fletchling, Bunnelby, Pidgey, Weedle, Mareep, Scatterbug và Pichu cùng nhiều loài khác. Đánh bại Pokémon Alpha trong khu cho vật phẩm hữu ích."
+      },
+      {
+        "heading": "Thành phố trong bóng tối của Prism Tower (Mission 5)",
+        "text": "Khi khám phá, bạn sẽ liên tục thấy Prism Tower sừng sững trên Lumiose — nơi xảy ra sự cố Team Flare năm xưa. Nhiệm vụ này giới thiệu thêm các khu vực thành phố và đặt nền cho chủ đề lặp lại: quá khứ của Lumiose không bao giờ xa. Side mission (biểu tượng chấm than xanh dương) cũng bắt đầu xuất hiện từ đây; chúng tùy chọn nhưng cho vật phẩm và tiến độ Pokédex."
+      },
+      {
+        "heading": "Chiến đấu trong Z-A Royale (Mission 4)",
+        "text": "Ban đêm, battle zone mở ở các khu vực thành phố. Đánh bại Trainer bên trong — tốt nhất là đánh bất ngờ để nhận thưởng — thu thập huy chương và thẻ thưởng, rồi dùng điểm để mua Challenger's Ticket. Vé cho phép bạn tham gia trận vòng loại với đối thủ có hạng. Mọi người đều bắt đầu ở Rank Z, hạng thấp nhất."
+      },
+      {
+        "heading": "Những trận thăng hạng đầu",
+        "text": "Các đối thủ vòng loại đầu tiên là Zachary (Rank Z→Y), Yvonne (Y→X) và Xavi (X→W), trải dài qua các mission 4 đến 7 tùy tiến độ. Thắng trận thăng hạng để nhảy từng chữ cái. Thua không sao — bạn có thể thử lại, và hồi phục tại Pokémon Center hoặc Hotel Z sẽ chữa đội hình."
+      },
+      {
+        "heading": "Checklist ngày/đêm",
+        "text": "Ban ngày: khám phá khu phố, vào Wild Zone đã mở, làm main mission và side mission. Ban đêm: dọn battle zone, cày huy chương và thẻ thưởng, kiếm Challenger's Ticket và đánh trận thăng hạng. Luôn kiểm tra bản đồ — main mission có biểu tượng lục giác vàng, side mission có dấu chấm than xanh."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Rank V, Zygarde và Bí mật của Mega Tiến Hóa",
+    "description": "Main mission 6-10: leo đến Rank V và F, đuổi theo Pokémon bí ẩn Zygarde, nhận Mega Ring, chiêu mộ Mega Absol và gặp Vinnie tại Quasartico Inc.",
+    "sections": [
+      {
+        "heading": "Đạt Rank V (Mission 6-8)",
+        "text": "Tiếp tục vòng lặp ban đêm: dọn Trainer trong battle zone, thu thập huy chương và thẻ thưởng, mua Challenger's Ticket và thắng trận vòng loại. Willem, một người phục vụ, là đối thủ Rank W→V của bạn khoảng mission 8. Khi hạng tăng, đối thủ có đội mạnh hơn — hãy level Pokémon đồng đội và Pokémon mới bắt được trong chu kỳ ban ngày."
+      },
+      {
+        "heading": "Đuổi theo Pokémon bí ẩn (Mission 9)",
+        "text": "Sau khi đạt Rank V, một Pokémon lạ xuất hiện và dường như muốn bạn đi theo — đây là lần đầu bạn gặp Zygarde, sinh vật sẽ tái xuất hiện xuyên suốt cốt truyện. Lucario của AZ chặn bạn lại và trao Mega Ring, thiết bị Trainer dùng để Mega Tiến Hóa Pokémon. Sau đó bạn đối đầu Rogue Mega Absol trên mái nhà; dẹp yên nó và nó gia nhập phe bạn như đồng minh tạm thời."
+      },
+      {
+        "heading": "Bí mật của Mega Tiến Hóa (Mission 10)",
+        "text": "Đồng đội của bạn chiến đấu với bạn để bạn tập Mega Tiến Hóa Absol bằng Mega Ring và đá Absolite. Đến văn phòng Quasartico Inc. gặp Vinnie, giám đốc phụ trách Z-A Royale, và nhận Challenger's Ticket đầu tiên cho trận thăng hạng tiếp theo. Nhiệm vụ này giải thích Mega Tiến Hóa cần Mega Ring, Mega Stone và sự gắn kết với Pokémon."
+      },
+      {
+        "heading": "Đạt Rank F — Vinnie",
+        "text": "Vinnie cho bạn một cú hích hạng lớn, cho phép bỏ qua vài hạng trung gian và lên thẳng Rank F. Đối thủ vòng loại Rank F chính là Vinnie. Trận này là cột mốc: nó mở khóa các vụ Rogue Mega Evolution thành công việc chính thức của Team MZ và giới thiệu khuôn mẫu lặp lại cho phần còn lại của câu chuyện — Vinnie báo cáo một con rogue, team tách ra, và bạn dẹp yên từng con."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Thắng trận Rank V, đi theo Zygarde lên mái nhà, nhận Mega Ring, đánh bại và chiêu mộ Mega Absol, học Mega Tiến Hóa với Absolite, ghé Quasartico Inc., và thắng Vinnie để đạt Rank F."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/",
+      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Những Rogue Mega đầu tiên và Rank E",
+    "description": "Main mission 11-14: Vinnie giao các vụ điều tra Rogue Mega đầu tiên — Slowbro, Camerupt và Victreebel — rồi bạn đối đầu streamer Canari trong trận Rank E.",
+    "sections": [
+      {
+        "heading": "Cơ chế nhiệm vụ Rogue Mega",
+        "text": "Từ đây cốt truyện luân phiên hai vòng lặp. Vinnie báo cáo các vụ Rogue Mega mới tại Quasartico Inc.; Team MZ chia nhau xử lý và Urbain/Taunie gặp bạn tại mỗi con rogue, nơi bạn làm yếu và dẹp yên Pokémon Mega Tiến Hóa điên cuồng trong trận đấu đặc biệt. Đánh bại đủ ba con rogue trong một đợt sẽ mở trận thăng hạng tiếp theo. Mỗi rogue bị dẹp yên cũng rơi Mega Stone của nó."
+      },
+      {
+        "heading": "Rogue Mega Slowbro (Mission 11)",
+        "text": "Cuộc điều tra đầu tiên đưa bạn đi tìm Rogue Mega Slowbro đâu đó trong Lumiose. Team MZ phối hợp tiếp cận — chú ý điểm hẹn được giao và làm theo Urbain/Taunie. Đánh bại nó để nhận Slowbronite và học nhịp trận boss: né tránh, làm yếu, rồi kết liễu chính xác."
+      },
+      {
+        "heading": "Rogue Mega Camerupt (Mission 12)",
+        "text": "Con rogue thứ hai là Mega Camerupt hệ Lửa. Đòn hệ Đất và bố trí cẩn thận quan trọng trong các trận này. Như với Slowbro, hãy dẹp yên Pokémon thay vì chỉ hạ gục nó, và nhận Cameruptite sau đó."
+      },
+      {
+        "heading": "Rogue Mega Victreebel (Mission 13)",
+        "text": "Con rogue thứ ba là Mega Victreebel, hệ Cỏ nặng ký với sức chịu đòn cao. Hoàn thành cả ba và bạn đã chứng minh năng lực xử lý rogue của Team MZ; trận thăng hạng tiếp theo mở ra."
+      },
+      {
+        "heading": "Đạt Rank E — Canari (Mission 14)",
+        "text": "Đối thủ vòng loại Rank E của bạn là Canari, một streamer nổi tiếng. Trận đấu có gimmick Nari-Quiz của cô — hãy chuẩn bị cho đội hình theo chủ đề của cô. Thắng trận giúp bạn tiến gần Rank D và giữ đà câu chuyện."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Hoàn thành cả ba điều tra rogue và nhận Slowbronite, Cameruptite, Victreebelite, hồi phục giữa các trận, rồi thắng trận Rank E của Canari."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Công việc cho Team MZ và Rank D",
+    "description": "Main mission 15-19: nhận nhiệm vụ Team MZ, dẹp yên Mega Beedrill, Hawlucha và Banette, đạt Rank D, và khám phá bí ẩn em gái mất tích của Nivis.",
+    "sections": [
+      {
+        "heading": "Công việc cho Team MZ (Mission 15)",
+        "text": "Vinnie giao cho Team MZ một nhiệm vụ phối hợp mở đầu chặng truyện tiếp theo: nhiều báo cáo Rogue Mega cùng lúc, và team chia nhau xử lý. Bạn sẽ gặp ba trận rogue riêng — Beedrill, Hawlucha và Banette — mỗi trận gặp đồng đội ở điểm hẹn định sẵn."
+      },
+      {
+        "heading": "Rogue Mega Beedrill (Mission 16)",
+        "text": "Mega Beedrill hệ Bọ đánh nhanh và mạnh. Hãy dùng khắc chế và giữ Pokémon khỏe giữa các lần thử; phần thưởng là Beedrillite. Khi số lượng rogue tăng, mức độ nghiêm trọng của mỗi trận cũng tăng."
+      },
+      {
+        "heading": "Rogue Mega Hawlucha (Mission 17)",
+        "text": "Mega Hawlucha là mối đe hệ Đấu/Cánh. Đòn hệ Điện, Băng hoặc Đá khắc chế tốt. Nhận Hawluchite sau khi dẹp yên nó."
+      },
+      {
+        "heading": "Rogue Mega Banette (Mission 18)",
+        "text": "Mega Banette khép bộ ba là đối thủ hệ Ma. Đòn hệ Bóng tối và Ma rất hữu ích ở đây. Sau khi xử lý cả ba rogue, câu chuyện chuyển sang trận thăng hạng."
+      },
+      {
+        "heading": "Đạt Rank D — Nivis và Gwynn (Mission 19)",
+        "text": "Đối thủ Rank D của bạn là Nivis thuộc Fists of Justice. Trận đấu có một twist: em gái út của Nivis là Gwynn đã mất tích, và trận đấu (cùng những gì tiếp theo) gắn với bí ẩn liên quan đến cống ngầm dưới Lumiose. Để ý hội thoại — tuyến cống ngầm này quan trọng sau này."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Hoàn thành nhiệm vụ Team MZ, đánh bại và dẹp yên Mega Beedrill, Hawlucha, Banette (nhận Beedrillite, Hawluchite, Banettite), thắng Nivis để đạt Rank D, và ghi nhớ manh mối cống ngầm của Gwynn."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://game8.co/games/Pokemon-Legends-Z-A/archives/556189"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Rust Syndicate và Rank C",
+    "description": "Main mission 20-24: trả món nợ với Rust Syndicate, dẹp yên Mega Mawile, Barbaracle và Ampharos, đạt Rank C, và dự dạ hội Le Crésus cùng FRIM.",
+    "sections": [
+      {
+        "heading": "Yêu cầu từ Rust Syndicate (Mission 20)",
+        "text": "Rust Syndicate, một tổ chức đường phố ở Lumiose, gọi món nợ mà Team MZ phải trả. Yêu cầu này kéo bạn vào quỹ đạo của họ và dẫn đến các điều tra rogue tiếp theo. Hãy chuẩn bị cho những trận đấu khó hơn phía trước."
+      },
+      {
+        "heading": "Rogue Mega Mawile (Mission 21)",
+        "text": "Con rogue đầu tiên của arc này là Mega Mawile, hệ Thép/Hệ Tiên uy hiểm. Mang theo đòn hệ Lửa, Đất hoặc Đấu. Phần thưởng: Mawilite."
+      },
+      {
+        "heading": "Rogue Mega Barbaracle (Mission 22)",
+        "text": "Mega Barbaracle là tường hệ Đá/Nước dày dặn. Đòn hệ Điện, Cỏ và Đấu khắc chế nó. Phần thưởng: Barbaraclite."
+      },
+      {
+        "heading": "Rogue Mega Ampharos (Mission 23)",
+        "text": "Mega Ampharos khép bộ ba là hệ Điện/Rồng. Đòn hệ Đất là điểm yếu then chốt — gợi ý quý giá vì nhiều đối thủ trong thành phố dùng hệ Điện. Phần thưởng: Ampharosite."
+      },
+      {
+        "heading": "Đạt Rank C — Corbeau (Mission 24)",
+        "text": "Đối thủ vòng loại Rank C của bạn là Corbeau, trùm Bruiser Clan. Đây là trận thăng hạng khó nhất từ trước đến giờ, và câu chuyện cũng tiến triển qua dạ hội Le Crésus nơi bạn giao lưu với FRIM (Jacinthe và Lebanne). Hãy hồi phục đội hình và đảm bảo level phù hợp trước khi thử."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Giải quyết yêu cầu của Rust Syndicate, dẹp yên Mawile, Barbaracle và Ampharos (nhận Mawilite, Barbaraclite, Ampharosite), chuẩn bị cho trận Rank C với Corbeau, và tham dự dạ hội Le Crésus."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Battle Court, SBC và Rank B",
+    "description": "Main mission 25-30: dàn xếp đối đầu tại Battle Court, nhận lời mời của SBC, dẹp yên Mega Froslass, Altaria và Venusaur, và đối đầu Jacinthe tại Grand Games.",
+    "sections": [
+      {
+        "heading": "Đối đầu tại Battle Court (Mission 25)",
+        "text": "Một cuộc đối đầu leo thang tại địa điểm Battle Court trong Lumiose. Nhiệm vụ này tiếp tục tuyến Rust Syndicate/Bruiser Clan và nâng mức cược trước trận thăng hạng tiếp theo. Đi theo biểu tượng cốt truyện trên bản đồ và chuẩn bị cho một trận trainer quan trọng."
+      },
+      {
+        "heading": "Lời mời từ SBC (Mission 26)",
+        "text": "SBC — một tổ chức đấu Pokémon của Lumiose — gửi lời mời cho bạn, kéo bạn vào vòng tròn của họ cho phần giữa của câu chuyện. Nhiệm vụ gồm các cảnh cốt truyện và chuẩn bị cho các điều tra rogue tiếp theo."
+      },
+      {
+        "heading": "Rogue Mega Froslass (Mission 27)",
+        "text": "Mega Froslass là hệ Băng/Ma. Đòn hệ Lửa, Đấu, Đá và Thép đều gây áp lực tốt. Phần thưởng: Froslassite."
+      },
+      {
+        "heading": "Rogue Mega Altaria (Mission 28)",
+        "text": "Mega Altaria là hệ Rồng/Tiên dày dặn — một trong những rogue khó nhất hiện tại. Đòn hệ Băng và Tiên khắc chế tốt. Phần thưởng: Altarianite."
+      },
+      {
+        "heading": "Rogue Mega Venusaur (Mission 29)",
+        "text": "Mega Venusaur khép bộ ba là tường hệ Cỏ/Độc. Đòn hệ Lửa, Băng, Bay và Siêu năng khắc chế tốt nhất. Phần thưởng: Venusaurite."
+      },
+      {
+        "heading": "Đạt Rank B — Jacinthe (Mission 30)",
+        "text": "Đối thủ Rank B của bạn là Jacinthe thuộc FRIM tại giải Grand Games. Đây là trận đấu trọng đại với một bất ngờ lớn trong cốt truyện — hãy vào trận với đội hình mạnh, đã hồi phục đầy đủ, và đừng bỏ qua đoạn cutscene."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Dàn xếp đối đầu tại Battle Court, nhận lời mời của SBC, đánh bại Froslass, Altaria và Venusaur (nhận Froslassite, Altarianite, Venusaurite), và thắng trận Rank B của Jacinthe tại Grand Games."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Lời triệu của Vinnie và những Rogue cuối cùng",
+    "description": "Main mission 31-35: đáp ứng triệu tập của Vinnie, dẹp yên Mega Dragonite, Tyranitar và Starmie, rồi truy đuổi Cendro đến Lysandre Labs để đạt Rank A.",
+    "sections": [
+      {
+        "heading": "Lời triệu của Vinnie (Mission 31)",
+        "text": "Vinnie gọi Team MZ đến triệu tập, báo hiệu giai đoạn cuối đang đến: hoạt động rogue đang gia tăng và sự thật về Zygarde cùng 'L' đang khép lại. Các cảnh cốt truyện ở đây chuẩn bị cho chặng cuối hướng đến Rank A."
+      },
+      {
+        "heading": "Rogue Mega Dragonite (Mission 32)",
+        "text": "Mega Dragonite là cỗ máy hệ Rồng/Bay mạnh nhất trong số các rogue. Đòn hệ Băng là thiết yếu; đòn hệ Tiên cũng hỗ trợ tốt. Phần thưởng: Dragoninite."
+      },
+      {
+        "heading": "Rogue Mega Tyranitar (Mission 33)",
+        "text": "Mega Tyranitar là hệ Đá/Bóng tối với công kích khổng lồ. Đòn hệ Đấu, Đất, Bọ, Tiên, Nước và Cỏ đều khắc chế — hãy mang đội hình đa dạng. Phần thưởng: Tyranitarite."
+      },
+      {
+        "heading": "Rogue Mega Starmie (Mission 34)",
+        "text": "Mega Starmie là hệ Nước/Siêu năng nhanh nhẹn. Đòn hệ Điện, Cỏ, Bọ và Ma gây áp lực tốt. Phần thưởng: Starminite. Đây là ba Pokémon Rogue Mega cuối cùng của cốt truyện chính."
+      },
+      {
+        "heading": "Đạt Rank A — Cendro (Mission 35)",
+        "text": "Đối thủ vòng loại Rank A của bạn là Cendro thuộc Neo Team Flare. Cuộc truy đuổi dẫn thẳng đến Lysandre Labs, nơi danh tính của L — được tiết lộ là Lysandre của Team Flare — trở nên rõ ràng. Nhiệm vụ này là đường đà cho cao trào câu chuyện; hãy chuẩn bị cho trận thăng hạng cuối cùng đầy thử thách."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đáp ứng lời triệu của Vinnie, đánh bại Dragonite, Tyranitar và Starmie (nhận Dragoninite, Tyranitarite, Starminite), theo Cendro đến Lysandre Labs, và chuẩn bị cho trận đối đầu Rank A."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Kết thúc: Prism Tower hóa ác",
+    "description": "Main mission 36-37: Prism Tower thức tỉnh, Urbain/Taunie Mega Tiến Hóa Eternal Flower Floette chống lại 'Ange', và toàn Lumiose đoàn kết trong Operation Protect Lumiose.",
+    "sections": [
+      {
+        "heading": "Prism Tower hóa ác (Mission 36)",
+        "text": "Sau khi đạt Rank A, Team MZ biết rằng Prism Tower — ngủ yên kể từ sự cố Team Flare — đang thức tỉnh. Thiết bị bên trong, một tạo vật đặc biệt của AZ xây 2.000 năm trước tên 'Ange', đã bị kích hoạt sai do Team Flare dùng vũ khí tối thượng. Sự tha hóa của tháp liên quan trực tiếp đến hiện tượng Rogue Mega Evolution."
+      },
+      {
+        "heading": "Thiên thần và Hyperrogue Ange Floette",
+        "text": "Urbain/Taunie Mega Tiến Hóa Eternal Flower Floette của họ để cố khống chế Ange — nỗ lực chỉ hiệu quả trong chốc lát trước khi thiết bị biến thành quái vật thực vật khổng lồ tên Hyperrogue Ange Floette, phá hủy Prism Tower trong quá trình đó. Đây là cảnh hoành tráng nhất của câu chuyện; hãy chú ý vai trò của Zygarde trong chuỗi sự kiện."
+      },
+      {
+        "heading": "Operation Protect Lumiose (Mission 37)",
+        "text": "Khi tháp sụp đổ và Lumiose bị đe dọa, câu chuyện quy tụ mọi người: bạn hội quân với Ivor và Gwynn, Canari cùng đội của cô ấy, Jacinthe và Lebanne, và đội của Corbeau tại các điểm khác nhau trong thành phố trước khi hội tụ về đích cuối cùng. Chiến dịch là chuỗi thử thách di chuyển — mê cung giàn giáo, leo mái nhà và một thang người — đỉnh điểm là trận chiến cùng Zygarde Complete Form."
+      },
+      {
+        "heading": "Kết thúc và credits",
+        "text": "Credits chạy sau khi kết thúc mission 37. Rogue Mega Evolution bị chặn đứng và Lumiose được cứu, nhưng câu chuyện chưa thực sự kết thúc — vẫn còn một số mission hậu game, và số phận của AZ được tiết lộ trong phần hậu truyện. Đừng vội tắt game."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Hoàn thành chuỗi Prism Tower, sống sót các thử thách di chuyển của Operation Protect Lumiose, gia nhập trận chiến cuối cùng cùng Zygarde, và xem đoạn kết trước khi tiếp tục nội dung hậu game."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.thonky.com/pokemon-legends-z-a/post-game"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Hậu game: Điều ước, Z-A Royale vô tận và thế lực thiên nhiên",
+    "description": "Main mission 38-42: quyết định tương lai Lumiose, vào Z-A Royale vô tận, hoàn thành nhiệm vụ Alpha Pokémon cho Xerneas và Yveltal, và đối đầu L cùng Zygarde lần cuối.",
+    "sections": [
+      {
+        "heading": "Tương lai của Lumiose City (Mission 38)",
+        "text": "Sau credits, cuộc sống trở lại bình thường ở Lumiose. Đến sảnh Hotel Z để nghe Urbain/Taunie nói, rồi tập hợp Vinnie và những người khác tại Centrico Plaza. Nhiệm vụ hỏi bạn và đồng đội sẽ làm gì với những điều ước đạt được khi lên Rank A — và hoàn thành nó là điều kiện để mở khóa DLC Mega Dimension."
+      },
+      {
+        "heading": "Z-A Royale vô tận (Mission 39)",
+        "text": "Centrico Plaza cũng khởi động Z-A Royale vô tận, chế độ không hồi kết cho phép bạn tiếp tục kiếm Challenger's Ticket (mỗi vé trị giá 50.000 điểm) để thách đấu lại các đối thủ cũ tại Quasartico Inc. Trận thưởng đầu tiên là Zach vẫn dùng đội level thấp ban đầu, và đánh bại anh ta nhận King's Rock. Lặp lại để cày phần thưởng và tái đấu."
+      },
+      {
+        "heading": "Kẻ Ban cho và Kẻ Nhận lấy (Mission 40-41)",
+        "text": "Quay lại Hotel Z, Lida cần bạn gấp. Mable giao các nhiệm vụ nghiên cứu đặc biệt: tìm và đánh bại hoặc bắt những Pokémon Alpha cụ thể liên quan đến thế lực huyền thoại — ví dụ Alpha Steelix ở một Wild Zone sớm và Alpha Gallade ở khu sâu hơn. Hoàn thành các mission này cho phép bạn gặp và bắt Xerneas cùng Yveltal."
+      },
+      {
+        "heading": "Giữ cân bằng thế giới (Mission 42)",
+        "text": "Sau khi xử lý Xerneas và Yveltal, quay lại Hotel Z để bắt đầu mission cuối. Bạn đối đầu L lần cuối rồi chiến đấu với Zygarde dưới chân Prism Tower, giải quyết câu hỏi về những gì con người và Pokémon nên làm để giữ gìn vẻ đẹp thế giới. Đây là phần khép lại arc hậu game của cốt truyện chính."
+      },
+      {
+        "heading": "Checklist hậu game",
+        "text": "Hoàn thành mission 38 để mở DLC, cày Z-A Royale vô tận lấy thưởng, hoàn thành nhiệm vụ Alpha để bắt Xerneas và Yveltal, và phá mission 42 để bắt Zygarde."
+      }
+    ],
+    "references": [
+      "https://www.thonky.com/pokemon-legends-z-a/post-game",
+      "https://game8.co/games/Pokemon-Legends-Z-A/archives/556189",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Làm chủ Wild Zone",
+    "description": "Hướng dẫn thực tế về các Wild Zone của Lumiose City: cách chúng mở khóa, cách bắt Pokémon, Pokémon Alpha, và mỗi khu mang lại gì.",
+    "sections": [
+      {
+        "heading": "Cơ bản về khu",
+        "text": "Wild Zone là nơi duy nhất Pokémon hoang dã xuất hiện trong Legends: Z-A — không có route hay hang động theo nghĩa truyền thống. Các khu mở khóa theo tiến trình main mission: khu đầu tiên mở ở Mission 3, thêm nhiều khu ở Mission 5 và 10, một đợt khác ở Mission 15, và các khu sau mở dần khi cốt truyện tiến triển. Tổng cộng khoảng hai mươi khu với nhiều quần xã khác nhau."
+      },
+      {
+        "heading": "Cơ chế bắt Pokémon",
+        "text": "Việc bắt dùng cùng cách tiếp cận thời gian thực như chiến đấu: lại gần mà không làm mục tiêu hoảng, làm yếu nếu cần, rồi ném Poké Ball. Lén lút và vị trí rất quan trọng — một số Pokémon bỏ chạy nếu bạn vội. Tích trữ Poké Ball và vật phẩm hồi phục tại Pokémon Center, và nhớ rằng trận đấu với Trainer trong khu cũng diễn ra bên trong khu."
+      },
+      {
+        "heading": "Pokémon Alpha",
+        "text": "Mỗi Wild Zone giấu một Pokémon Alpha khổng lồ — biến thể phóng to, mạnh hơn, canh giữ vật phẩm tốt và đôi khi là các trận gặp quan trọng với cốt truyện. Các mission hậu game yêu cầu bạn tìm Alpha cụ thể (Steelix, Gallade và những con khác). Hãy xem Alpha là mục tiêu phụ tùy chọn nhưng đáng giá; mang theo đội hình khỏe và level cao."
+      },
+      {
+        "heading": "Loài nổi bật theo đợt mở khóa",
+        "text": "Các khu sớm (1-6, mở quanh mission 3-5) có Fletchling, Bunnelby, Pidgey, Weedle, Mareep, Scatterbug, Pichu, Budew, Magikarp, Patrat, Binacle và Staryu. Khu giữa game (7-10, quanh mission 10) thêm Kadabra, Sableye, Mawile, Slowpoke, Carvanha, Tynamo và nhiều loài khác. Khu muộn (11+, quanh mission 15) có Slowbro, Gyarados, Stunfisk, Furfrou, Delibird, Snorunt và hơn nữa. Dùng checklist Wild Zone để theo dõi loài đã đăng ký."
+      },
+      {
+        "heading": "Điểm đặc biệt và quà tặng",
+        "text": "Wild Zone 20 đáng chú ý: đây là nơi hai starter Johto còn lại (những con bạn không chọn) có thể tìm thấy, cho phép bạn hoàn thiện bộ ba starter. Một số Pokémon quà tặng không thể Shiny, nhưng cùng loài bắt trong Wild Zone thì không bị khóa shiny — mẹo hữu ích cho người sưu tầm."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Học quần xã của từng khu, ưu tiên Alpha để lấy vật phẩm, bắt hai starter Johto chưa dùng ở Wild Zone 20, và dùng khu để level đội hình giữa các trận cốt truyện."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsz-a/wildzones.shtml",
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Side mission và dàn nhân vật Lumiose",
+    "description": "Tổng quan hơn 200 side mission tùy chọn và các NPC, tổ chức, nhân vật quan trọng trong Lumiose City.",
+    "sections": [
+      {
+        "heading": "Hệ thống side mission",
+        "text": "Side mission là nhiệm vụ tùy chọn đánh dấu bằng chấm than xanh dương trên bản đồ, khác với main mission dùng lục giác vàng. Mỗi lúc mở vài nhiệm vụ theo tiến trình cốt truyện, và có hơn hai trăm side mission trong bản gốc. Chúng thường gồm bắt Pokémon cụ thể, giúp cư dân hoặc chuỗi việc vặt, và cho vật phẩm, Poké Ball cùng tiến độ Pokédex."
+      },
+      {
+        "heading": "Nội dung liên quan starter",
+        "text": "Hoàn thành ba side mission cụ thể sau Mission 6 sẽ thưởng cho bạn Pokémon starter Kalos — Chespin, Fennekin và Froakie, mỗi loại một con. Các loài này cũng xuất hiện trong Wild Zone và không bị khóa ở đó. Cùng với hai starter Johto chưa dùng ở Wild Zone 20, bạn có thể sưu tầm đủ mọi dòng starter đầu game trong một file save."
+      },
+      {
+        "heading": "Team MZ và Hotel Z",
+        "text": "Đồng đội cốt lõi của bạn là Urbain/Taunie (đồng đội kiêm đối thủ), Naveen và Lida, tất cả đóng tại Hotel Z dưới quyền chủ nhân cổ xưa AZ và Floette của ông. Quá khứ của AZ là trung tâm của đoạn kết. Thường xuyên ghé Hotel Z — đồng đội sẽ báo nhiệm vụ và diễn biến mới."
+      },
+      {
+        "heading": "Các tổ chức đối lập",
+        "text": "Lumiose đầy những phe phái quan trọng với cốt truyện: Rust Syndicate và Bruiser Clan (tội phạm đường phố và arc món nợ), Fists of Justice (Nivis và Gwynn), FRIM (Jacinthe và Lebanne, cao thủ xã giao thượng lưu), SBC (tổ chức đấu Pokémon mời bạn giữa game), và Neo Team Flare (tàn dư của Cendro gắn với L/Lysandre). Các đối thủ Z-A Royale bạn gặp — Zachary, Yvonne, Xavi, Willem, Canari, Vinnie, Corbeau, Jacinthe, Cendro — mỗi người đại diện một vòng tròn trong số này."
+      },
+      {
+        "heading": "Streamer và người dân địa phương",
+        "text": "Canari điều hành kênh stream Digi-Z4P và gimmick Nari-Quiz khiến trận Rank E của cô độc đáo. Andi và Andre là đối thủ sớm gắn với chiếc túi bị ăn cắp. Jett và Vinnie điều hành hoạt động Quasartico. Nói chuyện với mọi NPC — nhiều side mission và cốt truyện nhân vật mở ra chỉ bằng đối thoại đơn giản."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Dọn side mission khi chúng xuất hiện, làm ba side mission starter sau Mission 6, ghé Hotel Z thường xuyên, và nói chuyện với mọi nhân vật mới gặp trong mạch royale."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Mega Tiến Hóa, Mega Ring và Mega Stone",
+    "description": "Cách Mega Tiến Hóa hoạt động trong Legends: Z-A: Mega Ring, Mega Stone, sự gắn kết, nguồn lấy đá, và những Pokémon bạn có thể Mega Tiến Hóa.",
+    "sections": [
+      {
+        "heading": "Cơ chế",
+        "text": "Mega Tiến Hóa trở lại trong Legends: Z-A sau thế hệ VI. Để Mega Tiến Hóa một Pokémon bạn cần ba thứ: Mega Ring (nhận sớm trong cốt truyện), Mega Stone cho loài đó, và sự gắn kết đủ lớn với Pokémon. Trong chiến đấu thời gian thực, Mega Tiến Hóa tăng sức mạnh Pokémon giữa trận — thiết yếu cho các trận boss Rogue Mega."
+      },
+      {
+        "heading": "Mega Stone đến từ đâu",
+        "text": "Mega Stone nằm rải rác khắp game — các hướng dẫn đếm khoảng chín mươi vị trí đá khác nhau. Nguồn gồm phần thưởng cốt truyện (mỗi Rogue Mega bạn dẹp yên rơi đá của nó, ví dụ Absolite, Slowbronite, Cameruptite, Victreebelite, Beedrillite, Hawluchite, Banettite, Mawilite, Barbaraclite, Ampharosite, Froslassite, Altarianite, Venusaurite, Dragoninite, Tyranitarite, Starminite), thưởng Z-A Royale, và vật phẩm nhặt quanh thành phố cùng Wild Zone. Kiểm tra cửa hàng, phần thưởng nhiệm vụ và bản đồ thường xuyên."
+      },
+      {
+        "heading": "Pokémon Mega trong cốt truyện",
+        "text": "Các rogue cốt truyện bao phủ một bộ loài cố định; ngoài ra nhiều Pokémon có thể Mega Tiến Hóa khác tồn tại trong game, gồm các Mega mới như Mega Raichu X và Mega Raichu Y giới thiệu cùng DLC Mega Dimension (mỗi loại dùng một Mega Stone khác nhau). Loài bạn Mega Tiến Hóa được phụ thuộc đá tìm được và Pokémon bắt được — hãy thu thập rộng rãi."
+      },
+      {
+        "heading": "Trận Rogue Mega",
+        "text": "Rogue Mega Evolution là các trận boss của cốt truyện: Pokémon hoang dã tự Mega Tiến Hóa và nổi điên. Nhiệm vụ của bạn là dẹp yên chúng — làm yếu trong đấu trường rồi kết thúc đúng cách. Đây là nơi Mega Tiến Hóa của bạn cùng khắc chế hệ quan trọng nhất, nên vào trận với đội hình khỏe và level cao."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Luôn mang Mega Ring, thu thập mọi đá từ nhiệm vụ rogue, săn đá bổ sung trong thành phố và Wild Zone, và tập Mega Tiến Hóa trong trận giao hữu trước các trận boss."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://legends.pokemon.com/en-us/dlc"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "DLC Mega Dimension: Hyperspace Lumiose",
+    "description": "Gói mở rộng Mega Dimension: các vết nứt không gian trên Lumiose, cổng của Ansha và Hoopa, các đợt khảo sát Hyperspace Lumiose cùng Korrina, và cuộc săn Mega Rayquaza.",
+    "sections": [
+      {
+        "heading": "Mở khóa DLC",
+        "text": "DLC Mega Dimension mở khóa sau khi bạn hoàn thành Main Mission 38 (Tương lai của Lumiose City) ở hậu game. Nó bắt đầu với side mission 120, Donuts of Unworldly Deliciousness — Ansha nhờ Team MZ làm bánh donut cho bạn cô ấy là Hoopa, dẫn bạn đến một vết nứt không gian tại Coulant Waterway và chuyến đi đầu tiên vào Hyperspace Lumiose."
+      },
+      {
+        "heading": "Hyperspace Lumiose và Korrina",
+        "text": "Hyperspace Lumiose là một chiều không gian túi nối với Lumiose qua các vết nứt không gian — kể cả một vết trên đống đổ nát Prism Tower. Pokémon ngoại lai không có ở Kalos xuất hiện ở đó, và không quá ba người được vào cùng lúc. Korrina gia nhập Team MZ điều tra sau một lần đối đầu ban đầu."
+      },
+      {
+        "heading": "Nhiệm vụ khảo sát",
+        "text": "Hyperspace Mission (đánh số riêng với 42 mission gốc) xoay quanh công tác khảo sát: vào Hyperspace Lumiose, hoàn thành nhiệm vụ tích điểm (mức yêu cầu tăng từ 7.000 lên 50.000 điểm qua các đợt), rồi đánh bại boss Rogue Mega. Hãy chuẩn bị cho các trận rogue level cao gồm Mega Absol Z, Staraptor, Tatsugiri, Meowstic, Heatran và Darkrai khi khảo sát tiến triển."
+      },
+      {
+        "heading": "Mục tiêu của Ansha và Rayquaza",
+        "text": "Ansha là con gái của Diantha, đang tìm một Rayquaza trong Hyperspace để làm quà. Cốt truyện cũng giới thiệu các Mega Tiến Hóa mới Mega Raichu X và Mega Raichu Y, mỗi loại dùng một Mega Stone khác nhau. Vật phẩm bơ kiếm được trong DLC cho phép mở cổng mạnh hơn sâu vào Hyperspace."
+      },
+      {
+        "heading": "Kết thúc và xa hơn",
+        "text": "Cốt truyện DLC đỉnh ở Hyperspace Newmoon Nightmare và trận chiến với Darkrai level 200 — đầu tiên dạng thường, rồi Mega Tiến Hóa với trận hai giai đoạn. Bắt Darkrai nhận Darkranite. Các mission cuối đưa bạn đi săn Mega Rayquaza sau vết nứt lục bảo; đòn hệ Băng là điểm yếu then chốt của nó. Hyperspace Mission hậu credits tiếp tục nội dung."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Hoàn thành Mission 38 trước, bắt đầu side mission 120 để làm donut, phá từng đợt khảo sát Hyperspace và Rogue Mega của nó, chuẩn bị đòn hệ Băng cho Rayquaza, và nhớ chỉ ba thành viên được vào Hyperspace cùng lúc."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Mega_Dimension",
+      "https://www.dexerto.com/wikis/pokemon-legends-z-a/all-main-story-missions-walkthrough-in-mega-dimension-dlc/",
+      "https://game8.co/games/Pokemon-Legends-Z-A/archives/570326"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Hướng dẫn hoàn thiện: Pokédex, phần thưởng và những gì còn lại",
+    "description": "Checklist endgame cho Legends: Z-A: hoàn thành Pokédex ở cả khu vực game chính và DLC, cày Z-A Royale vô tận, dọn side mission và bắt mọi Pokémon quà tặng.",
+    "sections": [
+      {
+        "heading": "Mục tiêu Pokédex",
+        "text": "Legends: Z-A có Pokédex vùng rất lớn — số liệu cộng đồng ước khoảng 360 loài cho cả game gốc lẫn Mega Dimension, với khoảng 230 loài có ở Lumiose City và phần còn lại trong Hyperspace. Dùng chức năng đăng ký Pokédex trong game và checklist Wild Zone để theo dõi lỗ hổng; nhiều loài chỉ xuất hiện ở khu hoặc khu vực DLC cụ thể."
+      },
+      {
+        "heading": "Sưu tầm mọi Pokémon quà tặng",
+        "text": "Một số Pokémon là phần thưởng cốt truyện hoặc nhiệm vụ chứ không phải bắt hoang dã: starter Johto bạn chọn, hai starter còn lại ở Wild Zone 20, starter Kalos từ ba side mission sau Mission 6, Mega Absol (chiêu mộ trong Mission 9), các Pokémon huyền thoại Xerneas, Yveltal và Zygarde từ mission hậu game, và huyền thoại DLC như Darkrai và Rayquaza. Bản quà tặng của một số loài không thể Shiny, nhưng bản hoang dã của chúng thì có thể."
+      },
+      {
+        "heading": "Phần thưởng Z-A Royale vô tận",
+        "text": "Z-A Royale vô tận hậu game cho phép bạn tái đấu vô hạn để kiếm thưởng — mỗi lượt Challenger's Ticket có thể cho vật phẩm như King's Rock. Đây là cách tốt nhất để cày vật phẩm hiếm và tái đấu mọi đối thủ từ Rank Z đến Rank A."
+      },
+      {
+        "heading": "Side mission và dọn dẹp",
+        "text": "Với hơn hai trăm side mission trong bản gốc (cộng thêm từ DLC), hãy chờ đợi một đuôi dài nhiệm vụ tùy chọn. Ưu tiên nhiệm vụ cho vật phẩm, Poké Ball hoặc mục Pokédex, và quay lại các khu vực trước — nhiệm vụ và nhân vật mới xuất hiện khi cốt truyện tiến triển."
+      },
+      {
+        "heading": "Hoàn thiện Mega Stone",
+        "text": "Khoảng chín mươi vị trí Mega Stone tồn tại khắp game. Rogue cốt truyện bao phủ bộ giữa game; DLC thêm đá như Darkranite và đá Raichu. Quét vật phẩm nhặt trong thành phố, thưởng Z-A Royale và Wild Zone để hoàn thiện bộ sưu tập — Pokémon có thể Mega Tiến Hóa mà bạn chưa bắt thường là lý do một viên đá nằm im."
+      },
+      {
+        "heading": "Checklist cuối",
+        "text": "Hoàn thành mission 1-42 cùng Hyperspace Mission của Mega Dimension, dọn mọi side mission, đăng ký đủ mọi mục Pokédex, sưu tầm mọi Pokémon quà tặng, và tối đa hóa Z-A Royale vô tận. Không có chương 'new game+' hậu game truyền thống, nên lần chơi thứ hai với ngoại hình khác (Urbain thay Taunie) và starter khác là cách tự nhiên để xem các biến thể cốt truyện còn lại."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://www.thonky.com/pokemon-legends-z-a/post-game"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

@@ -116,5 +116,821 @@
       "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
     ],
     "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Slowpoke Well and Bugsy’s Hive Badge",
+    "description": "Reach Azalea through Union Cave, drive Team Rocket out of Slowpoke Well, and earn the Hive Badge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Reach Azalea through Union Cave, drive Team Rocket out of Slowpoke Well, and earn the Hive Badge."
+      },
+      {
+        "heading": "1. Walk from Violet to Azalea",
+        "text": "Take Route 32 south. Pick up the Miracle Seed near the north end if you use Grass attacks, then follow the grass path or the fishing bridges to the Pokémon Center. The Fisherman inside offers the Old Rod. Enter Union Cave and follow 1F south and east to Route 33. Leave the basement for a later visit with Surf. Turn west from the cave exit to Azalea. In SoulSilver, wild Ekans appears in the grass on Route 32 at Lv. 4 and Route 33 at Lv. 7, with a 30% encounter rate on either route."
+      },
+      {
+        "heading": "2. Rescue the Slowpoke",
+        "text": "The Grunt blocks the well east of town. Visit Kurt in the northwest to make him leave for the well. Backtrack to the entrance and climb down. Speak to Kurt, walk north to the first Grunt, then take the northeast ridge for a Super Potion and the next fight. Go down the stairs, west past the third Grunt and north to Proton. His Zubat Lv. 8 uses Leech Life and Supersonic. His Koffing Lv. 12 uses Poison Gas, Tackle, Smog and SmokeScreen. Electric or Rock beats Zubat. Use Psychic if available against Koffing, which has Levitate. Win ₽480. Kurt takes you home and gives you a Fast Ball."
+      },
+      {
+        "heading": "3. Ride the Azalea Gym spiders",
+        "text": "Ride the left kart from the entry to fight the first Bug Catcher, then ride the next kart to the twins in the northwest. Turn off the blue rail at the switch near the twins and ride to the west-central platform. Turn off the red rail there and ride again to reach Bugsy."
+      },
+      {
+        "heading": "4. Beat Bugsy",
+        "text": "Bugsy leads with Scyther Lv. 17, holding a Sitrus Berry with Technician. It uses Quick Attack, Leer, U-turn and Focus Energy. A sturdy Onix or Geodude with Rock Throw is useful. U-turn lets Scyther switch into Metapod Lv. 15 with Tackle or Kakuna Lv. 15 with Poison Sting. Keep Antidotes available. Win ₽1,800, the Hive Badge and TM89 U-turn. The badge opens field Cut once you obtain HM01.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "scyther",
+            "id": 123,
+            "label": "Scyther",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "metapod",
+            "id": 11,
+            "label": "Metapod",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kakuna",
+            "id": 14,
+            "label": "Kakuna",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Free the Slowpoke and win the Hive Badge. Kurt can turn Apricorns into balls later. Heal before heading west, where the rival battle begins chapter 4."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_5"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Ilex Forest, Goldenrod, and Whitney’s Plain Badge",
+    "description": "Defeat the rival west of Azalea, earn Cut in Ilex Forest, and win the third badge in Goldenrod.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Defeat the rival west of Azalea, earn Cut in Ilex Forest, and win the third badge in Goldenrod."
+      },
+      {
+        "heading": "1. Beat the rival and retrieve Farfetch’d",
+        "text": "Heal before approaching Azalea’s west gate. The rival uses Gastly and Zubat plus the evolved starter with the type advantage against yours. Avoid Normal attacks against Gastly and prepare an Electric or Rock move for Zubat. Inside Ilex Forest, agree to retrieve both Farfetch’d. Step on twigs to turn a bird toward the sound, then loop around on clear ground and approach from behind. After returning both, take HM01 Cut and use it on the small tree blocking the north path. The Headbutt tutor is an optional detour."
+      },
+      {
+        "heading": "2. Reach Goldenrod from Route 34",
+        "text": "Leave the forest north and go past the Day Care on Route 34. Follow the road past the trainers into Goldenrod. The Bike Shop lends you a Bicycle. You can trade a Drowzee for Machop at the Department Store to prepare for Whitney. The Radio Tower quiz is required to get Whitney back to her Gym. Answer Yes, Yes, No, Yes, No in order to get the Radio Card."
+      },
+      {
+        "heading": "3. Reach and beat Whitney",
+        "text": "Enter the Gym in northeast Goldenrod. Follow the outside walkways around the Clefairy-shaped layout, taking the stairs to pass between levels, then approach Whitney from behind the central barriers. She uses Clefairy Lv. 17 with DoubleSlap, Mimic, Encore and Metronome, and Miltank Lv. 19 with Rollout, Attract, Stomp and Milk Drink. Miltank has Scrappy and holds a Lum Berry. Ghost typing alone will not protect against Stomp. Use a Fighting attack, resist Rollout with a suitable teammate, and consider a female Pokémon to avoid Attract. Win ₽2,280. After the nearby trainer speaks, talk to Whitney again for the Plain Badge and TM45 Attract. The badge permits field Strength.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "clefairy",
+            "id": 35,
+            "label": "Clefairy",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "miltank",
+            "id": 241,
+            "label": "Miltank",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "id": 66,
+            "label": "Machop",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Collect Cut, earn the Radio Card and get the Plain Badge. Pick up the SquirtBottle at the flower shop by the Gym, then head north toward Route 35 and National Park."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_7"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Ecruteak, the Burned Tower, and the Fog Badge",
+    "description": "Clear the road to Ecruteak, release the legendary beasts, and earn the right to use Surf.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Clear the road to Ecruteak, release the legendary beasts, and earn the right to use Surf."
+      },
+      {
+        "heading": "1. Route 35 to the Sudowoodo roadblock",
+        "text": "From north Goldenrod, continue along Route 35 through National Park and leave by the eastern gate onto Route 36. The Bug-Catching Contest is optional and runs Tuesday, Thursday and Saturday. Save at the odd tree and use the SquirtBottle to encounter Sudowoodo Lv. 20. You may catch or defeat it to clear the road. Follow Route 37 north into Ecruteak."
+      },
+      {
+        "heading": "2. Investigate the Burned Tower",
+        "text": "Enter the tower in northwest Ecruteak. Fight the rival on the main floor. He uses Gastly and Zubat Lv. 20, Magnemite, and an evolved starter Lv. 22. Use Dark against Gastly and Fire or Fighting against Magnemite. Take the ladder to the basement after the battle and approach the three beasts. Raikou and Entei begin roaming. Suicune’s route is a separate series of scripted encounters."
+      },
+      {
+        "heading": "3. Get HM03 and cross Morty’s Gym",
+        "text": "Beat the Rocket Grunt bothering the Kimono Girl inside the Dance Theater. Speak to the man in the audience for Surf. In the Gym, follow the lit boards and turn on the same tiles where the trainers stand. Falling returns you to the entrance. Once a trainer’s light goes out, use the turns you saw before the battle."
+      },
+      {
+        "heading": "4. Win the Fog Badge",
+        "text": "Morty uses Gastly Lv. 21, Haunter Lv. 21, Gengar Lv. 25 and Haunter Lv. 23. All have Levitate. Dark attacks work well, and a Normal-type with a Dark move can ignore Shadow Ball. Carry Awakenings for Hypnosis, especially against the first Haunter’s Dream Eater and Gengar’s follow-up. Gengar also has Sucker Punch and a Sitrus Berry. Win ₽2,760, the Fog Badge and TM30 Shadow Ball. Teach Surf to use it outside battle.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "gastly",
+            "id": 92,
+            "label": "Gastly",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "haunter",
+            "id": 93,
+            "label": "Haunter",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "gengar",
+            "id": 94,
+            "label": "Gengar",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Clear Sudowoodo, release the beasts, get HM03 and win the Fog Badge. Optional: after meeting Bill in Ecruteak, visit his house in Goldenrod with a free slot to receive Eevee. Go west via Routes 38 and 39 toward Olivine next."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_8"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Olivine Lighthouse, Cianwood, and Chuck",
+    "description": "Speak to Jasmine in Olivine Lighthouse, obtain the SecretPotion in Cianwood, and earn the Storm Badge and Fly.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Speak to Jasmine in Olivine Lighthouse, obtain the SecretPotion in Cianwood, and earn the Storm Badge and Fly."
+      },
+      {
+        "heading": "1. Reach the lighthouse",
+        "text": "Leave Ecruteak west. Follow Route 38 toward the Moomoo Farm and turn south on Route 39 into Olivine. The Gym is empty. Enter the lighthouse in southeast Olivine and take the stairs to fight the trainers. The lift alone will not let you reach Jasmine on your first visit. On 4F, go through the opening onto the outer ledge and reenter one floor below. Take the ladders up the other side to the light room and speak to Jasmine beside the sick Ampharos."
+      },
+      {
+        "heading": "2. Surf to Cianwood",
+        "text": "Leave Olivine west onto Route 40 and Surf south, then west around the Whirl Islands on Route 41. Stay in open water and pass the islands for now. In Cianwood, heal and visit the pharmacy south of the Gym. After your conversation with Jasmine, the pharmacist gives you the SecretPotion. The north beach offers an optional Suicune scene and battle with Eusine."
+      },
+      {
+        "heading": "3. Stop the Gym’s waterfall",
+        "text": "Climb the west steps to fight Yoshi and Nob. With the upper west stair blocked, take the east staircase past Lao and cross the bridge. Press the red button on the upper west platform to stop the waterfall, then go back down and speak to Chuck."
+      },
+      {
+        "heading": "4. Earn the Storm Badge",
+        "text": "Primeape Lv. 29 uses Rock Slide, Double Team, Focus Punch and Leer. Poliwrath Lv. 31 has Water Absorb and a Sitrus Berry, and uses Surf, Hypnosis, Body Slam and Focus Punch. Psychic is useful against both, and Electric works well against Poliwrath. Keep attacking to interrupt Focus Punch and carry an Awakening. Flying Pokémon should watch for Rock Slide. Win ₽3,720, TM01 Focus Punch and the Storm Badge. Talk to Chuck’s wife outside for HM02 Fly.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "primeape",
+            "id": 57,
+            "label": "Primeape",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "poliwrath",
+            "id": 62,
+            "label": "Poliwrath",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "ampharos",
+            "id": 181,
+            "label": "Ampharos",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Speak to Jasmine, get the SecretPotion, beat Chuck and collect Fly. Teach Fly to return to Olivine and deliver the medicine in the next chapter."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_10"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Jasmine’s Mineral Badge and the Lake of Rage",
+    "description": "Heal Ampharos, defeat Jasmine, and investigate the red Gyarados at the Lake of Rage.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Heal Ampharos, defeat Jasmine, and investigate the red Gyarados at the Lake of Rage."
+      },
+      {
+        "heading": "1. Restore the lighthouse",
+        "text": "Return to Olivine with SecretPotion. Use the lift to reach Jasmine and give her the medicine. When Ampharos recovers, Jasmine returns to the Gym. The Safari Zone route west of Cianwood is an optional detour once Baoba calls."
+      },
+      {
+        "heading": "2. Beat Jasmine",
+        "text": "Walk straight through the Gym. Jasmine uses two Magnemite Lv. 30 and a Steelix Lv. 35. Ground is especially effective against Magnemite, and avoids their Electric damage. Use Surf or another strong special attack against Steelix’s high Defense. Beware Iron Tail and Rock Throw. Win the Mineral Badge and TM23 Iron Tail."
+      },
+      {
+        "heading": "3. Cross to Mahogany",
+        "text": "From Ecruteak take Route 42 east. Receive HM04 Strength from the Hiker at the western Mt. Mortar entrance. Surf across the route’s pools to bypass the cave, or take the cave route if you want to explore. From Mahogany head north up Route 43. Use the grass path if you want to avoid the gate where Rocket charges a toll."
+      },
+      {
+        "heading": "4. Investigate the red Gyarados",
+        "text": "Heal and save, then Surf out from the south shore. The fixed shiny Gyarados is Lv. 30. Weaken it gently if you plan to catch it. Strong Electric attacks can knock it out quickly. Catching or defeating it gives the Red Scale. Back at the shore, speak to Lance and agree to investigate. The scale can be traded to Mr. Pokémon back on Route 30 for an Exp. Share.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "magnemite",
+            "id": 81,
+            "label": "Magnemite",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "steelix",
+            "id": 208,
+            "label": "Steelix",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "gyarados",
+            "id": 130,
+            "label": "Gyarados",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Heal Ampharos, win the Mineral Badge, resolve the red Gyarados encounter and meet Lance. Next, return to the souvenir shop in Mahogany."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_11"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Mahogany Rocket HQ and Pryce’s Glacier Badge",
+    "description": "Help Lance stop the radio signal below Mahogany, then clear Pryce’s Gym.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Help Lance stop the radio signal below Mahogany, then clear Pryce’s Gym."
+      },
+      {
+        "heading": "1. Enter the hidden base",
+        "text": "Meet Lance at the souvenir shop and use the stairs he reveals. Passing Persian statues triggers Grunt battles. To reduce fights, reach the computer watched by the Scientist on B1F and turn off the cameras. Continue downstairs, accept Lance’s healing when offered, and look for Grunts on B3F who reveal the passwords after defeat."
+      },
+      {
+        "heading": "2. Open the locked rooms",
+        "text": "Talk again to the two Grunts for SlowpokeTail and RaticateTail. Use the pair of passwords at the executive’s office. Defeat Petrel’s Zubat, Koffing and Raticate, then follow the Murkrow to the generator door so it repeats Petrel’s voice. Fight Ariana and a Grunt alongside Lance. Then battle the three Electrode assigned to your side. You can catch or defeat each to stop the machine. Lance gives HM05 Whirlpool as you finish."
+      },
+      {
+        "heading": "3. Cross the ice and beat Pryce",
+        "text": "Heal and enter Mahogany Gym. Get behind the blue ice blocks and slide them together to create a stop, then use the face of the joined blocks to turn into the next room. Pryce has Seel Lv. 30, Dewgong Lv. 32 and Piloswine Lv. 34. Electric works against the first two. Use Water or Fighting against Piloswine, which is immune to Electric. Keep the team healthy for hits from Blizzard and avoid relying on weak chip damage. Take the Glacier Badge and TM07 Hail. The badge unlocks field Whirlpool.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "seel",
+            "id": 86,
+            "label": "Seel",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dewgong",
+            "id": 87,
+            "label": "Dewgong",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "piloswine",
+            "id": 221,
+            "label": "Piloswine",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Shut down the signal, collect Whirlpool and earn the Glacier Badge. After Elm calls about the new broadcast, return to Goldenrod Radio Tower in the next chapter."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_12"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Goldenrod Radio Tower, Ice Path, and Clair",
+    "description": "Free Goldenrod Radio Tower, cross Ice Path, and earn the Rising Badge in Blackthorn.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Free Goldenrod Radio Tower, cross Ice Path, and earn the Rising Badge in Blackthorn."
+      },
+      {
+        "heading": "1. Rescue the Director",
+        "text": "Get the Rocket uniform at the photo booth in Goldenrod Tunnel. Enter the Radio Tower; the rival exposes your disguise. Defeat the Grunts as you climb and beat Petrel posing as the Director to obtain the Basement Key. Return to the tunnel and open the locked basement door. Defeat the rival and use the colored switches to open the route southeast to the warehouse. If a shutter blocks you, reset by leaving the switch room and reentering. Find the Director among the crates and get the Card Key. Use the Department Store lift to return to the street. In SoulSilver, the Director’s reward at the end is the Silver Wing."
+      },
+      {
+        "heading": "2. Clear the Radio Tower",
+        "text": "Use the Card Key at the shutter on 3F. Fight through the upper floors, then take the lift to the observation deck. Archer uses Houndour, Koffing and Houndoom Lv. 38. Use Water or Fighting against Houndoom and avoid Ground attacks on Levitate Koffing. The rescued Director gives you the version’s wing for the legendary encounter."
+      },
+      {
+        "heading": "3. Cross Ice Path",
+        "text": "Return to Mahogany and go east on Route 44. In Ice Path, pick up HM07 Waterfall by solving the smaller ice slide near the first main puzzle. On the boulder floor, use Strength to push the four rocks into the holes, then descend and use the rocks as stops to reach the center ladder. Near the exit, help the stranded Kimono Girl by approaching her from behind. Continue to Blackthorn."
+      },
+      {
+        "heading": "4. Defeat Clair and pass the trial",
+        "text": "Use the directional and rotation buttons on the Gym platforms to reach the far side of the lava rooms. Clair uses Gyarados Lv. 38, two Dragonair Lv. 38 and Kingdra Lv. 41. Use Electric against Gyarados and Ice against the Dragonair. In this generation Kingdra is weak to Dragon and takes neutral damage from Ice. After winning, Surf behind the Gym to Dragon’s Den, use Whirlpool and enter the shrine. Answer Friend, Strategy, Anyone, Love, Both. You receive the Rising Badge. Collect TM59 Dragon Pulse from Clair on the way out, then optionally return to the elder for a Dratini with ExtremeSpeed if your first answers were correct.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "houndoom",
+            "id": 229,
+            "label": "Houndoom",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dragonair",
+            "id": 148,
+            "label": "Dragonair",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kingdra",
+            "id": 230,
+            "label": "Kingdra",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Rescue the Director, collect the wing, Waterfall and the Rising Badge. Next, visit Elm and then return to the Ecruteak Dance Theater."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_13"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Ecruteak’s Kimono Girls and Lugia",
+    "description": "Defeat the five Kimono Girls and resolve the encounter with Lugia before crossing into Kanto.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Defeat the five Kimono Girls and resolve the encounter with Lugia before crossing into Kanto."
+      },
+      {
+        "heading": "1. Prepare for the Dance Theater",
+        "text": "Visit Elm in New Bark Town after earning the Rising Badge. Take the Master Ball and follow his lead to Ecruteak. Heal and bring recovery items before entering the theater. The five battles run back to back."
+      },
+      {
+        "heading": "2. Win the five battles",
+        "text": "All five opponents are Lv. 38. In order, face Umbreon, Espeon, Flareon, Jolteon and Vaporeon. Bring Fighting for Umbreon, Dark for Espeon, Water for Flareon, Ground for Jolteon and Grass or Electric for Vaporeon. Save PP for later battles and plan for Jolteon’s Speed."
+      },
+      {
+        "heading": "3. Reach the landmark",
+        "text": "You receive the Tidal Bell. Bring Surf and Whirlpool to Route 41 and enter the northeast island. Take the upper ledge route to the ladders, show the Silver Wing to the guard, then descend to the waterfall chamber."
+      },
+      {
+        "heading": "4. Face Lugia",
+        "text": "Save before approaching it at Lv. 45. Lugia is Psychic/Flying. Electric or Dark attacks can help, but choose their power with the capture in mind. Use a status move and weaken it carefully if you plan to catch it. Winning the encounter also advances the story if you decide against catching it.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lugia",
+            "id": 249,
+            "label": "Lugia",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "umbreon",
+            "id": 197,
+            "label": "Umbreon",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "espeon",
+            "id": 196,
+            "label": "Espeon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Complete the dances and the legendary encounter. Return to New Bark Town and prepare to Surf east on Route 27 in the next chapter."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_14",
+      "https://www.serebii.net/heartgoldsoulsilver/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Indigo Plateau and Champion Lance",
+    "description": "Cross Tohjo Falls and Victory Road, then defeat the Elite Four and Lance.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross Tohjo Falls and Victory Road, then defeat the Elite Four and Lance."
+      },
+      {
+        "heading": "1. Reach Victory Road",
+        "text": "Surf east from New Bark Town on Route 27. Enter Tohjo Falls, use Waterfall to climb the first cascade and descend the other one. Outside, head east along Route 27 and turn north onto Route 26. Use the rest house on Route 26 before passing the eight-badge check at the League Reception Gate. Bring Strength for the cave."
+      },
+      {
+        "heading": "2. Cross the cave",
+        "text": "Follow the stairs to the boulder section and use Strength to open the floor route. Climb to the upper level and use the holes and stairs to move between floors. The western stairway leads to the optional TM26 Earthquake. The rival challenges you near the final exit. Prepare Electric or Rock coverage for Golbat, Dark or Psychic for Haunter, Ground for Magneton and a counter for his starter. Afterward, walk north to Indigo Plateau."
+      },
+      {
+        "heading": "3. Fight the Elite Four",
+        "text": "Heal and stock items before entering. Will’s ace is Xatu Lv. 42; use Electric or Dark and prepare a separate answer for Jynx and Exeggutor. Against Koga, use Fire for Forretress and Electric for Crobat Lv. 44; avoid letting poison wear down your team. Bruno’s Machamp Lv. 46 is vulnerable to Psychic or Flying, and his Onix to Water or Grass. Karen’s Umbreon and Houndoom Lv. 47 are weak to Fighting. Bring Fire for Vileplume and a Dark attack for Gengar."
+      },
+      {
+        "heading": "4. Beat Lance",
+        "text": "Lance opens with Gyarados Lv. 46, followed by three Dragonite at Lv. 47, 47 and 50, Aerodactyl Lv. 48 and Charizard Lv. 48. Use Electric against Gyarados and Ice against Dragonite. Their coverage includes Thunder, Blizzard or Fire Blast across the three, so rotate your answers if needed. Aerodactyl is fast and threatens with Rock Slide. Water covers Aerodactyl and Charizard, while Rock hits Charizard especially hard.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "xatu",
+            "id": 178,
+            "label": "Xatu",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "houndoom",
+            "id": 229,
+            "label": "Houndoom",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dragonite",
+            "id": 149,
+            "label": "Dragonite",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Win the League and register your team in the Hall of Fame. Back in New Bark Town, visit Elm to get the S.S. Ticket before traveling to Olivine’s port in the next chapter."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_16"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Kanto’s Eight Badges and Red at Mt. Silver",
+    "description": "Travel to Kanto, repair the Power Plant, earn eight more badges and challenge Red.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Travel to Kanto, repair the Power Plant, earn eight more badges and challenge Red."
+      },
+      {
+        "heading": "1. Sail to Vermilion",
+        "text": "Show the S.S. Ticket at Olivine harbor. On board, find the missing granddaughter by locating the sailor in the cabin next to yours and getting him to return to his post. Go to the captain, then find the girl again in the basement and reunite her with her grandfather. In Vermilion, reach Lt. Surge’s Gym by Cut or Surf. Find the first switch in a trash can and check an adjacent can for the second. Ground handles his Electric team, including Electabuzz Lv. 53."
+      },
+      {
+        "heading": "2. Explore central Kanto",
+        "text": "Take Route 6 to Saffron. Use the warp tiles at Sabrina’s Gym and bring a Dark or Bug attack for Alakazam Lv. 55. Head west on Route 7 to Celadon. Use Cut through Erika’s Gym and bring Fire or Flying against Victreebel and Bellossom Lv. 56. Ride south on Cycling Road to Fuchsia. In Janine’s Gym, navigate the invisible walls and identify the real leader among the lookalikes. Bring Psychic or Ground for her Poison team, including Venomoth Lv. 50, but do not use Ground against Crobat."
+      },
+      {
+        "heading": "3. Restore the Power Plant",
+        "text": "From Cerulean head east on Route 9 and Surf down to the Power Plant. Speak to the manager, return to Cerulean Gym, then pursue the Rocket Grunt north to Route 24. Defeat him, return to the Gym and recover the Machine Part near the inner tubes. Return it to the manager. Find Misty on Route 25 and then face her in Cerulean. Use Electric for Starmie Lv. 54 and Grass for Quagsire."
+      },
+      {
+        "heading": "4. Open western Kanto",
+        "text": "Get the radio expansion from the Lavender Radio Tower. In Vermilion tune the radio to Poké Flute near Snorlax to wake it, then catch or defeat it. Cross Diglett’s Cave to Route 2 and head north into Pewter. Use Water or Grass against Brock, particularly against Rhyhorn and Onix, and watch for Omastar Lv. 53. Go south through Viridian and Pallet, then Surf south via Route 21 to Cinnabar and east to Seafoam Islands. Take the ladder to Blaine’s relocated Gym. Use Water or Ground against his Fire team; Magmar is Lv. 59."
+      },
+      {
+        "heading": "5. Earn the final badge",
+        "text": "Once you have seven Kanto badges, talk to Blue on Cinnabar Island. Return to Viridian and use the direction tiles to reach him. His mixed team includes Pidgeot Lv. 60. Save an Electric attack for Pidgeot and Gyarados, and use Water against Rhydon and Arcanine. Take the Earth Badge, then see Oak in Pallet for HM08 Rock Climb and access to Mt. Silver."
+      },
+      {
+        "heading": "6. Reach Red",
+        "text": "From the League gate head west along Route 28. Enter Mt. Silver and use Rock Climb on the inside walls and outer ledges to reach the summit. Red leads Light Ball Pikachu Lv. 88 and also uses Lapras and Snorlax Lv. 80 and 82, plus Venusaur, Charizard and Blastoise Lv. 84. Open with Ground. Keep Fighting for Snorlax, Rock for Charizard and a strong Electric attack for Lapras and Blastoise. Prepare for hail and Blizzard. Save before you speak to Red.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pikachu",
+            "id": 25,
+            "label": "Pikachu",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "id": 131,
+            "label": "Lapras",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "snorlax",
+            "id": 143,
+            "label": "Snorlax",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Restore power, win all eight Kanto badges and defeat Red. Oak’s Kanto starter and Steven’s Hoenn starter become available afterward. The next chapters cover field moves, legendary quests and Frontier activities."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_21",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_23",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_24"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Field Moves, Key Items, and In-Game Trades",
+    "description": "Use this checklist to recover missed field moves and plan optional trades after the main route.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Use this checklist to recover missed field moves and plan optional trades after the main route."
+      },
+      {
+        "heading": "1. Check the first four HMs",
+        "text": "HM01 Cut comes from the charcoal maker after both Farfetch’d are returned in Ilex Forest; field use requires Hive. HM02 Fly comes from Chuck’s wife outside Cianwood Gym; field use requires Storm. HM03 Surf comes from the man in the Dance Theater after the Grunt battle; field use requires Fog. HM04 Strength comes from the Hiker near the west entrance of Mt. Mortar on Route 42; field use requires Plain."
+      },
+      {
+        "heading": "2. Complete the field kit",
+        "text": "HM05 Whirlpool comes from Lance after turning off the Mahogany generator; field use requires Glacier. HM06 Rock Smash comes from the man east of the Sudowoodo roadblock on Route 36; field use requires Zephyr. HM07 Waterfall is inside Ice Path and requires Rising. Oak gives HM08 Rock Climb in Pallet after all 16 badges. If you need to replace a learned HM, visit the Move Deleter in Blackthorn."
+      },
+      {
+        "heading": "3. Use key items to reopen routes",
+        "text": "Fetch SquirtBottle from the Goldenrod flower shop after Whitney. If the Magnet Train is still unavailable, fix the Power Plant, speak to Copycat in Saffron, then return her Lost Item from the Pokémon Fan Club in Vermilion to obtain the Pass. The rail link provides another way between Saffron and Goldenrod."
+      },
+      {
+        "heading": "4. Select optional trades",
+        "text": "Trade Bellsprout for Onix in Violet. On Goldenrod Department Store’s 5F trade Drowzee for Machop. In Olivine, trade Krabby for Voltorb, and in Blackthorn offer a female Dragonair for Dodrio. At the restored Kanto Power Plant you can trade Dugtrio for Magneton. Some trades are an early way to obtain coverage for the next Gym, but traded Pokémon can disobey if they outlevel your badge allowance.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "id": 66,
+            "label": "Machop",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "voltorb",
+            "id": 100,
+            "label": "Voltorb",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dodrio",
+            "id": 85,
+            "label": "Dodrio",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Check the HMs for the cave or route you plan to visit, finish any trade you want, then choose a legendary quest in chapter 14."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_24"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Legendary Hunts in Johto and Kanto",
+    "description": "Choose which legendary encounter to pursue and check its version and unlock conditions before traveling.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Choose which legendary encounter to pursue and check its version and unlock conditions before traveling."
+      },
+      {
+        "heading": "1. Find the other tower Pokémon",
+        "text": "Speak to the old man in Pewter City for the wing your game did not give you during the story. The second tower Pokémon is Lv. 70. Save at the chamber or roof before interacting and bring enough balls and recovery items. SoulSilver offers Rainbow Wing for Ho-Oh at Bell Tower, roaming Latios and Red Orb for Groudon."
+      },
+      {
+        "heading": "2. Follow the beasts",
+        "text": "After Burned Tower, track roaming Raikou and Entei Lv. 40 on the Pokégear map. Walk across a nearby route boundary and check their position again; Fly usually relocates them. For Suicune, visit northern Cianwood, Route 42 outside Mt. Mortar, Vermilion, and Route 14 in that order, then fight it at Lv. 40 by Bill’s house on Route 25 after Misty returns to her Gym. Suicune waits at the final location rather than roaming randomly."
+      },
+      {
+        "heading": "3. Search Kanto",
+        "text": "After collecting Copycat’s Lost Item from the Fan Club and meeting Steven outside, track your version’s Eon Pokémon in Kanto. With all badges, search Seafoam Islands for Articuno, the Power Plant exterior for Zapdos and Mt. Silver for Moltres, all Lv. 50. Use Surf and the field moves required by the cave to reach Mewtwo Lv. 70 in Cerulean Cave after all 16 badges."
+      },
+      {
+        "heading": "4. Visit Embedded Tower",
+        "text": "After beating Red and receiving Oak’s Kanto starter, visit Mr. Pokémon for your version’s orb. Bring Surf and Rock Climb to reach Embedded Tower on Route 47 and approach the Lv. 50 legendary. To unlock Rayquaza Lv. 50, show Oak both Kyogre and Groudon caught in these DS remakes, obtaining the other via trade. Return with the Jade Orb.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "suicune",
+            "id": 245,
+            "label": "Suicune",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "mewtwo",
+            "id": 150,
+            "label": "Mewtwo",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "rayquaza",
+            "id": 384,
+            "label": "Rayquaza",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Check roaming flags and version-specific wings or orbs before leaving. Save before stationary encounters. The Frontier and other repeatable challenges follow in chapter 15."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_25",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_26",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_27",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_28",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_29",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_30",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_31",
+      "https://www.serebii.net/heartgoldsoulsilver/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "soulsilver",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Battle Frontier and Repeatable Post-Game Challenges",
+    "description": "Try the Frontier formats, earn Battle Points and decide whether to take on the upgraded League and Gym rematches.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Try the Frontier formats, earn Battle Points and decide whether to take on the upgraded League and Gym rematches."
+      },
+      {
+        "heading": "1. Reach the Frontier",
+        "text": "After the first Hall of Fame, head west from Olivine through Route 40 to the Frontier Access gate. Heal and inspect the facility rules at the counters before selecting your team. Start with a balanced group instead of three Pokémon that share a weakness."
+      },
+      {
+        "heading": "2. Choose a facility",
+        "text": "Tower runs standard battles in streaks; Factory supplies rentals that can be exchanged between rounds; Hall uses a single Pokémon against type groups; Castle makes you budget Castle Points for recovery and information; Arcade uses a board to change battle conditions. For Tower Singles bring three complementary Pokémon. Palmer appears on battle 21 and battle 49. In the first match, prepare Ice for Dragonite, Grass for Milotic and Water or Grass for Rhyperior."
+      },
+      {
+        "heading": "3. Spend points and prepare rematches",
+        "text": "Exchange BP at the Frontier for items or TMs. Prepare one consistent primary attacker, one backup that handles its counters and one Pokémon that can take a hit. The Gym leaders’ rematches use the Pokégear: meet each leader outside their Gym to get a number, call during their availability, and go to Saffron’s Fighting Dojo for the match. For the upgraded Elite Four, earn all 16 badges before returning to Indigo Plateau."
+      },
+      {
+        "heading": "4. Choose a lighter activity",
+        "text": "Take the National Park gate branch to the Pokéathlon Dome and try events that match your team’s performance stats. At Cianwood, take Routes 47 and 48 to the Safari Zone once its path is open. Complete Baoba’s first tests to unlock more ways to arrange the area and search for rare encounters.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "dragonite",
+            "id": 149,
+            "label": "Dragonite",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "milotic",
+            "id": 350,
+            "label": "Milotic",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "rhyperior",
+            "id": 464,
+            "label": "Rhyperior",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Try one Frontier round and record the intended facility, team and BP goal. Revisit the Dojo, League, Safari Zone or Pokéathlon when you want another challenge."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_30",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_31",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_32",
+      "https://www.serebii.net/heartgoldsoulsilver/battletower.shtml",
+      "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/DS_Pokemon_SoulSilver"
+    ],
+    "verifiedOn": "2026-12-02"
   }
 ]

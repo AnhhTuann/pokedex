@@ -1,0 +1,172 @@
+[
+  {
+    "gameVersion": "sword-shield-isle-of-armor",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "From Wedgehurst to the Master Dojo",
+    "description": "Arrive on the Isle of Armor and join Mustard’s dojo.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Install the Expansion Pass for your specific version. Once you can reach the Wild Area, return to Wedgehurst Station and resolve the Galarian Slowpoke encounter. Show your Armor Pass to the station attendant and choose Armor Station.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 1597,
+            "key": "armor-pass",
+            "label": "Armor Pass"
+          }
+        ]
+      },
+      {
+        "heading": "Main objective",
+        "text": "Your local rival is Klara in Sword and Avery in Shield. Battle them outside the station, then head through the Fields of Honor to the Master Dojo. Follow Honey inside and face Mustard’s introductory battle."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Check that you have joined the dojo and can begin the first trial. Open the local map before heading into Soothing Wetlands."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-isle-of-armor",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "The three dojo trials",
+    "description": "Recover the uniform, collect mushrooms, and win the rival battle to receive Kubfu.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Follow the three fast Galarian Slowpoke around Soothing Wetlands. Intercept one along its loop and defeat it, then repeat for the other two. Return the stolen uniform pieces to the dojo. Honey offers a choice of Bulbasaur or Squirtle."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Go through Forest of Focus toward Warm-Up Tunnel. Inspect the Max Mushrooms and defeat your rival before bringing the mushrooms back. The trial introduces Max Soup, which can give compatible Pokémon the ability to Gigantamax."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Fight Klara or Avery at the dojo’s Battle Court. Prepare for Toxic Spikes in Sword or Psychic Terrain in Shield. Win the final trial and speak to Mustard for Kubfu.",
+        "entities": [
+          {
+            "kind": "move",
+            "id": 277,
+            "key": "toxic-spikes",
+            "label": "Toxic Spikes"
+          },
+          {
+            "kind": "move",
+            "id": 501,
+            "key": "psychic-terrain",
+            "label": "Psychic Terrain"
+          },
+          {
+            "kind": "pokemon",
+            "id": 891,
+            "key": "kubfu",
+            "label": "Kubfu",
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-isle-of-armor",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Kubfu and the Towers of Two Fists",
+    "description": "Befriend Kubfu and choose which form of Urshifu to train.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Keep Kubfu in your party and visit the viewpoints marked by the dojo. Speak to the students there, then have Mustard check your bond. Train Kubfu before starting the tower because it must face the opponents alone."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Choose Tower of Waters for Rapid Strike Style, a Fighting/Water Urshifu, or Tower of Darkness for Single Strike Style, a Fighting/Dark Urshifu. This is a branch within either version. Beat the trainers and Mustard, then show Kubfu the scroll at the top.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 892,
+            "key": "urshifu-single-strike",
+            "label": "Urshifu (Single Strike Style)",
+            "artwork": true
+          },
+          {
+            "kind": "ability",
+            "id": 246,
+            "key": "unseen-fist",
+            "label": "Unseen Fist"
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Check that Kubfu has evolved. If Hop is absent from the dojo when you return, advance the base game until you have become Champion and completed the later story involving Zacian or Zamazenta."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-isle-of-armor",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Max Honey and Mustard’s final challenge",
+    "description": "Work with Hop to prepare Urshifu’s Max Soup and finish the dojo story.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Meet Hop at the dojo, then investigate Forest of Focus together. Continue to Honeycalm Island and interact with the large tree to trigger the Dynamax Vespiquen raid. Defeat Vespiquen to obtain Max Honey."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Take the honey back. Urshifu needs Max Honey in addition to Max Mushrooms for its soup. Speak to Mustard and defeat his full team on the Battle Court to conclude the story.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 1554,
+            "key": "max-honey",
+            "label": "Max Honey"
+          },
+          {
+            "kind": "item",
+            "id": 1582,
+            "key": "max-mushrooms",
+            "label": "Max Mushrooms"
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "After the final battle, consider finding the island’s hidden Alolan Diglett, spending Watts on Honey’s dojo upgrades, and filling the Isle of Armor Pokédex. These activities are separate from the story clear."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

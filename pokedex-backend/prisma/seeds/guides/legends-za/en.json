@@ -1,0 +1,618 @@
+[
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Lumiose City and the Urban Redevelopment Project",
+    "description": "An introduction to Pokémon Legends: Z-A: future Lumiose City, Quasartico Inc.'s redevelopment project, Wild Zones, the Z-A Royale tournament, and the mystery of Rogue Mega Evolution.",
+    "sections": [
+      {
+        "heading": "A city rebuilt around Pokémon",
+        "text": "Pokémon Legends: Z-A is set in Lumiose City, the capital of the Kalos region, roughly five years after the events of Pokémon X and Y. A catastrophic incident involving Team Flare and the ultimate weapon five years earlier left parts of the city damaged, and a massive urban redevelopment project is now underway to restore it. This time the city itself is the open world: every district, street and rooftop of Lumiose is explorable on foot during the day, and the layout changes dramatically after sunset."
+      },
+      {
+        "heading": "Quasartico Inc. and Jett",
+        "text": "The redevelopment is led by Quasartico Inc., a private corporation headed by the flamboyant CEO Jett, who greets you at the Gare de Lumiose train station as soon as you arrive. Jett explains the vision: instead of empty streets, Pokémon now live inside special enclosed areas called Wild Zones scattered across the city, protected by holographic barriers. Quasartico also sponsors the Z-A Royale, a citywide Pokémon battle tournament that is the backbone of the story."
+      },
+      {
+        "heading": "Wild Zones",
+        "text": "Wild Zones are small, fenced areas where wild Pokémon live inside Lumiose City. Different zones host different biomes and species; some unlock as the story progresses, starting with Wild Zone 1 during the third main mission. Giant Alpha Pokémon also appear inside zones and drop valuable items when defeated. During the day you explore the city, enter Wild Zones, and catch or battle Pokémon; at night the same streets transform for the Z-A Royale."
+      },
+      {
+        "heading": "The Z-A Royale",
+        "text": "The Z-A Royale is Lumiose City's answer to competitive Pokémon battling. Every night, battle zones open in city sectors where you defeat Trainers to earn medals and bonus cards, then spend points on a Challenger's Ticket to enter a qualifying match against a ranked opponent. Players climb from Rank Z (the lowest) through the letters up to Rank A, the highest rank. Reaching Rank A earns the winners a wish granted through Quasartico."
+      },
+      {
+        "heading": "Rogue Mega Evolution",
+        "text": "Six months before the game begins, Pokémon in Lumiose City started undergoing Mega Evolution on their own, without a Trainer. These Rogue Mega Evolutions attack people and Pokémon indiscriminately, and they become the central threat of the story. Mega Evolution itself returns to the series after its absence since Generation VI, now tied to the Mega Ring and Mega Stones carried by Trainers."
+      },
+      {
+        "heading": "Team Flare's shadow",
+        "text": "The city still bears scars of Team Flare's attack five years ago, and remnants of the organization still operate in Lumiose. A mysterious figure known only as L circles the events, and the Legendary Pokémon Zygarde takes a growing interest in you as you handle Rogue Mega battles. Several organizations also matter to the plot: Team MZ (the Hotel Z crew you join), the Rust Syndicate, the Fists of Justice, the FRIM, and Neo Team Flare."
+      },
+      {
+        "heading": "What you do",
+        "text": "You play a traveler who arrives in Lumiose City with a stolen travel bag, a new companion named Urbain or Taunie depending on your character's appearance, and a first partner Pokémon chosen from Chikorita, Totodile or Tepig. Your goals are to climb the Z-A Royale ranks, help calm Rogue Mega Pokémon before they cause harm, and ultimately uncover what is behind the phenomenon and save the city."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Arrival, a Stolen Bag, and Your First Partner",
+    "description": "Main missions 1-2: meet Urbain/Taunie, chase the Pancham that stole your bag, pick Chikorita, Totodile or Tepig, and escape the night battle zone to Hotel Z.",
+    "sections": [
+      {
+        "heading": "Off the train",
+        "text": "After choosing your character's appearance, you arrive at the Gare de Lumiose in Lumiose City. Urbain or Taunie (the companion matching your chosen appearance) greets you and offers to help advertise Hotel Z. Before filming can begin, Jett interrupts to explain the urban redevelopment project, and while you are distracted a Pancham snatches your travel bag and bolts. This launches Main Mission 1: Get Your Travel Bag Back!"
+      },
+      {
+        "heading": "Choosing your partner Pokémon",
+        "text": "Urbain/Taunie lends you one of their three Pokémon: Chikorita (Grass), Totodile (Water) or Tepig (Fire), all at level 5. Interact with each one to battle for it; your choice is permanent and the other two join your opponent's roster later. This is a real-time battle: hold the targeting button and command buttons to attack or use status moves, and steer around the arena with the left stick. Save before deciding if you want to compare stats."
+      },
+      {
+        "heading": "Andi, Andre, and the bag",
+        "text": "The Pancham leads you to Andi and Andre, two residents who are rivals of Urbain/Taunie. Andi offers to return your bag if you beat them in battle. Win the fight and you recover your belongings, learn the basics of the real-time combat system, and get your first taste of Lumiose's street Trainers."
+      },
+      {
+        "heading": "First night in the city",
+        "text": "When night falls, Lumiose changes: battle zones activate in city sectors and hostile Trainers roam the streets. Main Mission 2 has you escape the battle zone with Urbain/Taunie's help and reach the safety of Hotel Z. Learn the day/night rhythm early — most story progress and Wild Zone exploration happen by day, while the Z-A Royale and street battles happen at night."
+      },
+      {
+        "heading": "Team MZ",
+        "text": "At Hotel Z you meet AZ, the hotel's centuries-old owner, and his Floette, plus teammates Naveen and Lida. You officially join Team MZ, the small group that will assist with Rogue Mega incidents throughout the story. Hotel Z becomes your base: rest there or at Pokémon Centers to heal, and check in with your teammates for new missions."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Pick a starter after comparing the three options, recover your bag from Andi, learn real-time battle controls (attack, status moves, dodging), survive the first night and reach Hotel Z, and register your partner in the Pokédex."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A/Part_1",
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Settling In and the First Z-A Royale Matches",
+    "description": "Main missions 3-5: learn the city loop, visit the Pokémon Center, catch your first Wild Zone Pokémon, and start climbing the Z-A Royale ranks.",
+    "sections": [
+      {
+        "heading": "A new life in Lumiose (Mission 3)",
+        "text": "Urbain/Taunie shows you the ropes: battle them in front of the hotel, visit the Pokémon Center near the Gare de Lumiose to learn how healing and registration work, then enter a Wild Zone to catch your first wild Pokémon. The mission asks you to catch Fletchling, weaken Bunnelby before throwing a Poké Ball, and register at least five species in your Pokédex."
+      },
+      {
+        "heading": "How Wild Zones work",
+        "text": "Wild Zones are enclosed areas where wild Pokémon roam freely in different biomes. Approach quietly, weaken or surprise a target, then throw a Poké Ball — the same real-time rules apply to catching as to battling. Early zones include Fletchling, Bunnelby, Pidgey, Weedle, Mareep, Scatterbug and Pichu among others. Defeating Alpha Pokémon in zones yields useful items."
+      },
+      {
+        "heading": "The city in the shadow of Prism Tower (Mission 5)",
+        "text": "As you explore you will keep seeing Prism Tower looming over Lumiose — the site of the old Team Flare incident. This mission introduces more of the city's districts and sets up the recurring theme that Lumiose's past is never far away. Side missions (marked with blue icons) also start appearing now; they are optional but reward items and Pokédex progress."
+      },
+      {
+        "heading": "Battling in the Z-A Royale (Mission 4)",
+        "text": "At night, battle zones open in city sectors. Defeat the Trainers inside — preferably by catching them off guard for bonus rewards — collect medals and bonus cards, and earn points toward a Challenger's Ticket. The ticket lets you attempt a qualifying match against a ranked opponent. Everyone starts at Rank Z, the lowest tier."
+      },
+      {
+        "heading": "Early promotion matches",
+        "text": "Your first qualifying opponents are Zachary (Rank Z→Y), Yvonne (Y→X) and Xavi (X→W), roughly across missions 4 through 7 depending on pacing. Winning promotion matches advances your rank letter by letter. Losing is fine — you can retry, and healing at a Pokémon Center or Hotel Z restores your team."
+      },
+      {
+        "heading": "Day/night checklist",
+        "text": "By day: explore districts, enter unlocked Wild Zones, complete main and side missions. By night: clear battle zones, farm medals and bonus cards, earn Challenger's Tickets, and fight promotion matches. Keep checking the map — main missions show a yellow hexagon marker, side missions a blue exclamation."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Rank V, Zygarde, and the Secrets of Mega Evolution",
+    "description": "Main missions 6-10: climb to Rank V and F, follow the mysterious Pokémon Zygarde, receive your Mega Ring, recruit Mega Absol, and meet Vinnie at Quasartico Inc.",
+    "sections": [
+      {
+        "heading": "Reaching Rank V (Missions 6-8)",
+        "text": "Continue the nightly loop: clear battle-zone Trainers, collect medals and bonus cards, buy Challenger's Tickets, and win qualifying matches. Willem, a waiter, is your Rank W→V opponent around mission 8. As your rank rises, opponents field stronger teams, so keep leveling your partner and newly caught Pokémon in the day cycle."
+      },
+      {
+        "heading": "Chase that mysterious Pokémon (Mission 9)",
+        "text": "After reaching Rank V, a strange Pokémon appears and seems to want you to follow it — this is your first encounter with Zygarde, which will recur throughout the story. AZ's Lucario intercepts you and hands over a Mega Ring, the device Trainers use to Mega Evolve their Pokémon. You then face a Rogue Mega Absol on the rooftops; calm it down and it joins your side as a temporary ally."
+      },
+      {
+        "heading": "The Secrets of Mega Evolution (Mission 10)",
+        "text": "Your companion battles you so you can practice Mega Evolving Absol with the Mega Ring and the Absolite stone. Head to the offices of Quasartico Inc. to meet Vinnie, the executive who oversees the Z-A Royale, and receive your first Challenger's Ticket for the next promotion. This mission explains that Mega Evolution requires a Mega Ring, a Mega Stone, and a bond with your Pokémon."
+      },
+      {
+        "heading": "Reaching Rank F — Vinnie",
+        "text": "Vinnie grants you a significant rank boost, letting you skip several intermediate ranks straight to Rank F. Your qualifying opponent at Rank F is Vinnie himself. This fight is a milestone: it unlocks the Rogue Mega Evolution incidents as official Team MZ work and introduces the pattern that repeats for the rest of the story — Vinnie reports a rogue, your team splits up, and you calm each one down."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Win the Rank V match, follow Zygarde to the rooftop, obtain the Mega Ring, defeat and recruit Mega Absol, learn Mega Evolving with the Absolite, visit Quasartico Inc., and beat Vinnie to reach Rank F."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/",
+      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "The First Rogue Megas and Rank E",
+    "description": "Main missions 11-14: Vinnie assigns your first Rogue Mega investigations — Slowbro, Camerupt and Victreebel — then you face streamer Canari in the Rank E match.",
+    "sections": [
+      {
+        "heading": "How Rogue Mega missions work",
+        "text": "From now on the story alternates between two loops. Vinnie reports new Rogue Mega incidents at Quasartico Inc.; Team MZ splits up and Urbain/Taunie meets you at each rogue, where you weaken and calm the berserk Mega-Evolved Pokémon in a special arena battle. Beating all three rogues in a set unlocks the next promotion match. Each defeated rogue also yields its Mega Stone."
+      },
+      {
+        "heading": "Rogue Mega Slowbro (Mission 11)",
+        "text": "Your first investigation sends you after a Rogue Mega Slowbro somewhere in Lumiose. Team MZ coordinates the approach — watch for the assigned meeting point and follow Urbain/Taunie's lead. Defeating it earns the Slowbronite and teaches you the boss-battle rhythm: dodge, weaken, then finish with precise hits."
+      },
+      {
+        "heading": "Rogue Mega Camerupt (Mission 12)",
+        "text": "The second rogue is a Fire-type Mega Camerupt. Ground-type coverage and careful positioning matter in these fights. As with Slowbro, calm the Pokémon rather than simply KO-ing it, and claim the Cameruptite afterward."
+      },
+      {
+        "heading": "Rogue Mega Victreebel (Mission 13)",
+        "text": "The third rogue is Mega Victreebel, whose Grass typing and weight make it a bulky opponent. Complete all three and you have proven Team MZ's rogue-response capability; your next promotion opens up."
+      },
+      {
+        "heading": "Reaching Rank E — Canari (Mission 14)",
+        "text": "Your Rank E qualifying opponent is Canari, a popular streamer. The matchup includes her Nari-Quiz gimmick — be ready for her themed team. Winning advances you toward Rank D and keeps the story's momentum going."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Complete all three rogue investigations and collect the Slowbronite, Cameruptite and Victreebelite, heal between fights, then beat Canari's Rank E match."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "A Job for Team MZ and Rank D",
+    "description": "Main missions 15-19: take on a Team MZ assignment, calm Mega Beedrill, Hawlucha and Banette, reach Rank D, and unravel the mystery of Nivis's missing sister Gwynn.",
+    "sections": [
+      {
+        "heading": "A Job for Team MZ (Mission 15)",
+        "text": "Vinnie gives Team MZ a coordinated assignment that frames the next stretch: multiple Rogue Mega reports come in, and the team divides the work. Expect three separate rogue encounters — Beedrill, Hawlucha and Banette — each met with a teammate at a designated spot."
+      },
+      {
+        "heading": "Rogue Mega Beedrill (Mission 16)",
+        "text": "The Bug-type Mega Beedrill hits hard and fast. Use resistances and keep your Pokémon healthy between attempts; the reward is the Beedrillite. As rogue counts rise, so does the stakes of each battle."
+      },
+      {
+        "heading": "Rogue Mega Hawlucha (Mission 17)",
+        "text": "Mega Hawlucha is a Fighting/Flying-type threat. Flying moves give it strong coverage, so pack Electric, Ice or Rock answers. Claim the Hawluchite after calming it."
+      },
+      {
+        "heading": "Rogue Mega Banette (Mission 18)",
+        "text": "Mega Banette rounds out the trio as a Ghost-type opponent. Dark- and Ghost-type moves matter here. With all three rogues handled, the story shifts to the promotion match."
+      },
+      {
+        "heading": "Reaching Rank D — Nivis and Gwynn (Mission 19)",
+        "text": "Your Rank D opponent is Nivis of the Fists of Justice. The match has a twist: Nivis's little sister Gwynn has gone missing, and the battle (and what follows) ties into a side mystery involving the sewers beneath Lumiose. Keep an eye on story dialogue here — the sewer thread matters later."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Finish the Team MZ assignment, defeat and calm Mega Beedrill, Hawlucha and Banette (collecting their Mega Stones), beat Nivis for Rank D, and remember the Gwynn sewer clue."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://game8.co/games/Pokemon-Legends-Z-A/archives/556189"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "The Rust Syndicate and Rank C",
+    "description": "Main missions 20-24: settle a debt with the Rust Syndicate, calm Mega Mawile, Barbaracle and Ampharos, reach Rank C, and attend the Le Crésus gala with the FRIM.",
+    "sections": [
+      {
+        "heading": "A Request from the Rust Syndicate (Mission 20)",
+        "text": "The Rust Syndicate, a Lumiose street organization, calls in a debt that Team MZ must repay. The request pulls you into their orbit and leads into the next rogue investigations. Expect dialogue-heavy story beats and preparation for harder fights ahead."
+      },
+      {
+        "heading": "Rogue Mega Mawile (Mission 21)",
+        "text": "The first rogue of this arc is Mega Mawile, an intimidating Steel/Fairy-type. Bring strong Fire, Ground or Fighting coverage. Reward: the Mawilite."
+      },
+      {
+        "heading": "Rogue Mega Barbaracle (Mission 22)",
+        "text": "Mega Barbaracle is a bulky Rock/Water-type. Electric, Grass and Fighting moves hit its weaknesses. Reward: the Barbaraclite."
+      },
+      {
+        "heading": "Rogue Mega Ampharos (Mission 23)",
+        "text": "Mega Ampharos closes the trio as an Electric/Dragon-type. Ground-type attacks are its key weakness — a valuable tip since many city opponents lean on Electric coverage. Reward: the Ampharosite."
+      },
+      {
+        "heading": "Reaching Rank C — Corbeau (Mission 24)",
+        "text": "Your Rank C qualifying opponent is Corbeau, boss of the Bruiser Clan. The matchup is one of the tougher promotion fights so far, and the story also advances through the Le Crésus gala where you rub shoulders with the FRIM (Jacinthe and Lebanne). Keep your team healed and level-appropriate before attempting it."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Resolve the Rust Syndicate request, calm Mawile, Barbaracle and Ampharos (collecting Mawilite, Barbaraclite, Ampharosite), prepare for Corbeau's Rank C match, and attend the Le Crésus gala story beat."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "The Battle Court, the SBC, and Rank B",
+    "description": "Main missions 25-30: settle the showdown on the Battle Court, accept the SBC's invitation, calm Mega Froslass, Altaria and Venusaur, and face Jacinthe at the Grand Games.",
+    "sections": [
+      {
+        "heading": "A Showdown on the Battle Court (Mission 25)",
+        "text": "A confrontation escalates at the Battle Court venue in Lumiose. This mission continues the Rust Syndicate/BRuiser Clan storyline and raises the stakes before the next promotion. Follow the story markers and expect a significant trainer battle."
+      },
+      {
+        "heading": "An Invitation from the SBC (Mission 26)",
+        "text": "The SBC — a Lumiose battle organization — extends you an invitation, pulling you into their sphere for the mid-game story. The mission spans story scenes and preparation for the rogue investigations that follow."
+      },
+      {
+        "heading": "Rogue Mega Froslass (Mission 27)",
+        "text": "Mega Froslass is an Ice/Ghost-type. Fire, Fighting, Rock and Steel moves all pressure it. Reward: the Froslassite."
+      },
+      {
+        "heading": "Rogue Mega Altaria (Mission 28)",
+        "text": "Mega Altaria is a bulky Dragon/Fairy-type — one of the tougher rogues so far. Ice and Fairy moves hit it well. Reward: the Altarianite."
+      },
+      {
+        "heading": "Rogue Mega Venusaur (Mission 29)",
+        "text": "Mega Venusaur rounds out the trio as a Grass/Poison-type wall. Fire, Ice, Flying and Psychic coverage works best. Reward: the Venusaurite."
+      },
+      {
+        "heading": "Reaching Rank B — Jacinthe (Mission 30)",
+        "text": "Your Rank B opponent is Jacinthe of the FRIM at the Grand Games tournament. This is a marquee match with a big story surprise attached — go in with a strong, healed team and don't skip the cutscene."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Resolve the Battle Court showdown, accept the SBC invitation, defeat Froslass, Altaria and Venusaur (collecting their Mega Stones), and win Jacinthe's Rank B match at the Grand Games."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "A Summons from Vinnie and the Final Rogues",
+    "description": "Main missions 31-35: take Vinnie's summons, calm Mega Dragonite, Tyranitar and Starmie, then chase Cendro to the Lysandre Labs for Rank A.",
+    "sections": [
+      {
+        "heading": "A Summons from Vinnie (Mission 31)",
+        "text": "Vinnie calls Team MZ in for a summons that signals the endgame approach: rogue activity is intensifying and the truth about Zygarde and 'L' is closing in. Story scenes here set up the final stretch toward Rank A."
+      },
+      {
+        "heading": "Rogue Mega Dragonite (Mission 32)",
+        "text": "Mega Dragonite is a Dragon/Flying-type powerhouse — one of the strongest rogues in the story. Ice-type moves are essential; Fairy coverage also helps. Reward: the Dragoninite."
+      },
+      {
+        "heading": "Rogue Mega Tyranitar (Mission 33)",
+        "text": "Mega Tyranitar is a Rock/Dark-type with huge offenses. Fighting, Ground, Bug, Fairy, Water and Grass all hit it — bring a varied team. Reward: the Tyranitarite."
+      },
+      {
+        "heading": "Rogue Mega Starmie (Mission 34)",
+        "text": "Mega Starmie is a fast Water/Psychic-type. Electric, Grass, Bug and Ghost moves pressure it. Reward: the Starminite. These are the last three Rogue Mega Pokémon of the main story."
+      },
+      {
+        "heading": "Reaching Rank A — Cendro (Mission 35)",
+        "text": "Your Rank A qualifying opponent is Cendro of Neo Team Flare. The pursuit leads all the way to the Lysandre Labs, where the identity of L — revealed to be Lysandre of Team Flare — becomes clear. This mission is the story climax's runway; expect major reveals and a demanding final promotion battle."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Answer Vinnie's summons, defeat Dragonite, Tyranitar and Starmie (collecting Dragoninite, Tyranitarite, Starminite), follow Cendro to the Lysandre Labs, and prepare for the Rank A showdown."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "The Finale: Prism Tower's Dark Turn",
+    "description": "Main missions 36-37: the Prism Tower awakens, Urbain/Taunie Mega Evolves Eternal Flower Floette against 'Ange', and all of Lumiose unites in Operation Protect Lumiose.",
+    "sections": [
+      {
+        "heading": "Prism Tower's Dark Turn (Mission 36)",
+        "text": "After reaching Rank A, Team MZ learns that the Prism Tower — dormant since the Team Flare incident — is awakening. The device inside, a special creation of AZ's built 2,000 years ago called 'Ange', had been improperly activated by Team Flare's use of the ultimate weapon. The tower's corruption ties directly into the Rogue Mega phenomenon."
+      },
+      {
+        "heading": "The Angel and Hyperrogue Ange Floette",
+        "text": "Urbain/Taunie Mega Evolves their Eternal Flower Floette in an attempt to control Ange — the effort works only briefly before the device transforms into a botanical monstrosity, Hyperrogue Ange Floette, and destroys Prism Tower in the process. This is the story's biggest set piece; pay attention to Zygarde's role in the sequence."
+      },
+      {
+        "heading": "Operation Protect Lumiose (Mission 37)",
+        "text": "With the tower down and Lumiose threatened, the story brings everyone together: you regroup with Ivor and Gwynn, Canari and her crew, Jacinthe and Lebanne, and Corbeau's team at different points around the city before converging on your final destination. The operation is a gauntlet of traversal challenges — scaffolding mazes, rooftop climbs and a human ladder — culminating in a battle alongside Zygarde Complete Form."
+      },
+      {
+        "heading": "Ending and credits",
+        "text": "The credits roll at the end of mission 37. Rogue Mega Evolution is stopped and Lumiose is saved, but the story isn't fully over — several post-game missions remain, and AZ's fate is revealed in the aftermath. Don't put the game away yet."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Complete the Prism Tower sequence, survive Operation Protect Lumiose's traversal challenges, join the final battle with Zygarde, and watch the ending before continuing to post-game content."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.thonky.com/pokemon-legends-z-a/post-game"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Post-Game: Wishes, the Infinite Z-A Royale, and the Forces of Nature",
+    "description": "Main missions 38-42: decide Lumiose's future, enter the Infinite Z-A Royale, complete the Alpha Pokémon tasks for Xerneas and Yveltal, and face L and Zygarde one last time.",
+    "sections": [
+      {
+        "heading": "The Future of Lumiose City (Mission 38)",
+        "text": "After the credits, life returns to normal in Lumiose. Head to the Hotel Z lobby to hear what Urbain/Taunie has to say, then gather Vinnie and the others in Centrico Plaza. The mission asks what you and your teammate will do with the wishes earned by reaching Rank A — and completing it is required to unlock the Mega Dimension DLC."
+      },
+      {
+        "heading": "The Infinite Z-A Royale (Mission 39)",
+        "text": "Centrico Plaza also kicks off the Infinite Z-A Royale, an endless mode where you keep earning Challenger's Tickets (worth 50,000 points each) to challenge past opponents again at Quasartico Inc. Your first reward match is against Zach, still fielding his original low-level team, and beating him earns the King's Rock. Repeat to farm rewards and rematches."
+      },
+      {
+        "heading": "The One That Gives and The One That Takes (Missions 40-41)",
+        "text": "Back at Hotel Z, Lida urgently needs you. Mable gives you special research tasks: locate and defeat or capture specific Alpha Pokémon connected to the legendary forces — for example an Alpha Steelix in an early Wild Zone and an Alpha Gallade deeper in the zones. Working through these missions lets you encounter and catch Xerneas and Yveltal."
+      },
+      {
+        "heading": "To Keep the World in Balance (Mission 42)",
+        "text": "With Xerneas and Yveltal dealt with, return to Hotel Z to start the final mission. You battle L one last time and then face Zygarde beneath Prism Tower, resolving the question of what people and Pokémon should do to preserve the world's beauty. This completes the main story's post-game arc."
+      },
+      {
+        "heading": "Post-game checklist",
+        "text": "Finish mission 38 to unlock the DLC, farm the Infinite Z-A Royale for rewards, complete the Alpha tasks to catch Xerneas and Yveltal, and clear mission 42 to catch Zygarde."
+      }
+    ],
+    "references": [
+      "https://www.thonky.com/pokemon-legends-z-a/post-game",
+      "https://game8.co/games/Pokemon-Legends-Z-A/archives/556189",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Mastering the Wild Zones",
+    "description": "A practical guide to Lumiose City's Wild Zones: how they unlock, how to catch Pokémon, Alpha Pokémon, and what each zone tends to offer.",
+    "sections": [
+      {
+        "heading": "Zone basics",
+        "text": "Wild Zones are the only places wild Pokémon appear in Legends: Z-A — there are no routes or caves in the traditional sense. Zones unlock as you progress through main missions: the first zone opens with Mission 3, several more with Missions 5 and 10, another batch with Mission 15, and later zones come online deeper into the story. There are around twenty zones in total covering varied biomes."
+      },
+      {
+        "heading": "Catching mechanics",
+        "text": "Catching uses the same real-time approach as battling: get close without startling the target, weaken it if needed, then throw a Poké Ball. Stealth and positioning matter — some Pokémon flee if you rush. Stock up on Poké Balls and healing items at Pokémon Centers, and remember that battles with zone Trainers and story characters also occur inside zones."
+      },
+      {
+        "heading": "Alpha Pokémon",
+        "text": "Each Wild Zone hides giant Alpha Pokémon — oversized, stronger variants that guard good items and sometimes story-relevant encounters. Post-game missions explicitly task you with finding specific Alphas (Steelix, Gallade and others). Treat Alphas as optional but rewarding side objectives; bring a healthy, leveled team."
+      },
+      {
+        "heading": "Species highlights by unlock wave",
+        "text": "Early zones (1-6, unlocked around missions 3-5) feature species like Fletchling, Bunnelby, Pidgey, Weedle, Mareep, Scatterbug, Pichu, Budew, Magikarp, Patrat, Binacle and Staryu. Mid-game zones (7-10, around mission 10) add Kadabra, Sableye, Mawile, Slowpoke, Staryu, Carvanha, Tynamo and others. Later zones (11+, around mission 15) bring Slowbro, Gyarados, Stunfisk, Furfrou, Delibird, Snorunt and more. Consult a Wild Zone checklist to track which species you've registered."
+      },
+      {
+        "heading": "Missables and extras",
+        "text": "Wild Zone 20 is notable: it is where the other two starter Johto Pokémon (the ones you didn't pick) can be found, letting you complete your starter trio. Some gift Pokémon cannot be Shiny, but the same species caught in Wild Zones are not shiny-locked — a useful tip for collectors."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Learn each zone's biome, prioritize Alphas for items, catch the two unused starters in Wild Zone 20, and use zones to level your team between story fights."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsz-a/wildzones.shtml",
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Side Missions and Lumiose's Cast",
+    "description": "An overview of the game's 200+ optional side missions and the key NPCs, organizations and characters who populate Lumiose City.",
+    "sections": [
+      {
+        "heading": "Side mission system",
+        "text": "Side missions are optional quests marked by a blue exclamation icon on the map, distinct from the yellow-hexagon main missions. A few unlock at a time as the story progresses, and there are over two hundred of them in the base game. They typically involve catching specific Pokémon, helping residents, or small errand chains, and reward items, Poké Balls and Pokédex progress."
+      },
+      {
+        "heading": "Starter-related side content",
+        "text": "Completing three specific side missions after Mission 6 rewards you with the Kalos first partner Pokémon — Chespin, Fennekin and Froakie — one of each. These species also appear in Wild Zones, where they are not locked. Together with the unused Johto starters in Wild Zone 20, this lets you collect every early-game starter line in one save."
+      },
+      {
+        "heading": "Team MZ and Hotel Z",
+        "text": "Your core companions are Urbain/Taunie (your partner and rival-in-arms), Naveen and Lida, all based at Hotel Z under the ancient owner AZ and his Floette. AZ's backstory is central to the finale. Check in with teammates regularly — they flag new missions and story developments."
+      },
+      {
+        "heading": "The rival organizations",
+        "text": "Lumiose is full of factions that matter to the plot: the Rust Syndicate and Bruiser Clan (street crime and the debt arc), the Fists of Justice (Nivis and Gwynn), the FRIM (Jacinthe and Lebanne, high-society battlers), the SBC (the battle organization that invites you mid-game), and Neo Team Flare (Cendro's remnant group tied to L/Lysandre). The Z-A Royale opponents you meet — Zachary, Yvonne, Xavi, Willem, Canari, Vinnie, Corbeau, Jacinthe, Cendro — each represent one of these circles."
+      },
+      {
+        "heading": "Streamers and locals",
+        "text": "Canari runs the Digi-Z4P stream channel and her Nari-Quiz gimmick makes her Rank E match unique. Andi and Andre are early rivals tied to your stolen bag. Jett and Vinnie run Quasartico's operations. Keep talking to NPCs — many side missions and character backstories unlock through simple conversations."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Clear side missions as they appear, do the three starter side missions after Mission 6, visit Hotel Z often, and talk to every new character you meet in the royale circuit."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Mega Evolution, Mega Rings, and Mega Stones",
+    "description": "How Mega Evolution works in Legends: Z-A: the Mega Ring, Mega Stones, bonding, where stones come from, and which Pokémon you can Mega Evolve.",
+    "sections": [
+      {
+        "heading": "The mechanics",
+        "text": "Mega Evolution returned in Legends: Z-A after Generation VI. To Mega Evolve a Pokémon you need three things: a Mega Ring (received early in the story), a Mega Stone for that species, and a sufficient bond with the Pokémon. In real-time battles, Mega Evolving powers up your Pokémon mid-fight — essential for the Rogue Mega boss encounters."
+      },
+      {
+        "heading": "Where Mega Stones come from",
+        "text": "Mega Stones are scattered throughout the game — guides count roughly ninety different stone locations. Sources include story rewards (each Rogue Mega you calm drops its stone, e.g. Absolite, Slowbronite, Cameruptite, Victreebelite, Beedrillite, Hawluchite, Banettite, Mawilite, Barbaraclite, Ampharosite, Froslassite, Altarianite, Venusaurite, Dragoninite, Tyranitarite, Starminite), Z-A Royale rewards, and pickups around the city and Wild Zones. Check shops, quest rewards and your map regularly."
+      },
+      {
+        "heading": "Story Mega Pokémon",
+        "text": "The story rogues cover a fixed set of species; beyond them, many other Mega-capable Pokémon exist in the game, including new Mega Evolutions such as Mega Raichu X and Mega Raichu Y introduced with the Mega Dimension DLC (each powered by a different stone). Which species you can Mega Evolve depends on which stones you find and which Pokémon you catch — collect broadly."
+      },
+      {
+        "heading": "Rogue Mega battles",
+        "text": "Rogue Mega Evolutions are the story's boss battles: wild Pokémon that Mega Evolve on their own and rampage. Your job is to calm them — weaken them in the arena, then finish the encounter properly. These fights are where your own Mega Evolution and type coverage matter most, so enter with a healed, leveled team."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Keep the Mega Ring upgraded/available, collect every stone from rogue missions, hunt additional stones in the city and Wild Zones, and practice Mega Evolving in friendly battles before boss fights."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://legends.pokemon.com/en-us/dlc"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Mega Dimension DLC: Hyperspace Lumiose",
+    "description": "The Mega Dimension expansion: distortions over Lumiose, Ansha and Hoopa's portal, Hyperspace Lumiose surveys with Korrina, and the hunt for Mega Rayquaza.",
+    "sections": [
+      {
+        "heading": "Unlocking the DLC",
+        "text": "The Mega Dimension DLC unlocks after you complete Main Mission 38 (The Future of Lumiose City) in the post-game. It begins with side mission 120, Donuts of Unworldly Deliciousness — Ansha asks Team MZ to make a donut for her friend Hoopa, which leads you to a distortion at Coulant Waterway and the first trip into Hyperspace Lumiose."
+      },
+      {
+        "heading": "Hyperspace Lumiose and Korrina",
+        "text": "Hyperspace Lumiose is a pocket dimension connected to Lumiose by spatial distortions — including one looming over the ruins of Prism Tower. Foreign Pokémon not native to Kalos appear there, and no more than three people can enter at once. Korrina joins Team MZ for the investigation after an initial clash."
+      },
+      {
+        "heading": "Survey missions",
+        "text": "The Hyperspace Missions (numbered separately from the base game's 42) revolve around survey work: enter Hyperspace Lumiose, complete point-gathering tasks (the required totals rise from 7,000 up to 50,000 points across surveys), then defeat a Rogue Mega boss. Expect fights against high-level rogues including Mega Absol Z, Staraptor, Tatsugiri, Meowstic, Heatran and Darkrai as the surveys progress."
+      },
+      {
+        "heading": "Ansha's goal and Rayquaza",
+        "text": "Ansha is Diantha's daughter, searching Hyperspace for a Rayquaza to give as a gift. The plot also introduces new Mega Evolutions Mega Raichu X and Mega Raichu Y, each using a different Mega Stone. Butter items earned during the DLC let you open stronger portals deeper into Hyperspace."
+      },
+      {
+        "heading": "The finale and beyond",
+        "text": "The DLC story culminates in the Hyperspace Newmoon Nightmare and a battle against a level-200 Darkrai — first in its normal form, then Mega Evolved with a two-phase fight. Catching Darkrai grants the Darkranite. The final missions send you after Mega Rayquaza behind the emerald distortion; Ice-type moves are its key weakness. Post-credits Hyperspace Missions continue the content."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Finish Mission 38 first, start side mission 120 for the donut, clear each Hyperspace survey and its Rogue Mega, prepare Ice coverage for Rayquaza, and remember only three party members can enter Hyperspace at a time."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Mega_Dimension",
+      "https://www.dexerto.com/wikis/pokemon-legends-z-a/all-main-story-missions-walkthrough-in-mega-dimension-dlc/",
+      "https://game8.co/games/Pokemon-Legends-Z-A/archives/570326"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Completionist Guide: Pokédex, Rewards, and What Remains",
+    "description": "Endgame checklist for Legends: Z-A: completing the Pokédex across both games' areas, farming the Infinite Z-A Royale, finishing side missions, and catching every gift Pokémon.",
+    "sections": [
+      {
+        "heading": "The Pokédex goal",
+        "text": "Legends: Z-A features a large regional Pokédex — community counts put the combined base-game and Mega Dimension total around 360 species, with roughly 230 available in Lumiose City and the rest in Hyperspace. Use the in-game Pokédex registration and Wild Zone checklists to track gaps; many species only appear in specific zones or DLC areas."
+      },
+      {
+        "heading": "Collect every gift Pokémon",
+        "text": "Several Pokémon are story or mission rewards rather than wild catches: your chosen Johto starter, the other two starters in Wild Zone 20, the Kalos starters from the three post-Mission-6 side missions, Mega Absol (recruited during Mission 9), the legendaries Xerneas, Yveltal and Zygarde from post-game missions, and DLC legendaries such as Darkrai and Rayquaza. Gift versions of some species cannot be Shiny, but their wild counterparts can."
+      },
+      {
+        "heading": "Infinite Z-A Royale rewards",
+        "text": "The post-game Infinite Z-A Royale lets you replay ranked-style matches indefinitely for rewards — each Challenger's Ticket run can yield items like the King's Rock. It's the best way to farm rare held items and rematch every opponent from Rank Z through Rank A."
+      },
+      {
+        "heading": "Side missions and cleanup",
+        "text": "With over two hundred side missions in the base game (plus more added by the DLC), expect a long tail of optional quests. Prioritize ones that reward items, Poké Balls, or Pokédex entries, and revisit earlier districts — new missions and characters appear as the story advances."
+      },
+      {
+        "heading": "Mega Stone completion",
+        "text": "Roughly ninety Mega Stone locations exist across the game. Story rogues cover the mid-game set; DLC adds stones like Darkranite and the Raichu stones. Sweep city pickups, Z-A Royale rewards and Wild Zones to complete your collection — Mega-capable Pokémon you haven't caught yet are the usual reason a stone sits unused."
+      },
+      {
+        "heading": "Final checklist",
+        "text": "Complete missions 1-42 plus the Mega Dimension Hyperspace Missions, finish all side missions, register every Pokédex entry, collect all gift Pokémon, and max out the Infinite Z-A Royale. There's no traditional post-game 'new game+' chapter, so a second playthrough with a different appearance (Urbain vs Taunie) and starter is the natural way to see remaining story variants."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://pokemondb.net/legends-z-a/missions",
+      "https://www.thonky.com/pokemon-legends-z-a/post-game"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

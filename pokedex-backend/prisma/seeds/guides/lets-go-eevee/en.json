@@ -1,0 +1,550 @@
+[
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Pallet Town and Partner Eevee",
+    "description": "Begin in Pallet Town: meet Professor Oak, receive your partner Eevee and Pokédex, and learn the Let's Go catching style before heading to Viridian City.",
+    "sections": [
+      {
+        "heading": "A new adventure in Kanto",
+        "text": "Pokémon: Let's Go, Eevee! drops you back into Kanto with modern presentation and Pokémon GO-style catching. After a short introduction by Professor Oak, you choose your character's appearance and name, then meet your rival, who gets the partner species from the other version — a Pikachu in this game. Your own partner Eevee is special: it rides on top of your head at all times, cannot evolve, refuses to enter a Poké Ball for much of the story, and uses partner-exclusive moves such as Veevee Volley and Bouncy Bubble."
+      },
+      {
+        "heading": "Pallet Town basics",
+        "text": "Pallet Town has three main buildings: your home in the west, your rival's home in the east, and Professor Oak's Laboratory to the south. Tall grass lines the north exit toward Route 1, while the southern waters connect to Route 21. Pick up a Town Map from your mother after you obtain the Pokédex, and grab the Razz Berries Oak leaves for you — they make wild Pokémon easier to catch."
+      },
+      {
+        "heading": "Meeting Professor Oak",
+        "text": "Inside Oak's lab, the professor explains that Kanto's Pokédex research needs your help. He gives you your partner Eevee and the Pokédex itself, plus a supply of Poké Balls. From this point on, wild Pokémon are caught by throwing Poké Balls with motion controls — you cannot weaken wild Pokémon in battle the way older games allowed; only NPC Trainers fight in the traditional turn-based style. Catching Pokémon is how your team earns experience."
+      },
+      {
+        "heading": "First catches and partner care",
+        "text": "Head north into Route 1's tall grass and practice throwing Poké Balls with the Joy-Con or touchscreen. Berries increase catch rates, and a Catch Combo — catching the same species repeatedly without running or shutting off — makes rare and Shiny Pokémon more likely to appear. You can also pet and feed your partner Eevee through the Partner Play option on the menu, which gradually raises its affection and bond; Eevee's partner form even has a special tail pattern if it is female."
+      },
+      {
+        "heading": "Checklist before leaving Pallet",
+        "text": "Confirm your Eevee is around level 5 or higher, that you have at least a dozen spare Poké Balls, and that you have registered a few species in the Pokédex. Your next destination is Viridian City, reached by walking north through Route 1. Along the way, a Razz Berry hidden near the north end of the route is a good bonus to collect."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon:_Let%27s_Go,_Pikachu!_and_Let%27s_Go,_Eevee!/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Partner_Pok%C3%A9mon_(Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Route 1, Viridian City and Viridian Forest",
+    "description": "Cross Route 1 into Viridian City, deliver Professor Oak's Parcel, explore the west-side Viridian Forest, and stock up before pushing toward Pewter City.",
+    "sections": [
+      {
+        "heading": "Route 1 northward",
+        "text": "Route 1 is a gentle country road from Pallet Town to Viridian City, dotted with tall grass and one-way ledges. Wild Pokémon here include common Gen I species such as Rattata, Pidgey and Caterpie, all at low levels — perfect for filling your Pokédex and building a Catch Combo. Throw Poké Balls freely; you start with 50 of them. Keep an eye out for a Razz Berry hidden near the bushes at the route's north end; your partner Eevee will sometimes point out hidden items by reacting to them."
+      },
+      {
+        "heading": "Viridian City",
+        "text": "Viridian City is Kanto's first real town, wrapped in greenery. Heal at the Pokémon Center and visit the Poké Mart — you need to buy Potions and Antidotes soon. A clerk outside the Poké Mart gives you Professor Oak's Parcel to deliver back to him in Pallet Town; delivering it earns you a Potion. The city's north exit leads toward Pewter City, while the west exit leads into Viridian Forest, and the northwest road continues toward Route 22 later."
+      },
+      {
+        "heading": "Viridian Forest",
+        "text": "Viridian Forest lies to the west of Viridian City and is the game's first dense woodland. It holds stronger grass encounters than Route 1 and requires careful navigation through one-way paths and dark patches. Many trainers' first opportunity to evolve or catch new species comes from grinding here. Look for hidden items and keep your party healed before deeper sections — and remember that you can return here after learning the Poké Flute, which lures hidden Pokémon out of trees."
+      },
+      {
+        "heading": "Version-exclusive encounters begin",
+        "text": "This is Pokémon: Let's Go, Eevee!, so your wild encounters lean toward this version's exclusive species — among them Ekans, Vulpix, Meowth, Bellsprout, Koffing and Pinsir, plus Alolan forms of Vulpix, Meowth and Persian. Conversely, the Pikachu version's exclusives such as Sandshrew, Oddish, Mankey, Growlithe, Grimer and Scyther will not appear in your tall grass. If you want a complete Pokédex, plan to trade with a Pikachu-version player later."
+      },
+      {
+        "heading": "Checklist and next stop",
+        "text": "Before leaving Viridian, heal your team, stock Potions and Antidotes, and try to have at least six healthy party members. Deliver the Parcel if you have not already. Your next major destination is Pewter City to the north, where Mt. Moon and the first Gym Badge await. Optional detours include the west Viridian Forest loop and any hidden items your partner Eevee reacts to along the way."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Mt. Moon, Pewter City and Brock's Gym",
+    "description": "Trek through Viridian Forest to Route 3 and Mt. Moon, reach Pewter City, and earn the Boulder Badge from Brock.",
+    "sections": [
+      {
+        "heading": "Route 3 and Viridian Forest exit",
+        "text": "From Viridian City, Route 2 runs north and west into the heart of Viridian Forest. Cross the forest to its north exit onto Route 3, a rocky path leading to Mt. Moon. Wild Pokémon along this stretch include the usual Grass- and Bug-types plus Geodude and Zubat deeper in. Level your team into the mid-teens here — Mt. Moon's wild encounters will be noticeably stronger than anything you have met so far."
+      },
+      {
+        "heading": "Inside Mt. Moon",
+        "text": "Mt. Moon is a multi-floor cave filled with wild Pokémon such as Geodude, Zubat, Gastly and Paras. There is no puzzle blocking progress; follow the main path upward through the floors. Search thoroughly for hidden items — the deepest floor contains valuable evolution stones, including the Moon Stone, which is one of the few stones not sold in shops. If your party is low, return to a Pokémon Center in Pewter or Cerulean before pressing on."
+      },
+      {
+        "heading": "Pewter City",
+        "text": "Mt. Moon's exit deposits you in Pewter City, a quiet mining town built around its coal industry and the museum of science. Heal at the Pewter Pokémon Center and browse the Poké Mart — a Repel and Max Potion are worth buying before your first Gym. The Pewter Museum of Science on the city's east side is worth a visit; its exhibits reward curious trainers with items, and it becomes relevant again later in the story."
+      },
+      {
+        "heading": "Pewter Gym: Brock",
+        "text": "The Pewter Gym is a simple hall with two paths: a raised route past no trainers, or a lower route past two Youngsters. Brock asks you to bring a Grass- or Water-type Pokémon as proof you are ready, though this is a formality rather than a hard battle requirement. His team is built around Rock-types such as Geodude and Onix, so Water and Grass attacks hit hard. Enter around level 12–15 and claim the Boulder Badge plus TM01 Headbutt. The Boulder Badge lets traded Pokémon up to level 20 obey you."
+      },
+      {
+        "heading": "What the badge unlocks",
+        "text": "With the Boulder Badge you can now trade with players holding other games and have traded Pokémon obey you up to level 20. Route 4 leads north from Pewter to Cerulean City, where Misty's Water-type Gym and the Cascading Badge await. Optional activities in Pewter include revisiting the museum and catching any version-exclusive species — remember the Ekans and Vulpix lines are exclusive to this version, so stock up extras for trading."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/pewter-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Route 4, Cerulean City and Misty's Gym",
+    "description": "Cross Route 4 to Cerulean City, take on Misty for the Cascade Badge, and learn that Cerulean Cave is sealed until you become Champion.",
+    "sections": [
+      {
+        "heading": "Route 4",
+        "text": "Route 4 connects Pewter City to Cerulean City through rocky highlands. Expect encounters with Geodude, Zubat and the occasional Water-type near the route's northern ponds. The path has trainers scattered along it, and their prize money adds up quickly. Level your party into the mid-to-high teens before reaching the city — Cerulean's Gym is your first real test."
+      },
+      {
+        "heading": "Cerulean City",
+        "text": "Cerulean City is a coastal city with a harbor and a canal to the west. Heal at the Pokémon Center and stock up — Misty's Gym is just east of the city. The harbor area connects to Routes 24 and 25, which eventually lead around to Route 5, and Route 22 branches west toward Victory Road later. A hidden Potion sits near the city's north exit, worth checking each day since some items respawn."
+      },
+      {
+        "heading": "Cerulean Gym: Misty",
+        "text": "To enter Cerulean Gym you must show a Pokémon of level 15 or higher — your partner or any party member qualifies. The Gym is a watery hall with trainer battles along the way; you can skip some trainers if you prefer, but their experience is valuable. Misty's team is led by Water-types such as Psyduck and Starmie, so bring Electric or Grass attacks. Victory earns the Cascade Badge and TM29 Scald; the badge raises the obedience level for traded Pokémon to 30."
+      },
+      {
+        "heading": "Cerulean Cave notice",
+        "text": "West of Cerulean City you can see the entrance to Cerulean Cave, the game's deepest dungeon and home of Mewtwo — but it is blocked by a Coach Trainer until you become the Pokémon League Champion. The area around it is still worth scouting early, since Route 24 and Route 25 loop back toward Vermilion City. Do not waste time trying to force entry now; the cave is a post-game destination."
+      },
+      {
+        "heading": "Checklist and next stop",
+        "text": "With two badges earned, aim for level 20+ before the next stretch. From Cerulean, head south onto Route 24 or east toward Route 25 to reach the harbor, then continue to Routes 5 and 6 toward Vermilion City. There you will board the S.S. Anne and meet the next Gym Leader, Lt. Surge. Heal, stock Antidotes for the upcoming cave and underground sections, and save your progress."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/cerulean-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Vermilion City, the S.S. Anne and Lt. Surge",
+    "description": "Sail to Vermilion City on the S.S. Anne, learn Chop Down from the ship's captain, and win the Thunder Badge from Lt. Surge.",
+    "sections": [
+      {
+        "heading": "Routes 5 and 6",
+        "text": "From Cerulean City's harbor, Routes 24 and 25 funnel toward Route 5, a long path south toward Vermilion City. Route 5 has water sections and plenty of trainer battles; Route 6 runs east along the coast before you reach the port. Wild encounters here include new species such as Poliwag lines near the water and Magnemite on Route 6. Keep your party at or above level 20 before boarding."
+      },
+      {
+        "heading": "Vermilion City",
+        "text": "Vermilion City is Kanto's port, with a harbor, a Pokémon Center and the famous S.S. Anne docked alongside. The city is blocked in places by rock formations — this is why you need Chop Down, the Secret Technique that replaces the Cut HM from older games. Speak with the harbor captain to arrange passage onto the ship."
+      },
+      {
+        "heading": "The S.S. Anne",
+        "text": "The S.S. Anne is a four-deck cruise ship serving as a moving gauntlet of trainer battles — every cabin holds a Trainer, so bring a full team and stock Potions before boarding. Near the top deck you meet the ship's captain, who teaches you Chop Down after your journey across the decks. Chop Down clears small trees and brambles blocking routes across Kanto; it is one of the Secret Techniques that replace Hidden Machines in this game."
+      },
+      {
+        "heading": "Vermilion Gym: Lt. Surge",
+        "text": "The Vermilion Gym is locked until you learn Chop Down — the captain's lesson is mandatory. Inside, the Gym presents a trash-can button puzzle: you must press two specific cans in the correct order to open the path forward; trial and error is cheap, so experiment. Lt. Surge's team is all Electric-types such as Pikachu, Raichu and Electabuzz. Ground-types are your best answer; otherwise bring high-HP bruisers and healing items. Victory grants the Thunder Badge and TM36 Thunderbolt, and the badge raises traded-Pokémon obedience to level 40."
+      },
+      {
+        "heading": "What comes next",
+        "text": "With three badges, the story forks: you can push east into Route 11 toward Diglett's Cave and the road to Lavender Town, or continue exploring optional areas. The Vermilion area also connects to the sea routes you will need later. Chop Down now opens shortcuts — notably the brambles east of Pewter City on Route 2 and several blocked paths across Kanto — so revisit old areas when convenient."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/vermillion-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Diglett's Cave, Rock Tunnel and Lavender Town",
+    "description": "Cross Diglett's Cave and the underground paths to Rock Tunnel, reach Lavender Town, and discover the Pokémon Tower's ghostly secret.",
+    "sections": [
+      {
+        "heading": "Route 11 and Diglett's Cave",
+        "text": "East of Vermilion City, Route 11 leads to Diglett's Cave, a long underground tunnel infested with Diglett and its evolutions. Bring plenty of Antidotes — cave encounters frequently include Poison-types. The cave has multiple entrances and exits; the main path connects Route 11 to the eastern stretch of Route 2. Catching Diglett here also feeds your Pokédex nicely."
+      },
+      {
+        "heading": "Route 2 east and Pewter Museum",
+        "text": "Emerging from Diglett's Cave puts you back near Pewter City on Route 2's eastern half — a long stretch of route that now opens shortcuts with Chop Down. Pewter Museum of Science is worth a second visit for its item rewards. From here, Route 9 runs south and east through grasslands toward Route 10, passing Pewter's southern outskirts again."
+      },
+      {
+        "heading": "Route 10, the Power Plant and Rock Tunnel",
+        "text": "Route 10 splits north and south around Mt. Moon's southern flank. The southern section hides the Power Plant, home of the legendary bird Zapdos — accessible as a static encounter once you reach the interior, though the bird is level 50 and hits hard; save this optional fight for when your team is stronger. The northern section leads into Rock Tunnel, an underground cave connecting Route 10 to Lavender Town, with wild Onix and Machop among the rocks."
+      },
+      {
+        "heading": "Lavender Town and Pokémon Tower",
+        "text": "Lavender Town sits at Kanto's northern edge, famous for its Pokémon Tower and its cemetery. Entering the Tower without the Silph Scope triggers a ghost chase that ejects you from the building — the ghosts cannot be battled yet. An old man in town points you toward Team Rocket's activity in Celadon City. The Tower itself, once cleared, holds Marowak's ghost and eventually the Poké Flute from Mr. Fuji."
+      },
+      {
+        "heading": "Heading to Celadon",
+        "text": "The ghost chase reveals that Team Rocket has seized the Game Corner in Celadon City and is digging somewhere beneath it. Travel south from Lavender via Route 8 to reach Celadon City, the region's largest city. There you will infiltrate the Rocket Hideout, recover the Silph Scope, and finally clear the Pokémon Tower. Stock up on Repels, healing items and Poké Balls before this dungeon-heavy stretch."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Silph_Scope",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/celadon-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Celadon City and Team Rocket's Hideout",
+    "description": "Explore Celadon City, infiltrate the Game Corner's Rocket Hideout, defeat Giovanni for the Silph Scope, and clear the Pokémon Tower.",
+    "sections": [
+      {
+        "heading": "Celadon City",
+        "text": "Celadon City is Kanto's biggest city, with a Department Store, a Game Corner, a Pokémon Center and the Silph Co. building looming over it. Heal and restock heavily — this is a major hub you will revisit many times. The Department Store sells evolution stones (Fire, Thunder and Water Stones among them) and other useful items; the Moon Stone is the exception and must come from Mt. Moon. Your rival may appear here for a story battle."
+      },
+      {
+        "heading": "The Game Corner and Rocket Hideout",
+        "text": "The Celadon Game Corner occupies a building with its own basement maze. After the Pokémon Tower ghost event, you learn Team Rocket is operating inside. Enter through the Game Corner and fight through the Rocket Hideout's floors — it is a straight-ish gauntlet of Grunts leading down to the fourth basement, where Boss Giovanni waits. Giovanni's team is strong for this point in the game; arrive around level 25–30 with a balanced party."
+      },
+      {
+        "heading": "Silph Scope recovered",
+        "text": "Defeating Giovanni in the Rocket Hideout's deepest basement causes him to flee and leave behind the Silph Scope, the device that reveals ghost Pokémon as their true species. Return to the Pokémon Tower in Lavender Town: with the Silph Scope equipped, ghosts are now visible as Gastly, Haunter and Gengar lines you can battle — and catch — instead of being warped back to the first floor."
+      },
+      {
+        "heading": "Clearing the Pokémon Tower",
+        "text": "Work your way up the Tower floor by floor, battling the ghost Pokémon with your Silph Scope active. Near the top you confront the ghost of Marowak blocking the stairs — it cannot be battled, but the Silph Scope lets you pass the cutscene. At the seventh floor, Mr. Fuji awaits; he rewards your courage with the Poké Flute, which summons hidden Pokémon from trees in areas like Viridian Forest."
+      },
+      {
+        "heading": "Celadon Gym: Erika",
+        "text": "The Celadon Gym requires you to show a 'cute' Pokémon to enter — your partner Eevee qualifies automatically. The Gym interior is a winding maze of hedge paths and trainer battles, and you will need Chop Down to clear a bramble inside. Erika's team is Grass-types such as Tangela and Vileplume; Fire, Ice and Flying attacks work well. Victory earns the Rainbow Badge and TM53 Mega Drain, and the badge raises traded-Pokémon obedience to level 50."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Silph_Scope",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/saffron-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Saffron City and Silph Co.",
+    "description": "Storm the Silph Co. building with Blue, Trace and your rival, defeat Team Rocket's boss Giovanni, and earn the Master Ball.",
+    "sections": [
+      {
+        "heading": "Saffron City",
+        "text": "Saffron City is Kanto's central city, dominated by the eleven-story Silph Co. headquarters. Team Rocket has seized the building, and its warp-panel elevators make navigation deliberately confusing — you will be warped around unless you plan routes carefully. The city has a Pokémon Center, a Poké Mart and the Saffron Gym, which stays sealed until Silph Co. is cleared."
+      },
+      {
+        "heading": "Infiltrating Silph Co.",
+        "text": "Your rival and the police officer Trace show up at the Silph Co. entrance with Blue, who challenges you to a battle first. The plan: you, your rival and Trace split up to hunt down Giovanni while Blue searches for him elsewhere. Expect battles with Rocket Grunts, Sisters and Admins on every floor — the upper floors have more powerful teams, so keep your party healthy and stocked with healing items."
+      },
+      {
+        "heading": "The path to the top floor",
+        "text": "Silph Co.'s warp panels connect random floors, so follow NPC directions and the story flow rather than trying to shortcut. You will pass through encounters with Jessie and James, and eventually reach the top floor where the Silph Co. president's office is located — Giovanni himself holds the top floor, guarded by his strongest team yet. Battle him and the building is yours; this is the game's version of the Rocket Hideout climax."
+      },
+      {
+        "heading": "The Master Ball",
+        "text": "After Giovanni falls, speak with the Silph Co. president, who rewards you with the Master Ball — a Poké Ball that catches any Pokémon without fail. This is the game's only story-obtained Master Ball and your ticket to reliably catching legendaries and Mewtwo later. If you lose it, a few rare chances to find more exist deep in Cerulean Cave post-game."
+      },
+      {
+        "heading": "Saffron Gym: Sabrina",
+        "text": "With Silph Co. liberated, the Saffron Gym opens. Sabrina's Psychic-type team is your toughest Gym fight so far — Ghost, Dark and Bug attacks are effective, and Calm Mind can boost her sweepers, so plan around it. Psychic floor panels warp you between rooms as you navigate to the top. Victory earns the Marsh Badge and TM33 Calm Mind; the badge raises traded-Pokémon obedience to level 60."
+      }
+    ],
+    "references": [
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/saffron-city-gym/",
+      "https://gamefaqs.gamespot.com/switch/240024-pokemon-lets-go-eevee/faqs/76631/silph-co"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Fuchsia City and Koga's Gym",
+    "description": "Travel south through Routes 12-18 to Fuchsia City, use the new GO Park transfers, and earn the Soul Badge — requiring 50 registered Pokémon first.",
+    "sections": [
+      {
+        "heading": "Routes 12 through 18",
+        "text": "From Saffron, Route 16 heads south toward Fuchsia City through rolling grasslands. Routes 12–15 branch off toward the coast and connect to Route 18, which leads into Fuchsia City. This region introduces more advanced wild species and stronger trainer battles — aim for level 30+ before pushing through. Route 17 is also where certain story encounters and Pokémon Centers are located, so plan your healing stops."
+      },
+      {
+        "heading": "GO Park unlock",
+        "text": "Reaching Fuchsia City unlocks GO Park, the Let's Go feature that lets you transfer Pokémon from Pokémon GO into type-themed parks to catch them. This is your route to completing the Kanto Pokédex without trading, and it is also how Meltan and Melmetal enter your game — Melmetal evolves only inside Pokémon GO before transfer. If you play Pokémon GO, stock it with Kanto species before arriving."
+      },
+      {
+        "heading": "Fuchsia City",
+        "text": "Fuchsia City is a resort town on the coast with a Pokémon Center and leisure attractions. The city connects north to Route 18 and east toward Routes 12–15. Heal here before the gym — Koga's entry requirement is unusual and may force you to backtrack if your Pokédex is incomplete."
+      },
+      {
+        "heading": "Fuchsia Gym: Koga",
+        "text": "Koga's Gym requires at least 50 different species registered in your Pokédex before you can enter — not necessarily caught, but seen or caught per the registration rules. If you are short, backtrack to earlier routes or use GO Park transfers. Inside, the Gym is a maze of invisible walls and smoke that hides the correct path; look for faint outlines in the mist. Koga's team is Poison-types such as Weezing and Muk — Ground and Psychic attacks work well. Victory grants the Soul Badge and TM27 Toxic; traded-Pokémon obedience rises to level 70."
+      },
+      {
+        "heading": "Checklist before Cinnabar",
+        "text": "With five badges, only Blaine and Giovanni remain. Head east from Fuchsia along the coastal routes toward Cinnabar Island — you will pass through Sea Routes and eventually reach the island's docks. Stock up on Max Repels, heal your team to full, and make sure your Pokédex count is high enough that Koga's requirement stays satisfied. Cinnabar holds Blaine's fire gym and the volcano-themed finale of Kanto's badge trail."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_availability_(Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!)",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/fuchsia-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Power Plant, Seafoam Islands and Cinnabar",
+    "description": "Hunt Zapdos at the Power Plant, brave the Seafoam Islands for Articuno, and reach Cinnabar Island for Blaine's Volcano Badge.",
+    "sections": [
+      {
+        "heading": "The Power Plant and Zapdos",
+        "text": "The Power Plant sits on the south side of Route 10, west of Cerulean. Inside, the legendary bird Zapdos waits at level 50 — a serious fight for this stage. Zapdos knows powerful Electric and Fighting coverage; Ground-types are immune to its Electric STAB and resist nothing it commonly carries, while Ice and Rock attacks chip it down. Weaken it in battle first (legendaries must be defeated before you can throw a Poké Ball), then catch it with Ultra Balls and Razz Berries — or save your Master Ball if you prefer."
+      },
+      {
+        "heading": "Sea Routes and Seafoam Islands",
+        "text": "To reach Cinnabar Island you sail through Sea Routes 19 and 20, which are accessed from Fuchsia City's harbor. Seafoam Islands lie along the way — a cluster of icy caves where the legendary bird Articuno waits at level 50. Bring a strong Electric or Rock-type attacker; Articuno's Ice typing makes it weak to those. The Seafoam caves also have strong wild encounters and confusing layout, so map carefully and keep items stocked."
+      },
+      {
+        "heading": "Route 21 and Cinnabar Island",
+        "text": "Route 21 is the water route connecting Pallet Town's south side to the eastern sea — in this game it functions as part of the sea-route network toward Cinnabar. Cinnabar Island itself is a small volcanic island with a Pokémon Center, a Poké Mart and the Pokémon Mansion. The Mansion holds a ghost encounter tied to the Silph Scope storyline — explore it for items and a notable ghost Pokémon."
+      },
+      {
+        "heading": "Cinnabar Gym: Blaine",
+        "text": "Blaine's gym is a quiz, not a battle gauntlet: answer his Fire-type trivia questions correctly to advance; wrong answers trigger trainer battles, and after five questions you face Blaine himself. His team is all Fire-types around level 47–48 — Water, Ground and Rock attacks are essential. To even enter the gym area you need the key found in the Pokémon Mansion, so do not skip the mansion. Victory earns the Volcano Badge and TM46 Fire Blast; traded-Pokémon obedience rises to level 80."
+      },
+      {
+        "heading": "After Blaine",
+        "text": "With seven badges, the final badge — Giovanni's Viridian Gym — unlocks. Blue also appears after Blaine's defeat to explain Mega Evolution and give you the Key Stone plus Mega Stones for Venusaur, Charizard (X and Y) and Blastoise. This is the game's power spike: Mega Evolution lets you temporarily evolve compatible Pokémon once per battle, provided you have the corresponding Mega Stone in your Bag. Head back to Viridian City for the last badge."
+      }
+    ],
+    "references": [
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/cinnabar-island-gym/",
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Viridian City Gym — Giovanni's Final Badge",
+    "description": "Return to Viridian City where Blue has taken over the Gym, defeat Team Rocket's boss Giovanni for the Earth Badge, and unlock the Pokémon League.",
+    "sections": [
+      {
+        "heading": "Viridian City's changed Gym",
+        "text": "After Cinnabar, Viridian City's gym — long shuttered under Team Rocket's influence — is reopened under Blue's leadership. The gym stays closed until you hold the other seven badges, so if you arrive early you cannot enter. Once eligible, enter and fight through Blue's team as a story battle; he is now a respected trainer rather than a villain, and his party is strong — come in around level 45+."
+      },
+      {
+        "heading": "Giovanni's ambush",
+        "text": "After Blue's battle, Giovanni himself crashes the gym, having tracked you down. This is his proper boss fight — stronger than his Rocket Hideout team and fought at the climax of the badge quest. His Ground-type-heavy team can be answered with Water, Grass, Ice or Flying attacks; watch for coverage moves that punish your lead. This is your last required story battle before the League."
+      },
+      {
+        "heading": "The Earth Badge",
+        "text": "Defeating Giovanni earns the Earth Badge and TM41 Earthquake, completing the badge set. All traded Pokémon now obey you up to level 90, effectively removing obedience issues for the rest of the game. More importantly, the Pokémon League gate at Indigo Plateau opens — Route 22 now leads to Victory Road."
+      },
+      {
+        "heading": "Mega Evolution unlocked",
+        "text": "Blue's earlier gift of the Key Stone and starter Mega Stones means you can now Mega Evolve Charizard, Venusaur and Blastoise once per battle by pressing the Mega Evolution button instead of a move. Other Mega Stones (Beedrillite, Pidgeotite, Alakazite, Slowbronite, Gengarite, Kangaskhanite, Pinsirite, Gyaradosite, Aerodactylite) become purchasable from the Stone Salesman at Indigo Plateau after you beat the Elite Four, and Mewtwonite X/Y come from Green post-game. Plan your team around which Pokémon you can mega evolve."
+      },
+      {
+        "heading": "Preparing for the League",
+        "text": "Before Victory Road, grind levels — the Elite Four hit hard and your team should be level 50+. Stock Max Potions, Revives, Full Restores and plenty of Ultra Balls. Catch Moltres on Victory Road if you have not already (it is a static encounter before the Elite Four), and consider catching the legendary birds if you skipped the Power Plant or Seafoam. Route 22 and 23 connect Cerulean to Indigo Plateau via Victory Road."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/lets-go-pikachu-eevee/gyms-and-elite-four/",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/viridian-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Victory Road and the Pokémon League",
+    "description": "Fight through Victory Road, catch Moltres, challenge the Elite Four at Indigo Plateau, and become the Kanto Champion.",
+    "sections": [
+      {
+        "heading": "Route 22, Route 23 and Victory Road",
+        "text": "From Cerulean City, Route 22 runs north and Route 23 continues to Victory Road, the long cave system guarding Indigo Plateau. Victory Road is Kanto's hardest mandatory dungeon — wild encounters reach high levels and trainers are dense. Bring Max Repels, a large stock of healing items and a balanced party; a levels-in-the-50s team is comfortable. Search side rooms for items and rare spawns."
+      },
+      {
+        "heading": "Moltres on Victory Road",
+        "text": "Partway through Victory Road you find Moltres, the third legendary bird, waiting at level 50. This is a mandatory-feeling story encounter — defeat it in battle, then catch it. Moltres is weak to Water, Electric and Rock attacks; its Fire/Flying typing makes Ice a solid defensive answer too. If you already caught Zapdos and Articuno, this completes the bird trio."
+      },
+      {
+        "heading": "The Elite Four",
+        "text": "Indigo Plateau houses the Pokémon League: four consecutive battles against Lorelei (Water/Ice), Bruno (Fighting), Agatha (Ghost/Poison) and Lance (Dragon) with no healing between them — the Pokémon Center inside only heals before the gauntlet starts, not between members. This is where Mega Evolution and a deep bench matter. Carry at least six viable Pokémon, stock Full Restores, and remember that type coverage across your whole team beats raw levels. Expect levels in the mid-50s for their ace Pokémon."
+      },
+      {
+        "heading": "Champion: your rival",
+        "text": "After the Elite Four you face your rival — the game's final boss battle. The rival's team mirrors a well-rounded Kanto roster at champion level. Win and you are crowned the Pokémon League Champion of Kanto, viewing the credits and Hall of Fame ceremony."
+      },
+      {
+        "heading": "What the title unlocks",
+        "text": "Becoming Champion opens the post-game: Cerulean Cave's entrance unblocks, Master Trainers appear across Kanto, flying Pokémon (Charizard, Aerodactyl, Dragonite) can carry you over obstacles, and the legendary birds can spawn as rare flying encounters. You can now also battle gym leaders once per day for rematches, and the Stone Salesman at Indigo Plateau sells additional Mega Stones."
+      }
+    ],
+    "references": [
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/post-game/",
+      "https://www.pokemon-france.com/en/guides/lets-go-pikachu-eevee/walkthrough-summary/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Cerulean Cave — Mewtwo and Green",
+    "description": "Enter Cerulean Cave as Champion, defeat Mewtwo, and face the mysterious girl Green who wants it for herself.",
+    "sections": [
+      {
+        "heading": "Reaching the cave",
+        "text": "Cerulean Cave sits west of Cerulean City, reachable by Sea Skim across the canal or by flying over with Charizard, Aerodactyl or Dragonite after becoming Champion. The Coach Trainer who blocked the entrance pre-championship moves aside — you can optionally battle him for TM60 Megahorn. Inside, the cave descends through several floors into deeper rock with wild encounters including Chansey, Snorlax and Psyduck lines; it is also the best grinding spot in the game."
+      },
+      {
+        "heading": "Inside Cerulean Cave",
+        "text": "Explore the upper floors for items — the second floor's sparkling spots can rarely yield a Master Ball, so check them each visit. Fossils hidden in the cave can be taken to revive Aerodactyl, Kabutops or Omastar. The deeper you go, the stronger the wild Pokémon; level 60+ is comfortable. Stock Ultra Balls, Max Lures (which boost spawn rates) and status-healing items before pushing toward the deepest floor."
+      },
+      {
+        "heading": "Mewtwo",
+        "text": "At the cave's lowest point waits Mewtwo, the game's strongest wild Pokémon at level 70. Its Psychic-type STAB is devastating — bring Dark-types (Alolan Persian or Alolan Muk are immune to Psychic) or Bug/Ghost attackers, and expect Recover and powerful coverage moves. Legendaries must be defeated in battle before you can attempt to catch them, so come prepared for a long fight. Once beaten, weaken it and throw your Master Ball — or Ultra Balls with berries if you want the challenge."
+      },
+      {
+        "heading": "Green's intervention",
+        "text": "After you defeat Mewtwo, a mysterious girl named Green appears and demands it — she battles you for the Pokémon. Defeat her team and she leaves; afterward you can battle her again at Cerulean Cave for her Mega Stones, Mewtwonite X and Mewtwonite Y, which let you Mega Evolve Mewtwo into its two forms. She is one of the game's most memorable post-game characters."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Before leaving Cerulean Cave: catch Mewtwo (Master Ball recommended), check sparkling spots for extra Master Balls, collect any fossils, and defeat Green for the Mewtwo Mega Stones. Then head back out — Routes 24/25 and the canal make a clean exit. Your next priorities are the Master Trainers scattered across Kanto and filling out your Pokédex."
+      }
+    ],
+    "references": [
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee",
+      "https://www.gamerguides.com/pokemon-lets-go-pikachu-and-lets-go-eevee/guide/postgame/walkthrough/cerulean-cave"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Post-Game — Master Trainers, Sky Flight and GO Park",
+    "description": "Hunt the 153 Master Trainers, fly with Charizard/Aerodactyl/Dragonite to reach sky spawns, and use GO Park to complete your Pokédex.",
+    "sections": [
+      {
+        "heading": "Master Trainers",
+        "text": "After becoming Champion, the Master Trainers appear across Kanto — a massive set of 153 specialist Trainers, one for nearly every species in the game including Meltan and Melmetal. Each is marked by their favored species' icon and fields a powerful single-Pokémon battle where you must use only a Pokémon of that species and cannot use medicines. Their ace Pokémon reach the mid-70s and beyond, making these the toughest trainer battles in the game; train a deep bench of species-specific powerhouses and expect a long completionist hunt."
+      },
+      {
+        "heading": "Flying Pokémon",
+        "text": "With Charizard, Aerodactyl or Dragonite in your party (outside their Poké Ball), you can fly high above Kanto, crossing fences, trainers and low obstacles — though gatehouses still block you. Flying also opens the sky as an encounter zone: rare flying spawns include Charizard, Dragonite and — if you have caught the stationary legendary birds — Articuno, Zapdos and Moltres at extremely low rates. This is the only way to re-encounter those birds as catchable wild Pokémon post-game."
+      },
+      {
+        "heading": "GO Park",
+        "text": "GO Park, unlocked at Fuchsia City, is where Pokémon transferred from Pokémon GO arrive in type-themed parks. Use it to catch any of the 150 Kanto species you are missing — including version exclusives — and to obtain Meltan and Melmetal (Melmetal must be evolved in Pokémon GO first). Plan your GO storage before transferring; once a Pokémon enters GO Park it can be caught like any wild encounter."
+      },
+      {
+        "heading": "Daily Gym rematches",
+        "text": "All eight Gym Leaders now offer one rematch per day with powered-up teams around level 56–57, plus your rival and other NPCs may rematch. These are excellent experience and money sources for leveling alts or testing your team. The Viridian Gym is now led by Blue after Giovanni's defeat."
+      },
+      {
+        "heading": "Version exclusives and trading",
+        "text": "Your version's wild exclusives — Ekans, Arbok, Vulpix, Ninetales, Meowth, Persian, Bellsprout, Weepinbell, Victreebel, Koffing, Weezing and Pinsir, plus Alolan Vulpix/Ninetales/Meowth/Persian — cannot be obtained in the Pikachu version. To complete a single-game Pokédex you will either need GO Park transfers or trades with a Pikachu-version player. Remember that a single Arcanine is obtainable via an NPC even in this version, and a single Persian is the mirror reward in Pikachu."
+      }
+    ],
+    "references": [
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee",
+      "https://www.gamerguides.com/pokemon-lets-go-pikachu-and-eevee/guide/postgame/walkthrough/taking-flight",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_availability_(Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Mew, Meltan and Completing the Pokédex",
+    "description": "Get Mew through the Poké Ball Plus, finish Meltan/Melmetal via GO Park, and wrap up your Kanto Pokédex.",
+    "sections": [
+      {
+        "heading": "Mew via Poké Ball Plus",
+        "text": "The only way to obtain Mew in Let's Go is through the Poké Ball Plus accessory. Once you have battled your rival at least once, use the Poké Ball Plus as your controller, open the menu's Communicate option, select Mystery Gifts, then 'Get with a Poké Ball Plus' while connected to the internet. You receive a level 1 Mew — but only once per Poké Ball Plus and per save file, so do not delete your save afterward."
+      },
+      {
+        "heading": "Meltan and Melmetal",
+        "text": "Meltan and Melmetal are Let's Go's other Mythicals. Meltan can be transferred from Pokémon GO through GO Park; Melmetal must be evolved in Pokémon GO before transfer since it cannot evolve inside Let's Go. Stock your GO account with Meltan (available via special research or events) before transferring. Once in GO Park, catch them like any other Pokémon."
+      },
+      {
+        "heading": "Finishing the Pokédex",
+        "text": "The games contain the first 150 Kanto species plus the 18 Alolan forms and 15 Mega Evolutions. With both versions' exclusives, GO Park transfers and trading, every species is obtainable. Track your missing entries in the Pokédex's completion list; GO Park covers most gaps, while the 4 trade-evolution lines (Kadabra, Machoke, Graveler, Haunter) need a trade partner or GO transfer to evolve — you can trade them back afterward if you want to keep the same Pokémon."
+      },
+      {
+        "heading": "Evolution stones reminder",
+        "text": "Eevee and Pikachu both require evolution stones to evolve — and your partner Eevee will never evolve, so only wild-caught specimens count. Evolution stones are sold at the Celadon Department Store except the Moon Stone, which is found only in the deepest floor of Mt. Moon. Vulpix, Growlithe and Eevee use Fire Stones; Pikachu and Eevee use Thunder Stones; Poliwhirl, Shellder and Staryu use Water Stones."
+      },
+      {
+        "heading": "Final checklist",
+        "text": "Before calling Kanto complete: Champion status achieved, Mewtwo caught, Green defeated for Mewtwonite X/Y, Master Trainers beaten across Kanto, GO Park stocked and used, Mew transferred via Poké Ball Plus if you own one, Pokédex completion pushed as far as your version allows, and your favorite team leveled for the daily gym rematches. Let's Go rewards completionists — the sky spawns and Master Trainer rematches are endless."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/42583",
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_availability_(Let's_Go,_Pikachu!_and_Let's_Go,_Eevee!)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-eevee",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Secret Techniques, Hidden Items and the Post-Game Loop",
+    "description": "Master the Secret Techniques, hidden items and post-game systems that round out the Let's Go experience.",
+    "sections": [
+      {
+        "heading": "Secret Techniques vs Hidden Machines",
+        "text": "Let's Go replaces all HMs with Secret Techniques taught by NPCs — they do not take move slots. Confirmed examples include Sea Skim for traveling on water, Poké Flute for luring hidden Pokémon from trees (earned from Mr. Fuji atop the Pokémon Tower) and Chop Down for clearing brambles (learned on the S.S. Anne). Additional techniques are granted through the story and unlock areas such as the Pokémon Tower's dark rooms and boulder puzzles, so revisit old locations whenever you learn something new and watch for NPC hints."
+      },
+      {
+        "heading": "Hidden items and partner reactions",
+        "text": "Your partner Eevee reacts when near hidden items — it will perk up, point, or otherwise signal that something is buried. Common respawning items include Potions, Razz Berries, Pretty Wings and Max Lures. Check sparkling spots in Cerulean Cave for rare Master Balls. Building the habit of watching your partner's idle animations pays off throughout Kanto."
+      },
+      {
+        "heading": "Catch Combo and Shiny hunting",
+        "text": "The Catch Combo system rewards catching the same species consecutively — higher combos raise the chance of stronger, rarer and Shiny wild Pokémon appearing. For Shiny hunting, pick a route with a common spawn (Route 1's Pidgey or Rattata are classic), use Max Lures, and keep the combo alive by never letting a Pokémon flee or closing the game. Shiny odds remain low, but combos make it far more feasible than blind throwing."
+      },
+      {
+        "heading": "Trading and version exclusives recap",
+        "text": "Trading in Let's Go uses the standard link/local features and is the intended way to get version exclusives if you skip GO Park. Eevee version exclusives include the Ekans, Vulpix, Meowth, Bellsprout, Koffing and Pinsir lines plus their Alolan forms; Pikachu version exclusives include the Sandshrew, Oddish, Mankey, Growlithe, Grimer and Scyther lines plus their Alolan variants. Trade-evolution Pokémon like Kadabra can be traded to evolve and traded back."
+      },
+      {
+        "heading": "Post-game loop",
+        "text": "Let's Go has no traditional New Game+ — your completionist loop is the post-game content itself: daily gym rematches, Master Trainer battles, GO Park transfers, sky spawns, and completing the Pokédex. If you finished everything, consider a second playthrough with the Pikachu version to access its version exclusives and partner, or use Pokémon HOME to manage your collection across games."
+      }
+    ],
+    "references": [
+      "https://pokemon.fandom.com/wiki/Pok%C3%A9mon:_Let%27s_Go,_Pikachu!_and_Pok%C3%A9mon:_Let%27s_Go,_Eevee!",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon:_Let%27s_Go,_Pikachu!_and_Let%27s_Go,_Eevee!"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

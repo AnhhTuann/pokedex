@@ -1,0 +1,608 @@
+[
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "New Bark Town and the Mystery Egg",
+    "description": "Choose your first Pokémon, visit Mr. Pokémon and bring the Mystery Egg back to Elm.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Choose your first Pokémon, visit Mr. Pokémon and bring the Mystery Egg back to Elm."
+      },
+      {
+        "heading": "1. Prepare in New Bark Town",
+        "text": "Talk to your mother for the Pokégear and set the day. Go to Elm’s lab in the northwest. Pick Lv. 5 Chikorita, Cyndaquil or Totodile. The aide gives you a Potion on the way out.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 152,
+            "key": "chikorita",
+            "label": "Chikorita",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 155,
+            "key": "cyndaquil",
+            "label": "Cyndaquil",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 158,
+            "key": "totodile",
+            "label": "Totodile",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Walk to Cherrygrove",
+        "text": "Leave west on Route 29 and follow the path between patches of tall grass. Look for Pidgey during daylight or Hoothoot at night. Accept the old man’s tour in Cherrygrove for the Map Card, then heal before leaving north."
+      },
+      {
+        "heading": "3. Get the Egg and Pokédex",
+        "text": "Follow Route 30 north. Take the right fork past the trainers battling on the left. At the house at the north end, receive the Mystery Egg from Mr. Pokémon and the Pokédex from Oak. Leave the house and respond to Elm’s urgent call by returning south."
+      },
+      {
+        "heading": "4. Battle the stolen starter",
+        "text": "On leaving Cherrygrove to the east, meet the rival, who uses a Lv. 5 starter strong against yours. Use Tackle with Chikorita or Cyndaquil, or Scratch with Totodile. Use the Potion if necessary. Go east to Elm’s lab, give the officer the rival’s name and hand over the Egg."
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Get the Pokédex, deliver the Egg and collect five Poké Balls from the aide. Catching practice is optional. Return to Route 30 and take the western fork toward Violet City."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_1"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Violet City & Gym 1: Falkner's Zephyr Badge",
+    "description": "Cross Route 32 and Union Cave to Violet City, clear Sprout Tower, and earn the Zephyr Badge from Gym Leader Falkner.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Head west from Mr. Pokémon's house on Route 46 into the city of Violet. Your goals are to meet Gym Leader Falkner, win the Zephyr Badge, and open the path onward to Azalea Town. Along the way you will pick up useful key items: Flash from Sprout Tower and Headbutt in the Department Store."
+      },
+      {
+        "heading": "Route 32 & the Ruins of Alph",
+        "text": "Route 32 leads west into Violet City and passes the Ruins of Alph, where Unown can be dug up. The ruins hide lettered Unown forms, and later the National Pokédex rewards dedicated trainers with all 28 forms. Bring plenty of digging patience; a letter-search puzzle on the walls lets you move around the ruin rooms."
+      },
+      {
+        "heading": "Union Cave",
+        "text": "South of Route 32 lies Union Cave, a long waterway that requires HM01 Cut to enter. Cut is given by the charcoal maker in Ilex Forest after you herd his runaway Farfetch'd back, which itself requires walking into tall grass where a Sudowoodo might be. Inside Union Cave you will encounter Water and Rock types plus wild Pokémon like Poliwag and Slowpoke; bring a strong team around level 16-18."
+      },
+      {
+        "heading": "Sprout Tower",
+        "text": "Sprout Tower sits in the northwest of Violet. Talk to each of the three monks (Nolan, Oliver, and Sherry) to learn the rules of the tower, then fight your way up through wild Gastly and Haunter encounters to face the Elder at the top. Defeating the Elder earns you HM05 Flash, which lights up the many dark caves of Johto. The tower's basement can be skipped safely if your party is underleveled."
+      },
+      {
+        "heading": "Gym Leader Falkner",
+        "text": "Falkner's team is built around Flying- and Normal-type Pokémon led by a strong Pidgeot-line ace, backed by Fearow and Doduo. Electric- and Rock-type attacks are the safest answers. Winning awards the Zephyr Badge, which is required to use Flash outside battle and boosts your party's Speed calculation."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "Before leaving Violet, grab TM02 Headbutt from the Goldenrod Department Store counter, confirm you have Cut for Union Cave exits, and heal at the Pokémon Center. Next stop is Azalea Town via Route 33, where Slowpoke Well and Bugsy's Hive Badge await."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_II",
+      "https://www.serebii.net/gs/tmhm.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Slowpoke Well & Gym 2: Bugsy's Hive Badge",
+    "description": "Infiltrate Slowpoke Well to halt Team Rocket's Slowpoke-tail scheme, then clear Ilex Forest and defeat Bugsy for the Hive Badge.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Travel north on Route 33 to Azalea Town. You must push into the Slowpoke Well behind Azalea to break up a Team Rocket operation, then earn Bugsy's Hive Badge in Ilex Forest. This badge lets you use Cut in the field, opening the whole eastern half of Johto."
+      },
+      {
+        "heading": "Slowpoke Well",
+        "text": "A Rocket grunt guards the well's entrance outside Azalea. Inside, you fight your way down through several Rocket grunts to a leader-type opponent. The story hook is that the gang is chopping off Slowpoke tails to sell 'Moo Moo Milk'-style products; one injured Slowpoke can be healed as an optional kindness. Win the fight to clear the well and learn that Kurt the move tutor was behind the disruption."
+      },
+      {
+        "heading": "Bugsy's Ilex Forest gym",
+        "text": "Bugsy's gym sits at the end of the giant tree in Ilex Forest. The forest itself is full of Bug-type wild Pokémon, many reachable only via Headbutt trees and Cut brush. Bring Electric-, Fire-, Flying-, or Rock-type attackers. Bugsy leads with Scyther and Pinsir supported by a Beedrill line; the Hive Badge lets you use HM01 Cut anywhere."
+      },
+      {
+        "heading": "Optional rewards",
+        "text": "The forest hides the HM01 Cut tutor: the charcoal maker gives it once his Farfetch'd apprentice is caught and returned. Hidden items and a Great Ball chest can be found around the forest floor. If you caught a Slowpoke earlier, it now has a purpose — more on that in the Azalea Slowpoke quest below."
+      },
+      {
+        "heading": "The Slowpoke Well quest & Spell Tag",
+        "text": "If you missed it: returning to Slowpoke Well after the gym lets Kurt's quest continue — you can receive the Slowpoke that lost its tail, plus HM02's sibling gift, the Spell Tag. In Gold and Silver a Slowpoke holding the Spell Tag evolves into Slowking, while one holding a King's Rock (found in the Dark Cave on Route 45) evolves into Slowbro. This is one of the few in-game evolution choices in the game."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "Stock up at Azalea's Poké Mart, verify you can Cut the Ilex Forest exit, and keep a balanced party for Goldenrod City's dense trainer gauntlet. Route 34 north leads to Goldenrod, the Johto hub with the Department Store, Game Corner, and Radio Tower plot."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_5",
+      "https://www.serebii.net/gs/teamrocket.shtml",
+      "https://retrogameindex.com/games/pokemon-gold-silver/tms-and-hms/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Goldenrod City & Gym 4: Whitney's Miltank",
+    "description": "Navigate Goldenrod's three gyms' worth of trainers, defeat Whitney and her Miltank, and advance into the Radio Tower investigation.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Arrive in Goldenrod City via Route 34 from Azalea or Route 35 from the north. Goldenrod is the biggest city in Johto: it holds three gyms (Gold, Silver, and Crystal each lock one differently), the Department Store, Game Corner, Radio Tower, Underground, and Safari Zone gates. This chapter covers Whitney's gym and the Radio Tower storyline hook."
+      },
+      {
+        "heading": "Getting around Goldenrod",
+        "text": "The southern half connects to Azalea; Route 35 heads north to National Park and Ecruteak. Route 34 west runs through the city to Route 33. The Goldenrod Department Store sells TMs on its upper floor and houses one of the six in-game trades. The underground mall can be bypassed early, but it is the only path to the Rocket Warehouse later."
+      },
+      {
+        "heading": "Whitney's gym",
+        "text": "Whitney's gym sits in the west side of Goldenrod, reached through a maze of breakable boulders (only the Black Belt inside can pass; you must wait for him or use a friend). Her ace is a Miltank — a Normal-type with Milk Drink recovery that can stall a long fight. Fighting- or Fire-type moves are ideal. Defeating her earns the Plain Badge, required for Strength."
+      },
+      {
+        "heading": "Radio Tower hook",
+        "text": "After clearing the gym and defeating Team Rocket at the Radio Tower later in the story, the director hands you a wing item — in Silver it is the Silver Wing, which unlocks the Whirl Islands and Lugia. Until the Rocket plot resolves, the tower's upper floors stay blocked."
+      },
+      {
+        "heading": "Optional activities",
+        "text": "Goldenrod Game Corner lets you exchange coins for version-exclusive prizes — in Silver, prizes include Sandshrew (the counterpart to Ekans in Gold). The Bug-Catching Contest in the north building offers both Caterpie and Weedle lines. The Goldenrod Underground hides items for those who navigate its dark caves with Flash."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "Be sure your party can handle Normal-type walls (Miltank's Milk Drink). Head north to National Park and Ecruteak City for the Eviolite/legendary beast chain and the Fog Badge that unlocks Surf."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Gold_and_Silver_Versions",
+      "https://retrogameindex.com/games/pokemon-gold-silver/legendary-and-gift-pokemon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Ecruteak City & the Legendary Beast Trio",
+    "description": "Claim the Fog Badge at Ecruteak Gym, win Surf from the Eevee Sisters' father, and locate the roaming beasts Entei, Raikou, and Suicune.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Ecruteak City sits north of Goldenrod via Route 35 through National Park. You need the Fog Badge from leader Janine so you can Surf, and you should hunt the three roaming beasts — Suicune on Route 44, Entei around Routes 40-42, and Raikou near Route 44 — before or during the story push south."
+      },
+      {
+        "heading": "National Park & Route 35",
+        "text": "Route 35 is blocked by Bug Catcher trainers and a Snorlax that requires the Poké Flute from a girl in Goldenrod's Bug-Catching Contest building (win a contest or buy the tune). National Park leads into Ecruteak and holds the three beast encounter areas just past the gate."
+      },
+      {
+        "heading": "Ecruteak Gym — Janine",
+        "text": "Janine's gym leader fight features Water-types. Her team is built around slow, bulky swimmers; bring Electric- or Grass-type counters. Winning the Fog Badge lets you use HM03 Surf in the overworld, opening Routes 40-44 and the southern sea routes."
+      },
+      {
+        "heading": "The beasts",
+        "text": "Unlike later generations, the beasts are not random roamers — they occupy fixed zones. Suicune appears on Route 44 near the Ice Path approach; Entei roams the Route 40-42 grass; Raikou is found on Route 44. They are stationary-ish encounters but can move between grass patches, so sweep the routes with care. Bring a strong party; these are level-40+ foes."
+      },
+      {
+        "heading": "Surf & the Tin Tower teaser",
+        "text": "Surf is given by a father in Ecruteak's dance theater after you defeat the five Kimono Girl trainers guarding the Eevee Sisters' house — a required story sequence that also yields a gift Eevee for one sister. With Surf you can reach Olivine City by sea, which is the next leg of the story."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "Make sure Surf is in your bag and your party can handle Ice- and Dark-type defenders. Next: Olivine Lighthouse and Cianwood's Chuck for the Storm Badge, then back east for Jasmine's Mineral Badge."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_7",
+      "https://www.serebii.net/gs/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Olivine Lighthouse & Gym 6: Chuck's Storm Badge",
+    "description": "Surge through Olivine Lighthouse's Totodile subplot, defeat Chuck in Cianwood for the Storm Badge, and earn Fly from his wife.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Reach Olivine City by Surf from Ecruteak or via Route 40. Clear the lighthouse, defeat gym leader Chuck in Cianwood City for the Storm Badge, and claim HM02 Fly from his wife — Fly is the fastest long-distance travel tool in Johto."
+      },
+      {
+        "heading": "Olivine Lighthouse",
+        "text": "The lighthouse is blocked by Team Rocket and a Totodile guarding the entrance's puzzle. Solve the light-color sequence on the ground floor, then fight through Rocket members and wild Marill/Slowpoke areas. The lighthouse also hides the HM04 Strength tutor in the sailor's house nearby — actually Strength is taught by a sailor in Olivine's harbor once you can reach the dock."
+      },
+      {
+        "heading": "Strength HM",
+        "text": "A sailor in Olivine (at the harbor/café area) gives HM04 Strength once you have the Plain Badge from Whitney. Strength lets you push boulders — needed for Mahogany's Rocket Hideout shortcut and several caves like the Dark Cave on Route 45."
+      },
+      {
+        "heading": "Cianwood & Chuck",
+        "text": "Cianwood is a small Water-themed town at the end of Route 42. Chuck's gym is over water; his team is Water- and Electric-type led by a Poliwrath-line ace. Electric- and Grass-type attacks work well. The Storm Badge enables HM02 Fly in the field."
+      },
+      {
+        "heading": "Fly",
+        "text": "Once you have the Storm Badge, Chuck's wife in Cianwood gives HM02 Fly — one of the most-used field moves in the game. Register Fly spots at Pokémon Centers as you visit them; Fly becomes your primary fast-travel tool for the entire Johto and Kanto post-game."
+      },
+      {
+        "heading": "Optional: Route 42 & fishing",
+        "text": "Route 42 is a prime fishing and surfing route. In Silver you can catch Octillery here in the wild; in Gold that species requires a trade instead — a notable version difference. Goodrod and Krabby/Magikarp also appear here, and the route links Cianwood back to Ilex Forest's eastern exit."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "Confirm Fly is registered and Strength is in your bag. Next badge is Jasmine's Mineral Badge back in Goldenrod — head south through Route 35/36/37 or return via Ilex Forest."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_10",
+      "https://retrogameindex.com/games/pokemon-gold-silver/tms-and-hms/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Jasmine's Mineral Badge & Lake of Rage",
+    "description": "Beat Jasmine's Steelix-based gym in Goldenrod, then navigate the Safari Zone to reach Lake of Rage and its Red Gyarados.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Return to Goldenrod and earn the Mineral Badge from Jasmine, whose gym guards the Safari Zone gate. Then travel through the Safari Zone to Route 43-44 and fight or catch the Red Gyarados at Lake of Rage — a required step that leads Team Rocket's radio plot forward."
+      },
+      {
+        "heading": "Jasmine's gym",
+        "text": "Jasmine's gym is the most puzzle-heavy in Johto: cracked floors, stone blocks, and maze corridors. Her team is Steel- and Ground-type, anchored by a Steelix. Fighting- and Fire-type moves are the counters. Winning gives the Mineral Badge, which is required to enter the Safari Zone."
+      },
+      {
+        "heading": "Safari Zone",
+        "text": "The Safari Zone lies west of Goldenrod beyond Route 35, accessible only with the Mineral Badge. You pay for bait and rocks; there is no Safari Ball limit per se, but careful throw management matters — bait lures Pokémon closer, rocks stun them for easier catches. Rare finds include Phanpy/Donphan in Silver and other species depending on the zone sector."
+      },
+      {
+        "heading": "Lake of Rage & the Red Gyarados",
+        "text": "South of the Safari Zone, Routes 43 and 44 lead to the Lake of Rage — a giant body of water where a powerful Red Gyarados lurks. The story requires you to weaken and catch it; its size and stats are far above a normal Magikarp-evolved Gyarados. Electric-type attacks are super effective; stock up on Ultra Balls or Great Balls."
+      },
+      {
+        "heading": "What the Red Gyarados unlocks",
+        "text": "Catching or defeating the Red Gyarados triggers Lance's call and advances the Team Rocket radio-signal investigation at the Mahogany hideout. It is one of the few mandatory 'boss' encounters before the final push to the Pokémon League."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "You should now have Surf, Fly, Strength, Cut, Flash, and at least four badges. Head to Mahogany Town via Route 43/44 or back through Goldenrod to confront Team Rocket's hidden base and Gym Leader Pryce."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_11",
+      "https://www.serebii.net/gs/teamrocket.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Mahogany Rocket HQ & Gym 8: Pryce's Glacier Badge",
+    "description": "Break into Team Rocket's Mahogany hideout through the puzzle-filled base, shut down their radio signal, and beat Pryce for the Glacier Badge.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Team Rocket's signal is traced to Mahogany Town. You must clear Pryce's gym, infiltrate the hidden Rocket base in the back of the mahogany mansion area, disable their radio transmitter, and defeat Lance's ambush at the hideout's core."
+      },
+      {
+        "heading": "Mahogany & Pryce's gym",
+        "text": "Mahogany Town is a quiet logging town at the edge of the Lake of Rage. Pryce's gym uses ice puzzles and frozen floors; his team is Ice-type led by a Dewgong/Seel line and backed by Jynx and Piloswine. Fire- and Fighting-type moves are the answers. The Glacier Badge lets you use HM06 Whirlpool."
+      },
+      {
+        "heading": "The Rocket Hideout",
+        "text": "The base is a multi-floor maze of corridors, locked doors, and password panels. Passwords are learned by defeating Rocket grunts and talking to named members; one common route uses the generator room code found near the entrance. The hideout's lower levels contain wild Pokémon and item caches, and a paid toll booth can be skipped by going around."
+      },
+      {
+        "heading": "Shutting down the signal & Whirlpool",
+        "text": "At the hideout's core you confront Lance (as a Rocket lieutenant) and then stop the radio transmission. As a reward, Lance gives HM06 Whirlpool — the move that clears whirlpools blocking sea routes, notably the path to Cianwood's southern coast and other key shortcuts. The Whirlpool badge requirement is the Glacier Badge."
+      },
+      {
+        "heading": "Optional loot & statuary",
+        "text": "The hideout's statue puzzle can be turned off via the computer terminal to save time on repeat visits. Hidden item balls and rare TMs are scattered through the base; a Master Ball is not here, but the area is worth combing for leftovers."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "With Whirlpool in hand, sea routes open up. Next is the Goldenrod Radio Tower siege and Clair's Dragon-type gym — the last badge before Victory Road."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_12",
+      "https://www.serebii.net/gs/teamrocket.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Goldenrod Radio Tower Siege & Clair's Dragon Badge",
+    "description": "Retake the Radio Tower from Team Rocket, rescue the director, and defeat Clair — the final gym leader — for the Rising Badge.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "Team Rocket has seized the Goldenrod Radio Tower and is broadcasting a forced-evolution signal across Johto. You must clear the tower floor by floor, reach the director, and then win Clair's Dragon-type gym to earn the Rising Badge — the key that opens Victory Road and the Indigo Plateau."
+      },
+      {
+        "heading": "Radio Tower assault",
+        "text": "The tower is a vertical climb through Rocket-held floors. Each floor has grunts and a leader-type guard; puzzles and key items open shortcuts. Deeper floors introduce Dark-type and Ghost-type threats, so keep a balanced party. The climax is a fight against the Rocket boss guarding the director's office."
+      },
+      {
+        "heading": "The wing reward",
+        "text": "After the tower falls, the director rewards you with a legendary wing. In Silver this is the Silver Wing — the key item that lets you enter the Whirl Islands and face Lugia at level 40 before the Elite Four. (In Gold the order is reversed: you get the Rainbow Wing first and face Ho-Oh.) This is the single biggest version-specific story beat in the game."
+      },
+      {
+        "heading": "Clair's gym",
+        "text": "Clair's Dragon-type gym sits in a cave at the end of Route 45's Dragon's Den approach. Her team is Dragon-type with powerful Dragonair/Dragonite and coverage from other types. Ice-type moves are the classic counter; Dragon Rage and strong physical attackers also work. The Rising Badge is required for HM07 Waterfall and to enter Victory Road."
+      },
+      {
+        "heading": "Route 45 & Ice Path",
+        "text": "Route 45 connects Goldenrod's west exit to Blackthorn City and contains the Ice Path cave leading toward the Seafoam/Whirl Islands area. Ice Path holds HM07 Waterfall at its lower floor, usable only with the Rising Badge — you get it just in time for the post-game sea exploration."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "With all eight badges (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier, Rising), head to Route 46 and Victory Road. The path south through Tohjo Falls leads to the Indigo Plateau and the Elite Four."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_13",
+      "https://www.serebii.net/gs/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Tohjo Falls & Victory Road",
+    "description": "Descend the multi-level Tohjo Falls, traverse the three Victory Road floors, and emerge at the Indigo Plateau gates.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "With all eight badges, travel south from Blackthorn/Goldenrod through Route 46 and down Tohjo Falls — a three-section waterfall cave — then through Victory Road's three floors to reach the Indigo Plateau where the Pokémon League champions await."
+      },
+      {
+        "heading": "Route 46 & Tohjo Falls",
+        "text": "Route 46 is a short path connecting the Blackthorn/Dragon's Den area to the Tohjo Falls entrance. The falls are a series of water cascades requiring careful platforming and Surf. Wild Water-types and the odd Dragon-type appear; the path is linear but can be deadly if your party is weak to Ice or Dragon."
+      },
+      {
+        "heading": "Victory Road 1F",
+        "text": "The first floor is a maze of dark caves lit by Flash, with wild Psychic-, Fighting-, and Dragon-type encounters. Hidden items and a few one-way paths reward exploration. Bring a Pokémon that can use Cut or Strength if needed for shortcuts."
+      },
+      {
+        "heading": "Victory Road 2F-3F",
+        "text": "Upper floors introduce stronger wild teams and more complex maze layouts. The final floor before the exit has a large open chamber with high-level encounters. Stock up on Full Restores and Revives before committing; there is no Pokémon Center between here and the Elite Four."
+      },
+      {
+        "heading": "Level check",
+        "text": "A reasonable target before the Indigo Plateau is level 45-50 for your ace, with a balanced party covering Dragon, Ice, Psychic, and Fighting weaknesses. The Elite Four hit hard; underleveled teams often fall to Koga's Weezing/Crabominable wall or Lance's Dragonite sweep."
+      },
+      {
+        "heading": "Checklist & what unlocks next",
+        "text": "When you emerge at the top of Victory Road you are at the Indigo Plateau entrance. Save here, heal, and prepare for the five consecutive trainer gauntlet: Will, Koga, Bruno, Karen, and Lance."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_15"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Indigo Plateau: Will, Koga, Bruno, Karen & Lance",
+    "description": "Conquer the Elite Four and Champion Lance at the Indigo Plateau to become the Johto League champion and unlock the post-game.",
+    "sections": [
+      {
+        "heading": "Objective",
+        "text": "The Indigo Plateau hosts the Pokémon League. You must defeat all five members of the Elite Four — Will, Koga, Bruno, and Karen — and then Champion Lance to claim the title and trigger the Hall of Fame ceremony."
+      },
+      {
+        "heading": "Lorelei-equivalent: Will",
+        "text": "Will is the first Elite Four member, using Water-type Pokémon including a bulky Slowbro-line and supporting cast. Electric- and Grass-type moves are key; keep a healthy special attacker ready. His team is designed to test your coverage, not just raw power."
+      },
+      {
+        "heading": "Koga",
+        "text": "Koga fields Poison-type Pokémon with strong physical attackers like Muk and Weezing-line threats. Psychic- and Ground-type moves deal heavy damage; avoid relying solely on special attackers that Koga can wall."
+      },
+      {
+        "heading": "Bruno",
+        "text": "Bruno's Fighting-type team hits physically hard with Hitmonlee/Hitmonchan-line Pokémon and coverage from others. Flying- and Psychic-type moves are the answer; a bulky Pokémon that can take a hit and retaliate is ideal."
+      },
+      {
+        "heading": "Karen",
+        "text": "Karen is the hardest Elite Four member: her Dark- and Poison-type team includes Umbreon-line walls and powerful attackers. Fighting-, Bug-, and Fairy-adjacent coverage (in Gen II: Fighting and Bug are super effective vs Dark) is essential. Expect a long, attrition-heavy battle."
+      },
+      {
+        "heading": "Champion Lance",
+        "text": "Lance's Dragon-type team is the final wall, featuring Dragonite, Tyranitar-line threats in some versions, and powerful coverage moves. Ice-type moves are the classic counter; Dragon Rage, Outrage, and strong physical attackers also work. This is the hardest single battle in the game — bring your best."
+      },
+      {
+        "heading": "After the credits",
+        "text": "Beating Lance triggers the Hall of Fame and credits, and unlocks the entire post-game: Kanto access, the second legendary bird encounter, Battle Tower, Safari Zone rematches, and the ability to fish for Mewtwo in Cerulean Cave. In Silver, you also now qualify for the Rainbow Wing from Pewter's old man, which unlocks Ho-Oh at the Tin Tower."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_15",
+      "https://www.serebii.net/gs/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "From S.S. Aqua to Red at Mt. Silver",
+    "description": "Travel to Kanto after the Hall of Fame, restore power, earn all 16 badges and unlock Red’s battle.",
+    "sections": [
+      {
+        "heading": "Board the S.S. Aqua",
+        "text": "After entering the Hall of Fame, visit Elm’s lab in New Bark Town for the S.S. Ticket. Board in Olivine City. Find the missing granddaughter aboard, then leave the ship in Vermilion City."
+      },
+      {
+        "heading": "Restore the Power Plant",
+        "text": "Visit the Power Plant via Route 9 and Route 10 and speak to its manager. Follow the Rocket Grunt from the Cerulean Gym to Route 24. Recover the hidden Machine Part from the Cerulean Gym pool and return it to the manager."
+      },
+      {
+        "heading": "Wake Snorlax and reach western Kanto",
+        "text": "With power restored, visit the Lavender Radio Tower and obtain the EXPN Card. Near Snorlax outside Diglett’s Cave, play the Poké Flute station on the Pokégear radio and interact with Snorlax. Defeat or catch it, then use Diglett’s Cave to reach Route 2."
+      },
+      {
+        "heading": "Collect the eight Kanto badges",
+        "text": "The leaders are Lt. Surge in Vermilion, Sabrina in Saffron, Erika in Celadon, Janine in Fuchsia, Misty in Cerulean, Brock in Pewter, Blaine on the Seafoam Islands and Blue in Viridian. Find Misty on Route 25 after resolving the Power Plant incident. Speak to Blue on Cinnabar Island before looking for him in Viridian Gym."
+      },
+      {
+        "heading": "Defeat Red inside Mt. Silver",
+        "text": "With 16 badges, visit Oak in Pallet Town. He authorizes access to Mt. Silver through Route 28. Take Flash for the dark entrance and save before talking to Red. His team is Pikachu Lv. 81, Espeon Lv. 73, Snorlax Lv. 75 and Venusaur, Charizard and Blastoise at Lv. 77. Ground attacks are useful against Pikachu and Fighting attacks against Snorlax. Watch for Blastoise’s Rain Dance and Surf."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/ElmsLab.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/FastShipCabins_SE_SSE_CaptainsCabin.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PowerPlant.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CeruleanGym.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route24.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/LavRadioTower1F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/VermilionCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CinnabarIsland.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/OaksLab.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Johto HMs, quest items and NPC trades",
+    "description": "Find all seven HMs, check the badge requirements and identify this version’s NPC trades.",
+    "sections": [
+      {
+        "heading": "HM01 Cut and HM02 Fly",
+        "text": "Recover Farfetch’d in Ilex Forest for HM01 Cut. The Hive Badge enables field use. Speak to Chuck’s wife outside the Cianwood Gym after winning the Storm Badge to obtain HM02 Fly and use it outside battle."
+      },
+      {
+        "heading": "HM03 Surf and HM04 Strength",
+        "text": "Defeat the five Kimono Girls in Ecruteak Dance Theatre and then speak to the spectator with Rhydon for HM03 Surf. Field use requires the Fog Badge. Get HM04 Strength from a sailor in the Olivine Café. Field use requires the Plain Badge."
+      },
+      {
+        "heading": "HM05 Flash, HM06 Whirlpool and HM07 Waterfall",
+        "text": "Defeat the elder at the top of Sprout Tower for HM05 Flash (Zephyr Badge). Lance gives HM06 Whirlpool after the Rocket Hideout’s generator is shut down (Glacier Badge). Pick up HM07 Waterfall on Ice Path (Rising Badge)."
+      },
+      {
+        "heading": "Quest items",
+        "text": "Use the Basement Key and Card Key during the Goldenrod Radio Tower rescue. Collect the S.S. Ticket from Elm after the Hall of Fame. The Radio Tower Director gives the Silver Wing for Lugia. The old man in Pewter City gives the Rainbow Wing for Ho-Oh."
+      },
+      {
+        "heading": "NPC trades by location",
+        "text": "Violet City — give Bellsprout for Onix.\nGoldenrod Department Store — give Drowzee for Machop.\nOlivine City — give Krabby for Voltorb.\nBlackthorn City — give female Dragonair for Rhydon.\nPewter City — give Gloom for Rapidash.\nRoute 14 — give Chansey for Aerodactyl."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/events/npc_trades.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/IlexForest.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/DanceTheater.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineCafe.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/SproutTower3F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/TeamRocketBaseB2F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/IcePath1F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RadioTower5F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PewterCity.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Silver’s legendary Pokémon and the Ruins of Alph",
+    "description": "Find Ho-Oh and Lugia, release the roaming beasts and complete the Unown alphabet.",
+    "sections": [
+      {
+        "heading": "Ho-Oh at Tin Tower",
+        "text": "After reaching Kanto, speak to the old man in Pewter City for the Rainbow Wing. Return to Tin Tower in Ecruteak, climb to the roof and save before interacting with the level 70 Ho-Oh."
+      },
+      {
+        "heading": "Lugia at the Whirl Islands",
+        "text": "Rescue the Goldenrod Radio Tower Director for the Silver Wing. Head to the Whirl Islands with Surf, Whirlpool and Flash to reach the inner chamber and encounter Lugia at level 40."
+      },
+      {
+        "heading": "Raikou, Entei and Suicune",
+        "text": "Enter the Burned Tower basement and approach the three beasts to release them into Johto. Their routes change as you travel. Once you have seen one, consult its Pokédex Area page. Prepare a fast user of Mean Look or another move that can prevent fleeing."
+      },
+      {
+        "heading": "The 26 Unown forms",
+        "text": "Solve the four picture puzzles at the Ruins of Alph to open groups of Unown encounters. Keep track of the letters A–Z. After catching at least three different forms, ask the researcher about the Unown Mode."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RadioTower5F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PewterCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/WhirlIslandLugiaChamber.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/BurnedTowerB1F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RuinsOfAlphResearchCenter.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/constants/pokemon_constants.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Pokémon Silver postgame checklist",
+    "description": "Finish Kanto, open the Magnet Train and revisit Johto’s optional activities.",
+    "sections": [
+      {
+        "heading": "Kanto and the Magnet Train",
+        "text": "Collect the S.S. Ticket from Elm after the Hall of Fame and sail from Olivine. Restore power by returning the Machine Part. Ask Copycat in Saffron about her lost doll, collect it from the Pokémon Fan Club in Vermilion and return it for the Pass. The Magnet Train connects Saffron and Goldenrod."
+      },
+      {
+        "heading": "Optional Johto activities",
+        "text": "Visit the National Park gate on Tuesday, Thursday or Saturday to enter the Bug-Catching Contest. Bring Apricorns to Kurt in Azalea for custom Poké Balls. Solve the Ruins of Alph puzzles for more Unown forms."
+      },
+      {
+        "heading": "Finish your Silver checklist",
+        "text": "Earn the eight Kanto badges, talk to Oak and challenge Red. Check the Rainbow Wing and Silver Wing encounters, the three roaming beasts and the 26 Unown forms. Compare your Pokédex with a Gold save and use trades for version exclusives, or exchange Chansey for Aerodactyl on Route 14."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/ElmsLab.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PowerPlant.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CopycatsHouse2F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PokemonFanClub.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/SaffronMagnetTrainStation.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route35NationalParkGate.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/KurtsHouse.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/events/npc_trades.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/WhirlIslandLugiaChamber.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

@@ -1,0 +1,689 @@
+[
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Thị trấn Twinleaf và Hồ Verity",
+    "description": "Bắt đầu hành trình tại Sinnoh trong Shining Pearl: đặt tên cho bản thân và đối thủ Barry, chọn Pokémon khởi đầu, gặp Giáo sư Elm và nhận quả Trứng đầu tiên.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đây là phần mở đầu của trò chơi. Giáo sư Rowan giới thiệu thế giới Pokémon và bạn chọn tên nhân vật, ngoại hình cùng tên người bạn thuở nhỏ — đối thủ Barry. Mục tiêu rất đơn giản: gặp Barry, chọn Pokémon khởi đầu gần Hồ Verity và bắt đầu huấn luyện."
+      },
+      {
+        "heading": "Thị trấn Twinleaf",
+        "text": "Câu chuyện mở đầu trong ngôi nhà của bạn tại Twinleaf — ngôi làng nhỏ ở phía bắc Sinnoh, nơi bạn lớn lên. Sau phần giới thiệu, rời nhà và đi về phía bắc tới Route 201 và Hồ Verity. Mẹ bạn nhắc tránh bụi cỏ cao vì Pokémon hoang có thể tấn công."
+      },
+      {
+        "heading": "Chọn Pokémon khởi đầu",
+        "text": "Gần Hồ Verity, phía Route 201, bạn gặp Giáo sư Elm — bạn của mẹ — người đưa ra ba lựa chọn: Turtwig (Cỏ), Chimchar (Lửa) hoặc Piplup (Nước). Chọn một con và đặt biệt danh nếu muốn. Barry sẽ chọn Pokémon có ưu thế hệ khắc chế bạn, nên trận đầu tiên với cậu ấy khá khó khăn."
+      },
+      {
+        "heading": "Sau trận chiến",
+        "text": "Đánh bại Barry tại bờ hồ Verity — Pokémon khởi đầu của cậu ấy sẽ gây sát thương siêu hiệu quả lên bạn, nên hãy hồi phục và cân nhắc bắt thêm một Pokémon trước khi đi tiếp. Giáo sư Elm tặng bạn một Quả Trứng; nó sẽ nở thành Pokémon dòng Happiny sau này. Mẹ bạn tặng Giày Chạy ngay sau khi bạn chọn Pokémon khởi đầu."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã chọn và đặt tên Pokémon khởi đầu, đã đấu với Barry, đã nhận Trứng và Giày Chạy. Không bắt buộc: bắt vài con Starly hoặc Bidoof trên Route 201 để tăng đội hình."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Đi về phía đông dọc Route 201 tới Thị trấn Sandgem, nơi phòng thí nghiệm của Giáo sư Rowan đang chờ và Pokédex sẽ thuộc về bạn."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/01-twinleaf-lake-verity",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/02-sandgem-route-202",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Thị trấn Sandgem và Jubilife",
+    "description": "Đi qua Route 201 và 202, nhận Pokédex từ Giáo sư Rowan ở Sandgem, và thu thập Pokétch cùng các vật phẩm hữu ích ở Jubilife.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Tới Thị trấn Sandgem để nhận Pokédex từ Giáo sư Rowan, sau đó tiếp tục tới Thành phố Jubilife — thành phố lớn đầu tiên của Sinnoh — để lấy các công cụ thiết yếu: Bản đồ Thị trấn, Pokétch, Cần Câu Cũ và Móng Vuốt Nhanh."
+      },
+      {
+        "heading": "Route 201 và Thị trấn Sandgem",
+        "text": "Đi về phía đông từ Twinleaf dọc Route 201. Pokémon hoang ở đây là Starly và Bidoof cấp thấp. Ở Sandgem Town, vào phòng thí nghiệm của Giáo sư Rowan phía bắc và nói chuyện để nhận Pokédex."
+      },
+      {
+        "heading": "Quay lại Twinleaf",
+        "text": "Trở về Thị trấn Twinleaf. Mẹ bạn tặng Sổ Tay Hành Trình, ghi lại hành trình từng ngày. Mẹ Barry hỏi thăm cậu ấy; bà tặng bạn một Bưu Kiện để đưa cho Barry, người có lẽ đã tới Thành phố Jubilife."
+      },
+      {
+        "heading": "Route 202",
+        "text": "Route 202 dẫn về phía bắc vào Thành phố Jubilife. Một nhân viên hướng dẫn cách bắt Pokémon rồi tặng bạn 20 Poké Ball — hãy dùng vài quả để bắt trong bụi cỏ (Starly, Bidoof, Kricketot và Shinx xuất hiện ở đây)."
+      },
+      {
+        "heading": "Việc vặt ở Jubilife",
+        "text": "Ở Jubilife: đưa Bưu Kiện cho Barry tại Trường Huấn Luyện và thắng hai trận với các học viên để nhận TM Work Up (TM10) cùng Bản đồ Thị trấn. Thu thập phiếu giảm giá từ ba chú hề quanh thành phố — đủ cả ba bạn sẽ nhận được Pokétch từ nhà phát minh, thiết bị theo dõi bước chân, tình cảm và chiêu ẩn. Một cô gái ở sảnh Chung cư Jubilife tặng Móng Vuốt Nhanh, còn một ngư dân phía tây tặng Cần Câu Cũ để câu cá ở suối và hồ."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã nhận Pokédex, Sổ Tay, đã giao Bưu Kiện, có Bản đồ và TM Work Up, đã lấy Pokétch, Móng Vuốt Nhanh và Cần Câu Cũ. Không bắt buộc: ghé Poké Mart và Trung tâm Thương mại, khám phá các ứng dụng Pokétch khi mở khóa."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Rời Jubilife về phía đông dọc Route 203 tới Cổng Oreburgh — Barry chờ đấu lại bạn ở đó, và Gym Leader đầu tiên Roark đang chờ ở Thành phố Oreburgh."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/02-sandgem-route-202",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/03-jubilife-city",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/grandunderground.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Thành phố Oreburgh và Huy Hiệu Than",
+    "description": "Vượt qua Route 203, giành huy hiệu đầu tiên từ Gym Leader Roark, và gặp Roark bên trong Mỏ Oreburgh.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi về phía đông từ Jubilife dọc Route 203 tới Cổng Oreburgh và Thành phố Oreburgh, tìm Gym Leader Roark trong Mỏ Oreburgh, rồi thách đấu ở phòng gym để nhận Huy hiệu Than — huy hiệu Sinnoh đầu tiên trong tổng số tám."
+      },
+      {
+        "heading": "Route 203 và Cổng Oreburgh",
+        "text": "Route 203 có nhiều trận huấn luyện viên; Barry đấu lại bạn ở đây với đội hình riêng, nên hãy hồi phục trước. Tại Cổng Oreburgh bạn nhận TM98 Rock Smash và ứng dụng Chiêu Ẩn xuất hiện trong Pokétch — Rock Smash chỉ dùng ngoài thực địa sau khi có Huy hiệu Than."
+      },
+      {
+        "heading": "Thành phố Oreburgh",
+        "text": "Oreburgh là thị trấn khai mỏ nằm quanh Mỏ Oreburgh khổng lồ. Làm các việc vặt trong thành phố trước: Poké Mart, bảo tàng và các ngôi nhà. Kiểm tra Đồng hồ và Bộ đếm bước trong Pokétch; khu vực dưới lòng đất của Oreburgh giấu vật phẩm."
+      },
+      {
+        "heading": "Tìm Roark trong Mỏ",
+        "text": "Gym Leader Roark không ở phòng gym lúc đầu — ông đang ở sâu trong Mỏ Oreburgh. Vào mỏ, đánh bại tên grunt Team Galactic cản đường cùng những lời phàn nàn của thợ mỏ, rồi nói chuyện với Roark ở cuối mỏ. Ông sẽ quay lại phòng gym và thách đấu bạn ở đó."
+      },
+      {
+        "heading": "Phòng Gym Oreburgh",
+        "text": "Phòng gym khá ngắn: hai huấn luyện viên có thể bỏ qua bằng cách đi cầu thang. Đội của Roark toàn hệ Đá, mạnh nhất khoảng cấp 14 — dự kiến Geodude, Onix và một Pokémon hệ Đá con như Shieldon ở Shining Pearl (Cranidos ở Brilliant Diamond). Chiêu hệ Đấu, Đất, Thép, Nước, Cỏ hoặc Băng đều hiệu quả. Chiến thắng nhận Huy hiệu Than và TM76 Stealth Rock."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã đấu lại Barry trên Route 203, nhận TM98 Rock Smash, tìm được Roark trong mỏ, giành Huy hiệu Than và TM76 Stealth Rock. Không bắt buộc: khám phá phần còn lại của Mỏ Oreburgh và các khu vực bị khóa để tìm vật phẩm và Pokémon hoang."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Có Huy hiệu Than, bạn dùng được Rock Smash ngoài thực địa. Quay lại hướng Jubilife và đi về phía bắc trên Route 204 tới Thị trấn Floaroma, nơi Team Galactic có động thái đầu tiên."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/04-route-203-oreburgh-gate",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/05-oreburgh-gym-roark",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Thị trấn Floaroma và Thủy Điện Valley",
+    "description": "Đi về phía bắc qua Route 204, dẹp chặn Team Galactic ở Đồng Floaroma và đánh bại Chỉ huy Mars tại Thủy Điện Valley.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi về phía bắc từ Jubilife qua Route 204 tới Thị trấn Floaroma. Bọn grunt Team Galactic chặn đồng cỏ phía bắc thị trấn — đánh bại chúng, lấy Chìa Khóa Thủy Điện và đối đầu Chỉ huy Mars trong Thủy Điện Valley."
+      },
+      {
+        "heading": "Route 204",
+        "text": "Route 204 nối khu vực Oreburgh/Jubilife với Floaroma. Dự kiến gặp Zubat, Starly, Bidoof, Kricketot, Shinx và Budew trong bụi cỏ. Tuyến này cũng có mặt nước để câu cá khi bạn đã có Cần Câu Cũ."
+      },
+      {
+        "heading": "Đồng Floaroma",
+        "text": "Bọn grunt Team Galactic đứng chắn trong đồng cỏ chặn đường ra phía bắc thị trấn Floaroma. Đánh bại chúng trong trận chiến; sau đó bạn nhận Chìa Khóa Thủy Điện và một lọ Mật — lọ Mật dùng được trên một số cây để tương tác Apricorn sau này."
+      },
+      {
+        "heading": "Thủy Điện Valley",
+        "text": "Chìa Khóa Thủy Điện mở cổng vào Thủy Điện Valley — nhà máy địa nhiệt cung cấp năng lượng cho Sinnoh. Đánh bại các grunt Galactic bên trong rồi đối đầu Chỉ huy Mars trong phòng điều khiển. Đội của Mars cấp thấp; đây là trận boss Team Galactic đầu tiên thực sự của bạn."
+      },
+      {
+        "heading": "Việc vặt ở Floaroma",
+        "text": "Trong lúc ở thị trấn, một cô gái ở ngôi nhà cạnh cửa hàng hoa và quả mọng tặng TM Pluck (TM88). Poké Mart bán vật phẩm hữu ích tầm trung; tích trữ Thuốc và Thuốc Giải Độc."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã vượt Route 204, đánh bại grunt ở đồng cỏ, nhận Chìa Khóa và Mật, đánh bại Mars, lấy TM Pluck. Không bắt buộc: khám phá các tầng Thủy Điện và hang động gần đó tìm vật phẩm và Pokémon hoang."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Tiếp tục về phía đông qua Route 205 vào Rừng Eterna — khu rừng lớn nhất Sinnoh — với Cheryl gia nhập đồng hành, tự hồi phục cho đội bạn sau mỗi trận."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/06-floaroma-valley-windworks",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Rừng Eterna và Thành phố Eterna",
+    "description": "Vượt Rừng Eterna cùng Cheryl, giành Huy hiệu Rừng từ Gardenia, mở khóa Grand Underground và nhận TM Cắt Cây.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi từ Floaroma qua Route 205 vào Rừng Eterna, tới Thành phố Eterna, giành Huy hiệu Rừng từ Gym Leader Gardenia, và lấy các công cụ quan trọng của Sinnoh: Explorer Kit cho Grand Underground cùng TM Cắt Cây."
+      },
+      {
+        "heading": "Rừng Eterna",
+        "text": "Người bạn Cheryl gia nhập bạn trong rừng. Cô ấy chiến đấu cùng bạn trong trận đôi và tự động hồi phục đội bạn sau mỗi trận, giúp khu rừng dài và dễ lạc này dễ chịu hơn nhiều. Rừng có nhiều bụi cỏ và huấn luyện viên. Lưu ý phiên bản: người chơi Shining Pearl có thể gặp Misdreavus và dòng Cascoon, còn Brilliant Diamond có thể gặp Murkrow và dòng Silcoon."
+      },
+      {
+        "heading": "Thành phố Eterna",
+        "text": "Ra phía bắc tới Route 205 Bắc rồi đi về phía đông vào Thành phố Eterna — thành phố nổi tiếng với đường hầm ngầm và bức tượng Eterna. Khám phá kỹ: Poké Mart, Trung tâm Thương mại, Chung cư và Trung tâm Pokémon đều có NPC hữu ích."
+      },
+      {
+        "heading": "Quà tặng ở Eterna",
+        "text": "Cynthia — một huấn luyện viên bạn gặp lần đầu ở đây — tặng TM Cắt Cây (TM93); Cắt Cây vào ứng dụng Chiêu Ẩn trong Pokétch nhưng chỉ dùng ngoài thực địa sau Huy hiệu Rừng. Ông Underground Man ở ngôi nhà cạnh Trung tâm Pokémon tặng Explorer Kit, mở khóa Grand Underground bên dưới Sinnoh — mạng hang động khổng lồ với Pokémon, vật phẩm và căn cứ bí mật riêng. Bạn cũng có thể đổi Buizel lấy Chatot, và tầng hai Chung cư Eterna có TM Recycle (TM67)."
+      },
+      {
+        "heading": "Phòng Gym Eterna",
+        "text": "Phòng gym của Gardenia là mê cung nhà kính. Bà ấy sẽ không đấu cho tới khi bạn đánh bại bốn huấn luyện viên ẩn trong cỏ; mỗi người bị hạ gục sẽ gợi ý vị trí những người còn lại. Đội Gardenia hệ Cỏ — Cherubi, Turtwig và Roserade — nên chiêu hệ Lửa, Bay, Độc, Bọ hoặc Băng đều mạnh. Chiến thắng nhận Huy hiệu Rừng và TM86 Grass Knot."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã qua Rừng Eterna cùng Cheryl, gặp Cynthia, nhận TM Cắt Cây và Explorer Kit, đổi Buizel/Chatot (không bắt buộc), giành Huy hiệu Rừng, lấy TM86 Grass Knot. Không bắt buộc: bắt đầu khám phá các lối vào Grand Underground gần thành phố."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Có Huy hiệu Rừng, Cắt Cây dùng được ngoài thực địa. Vào Tòa nhà Galactic Eterna — Chỉ huy Jupiter chờ ở tầng bốn — và sau đó nhận Xe Đạp để tăng tốc di chuyển."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/07-eterna-forest-eterna-gym",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/grandunderground.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Tòa nhà Galactic, Xe Đạp và Hearthome",
+    "description": "Đánh bại Chỉ huy Jupiter, lấy Xe Đạp, vượt Núi Coronet và tới Hearthome City để chinh phục Lost Tower và nhận TM Sức Mạnh.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đột kích tòa nhà Team Galactic ở Eterna, đánh bại Chỉ huy Jupiter, lấy Xe Đạp từ tiệm xe, đạp xe về phía nam dọc Route 206 tới Route 207, qua phía tây Núi Coronet và tới Hearthome City."
+      },
+      {
+        "heading": "Tòa nhà Team Galactic Eterna",
+        "text": "Tòa nhà Galactic sừng sững trên Eterna. Chiến đấu qua các tầng grunt tới tầng bốn nơi Chỉ huy Jupiter chờ — bà là chỉ huy thứ hai trong ba người bạn đối mặt. Bên trong bạn cũng có thể xem tượng Pokémon kỳ lạ giống cả Dialga lẫn Palkia — gợi ý về các huyền thoại gắn với Núi Coronet."
+      },
+      {
+        "heading": "Xe Đạp",
+        "text": "Sau khi Jupiter bị hạ, chủ tiệm xe ở Eterna tặng Xe Đạp, cất trong Chìa Khóa & Vật phẩm. Nó tăng tốc di chuyển trên các route đáng kể — nâng cấp đáng giá trước chặng đường dài phía nam."
+      },
+      {
+        "heading": "Route 206 và Route 207",
+        "text": "Đạp xe về phía nam dọc Đường Xe Đạp (Route 206) tới Route 207. Ở đây bạn nhận hai vật phẩm quan trọng: Vs. Seeker cho phép đấu lại huấn luyện viên đã yêu cầu, và Máy Dò Tìm vật phẩm ẩn. Route 207 nối tới lối vào phía tây của Núi Coronet."
+      },
+      {
+        "heading": "Núi Coronet phía tây và Route 208",
+        "text": "Một hang động trong Núi Coronet dẫn ra phía đông và Route 208. Dự kiến gặp Pokémon hoang cấp trung và huấn luyện viên bên trong — Dratini có thể câu được trong nước hang động."
+      },
+      {
+        "heading": "Hearthome City và Lost Tower",
+        "text": "Route 208 dẫn vào Hearthome — thành phố trung tâm ấm cúng của Sinnoh. Ghé Contest Hall (nơi diễn ra Siêu Cuộc Thi sau này), rồi thách đấu Barry trên đường phía nam thị trấn. Trên Route 209 một nhà leo núi tặng Trứng nở thành Happiny, và một ngư dân trên cầu tàu tặng Cần Câu Tốt. Leo Lost Tower lên tầng cao nhất — các bà lão ở đó tặng TM96 Sức Mạnh, cần thiết để đẩy tảng đá sau này. Lưu ý phiên bản: ở Shining Pearl Route 209 có Bonsly trong khi Brilliant Diamond có Mime Jr."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã đánh bại Jupiter, có Xe Đạp, nhận Vs. Seeker và Máy Dò, vượt Núi Coronet một lần, đấu Barry ở Hearthome, nhận Trứng Happiny, có Cần Câu Tốt, giành TM Sức Mạnh. Không bắt buộc: chinh phục Lost Tower và đánh các huấn luyện viên trong tháp."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Đi tới Thị trấn Solaceon và phế tích của nó, rồi tiếp tục tới Thành phố Veilstone — nhà của Gym Leader thứ ba Maylene và kho hàng của Team Galactic."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/08-galactic-building-cycling-road",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/09-hearthome-lost-tower",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Phế tích Solaceon và Thành phố Veilstone",
+    "description": "Vượt Solaceon và tới Veilstone, giành Huy hiệu Đá Cuội từ Maylene, đồng thời nhận Fly và Defog cùng kho hàng Galactic.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi từ Hearthome qua Thị trấn Solaceon và Route 209/210/215 tới Thành phố Veilstone, giành Huy hiệu Đá Cuội từ Gym Leader Maylene, và xử lý cuộc đối đầu ở Kho hàng Galactic trên đường đi."
+      },
+      {
+        "heading": "Thị trấn Solaceon",
+        "text": "Solaceon nằm cạnh Phế tích Solaceon cổ xưa. Nói chuyện với dân địa phương sẽ mở ứng dụng Lịch Sử Pokémon trong Pokétch. Tuyến bắc Route 210 bị Psyduck chặn ở giai đoạn này, nên hãy đi vòng qua Route 215 tới Veilstone."
+      },
+      {
+        "heading": "Thành phố Veilstone",
+        "text": "Veilstone là thành phố hiện đại lớn — lớn nhất phía đông Sinnoh. Tầng hai Trung tâm Thương mại Veilstone tặng ứng dụng Counter trong Pokétch. Một cô gái trong thành phố tặng TM Nasty Plot (TM63). Đừng bỏ qua Kho hàng Galactic ở phía đông nam — có thể đánh bọn grunt ở đó, và TM94 Fly nằm bên trong; Fly vào Chiêu Ẩn Pokétch và dùng ngoài thực địa sau khi có Huy hiệu Đá Cuội."
+      },
+      {
+        "heading": "Phòng Gym Veilstone — Maylene",
+        "text": "Gym của Maylene là phòng gym đấu đôi: cô ấy thách bạn chiến 2 đấu 2. Cơ chế là đẩy các tấm tường sang ngang để mở đường. Đội Maylene hệ Đấu — Meditite, Machoke và Lucario — nên chiêu Bay, Tâm Linh và Tiên hiệu quả, còn Lucario hệ Thép kháng nhiều thứ; hãy mang chiêu khắc chế. Chiến thắng nhận Huy hiệu Đá Cuội và TM60 Drain Punch."
+      },
+      {
+        "heading": "Sau huy hiệu",
+        "text": "Có Huy hiệu Đá Cuội, bạn có thể Fly từ bất kỳ Trung tâm Pokémon nào. Route 214 phía bắc Veilstone dẫn tới Pastoria; hoặc quay lại qua Hearthome và Route 212. Một huấn luyện viên gần lối vào Đầm Lầy Lớn ở Pastoria tặng TM Defog (TM97), chỉ dùng được sau huy hiệu tiếp theo."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã ghé Solaceon, đi vòng Route 215, lấy TM Fly trong Kho hàng Galactic, giành Huy hiệu Đá Cuội, lấy TM60 Drain Punch. Không bắt buộc: đấu lại grunt Kho hàng và huấn luyện viên bằng Vs. Seeker."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Tiếp tục tới Thành phố Pastoria và Đầm Lầy Lớn nổi tiếng để đối mặt Crasher Wake — Gym Leader thứ tư — trong phòng gym chủ đề nước."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/10-solaceon-veilstone-maylene",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/11-galactic-warehouse-pastoria-wake",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Thành phố Pastoria và Crater Wake",
+    "description": "Tới Thành phố Pastoria, săn trong Đầm Lầy Lớn để giành Huy hiệu Đầm, và đối mặt trận đấu lại khó hơn với Barry.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi tới Thành phố Pastoria, giành Huy hiệu Đầm từ Gym Leader Crasher Wake trong phòng gym Pastoria, và sống sót qua trận đấu lại bắt buộc với đối thủ Barry ngay sau đó."
+      },
+      {
+        "heading": "Đường tới Pastoria",
+        "text": "Từ Veilstone đi Route 214 và Route 213, hoặc quay lại qua Hearthome và Route 212 — cả hai đường đều tới Thành phố Pastoria. Pastoria là thành phố kênh đào xây quanh mặt nước; mua sắm đầy đủ ở Poké Mart trước khi vào gym."
+      },
+      {
+        "heading": "Đầm Lầy Lớn",
+        "text": "Phía bắc Pastoria là Đầm Lầy Lớn — vùng đất ngập nước rộng lớn với Pokémon khác thường. Một huấn luyện viên gần lối vào đầm tặng TM Defog (TM97) — Defog xóa sương mù trên các route sau nhưng chỉ dùng được sau huy hiệu Pastoria. Khám phá đầm để tìm Pokémon hiếm; nội dung có thể thay đổi."
+      },
+      {
+        "heading": "Phòng Gym Pastoria — Crasher Wake",
+        "text": "Gym của Crasher Wake chủ đề Nước, cơ chế dùng các nút sàn màu để nâng hạ sàn và mực nước mở đường tới ông ấy. Đội Wake mạnh nhất khoảng cấp 30 — hãy mang sáu Pokémon mạnh nhất với chiêu hệ Điện hoặc Cỏ. Chiến thắng nhận Huy hiệu Đầm và TM55 Brine."
+      },
+      {
+        "heading": "Trận đấu lại của Barry",
+        "text": "Ngay sau Wake, Barry thách đấu bạn ở Pastoria với đội đã tiến hóa và mạnh hơn. Đây là trận đối thủ khó nhất từ đầu tới giờ — hồi phục đầy đủ và vào trận với đội đủ cấp."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã đi Route 213/214 hoặc 212, lấy TM Defog, khám phá Đầm Lầy Lớn (không bắt buộc), giành Huy hiệu Đầm, lấy TM55 Brine, thắng trận Barry ở Pastoria."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Có Defog, quay lại phía bắc Route 210 (dùng Thuốc Bí Mật lên Psyduck chặn đường) xuyên qua sương mù tới Thị trấn Celestic — nơi bà của Cynthia sống."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/11-galactic-warehouse-pastoria-wake",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Thị trấn Celestic và Fantina",
+    "description": "Vượt Route 210 đầy sương mù tới Celestic, nhận Surf từ bà của Cynthia, và giành Huy hiệu Di Tích trong phòng gym Hearthome đã mở lại.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Sau Pastoria, hoạt động của Team Galactic đưa bạn qua Route 213 tới Bờ Hồ Valor rồi quay lại phía bắc Route 210. Xóa sương mù, tới Thị trấn Celestic, lấy TM Lướt Sóng từ bà của Cynthia, rồi quay lại Hearthome giành huy hiệu thứ năm."
+      },
+      {
+        "heading": "Route 210 phía bắc và Celestic",
+        "text": "Một grunt Galactic chặn một phần route — đánh bại và khám phá phế tích. Dùng Thuốc Bí Mật lên Psyduck chặn đoạn bắc Route 210, rồi Defog xuyên qua màn sương dày. Celestic là thị trấn cổ nhỏ; cũng có một grunt Galactic ở đây."
+      },
+      {
+        "heading": "Surf và bà của Cynthia",
+        "text": "Bà của Cynthia sống trong một ngôi nhà ở Celestic. Nói chuyện với bà ấy và nhận TM95 Surf. Surf vào Chiêu Ẩn và chỉ dùng ngoài thực địa sau Huy hiệu Hearthome — nhưng nó mở ra vùng rộng lớn, nên hãy ưu tiên."
+      },
+      {
+        "heading": "Phòng Gym Hearthome — Fantina",
+        "text": "Phòng gym Hearthome, từng đóng cửa, giờ đã mở. Thử thách của Fantina là câu đố số học: mỗi phòng có cửa gắn số và bạn phải chọn đúng để tiến lên — chọn sai sẽ quay lại. Đội Fantina hệ Ma: Drifblim, Gengar và Mismagius — Mismagius là Pokémon độc quyền của Shining Pearl, người chơi Brilliant Diamond sẽ gặp một Pokémon hệ Ma thứ ba khác. Chiến thắng nhận Huy hiệu Di Tích và TM65 Shadow Claw."
+      },
+      {
+        "heading": "Hoạt động tùy chọn",
+        "text": "Trong lúc ở Hearthome, thử Siêu Cuộc Thi tại Contest Hall — trang phục Pokémon bằng Poncho và thi các chỉ số như Cool, Beauty, Cute, Smart và Tough để nhận phụ kiện và giải thưởng. Amity Square cho phép Pokémon đi dạo xuất hiện để tương tác."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã dọn Route 210 bằng Thuốc Bí Mật và Defog, khám phá Celestic, nhận TM Surf, giành Huy hiệu Di Tích, lấy TM65 Shadow Claw. Không bắt buộc: Siêu Cuộc Thi, Amity Square, bắt chuỗi bằng Poké Radar."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Surf giờ dùng được — băng qua mặt nước phía tây Jubilife trên Route 218 tới Thành phố Canalave, nhà của Gym Leader Byron."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/12-celestic-town-hearthome-gym",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Thành phố Canalave, Byron và Hồ Valor",
+    "description": "Lướt Sóng tới Canalave, giành Huy hiệu Mỏ từ Byron, ghé Đảo Sắt lấy Riolu, và chứng kiến Saturn tấn công ở Hồ Valor.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Băng qua mặt nước phía tây Jubilife trên Route 218 bằng Surf tới Thành phố Canalave. Giành Huy hiệu Mỏ từ Byron, tìm Máy Xóa Chiêu, tùy chọn ghé Đảo Sắt lấy Riolu, rồi tới Hồ Valor cho sự kiện cốt truyện lớn."
+      },
+      {
+        "heading": "Route 218 và Thành phố Canalave",
+        "text": "Chặng nước dài trên Route 218 chỉ qua được bằng Surf. Canalave là thị trấn cảng; trận đấu với Barry nổ ra gần cây cầu trung tâm khi bạn tới. Máy Xóa Chiêu nằm trong một ngôi nhà gần Poké Mart Canalave — hữu ích để quản lý chiêu thức."
+      },
+      {
+        "heading": "Phòng Gym Canalave — Byron",
+        "text": "Cơ chế phòng gym Byron là cưỡi sàn di động giữa các tầng tránh huấn luyện viên. Đội ông ấy hệ Thép — dòng Aron và các Pokémon kiểu Steelix — nên chiêu Đấu và Đất hiệu quả. Chiến thắng nhận Huy hiệu Mỏ và TM91 Flash Cannon, đồng thời mở khóa Sức Mạnh dùng ngoài thực địa (cần để đẩy tảng đá ở các route sau)."
+      },
+      {
+        "heading": "Đảo Sắt và Riolu",
+        "text": "Không bắt buộc nhưng nên làm: đi phà từ bến Canalave tới Đảo Sắt. Giúp Riley ở đó để nhận trứng Riolu — Riolu tiến hóa thành Lucario, Pokémon Đấu/Thép mạnh và bổ sung tốt cho đội. Đảo Sắt cũng có sự kiện phụ liên quan trứng Heatran."
+      },
+      {
+        "heading": "Hồ Valor — Azelf bị bắt",
+        "text": "Sau Byron, đi tới Hồ Valor. Chỉ huy Saturn chờ trong Hang Valor cùng bọn grunt Galactic. Khi bạn tới nơi, Team Galactic đã bắt Azelf — một trong ba huyền thoại hộ vệ hồ của Sinnoh. Bạn đánh Saturn nhưng đã muộn — Azelf bị mang đi. Thất bại này đẩy cốt truyện tới tổng bộ Team Galactic."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã vượt Route 218, khám phá Canalave, giành Huy hiệu Mỏ, lấy TM91 Flash Cannon, tìm Máy Xóa Chiêu, đấu Barry ở Canalave. Không bắt buộc: phà Đảo Sắt, nhiệm vụ Riley và trứng Riolu, sự kiện Heatran."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Có Sức Mạnh, đi về phía bắc qua các tuyến trên của Núi Coronet tới Thành phố Snowpoint — lãnh địa băng giá của Gym Leader Candice."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/13-canalave-city-byron",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/14-lake-valor-snowpoint-candice",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Núi Coronet phía bắc và Snowpoint",
+    "description": "Vượt nửa bắc Núi Coronet, giành Huy hiệu Băng Giá từ Candice, và gặp Uxie tại Hồ Acuity.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Sau Hồ Valor, đi qua phần bắc của Núi Coronet bằng Surf, Rock Smash và Defog để tới Route 216 và 217, rồi giành Huy hiệu Băng Giá từ Candice ở Snowpoint và ghé Hồ Acuity."
+      },
+      {
+        "heading": "Núi Coronet phía bắc",
+        "text": "Nửa bắc Núi Coronet cần các chiêu HM: Surf qua hồ hang động, Rock Smash tường nứt và Defog xuyên sương mù. Đường ra tới Route 216 rồi lên phía bắc tới Route 217. Tích trữ vật phẩm — hang động có Pokémon hoang mạnh gồm dòng Dratini và gặp chiến cấp cao."
+      },
+      {
+        "heading": "Route 217",
+        "text": "Trên Route 217, sau ngôi nhà của người leo núi ở phía tây có TM100 Rock Climb, và người leo núi tặng Đĩa Băng — vật phẩm cầm tăng sức mạnh chiêu Băng, hữu ích trước Candice. Rock Climb chỉ dùng ngoài thực địa sau huy hiệu Snowpoint."
+      },
+      {
+        "heading": "Snowpoint City và Hồ Acuity",
+        "text": "Snowpoint nằm cạnh Hồ Acuity đóng băng. Thành phố yên tĩnh — kiểm tra các nhà và bờ hồ. Uxie — hộ vệ hồ bảo vệ tri thức — xuất hiện tại Hồ Acuity trong cốt truyện; nó gia nhập đội bạn khi bạn tiếp tục."
+      },
+      {
+        "heading": "Phòng Gym Snowpoint — Candice",
+        "text": "Cơ chế gym Candice là trượt trên sàn băng và phá cầu tuyết chặn đường — hãy mang Pokémon biết Rock Smash hoặc trượt cẩn thận. Đội bà ấy hệ Băng mạnh nhất khoảng cấp 42 — Snover, Sneasel và các Pokémon kiểu Froslass; chiêu Lửa, Đấu, Đá và Thép đều mạnh. Chiến thắng nhận Huy hiệu Băng Giá và TM72 Avalanche."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã vượt Núi Coronet phía bắc, khám phá Route 216/217, lấy TM100 Rock Climb và Đĩa Băng, giành Huy hiệu Băng Giá, lấy TM72 Avalanche, gặp Uxie tại Hồ Acuity. Không bắt buộc: bắt Snorunt ở đây và tiến hóa bằng Đá Bình Minh sau."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Với bảy huy hiệu, bay tới Thành phố Veilstone và xâm nhập tổng bộ Team Galactic bên dưới Kho hàng Galactic — cuộc đối đầu lớn nhất của cốt truyện."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/14-lake-valor-snowpoint-candice",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Tổng bộ Team Galactic",
+    "description": "Đột kích tổng bộ Galactic ở Veilstone, đánh bại Saturn và Cyrus, nhận Master Ball, và tìm Mesprit tại Đảo Fullmoon.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Quay lại Thành phố Veilstone và vào tổng bộ Team Galactic bên dưới Kho hàng Galactic. Thu thập chìa khóa, đánh bại Chỉ huy Saturn và trùm Cyrus, giành Master Ball — rồi hoàn tất nhiệm vụ hộ vệ hồ với Mesprit."
+      },
+      {
+        "heading": "Lấy chìa khóa",
+        "text": "Sau Candice, đi tới Hồ Acuity rồi Fly về Veilstone. Một grunt Galactic lượn quanh ngoài tổng bộ và để lại Chìa Khóa Kho khi bị đánh bại. Chìa Khóa Kho mở cửa khóa trong Kho hàng Galactic nơi có Chìa Khóa Galactic; Chìa Khóa Galactic mở các cửa khóa bên trong tổng bộ."
+      },
+      {
+        "heading": "Bên trong tổng bộ",
+        "text": "Chiến đấu qua các huấn luyện viên Galactic từng tầng. Chỉ huy Saturn canh tầng cao với đội Tâm Linh/Thép gồm Kadabra, Bronzor và Toxicroak — chiêu hệ Tối và Đất giúp ích. Chuẩn bị thuốc và thuốc hồi sinh; đây là chuỗi hầm ngục dài nhất game."
+      },
+      {
+        "heading": "Cyrus và Master Ball",
+        "text": "Trên đỉnh bạn đối mặt trùm Cyrus — đội mạnh gồm Murkrow, Golbat và một Pokémon hệ Thường mạnh làm át chủ bài ở Shining Pearl. Đánh bại Cyrus chấm dứt âm mưu Team Galactic ở Sinnoh và thưởng bạn Master Ball — Poké Ball hiếm nhất game."
+      },
+      {
+        "heading": "Mesprit tại Đảo Fullmoon",
+        "text": "Hộ vệ hồ thứ ba, Mesprit, ở Đảo Fullmoon — tới Thị trấn Verdanturf qua Route 221 và đi thuyền tới đảo trong chuỗi cốt truyện. Nó gia nhập đội bạn bên cạnh Uxie, trong khi sự vắng mặt của Azelf vẫn ám ảnh — các hộ vệ bạn cứu sẽ dẫn tới Spear Pillar."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã lấy Chìa Khóa Kho và Chìa Khóa Galactic, đánh bại Saturn, đánh bại Cyrus, nhận Master Ball, gặp Mesprit tại Đảo Fullmoon. Không bắt buộc: khám phá mọi tầng tổng bộ tìm vật phẩm và grunt đấu lại."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Team Galactic đã bị đánh bại, hãy leo Núi Coronet tới đỉnh — Spear Pillar, nơi Palkia đang chờ ở Shining Pearl."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/15-galactic-headquarters",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Spear Pillar và Palkia",
+    "description": "Tới đỉnh Núi Coronet, sống sót qua các trận cuối của Team Galactic và bắt Palkia — huyền thoại phiên bản của Shining Pearl.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Leo Núi Coronet tới đỉnh bằng Surf và Rock Climb để tới Spear Pillar. Đánh bại các chỉ huy Galactic còn lại, đối mặt Cyrus lần cuối, và gặp Palkia — Legendary Pokémon của không gian — có thể bắt hoặc đánh bại."
+      },
+      {
+        "heading": "Cuộc leo",
+        "text": "Từ phía Hearthome, qua Route 208 vào Núi Coronet và tiến lên các hang động đỉnh. Surf qua hồ ngầm và Rock Climb lên vách; tích trữ Repel, Thuốc và Thuốc Hồi Sinh Tối Đa — Pokémon hoang ở đây mạnh."
+      },
+      {
+        "heading": "Trận chiến Spear Pillar",
+        "text": "Tại đỉnh, Chỉ huy Mars và Jupiter phục kích bạn trong trận đôi, tiếp đó là trận đấu lại với Cyrus. Hồi phục đầy đủ trước mỗi trận — đây là đội cấp cao. Mang sáu Pokémon mạnh nhất với chiêu đa dạng."
+      },
+      {
+        "heading": "Palkia",
+        "text": "Sau trận Cyrus, Legendary Pokémon Palkia xuất hiện tại Spear Pillar ở Shining Pearl (Dialga xuất hiện thay ở Brilliant Diamond). Palkia là thần của không gian — bắt nó bằng Poké Ball mạnh nếu muốn đưa vào Pokédex, hoặc đánh bại để nó quay về. Dù sao cốt truyện vẫn tiếp tục."
+      },
+      {
+        "heading": "Lustrous Orb",
+        "text": "Ở đầu phía bắc Spear Pillar bạn nhặt được Lustrous Orb ở Shining Pearl (Adamant Orb ở Brilliant Diamond) — vật phẩm cầm tăng sức mạnh huyền thoại tương ứng. Palkia cầm Lustrous Orb."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã tới đỉnh Núi Coronet, thắng trận đôi Mars/Jupiter, thắng trận đấu lại Cyrus, bắt hoặc đánh bại Palkia, lấy Lustrous Orb. Không bắt buộc: bắt Dratini cấp cao hoặc Pokémon hang động hiếm khác trên đường."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Xuống Route 222 và đi về phía đông tới Thành phố Sunyshore — Gym Leader cuối Volkner chờ ở hải đăng để nhận Huy hiệu Hải Đăng."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/16-spear-pillar-sunyshore-volkner",
+      "https://www.thegamer.com/pokemon-brilliant-diamond-shining-pearl-spear-pillar-dialga-palkia-guide/",
+      "https://diamondpearl.pokemon.com/en-us/story/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Thành phố Sunyshore và Volkner",
+    "description": "Tới Sunyshore, giành huy hiệu thứ tám và cuối cùng — Huy hiệu Hải Đăng — từ Volkner tại hải đăng.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Từ Spear Pillar xuống Route 222 và đi về phía đông tới Thành phố Sunyshore. Volkner chờ ở hải đăng phía đông nam trước khi bạn vào phòng gym Sunyshore. Giành Huy hiệu Hải Đăng hoàn tất cả tám huy hiệu Sinnoh."
+      },
+      {
+        "heading": "Route 222",
+        "text": "Route 222 nối đỉnh núi với Sunyshore. Một người đàn ông trên route tặng TM Fling — thu thập để dùng cho Move Tutor sau. Pokémon hoang ở đây gồm cả Pokémon độc quyền phiên bản; người chơi Shining Pearl có thể gặp Purugly trên đoạn này."
+      },
+      {
+        "heading": "Thành phố Sunyshore",
+        "text": "Sunyshore là thành phố nghỉ dưỡng ven biển của Sinnoh. Trước phòng gym, nói chuyện với Volkner ở hải đăng phía đông nam — ông ấy thách đấu bạn ở đó trước. Mua sắm đầy đủ ở Poké Mart và hồi phục đội; đây là huy hiệu cuối trước Pokémon League."
+      },
+      {
+        "heading": "Phòng Gym Sunyshore — Volkner",
+        "text": "Cơ chế gym Volkner dùng các chấm màu xoay bánh răng di chuyển lối đi — nghiên cứu cơ chế và lên kế hoạch đường đi. Đội ông ấy hệ Điện mạnh nhất khoảng cấp 49, gồm dòng Pikachu và các Pokémon kiểu Electivire — chiêu hệ Đất siêu hiệu quả. Chiến thắng nhận Huy hiệu Hải Đăng và TM57 Charge Beam."
+      },
+      {
+        "heading": "Sau huy hiệu",
+        "text": "Đủ tám huy hiệu, Jasmine trên bãi biển Sunyshore tặng TM99 Waterfall sau khi đánh bại Volkner. Phía sau Sunyshore, Route 223 chạy về phía bắc cần Surf và Waterfall tới cửa hang Victory Road — đường tới Pokémon League."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã vượt Route 222, lấy TM Fling, đấu Volkner ở hải đăng, giành Huy hiệu Hải Đăng, lấy TM57 Charge Beam, nhận TM Waterfall của Jasmine, hoàn tất cả 8 huy hiệu."
+      },
+      {
+        "heading": "Mở khóa tiếp theo",
+        "text": "Đi tuyến bắc qua hệ hang động Victory Road tới Pokémon League — Elite Four và Champion Cynthia đang chờ."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/16-spear-pillar-sunyshore-volkner",
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/17-victory-road-pokemon-league",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Victory Road và Pokémon League",
+    "description": "Chiến qua Victory Road, đánh bại Elite Four và Champion Cynthia để trở thành Champion của Sinnoh.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đủ tám huy hiệu, vào Victory Road từ phía bắc Sunyshore qua Route 223. Vượt mê cung hang động, thách đấu Elite Four theo thứ tự — Aaron, Bertha, Flint và Lucian — rồi cuối cùng đối mặt Champion Cynthia."
+      },
+      {
+        "heading": "Route 223 và Victory Road",
+        "text": "Route 223 cần Surf và Waterfall để tới lối vào Victory Road — hang động dài với Pokémon hoang mạnh và vài huấn luyện viên. Tích trữ nhiều Thuốc, Thuốc Hồi Phục Toàn Phần và Thuốc Hồi Sinh trước khi vào; Elite Four sẽ thử thách mọi thứ."
+      },
+      {
+        "heading": "Thử thách cuối của Barry",
+        "text": "Tại lối vào Pokémon League, Barry thách đấu bạn lần cuối với đội mạnh nhất. Đánh bại cậu ấy để tiến lên — đây là trận đối thủ cuối cùng của cốt truyện."
+      },
+      {
+        "heading": "Elite Four",
+        "text": "Elite Four đánh theo thứ tự: Aaron (hệ Bọ), Bertha (hệ Đá), Flint (hệ Lửa) và Lucian (hệ Tâm Linh) — Lucian đặc biệt mạnh, nên hãy giữ chiêu khắc chế tốt nhất cho ông ấy. Mỗi người dùng đội sáu Pokémon đầy đủ; mang chiêu khắc chế mọi cặp hệ."
+      },
+      {
+        "heading": "Champion Cynthia",
+        "text": "Cynthia — Champion của Sinnoh và cô gái bạn gặp ở Eterna — chờ trong lâu đài với đội mạnh nhất khoảng cấp 66. Cô ấy là huấn luyện viên khó nhất game — riêng Garchomp của cô ấy cũng đòi hỏi chuẩn bị nghiêm túc. Dùng toàn đội, vật phẩm và chiến thuật. Chiến thắng nhận danh hiệu Champion và ghi tên bạn vào Đại Sảnh Danh Vọng."
+      },
+      {
+        "heading": "Sau phần kết",
+        "text": "Cốt truyện chính kết thúc ở đây. Trò chơi tiếp tục với Pokédex Quốc Gia, Ramanas Park, Battle Tower và nhiều trận đấu lại — sẽ trình bày ở chương sau."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã vượt Victory Road, thắng trận Barry ở League, đánh bại cả bốn Elite Four, đánh bại Cynthia, được ghi vào Đại Sảnh Danh Vọng."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/17-victory-road-pokemon-league",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shining-pearl",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Hậu Game: Pokédex Quốc Gia, Ramanas Park và hơn thế",
+    "description": "Hoàn thành Pokédex Quốc Gia, mở khóa Ramanas Park, Turnback Cave và Battle Tower, đồng thời đấu lại mọi phòng gym và Elite Four.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Sau Đại Sảnh Danh Vọng, trò chơi mở hoàn toàn: hoàn thành Pokédex Quốc Gia bằng cách gặp mọi Pokémon trong Pokédex Sinnoh, mở khóa Ramanas Park săn Legendary, khám phá Battle Zone và Turnback Cave tìm Giratina, và đối mặt vô số trận đấu lại."
+      },
+      {
+        "heading": "Pokédex Quốc Gia",
+        "text": "Pokédex Quốc Gia mở khóa khi bạn đã gặp (không nhất thiết bắt) mọi Pokémon trong Pokédex Sinnoh. Nó mở một số tính năng hậu game và khiến Grand Underground xuất hiện Pokémon hiếm hơn, gồm cả Pokémon khởi đầu các thế hệ trước."
+      },
+      {
+        "heading": "Ramanas Park",
+        "text": "Ramanas Park nằm ở cuối Route 221 và cần Pokédex Quốc Gia, danh hiệu Champion và bản cập nhật đầu tiên của game. Đến đó qua Đảo Mirage — tìm bằng Poké Radar, vào Pokémon Mansion và đi xuống công viên. Mảnh Kỳ Bí đào được trong Grand Underground đổi lấy Phiến Đá triệu hồi Legendary và Mythical Pokémon; Discovery Slate triệu hồi bộ ba Regi. Ở Shining Pearl, Legendary độc quyền phiên bản ở đây là Articuno, Zapdos, Moltres và Lugia."
+      },
+      {
+        "heading": "Turnback Cave — Giratina",
+        "text": "Khác với Diamond và Pearl gốc, Shining Pearl không có Distortion World: Giratina chỉ có hậu game, nằm sâu trong Turnback Cave ở cuối Đường Mầm phía đông Route 214. Hang là mê cung sương mù — dùng Defog, tìm ba phòng trụ trong khoảng 30 phòng, phòng ngay sau trụ thứ ba chứa Giratina."
+      },
+      {
+        "heading": "Battle Tower và Battle Zone",
+        "text": "Đi thuyền từ Thành phố Snowpoint tới Battle Zone/Fight Area. Battle Tower ở đó có các thử thách chiến đơn. Một ngư dân gần cổng Route 225 tặng Cần Câu Siêu Cấp; cần Pokédex Quốc Gia để đi tiếp tới Route 225."
+      },
+      {
+        "heading": "Grand Underground hậu game",
+        "text": "Grand Underground phong phú hơn sau League: mở khu hang mới, Pokémon hiếm xuất hiện, Diglett và Dugtrio để lại Glossy Stones, bạn có thể xây và trang trí Căn cứ Bí mật, và tính năng online cho phép ghé căn cứ người chơi khác. Mass Outbreak qua Poké Radar mang đến từng đợt nhiều cá thể một loài mỗi ngày."
+      },
+      {
+        "heading": "Đấu lại và Pokémon độc quyền",
+        "text": "Cả tám Gym Leader có đội đấu lại sáu Pokémon mạnh hơn, và Elite Four cùng Cynthia có hai bộ đội khó hơn. Barry có trận đấu lại tùy chọn ở Fight Area. Pokémon độc quyền phiên bản Shining Pearl cần săn gồm Glameow/Purugly, dòng Shieldon, Misdreavus/Mismagius và bộ ba chim Articuno, Zapdos, Moltres cùng Lugia — trao đổi với người chơi Brilliant Diamond để lấy phần còn lại."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Đã đặt mục tiêu Pokédex Quốc Gia, mở khóa Ramanas Park và kiếm Phiến Đá, giải Turnback Cave bắt Giratina, thử Battle Tower, lấy Cần Câu Siêu Cấp, đấu lại các trận. Người chơi hoàn thiện: hoàn thành Pokédex, thạo Siêu Cuộc Thi và trang trí Căn cứ Bí mật."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/brilliant-diamond-shining-pearl/18-after-the-hall-of-fame",
+      "https://www.serebii.net/brilliantdiamondshiningpearl/grandunderground.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Turnback_Cave",
+      "https://www.polygon.com/pokemon-brilliant-diamond-shining-pearl-guide/22783614/version-exclusives-list-dialga-palkia-legendary/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

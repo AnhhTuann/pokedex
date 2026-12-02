@@ -1,0 +1,194 @@
+[
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Peony, Max Lair và Freezington",
+    "description": "Đến Crown Tundra, thử Dynamax Adventures và nhận manh mối từ Peony.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Khi đã vào Wild Area và xử lý cuộc gặp Slowpoke tại Wedgehurst Station, đưa Crown Pass ở nhà ga này. Đi tàu đến Crown Tundra Station rồi gặp Peony và Peonia bên ngoài. Cốt truyện vẫn tiếp tục nếu bạn thua trận mở màn với Peony.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 1600,
+            "key": "crown-pass",
+            "label": "Crown Pass"
+          }
+        ]
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Theo họ đến Max Lair. Dynamax Adventures dùng Pokémon thuê. Chọn tuyến theo tương quan hệ và đổi Pokémon thuê nếu trận sau có lợi. Nếu đánh bại Pokémon huyền thoại cuối tuyến, Poké Ball ném ra sẽ bắt được nó. Mỗi lượt chỉ giữ được một Pokémon đã bắt."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Gặp Peony tại căn nhà ở Freezington để lấy các manh mối huyền thoại. Nhà vua, các người khổng lồ và bộ ba chim là ba cuộc điều tra riêng. Dùng manh mối tương ứng với điểm đến tiếp theo."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Calyrex và lựa chọn chiến mã",
+    "description": "Sửa tượng, trồng loại cà rốt phù hợp và đưa Calyrex gặp lại chiến mã.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Lấy Wooden Crown tại căn cứ của Peony và đặt lên tượng ở Freezington. Theo Calyrex sau sự kiện ở tượng rồi hỏi dân làng và thị trưởng theo yêu cầu của nó. Một dân làng đổi Carrot Seeds lấy tám Dynite Ore."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Trồng ở Snowslide Slope để có Iceroot Carrot và Glastrier, hoặc tại Old Cemetery để có Shaderoot Carrot và Spectrier. Cả hai phiên bản đều có lựa chọn này. Trở về Freezington khi chiến mã tấn công và đánh bại nó để lấy một túm bờm."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Theo hội thoại với Calyrex và thị trưởng để nhận Reins of Unity. Đặt cà rốt tại Crown Shrine rồi chuẩn bị bắt Calyrex khi đã cưỡi chiến mã. Hoàn thành tuyến Champion của game gốc nếu trò chơi chưa cho bắt. Báo lại manh mối đã hoàn thành cho Peony.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 1629,
+            "key": "reins-of-unity",
+            "label": "Reins of Unity"
+          },
+          {
+            "kind": "pokemon",
+            "id": 898,
+            "key": "calyrex",
+            "label": "Calyrex",
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Tàn tích và các người khổng lồ huyền thoại",
+    "description": "Mở bốn tàn tích và chọn giữa Regieleki và Regidrago.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Huýt sáo ở cửa Iron Ruins để gặp Registeel. Cho Pokémon đầu đội giữ Everstone để mở Rock Peak Ruins gặp Regirock. Đặt Cryogonal đầu đội để mở Iceberg Ruins gặp Regice. Trong mỗi tàn tích, thắp các ô sàn rồi tương tác với tượng.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 250,
+            "key": "everstone",
+            "label": "Everstone"
+          }
+        ]
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Đưa cả ba người khổng lồ đã bắt đến Split-Decision Ruins tại Three-Point Pass. Đi theo mẫu ô sàn của Regieleki hoặc Regidrago rồi đến tượng. Mỗi tệp lưu chỉ nhận được một trong hai tại tàn tích, ở cả hai phiên bản.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 894,
+            "key": "regieleki",
+            "label": "Regieleki",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 895,
+            "key": "regidrago",
+            "label": "Regidrago",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Khi giải xong manh mối, báo lại cho Peony. Để gặp Regigigas tùy chọn, đưa đủ năm Regi còn lại đến den không hoạt động ở Giant’s Bed rồi tương tác. Dùng trao đổi hoặc chuyển Pokémon để có thành viên còn thiếu."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Dyna Tree Hill và bộ ba chim lang thang",
+    "description": "Theo dấu ba chim Galar sau khi chúng tản ra.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Đi về phía nam đến Dyna Tree Hill ở Ballimere Lake và tiếp cận cây lớn. Sau đoạn phim, các chim bay tới những khu vực khác nhau. Chuẩn bị Poké Ball và Pokémon có thể làm yếu đối thủ huyền thoại trước khi đuổi theo."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Theo Galarian Articuno tại Crown Tundra và xác định con thật khi nó tạo bản sao. Dùng Rotom Bike đuổi Galarian Zapdos trong Wild Area. Tại Isle of Armor, đón đầu đường bay của Galarian Moltres."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Bắt cả ba và báo manh mối về bộ ba chim cho Peony. Chúng đều xuất hiện trong Sword và Shield, với các hệ khác dạng gốc."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Báo cáo cuối và hậu truyện Crown Tundra",
+    "description": "Kết thúc chuyến thám hiểm và quay lại Max Lair để săn thêm.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Sau khi báo ba manh mối, kiểm tra manh mối bị bỏ lại trong nhà Peony ở Freezington rồi mang tới cho ông tại Max Lair để mở cuộc săn Ultra Beast. Kiểm tra phiên bản áp dụng cho từng tuyến Dynamax Adventure. Có thể tham gia phòng do người chơi phiên bản kia mở để tiếp cận tuyến bản mình thiếu."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Khi khám phá tùy chọn, thu thập dấu chân cho Sonia để gặp Cobalion, Terrakion và Virizion. Đưa cả ba vào đội và nấu curry gần điểm có dấu trên đảo nhỏ ở Ballimere Lake để gặp Keldeo."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Kiểm tra Wyndon để tham gia Galarian Star Tournament sau khi xong cốt truyện game gốc và bản mở rộng. Theo dõi riêng các mốc báo cáo thám hiểm, cuộc săn tùy chọn và giải đấu."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

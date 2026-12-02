@@ -1,0 +1,550 @@
+[
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Khởi đầu tại Thị trấn Pallet",
+    "description": "Bắt đầu tại Thị trấn Pallet: gặp Giáo sư Oak, nhận Pikachu đồng hành và Pokédex, làm quen lối chơi bắt Pokémon kiểu Let's Go trước khi lên đường đến Viridian.",
+    "sections": [
+      {
+        "heading": "Một cuộc phiêu lưu mới ở Kanto",
+        "text": "Pokémon: Let's Go, Pikachu! đưa bạn trở lại Kanto với đồ họa hiện đại và lối bắt Pokémon giống Pokémon GO. Sau phần giới thiệu ngắn của Giáo sư Oak, bạn chọn ngoại hình và tên nhân vật, rồi gặp đối thủ — người sẽ nhận loài Pokémon đồng hành của phiên bản kia, tức một Eevee trong bản này. Pikachu đồng hành của bạn rất đặc biệt: nó luôn đậu trên vai bạn, không thể tiến hóa, lâu sau mới chịu vào Poké Ball, và sử dụng những chiêu thức riêng chỉ Pikachu đồng hành có."
+      },
+      {
+        "heading": "Những điều cơ bản ở Pallet",
+        "text": "Thị trấn Pallet chỉ có ba tòa nhà chính: nhà bạn ở phía tây, nhà đối thủ ở phía đông và Phòng thí nghiệm của Giáo sư Oak ở phía nam. Bụi cỏ cao chắn lối ra phía bắc dẫn đến Route 1, còn vùng nước phía nam nối với Route 21. Hãy lấy Town Map từ mẹ sau khi nhận Pokédex, và nhớ nhận Razz Berry mà Oak để lại — chúng giúp Pokémon hoang dễ bắt hơn."
+      },
+      {
+        "heading": "Gặp Giáo sư Oak",
+        "text": "Trong phòng thí nghiệm, giáo sư giải thích rằng nghiên cứu Pokédex ở Kanto cần sự giúp đỡ của bạn. Ông trao cho bạn Pikachu đồng hành và chính Pokédex, cùng một ít Poké Ball. Từ đây, Pokémon hoang được bắt bằng cách ném Poké Ball bằng cảm ứng chuyển động — bạn không thể làm suy yếu Pokémon hoang trong trận đấu như các thế hệ cũ; chỉ Trainer NPC mới chiến đấu theo lượt truyền thống. Bắt Pokémon chính là cách đội của bạn nhận kinh nghiệm."
+      },
+      {
+        "heading": "Những cú bắt đầu tiên và chăm sóc đồng hành",
+        "text": "Đi về phía bắc vào bụi cỏ của Route 1 và luyện ném Poké Ball bằng Joy-Con hoặc màn hình cảm ứng. Berry làm tăng tỉ lệ bắt, và Catch Combo — bắt liên tiếp cùng một loài mà không để nó chạy hay tắt máy — khiến Pokémon hiếm và Shiny dễ xuất hiện hơn. Bạn cũng có thể vuốt ve và cho Pikachu đồng hành ăn qua mục Partner Play trong menu, từ đó tăng dần mức độ thân mật."
+      },
+      {
+        "heading": "Danh sách kiểm tra trước khi rời Pallet",
+        "text": "Hãy chắc rằng Pikachu của bạn đạt khoảng cấp 5 trở lên, có ít nhất một chục Poké Ball dự phòng và đã đăng ký vài loài vào Pokédex. Điểm đến tiếp theo là Viridian City, đi bộ về phía bắc qua Route 1. Dọc đường, một Razz Berry ẩn gần đầu bắc của route là phần thưởng đáng lấy."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon:_Let%27s_Go,_Pikachu!_and_Let%27s_Go,_Eevee!/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Partner_Pok%C3%A9mon_(Let's_Go,_Pikachu!_and_Let%27s_Go,_Eevee!)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Route 1, Viridian City và Viridian Forest",
+    "description": "Vượt Route 1 đến Viridian City, giao Parcel của Giáo sư Oak, khám phá Viridian Forest phía tây và tích trữ vật phẩm trước khi tiến về Pewter.",
+    "sections": [
+      {
+        "heading": "Đi về phía bắc trên Route 1",
+        "text": "Route 1 là con đường quê yên bình từ Pallet Town đến Viridian City, rải rác bụi cỏ cao và những bậc chỉ đi một chiều. Pokémon hoang ở đây gồm các loài Gen I phổ biến như Rattata, Pidgey và Caterpie ở cấp thấp — lý tưởng để lấp đầy Pokédex và xây Catch Combo. Cứ ném Poké Ball thỏa thích; bạn bắt đầu với 50 quả. Để ý Razz Berry ẩn gần bụi cây ở cuối bắc route; Pikachu đồng hành đôi khi sẽ phản ứng khi ở gần vật phẩm ẩn."
+      },
+      {
+        "heading": "Viridian City",
+        "text": "Viridian City là thị trấn thực sự đầu tiên của Kanto, bao quanh bởi màu xanh. Hồi phục tại Pokémon Center và ghé Poké Mart — bạn cần mua Potion và Antidote sớm. Nhân viên ngoài Poké Mart đưa bạn Parcel của Giáo sư Oak để giao lại cho ông ở Pallet Town; giao xong nhận được một Potion. Lối ra phía bắc dẫn về Pewter City, lối tây vào Viridian Forest, còn đường tây bắc tiếp tục về phía Route 22 về sau."
+      },
+      {
+        "heading": "Viridian Forest",
+        "text": "Viridian Forest nằm phía tây Viridian City và là khu rừng rậm đầu tiên của game. Cỏ ở đây mạnh hơn Route 1 và đòi hỏi điều hướng cẩn thận qua các đường một chiều và vùng tối. Đây là nơi nhiều trainer lần đầu tiến hóa hoặc bắt loài mới. Tìm vật phẩm ẩn và giữ đội khỏe trước khi vào sâu — và nhớ rằng bạn có thể quay lại đây sau khi học Poké Flute, thứ gọi Pokémon ẩn ra khỏi cây."
+      },
+      {
+        "heading": "Những cuộc gặp độc quyền phiên bản bắt đầu",
+        "text": "Đây là Pokémon: Let's Go, Pikachu!, nên Pokémon hoang nghiêng về các loài độc quyền của phiên bản này — trong đó có Sandshrew, Oddish, Mankey, Growlithe, Grimer và Scyther, cùng các dạng Alolan của Sandshrew, Grimer và Muk. Ngược lại, các loài độc quyền của bản Eevee như Ekans, Vulpix, Meowth, Bellsprout, Koffing và Pinsir sẽ không xuất hiện trong cỏ của bạn. Muốn Pokédex hoàn chỉnh, hãy dự định trao đổi với người chơi bản Eevee sau này."
+      },
+      {
+        "heading": "Danh sách kiểm tra và điểm đến tiếp theo",
+        "text": "Trước khi rời Viridian, hãy hồi phục đội, mua Potion và Antidote, và cố có ít nhất sáu thành viên khỏe mạnh. Giao Parcel nếu chưa làm. Điểm đến chính tiếp theo là Pewter City ở phía bắc, nơi có Mt. Moon và Huy hiệu Gym đầu tiên. Các điểm phụ gồm vòng Viridian Forest phía tây và mọi vật phẩm ẩn mà Pikachu đồng hành phản ứng."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Mt. Moon, Pewter City và Gym của Brock",
+    "description": "Đi qua Viridian Forest đến Route 3 và Mt. Moon, tới Pewter City và giành Boulder Badge từ Brock.",
+    "sections": [
+      {
+        "heading": "Route 3 và lối ra Viridian Forest",
+        "text": "Từ Viridian City, Route 2 chạy về phía bắc và tây vào lòng Viridian Forest. Băng qua rừng đến lối ra phía bắc trên Route 3 — con đường đá dẫn tới Mt. Moon. Pokémon hoang dọc đoạn này gồm các loại Grass và Bug quen thuộc cùng Geodude và Zubat ở sâu hơn. Hãy lên cấp đội vào tầm mười mấy ở đây — Pokémon hoang trong Mt. Moon mạnh hơn hẳn những gì bạn từng gặp."
+      },
+      {
+        "heading": "Bên trong Mt. Moon",
+        "text": "Mt. Moon là hang động nhiều tầng chứa Pokémon hoang như Geodude, Zubat, Gastly và Paras. Không có câu đố chặn đường; cứ đi theo đường chính lên các tầng. Lục soát kỹ để tìm vật phẩm ẩn — tầng sâu nhất chứa những viên tiến hóa quý giá, trong đó có Moon Stone, một trong số ít đá không bán ở cửa hàng. Nếu đội yếu, hãy về Pokémon Center ở Pewter hoặc Cerulean trước khi đi tiếp."
+      },
+      {
+        "heading": "Pewter City",
+        "text": "Lối ra Mt. Moon đưa bạn tới Pewter City — thị trấn mỏ than yên tĩnh nổi tiếng với bảo tàng khoa học. Hồi phục tại Pokémon Center Pewter và ghé Poké Mart — nên mua Repel và Max Potion trước Gym đầu tiên. Bảo tàng Khoa học Pewter ở phía đông thành phố đáng ghé; các triển lãm thưởng vật phẩm cho trainer tò mò, và nó còn liên quan đến cốt truyện về sau."
+      },
+      {
+        "heading": "Pewter Gym: Brock",
+        "text": "Pewter Gym là sảnh đơn giản với hai lối: đường cao không gặp trainer, hoặc đường thấp qua hai Youngster. Brock yêu cầu bạn mang theo Pokémon hệ Grass hoặc Water để chứng minh đã sẵn sàng, dù đây chỉ là hình thức chứ không phải điều kiện trận đấu bắt buộc. Đội của ông xoay quanh Rock-types như Geodude và Onix, nên chiêu Water và Grass gây sát thương lớn. Vào trận ở khoảng cấp 12–15 và nhận Boulder Badge cùng TM01 Headbutt. Boulder Badge cho phép Pokémon được trao đổi tuân lệnh đến cấp 20."
+      },
+      {
+        "heading": "Huy hiệu mở khóa gì",
+        "text": "Có Boulder Badge, bạn có thể trao đổi với người chơi game khác và Pokémon trao đổi sẽ nghe lệnh đến cấp 20. Route 4 dẫn về phía bắc từ Pewter tới Cerulean City, nơi Misty và Cascade Badge đang chờ. Hoạt động phụ ở Pewter gồm quay lại bảo tàng và bắt các loài độc quyền phiên bản — nhớ dòng Growlithe và Grimer chỉ có ở bản này, nên bắt dư để trao đổi."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/pewter-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Route 4, Cerulean City và Gym của Misty",
+    "description": "Vượt Route 4 tới Cerulean City, đấu Misty giành Cascade Badge và biết rằng Cerulean Cave bị phong ấn cho tới khi bạn lên ngôi vô địch.",
+    "sections": [
+      {
+        "heading": "Route 4",
+        "text": "Route 4 nối Pewter City với Cerulean City qua vùng cao nguyên đá. Dự kiến gặp Geodude, Zubat và thỉnh thoảng Water-type gần các ao phía bắc. Đường đi có nhiều trainer rải rác, tiền thưởng cộng dồn nhanh. Lên cấp đội vào tầm mười mấy cuối trước khi tới thành phố — Gym Cerulean là thử thách thực sự đầu tiên của bạn."
+      },
+      {
+        "heading": "Cerulean City",
+        "text": "Cerulean City là thành phố ven biển với cảng và kênh đào phía tây. Hồi phục tại Pokémon Center và mua sắm — Gym của Misty nằm ngay phía đông thành phố. Khu cảng nối với Route 24 và 25, cuối cùng vòng về phía Route 5, còn Route 22 rẽ tây về phía Victory Road sau này. Một Potion ẩn gần lối ra phía bắc thành phố đáng kiểm tra mỗi ngày vì vài vật phẩm tái xuất hiện."
+      },
+      {
+        "heading": "Cerulean Gym: Misty",
+        "text": "Để vào Cerulean Gym bạn phải đưa ra một Pokémon cấp 15 trở lên — đồng hành hay thành viên đội nào cũng được. Gym là sảnh nước với các trận trainer dọc đường; bạn có thể bỏ qua vài trainer nếu muốn, nhưng kinh nghiệm của họ rất đáng giá. Đội Misty do Water-types như Psyduck và Starmie dẫn đầu, nên mang theo chiêu Electric hoặc Grass. Thắng trận nhận Cascade Badge và TM29 Scald; huy hiệu nâng mức tuân lệnh của Pokémon trao đổi lên 30."
+      },
+      {
+        "heading": "Lưu ý về Cerulean Cave",
+        "text": "Phía tây Cerulean City bạn có thể thấy lối vào Cerulean Cave — hầm ngục sâu nhất game và là nhà của Mewtwo — nhưng nó bị một Coach Trainer chặn cho tới khi bạn lên ngôi vô địch Pokémon League. Khu vực quanh đó vẫn đáng do thám sớm, vì Route 24 và 25 vòng lại về phía Vermilion. Đừng phí thời gian cố xông vào lúc này; hang động là điểm đến hậu game."
+      },
+      {
+        "heading": "Danh sách kiểm tra và điểm đến tiếp",
+        "text": "Đã có hai huy hiệu, nhắm cấp 20+ trước chặng tiếp. Từ Cerulean, đi nam lên Route 24 hoặc đông về Route 25 tới cảng, rồi tiếp tục Routes 5 và 6 về Vermilion City. Tại đó bạn sẽ lên tàu S.S. Anne và gặp Gym Leader tiếp theo, Lt. Surge. Hồi phục, mua Antidote cho các đoạn hang và đường hầm sắp tới, và lưu game."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/cerulean-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Vermilion City, tàu S.S. Anne và Lt. Surge",
+    "description": "Đi tàu tới Vermilion City trên S.S. Anne, học Chop Down từ thuyền trưởng và giành Thunder Badge từ Lt. Surge.",
+    "sections": [
+      {
+        "heading": "Routes 5 và 6",
+        "text": "Từ cảng Cerulean, Route 24 và 25 hội tụ về Route 5 — con đường dài về phía nam tới Vermilion City. Route 5 có đoạn nước và nhiều trận trainer; Route 6 chạy dọc bờ biển về phía đông trước khi tới cảng. Pokémon hoang ở đây gồm các loài mới như dòng Poliwag gần mặt nước và Magnemite trên Route 6. Giữ đội từ cấp 20 trở lên trước khi lên tàu."
+      },
+      {
+        "heading": "Vermilion City",
+        "text": "Vermilion City là cảng biển của Kanto, có bến tàu, Pokémon Center và chiếc S.S. Anne nổi tiếng neo đậu bên cạnh. Thành phố bị chặn bởi các khối đá ở nhiều nơi — đó là lý do bạn cần Chop Down, Secret Technique thay thế HM01 Cut của các game cũ. Nói chuyện với thuyền trưởng ở bến để sắp xếp lên tàu."
+      },
+      {
+        "heading": "Tàu S.S. Anne",
+        "text": "S.S. Anne là du thuyền bốn tầng kiêm hành lang trainer — mỗi khoang là một Trainer, nên mang đội đầy đủ và mua Potion trước khi lên tàu. Gần boong trên bạn gặp thuyền trưởng, người dạy bạn Chop Down sau hành trình qua các tầng tàu. Chop Down chặt cây nhỏ và bụi rậm chắn đường khắp Kanto; đây là một trong các Secret Technique thay thế Hidden Machine của game này."
+      },
+      {
+        "heading": "Vermilion Gym: Lt. Surge",
+        "text": "Vermilion Gym bị khóa cho tới khi bạn học Chop Down — bài học của thuyền trưởng là bắt buộc. Bên trong, Gym có câu đố nút bấm thùng rác: bạn phải bấm hai thùng đúng theo trình tự để mở đường; thử sai không tốn gì nên cứ thử. Đội Lt. Surge toàn Electric-types như Pikachu, Raichu và Electabuzz. Ground-type là khắc chế tốt nhất; nếu không, mang Pokémon trâu máu và vật phẩm hồi phục. Thắng nhận Thunder Badge và TM36 Thunderbolt, huy hiệu nâng tuân lệnh Pokémon trao đổi lên cấp 40."
+      },
+      {
+        "heading": "Tiếp theo là gì",
+        "text": "Với ba huy hiệu, cốt truyện rẽ nhánh: bạn có thể đi đông vào Route 11 tới Diglett's Cave và đường tới Lavender Town, hoặc khám phá thêm các khu vực phụ. Khu Vermilion cũng nối với các đường biển bạn sẽ cần sau này. Chop Down giờ mở đường tắt — đáng chú ý bụi rậm phía đông Pewter trên Route 2 và nhiều đường bị chặn khắp Kanto — nên hãy quay lại các khu vực cũ khi thuận tiện."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/vermillion-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Diglett's Cave, Rock Tunnel và Lavender Town",
+    "description": "Vượt Diglett's Cave và các đường hầm ngầm tới Rock Tunnel, đến Lavender Town và khám phá bí mật ma của Pokémon Tower.",
+    "sections": [
+      {
+        "heading": "Route 11 và Diglett's Cave",
+        "text": "Phía đông Vermilion City, Route 11 dẫn tới Diglett's Cave — đường hầm dài đầy Diglett và các dạng tiến hóa. Mang nhiều Antidote — Pokémon hoang trong hang thường gồm Poison-types. Hang có nhiều lối vào ra; đường chính nối Route 11 với đoạn đông của Route 2. Bắt Diglett ở đây cũng giúp lấp Pokédex."
+      },
+      {
+        "heading": "Route 2 phía đông và Bảo tàng Pewter",
+        "text": "Ra khỏi Diglett's Cave bạn quay lại gần Pewter City trên nửa đông của Route 2 — đoạn route dài nay mở đường tắt nhờ Chop Down. Bảo tàng Khoa học Pewter đáng ghé lần hai để lấy vật phẩm thưởng. Từ đây, Route 9 chạy nam và đông qua đồng cỏ về phía Route 10, đi qua vùng ngoại ô phía nam Pewter lần nữa."
+      },
+      {
+        "heading": "Route 10, Nhà máy Điện và Rock Tunnel",
+        "text": "Route 10 chia nam bắc quanh sườn nam Mt. Moon. Đoạn phía nam giấu Power Plant — nhà của chim huyền thoại Zapdos, gặp tĩnh ở cấp 50 và đánh rất mạnh; hãy để dành trận tùy chọn này cho khi đội mạnh hơn. Đoạn phía bắc dẫn vào Rock Tunnel — hang ngầm nối Route 10 với Lavender Town, có Onix và Machop hoang giữa đá."
+      },
+      {
+        "heading": "Lavender Town và Pokémon Tower",
+        "text": "Lavender Town nằm ở rìa bắc Kanto, nổi tiếng với Pokémon Tower và nghĩa trang. Vào Tower khi chưa có Silph Scope sẽ bị bóng ma đuổi ra khỏi tòa nhà — các bóng ma chưa thể chiến đấu. Một cụ già trong thành phố chỉ bạn đến hoạt động của Team Rocket ở Celadon City. Bản thân Tower, sau khi dọn sạch, có bóng ma Marowak và cuối cùng là Poké Flute từ Mr. Fuji."
+      },
+      {
+        "heading": "Hướng tới Celadon",
+        "text": "Vụ rượt đuổi bóng ma tiết lộ Team Rocket đã chiếm Game Corner ở Celadon City và đang đào bên dưới. Đi nam từ Lavender qua Route 8 tới Celadon City — thành phố lớn nhất vùng. Tại đó bạn sẽ xâm nhập Rocket Hideout, lấy lại Silph Scope và cuối cùng dọn sạch Pokémon Tower. Tích trữ Repel, vật phẩm hồi phục và Poké Ball trước chặng nhiều dungeon này."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Silph_Scope",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/celadon-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Celadon City và Rocket Hideout",
+    "description": "Khám phá Celadon City, xâm nhập Rocket Hideout trong Game Corner, đánh bại Giovanni để lấy Silph Scope và dọn sạch Pokémon Tower.",
+    "sections": [
+      {
+        "heading": "Celadon City",
+        "text": "Celadon City là thành phố lớn nhất Kanto, có Department Store, Game Corner, Pokémon Center và tòa nhà Silph Co. sừng sững phía trên. Hãy hồi phục và mua sắm thật nhiều — đây là trung tâm lớn bạn sẽ quay lại nhiều lần. Department Store bán các viên tiến hóa (Fire, Thunder và Water Stone trong số đó) cùng vật phẩm hữu ích khác; Moon Stone là ngoại lệ và chỉ có ở Mt. Moon. Đối thủ của bạn có thể xuất hiện ở đây để đánh một trận cốt truyện."
+      },
+      {
+        "heading": "Game Corner và Rocket Hideout",
+        "text": "Game Corner Celadon chiếm một tòa nhà với mê cung tầng hầm riêng. Sau sự kiện bóng ma Pokémon Tower, bạn biết Team Rocket đang hoạt động bên trong. Vào qua Game Corner và chiến đấu qua các tầng Rocket Hideout — gần như đường thẳng của Grunt dẫn xuống tầng hầm thứ tư, nơi Boss Giovanni chờ. Đội Giovanni mạnh cho giai đoạn này; hãy đến với khoảng cấp 25–30 và đội cân bằng."
+      },
+      {
+        "heading": "Lấy lại Silph Scope",
+        "text": "Đánh bại Giovanni ở tầng hầm sâu nhất của Rocket Hideout khiến hắn bỏ chạy và để lại Silph Scope — thiết bị hiện bóng ma Pokémon thành loài thật. Quay lại Pokémon Tower ở Lavender Town: với Silph Scope, bóng ma hiện rõ là dòng Gastly, Haunter và Gengar mà bạn có thể chiến đấu — và bắt — thay vì bị dịch chuyển về tầng một."
+      },
+      {
+        "heading": "Dọn sạch Pokémon Tower",
+        "text": "Leo Tower từng tầng, chiến đấu với Pokémon bóng ma khi Silph Scope đang bật. Gần đỉnh bạn đối mặt bóng ma Marowak chắn cầu thang — nó không thể chiến đấu, nhưng Silph Scope cho phép qua cutscene. Ở tầng bảy, Mr. Fuji chờ; ông thưởng lòng dũng cảm của bạn bằng Poké Flute, thứ gọi Pokémon ẩn ra khỏi cây ở những nơi như Viridian Forest."
+      },
+      {
+        "heading": "Celadon Gym: Erika",
+        "text": "Celadon Gym yêu cầu bạn đưa ra một Pokémon 'dễ thương' để vào — Pikachu đồng hành của bạn đủ điều kiện. Bên trong là mê cung hàng rào quanh co và các trận trainer, và bạn sẽ cần Chop Down để dọn bụi rậm bên trong. Đội Erika là Grass-types như Tangela và Vileplume; chiêu Fire, Ice và Flying rất hiệu quả. Thắng nhận Rainbow Badge và TM53 Mega Drain, huy hiệu nâng tuân lệnh Pokémon trao đổi lên cấp 50."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Silph_Scope",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/saffron-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Saffron City và Silph Co.",
+    "description": "Đột kích tòa nhà Silph Co. cùng Blue, Trace và đối thủ, đánh bại trùm Team Rocket Giovanni và nhận Master Ball.",
+    "sections": [
+      {
+        "heading": "Saffron City",
+        "text": "Saffron City là thành phố trung tâm Kanto, bị tòa nhà trụ sở Silph Co. mười một tầng chi phối. Team Rocket đã chiếm tòa nhà, và các thang máy warp-panel khiến việc điều hướng cố tình rối — bạn sẽ bị dịch chuyển lung tung nếu không tính đường cẩn thận. Thành phố có Pokémon Center, Poké Mart và Saffron Gym — gym này đóng băng cho tới khi Silph Co. được giải phóng."
+      },
+      {
+        "heading": "Xâm nhập Silph Co.",
+        "text": "Đối thủ của bạn và cảnh sát Trace xuất hiện ở lối vào Silph Co. cùng Blue, người thách đấu bạn trước. Kế hoạch: bạn, đối thủ và Trace chia nhau đi tìm Giovanni trong khi Blue tìm hắn ở nơi khác. Dự kiến chiến đấu với Rocket Grunt, Sisters và Admins ở mỗi tầng — tầng trên có đội mạnh hơn, nên giữ đội khỏe và đầy vật phẩm hồi phục."
+      },
+      {
+        "heading": "Đường lên tầng cao nhất",
+        "text": "Warp panel của Silph Co. nối các tầng ngẫu nhiên, nên hãy theo chỉ dẫn của NPC và mạch cốt truyện thay vì cố tắt. Bạn sẽ gặp Jessie và James, và cuối cùng tới tầng cao nhất nơi văn phòng chủ tịch Silph Co. đặt — chính Giovanni trấn giữ tầng này với đội mạnh nhất của hắn. Đánh bại hắn và tòa nhà là của bạn; đây là cao trào tương đương Rocket Hideout của game."
+      },
+      {
+        "heading": "Master Ball",
+        "text": "Sau khi Giovanni ngã, nói chuyện với chủ tịch Silph Co. — ông thưởng bạn Master Ball, Poké Ball bắt trúng mọi Pokémon không trượt. Đây là Master Ball duy nhất nhận được trong cốt truyện và là chìa khóa để bắt legend và Mewtwo đáng tin sau này. Nếu mất nó, có vài cơ hội hiếm tìm thêm sâu trong Cerulean Cave hậu game."
+      },
+      {
+        "heading": "Saffron Gym: Sabrina",
+        "text": "Khi Silph Co. được giải phóng, Saffron Gym mở cửa. Đội Psychic của Sabrina là trận Gym khó nhất từ trước tới giờ — chiêu Ghost, Dark và Bug hiệu quả, và Calm Mind có thể tăng sức quét của cô, nên hãy tính kế. Các ô sàn Psychic warp bạn giữa các phòng khi leo lên đỉnh. Thắng nhận Marsh Badge và TM33 Calm Mind; huy hiệu nâng tuân lệnh Pokémon trao đổi lên cấp 60."
+      }
+    ],
+    "references": [
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/saffron-city-gym/",
+      "https://gamefaqs.gamespot.com/switch/240024-pokemon-lets-go-eevee/faqs/76631/silph-co"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Fuchsia City và Gym của Koga",
+    "description": "Đi về phía nam qua Routes 12-18 tới Fuchsia City, tận dụng chuyển giao GO Park mới và giành Soul Badge — yêu cầu trước là 50 Pokémon đã đăng ký.",
+    "sections": [
+      {
+        "heading": "Routes 12 đến 18",
+        "text": "Từ Saffron, Route 16 chạy nam về phía Fuchsia City qua đồng cỏ nhấp nhô. Routes 12–15 rẽ ra phía biển và nối với Route 18 dẫn vào Fuchsia. Vùng này giới thiệu loài hoang nâng cao hơn và trận trainer mạnh hơn — nhắm cấp 30+ trước khi xuyên qua. Route 17 cũng là nơi có một số encounter cốt truyện và Pokémon Center, nên hãy lên kế hoạch điểm hồi phục."
+      },
+      {
+        "heading": "GO Park mở khóa",
+        "text": "Đến Fuchsia City mở khóa GO Park — tính năng Let's Go cho phép chuyển Pokémon từ Pokémon GO vào các công viên theo hệ để bắt. Đây là đường hoàn thành Pokédex Kanto không cần trao đổi, đồng thời là cách Meltan và Melmetal vào game — Melmetal chỉ tiến hóa trong Pokémon GO trước khi chuyển. Nếu chơi Pokémon GO, hãy tích trữ loài Kanto trước khi tới."
+      },
+      {
+        "heading": "Fuchsia City",
+        "text": "Fuchsia City là thị trấn nghỉ dưỡng ven biển với Pokémon Center và các điểm vui chơi. Thành phố nối bắc với Route 18 và đông với Routes 12–15. Hãy hồi phục ở đây trước Gym — điều kiện vào Koga khác thường và có thể bắt bạn quay lại nếu Pokédex chưa đủ."
+      },
+      {
+        "heading": "Fuchsia Gym: Koga",
+        "text": "Gym của Koga yêu cầu ít nhất 50 loài khác nhau đã đăng ký trong Pokédex trước khi vào — không nhất thiết phải bắt, chỉ cần đăng ký. Nếu thiếu, quay lại các route cũ hoặc dùng chuyển giao GO Park. Bên trong, Gym là mê cung tường vô hình và khói che giấu đường đi; nhìn vệt mờ trong sương để định hướng. Đội Koga là Poison-types như Weezing và Muk — chiêu Ground và Psychic rất tốt. Thắng nhận Soul Badge và TM27 Toxic; tuân lệnh Pokémon trao đổi lên cấp 70."
+      },
+      {
+        "heading": "Danh sách kiểm tra trước Cinnabar",
+        "text": "Với năm huy hiệu, chỉ còn Blaine và Giovanni. Đi đông từ Fuchsia dọc các route ven biển tới Cinnabar Island — bạn sẽ qua Sea Routes và cuối cùng tới bến đảo. Tích trữ Max Repel, hồi phục đội đầy và đảm bảo số Pokédex đủ để điều kiện của Koga vẫn thỏa mãn. Cinnabar chứa gym lửa của Blaine và màn kết của hành trình huy hiệu Kanto."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/letsgopikachueevee/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_availability_(Let's_Go,_Pikachu!_and_Let%27s_Go,_Eevee!)",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/fuchsia-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Power Plant, Seafoam Islands và Cinnabar",
+    "description": "Săn Zapdos tại Power Plant, dũng cảm qua Seafoam Islands tìm Articuno và tới Cinnabar Island giành Volcano Badge.",
+    "sections": [
+      {
+        "heading": "Power Plant và Zapdos",
+        "text": "Power Plant nằm phía nam Route 10, phía tây Cerulean. Bên trong, chim huyền thoại Zapdos chờ ở cấp 50 — trận đấu nghiêm túc cho giai đoạn này. Zapdos dùng Electric và Fighting coverage mạnh; Ground-type miễn nhiễm STAB Electric của nó và chịu ít chiêu khác, trong khi Ice và Rock bào mòn nó. Phải đánh bại trong trận trước (legend phải thua trong battle mới được ném Poké Ball), rồi bắt bằng Ultra Ball và Razz Berry — hoặc giữ Master Ball nếu thích."
+      },
+      {
+        "heading": "Sea Routes và Seafoam Islands",
+        "text": "Để tới Cinnabar Island bạn đi tàu qua Sea Routes 19 và 20, xuất phát từ cảng Fuchsia City. Seafoam Islands nằm dọc đường — cụm hang động băng giá nơi chim huyền thoại Articuno chờ ở cấp 50. Mang attacker Electric hoặc Rock mạnh; hệ Ice của Articuno yếu trước hai hệ đó. Hang Seafoam cũng có encounter hoang mạnh và bố cục khó hiểu, nên ghi nhớ đường đi và giữ vật phẩm đầy đủ."
+      },
+      {
+        "heading": "Route 21 và Cinnabar Island",
+        "text": "Route 21 là đường thủy nối phía nam Pallet Town với biển phía đông — trong game này nó là một phần mạng lưới đường biển dẫn tới Cinnabar. Cinnabar Island là đảo núi lửa nhỏ với Pokémon Center, Poké Mart và Pokémon Mansion. Mansion có encounter bóng ma gắn với cốt truyện Silph Scope — khám phá để lấy vật phẩm và một Pokémon bóng ma đáng chú ý."
+      },
+      {
+        "heading": "Cinnabar Gym: Blaine",
+        "text": "Gym của Blaine là câu đố, không phải chuỗi trận: trả lời đúng câu hỏi trivia hệ Fire của ông để tiến; trả lời sai kích hoạt trận trainer, và sau năm câu bạn đối mặt Blaine. Đội ông toàn Fire-types quanh cấp 47–48 — chiêu Water, Ground và Rock là thiết yếu. Để vào khu gym bạn cần chìa khóa tìm thấy trong Pokémon Mansion, nên đừng bỏ qua mansion. Thắng nhận Volcano Badge và TM46 Fire Blast; tuân lệnh Pokémon trao đổi lên cấp 80."
+      },
+      {
+        "heading": "Sau Blaine",
+        "text": "Với bảy huy hiệu, huy hiệu cuối — Viridian Gym của Giovanni — mở khóa. Blue cũng xuất hiện sau khi đánh bại Blaine để giải thích Mega Evolution và trao Key Stone cùng Mega Stone cho Venusaur, Charizard (X và Y) và Blastoise. Đây là cú hích sức mạnh của game: Mega Evolution cho phép tiến hóa tạm thời Pokémon tương thích một lần mỗi trận, miễn là bạn có Mega Stone tương ứng trong Túi. Quay lại Viridian City lấy huy hiệu cuối."
+      }
+    ],
+    "references": [
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/cinnabar-island-gym/",
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Viridian City Gym — Huy hiệu cuối của Giovanni",
+    "description": "Quay lại Viridian City nơi Blue đã tiếp quản Gym, đánh bại trùm Team Rocket Giovanni lấy Earth Badge và mở khóa Pokémon League.",
+    "sections": [
+      {
+        "heading": "Viridian Gym đổi chủ",
+        "text": "Sau Cinnabar, gym của Viridian City — lâu nay bị Team Rocket kiểm soát — mở lại dưới sự dẫn dắt của Blue. Gym đóng băng cho tới khi bạn có đủ bảy huy hiệu kia, nên đến sớm sẽ không vào được. Khi đủ điều kiện, vào và chiến đấu qua đội Blue như trận cốt truyện; ông giờ là trainer đáng kính chứ không phải phản diện, đội khá mạnh — đến với khoảng cấp 45+."
+      },
+      {
+        "heading": "Giovanni phục kích",
+        "text": "Sau trận của Blue, chính Giovanni xông vào gym sau khi lần ra bạn. Đây là trận boss đúng nghĩa của hắn — mạnh hơn đội Rocket Hideout và diễn ra ở cao trào hành trình huy hiệu. Đội hắn nặng Ground-type, có thể dùng Water, Grass, Ice hoặc Flying; coi chừng chiêu coverage trừng phạt lead của bạn. Đây là trận cốt truyện bắt buộc cuối cùng trước League."
+      },
+      {
+        "heading": "Earth Badge",
+        "text": "Đánh bại Giovanni nhận Earth Badge và TM41 Earthquake, hoàn tất bộ huy hiệu. Mọi Pokémon trao đổi giờ tuân lệnh đến cấp 90 — gần như xóa mọi vấn đề obedience cho phần còn lại của game. Quan trọng hơn, cổng Pokémon League ở Indigo Plateau mở — Route 22 nay dẫn tới Victory Road."
+      },
+      {
+        "heading": "Mega Evolution mở khóa",
+        "text": "Món quà Key Stone và Mega Stone starter của Blue nghĩa là bạn có thể Mega Evolve Charizard, Venusaur và Blastoise một lần mỗi trận bằng nút Mega Evolution thay cho nước đi. Các Mega Stone khác (Beedrillite, Pidgeotite, Alakazite, Slowbronite, Gengarite, Kangaskhanite, Pinsirite, Gyaradosite, Aerodactylite) được Stone Salesman ở Indigo Plateau bán sau khi bạn hạ Elite Four, còn Mewtwonite X/Y đến từ Green hậu game. Hãy lên kế hoạch đội theo những Pokémon bạn có thể mega evolve."
+      },
+      {
+        "heading": "Chuẩn bị cho League",
+        "text": "Trước Victory Road hãy cày cấp — Elite Four đánh rất đau và đội bạn nên đạt cấp 50+. Mua Max Potion, Revive, Full Restore và thật nhiều Ultra Ball. Bắt Moltres trên Victory Road nếu chưa (đó là encounter tĩnh trước Elite Four), và cân nhắc bắt các chim huyền thoại nếu bạn bỏ qua Power Plant hoặc Seafoam. Route 22 và 23 nối Cerulean với Indigo Plateau qua Victory Road."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/lets-go-pikachu-eevee/gyms-and-elite-four/",
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/viridian-city-gym/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Victory Road và Pokémon League",
+    "description": "Chiến đấu xuyên Victory Road, bắt Moltres, thách thức Elite Four tại Indigo Plateau và lên ngôi vô địch Kanto.",
+    "sections": [
+      {
+        "heading": "Route 22, Route 23 và Victory Road",
+        "text": "Từ Cerulean City, Route 22 chạy bắc và Route 23 tiếp tục tới Victory Road — hệ thống hang động dài canh giữ Indigo Plateau. Victory Road là dungeon bắt buộc khó nhất Kanto — Pokémon hoang đạt cấp cao và trainer dày đặc. Mang Max Repel, kho vật phẩm hồi phục lớn và đội cân bằng; đội tầm cấp 50 là thoải mái. Lục các phòng phụ tìm vật phẩm và spawn hiếm."
+      },
+      {
+        "heading": "Moltres trên Victory Road",
+        "text": "Giữa Victory Road bạn gặp Moltres — chim huyền thoại thứ ba — chờ ở cấp 50. Đây là encounter cốt truyện gần như bắt buộc — đánh bại trong trận rồi bắt. Moltres yếu trước Water, Electric và Rock; hệ Fire/Flying khiến Ice là câu trả lời phòng thủ tốt. Nếu đã bắt Zapdos và Articuno, bộ ba chim huyền thoại đã hoàn tất."
+      },
+      {
+        "heading": "Elite Four",
+        "text": "Indigo Plateau là nhà Pokémon League: bốn trận liên tiếp gặp Lorelei (Water/Ice), Bruno (Fighting), Agatha (Ghost/Poison) và Lance (Dragon) không hồi phục giữa chừng — Pokémon Center bên trong chỉ hồi trước chuỗi, không giữa các thành viên. Đây là lúc Mega Evolution và đội dự bị sâu phát huy. Mang ít nhất sáu Pokémon khả dụng, mua Full Restore và nhớ rằng coverage hệ trên toàn đội quan trọng hơn cấp thô. Dự kiến Pokémon ace của họ ở tầm cấp 50 mấy."
+      },
+      {
+        "heading": "Nhà vô địch: đối thủ của bạn",
+        "text": "Sau Elite Four bạn đối mặt đối thủ — trận boss cuối game. Đội đối thủ phản ánh roster Kanto cân bằng ở cấp vô địch. Thắng và bạn lên ngôi Vô địch Pokémon League Kanto, xem đoạn kết và lễ Hall of Fame."
+      },
+      {
+        "heading": "Danh hiệu mở khóa gì",
+        "text": "Lên ngôi vô địch mở hậu game: lối vào Cerulean Cave thông, Master Trainer xuất hiện khắp Kanto, Pokémon biết bay (Charizard, Aerodactyl, Dragonite) có thể chở bạn vượt chướng ngại, và các chim huyền thoại có thể spawn như encounter bay hiếm. Bạn cũng có thể đấu Gym Leader mỗi ngày một lần, và Stone Salesman ở Indigo Plateau bán thêm Mega Stone."
+      }
+    ],
+    "references": [
+      "https://www.pokeballinsider.com/pokemon-lets-go-pikachu-lets-go-eevee-walkthrough/post-game/",
+      "https://www.pokemon-france.com/en/guides/lets-go-pikachu-eevee/walkthrough-summary/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Cerulean Cave — Mewtwo và Green",
+    "description": "Vào Cerulean Cave với tư cách nhà vô địch, đánh bại Mewtwo và đối mặt cô gái bí ẩn Green muốn chiếm nó.",
+    "sections": [
+      {
+        "heading": "Tới hang động",
+        "text": "Cerulean Cave nằm phía tây Cerulean City, tới được bằng Sea Skim qua kênh đào hoặc bay qua bằng Charizard, Aerodactyl hay Dragonite sau khi lên ngôi vô địch. Coach Trainer từng chặn lối vào trước chức vô địch giờ né sang — bạn có thể đấu hắn lấy TM60 Megahorn nếu muốn. Bên trong, hang sâu xuống nhiều tầng đá với Pokémon hoang gồm Chansey, Snorlax và dòng Psyduck; đây cũng là điểm cày tốt nhất game."
+      },
+      {
+        "heading": "Bên trong Cerulean Cave",
+        "text": "Khám phá các tầng trên tìm vật phẩm — các điểm lấp lánh tầng hai thỉnh thoảng cho Master Ball hiếm, nên kiểm tra mỗi lần ghé. Hóa thạch ẩn trong hang có thể mang đi hồi sinh thành Aerodactyl, Kabutops hoặc Omastar. Càng sâu Pokémon hoang càng mạnh; cấp 60+ là thoải mái. Mua Ultra Ball, Max Lure (tăng tỉ lệ spawn) và vật phẩm trị trạng thái trước khi tiến về tầng sâu nhất."
+      },
+      {
+        "heading": "Mewtwo",
+        "text": "Ở đáy hang chờ Mewtwo — Pokémon hoang mạnh nhất game ở cấp 70. STAB Psychic của nó sát thương khủng khiếp — mang Dark-types (Alolan Persian hoặc Alolan Muk miễn nhiễm Psychic) hoặc attacker Bug/Ghost, và coi chừng Recover cùng chiêu coverage mạnh. Legend phải bị đánh bại trong trận trước khi được ném Poké Ball, nên hãy đến với trận đấu dài. Sau khi hạ, làm suy yếu rồi ném Master Ball — hoặc Ultra Ball với berry nếu muốn thử thách."
+      },
+      {
+        "heading": "Green can thiệp",
+        "text": "Sau khi bạn đánh bại Mewtwo, một cô gái bí ẩn tên Green xuất hiện đòi nó — cô đấu bạn để giành Pokémon. Đánh bại đội cô ấy và cô rời đi; sau đó bạn có thể đấu cô ấy lại ở Cerulean Cave để lấy Mega Stone của cô — Mewtwonite X và Mewtwonite Y — cho phép Mega Evolve Mewtwo thành hai dạng. Cô ấy là một trong những nhân vật hậu game đáng nhớ nhất của game."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Trước khi rời Cerulean Cave: bắt Mewtwo (khuyên dùng Master Ball), kiểm tra điểm lấp lánh tìm thêm Master Ball, nhặt hóa thạch, và đánh bại Green để lấy Mega Stone Mewtwo. Rồi đi ra ngoài — Routes 24/25 và kênh đào tạo lối thoát gọn. Ưu tiên tiếp theo là Master Trainer rải khắp Kanto và lấp đầy Pokédex."
+      }
+    ],
+    "references": [
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee",
+      "https://www.gamerguides.com/pokemon-lets-go-pikachu-and-lets-go-eevee/guide/postgame/walkthrough/cerulean-cave"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Hậu game — Master Trainer, Bay và GO Park",
+    "description": "Săn 153 Master Trainer, bay bằng Charizard/Aerodactyl/Dragonite tới spawn trên trời và dùng GO Park để hoàn thành Pokédex.",
+    "sections": [
+      {
+        "heading": "Master Trainer",
+        "text": "Sau khi lên ngôi vô địch, Master Trainer xuất hiện khắp Kanto — một tập hợp khổng lồ gồm 153 Trainer chuyên biệt, gần như mỗi loài một người, kể cả Meltan và Melmetal. Mỗi người được đánh dấu bằng icon loài Pokémon ưa thích và chiến đấu đơn với một Pokémon cực mạnh, buộc bạn chỉ được dùng Pokémon cùng loài và cấm dùng vật phẩm hồi phục. Pokémon ace của họ đạt tầm cấp 70 mấy trở lên, khiến đây là trận trainer khó nhất game; hãy cày bench sâu các loài chuyên biệt và chuẩn bị một cuộc săn hoàn thành rất dài."
+      },
+      {
+        "heading": "Pokémon biết bay",
+        "text": "Khi Charizard, Aerodactyl hoặc Dragonite ở trong đội (ngoài Poké Ball), bạn có thể bay cao trên Kanto, vượt hàng rào, trainer và chướng ngại thấp — dù cổng thành vẫn chặn. Bay cũng mở bầu trời thành vùng encounter: spawn bay hiếm gồm Charizard, Dragonite và — nếu bạn đã bắt chim legend ở vị trí tĩnh — Articuno, Zapdos và Moltres ở tỉ lệ cực thấp. Đây là cách duy nhất gặp lại các chim đó như Pokémon hoang bắt được hậu game."
+      },
+      {
+        "heading": "GO Park",
+        "text": "GO Park, mở ở Fuchsia City, là nơi Pokémon chuyển từ Pokémon GO tới trong các công viên theo hệ. Dùng nó để bắt bất kỳ loài Kanto nào trong 150 loài bạn còn thiếu — kể cả độc quyền phiên bản — và để có Meltan và Melmetal (Melmetal phải tiến hóa trong Pokémon GO trước). Hãy tính kho Pokémon GO trước khi chuyển; khi vào GO Park, Pokémon bắt như encounter hoang bình thường."
+      },
+      {
+        "heading": "Đấu lại Gym mỗi ngày",
+        "text": "Cả tám Gym Leader giờ cho phép một trận tái đấu mỗi ngày với đội mạnh hơn quanh cấp 56–57, cộng thêm đối thủ và NPC khác cũng có thể tái đấu. Đây là nguồn kinh nghiệm và tiền tuyệt vời để cày nhân vật phụ hoặc thử đội. Viridian Gym giờ do Blue dẫn dắt sau khi Giovanni ngã."
+      },
+      {
+        "heading": "Độc quyền phiên bản và trao đổi",
+        "text": "Loài độc quyền hoang của phiên bản bạn — Sandshrew, Sandslash, Oddish, Gloom, Vileplume, Mankey, Primeape, Growlithe, Arcanine, Grimer, Muk và Scyther, cùng dạng Alolan của Sandshrew/Sandslash/Grimer/Muk — không thể có trong bản Eevee. Để hoàn thành Pokédex một game bạn sẽ cần chuyển giao GO Park hoặc trao đổi với người chơi bản Eevee. Nhớ rằng một Persian duy nhất có thể nhận qua NPC ngay trong bản này, còn một Arcanine duy nhất là phần thưởng tương đương ở bản Eevee."
+      }
+    ],
+    "references": [
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee",
+      "https://www.gamerguides.com/pokemon-lets-go-pikachu-and-eevee/guide/postgame/walkthrough/taking-flight",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_availability_(Let's_Go,_Pikachu!_and_Let%27s_Go,_Eevee!)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Mew, Meltan và Hoàn thành Pokédex",
+    "description": "Nhận Mew qua Poké Ball Plus, hoàn tất Meltan/Melmetal qua GO Park và khép lại Pokédex Kanto.",
+    "sections": [
+      {
+        "heading": "Mew qua Poké Ball Plus",
+        "text": "Cách duy nhất có Mew trong Let's Go là qua phụ kiện Poké Ball Plus. Sau khi đã đấu đối thủ ít nhất một lần, dùng Poké Ball Plus làm tay cầm, mở mục Communicate trong menu, chọn Mystery Gifts rồi 'Get with a Poké Ball Plus' khi có kết nối internet. Bạn nhận Mew cấp 1 — nhưng chỉ một lần cho mỗi Poké Ball Plus và mỗi file save, nên đừng xóa save sau đó."
+      },
+      {
+        "heading": "Meltan và Melmetal",
+        "text": "Meltan và Melmetal là các Mythical còn lại của Let's Go. Meltan có thể chuyển từ Pokémon GO qua GO Park; Melmetal phải tiến hóa trong Pokémon GO trước khi chuyển vì nó không tiến hóa trong Let's Go. Hãy tích trữ Meltan trong tài khoản GO (qua special research hoặc sự kiện) trước khi chuyển. Khi vào GO Park, bắt chúng như Pokémon thường."
+      },
+      {
+        "heading": "Hoàn thành Pokédex",
+        "text": "Game chứa 150 loài Kanto đầu tiên cùng 18 dạng Alolan và 15 Mega Evolution. Với độc quyền hai phiên bản, chuyển giao GO Park và trao đổi, mọi loài đều có thể có. Theo dõi mục còn thiếu trong danh sách hoàn thành Pokédex; GO Park phủ hầu hết khoảng trống, còn 4 dòng tiến hóa qua trao đổi (Kadabra, Machoke, Graveler, Haunter) cần bạn trao đổi hoặc chuyển từ GO để tiến hóa — bạn có thể trao đổi lại sau nếu muốn giữ Pokémon đó."
+      },
+      {
+        "heading": "Nhắc lại về đá tiến hóa",
+        "text": "Eevee và Pikachu đều cần đá tiến hóa — và Pikachu đồng hành sẽ không bao giờ tiến hóa, nên chỉ bản bắt hoang mới tính. Đá tiến hóa bán ở Celadon Department Store trừ Moon Stone, chỉ tìm thấy ở tầng sâu nhất Mt. Moon. Vulpix, Growlithe và Eevee dùng Fire Stone; Pikachu và Eevee dùng Thunder Stone; Poliwhirl, Shellder và Staryu dùng Water Stone."
+      },
+      {
+        "heading": "Danh sách kiểm tra cuối",
+        "text": "Trước khi coi như hoàn thành Kanto: đạt chức vô địch, bắt Mewtwo, đánh bại Green lấy Mewtwonite X/Y, Master Trainer bị hạ khắp Kanto, GO Park đã nạp và sử dụng, Mew đã chuyển qua Poké Ball Plus nếu bạn có, Pokédex đẩy xa nhất phiên bản cho phép, và đội yêu thích được cày cấp cho các trận Gym tái đấu hằng ngày. Let's Go thưởng cho người hoàn thành — spawn trên trời và tái đấu Master Trainer là bất tận."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/42583",
+      "https://www.pokemon.com/us/features/postgame-adventures-in-pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_availability_(Let's_Go,_Pikachu!_and_Let%27s_Go,_Eevee!)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "lets-go-pikachu",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Secret Technique, Vật phẩm ẩn và Vòng hậu game",
+    "description": "Làm chủ các Secret Technique, vật phẩm ẩn và hệ thống hậu game hoàn thiện trải nghiệm Let's Go.",
+    "sections": [
+      {
+        "heading": "Secret Technique thay Hidden Machine",
+        "text": "Let's Go thay mọi HM bằng Secret Technique do NPC dạy — chúng không chiếm ô chiêu thức. Ví dụ đã xác nhận gồm Sea Skim để đi trên mặt nước, Poké Flute gọi Pokémon ẩn khỏi cây (nhận từ Mr. Fuji đỉnh Pokémon Tower) và Chop Down chặt bụi rậm (học trên S.S. Anne). Các technique khác được trao qua cốt truyện và mở những khu vực như phòng tối Pokémon Tower và câu đố tảng đá, nên hãy quay lại địa điểm cũ mỗi khi học được thứ mới và chú ý lời NPC."
+      },
+      {
+        "heading": "Vật phẩm ẩn và phản ứng đồng hành",
+        "text": "Pikachu đồng hành phản ứng khi ở gần vật phẩm ẩn — nó sẽ ngẩng lên, chỉ hướng hoặc biểu lộ khác báo có gì chôn dưới đất. Vật phẩm hay tái xuất hiện gồm Potion, Razz Berry, Pretty Wing và Max Lure. Kiểm tra điểm lấp lánh trong Cerulean Cave để tìm Master Ball hiếm. Thói quen quan sát hoạt ảnh nhàn rỗi của đồng hành sẽ được đền đáp khắp Kanto."
+      },
+      {
+        "heading": "Catch Combo và săn Shiny",
+        "text": "Hệ Catch Combo thưởng cho việc bắt liên tiếp cùng một loài — combo càng cao, Pokémon hoang mạnh, hiếm và Shiny càng dễ xuất hiện. Để săn Shiny, chọn route có spawn phổ biến (Pidgey hoặc Rattata trên Route 1 là kinh điển), dùng Max Lure và giữ combo bằng cách không để Pokémon chạy hay tắt game. Tỉ lệ Shiny vẫn thấp, nhưng combo khiến việc này khả thi hơn nhiều so với ném bừa."
+      },
+      {
+        "heading": "Trao đổi và độc quyền phiên bản nhắc lại",
+        "text": "Trao đổi trong Let's Go dùng tính năng link/local chuẩn và là cách dự định để có độc quyền phiên bản nếu bạn bỏ qua GO Park. Độc quyền bản Pikachu gồm dòng Sandshrew, Oddish, Mankey, Growlithe, Grimer và Scyther cùng các biến thể Alolan; độc quyền bản Eevee gồm dòng Ekans, Vulpix, Meowth, Bellsprout, Koffing và Pinsir cùng dạng Alolan. Pokémon tiến hóa qua trao đổi như Kadabra có thể trao đổi để tiến hóa rồi trao đổi lại."
+      },
+      {
+        "heading": "Vòng hậu game",
+        "text": "Let's Go không có New Game+ truyền thống — vòng hoàn thành của bạn chính là nội dung hậu game: tái đấu Gym hằng ngày, trận Master Trainer, chuyển giao GO Park, spawn trên trời và hoàn thành Pokédex. Nếu đã xong hết, cân nhắc chơi lại bản Eevee để có độc quyền và đồng hành khác, hoặc dùng Pokémon HOME để quản lý bộ sưu tập qua các game."
+      }
+    ],
+    "references": [
+      "https://pokemon.fandom.com/wiki/Pok%C3%A9mon:_Let%27s_Go,_Pikachu!_and_Pok%C3%A9mon:_Let%27s_Go,_Eevee!",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon:_Let%27s_Go,_Pikachu!_and_Let%27s_Go,_Eevee!"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

@@ -1,0 +1,799 @@
+[
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "A New Beginning in Nuvema Town",
+    "description": "Start your Unova journey: pick a partner from Snivy, Tepig or Oshawott, beat your rivals and travel from Nuvema Town to Virbank City.",
+    "sections": [
+      {
+        "heading": "Welcome to Unova",
+        "text": "After selecting New Game you choose your character's gender, which cannot be changed later. Professor Juniper, Unova's resident researcher, gives her standard welcome speech, then you enter your character's name. Double-check the spelling because it is permanent. Once the intro ends, you wake up in your bedroom in Nuvema Town with your childhood friend Cheren waiting for Bianca."
+      },
+      {
+        "heading": "Choosing your partner",
+        "text": "Professor Juniper's purple gift box contains three first partner Pokemon: Snivy (Grass), Tepig (Fire) and Oshawott (Water). You take first pick, Bianca chooses next, and Cheren takes the last one. Bianca will pick the Pokemon with a type advantage against yours, while Cheren usually gets the counter. The two Pokemon you do not choose cannot be obtained legitimately without trading, so choose carefully. Snivy has the most weaknesses of the three; Tepig is a solid all-rounder; Oshawott pairs well into many early fights."
+      },
+      {
+        "heading": "Your first battles",
+        "text": "Bianca challenges you to a battle right away; her starter sits at level 5 with only Tackle and a second basic move, so any reasonable choice works. Cheren then heals your team and battles you himself. Winning these fights earns you the Pokedex from Professor Juniper and the Xtransceiver, a key device used for Entralink and recording battles. Your mother also gives you the Town Map once the Pokedex is registered."
+      },
+      {
+        "heading": "Route 1 and Accumula Town",
+        "text": "Head north out of Nuvema onto Route 1. This route is full of basic Unova wilds: the Patrat line (Black Version's Watchog evolves into a strong Normal-type), Pidove, Blitzle, Sewaddle, Venipig and others, plus trainers who want to test you. Watch for item balls hidden in tall grass. Accumula Town marks the end of the route: it is a small town where a robed man named Ghetsis gives a suspicious speech about liberating Pokemon, and a quiet young man called N says he can hear Pokemon talk. Treat both as story foreshadowing."
+      },
+      {
+        "heading": "Onward to Virbank",
+        "text": "Heal at a Pokemon Center, stock up on Potions and Repels, and continue through Route 2 into Virbank City. Your goal now is Striaton City, home of the first Gym. If you revisit Juniper's Lab in Nuvema later, she rewards Pokedex milestones with TMs such as False Swipe, Protect and Hidden Power. Keep your starter and your two rivals' Pokemon in mind when picking which Gym leader you will face."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Nuvema_Town",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 495,
+        "key": "snivy",
+        "label": "Snivy",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 498,
+        "key": "tepig",
+        "label": "Tepig",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 501,
+        "key": "oshawott",
+        "label": "Oshawott",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Trio Badge at Striaton City",
+    "description": "Beat Striaton's type-quiz Gym, earn the Trio Badge, collect Cut, claim the Dreamyard elemental monkey gift and push toward Nacrene City.",
+    "sections": [
+      {
+        "heading": "Arriving in Striaton City",
+        "text": "Striaton City is the first major city on your route. It has a large Pokemon Center, shops, a museum and the first Gym. Team Plasma is already active in the region: grunts torment a Munna in the Dreamyard ruins outside town to drain its Dream Mist, a plot thread you will see again. Heal and prepare before entering the Gym."
+      },
+      {
+        "heading": "The type-quiz puzzle",
+        "text": "The Striaton Gym tests type knowledge rather than strength. Three curtain doors sit in the main hall; you must press the floor symbol showing the type that has an advantage against the type behind each curtain (for example, a Water symbol against a Fire-type opponent). Answer all three correctly to reach the leaders' chamber. Wrong answers simply let you try again, but they cost time."
+      },
+      {
+        "heading": "One of three leaders",
+        "text": "Only one Gym Leader waits for you, chosen by your starter: if you picked Snivy you face Chili (Fire-type with Pansear), if Tepig then Cress (Water-type with Panpour), and if Oshawott then Cilan (Grass-type with Pansage). Each leader fields a Lillipup plus an elemental monkey at around levels 12-14. Winning earns the Trio Badge, a TM reward, and access to HM01 Cut, which opens shortcut trees across Unova."
+      },
+      {
+        "heading": "Dreamyard gift",
+        "text": "Before leaving town, talk to the girl near the Dreamyard ruins. She gives you one of the elemental monkeys - Pansage, Pansear or Panpour - deliberately chosen to be weak against your starter and strong against your Gym leader's monkey. In Pokemon Black, Pansage and its evolutions are version exclusives, so this gift is one of the few ways to get the Grass monkey without trading."
+      },
+      {
+        "heading": "Route 3 onward",
+        "text": "With the Trio Badge, head north through Route 3, a forested route with trainers and wild Pokemon, toward Wellspring Cave and Nacrene City. The badge raises the obedience level of traded Pokemon, so higher-level trades become easier to command. Stock up on Antidotes and Repels; Nacrene's Normal-type Gym is next."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/blackwhite/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_2",
+      "https://pokemondb.net/black-white/gymleaders-elitefour"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Basic Badge at Nacrene City",
+    "description": "Explore Route 3 and Wellspring Cave, solve Lenora's trivia Gym, earn the Basic Badge and follow Team Plasma's theft toward Castelia.",
+    "sections": [
+      {
+        "heading": "Route 3 and Wellspring Cave",
+        "text": "Route 3 is a long forest path north of Striaton with dense grass, trainers and version-dependent encounters (Black has exclusives such as the Honchkrow line). Wellspring Cave sits partway along; it is optional but worth clearing for items and rare encounters. Stock up on healing before pushing on - the route's trainers hit harder than Striaton's."
+      },
+      {
+        "heading": "Nacrene City",
+        "text": "Nacrene City is a quiet residential town with a museum that displays ancient Unova relics - the Dragon Skull among them, which Team Plasma is secretly after. The city also hosts the first of several in-game trades: a house near the Pokemon Center lets you trade a Cottonee for a level 15 Petilil named Lillil. Petilil is a White Version exclusive, so this is the only way to get it in Black."
+      },
+      {
+        "heading": "Lenora's trivia Gym",
+        "text": "Nacrene Gym's puzzle is a general-knowledge quiz: riddles about everyday objects that you answer by talking to the right bookshelf or NPC. It is easy to get stuck if you answer in the wrong order, so read each clue carefully. Once the bookshelves line up, you reach the leader."
+      },
+      {
+        "heading": "Facing Lenora",
+        "text": "Lenora specializes in Normal-type Pokemon, fielding a Herdier and a Watchog. Watch out for Watchog's Retaliate: it powers up after an ally faints, so do not let it pick off weakened teammates one by one. The TM67 reward teaches Retaliate itself, fittingly. Winning grants the Basic Badge and raises obedience further."
+      },
+      {
+        "heading": "Toward Castelia",
+        "text": "With the Basic Badge, continue toward Castelia City via Pinwheel Forest and the Skyarrow Bridge. Watch for Team Plasma activity - they are stealing relics and Pokemon across the region, and Burgh the Bug-type Gym Leader is already suspicious of them. Rest at the Nacrene Pokemon Center before the bridge crossing."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_3",
+      "https://www.serebii.net/blackwhite/gyms.shtml",
+      "https://www.serebii.net/blackwhite/trade.shtml"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 546,
+        "key": "cottonee",
+        "label": "Cottonee",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 548,
+        "key": "petilil",
+        "label": "Petilil",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "chapterTitle": "Castelia City & Insect Badge",
+    "order": 4,
+    "description": "Cross Skyarrow Bridge and Pinwheel Forest into Castelia City, help Burgh recover Bianca's Munna, and conquer the beehive Gym for the Insect Badge.",
+    "sections": [
+      {
+        "heading": "Skyarrow Bridge and Pinwheel Forest",
+        "text": "From Nacrene, head west through Pinwheel Forest - a tall, maze-like forest with dark grass patches - then cross Skyarrow Bridge, a long bridge over a gorge with strong winds and trainer battles. Wild encounters differ slightly between versions; in Black you will meet Black exclusives here. The bridge is a good place to grind levels before Castelia."
+      },
+      {
+        "heading": "Castelia City",
+        "text": "Castelia City is the biggest city so far, full of department stores, a harbor and offices. Team Plasma is everywhere: grunts patrol the streets and shadowy figures watch the harbor. Bianca's Munna has been stolen by Team Plasma, which triggers the Gym quest - talk to Burgh near the city's east side to learn more."
+      },
+      {
+        "heading": "The Munna incident",
+        "text": "Follow Burgh to confront Team Plasma at the harbor area. After the fight, Burgh asks for your help tracking them down further, and once the incident resolves he returns to his Gym and challenges you. Stock up on Antidotes and status heals before entering - Bug-types bring lots of poison and stun moves."
+      },
+      {
+        "heading": "The beehive Gym",
+        "text": "Castelia Gym is shaped like a giant beehive with hexagonal rooms divided by walls of honey. Step on floor buttons to drop the gates blocking each section; some buttons instead summon Harlequin trainers who want to battle. Push through the honey once the gates are gone and work your way up to the top platform."
+      },
+      {
+        "heading": "Facing Burgh",
+        "text": "Burgh, the 'Premier Insect Artist', fields Bug-types around level 21-23: a Whirlipede, a Dwebble and a Leavanny. Fire-, Flying- and Rock-type moves hit hard here. Victory earns the Insect Badge and TM76 Struggle Bug, which lowers the target's Special Attack. With three badges, the desert city of Nimbasa awaits."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Castelia_Gym",
+      "https://www.supercheats.com/guides/pokemon-black/castelia-city-gym"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 542,
+        "key": "leavanny",
+        "label": "Leavanny",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Desert Trails & Nimbasa City's Bolt Badge",
+    "description": "Cross the desert through Desert Resort and Relic Castle's first visit, then ride Nimbasa's roller-coaster Gym to defeat Elesa for the Bolt Badge.",
+    "sections": [
+      {
+        "heading": "Route 4 and Desert Resort",
+        "text": "South of Castelia, Route 4 crosses open desert toward Nimbasa. Desert Resort is a sandy zone with digging spots - walk the sparkling tiles to unearth items - and version-dependent wilds. Keep an eye on your party's Ground weaknesses; the desert hides strong Ground- and Rock-types."
+      },
+      {
+        "heading": "Relic Castle, first visit",
+        "text": "The Relic Castle in Desert Resort is Team Plasma's excavation site. On your first visit the lower floors are blocked by sand, but you can still fight grunts on the upper levels and glimpse the operation: they are digging for something ancient connected to the region's legends. Remember this place - it becomes a major story location later."
+      },
+      {
+        "heading": "Nimbasa City",
+        "text": "Nimbasa is Unova's technology and entertainment hub, built around the Gear Station train terminal. Ride the brown subway line to reach Anville Town for a change of pace and a Rare Candy from the Depot Agent. The Gym sits inside the amusement park and revolves around a working roller-coaster system."
+      },
+      {
+        "heading": "The roller-coaster Gym",
+        "text": "To reach Elesa you ride the park's coaster tracks: stop at each platform, battle the trainer there, then pull the switch that reroutes the track to the next section. It is a light puzzle layered over normal trainer battles - just follow the track layout and do not skip the switches."
+      },
+      {
+        "heading": "Facing Elesa",
+        "text": "Elesa fields Electric-types around level 25-27, including two Emolga and a Zebstrika. Ground-types wall her team; otherwise carry healing and status cures. The Bolt Badge lets higher-level traded Pokemon obey you, and a TM reward helps against her type. After the fight, watch the Ferris wheel scene - N's true identity as Team Plasma's king is revealed."
+      },
+      {
+        "heading": "Next stop: Driftveil",
+        "text": "With the Bolt Badge, head west through Route 5 toward Driftveil City, a quiet mining town. Team Plasma has just cleared out Cold Storage, a hidden vault beneath the city, and Cheren joins you for part of the investigation. Expect strong trainer battles in the vault's depths."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/blackwhite/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_5",
+      "https://retrogameindex.com/games/pokemon-black-white/unova-route-city-and-landmark-directory/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Driftveil City & Clay's Quake Badge",
+    "description": "Investigate Team Plasma's Cold Storage vault under Driftveil City and descend Clay's mine Gym to win the Quake Badge.",
+    "sections": [
+      {
+        "heading": "Route 5 and Driftveil Drawbridge",
+        "text": "Route 5 links Nimbasa to Driftveil through rainy terrain and a drawbridge. Wild encounters shift toward Water-, Bug- and Grass-types. The Drawbridge itself is a story beat - Team Plasma operatives hold the crossing, and clearing them opens the road into town. Heal at Driftveil's Pokemon Center before touching the vault."
+      },
+      {
+        "heading": "Driftveil City",
+        "text": "Driftveil is a sleepy mining town built around its cave network. Note that several battles here are Rotation Battles in Pokemon Black (the White Version substitutes Triple Battles). A local trade post also offers an NPC trade: trade a Minccino for a level 25 Basculin - Red-Striped in Black - details are in the trades chapter."
+      },
+      {
+        "heading": "Cold Storage vault",
+        "text": "Team Plasma has hollowed out Cold Storage beneath the city to hoard stolen goods and fossils. Descend through the facility, battle grunts and mid-level bosses with Cheren tagging along, and push to the bottom to break their operation. Stock up on Revives and status heals; the vault's trainers hit harder than the town's."
+      },
+      {
+        "heading": "Clay's mine Gym",
+        "text": "The Driftveil Gym is a working mine shaft. Ride the elevator down through the levels, cross narrow girders under your own control, and reach the lowest lift to face Clay. The descent is mostly a gauntlet of Hiker and Worker trainers with strong Ground-types."
+      },
+      {
+        "heading": "Facing Clay",
+        "text": "Clay fields a Krokorok, a Palpitoad and an Excadrill around levels 29-31. Excadrill's Steel typing shrugs off Normal moves, and Palpitoad is weak only to Grass. Winning grants the Quake Badge and a TM reward. With five badges, Mistralton City's skies are next via Chargestone Cave."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_6",
+      "https://retrogameindex.com/games/pokemon-black-white/gym-leaders-teams-and-puzzles/",
+      "https://www.gamerguides.com/pokemon-black-white/guide/introduction/welcome/version-differences"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 530,
+        "key": "excadrill",
+        "label": "Excadrill",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Mistralton City & Skyla's Jet Badge",
+    "description": "Battle through Chargestone Cave - home of the Magneton and Nosepass evolution trick - then ring Celestial Tower's bell to unlock Skyla's Gym.",
+    "sections": [
+      {
+        "heading": "Route 6 and Chargestone Cave",
+        "text": "From Driftveil, Route 6 leads into Chargestone Cave, a magnetic cavern south of Mistralton City. It is famous for one trick: Magneton and Nosepass that level up inside evolve into Magnezone and Probopass regardless of level. Bring them here to evolve for free instead of waiting for level 30. The cave also hides Team Plasma activity and strong wilds."
+      },
+      {
+        "heading": "Mistralton City",
+        "text": "Mistralton is a windy town built around an airport, with an amusement-park feel and a harbor. Skyla's Gym sits in the hangar area, but she will not fight until you complete a small errand for her on Route 7: the bell at the top of Celestial Tower."
+      },
+      {
+        "heading": "Celestial Tower errand",
+        "text": "Take the cable car or path up Celestial Tower on Route 7 and ring the bell at the summit, then return to Skyla. Ringing the bell earns her trust and unlocks the Gym battle. The tower also contains trainers and items, so explore it while you are there."
+      },
+      {
+        "heading": "Facing Skyla",
+        "text": "Skyla's hangar Gym sends you across on cannons while she fields Flying-types around level 33-35: a Swoobat, an Unfezant and a Swanna. Electric- and Ice-type moves are your friends. Victory grants the Jet Badge and a TM reward, opening the route north toward Icirrus through the snowy zones."
+      },
+      {
+        "heading": "Routes 17-18 detour",
+        "text": "Before facing Icirrus's cold, you will pass through Route 17 and Route 18, home to the P2 Laboratory - another Team Plasma facility - plus Mistralton Cave and the Rumination Field. These areas hold fossils, rare items and some of the region's stronger post-Gym trainer battles. Stock up on Max Potions here; Twist Mountain is next."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_7",
+      "https://www.serebii.net/blackwhite/gyms.shtml",
+      "https://www.psypokes.com/bw/evolution.php"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Twist Mountain & Brycen's Freeze Badge",
+    "description": "Cross Route 17-18, Mistralton Cave and Twist Mountain to reach frozen Icirrus City, solve Brycen's ice puzzle and climb Dragonspiral Tower.",
+    "sections": [
+      {
+        "heading": "The road to Icirrus",
+        "text": "After the Jet Badge, travel north through Route 17 and Route 18 to the P2 Laboratory, an abandoned Team Plasma research site hiding fossils and secrets. Mistralton Cave and the Rumination Field connect onward to Twist Mountain, a snowbound cave system. Stock up on Antifreeze and fire-type coverage before the cold hits."
+      },
+      {
+        "heading": "Twist Mountain",
+        "text": "Twist Mountain is a winding ice cavern with one-way paths, falling icicles and strong trainers. At the bottom lies an Ice Rock where Eevee can evolve into Glaceon by leveling up beside it - useful for the evolution chapter. The summit path leads to Icirrus City, the coldest place in Unova."
+      },
+      {
+        "heading": "Icirrus City",
+        "text": "Icirrus is a snow-covered city where everyone skates on ice. Brycen's Gym is an ice-slide puzzle: you hop onto a sliding tile, and floor switches rotate the curved bumpers that redirect your slide toward the next platform. Plan each slide before stepping on - wrong bumpers send you back to the start."
+      },
+      {
+        "heading": "Facing Brycen",
+        "text": "Brycen's Froslass, Beartic and Glaceon form a strong Ice-type core around the mid-30s. Fire-, Fighting- and Rock-type moves cut through; Glaceon in particular fears Fighting. Victory grants the Freeze Badge and a TM reward, and the seventh badge opens the story's biggest turn: Dragonspiral Tower."
+      },
+      {
+        "heading": "Dragonspiral Tower",
+        "text": "Team Plasma has taken over Dragonspiral Tower. Fight through the grunts, climb the broken columns and reach the summit, where N makes his move: he awakens Zekrom - the dragon of the Dark Stone - and departs on its back. This is Black Version's dragon, the opposite of your Reshiram. Afterward, Team Plasma's excavation resumes at Relic Castle in Desert Resort."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_9",
+      "https://retrogameindex.com/games/pokemon-black-white/complete-story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Opelucid City & Drayden's Legend Badge",
+    "description": "Descend Relic Castle's lower floors, claim the Light Stone at Nacrene Museum, cross Route 8-9 into futuristic Opelucid and defeat Drayden.",
+    "sections": [
+      {
+        "heading": "Relic Castle, lower floors",
+        "text": "Return to Desert Resort's Relic Castle now that the sand has been cleared. Descend through B1F to B5F, fighting through quicksand and Team Plasma grunts alongside Cheren and Alder. At the bottom, Ghetsis reveals his true aim and that the dragon stone is not here, then withdraws. The three of you resurface at Desert Resort."
+      },
+      {
+        "heading": "The Light Stone",
+        "text": "Professor Juniper calls you to the Nacrene Museum, where Lenora hands you the Light Stone - the dormant form of Reshiram in Pokemon Black. Alder warns that the dragon specialists of Opelucid are involved, so fly or travel back to Icirrus and head south through Route 8, Tubeline Bridge and Route 9 to reach Opelucid City."
+      },
+      {
+        "heading": "Opelucid City",
+        "text": "Opelucid is a gleaming futuristic city of towers and technology - in Pokemon Black its interior leans Tron-like and sleek, while the White Version's look is more rustic, a subtle version difference. The city holds the final Gym plus the road north to the Pokemon League."
+      },
+      {
+        "heading": "Facing Drayden",
+        "text": "In Pokemon Black the eighth Gym Leader is Drayden, a composed Dragon-type specialist (White Version substitutes a child named Iris). His team runs through Fraxure and Druddigon into a level 43 Haxorus ace, with a dragon-statue switch puzzle to navigate first. Ice-type moves are the safest answer."
+      },
+      {
+        "heading": "Legend Badge and Master Ball",
+        "text": "Victory earns the Legend Badge - all Pokemon now obey you regardless of level - plus TM82 Dragon Tail. When you leave, Professor Juniper gives you a Master Ball as thanks. With eight badges, take Route 10 north, pass the Badge Check Gates and enter Victory Road."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_11",
+      "https://retrogameindex.com/games/pokemon-black-white/complete-story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "The Elite Four & N's Castle Awakens",
+    "description": "Clear Route 10's Badge Gates and Victory Road, defeat all four Elite Four members, then watch N's Castle erupt beneath the Pokemon League.",
+    "sections": [
+      {
+        "heading": "Route 10 and Badge Gates",
+        "text": "Route 10 is a final forested road where the region's strongest trainers await. The Badge Check Gates at its end test each of your eight badges, opening themed chambers between the guards. Expect one last strong trainer battle before the gates open into Victory Road."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Victory Road is a long cave network carved into a cliff. Its floors zigzag with ledges, slides and shortcuts, and some of Unova's toughest trainers train here. Hidden items and TMs are tucked along the exterior ledges - grab the ones you can see, but do not rush the climb; heal before the Elite Four."
+      },
+      {
+        "heading": "The Elite Four",
+        "text": "Four champions wait beyond Victory Road, and you may challenge them in any order. Shauntal leads Ghost-types, Grimsley Dark-types, Caitlin Psychic-types and Marshal Fighting-types, each fielding teams around levels 48-50. Bring a balanced, healed party and clear status before each fight."
+      },
+      {
+        "heading": "The statue and the castle",
+        "text": "After the fourth victory, return to the Pokemon League lobby and interact with the statue at its center. A platform descends to the Champion's room, where you find N has just defeated Alder. N summons his castle, which erupts from the ground and latches onto the League. Cheren arrives with encouragement; Alder and you enter the black stairs."
+      },
+      {
+        "heading": "Inside N's Castle",
+        "text": "At the top of the stairs, six of Team Plasma's Seven Sages block your path - but Unova's Gym Leaders arrive to hold them off (Bianca explains later why Cilan, Cress and Chili are missing). Anthea heals your Pokemon on the second floor while Concordia reveals N's past; the upper floors hide items including a Rare Candy, a Max Revive, a PC and healing goods. On the fifth floor, Ghetsis steps out of the throne room for a final confrontation before you enter."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_11",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Black_and_White/N%27s_Castle",
+      "https://www.thonky.com/pokemon-black-white/after-elite-four"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 643,
+        "key": "reshiram",
+        "label": "Reshiram",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Reshiram's Summons & Ghetsis' Downfall",
+    "description": "In N's throne room, the Light Stone becomes Reshiram - catch it, defeat N, then stop Ghetsis to finish the Unova story.",
+    "sections": [
+      {
+        "heading": "The throne room",
+        "text": "Enter the fifth-floor throne room. N summons his dragon - in Pokemon Black this is Zekrom, the Black Version's opposite hero - and it crashes through the wall behind his throne. But the Light Stone in your bag reacts: it transforms into Reshiram, the dragon hero of this version, and a battle begins."
+      },
+      {
+        "heading": "Catch Reshiram",
+        "text": "You must capture Reshiram to proceed - weakening it and throwing a Poke Ball is mandatory story progress, not optional. Reshiram sits around level 50 with Dragon- and Fire-type pressure; bring a healthy party and plenty of Ultra/Great Balls. If your party and PC storage are completely full, Reshiram instead reappears at the top of Dragonspiral Tower after the credits."
+      },
+      {
+        "heading": "Defeat N",
+        "text": "With Reshiram on your side, battle N himself. His team pushes hard, so enter the fight with your strongest six and full PP. After N falls, Ghetsis makes his final stand, backed by his partner Hawk Moth, seeking to erase all human-Pokemon bonds."
+      },
+      {
+        "heading": "Ending and post-game hook",
+        "text": "Defeating Ghetsis ends Team Plasma's threat and rolls the credits. Back home in Nuvema, Cedric Juniper upgrades your Pokedex to the National Dex, letting you see and catch Pokemon from every region. Then Looker - disguised as your mother - recruits you to hunt down the remaining Six Sages, and eastern Unova opens up."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Confirm you have: all eight badges, a strong balanced team, plenty of Poke Balls, and Repels for the post-game routes. Reshiram cannot be traded away carelessly - it is your story mascot and a powerful dragon for the endgame."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
+      "https://bulbapedia.bulbagarden.net/wiki/Light_Stone",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 643,
+        "key": "reshiram",
+        "label": "Reshiram",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 644,
+        "key": "zekrom",
+        "label": "Zekrom",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Post-Game: Eastern Unova & Cynthia",
+    "description": "After the credits, Looker sends you hunting Six Sages across the newly opened eastern routes - and Sinnoh Champion Cynthia waits in Undella Town.",
+    "sections": [
+      {
+        "heading": "Looker's request",
+        "text": "With Team Plasma defeated, Looker (posing as your mother) explains that the Six Sages escaped. Eastern Unova suddenly opens: a whole new region of routes, towns and caves that were blocked during the story. The trainers here run around level 60+, so finish training before crossing."
+      },
+      {
+        "heading": "The eastern circuit",
+        "text": "The new map runs from Route 11 and Village Bridge through Route 12 and Lacunosa Town, then Route 13 to Undella Town, Route 14, the Abundant Shrine, Route 15 and Marvelous Bridge. Along the way you find the Giant Chasm (home of Kyurem), Undella Bay for diving, the Undersea Ruins, Challenger's Cave and fresh legendaries. Heal often - trainers here are post-game strong."
+      },
+      {
+        "heading": "Black City",
+        "text": "Pokemon Black's exclusive post-game area is Black City, east of Route 15. It has no wild Pokemon at all - instead it fills with trainers (up to 45 residents) and a marketplace selling rare items like evolution stones at inflated prices. Its population grows or shrinks with how many days you took to reach it, so visit sooner rather than later for the best market."
+      },
+      {
+        "heading": "Cynthia in Undella",
+        "text": "The Sinnoh Champion Cynthia spends her holidays in Undella Town and challenges visitors there during spring (and summer) months, once per day. Her team is among the strongest in the game - treat it like a Champion fight and only challenge when your party is ready. Defeating her earns her respect and an option to battle again."
+      },
+      {
+        "heading": "Rematches and extras",
+        "text": "The Pokemon League remains open: rematch all four Elite Four members and Champion Alder anytime. Morimoto, a Game Freak employee, offers a daily battle in Castelia City's office building. Victory Road's legendary chambers and the Battle Subway become the long-term post-game goals."
+      }
+    ],
+    "references": [
+      "https://retrogameindex.com/games/pokemon-black-white/unova-route-city-and-landmark-directory/",
+      "https://bulbapedia.bulbagarden.net/wiki/Black_City",
+      "https://pokemondungeon.com/pokemon-black-and-white/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "HM Guide & Unova Evolution Methods",
+    "description": "Every field move in Pokemon Black - Cut, Fly, Surf, Strength, Waterfall, Rock Smash, Defog and Flash - plus the trade, friendship and location evolution quirks.",
+    "sections": [
+      {
+        "heading": "The eight HMs",
+        "text": "Unova has eight HMs: Cut, Fly, Surf, Strength, Waterfall, Rock Smash, Defog and Flash. They are handed out at fixed story points rather than sold - Cut early in Striaton, Strength in a Nimbasa house north of the Battle Institute, Waterfall on Route 18, and the rest spread across the late and post-game routes. Once obtained, teach them from the party menu."
+      },
+      {
+        "heading": "What each HM opens",
+        "text": "Cut trims small trees blocking paths and item balls. Rock Smash breaks cracked boulders for items and shortcuts. Surf crosses the many rivers and seas of eastern Unova. Waterfall scales falls on Routes 14 and 18. Strength moves heavy boulders. Defog clears dark fog in caves like Mistralton Cave's lower floors. Flash lights dark areas, and Fly gives fast travel between visited towns."
+      },
+      {
+        "heading": "Trade evolutions remain",
+        "text": "Gen V still requires trading for many evolutions: Slowpoke to Slowking, Seadra to Kingdra, Clamperl to Huntail or Gorebyss, Porygon to Porygon2 and onward to Porygon-Z, and the Electabuzz, Magmar, Rhydon, Chansey and Gurdurr lines among others. Plan NPC or Entralink trades accordingly - this is also how you obtain version-exclusive evolutions like Solosis and Gothita lines."
+      },
+      {
+        "heading": "Location and special evolutions",
+        "text": "Chargestone Cave evolves Magneton into Magnezone and Nosepass into Probopass just by leveling inside. The Moss Rock in Pinwheel Forest turns Eevee into Leafeon, and the Ice Rock at the bottom of Twist Mountain turns it into Glaceon. Feebas evolves simply by leveling up - the old beauty requirement is gone. Rotom can change forms at Plasma-charged locations around Unova."
+      },
+      {
+        "heading": "Happiness and levels",
+        "text": "Friendship evolutions still work: keep Pokemon like Riolu, Budew, Chansey or Snorlax happy with walks, battling and berries. Standard level-up and stone evolutions are unchanged. Check each Pokemon's evolution method in your Pokedex - Unova has no move-tutor system, so moves like Iron Tail or Dragon Pulse come from TMs instead."
+      }
+    ],
+    "references": [
+      "https://www.psypokes.com/bw/evolution.php",
+      "https://poketools.com/how-to-evolve/eevee",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Black_and_White/Nimbasa_City"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Ancient Guardians & the Zekrom Problem",
+    "description": "Where to find the Regis, Regigigas, Cresselia and the forces-of-nature legendaries in Black - and why Zekrom needs a trade.",
+    "sections": [
+      {
+        "heading": "The Regis and Regigigas",
+        "text": "Unlike Pokemon Black 2, the original Black cannot catch Regirock, Regice, Registeel or Regigigas in Unova - they are trade-only in this version, typically arriving from earlier games via Pal Park or from event distributions. If you own Pokemon Diamond, Pearl or Platinum saves, transferring the Regis is the intended route; otherwise they remain event-trade Pokemon."
+      },
+      {
+        "heading": "Cresselia",
+        "text": "Cresselia was an event distribution in Generation V and is not found wild in Black. Without the event it must come from trading or transferring. It matters because it is the key to the Regis in other games, though in Black that chain simply does not exist in-game."
+      },
+      {
+        "heading": "The forces of nature",
+        "text": "After the credits, Tornadus roams the eastern routes - in Black it appears on Route 7's revisit. Thundurus is a White Version exclusive, so in Black it requires trading with a White owner. Bring Tornadus and Thundurus together at the Abundant Shrine on Route 14 to trigger Landorus, the trio's final member; since Thundurus needs a trade, Landorus effectively does too in Black."
+      },
+      {
+        "heading": "Kyurem and the Giant Chasm",
+        "text": "Kyurem waits in the Giant Chasm in eastern Unova, accessible after the post-game unlock. It is a strong Dragon/Ground-type fight around level 70. The Black and White Kyurem formes exist via DNA Splicers later, but the base form is the main catch here."
+      },
+      {
+        "heading": "Zekrom in Black",
+        "text": "Zekrom is a White Version exclusive and cannot be caught in Black by any in-game method - N's Zekrom at Dragonspiral Tower is story-locked and cannot be captured. To own Zekrom on a Black cart you must trade it from a White Version player, either by link trade or the Entralink facility. Your own dragon is Reshiram; treat Zekrom as the trading goal."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+      "https://bulbapedia.bulbagarden.net/wiki/Dragon_Stones",
+      "https://bulbapedia.bulbagarden.net/wiki/Regigigas_(Pok%C3%A9mon)"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 644,
+        "key": "zekrom",
+        "label": "Zekrom",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 637,
+        "key": "kyurem",
+        "label": "Kyurem",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 641,
+        "key": "tornadus-incarnate",
+        "label": "Tornadus",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 645,
+        "key": "landorus-incarnate",
+        "label": "Landorus",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 460,
+        "key": "regigigas",
+        "label": "Regigigas",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Battle Subway & Held Item Farming",
+    "description": "Master Nimbasa's Gear Station: battle the seven Subway trains for Battle Points and trade them for the game's best held items.",
+    "sections": [
+      {
+        "heading": "Gear Station",
+        "text": "The Battle Subway lives inside Nimbasa City's Gear Station, a circular terminal connecting Unova by rail. Board one of the battle trains - Single, Double, Multi or Wi-Fi lines - and you are dropped into the Subway. The brown line to Anville Town does not battle; it is just transport. A Vs. Recorder woman at the station lets you save battle videos."
+      },
+      {
+        "heading": "Subway rules",
+        "text": "Every Pokemon is set to level 50 for the duration, you cannot use items during battles, and you fight a gauntlet of randomly generated trainers - seven opponents per single run. Winning earns Battle Points (BP) and builds your win streak, which is recorded on your Vs. Recorder. Losing ends the run and returns you to the station."
+      },
+      {
+        "heading": "Train types",
+        "text": "Single Trains pit you against one opponent at a time; Double Trains force 2v2; Multi Trains are tag battles. The Super Single, Super Double and Super Multi variants never end and unlock only after obtaining the National Dex plus a 21-win streak on the normal versions of each mode. The Wi-Fi train lets you battle other players' teams."
+      },
+      {
+        "heading": "The Exchange Corner",
+        "text": "Every station entrance has an Exchange Corner where BP buys held items - berries, choice items and other staples useful for competitive play. Stock up here rather than hunting random encounters; it is the most reliable source of items like the King's Rock or scope lenses for your endgame team."
+      },
+      {
+        "heading": "Subway tips",
+        "text": "Breed or train a balanced level-50 team before grinding - the Subway levels everything equally, so team quality decides wins. Type coverage matters more than raw power. Chain wins on Single Trains first to unlock Super Single, then repeat for Double and Multi. It is a long-term post-game project, not a one-afternoon activity."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Battle_Subway",
+      "https://www.serebii.net/blackwhite/battlesubway.shtml",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Black_and_White/Nimbasa_City"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Mythical & Event Legendary Pokemon",
+    "description": "Victini's Liberty Pass event, the in-game Swords of Justice and mythicals, and which legendary Pokemon are realistically obtainable in Black.",
+    "sections": [
+      {
+        "heading": "Victini and the Liberty Pass",
+        "text": "Victini is tied to the Liberty Pass, an event item distributed to Black and White carts in 2011. With the pass, take the ferry from Castelia City's west pier to Liberty Garden, defeat the Team Plasma grunts holding the island, and meet Victini inside the central statue. The pass is no longer distributed, so on most carts Victini is effectively unobtainable without trading."
+      },
+      {
+        "heading": "The Swords of Justice are catchable",
+        "text": "Contrary to older games, the Cobalion, Terrakion and Virizion beasts ARE obtainable in Black post-game: Cobalion waits in Mistralton Cave (needs Surf), then Terrakion appears in Victory Road and Virizion in Pinwheel Forest's Rumination Field - both only after you have encountered Cobalion. Also huntable: weekly Musharna in the Dreamyard basement, Darmanitan at Desert Resort with Rage Candy Bars, Zoroark in Lostlorn Forest if you bring a Shiny beast transferred from Gen IV, and Volcarona deep in Relic Castle after the credits."
+      },
+      {
+        "heading": "True event mythicals",
+        "text": "Jirachi, Deoxys, Darkrai, Shaymin, Arceus, Manaphy and the other mythicals never appear in Unova's wilds - they only exist via past distributions or transfers from older games (Pal Park, Poke Transfer, Pokemon Bank). Treat them as collector goals rather than walkthrough targets."
+      },
+      {
+        "heading": "What you CAN catch",
+        "text": "Your legitimately obtainable legends in Black are Reshiram (story), Tornadus (eastern post-game), Kyurem (Giant Chasm), Landorus (Abundant Shrine with traded Thundurus), the three Swords of Justice, Victini (only with the Liberty Pass) and trade-only Zekrom."
+      },
+      {
+        "heading": "Event caveats",
+        "text": "Event and traded legendaries often arrive at fixed levels with fixed natures and Original Trainers, cannot be Shiny, and may disobey commands above your badge level. Check the summary screen before investing - a traded Zekrom at level 50 will ignore orders until you earn the Legend Badge's full obedience."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Prioritize: finish the National Dex for Battle Subway unlocks, catch Tornadus early (it is version-limited), trade for Zekrom if you want both dragons, and treat every mythical as a bonus rather than an expectation."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
+      "https://bulbapedia.bulbagarden.net/wiki/Victini_(Pok%C3%A9mon)",
+      "https://www.thonky.com/pokemon-black-white/catching-victini-liberty-island"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 494,
+        "key": "victini",
+        "label": "Victini",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 638,
+        "key": "cobalion",
+        "label": "Cobalion",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 639,
+        "key": "terrakion",
+        "label": "Terrakion",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 640,
+        "key": "virizion",
+        "label": "Virizion",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "en",
+    "order": 17,
+    "chapterTitle": "NPC Trade Guide",
+    "description": "All five in-game trades in Pokemon Black: what to offer, what you receive, where to find each trader and which version exclusives they unlock.",
+    "sections": [
+      {
+        "heading": "How NPC trades work",
+        "text": "Unlike player trades, NPC trades give the received Pokemon a fixed level, Original Trainer, nature, moveset and sometimes held item - they do not scale to what you offer. Traded Pokemon may refuse commands above your current badge obedience level, so do not expect a level 60 Rotom to obey before late game. Several trades can be battled again by the trader."
+      },
+      {
+        "heading": "Nacrene City - Petilil for Cottonee",
+        "text": "In a house in Nacrene City, trade a Cottonee (the Black Version flower Pokemon) for a level 15 Petilil nicknamed Lillil. Petilil and Lilligant are White Version exclusives, making this the only way to get them on a Black cart. The trade is available from early in the game."
+      },
+      {
+        "heading": "Driftveil City - Basculin for Minccino",
+        "text": "In Driftveil, a house two buildings from the Pokemon Center trades a Red-Striped Basculin named Redeye (level 25) for your Minccino. The Blue-Striped form is the White Version reward, so Black players get the red form here. Minccino is common on nearby routes."
+      },
+      {
+        "heading": "Route 7 - Emolga for Boldore",
+        "text": "A house on Route 7 trades a level 30 Emolga named Minipete for a Boldore. Emolga is obtainable in the wild in both versions, but the traded one comes with a fixed nature and moveset. Useful if you want a strong early Electric/Flying type."
+      },
+      {
+        "heading": "Route 15 - Rotom for Ditto",
+        "text": "Post-game on Route 15 in eastern Unova, trade any Ditto for a level 60 Rotom named Eeks holding a Max Elixir. Rotom is otherwise unavailable without trading in Black, and this is the earliest legitimate source. Come prepared - it arrives at level 60 and will ignore you until your badges allow it."
+      },
+      {
+        "heading": "Undella Town - Munchlax for Cinccino",
+        "text": "In Undella Town, a trader offers a level 60 Munchlax named Gorge holding Leftovers in exchange for a Cinccino - but only during the summer months of the in-game season. Munchlax evolves into Snorlax, making this a valuable long-term trade; check the season before visiting if it matters to you."
+      },
+      {
+        "heading": "Trading checklist",
+        "text": "Before trading: breed or raise spare Pokemon to offer, note that traded Pokemon keep their fixed nature, and remember several can be rebattled by the NPC for rematches. The five trades cover Petilil, Basculin, Emolga, Rotom and Munchlax - together they close most of Black's version-exclusive gaps."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/blackwhite/trade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/In-game_trade",
+      "https://pokemondb.net/pokebase/61171/pokemon-b-w-special-trades"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 548,
+        "key": "petilil",
+        "label": "Petilil",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 550,
+        "key": "basculin-red-striped",
+        "label": "Basculin",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 587,
+        "key": "emolga",
+        "label": "Emolga",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 479,
+        "key": "rotom",
+        "label": "Rotom",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 446,
+        "key": "munchlax",
+        "label": "Munchlax",
+        "artwork": true
+      }
+    ]
+  }
+]

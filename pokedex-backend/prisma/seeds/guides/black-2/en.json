@@ -1,0 +1,645 @@
+[
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "A New Dawn in Aspertia City",
+    "description": "Start a new game in Black 2: meet Bianca at the Aspertia lookout, choose your Gen 5 starter, battle rival Hugh, and tour Route 19 and Floccesy Ranch.",
+    "sections": [
+      {
+        "heading": "New Game Intro",
+        "text": "Pokémon Black 2 begins two years after the events of Black and White. You create your character (Nate if male, Rosa if female), wake up in a bedroom in Aspertia City — a brand-new hometown on the western edge of Unova with a Pokémon Center and a Trainers' School. Your mother talks to you over the Xtransceiver and sends you to the Aspertia Outlook on the north side of town."
+      },
+      {
+        "heading": "Meet Bianca and Pick a Starter",
+        "text": "At the lookout you meet Bianca, now Professor Juniper's assistant. She has three Poké Balls containing the Gen 5 starters: Snivy (Grass), Tepig (Fire), and Oshawott (Water), all at Level 5. The choice matters for the whole game: Hugh, your rival, always picks the starter type that is strong against yours, so his team is decided by your pick. Bianca also gives you the Pokédex. After naming your starter (or keeping its name), Hugh challenges you to your first battle right outside your house — winning or losing, the story continues either way."
+      },
+      {
+        "heading": "Getting the Poké Balls",
+        "text": "Bianca hands you a supply of Poké Balls and leads you onto Route 19 to the east. Follow her and talk to her whenever she stops — the game will not let you leave Aspertia until her little tour is finished. Your mother gives you the Running Shoes early on, which makes backtracking much faster."
+      },
+      {
+        "heading": "Route 19 and Floccesy Town",
+        "text": "Route 19's grass holds Patrat and Purrloin; fishing can also turn up Basculin later. Purrloin is a fast Dark-type that learns Dark moves early and is a useful early catch. Route 20 beyond Floccesy Town has Sewaddle, Pidove, and Sunkern — Sewaddle evolves into Leavanny, which becomes handy against later Ground and Water gyms. The gate to Floccesy Ranch sits on Route 20."
+      },
+      {
+        "heading": "Floccesy Ranch Detour",
+        "text": "The ranch owner asks for help finding his lost Herdier. Fight your way through the ranch trainers and explore the tall grass: Riolu, Lillipup, Mareep, Psyduck, and Azurill appear here. Riolu is the standout — it evolves into Lucario when its friendship is high and you level it up during the day, giving you one of the strongest early-game Pokémon. It also makes the first gym much easier because Fighting is super effective against Cheren's Normal-types."
+      },
+      {
+        "heading": "Checklist and What Unlocks Next",
+        "text": "Before returning to Aspertia, make sure you have: a nickname decision for your starter, the Pokédex, a few caught teammates, and ideally a Riolu from the ranch. Once back in Aspertia City, the Trainers' School opens its practice battles and the Aspertia Gym behind the school becomes available — that is where Cheren awaits for your Basic Badge."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/aspertia-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Gym 1: Cheren at the Trainers' School",
+    "description": "Take the two practice battles at Aspertia's Trainers' School, then defeat Gym Leader Cheren for the Basic Badge and unlock Route 20 to Virbank City.",
+    "sections": [
+      {
+        "heading": "The Trainers' School",
+        "text": "Aspertia City's Trainers' School — closed during your arrival — is now open. Inside you can talk to the staff, learn basics like status conditions, and take two short training battles that are meant to teach you the mechanics. Winning them earns you the right to challenge the gym."
+      },
+      {
+        "heading": "Cheren's Aspertia Gym",
+        "text": "The Aspertia Gym sits in the backyard of the Trainers' School. Its leader is Cheren, your rival from Pokémon Black and White, now a young Gym Leader. He is the first of eight Unova gym leaders in Black 2 and replaces Lenora from the first games."
+      },
+      {
+        "heading": "Gym Battle: Cheren (Normal type)",
+        "text": "In a Normal Mode run, Cheren fields Patrat around Level 11 and Lillipup around Level 13; in Challenge Mode his team is slightly higher (Patrat and Pidove in the low teens plus a Level 14 Lillipup). Lillipup is the strongest of his Pokémon, so save your best attack for it. A Level 12–14 Fighting-type such as Riolu trivializes the fight; otherwise just out-level him by a couple of levels. Normal-types are weak to Fighting, so coverage moves help."
+      },
+      {
+        "heading": "Rewards",
+        "text": "Beating Cheren earns you the Basic Badge and TM83 Work Up. Bianca also gives you TM27 Return after the battle. In Generation V you do not need badges to use field moves, so Surf, Fly, and friends work whenever you obtain them."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "With the Basic Badge you can now travel freely: head back through Floccesy Town onto Route 20, then into Virbank City. Virbank is an industrial port city, and its Gym Leader Roxie runs a Poison-type gym staged like a rock concert. Along the way, stop at the Pokémon Center to heal and stock up on Antidotes — you will want them for Roxie."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/aspertia-city/",
+      "https://pokemonblack2.org/gym-leaders/cheren/",
+      "https://www.serebii.net/black2white2/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Gym 2: Roxie in Virbank City",
+    "description": "Sweep the Virbank Complex for Growlithe and Magnemite, beat Roxie's Poison-type stage battles for the Toxic Badge, and unlock Pokéstar Studios and the ferry to Castelia.",
+    "sections": [
+      {
+        "heading": "Getting to Virbank City",
+        "text": "From Aspertia, pass through Floccesy Town and continue east along Route 20 into Virbank City, an industrial city built around the Virbank Complex. Heal at the Pokémon Center and visit the Poké Mart — Antidotes are cheap insurance against Roxie's Poison moves."
+      },
+      {
+        "heading": "Virbank Complex",
+        "text": "The Complex is the large industrial zone south-east of town with plenty of tall grass and hidden items (a Dowsing Machine, which Bianca gives you in Castelia Gate later, helps here once obtained). Catch Growlithe — it evolves into Arcanine with a Fire Stone and is excellent against Roxie — and Magnemite, which later becomes Magneton and resists Poison."
+      },
+      {
+        "heading": "Gym Battle: Roxie (Poison type)",
+        "text": "Roxie leads a band of Poison-type trainers and battles from a concert stage at the back of the gym; you must beat the band members in order before facing her. Her team is Koffing around Level 16 and Whirlipede around Level 18 in Normal Mode (a Grimer joins in Challenge Mode, with the ace at Level 19). Koffing's Levitate ability makes Ground moves useless against it — bring Psychic or Fire answers instead. Whirlipede is Bug/Poison and melts to Fire, Flying, and Psychic."
+      },
+      {
+        "heading": "Rewards",
+        "text": "Victory earns the Toxic Badge, TM09 Venoshock, and HM01 Cut (which you may not need immediately, since Generation V has no badge restrictions on field moves). Cut is still useful for clearing small trees blocking optional areas."
+      },
+      {
+        "heading": "Pokéstar Studios and the Ferry",
+        "text": "After the badge, walk north to Pokéstar Studios — it only opens once Roxie is defeated — where you can shoot your first film and earn Poké Balls and other prizes for good takes. From the Virbank harbour, take the ferry across the water to Castelia City, the biggest city in Unova so far."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/virbank-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Castelia Sewers and Burgh's Insect Badge",
+    "description": "Film at Pokéstar Studios, cross to Castelia City, collect the Exp. Share, fight Team Plasma in the Castelia Sewers with Hugh, and beat Burgh for the Insect Badge.",
+    "sections": [
+      {
+        "heading": "Pokéstar Studios",
+        "text": "Before leaving Virbank, stop at Pokéstar Studios and shoot the first film the staff offer — the game unlocks the building after Roxie. You can return anytime to film more scenes; strong performances earn Poké Balls and prizes, and a post-game film (Brycen-Man 4) exists too."
+      },
+      {
+        "heading": "Arriving in Castelia City",
+        "text": "Take the ferry from Virbank harbour to Castelia City, a large city of canals and streets. Useful TMs are scattered around: TM70 Flash on Mode Street, TM45 Attract on North Street, and TM44 Rest on the 11th floor of the Game Freak building. Visit the Battle Company building to collect the Exp. Share — an item that lets a second Pokémon gain experience while only one battles — and look for Quick Balls there too."
+      },
+      {
+        "heading": "The Castelia Sewers",
+        "text": "Following the story leads you into the Castelia Sewers, where Neo Team Plasma is active. Hugh joins you for a scripted double battle against Team Plasma grunts (his Pokémon are around Level 20) and hands you HM04 Strength afterward. Strength is needed to move boulders inside the sewers and beyond."
+      },
+      {
+        "heading": "Gym Battle: Burgh (Bug type)",
+        "text": "Burgh's gym is a honeycomb maze of honey walls you push through. His Normal Mode team is Swadloon, Dwebble, and a Leavanny ace around Level 24 (Challenge Mode adds Shelmet and Karrablast with the ace at Level 26). Watch the typings: Dwebble is Bug/Rock so Fire is only neutral — Water, Rock, or Steel hit it better — while Leavanny is Bug/Grass and takes four times damage from Fire and Flying. A Growlithe from Virbank is ideal here."
+      },
+      {
+        "heading": "Rewards and Next Steps",
+        "text": "Beating Burgh earns the Insect Badge and TM76 Struggle Bug. Two Castelia items are deliberately locked away for later: the Black Glasses in a back alley (needs Surf and the right season) and a gift Eevee from Amanita (needs the Hall of Fame). Wild Eevee can already be found in the park grass reached through the sewers. Next: leave by the north gate onto Route 4 toward the Desert Resort and Nimbasa City."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/castelia-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Route 4, Desert Resort and Elesa's Bolt Badge",
+    "description": "Cross sandy Route 4, sweep the Desert Resort for the hidden Fire Stone, name your Join Avenue, and defeat Electric-type Gym Leader Elesa in Nimbasa City.",
+    "sections": [
+      {
+        "heading": "Route 4 North of Castelia",
+        "text": "Head north out of Castelia City onto Route 4, a desert highway patrolled by a constant sandstorm. The grass hides Sandile, Darumaka, Scraggy, Minccino, and Trubbish — Sandile evolves into the excellent Ground/Dark attacker Krookodile, and a Ground type is exactly what you want before the next gym. TM28 Dig is on this route."
+      },
+      {
+        "heading": "Desert Resort",
+        "text": "West of Route 4 lies the Desert Resort, a large resort area inside the dunes. The sandstorm never stops here and chips at non-Rock/Ground/Steel Pokémon each turn — Ground, Rock, and Steel types are unaffected. Sigilyph, Dwebble, Maractus, Sandshrew, and Trapinch appear; Trapinch evolves into Flygon. The Fire Stone is a hidden item here: it only appears if you scan with the Dowsing Machine that Bianca gave you in Castelia Gate."
+      },
+      {
+        "heading": "Optional: Relic Castle and Join Avenue",
+        "text": "Relic Castle, reached from the Desert Resort area, is an optional ruin holding TM39 Rock Tomb plus Yamask and Krokorok encounters. Back on Route 4, stop at Join Avenue — name your avenue and it begins filling with shops whose stock and discounts grow as the avenue ranks up (a post-game goal)."
+      },
+      {
+        "heading": "Nimbasa City",
+        "text": "Route 4 ends at Nimbasa City, home of the Gym and a Ferris wheel. A Thunder Stone is hidden somewhere in the city (again, use the Dowsing Machine), a Soothe Bell is given here for raising friendship, and the Musical Hall contains TM49 Echoed Voice. The Nimbasa Gym is styled like an airport runway with conveyor-belt platforms."
+      },
+      {
+        "heading": "Gym Battle: Elesa (Electric type)",
+        "text": "Elesa's runway gym has you riding moving platforms while her team battles you. Her Normal Mode team is Emolga, Flaaffy, and a Zebstrika ace around Level 30 (Challenge Mode adds Joltik and pushes the ace to Level 32). Emolga is Electric/Flying so Ground moves miss it — answer with Rock or Ice instead. Ground types demolish Flaaffy and Zebstrika. Victory earns the Bolt Badge and TM72 Volt Switch."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "With the Bolt Badge, head west from Nimbasa onto Route 5. Bianca meets you there and gives you HM02 Fly, then you cross the Driftveil Drawbridge to Driftveil City, where Clay runs an underground mine gym and the story introduces the Pokémon World Tournament."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/nimbasa-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Driftveil City, Clay's Mine Gym and the PWT",
+    "description": "Get HM02 Fly from Bianca on Route 5, meet Rood's group in Driftveil for N's Zorua, beat Clay's mine-cart gym, then play your first Pokémon World Tournament.",
+    "sections": [
+      {
+        "heading": "Route 5 and the Drawbridge",
+        "text": "Leave Nimbasa to the west and walk Route 5 — the grass here holds Gothita in Black 2 (Solosis in White 2), plus Minccino, Trubbish, Liepard, Emolga, and Foongus. Bianca catches up and gives you HM02 Fly, which lets you warp to any visited town center. Cross the Driftveil Drawbridge next; watch the shadowy spots on the bridge where Ducklett flutter."
+      },
+      {
+        "heading": "Driftveil City and Rood's Group",
+        "text": "Driftveil City is a port town with two Pokémon factions: Rood's reformed group and a new, hostile Team Plasma faction. Following the story, you meet Rood and his associates; Rood gives you N's Zorua at Level 25 — male, Hasty nature, every IV at 30 — one of the best gift Pokémon in the game. Zorua is fast and hits hard with Dark moves."
+      },
+      {
+        "heading": "Gym Battle: Clay (Ground type)",
+        "text": "Clay's gym is an underground maze of mine carts that branch and loop; trainers stand on platforms so you can fight for experience or ride past. His Normal Mode team is Krokorok, Sandslash, and an Excadrill ace around Level 33 (Challenge Mode adds Onix and lifts the ace to Level 36). Excadrill is fast with strong Ground and Steel STAB — answer with Water, Grass, or Fighting. The Quake Badge and TM78 Bulldoze are the rewards."
+      },
+      {
+        "heading": "Pokémon World Tournament — First Visit",
+        "text": "South of Driftveil City sits the Pokémon World Tournament building, unlocked by the Quake Badge. The story requires you to play the Driftveil Tournament once. Important rule: on your first visit your Pokémon keep their real levels — opponents are set to Level 25 but you are NOT scaled down — so an over-levelled team breezes through. From your second visit onward everyone is set to Level 25. The building also houses the Move Reminder (one Heart Scale per forgotten move)."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "After the tournament the story sends you west onto Route 6 toward Mistralton. Cheren gives you HM03 Surf there, and the Weather Institute, Mistralton Cave, and Chargestone Cave all lie on the way to Skyla's airport gym."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/driftveil-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_World_Tournament"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Chargestone Cave, Mistralton City and Skyla's Jet Badge",
+    "description": "Earn HM03 Surf from Cheren on Route 6, detour to Mistralton Cave for Axew, push through Chargestone Cave, and beat Skyla at the airstrip gym for the Jet Badge.",
+    "sections": [
+      {
+        "heading": "Route 6 and HM03 Surf",
+        "text": "From Driftveil City head north onto Route 6. Cheren meets you here and gives you HM03 Surf — in Generation V field moves have no badge requirement, so you can use it immediately. Route 6's grass holds Deerling, Karrablast, Shelmet, Foongus, and Castform; Karrablast and Shelmet evolve by being traded for each other."
+      },
+      {
+        "heading": "Weather Institute and Mistralton Cave",
+        "text": "The Weather Institute on Route 6 gives you a gift Deerling at Level 30 with the Serene Grace ability — keep it for evolution into Sawsbuck. Surf out to Mistralton Cave: inside are Axew (which evolves into Haxorus, one of the strongest in-game Pokémon), Aron/Boldore lines, Woobat, and Drilbur in the dust clouds, plus TM80 Rock Slide. The cave is dark inside, so bring Flash (TM70 from Castelia)."
+      },
+      {
+        "heading": "Chargestone Cave",
+        "text": "Continuing north you enter Chargestone Cave, a cave of floating magnetic stones that drift and can be pushed into gaps to open paths. Electric and Steel types dominate: Joltik, Ferroseed, Tynamo, Klink, Nosepass, and Drilbur. Joltik's Compound Eyes and Ferroseed's bulk carry well into the late game. A Thunder Stone lies somewhere in the cave."
+      },
+      {
+        "heading": "Mistralton City and the Master Ball",
+        "text": "Mistralton City sits at the foot of Celestial Tower, surrounded by an airport runway that is Skyla's gym. Professor Juniper gives you the Master Ball here — save it; the best targets come after the credits. TM58 Sky Drop and TM40 Aerial Ace are on the runway, and TM55 Acrobatics is Skyla's reward. A woman in the southeast house gives HP Up items as your TM collection grows."
+      },
+      {
+        "heading": "Gym Battle: Skyla (Flying type)",
+        "text": "Skyla's gym launches you through cannon-like ride platforms. Her Normal Mode team is Swoobat, Skarmory, and a Swanna ace around Level 39 (Challenge Mode adds Sigilyph and lifts the ace to Level 42). Skarmory is Steel/Flying — Electric and Fire break it, Ice does not. Swanna is Water/Flying, so Electric hits it hard. Electric, Ice, and Rock coverage wins this gym; the Jet Badge and TM62 Acrobatics are your rewards."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "North of Mistralton is Route 7 (home of the optional Celestial Tower) leading to Lentimas Town and Reversal Mountain — the first leg of the long east-side journey to Drayden's Dragon gym in Opelucid."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/mistralton-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Reversal Mountain, Undella and Drayden's Legend Badge",
+    "description": "Travel Route 7 to Lentimas Town, cross Reversal Mountain to Undella, battle Hugh twice, cross the east coast to Opelucid, and defeat Drayden for the Legend Badge.",
+    "sections": [
+      {
+        "heading": "Route 7 and Celestial Tower",
+        "text": "North of Mistralton City, Route 7 holds TM81 X-Scissor and grass encounters like Zangoose, Seviper, Cubchoo, and Zebstrika — Cubchoo gives you an early Ice type that is gold against the coming Dragon gym. The Celestial Tower to the north is optional: it contains TM61 Will-O-Wisp, TM65 Shadow Claw, and Litwick lines that evolve into Chandelure."
+      },
+      {
+        "heading": "Lentimas Town and Reversal Mountain",
+        "text": "Fly or walk to Lentimas Town (a town built into a valley; it holds TM57 Charge Beam and a Fire Stone). From there enter Reversal Mountain, a long cave crossing — it holds TM30 Shadow Ball and TM69 Rock Polish, plus Skarmory, Vibrava, Drifblim, Skorupi, and Excadrill encounters. The interior differs slightly between Black 2 and White 2."
+      },
+      {
+        "heading": "Undella Town and the First Hugh Battle",
+        "text": "Reversal Mountain exits into Undella Town on the east coast. Hugh challenges you here for the first of two story battles on this leg — his team is built around his starter around Level 41. Undella Bay is a large water area you will return to post-game for Dive."
+      },
+      {
+        "heading": "Route 13, Lacunosa and Hugh Again",
+        "text": "Take Route 13 west to Lacunosa Town; Hugh battles you a second time with his starter around Level 43. Route 13's grass has Absol, Lunatone/Solrock, Tangela, and Pelipper — and Cobalion stands waiting here for the post-game. Continue across Route 12, Village Bridge (where water encounters like Mantyke and Alomomola appear), and Route 11 to Opelucid City; Virizion stands on Route 11 for after the credits."
+      },
+      {
+        "heading": "Gym Battle: Drayden (Dragon type)",
+        "text": "Drayden's gym in Opelucid City is themed around dragons. His Normal Mode team is Druddigon, Flygon, and a Haxorus ace around Level 48 (Challenge Mode adds Altaria and lifts the ace to Level 52). Haxorus hits extremely hard and often sets up — answer fast with Ice or Fighting. Druddigon's Rough Skin punishes contact moves. Ice is four times effective on Flygon and double on the other Dragons; stock up on Full Heals, this leg is long between Pokémon Centers."
+      },
+      {
+        "heading": "Rewards and the Frozen City",
+        "text": "Victory earns the Legend Badge and TM82 Dragon Tail — and with this badge, traded Pokémon obey you up to Level 80. Immediately after, Neo Team Plasma attacks and freezes Opelucid City solid. The story then redirects you back west: the only way forward is the Marine Tube from Undella Town, an undersea tunnel to Humilau City."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/opelucid-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Marine Tube and Marlon's Wave Badge",
+    "description": "Dive through the Marine Tube from Undella to Humilau City, sweep Seaside Cave, and defeat Water-type Gym Leader Marlon for the Wave Badge.",
+    "sections": [
+      {
+        "heading": "The Marine Tube",
+        "text": "With Opelucid frozen, the story sends you back to Undella Town. Walk through the Marine Tube — an underwater tunnel connecting the west and east coasts — which holds TM42 Facade and exits into Humilau City. This is the longest single tunnel in Unova; keep your party healed before entering."
+      },
+      {
+        "heading": "Route 22, Route 21 and Seaside Cave",
+        "text": "Around Humilau, Route 22's grass holds Mienfoo, Delibird, Amoonguss, and Pelipper, while the waters off Route 21 have Mantyke, Remoraid, and Alomomola. Seaside Cave is an optional cave on the west route that contains Golduck, Boldore, Woobat, Tynamo/Eelektrik, Shuckle, and Seel — a Black Belt blocks part of it until the story moves on."
+      },
+      {
+        "heading": "Humilau City",
+        "text": "Humilau City is a small coastal town whose Gym Leader Marlon surfs on water platforms. Surfing around the city and bay reveals Corsola, Staryu, and Frillish. Stock Potions before the gym — Water moves plus Seismic Toss-style chip damage add up."
+      },
+      {
+        "heading": "Gym Battle: Marlon (Water type)",
+        "text": "Marlon's gym battles take place on moving water platforms. His Normal Mode team is Carracosta, Wailord, and a Jellicent ace around Level 51 (Challenge Mode adds Mantine and lifts the ace to Level 55). Electric and Grass moves are his weakness; a well-trained Grass or Electric attacker ends it quickly. Victory earns the Wave Badge and TM55 Scald."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "The Wave Badge completes all eight Unova gyms. The story now returns to Neo Team Plasma: board their airborne ship, the Plasma Frigate, with Hugh, crack its password-locked doors, and chase them toward Giant Chasm where the fate of Kyurem and N is decided."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/humilau-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Storming the Plasma Frigate",
+    "description": "Board the Neo Team Plasma airship with Hugh, solve the randomized password doors, battle Colress and Zinzolin, and sail toward Giant Chasm.",
+    "sections": [
+      {
+        "heading": "Story Setup",
+        "text": "After the Wave Badge, Neo Team Plasma resurfaces. Hugh and a small crew board the Plasma Frigate — Team Plasma's massive flying battleship — to stop them before they reach their goal. This is the story's climax: the ship sails across Unova while you fight through its decks."
+      },
+      {
+        "heading": "Password Doors",
+        "text": "Many doors on the Frigate are locked behind passwords that are randomized for every save file — copying a password from the internet will not work. Instead, talk to the Plasma grunts you defeat: each one gives a hint about the current password. Collect hints and enter the answer at the doors as you go."
+      },
+      {
+        "heading": "Battles Aboard",
+        "text": "Expect scripted battles with Plasma executives as you push deeper: Colress (the former scientist) and Zinzolin (leader of the new Neo Team Plasma) both fight you on the ship. TM67 Retaliate is found aboard. Stock up on healing items — the Frigate has long stretches without a Pokémon Center."
+      },
+      {
+        "heading": "The Voyage to Giant Chasm",
+        "text": "As the Frigate crosses the region, the story reveals what Neo Team Plasma wants: to use the dragon Pokémon Kyurem as part of their plan involving the plasma researcher N. The ship eventually docks at Giant Chasm, a forested crater in the mountains that becomes the stage for the final confrontation."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "At Giant Chasm you fight through Plasma forces in the forest, face Kyurem itself, then N, and finally the mastermind Ghetsis. Winning opens Route 23 and Victory Road — the final road to the Pokémon League."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/humilau-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Giant Chasm: Ghetsis and Black Kyurem Awakened",
+    "description": "Fight through Neo Team Plasma in Giant Chasm, watch Kyurem absorb N's dragon, defeat Ghetsis's six-Pokémon team, and receive HM05 Waterfall.",
+    "sections": [
+      {
+        "heading": "Giant Chasm",
+        "text": "Giant Chasm is a forested crater where the Plasma Frigate docks. Fight through waves of Neo Team Plasma grunts in the woods — bring Fighting and Ice coverage plus plenty of healing, because the climactic battles hit hard."
+      },
+      {
+        "heading": "Kyurem and the Two Dragons",
+        "text": "Midway through the chasm, the story reaches its peak: the legendary dragon Kyurem is present, and N's dragon (Zekrom in Black 2, Reshiram in White 2) appears. Kyurem absorbs N's dragon into itself — Black Kyurem in Black 2 — and attacks. You cannot catch Kyurem during the story; it is a scripted event."
+      },
+      {
+        "heading": "The N Battle",
+        "text": "N, the teenage plasma researcher who has been guiding Neo Team Plasma, steps in to fight you with their full team. Treat this as a major boss fight — heal before it and bring your strongest six."
+      },
+      {
+        "heading": "Gym Leader Ghetsis",
+        "text": "The final boss is Ghetsis, the mysterious chairman of Team Plasma. His Normal Mode team runs six Pokémon up to Level 52: Cofagrigus, Seismitoad (Water/Ground — only Grass hits it super-effectively), Eelektross (Levitate makes it immune to Ground), Drapion, Toxicroak, and a Life Orb-holding Hydreigon as the ace. Plan coverage for every typing — Hydreigon's Life Orb makes it the biggest threat."
+      },
+      {
+        "heading": "Victory and HM05 Waterfall",
+        "text": "After Ghetsis falls, Neo Team Plasma collapses and the chasm calms. At the entrance to Victory Road, N gives you HM05 Waterfall before parting ways. The story chapter ends here — you have all eight badges and the road to the League is open."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "Head to Route 23 and Victory Road. Inside Victory Road, Hugh stops you for one last story battle before you challenge the Elite Four and Champion Iris."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/humilau-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Victory Road and the Elite Four",
+    "description": "Cross Route 23, win Hugh's final story battle, navigate Victory Road's waterfalls with Waterfall and Strength, and defeat all four Elite Four members in any order.",
+    "sections": [
+      {
+        "heading": "Route 23",
+        "text": "Route 23 stretches north from Opelucid City to the gates of Victory Road. Its grass and items include TM35 Flamethrower, TM12 Taunt, and TM05 Roar — level up your party here before the League."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Victory Road is a large cave network requiring HM05 Waterfall for its waterfalls and HM04 Strength for its boulder puzzles — the final use of both HMs in the main story. TM93 Wild Charge is inside, and TM01 Hone Claws is near the Pokémon Center. The cave splits around waterfalls; follow the path north and use Waterfall where the current blocks you."
+      },
+      {
+        "heading": "Hugh's Final Battle",
+        "text": "Before the League, Hugh intercepts you inside Victory Road for the last story battle. His starter is around Level 57 with the rest of his team in the mid-50s — this is the hardest rival fight of the game. Afterward he gives you TM24 Thunderbolt."
+      },
+      {
+        "heading": "The Pokémon League — Elite Four",
+        "text": "The Elite Four rooms can be challenged in any order. All four members field four-Pokémon teams around Level 56 with aces at Level 58 (Challenge Mode pushes everything to Level 60–62). Teams by type: Shauntal (Ghost — Cofagrigus, Drifblim, Golurk, Chandelure; add Banette in Challenge), Marshal (Fighting — Throh, Sawk, Mienshao, Conkeldurr; add Lucario), Grimsley (Dark — Liepard, Scrafty, Krookodile, Bisharp; add Absol), and Caitlin (Psychic — Musharna, Reuniclus, Sigilyph, Gothitelle; add Metagross). Counters by type: Dark/Ghost for Shauntal and Caitlin, Flying/Psychic for Marshal, Fighting/Bug for Grimsley."
+      },
+      {
+        "heading": "League Preparation",
+        "text": "Aim for six party members around Level 55–58 and stock at least 15 Hyper Potions or better — between Elite Four battles you can heal from your bag and swap held items. If you wipe on Caitlin, her bulky Psychic-types fold to Dark attackers like Krookodile."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "After the fourth Elite Four win, the Champion's chamber opens — Iris, Unova's champion from Pokémon Black and White, waits inside with her signature team."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/pokemon-league/",
+      "https://www.serebii.net/black2white2/elitefour.shtml",
+      "https://www.serebii.net/black2white2/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Champion Iris: The Final Showdown",
+    "description": "Face Champion Iris's mixed Dragon-heavy team led by a Focus Sash Haxorus, win the Hall of Fame, and unlock the entire post-game.",
+    "sections": [
+      {
+        "heading": "The Champion's Chamber",
+        "text": "After defeating all four Elite Four members, enter the Champion's chamber in the Pokémon League. Standing there is Iris, champion of Unova and your rival's on-and-off friend — the final boss of the main story."
+      },
+      {
+        "heading": "Iris's Team",
+        "text": "Iris's Normal Mode team is a level-57 core of Hydreigon, Druddigon, Archeops, Aggron, and Lapras, capped by a Level 59 Haxorus holding a Focus Sash (Challenge Mode lifts everything to Level 61–63). The mix is deliberate: a single Ice move will not carry you — Fighting covers Aggron and Lapras while Ice handles the Dragons, and you need two attacks planned for the sash-protected Haxorus since it survives any one hit from full health."
+      },
+      {
+        "heading": "Battle Tips",
+        "text": "Lead with something that pressures her setup while resisting her coverage. Her Dragons and Haxorus are the real threat — a fast Ice move (or strong Fighting for the non-Dragon members) ends the fight quickly. If you are under-leveled, grind in the Victory Road grass, which holds Pokémon in the high 40s and 50s."
+      },
+      {
+        "heading": "Hall of Fame",
+        "text": "Defeat Iris and the credits roll — you have become Champion of Unova. Your save now unlocks the entire post-game: Black 2's famous extra content begins the moment you wake up at home."
+      },
+      {
+        "heading": "What Unlocks Next",
+        "text": "Post-game opens with Alder waiting in Floccesy Town — beating him unlocks the Black Tower battle facility. Then a Zoroark appears in Victory Road leading to N's Castle, followed by Zekrom at Dragonspiral Tower, Kyurem in Giant Chasm, and the full legendary sweep."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/pokemon-league/",
+      "https://www.serebii.net/black2white2/elitefour.shtml",
+      "https://pokemonblack2.org/post-game/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Post-Game: Black Tower and Black Kyurem",
+    "description": "After the credits: beat Alder to unlock the Black Tower, earn Benga's shiny Gible, wake Zekrom, catch and fuse Kyurem, and learn the Black 2 vs White 2 differences.",
+    "sections": [
+      {
+        "heading": "Alder and the Black Tower",
+        "text": "The first post-game stop is Floccesy Town, where Professor Juniper's colleague Alder challenges you. Beat him and he opens the Black Tower (White 2 gets White Treehollow instead) — a ten-area battle facility where enemy levels rise as you climb. Clear all ten areas and Benga gives you a guaranteed shiny Gible (White 2 players get a shiny Dratini)."
+      },
+      {
+        "heading": "N's Castle and Zekrom",
+        "text": "After the Hall of Fame, a Zoroark appears in Victory Road and leads you beneath the Pokémon League to N's Castle. Battle N there; afterwards take the Light/Dark Stone to Dragonspiral Tower on Route 8 to wake the version's signature dragon — Zekrom in Black 2 (Reshiram in White 2) — at Level 70."
+      },
+      {
+        "heading": "Kyurem and DNA Splicers",
+        "text": "Return to Giant Chasm: Kyurem now waits there at Level 70 and can be caught. You also receive the DNA Splicers, which fuse Kyurem with your Zekrom or Reshiram into Black Kyurem or White Kyurem — the game cover legendaries. Fused forms are extremely powerful but cannot breed."
+      },
+      {
+        "heading": "Black 2 vs White 2 Differences",
+        "text": "The two games share the same story but differ in key ways. Black 2 has the harder Challenge Mode (a difficulty key earned via Unova Link post-game) while White 2 has Easy Mode; the Key System lets the two versions swap keys to unlock each other's city and mode. Black 2's post-game city is Black City with the Black Tower; White 2 has White Forest with the White Treehollow. N's dragon is Zekrom (B2) vs Reshiram (W2), the cover Kyurem is Black vs White, the Dreamyard legendary is Latios vs Latias, the Regis key gives Registeel vs Regice, and the version-exclusive Pokémon lists differ (e.g., Cottonee/Whimsicott, Volbeat, Heracross, Gothita line, Vullaby line in Black 2; Petilil/Lilligant, Illumise, Pinsir, Solosis line, Rufflet line in White 2). A few areas also look different between versions."
+      },
+      {
+        "heading": "More Post-Game Goals",
+        "text": "Beyond the legendaries: win the World Leaders Tournament ten times to unlock the Champions Tournament (where Red appears), raise Join Avenue to high rank for shop discounts, finish Pokéstar's post-game films, complete the National Pokédex for the Shiny Charm from Cedric and Professor Juniper, and fill the Unova Pokédex to earn the Nature Preserve permit and a shiny Haxorus."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/post-game/",
+      "https://pokemonblack2.org/version-differences/",
+      "https://www.serebii.net/black2white2/ingametrade.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "All HMs and Essential Competitive Items",
+    "description": "Reference for every HM in Black 2 — where to get it and what it unlocks — plus the held items and battle items that matter for competitive play.",
+    "sections": [
+      {
+        "heading": "HM01 Cut",
+        "text": "Cut is given by Roxie in Virbank City after the Toxic Badge fight. It clears small trees blocking optional areas and is required for several back routes."
+      },
+      {
+        "heading": "HM02 Fly",
+        "text": "Fly is given by Bianca on Route 5 after the Bolt Badge. It warps you to any Pokémon Center or town you have visited — the single biggest time-saver in the game."
+      },
+      {
+        "heading": "HM03 Surf",
+        "text": "Surf is given by Cheren on Route 6 after the Quake Badge. In Generation V there are no badge restrictions on field moves, so you can use it immediately; it opens Mistralton Cave, Undella Bay, and many optional areas."
+      },
+      {
+        "heading": "HM04 Strength",
+        "text": "Strength is given by Hugh in the Castelia Sewers during the Team Plasma sequence. It moves boulders in the sewers and is required inside Victory Road."
+      },
+      {
+        "heading": "HM05 Waterfall",
+        "text": "Waterfall is given by N at the Victory Road entrance after defeating Ghetsis. It is mandatory for Victory Road's waterfall sections and the main story's final stretch."
+      },
+      {
+        "heading": "HM06 Dive",
+        "text": "Dive is given by Hugh in front of Undella Town's gate after you enter the Hall of Fame. It opens the Abyssal Ruins under Undella Bay, which hold every elemental Plate — essential for Arceus if you ever use event distributions."
+      },
+      {
+        "heading": "Not an HM: Rock Smash and Flash",
+        "text": "Unlike earlier generations, Rock Smash is a TM (TM94) in Black 2 and White 2, not an HM — useful for ore and cracked rocks. Flash is TM70 from Mode Street in Castelia and is required to see inside dark caves like Mistralton Cave."
+      },
+      {
+        "heading": "Essential Competitive Items",
+        "text": "For competitive play the important items fall into a few groups. Held items: Life Orb, Choice Specs/Band/Scarf, Expert Belt, Assault Vest, Focus Sash, Eviolite and Prism Scale for unevolved/Pokémon holding them, type-boosting Gems, Air Balloon, Big Root, and Silk Scarf. Battle items: X Attack/Defense/Special Attack/Special Defense/Speed, Dire Hit, Guard Spec, and Full Restore for emergencies. Support items: vitamins (HP Up, Protein, Calcium, Iron, Zinc, Carbos, PP Up/Max), Rare Candies, Heart Scales for the Move Reminder, and EXP Share. Sources include the Poké Mart, the Battle Company, Join Avenue shops, Pokéstar Studios prizes, and Pickup ability finds."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/black-white-2/hms",
+      "https://www.serebii.net/black2white2/tmhm.shtml",
+      "https://www.dittobase.com/black-2-white-2/hms"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Secrets of Rare and Legendary Pokémon",
+    "description": "Where to find every catchable legendary in Black 2's post-game — from the Swords of Justice to Regigigas — plus what is not obtainable in-game.",
+    "sections": [
+      {
+        "heading": "Version Cover and Signature Dragons",
+        "text": "Zekrom (Black 2) or Reshiram (White 2) waits at Dragonspiral Tower on Route 8 after you battle N in N's Castle — Level 70. Kyurem waits in Giant Chasm at Level 70 after that event, and the DNA Splicers let you fuse it with your dragon into Black/White Kyurem."
+      },
+      {
+        "heading": "Swords of Justice",
+        "text": "The three Swords of Justice stand in plain sight during the post-game: Cobalion on Route 13, Terrakion on Route 22, and Virizion on Route 11 — all around Level 45. You walk past them during the main story; they only trigger after the credits."
+      },
+      {
+        "heading": "The Lake Trio",
+        "text": "Uxie, Mesprit, and Azelf appear after completing the Cave of Being event on Route 20. Uxie is outside the Nacrene Museum, Mesprit tops the Celestial Tower, and Azelf stands on Route 23 — all around Level 65."
+      },
+      {
+        "heading": "The Regis and Regigigas",
+        "text": "In the Underground Ruins beneath Clay Tunnel (reached via Driftveil City), Regirock appears first; catching it unlocks the version's key — the Iron Key for Registeel in Black 2 (the Iceberg Key for Regice in White 2) — which opens Registeel's chamber. Bring all three Regis to Twist Mountain to encounter Regigigas around Level 68; Dusk Balls help against the Regis' low catch rates."
+      },
+      {
+        "heading": "Latios, Cresselia and Heatran",
+        "text": "Latios (Black 2) or Latias (White 2) appears in the Dreamyard in Pinwheel Forest at Level 68. Cresselia is on Marvelous Bridge at Level 68, but only after you fetch the Lunar Wing from the Strange House in the Reversal Mountain area. Heatran lives in Reversal Mountain at Level 68, unlocked by finding the Magma Stone on Route 18."
+      },
+      {
+        "heading": "What Is Not Catchable",
+        "text": "Shaymin, Arceus, Deoxys, and Genesect are not obtainable through normal in-game means in Black 2 — they require event distributions that are no longer distributed. The Dream Radar (a 3DS app, only usable if previously downloaded) can transfer certain Pokémon including the Therian Formes of the Forces of Nature and Manaphy egg chains, but the eShop shutdown means new downloads are impossible."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/post-game/",
+      "https://pokemonblack2.org/version-differences/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "en",
+    "order": 17,
+    "chapterTitle": "NPC Trades Guide",
+    "description": "Every in-game NPC trade in Black 2: what you give, what you get, where to find the trader, and the lengthy Yancy/Curtis daily-trade quest.",
+    "sections": [
+      {
+        "heading": "Route 4: Petilil for Cottonee",
+        "text": "In Black 2 only, a girl named Calla in the second house north of the east fountain on Route 4 trades you her Level 20 Petilil (female, Own Tempo, Power Anklet) for a Cottonee. White 2 players get the reverse trade — a male Prankster Cottonee for a Petilil. This is the only version-exclusive NPC trade pair."
+      },
+      {
+        "heading": "Route 7: Gigalith for Emolga",
+        "text": "In the house south of Celestial Tower on Route 7, a trainer named Manny trades you a Level 35 Gigalith (male, Sturdy, Leppa Berry, Adamant) for an Emolga. Gigalith is one of the strongest Rock-types available without events."
+      },
+      {
+        "heading": "Humilau City: Tangrowth for Mantine",
+        "text": "In the south-western house of Humilau City, a trainer named Slick trades you a Level 45 Tangrowth (male, Chlorophyll, Sitrus Berry, Hardy) for a Mantine."
+      },
+      {
+        "heading": "Route 15: Rotom for Ditto",
+        "text": "In a caravan on Route 15, a trainer named Lillian trades you her Level 60 Rotom (Levitate, Max Elixir, Calm) for a Ditto — the same trade as in Black and White. Rotom is a strong all-rounder, and the traded copy cannot be shiny."
+      },
+      {
+        "heading": "Accumula Town: Diana's Two Trades",
+        "text": "In the southernmost building of Accumula Town, Diana trades you a Level 40 Ambipom (Pickup, Sitrus Berry, Jolly) for an Excadrill. After that trade she offers a second one: a Level 40 Alakazam (Synchronize, Lum Berry, Timid) for a Hippowdon. Diana is battleable after each trade, so you can re-challenge her."
+      },
+      {
+        "heading": "Yancy and Curtis: The Daily Traders",
+        "text": "The biggest trades are the daily exchanges with Yancy (if you are male) or Curtis (if you are female). The quest is long: find the Dropped Item in Nimbasa City, return it after about ten area-specific calls via the Xtransceiver, reach 30 calls, meet them at the Nimbasa Ferris wheel around call 50, then wait a day and call again to unlock trading. Once unlocked, they offer a rotating list of Level 50 Pokémon — Meowth, Wobbuffet, Ralts, Shieldon, Rhyhorn, Shellos, Mawile, Spiritomb, Snorlax, Teddiursa, Spinda, and Togepi for Yancy; Mankey, Wobbuffet, Ralts, Cranidos, Rhyhorn, Shellos, Sableye, Spiritomb, Snorlax, Phanpy, Spinda, and Togepi for Curtis — and accept any Pokémon you offer, once per day. Their Pokémon have fixed natures and held items."
+      },
+      {
+        "heading": "Notes",
+        "text": "Most NPC trades are one-time only and the received Pokémon cannot be shiny, though they do have set natures, abilities, and held items. The Yancy/Curtis trades repeat daily and are the only way to get some species without events or Dream Radar. Always deposit your traded-in Pokémon first if you want to keep it — trade-ins are gone for good."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/black2white2/ingametrade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_2_and_White_2",
+      "https://pokemonblack2.org/post-game/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

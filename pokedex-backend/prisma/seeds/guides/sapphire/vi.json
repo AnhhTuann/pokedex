@@ -1,0 +1,468 @@
+[
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Littleroot Town và khởi đầu hành trình",
+    "description": "Chọn starter ở Littleroot Town, thắng đối thủ trên Route 101 và đi về phía bắc qua Oldale Town tới Petalburg City.",
+    "sections": [
+      {
+        "heading": "Bắt đầu tại Littleroot Town",
+        "text": "Bắt đầu game tại Littleroot Town, một ngôi làng yên bình ở tây nam Hoenn. Khám phá ngôi nhà, gặp mẹ và tới phòng thí nghiệm để nhận một Starter Pack cùng Pokédex từ giáo sư Birch. Chọn Treecko, Torchic hoặc Mudkip."
+      },
+      {
+        "heading": "Route 101 và Oldale Town",
+        "text": "Rời thị trấn về phía bắc lên Route 101, tuyến cỏ cao với Pokémon hoang dã cấp thấp. Đi theo đường tới Oldale Town, nơi một cụ ông giải thích về lịch sử vùng Hoenn và đưa bạn Potion."
+      },
+      {
+        "heading": "Petalburg City và mục tiêu đầu tiên",
+        "text": "Petalburg City là trung tâm đầu tiên: có Pokémon Center, Poké Mart và hai gym (một trong đó là của Norman, bố bạn). Tiếp tục tới Petalburg Woods ở phía đông để bắt đầu săn Pokémon mới."
+      },
+      {
+        "heading": "Điềm báo Team Aqua",
+        "text": "Team Aqua — nhóm phản diện muốn mở rộng biển cả nhờ Kyogre — xuất hiện sớm khắp Hoenn. Grunt của chúng có thể thách đấu bạn trên các route; ghi nhớ danh tính này vì họ sẽ tái xuất trong cốt truyện chính của Sapphire."
+      },
+      {
+        "heading": "Checklist và bước tiếp",
+        "text": "Checklist: nhận starter, thắng đối thủ trên Route 101, tới Petalburg City, mua sẵn Potion tại Poké Mart. Tiếp theo, vào Petalburg Woods đi về phía đông để gặp Mr. Briney và bắt đầu nhiệm vụ đầu tiên."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire",
+      "https://www.serebii.net/rubysapphire/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Rừng Petalburg và Huy hiệu Đá",
+    "description": "Vượt qua Rừng Petalburg, đến Rustboro City và giành Huy hiệu Đá từ Roxanne trong khi vụ trộm Devon Goods bắt đầu.",
+    "sections": [
+      {
+        "heading": "Rừng Petalburg",
+        "text": "Rừng Petalburg là khu rừng lớn phía đông Petalburg City với nhiều lối ra. Hãy chú ý các lối ra phía bắc và đông — huấn luyện viên và Pokémon hoang càng sâu trong rừng càng mạnh. Lối ra dẫn đến Rustboro City nằm ở phía đông khu rừng."
+      },
+      {
+        "heading": "Rustboro City và Gym của Roxanne",
+        "text": "Rustboro City là thị trấn công nghiệp nhỏ. Gym do Roxanne làm chủ gồm các sàn đá với tường chắn — bạn phải di chuyển cẩn thận để tránh Pokémon hệ Đá. Đội hình của Roxanne chủ yếu là Pokémon hệ Đá như Geodude và Nosepass, nên chiêu hệ Nước, Cỏ hoặc Đấu có hiệu quả. Chiến thắng sẽ nhận Huy hiệu Đá và mở khóa HM01 Cut ngoài trận đấu."
+      },
+      {
+        "heading": "Vụ trộm Devon Goods",
+        "text": "Sau trận đấu huy hiệu, một nhà nghiên cứu Devon Goods từ Rừng Petalburg đến báo tin: Team Aqua đã trộm mất Devon Goods — những linh kiện quan trọng mà Thuyền trưởng Stern cần. Nhiệm vụ của bạn là lấy lại chúng. Hỏi thăm mọi người; một cụ ông tên Mr. Briney trên Route 116 cho biết bọn trộm đã bắt con Wingull tên Peeko làm con tin và trốn vào Đường hầm Rusturf."
+      },
+      {
+        "heading": "Giải cứu trong Đường hầm Rusturf",
+        "text": "Đường hầm Rusturf trên Route 116 là hang động có khu vực nước. Khi chưa có Surf, bạn phải đi đường trên vòng qua phần nước, bám theo lối đi cẩn thận qua các đường hầm. Ở điểm sâu nhất, bạn đối đầu với một grunt Team Aqua, đánh bại hắn và lấy lại Devon Goods. Bạn cũng giải cứu Peeko — con Wingull của Mr. Briney, hữu ích cho việc Surf sau này."
+      },
+      {
+        "heading": "Trở về Slateport",
+        "text": "Mang Devon Goods đến cho Thuyền trưởng Stern. Slateport City trên Route 109 là thị trấn cảng với bến tàu, Bảo tàng Đại dương và không khí dưới nước đặc trưng. Giao linh kiện xong, bạn có thể đi phà đến Dewford Town phía bắc — cửa ngõ đến phần lớn Hoenn."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: giành Huy hiệu Đá, đánh bại Roxanne, lấy lại Devon Goods, giải cứu Peeko trong Đường hầm Rusturf, giao linh kiện cho Stern tại Slateport. Tiếp theo: đi phà đến Dewford Town để nhận Huy hiệu Nắm tay từ Brawly."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_3"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Dewford Town, Hang Granite và Huy hiệu Nắm tay",
+    "description": "Đi phà đến Dewford Town, khám phá Hang Granite và đánh bại Brawly để nhận Huy hiệu Nắm tay.",
+    "sections": [
+      {
+        "heading": "Dewford Town",
+        "text": "Dewford Town là thị trấn cảng nhỏ đến được bằng phà từ Slateport. Nơi đây có Pokémon Center, Poké Mart và một Xưởng đóng tàu. Gym địa phương do Brawly — một chuyên gia hệ Đấu trẻ — điều hành. Trước khi thách đấu, bạn có thể ghé Hang Granite trên Route 116 phía nam để tìm vật phẩm hiếm và Pokémon độc quyền của phiên bản."
+      },
+      {
+        "heading": "Hang Granite",
+        "text": "Hang Granite là hang đá phía nam Dewford Town với những tảng đá lớn chặn đường — sau này bạn sẽ cần Strength để dời chúng. Pokémon hoang trong hang mạnh hơn ngoài route; ở Sapphire, Sableye là Pokémon độc quyền tại đây thay vì Mawile của Ruby. Đào kỹ các bức tường để tìm vật phẩm và Pokémon hiếm."
+      },
+      {
+        "heading": "Gym của Brawly",
+        "text": "Gym Dewford của Brawly khá đơn giản: một loạt phòng nhỏ với huấn luyện viên, kết thúc là chính Brawly. Đội hình của hắn toàn hệ Đấu, dẫn đầu là Makuhita và Machop khoảng cấp 17-18. Chiêu hệ Bay, Tâm linh hoặc hệ khắc chế khác hoạt động tốt. Chiến thắng nhận Huy hiệu Nắm tay, cho phép Pokémon đến cấp 30 nghe lời và mở khóa HM04 Flash ngoài trận."
+      },
+      {
+        "heading": "Route 117 và Route 118",
+        "text": "Route 117 chạy về phía tây từ Dewford với huấn luyện viên và Pokémon hoang, kết nối về phía Route 105 gần Petalburg. Route 118 là tuyến đường dài phía nam, cuối cùng dẫn đến khu vực quanh Lavaridge khi bạn quay lại hướng đó. Hiện tại, hãy quay về Slateport rồi đi nam về Mauville City trên Route 110."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: đến Dewford Town bằng phà, tùy chọn khám phá Hang Granite, đánh bại Brawly nhận Huy hiệu Nắm tay. Tiếp theo: từ Slateport đi nam qua Route 110 đến Mauville City để nhận Huy hiệu Động cơ từ Wattson."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_4",
+      "https://www.serebii.net/rubysapphire/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Mauville City, Đường lửa và Huy hiệu Động cơ",
+    "description": "Vượt qua Đường lửa đến Mauville City và giành Huy hiệu Động cơ trong nhà máy điện bỏ hoang.",
+    "sections": [
+      {
+        "heading": "Route 110 và Route 111",
+        "text": "Phía nam Slateport, Route 110 dẫn đến Route 111 — một route lớn có cỏ cao và nhiều huấn luyện viên. Route này chia thành phần bắc và nam nối với nhau qua Đường lửa. Hãy luyện thêm nếu cần — cấp độ Pokémon hoang tăng dần dọc tuyến đường. Grunt Team Aqua cũng xuất hiện thường xuyên hơn ở các route giữa game trong Sapphire."
+      },
+      {
+        "heading": "Đường lửa",
+        "text": "Đường lửa là hang động núi lửa ngắn nối Route 111 phía bắc và nam. Bên trong chủ yếu là Pokémon hệ Lửa và Đá, nên một lead hệ Nước hoặc Đất rất hữu ích. Đường đi thẳng với huấn luyện viên dọc đường — mang theo đội hình cân bằng và thuốc hồi phục."
+      },
+      {
+        "heading": "Mauville City",
+        "text": "Mauville City là thành phố công nghiệp mất điện, xây quanh một nhà máy điện đổ nát. Bố cục mê cung với nhiều huấn luyện viên. Gym nằm trong nhà máy cũ, nơi Wattson — chuyên gia hệ Điện trẻ — chờ bạn. Mua sắm ở Poké Mart trước khi vào — huấn luyện viên trong thành phố khá mạnh."
+      },
+      {
+        "heading": "Gym của Wattson",
+        "text": "Gym của Wattson có huấn luyện viên hệ Điện trên sàn mê cung tối với các máy phát điện. Đội hình của hắn gồm Magnemite, Voltorb và Magneton khoảng cấp 20-23. Pokémon hệ Đất là khắc chế kinh điển — một chiêu Đất mạnh có thể hạ gần hết đội hình. Chiến thắng nhận Huy hiệu Động cơ, tăng chỉ số Tốc độ cho Pokémon mang huy hiệu."
+      },
+      {
+        "heading": "Route 112 và Route 113",
+        "text": "Phía bắc Mauville, Route 112 dẫn qua địa hình sa mạc về phía Route 113 và khu vực Viện Thời tiết. Route 113 có khu sa mạc với các cuộc gặp đặc biệt. Từ đây bạn có thể đi về phía tây đến Verdanturf hoặc tiếp tục khám phá các route trung tâm về phía Lavaridge."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: vượt Đường lửa, đến Mauville City, đánh bại Wattson nhận Huy hiệu Động cơ. Tiếp theo: hướng đến Lavaridge Town qua Route 114/115 để thách đấu Flannery — hoặc ghé Petalburg nhận Huy hiệu Cân bằng của Norman trước nếu muốn mở Surf sớm."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_6"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Meteor Falls, Núi lửa Chimney và Huy hiệu Nhiệt",
+    "description": "Đi qua Route 114 đến Meteor Falls và Lavaridge Town, ngăn kế hoạch thiên thạch của Team Aqua và nhận Huy hiệu Nhiệt.",
+    "sections": [
+      {
+        "heading": "Route 114 và Route 115",
+        "text": "Route 114 chạy từ khu vực Mauville về phía tây qua địa hình đẹp đến Route 115, tuyến đường phía nam dẫn đến Lavaridge Town. Ở Sapphire, huấn luyện viên trên Route 114 dùng Seviper thay vì Zangoose của Ruby — dấu hiệu Team Aqua ảnh hưởng đến hệ sinh thái địa phương. Chú ý Pokémon hoang mạnh và cây đánh đầu trên Route 115."
+      },
+      {
+        "heading": "Meteor Falls và Thiên thạch",
+        "text": "Meteor Falls là hang động đầy đá nơi một thiên thạch rơi xuống từ lâu. Bên trong bạn gặp Giáo sư Cozmo, người nghiên cứu khối đá. Team Aqua muốn lấy thiên thạch để thao túng vụ phun trào của Núi lửa Chimney — ở Sapphire mục tiêu của họ là chặn vụ phun trào và lấp đầy miệng núi lửa, giúp Kyogre xuất hiện. Bạn sẽ cần chính thiên thạch này sau trong cốt truyện."
+      },
+      {
+        "heading": "Lavaridge Town và Flannery",
+        "text": "Lavaridge Town nằm cạnh Núi lửa Chimney — ngọn núi bị Team Aqua phong tỏa. Gym khá đơn giản với huấn luyện viên hệ Lửa, kết thúc là Flannery. Đội hình Slugma và Torkoal khoảng cấp 26-28 yếu trước chiêu hệ Nước và Đất. Huy hiệu Nhiệt tăng chỉ số Phòng thủ cho Pokémon mang nó."
+      },
+      {
+        "heading": "Đỉnh Núi lửa Chimney",
+        "text": "Sau Huy hiệu Nhiệt, leo lên đỉnh Núi lửa Chimney. Tại đỉnh, thành viên Team Aqua và Team Magma đánh nhau trong khi cả hai thủ lĩnh xuất hiện. Ở Sapphire, admin Matt dẫn đầu nỗ lực của Aqua; đánh xuyên qua grunt để đến gặp thủ lĩnh. Maxie của Team Magma xuất hiện như đồng minh trong phiên bản này và có thể hỗ trợ bạn. Đánh bại thủ lĩnh Aqua chấm dứt âm mưu thiên thạch và làm dịu núi lửa."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: đi qua Route 114-115, khám phá Meteor Falls, nhận Huy hiệu Nhiệt từ Flannery, leo Núi lửa Chimney và đánh bại thủ lĩnh Team Aqua. Tiếp theo: quay lại Petalburg City nhận Huy hiệu Cân bằng từ Norman — huy hiệu thứ năm then chốt mở khóa Surf."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_9",
+      "https://www.serebii.net/rubysapphire/teamaquamagma.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Gym Petalburg và Huy hiệu Cân bằng",
+    "description": "Đánh bại cha bạn Norman tại Gym Petalburg để nhận Huy hiệu Cân bằng, mở khóa Surf cho biển cả.",
+    "sections": [
+      {
+        "heading": "Quay lại Petalburg",
+        "text": "Sau khi có Huy hiệu Nhiệt, quay lại Petalburg City từ phía bắc qua Route 104/105. Huy hiệu Cân bằng là bước ngoặt của cốt truyện: cần thiết trước khi thách đấu Norman, và chiến thắng sẽ mở khóa HM03 Surf, mở ra các route biển và khu vực mới. Luyện đội hình đến khoảng cấp 25-30 trước — Slaking của Norman rất mạnh."
+      },
+      {
+        "heading": "Gym của Norman",
+        "text": "Norman — cha bạn và Chủ Gym — chỉ dùng Pokémon hệ Thường: Vigoroth và Slaking khoảng cấp 28-31. Chiêu hệ Đấu khắc hệ Thường, nên một Pokémon Đấu mạnh hoặc đòn đánh cấp cao hoạt động tốt. Nhận Huy hiệu Cân bằng sẽ tăng chỉ số Phòng thủ cho Pokémon mang huy hiệu."
+      },
+      {
+        "heading": "Mở khóa Surf",
+        "text": "Sau huy hiệu, bạn có thể dùng HM03 Surf (nhận được từ một Thủy thủ trên Route 105/106 — nhớ lấy nếu chưa có). Surf cho phép băng qua các route biển, đến thị trấn mới như Lilycove City và Route 124, đồng thời truy cập đường nước phía dưới của Đường hầm Rusturf. Điều này mở rộng đáng kể phạm vi di chuyển."
+      },
+      {
+        "heading": "Các route mới",
+        "text": "Với Surf, hãy đi nam từ Petalburg đến Route 105/106 và Route 118, hoặc về phía đông đến phần bắc của Route 111. Biển cũng kết nối đến Route 124 và Lilycove City — trung tâm cốt truyện tiếp theo nơi có căn cứ Team Aqua."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: nhận Huy hiệu Cân bằng từ Norman, lấy HM03 Surf, dùng Surf đến Route 124 và Lilycove City. Tiếp theo: thách đấu Winona tại Fortree City để nhận Huy hiệu Lông vũ, rồi đến Viện Thời tiết và Núi lửa Pyre."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_10",
+      "https://www.serebii.net/rubysapphire/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Fortree City, Viện Thời tiết và Huy hiệu Lông vũ",
+    "description": "Thắng Huy hiệu Lông vũ từ Winona, ngăn Team Aqua cướp Viện Thời tiết và đoạt cầu ở Núi lửa Pyre.",
+    "sections": [
+      {
+        "heading": "Lilycove City và Căn cứ Team Aqua",
+        "text": "Đến Lilycove City bằng cách Surf qua Route 124 — thị trấn ven biển có bến tàu. Căn cứ Team Aqua nằm ở rìa đông bắc thị trấn; grunt của họ có thể chặn lối vào cho đến khi họ trộm tàu ngầm ở Slateport. Bên trong có các bệ dịch chuyển, kênh nước và trận đấu với admin Matt. Có một Master Ball trong khu vực văn phòng thủ lĩnh — nhớ lấy trước khi rời đi, vì căn cứ sẽ không vào lại được sau này."
+      },
+      {
+        "heading": "Fortree City",
+        "text": "Fortree City là thành phố tường trên Route 121, đến được qua Vùng Safari hoặc các route phía bắc. Nơi đây có Pokémon Center và Gym của Winona — chuyên gia hệ Bay. Đội hình của nàng gồm Swellow, Pelipper, Skarmory và Altaria khoảng cấp 31-33. Chiêu hệ Điện hoặc Băng hoạt động tốt. Huy hiệu Lông vũ được trao sau khi đánh bại nàng."
+      },
+      {
+        "heading": "Cuộc đột kích Viện Thời tiết",
+        "text": "Trên Route 119 có Viện Thời tiết kiểm soát thời tiết Hoenn. Team Aqua đột kích nó trong Sapphire để trộm Cầu Xanh — cầu gắn với Kyogre. Sau cuộc đột kích, nhà khoa học của viện giải thích tầm quan trọng của cầu và chỉ bạn đến Núi lửa Pyre trên Route 122 để lấy lại."
+      },
+      {
+        "heading": "Núi lửa Pyre",
+        "text": "Núi lửa Pyre là hang động tối trên Route 122 nơi Team Aqua giữ Cầu Xanh. Dò đường qua mê cung ma và bóng tối — Pokémon hoang ở đây rất mạnh. Trên đỉnh, bạn đấu grunt Aqua và admin Matt, rồi đến thủ lĩnh Archie, người dùng Sharpedo khoảng cấp 25. Đánh bại Archie sẽ lấy lại Cầu Xanh và phá hỏng giai đoạn này của kế hoạch Team Aqua."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: đến Lilycove và khám phá Căn cứ Team Aqua để lấy Master Ball, nhận Huy hiệu Lông vũ từ Winona, lấy lại Cầu Xanh từ Núi lửa Pyre bằng cách đánh bại Archie. Tiếp theo: đến Mossdeep City — căn cứ tàu ngầm của Steven — để nhận HM07 Dive và thách đấu Tate & Liza."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Team_Aqua_Hideout"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Mossdeep City và Huy hiệu Tâm trí",
+    "description": "Đến Mossdeep City, nhận HM07 Dive từ Steven và đánh bại Tate & Liza để nhận Huy hiệu Tâm trí.",
+    "sections": [
+      {
+        "heading": "Mossdeep City",
+        "text": "Mossdeep City là thành phố công nghệ cao trên Route 125/127, đến từ Lilycove qua Route 124. Nơi đây có Trung tâm Vũ trụ Mossdeep và nhà của Steven. Tàu ngầm bị trộm của Thuyền trưởng Stern được nhìn thấy lần cuối gần Sootopolis — Team Aqua dùng nó để đến Hang đáy biển. Khám phá thành phố và ghé nhà Steven ở rìa phía tây bắc."
+      },
+      {
+        "heading": "HM07 Dive",
+        "text": "Steven — nhà vô địch tương lai — sống ở Mossdeep. Nói chuyện với anh ấy tại nhà và anh sẽ trao HM07 Dive cùng hướng dẫn sử dụng. Dive cho phép lặn xuống các lối vào dưới nước trên route như Route 128, dẫn đến Hang đáy biển — nơi Kyogre ngủ say."
+      },
+      {
+        "heading": "Gym của Tate & Liza",
+        "text": "Gym Mossdeep là trận đấu đôi với Tate và Liza — chuyên gia hệ Siêu năng. Đội hình của họ gồm Lunatone và Solrock khoảng cấp 42 — lưu ý ở Sapphire, Lunatone là Pokémon độc quyền xuất hiện nổi bật tại đây trong khi Ruby có Solrock. Chiêu hệ Bóng tối và Ma hệ đánh rất đau. Câu đố gồm băng chuyền bạn phải đi theo; huy hiệu nhận được là Huy hiệu Tâm trí."
+      },
+      {
+        "heading": "Chuẩn bị Route 125-128",
+        "text": "Sau Huy hiệu Tâm trí, luyện đội hình đến khoảng cấp 40+ trước phần kết. Route 125 dẫn đến Route 126/127 kết nối Sootopolis, còn Route 128 chạy dọc bờ biển phía nam với các điểm Dive. Lối vào Hang đáy biển nằm trên Route 128 — lặn xuống để đến đó."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: đến Mossdeep City, nhận HM07 Dive từ Steven, đánh bại Tate & Liza nhận Huy hiệu Tâm trí, chuẩn bị cho chuyến lặn Hang đáy biển. Tiếp theo: lặn ở Route 128 vào Hang đáy biển để đối mặt Kyogre — âm mưu cuối cùng của Team Aqua."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_15",
+      "https://www.serebii.net/rubysapphire/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Kyogre thức tỉnh và Huy hiệu Mưa",
+    "description": "Lặn vào Hang đáy biển, chặn cơn thịnh nộ của Kyogre và nhận Huy hiệu Mưa từ Wallace tại Sootopolis.",
+    "sections": [
+      {
+        "heading": "Hang đáy biển",
+        "text": "Lặn vào Hang đáy biển trên Route 128. Hang động là mê cung đòi hỏi Rock Smash để phá đá nứt và Strength để dời tảng đá. Tại buồng sâu nhất, tàu ngầm bị trộm của Team Aqua đang đậu và thủ lĩnh Archie cố điều khiển Kyogre đang ngủ bằng Cầu Xanh đã đánh cắp. Pokémon không phản ứng — thay vào đó nó thức tỉnh và cuồng nộ, gây mưa cực lớn khắp Hoenn."
+      },
+      {
+        "heading": "Trận chiến Kyogre",
+        "text": "Kyogre là Pokémon hệ Nước cấp 45 với sức bền và đòn tấn công đặc biệt cực mạnh. Có thể bắt được — làm suy yếu cẩn thận và dùng Ultra Ball hoặc Dusk Ball để tăng tỷ lệ. Nếu đánh bại nó, bạn có thể quay lại qua Hang của Khởi nguồn để thử bắt. Chiêu hệ Điện và Cỏ là khắc chế tự nhiên."
+      },
+      {
+        "heading": "Sootopolis City",
+        "text": "Sau khi Kyogre biến mất, thời tiết trở lại bình thường. Đến Sootopolis City trên Route 126 — thành phố từng bị khóa bởi mưa cho đến khi thần thú bị xử lý. Wallace, Chủ Gym cuối cùng, chờ trong gym thành phố. Đội hình toàn hệ Nước khoảng cấp 40-43, gồm Whiscash, Sealeo và Milotic. Chiêu hệ Điện và Cỏ khắc chế tốt."
+      },
+      {
+        "heading": "Huy hiệu Mưa của Wallace",
+        "text": "Đánh bại Wallace sẽ nhận Huy hiệu Mưa — huy hiệu thứ tám và cuối cùng của Hoenn. Với đủ tám huy hiệu, bạn có thể thách đấu Tứ đại trong Ever Grande City. Hãy kiểm tra các vật phẩm và hội thoại tùy chọn của Wallace trước khi rời Sootopolis."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: lặn vào Hang đáy biển, chiến hoặc bắt Kyogre, đến Sootopolis City, đánh bại Wallace nhận Huy hiệu Mưa. Tiếp theo: đến Ever Grande City và thách đấu Tứ đại cùng Nhà vô địch Steven."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Seafloor_Cavern"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Tứ đại và Nhà vô địch Steven",
+    "description": "Thách đấu Tứ đại Hoenn — Sidney, Phoebe, Glacia và Drake — rồi đánh bại Steven để hoàn thành cốt truyện chính.",
+    "sections": [
+      {
+        "heading": "Ever Grande City",
+        "text": "Ever Grande City là thành phố lớn nhất Hoenn, nơi đặt tòa nhà Pokémon League. Với đủ tám huy hiệu, hãy vào League và chuẩn bị đội hình cân bằng — Tứ đại bao phủ mọi hệ. Tích trữ vật phẩm hồi phục và TM trước khi vào; không có Pokémon Center giữa các trận."
+      },
+      {
+        "heading": "Tứ đại",
+        "text": "Tứ đại Hoenn gồm Sidney (hệ Bóng tối), Phoebe (hệ Ma), Glacia (hệ Băng) và Drake (hệ Rồng). Đội hình của họ rất mạnh — luyện đến khoảng cấp 45-50. Pokémon hệ Bóng tối của Sidney yếu trước Đấu; hệ Ma của Phoebe sợ hệ Bóng tối; hệ Băng của Glacia tan chảy trước Lửa; hệ Rồng của Drake sợ Băng. Mang theo chiêu khắc chế cho từng trận."
+      },
+      {
+        "heading": "Nhà vô địch Steven",
+        "text": "Sau Tứ đại, Nhà vô địch Steven chờ bạn với đội hình mạnh và đa dạng do Metagross dẫn đầu. Đội hình của anh trải nhiều hệ; cần đội hình cân bằng, vật phẩm hồi phục và chiêu khắc chế. Đánh bại anh sẽ đăng quang bạn là Nhà vô địch, mở khóa Đại sảnh Danh vọng, phần kết và nội dung hậu game."
+      },
+      {
+        "heading": "Nội dung mở khóa sau chức vô địch",
+        "text": "Sau khi trở thành Nhà vô địch, các khu vực mới mở: Chiến trường ở phía đông bắc thành phố, Tháp Chiến đấu cho các trận đơn, và Pokémon thần thoại lang thang xuất hiện trong tự nhiên. Đại sảnh Danh vọng ghi lại đội hình của bạn — bạn có thể chơi tiếp tự do hoặc thách đấu Chiến trường để nhận vật phẩm và Pokémon hiếm."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: đến Ever Grande City với đủ 8 huy hiệu, đánh bại Tứ đại, đánh bại Steven, xem Đại sảnh Danh vọng. Tiếp theo: khám phá nội dung hậu game — Tháp Chiến đấu, Latios lang thang (độc quyền Sapphire), Deoxys trên Birth Island và bí mật Mirage Island."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_19"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Thần thoại lang thang và Bí mật ẩn giấu",
+    "description": "Săn Latios lang thang, tìm Deoxys trên Birth Island và khám phá Mirage Island cùng các bí ẩn hậu game.",
+    "sections": [
+      {
+        "heading": "Latios lang thang",
+        "text": "Sau khi trở thành Nhà vô địch, Latios — thần thoại độc quyền của Sapphire — lang thang qua các route Hoenn trong một cuộc gặp cố định đổi vị trí định kỳ. Hãy ghé các route khác nhau để tìm nó. Nó là cấp 50 và có thể bắt được nếu kiên nhẫn. Latias — bản Ruby — không có trong Sapphire trừ qua sự kiện."
+      },
+      {
+        "heading": "Southern Island và Eon Ticket",
+        "text": "Southern Island là đảo nhỏ phía nam Route 134, chỉ đến được với Eon Ticket — vật phẩm sự kiện không thể nhận hợp lệ trong game. Không có vé, bạn không thể đến đó. Đây là nơi Eon còn lại (Latias trong Sapphire) sẽ xuất hiện nếu bạn có vé."
+      },
+      {
+        "heading": "Birth Island và Deoxys",
+        "text": "Birth Island là đảo nhỏ phía đông bắc Route 130, đến được bằng Surf. Nơi đây có Deoxys trong miệng núi lửa — thần thoại hệ Siêu năng đổi dạng tùy cách nhận. Trong Ruby/Sapphire nó xuất hiện như cuộc gặp cố định có thể đấu và bắt. Đây là một trong số ít cách hợp lệ để có Deoxys không cần sự kiện."
+      },
+      {
+        "heading": "Mirage Island",
+        "text": "Mirage Island xuất hiện ngẫu nhiên trên Route 130 — Surf mỗi ngày cho đến khi tìm thấy. Đảo là nhà của Clamperl hoang và Pokémon hiếm khác. Một Clamperl mang DeepSeaScale hoặc DeepSeaTooth có thể tiến hóa thành Relicanth khi trao đổi, rồi Relicanth tiến hóa thành Rayquaza cổ xưa qua Sky Pillar sau Đại sảnh Danh vọng."
+      },
+      {
+        "heading": "Sky Pillar",
+        "text": "Sky Pillar là tháp trên Route 134 chỉ đến được sau khi trở thành Nhà vô địch. Trên đỉnh chờ Rayquaza cấp 70 — một trong những thần thoại mạnh nhất game. Cần Surf và Fly để đến và là thử thách hậu game thực sự."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: trở thành Nhà vô địch, săn Latios lang thang, ghé Birth Island tìm Deoxys, tìm Mirage Island trên Route 130, leo Sky Pillar gặp Rayquaza. Tiếp theo: thách đấu Chiến trường hoặc hoàn thành HM và trao đổi còn lại."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_21",
+      "https://bulbapedia.bulbagarden.net/wiki/Version-exclusive_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Chiến trường và Phần thưởng Hậu game",
+    "description": "Thách đấu các cơ sở Chiến trường ở Ever Grande City để nhận vật phẩm, Pokémon và Điểm Chiến trường hiếm.",
+    "sections": [
+      {
+        "heading": "Tổng quan Chiến trường",
+        "text": "Chiến trường là khu vực hậu game ở phía đông bắc Ever Grande City với nhiều cơ sở thách đấu: Tháp Chiến đấu (trận đơn), Mái vòm Chiến đấu (đấu đôi), Cung điện Chiến đấu (theo hệ), Kim tự tháp Chiến đấu (phá đảo), Đấu trường Chiến đấu (3v3) và Nhà máy Chiến đấu (đội thuê). Mỗi nơi trao Điểm Chiến trường (BP) đổi lấy vật phẩm hiếm."
+      },
+      {
+        "heading": "Tháp Chiến đấu",
+        "text": "Tháp Chiến đấu là cơ sở trận đơn chính. Chuỗi thắng liên tiếp nhận BP và mở đối thủ cấp cao hơn. Giải thưởng hiếm gồm TM, vật phẩm cầm tay và đôi khi cả Pokémon. Đây là cơ sở đơn giản nhất của Chiến trường và là nơi tốt để thử sức đội hình."
+      },
+      {
+        "heading": "Mái vòm và Cung điện Chiến đấu",
+        "text": "Mái vòm Chiến đấu tập trung vào trận đôi — mang theo cặp Pokémon cân bằng. Cung điện Chiến đấu gán cho bạn một chủ đề hệ và thách đấu với chuyên gia hệ đó. Cả hai đều trao BP và vật phẩm hiếm tại các mốc chuỗi thắng."
+      },
+      {
+        "heading": "Kim tự tháp, Đấu trường và Nhà máy",
+        "text": "Kim tự tháp Chiến đấu là cơ sở dạng phá đảo với Pokémon hoang và mục tiêu lên đến đỉnh. Đấu trường Chiến đấu đưa ba Pokémon của bạn đấu với ba đối thủ. Nhà máy Chiến đấu cho bạn đội thuê sáu con và thách đấu thắng bằng đội đó — một ràng buộc thú vị."
+      },
+      {
+        "heading": "Điểm Chiến trường và phần thưởng",
+        "text": "Điểm Chiến trường (BP) nhận từ mọi cơ sở và dùng tại quầy đổi của Chiến trường để lấy vật phẩm như Rare Candy, TM, đá tiến hóa và vật phẩm cầm tay. Hàng đổi luân phiên; quay lại sau khi tích BP. Một số phần thưởng hiếm bao gồm cả Pokémon với giá BP cao."
+      },
+      {
+        "heading": "Checklist và bước tiếp theo",
+        "text": "Checklist: trở thành Nhà vô địch, vào Chiến trường, thách đấu các cơ sở nhận BP, đổi BP lấy vật phẩm hiếm. Tiếp theo: hoàn thành các HM còn lại, xong trao đổi trong game và săn Pokémon độc quyền phiên bản."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_23"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sapphire",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "HM, Vật phẩm Nhiệm vụ và Trao đổi Pokémon",
+    "description": "Thu thập đủ tám HM, dùng các chiêu ngoài trận, hoàn thành trao đổi trong game và các vật phẩm nhiệm vụ tùy chọn.",
+    "sections": [
+      {
+        "heading": "Hướng dẫn HM",
+        "text": "Hoenn có tám HM: HM01 Cut (huy hiệu Rustboro), HM02 Fly (Fortree City), HM03 Surf (huy hiệu Norman), HM04 Flash (huy hiệu Brawly), HM05 Rock Smash (huy hiệu Wattson), HM06 Waterfall (Fortree City), HM07 Dive (Steven ở Mossdeep), HM08 Rock Climb (Fortree City). Một số HM tìm được trong thị trấn chứ không chỉ từ huy hiệu — kiểm tra kỹ Fortree."
+      },
+      {
+        "heading": "Sử dụng chiêu ngoài trận",
+        "text": "Dùng Cut để phá cây nhỏ chặn đường, Surf để qua mặt nước, Strength để đẩy tảng đá, Dive để vào hang dưới nước, Rock Climb để leo vách, Fly để dịch chuyển nhanh giữa các thị trấn đã ghé, Waterfall để leo thác và Flash để soi hang tối. Một số chiêu ngoài trận cần huy hiệu cụ thể, nên quay lại khu vực cũ khi có huy hiệu mới."
+      },
+      {
+        "heading": "Trao đổi trong game",
+        "text": "Một số NPC trao đổi lấy Pokémon hoặc dạng tiến hóa: ở Lilycove City trao đổi cho dòng Zigzagoon/Linoone; ở Slateport trao đổi cho Plusle/Minun; ở Fallarbor Town trao đổi cho Skitty/Delcatty; và các cặp khác trên các route lân cận. Đây là trao đổi một lần — hãy chọn cẩn thận."
+      },
+      {
+        "heading": "Vật phẩm nhiệm vụ và Key Item",
+        "text": "Các key item quan trọng gồm Devon Goods (cốt truyện), thiên thạch (Meteor Falls), Cầu Xanh (Núi lửa Pyre), linh kiện tàu ngầm (Slateport), Eon Ticket (chỉ qua sự kiện) và vật phẩm Shoal cho Relicanth. Giữ các vật phẩm nhiệm vụ trong túi — chúng cần thiết cho cốt truyện và một số nội dung hậu game."
+      },
+      {
+        "heading": "Checklist Pokémon độc quyền phiên bản",
+        "text": "Pokémon độc quyền Sapphire để hoàn thành Hoenn Pokédex: dòng Lotad (Route 102/114), Sableye (Hang Granite), Seviper (Route 114), Lunatone (Meteor Falls) và Kyogre (Hang của Khởi nguồn/Hang đáy biển). Trao đổi với người chơi Ruby để có dòng Seedot, Mawile, Zangoose, Solrock, Groudon và Latias."
+      },
+      {
+        "heading": "Checklist hoàn thành",
+        "text": "Checklist: thu thập đủ 8 HM, dùng chiêu ngoài trận mở khu vực mới, hoàn thành trao đổi trong game, lấy các key item, bắt Pokémon độc quyền Sapphire, trao đổi lấy độc quyền Ruby. Hoenn đã hoàn thành — tận hưởng chức vô địch và các chuyến phiêu lưu hậu game!"
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire",
+      "https://www.serebii.net/rubysapphire/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

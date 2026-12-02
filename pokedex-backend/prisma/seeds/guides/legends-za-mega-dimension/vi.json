@@ -1,0 +1,149 @@
+[
+  {
+    "gameVersion": "legends-za-mega-dimension",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Ansha, Hoopa và các vùng biến dạng đầu tiên",
+    "description": "Mở Mega Dimension và tìm đường vào Hyperspace Lumiose.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Cài Mega Dimension cho Pokémon Legends: Z-A và hoàn thành cốt truyện chính game gốc. Về Hotel Z, theo sự kiện DLC với Ansha rồi hoàn thành Side Mission 120, Donuts of Unworldly Deliciousness!, trước khi bắt đầu khảo sát của Corbeau."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Nhờ Ansha làm donut rồi cho Hoopa ăn để qua vùng biến dạng. Berry ảnh hưởng thuộc tính của donut. Đọc nhiệm vụ của vùng đó và ưu tiên mục tiêu khảo sát khi còn thời gian. Mang đủ bóng cho mục tiêu bắt và một đội sẵn sàng cho mục tiêu chiến đấu."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Hoàn thành khảo sát đầu, đấu Korrina theo nhiệm vụ và đánh bại Rogue Mega Absol Z. Kiểm tra danh sách Hyperspace Missions để tìm sự kiện tiếp theo tại Hotel Z trước khi đi khảo sát mới."
+      }
+    ],
+    "references": [
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://legends.pokemon.com/en-us/news/new_allies",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za-mega-dimension",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Khảo sát và các Rogue Mega Evolution",
+    "description": "Tiến qua Hyperspace Missions 2 đến 7 và làm quen các lượt khảo sát nối tiếp.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Phản hồi Lebanne ở Hotel Z và hoàn thành trận với Lebanne cùng Gwynn. Tiếp tục khảo sát ở Mission 3 rồi xử lý vùng biến dạng có Rogue Mega Staraptor."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Ở Mission 4, đi cùng Ansha và Korrina đến bảo tàng và Café Soleil. Kiểm tra phòng chiến lược ở Mission 5. Ở Mission 6, quay lại khảo sát và thắng Rogue Mega Tatsugiri. Khi trở về Hotel Z, đến thăm Naveen để xong Mission 7."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Xem mục tiêu đang ghim trên bản đồ khi khảo sát xong. Nhiệm vụ bắt buộc tiếp theo có thể là sự kiện ở khách sạn hoặc thành phố. Thu thập Berry trong hyperspace cho các donut sau và theo dõi nhiệm vụ phụ riêng với các khảo sát đánh số."
+      }
+    ],
+    "references": [
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://legends.pokemon.com/en-us/news/new_allies",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za-mega-dimension",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Mối đe dọa Lumiose và Darkrai",
+    "description": "Xong Survey 4–6 và ngăn Hyperspace Lumiose lấn át thành phố.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Dùng các dấu nhiệm vụ mới để xong khảo sát Mission 8 và thắng Rogue Mega Meowstic. Tiếp tục khảo sát Mission 9 và đấu Rogue Mega Heatran. Sau đó trở lại Hotel Z và kiểm tra Lida trong Mayhem at Midnight."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Hoàn thành khảo sát cuối rồi theo chỉ dẫn cốt truyện vào vùng biến dạng của Darkrai. Khi đấu Rogue Mega Darkrai, quan sát chuỗi tấn công và rời vùng báo hiệu trước khi cho Pokémon quay lại. Bắt Darkrai sau trận rồi xem đoạn kết.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 491,
+            "key": "darkrai",
+            "label": "Darkrai",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Mission 11 kết thúc cốt truyện chính DLC. Trở lại gặp nhóm ở Hotel Z khi sẵn sàng theo đuổi mong muốn của Ansha và ba Pokémon huyền thoại trong các nhiệm vụ còn lại."
+      }
+    ],
+    "references": [
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://legends.pokemon.com/en-us/news/new_allies",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za-mega-dimension",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Mong muốn của Ansha và ba huyền thoại hậu truyện",
+    "description": "Dùng công thức đặc biệt để đến chỗ Groudon, Kyogre và Rayquaza.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Bắt đầu The Greatest Gift rồi theo manh mối đến vùng biến dạng ruby và sapphire. Làm hai nhiệm vụ liên kết A Ruby-Red Legend và A Sapphire-Blue Legend với Omega Old-Fashioned Donut và Alpha Old-Fashioned Donut tương ứng. Thắng và bắt Groudon cùng Kyogre sau các trận Primal.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 383,
+            "key": "groudon",
+            "label": "Groudon",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 382,
+            "key": "kyogre",
+            "label": "Kyogre",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Tiếp tục nghiên cứu Rayquaza rồi dùng công thức Delta Old-Fashioned Donut của Ansha cho vùng biến dạng emerald. Chuẩn bị cho cả hai giai đoạn trận Rayquaza và tiếp tục di chuyển khi lốc xoáy xuất hiện. Bắt Rayquaza rồi báo lại Ansha tại Hotel Z.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 384,
+            "key": "rayquaza",
+            "label": "Rayquaza",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Kiểm tra Hyperspace Missions 12–14 rồi tiếp tục hoàn thiện Hyperspace Pokédex, thu thập Mega Stone hoặc làm nhiệm vụ phụ. Các hoạt động này vẫn tiếp tục được sau khi câu chuyện của Ansha kết thúc."
+      }
+    ],
+    "references": [
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://legends.pokemon.com/en-us/news/new_allies",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions/thegreatestgift.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

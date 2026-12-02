@@ -1,0 +1,634 @@
+[
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Chương 1: Rơi xuống từ bầu trời Hisui",
+    "description": "Bắt đầu hành trình trong Pokémon Legends: Arceus: tỉnh dậy trên bờ biển Hisui sau cú rơi từ trên trời, tạo nhân vật, gặp Galaxy Team và lên đường đến Jubilife Village.",
+    "sections": [
+      {
+        "heading": "Cú rơi từ bầu trời",
+        "text": "Pokémon Legends: Arceus mở đầu bằng một vụ tai nạn: nhân vật của bạn rơi từ trời xuống và trôi dạt vào một vùng đất hoang dã xa lạ. Đây không phải RPG truyền thống — trò chơi kết hợp khám phá thế giới mở với nghiên cứu Pokémon. Sau đoạn mở đầu, bạn chọn ngoại hình và đặt tên nhân vật; đây là lúc duy nhất trong game để định hình con người bạn."
+      },
+      {
+        "heading": "Tỉnh dậy trên bờ biển",
+        "text": "Bạn tỉnh dậy gần phế tích một ngôi đền cổ trên bờ biển và được một Pokémon kết bạn. Phần mở đầu tương tác này cho bạn chọn cách đối xử với đồng hành mới — những lựa chọn ở đây đặt tông cho thông điệp của game: xây dựng lòng tin với Pokémon hoang dã thay vì đánh bại chúng."
+      },
+      {
+        "heading": "Galaxy Team tìm thấy bạn",
+        "text": "Galaxy Team — tổ chức nghiên cứu Pokémon khắp thiên hà — lần theo dấu vết và đưa bạn lên tàu. Bạn biết mình đã rơi vào vùng Hisui, vùng đất cách vùng Sinnoh mà bạn biết hàng thế kỷ. Galaxy Team muốn lập căn cứ nghiên cứu tại Hisui, và bạn tình nguyện cùng họ khảo sát vùng đất này."
+      },
+      {
+        "heading": "Hạ cánh xuống Hisui",
+        "text": "Bạn đáp xuống một bãi biển và được dẫn đường đến Jubilife Village, khu định cư chính của Hisui. Dọc đường gặp các thành viên Galaxy Team đầu tiên và làm quen với vòng lặp cốt lõi: quan sát Pokémon hoang dã trong môi trường tự nhiên, làm suy yếu bằng chiến đấu hoặc bắt trực tiếp, rồi ghi lại vào Pokédex. Hisui không có bụi cỏ cao — Pokémon hiện rõ ngoài thế giới, và cách bạn tiếp cận (lén lút, chiến đấu hay ném Poké Ball) quyết định mọi cuộc chạm trán."
+      },
+      {
+        "heading": "Đến nơi và những bước đầu",
+        "text": "Jubilife Village trở thành căn cứ của bạn. Ghé Wallflower để ăn — bữa ăn tạm thời tăng chỉ số — tìm trụ sở Galaxy Team, và biết rằng phòng thí nghiệm của Giáo sư Laventon là chìa khóa cho Pokédex. Chẳng mấy chốc bạn được phân cho chỗ ở cùng Survey Corps — đơn vị khảo sát thực địa của Galaxy Team — và những nhiệm vụ đầu tiên bắt đầu."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: hoàn thành phần mở đầu, tạo nhân vật, gặp Galaxy Team, hạ cánh xuống Hisui và đến Jubilife Village. Tiếp theo là 'In an Unfamiliar Land' — ổn định cuộc sống ở Wallflower và chỗ ở Survey Corps — rồi đến bài thi vào Galaxy Team, yêu cầu bắt một Bidoof, một Starly và một Shinx tại Obsidian Fieldlands."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus",
+      "https://dexvoyage.com/walkthrough/legends-arceus/",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Chương 2: Cuộc sống ở Jubilife Village",
+    "description": "Định cư cuộc sống Hisui: hoàn thành 'In an Unfamiliar Land', vượt qua bài thi vào Galaxy Team bằng cách bắt Bidoof, Starly và Shinx, chọn đồng đội đầu tiên và giành quân hàm Survey Corps.",
+    "sections": [
+      {
+        "heading": "In an Unfamiliar Land",
+        "text": "Nhiệm vụ chính đầu tiên đưa bạn đến Wallflower — quán ăn của Jubilife — rồi đến chỗ ở Survey Corps được phân. Những nhiệm vụ đầu này cố tình nhẹ nhàng — dạy bạn nói chuyện với dân làng, đi theo điểm đánh dấu, và dùng những thứ cơ bản của thế giới mở Hisui. Dân làng giao cho bạn Requests (side quest của game), và thị trấn dần mở ra khi bạn tiến triển."
+      },
+      {
+        "heading": "Bài thi vào Galaxy Team",
+        "text": "Đội trưởng Cyllene của Galaxy Team giao bài thi: bắt một Bidoof, một Starly và một Shinx tại Obsidian Fieldlands để chứng minh bạn có thể khảo sát Hisui. Ra khỏi cổng trước của Jubilife, đến fieldlands, và dùng lén lút cùng Poké Ball chuẩn xác — giai đoạn đầu, chiến đấu thường là lựa chọn rủi ro hơn. Bạn cũng có thể dùng Pokémon sẵn có để tính vào bài thi; bắt loài mới thường dễ hơn."
+      },
+      {
+        "heading": "Chọn đồng đội đầu tiên",
+        "text": "Sau bài thi bạn chọn một Pokémon đã bắt làm đồng đội đầu tiên — loài nào chọn cũng không ảnh hưởng lớn về mặt cơ chế, nhưng nó sẽ là gương mặt đội của bạn trong những giờ đầu. Báo cáo với Cyllene để xác nhận vị trí trong Galaxy Team và nhận quân hàm Survey Corps đầu tiên."
+      },
+      {
+        "heading": "Quân hàm Survey Corps và thời gian",
+        "text": "Hisui vận hành theo chu kỳ ngày/đêm với thời tiết biến đổi, và nhiều hoạt động phụ thuộc thời điểm. Quân hàm Survey Corps là thước đo tiến triển: hoàn thành nghiên cứu Pokédex và nhiệm vụ chính sẽ nâng hạng sao của bạn, mở khóa công thức chế tạo mới, khu vực mới và cuối cùng là vùng kế tiếp. Hãy coi việc lên hạng như cột mốc — chúng mở câu chuyện chứ không phải cấp độ thô."
+      },
+      {
+        "heading": "Đi lại trong Hisui",
+        "text": "Cổng trước của Jubilife dẫn đến Obsidian Fieldlands, vùng khám phá đầu tiên. Di chuyển giữa các vùng qua cổng hoặc đi bộ qua vùng liền kề; không có route hay gym truyền thống. Base camp rải rác khắp fieldlands cho phép quay về, hồi phục đội hình và dịch chuyển nhanh khi đã khám phá. Hãy thói quen đánh dấu bản đồ sớm — fieldlands rất rộng và dễ lạc."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: hoàn thành 'In an Unfamiliar Land', bắt Bidoof/Starly/Shinx, chọn đồng đội, báo cáo Cyllene và nâng hạng Survey Corps đầu tiên. Tiếp theo là 'The Art of Crafting' — học dùng bàn chế tạo — và 'Starting the Research: Pokédex Tasks', mở đầu hệ thống nghiên cứu theo sao điều khiển cả game."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/legends-arceus/missions-requests",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus",
+      "https://www.neoseeker.com/pokemon-legends-arceus/walkthrough"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Chương 3: Chế tạo, nghiên cứu và Requests",
+    "description": "Học hệ thống chế tạo của Hisui, bắt đầu nhiệm vụ nghiên cứu Pokédex với xếp hạng sao, và khám phá Requests — side quest từ NPC dạy văn hóa vùng đất.",
+    "sections": [
+      {
+        "heading": "The Art of Crafting",
+        "text": "Bàn chế tạo của Galaxy Team biến nguyên liệu thu thập thành Poké Ball, thuốc và công cụ. Công thức mới mở khóa khi quân hàm Survey Corps tăng, nên hãy xem lại menu chế tạo sau mỗi lần lên hạng. Chế tạo là thiết yếu: Poké Ball tốt hơn tăng tỉ lệ bắt, thuốc giữ đội sống sót, và một số vật phẩm đặc biệt phục vụ quest sau này. Nguyên liệu lấy từ lắc cây, đào quặng và nhặt đồ khắp cánh đồng."
+      },
+      {
+        "heading": "Nhiệm vụ nghiên cứu Pokédex",
+        "text": "'Starting the Research: Pokédex Tasks' giới thiệu hệ thống định hình cả game. Mỗi mục Pokédex có nhiệm vụ nghiên cứu — như bắt loài đó, quan sát ngoài tự nhiên, xem nó dùng chiêu, hoặc tiến hóa — và hoàn thành chúng sẽ lấp đầy xếp hạng sao của mục (tối đa bốn sao). Hoàn thành nghiên cứu loài nào cũng cho kinh nghiệm và tiền, và một số nhiệm vụ đòi hỏi bạn chiến đấu, cưỡi hoặc tương tác theo cách cụ thể."
+      },
+      {
+        "heading": "Phòng thí nghiệm của Giáo sư Laventon",
+        "text": "Giáo sư Laventon điều hành phòng thí nghiệm Pokédex ở Jubilife và giải thích cách nghiên cứu hoạt động. Ghé thăm ông thường xuyên: ông chỉ dẫn nhiệm vụ, nhận xét tiến độ, và sau này trở thành nhân vật trung tâm của cốt truyện. Phòng lab cũng là nơi Pokédex của bạn nằm — bấm nút Pokédex để xem mục, cấp nghiên cứu và ghi chú môi trường sống."
+      },
+      {
+        "heading": "Requests từ dân làng",
+        "text": "Requests là các quest nhỏ do cư dân Hisui giao — bắt một Pokémon cụ thể, tìm một vật phẩm, hoặc giúp một vấn đề địa phương. Chúng không bắt buộc cho cốt truyện chính, nhưng là cách nhanh nhất để hiểu vùng đất, mở công thức chế tạo mới và nhận thưởng. Nói chuyện với mọi dân làng bạn gặp; nhiều Requests chỉ xuất hiện sau tiến triển cốt truyện, nên hãy quay lại thị trấn định kỳ."
+      },
+      {
+        "heading": "Kết hợp các hệ thống",
+        "text": "Chế tạo, nghiên cứu và Requests tạo thành một vòng lặp: Requests thường yêu cầu Pokémon hoặc vật phẩm cụ thể, đẩy bạn đến khu vực và nghiên cứu mới. Ưu tiên hoàn thành nghiên cứu các loài phổ biến sớm — tiến độ sao của chúng nuôi quân hàm Survey Corps, và quân hàm mở các vùng bạn cần cho cốt truyện. Luôn dự trữ thuốc và Poké Ball trước những chuyến đi dài."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: học một vài công thức chế tạo, hoàn thành nhiệm vụ nghiên cứu đầu tiên để đạt ít nhất một sao trên một mục, nhận Request đầu tiên và gặp Laventon. Với nền tảng xong, Galaxy Team cử bạn đi thực địa ở Obsidian Fieldlands — nhiệm vụ khảo sát thật đầu tiên, đẩy bạn đến hạng sao Survey Corps đầu tiên."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus/Requests_1-30",
+      "https://game8.co/games/Pokemon-Legends-Arceus"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Chương 4: Hạng một sao — Khảo sát Obsidian Fieldlands",
+    "description": "Hoàn thành công việc thực địa của Galaxy Team khắp Obsidian Fieldlands — mài lưỡi dao, khai quật cổ vật, khám phá Grandtree Arena và dẹp loạn ở Gapejaw Bog — để đạt hạng sao khảo sát đầu tiên.",
+    "sections": [
+      {
+        "heading": "Thực địa bắt đầu",
+        "text": "Sau khi thành thạo những điều cơ bản, Galaxy Team giao công việc thực địa khắp Obsidian Fieldlands — vùng đầu tiên của Hisui. Các nhiệm vụ đưa bạn đến những địa danh cụ thể: mài lưỡi sắc ở Whetstone Hill, khai quật cổ vật chôn ở Dig Site, vượt qua Grandtree Arena, điều tra rối loạn ở Gapejaw Bog và báo cáo tình hình quanh núi lửa Aeon. Đi theo điểm đánh dấu, chụp ảnh những gì Galaxy Team yêu cầu và quay về base camp báo cáo."
+      },
+      {
+        "heading": "Học cách quan sát",
+        "text": "Thực địa đồng thời là huấn luyện nghiên cứu. Galaxy Team muốn ảnh và quan sát chứ không chỉ bắt Pokémon — dùng máy ảnh ghi lại hành vi và môi trường sống của chúng. Xem một loài biểu diễn chiêu đặc trưng, ăn uống hay tương tác với đồng loại thường hoàn thành nhiệm vụ nghiên cứu nhanh hơn chiến đấu. Hãy rút máy ảnh ra thường xuyên; đó là công cụ bị đánh giá thấp nhất của game."
+      },
+      {
+        "heading": "Alpha Pokémon và mass outbreak",
+        "text": "Khi quân hàm khảo sát tăng, mass outbreak bắt đầu xuất hiện: sự kiện nhiều cá thể cùng một loài tụ họp ở một khu vực, thường kèm Alpha Pokémon — biến thể lớn hơn, mạnh hơn với mắt đỏ rực. Outbreak là nơi săn nhiệm vụ nghiên cứu và vật phẩm quý. Alpha đánh rất đau và có thể khó với người mới; học cách làm suy yếu chúng bằng hiệu ứng trạng thái và chiêu mạnh trước khi thử bắt."
+      },
+      {
+        "heading": "Thời tiết, giờ giấc và dấu hiệu thời không",
+        "text": "Obsidian Fieldlands có chu kỳ ngày/đêm đầy đủ và thời tiết động — mưa, sương mù và bão thay đổi loài Pokémon xuất hiện và Requests đang hoạt động. Để mắt đến bầu trời; dân làng bắt đầu nhắc đến những 'khe nứt thời không' kỳ lạ vào khoảng thời gian này trong cốt truyện, báo trước các sự kiện gắn với khe nứt phía trên Mount Coronet."
+      },
+      {
+        "heading": "Đạt hạng sao khảo sát đầu tiên",
+        "text": "Hạng sao Survey Corps được tính từ nghiên cứu Pokédex đã hoàn thành. Xong công việc thực địa cộng thêm nghiên cứu các loài phổ biến ở fieldlands sẽ đẩy bạn đến lần lên hạng đầu tiên. Lên hạng thưởng cho công thức và vật phẩm mới, và Galaxy Team cuối cùng sẽ cử bạn ra khỏi fieldlands — Crimson Mirelands mở ra khi hạng của bạn tăng."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: hoàn thành các nhiệm vụ thực địa Obsidian Fieldlands, chụp ảnh đối tượng được yêu cầu, bắt hoặc quan sát đủ loài để tiến gần hạng sao đầu tiên, và dự trữ tại base camp. Tiếp theo, cốt truyện rẽ ngoặt lớn: tia sét từ khe nứt thời không khiến Kleavor — quý tộc được tôn thờ là Chúa tể Rừng — phát cuồng tại Grandtree Arena."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/legends-arceus/",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Chương 5: Cơn cuồng nộ của Chúa tể Rừng",
+    "description": "Tia sét từ khe nứt thời không khiến Kleavor phát cuồng tại Grandtree Arena. Chiến đấu cùng Galaxy Team, nhận được Celestica Flute và mở khóa thú cưỡi Wyrdeer.",
+    "sections": [
+      {
+        "heading": "Cơn cuồng của Kleavor",
+        "text": "Nhiệm vụ chính 'The Frenzy of the Lord of the Woods' bắt đầu khi tin báo đến Jubilife rằng Kleavor — Pokémon quý tộc được các bộ tộc địa phương tôn thờ là Chúa tể Rừng — đã nổi loạn tại Grandtree Arena ở Obsidian Fieldlands. Dân làng ở Wallflower liên hệ sự việc với ánh sáng lạ trên trời, và các thành viên Galaxy Team cùng bạn vào thực địa điều tra."
+      },
+      {
+        "heading": "Đi cùng Mai và Diamond Clan",
+        "text": "Trong chuyến đi này bạn đồng hành cùng Mai — thành viên Diamond Clan, một trong hai đại bộ tộc thờ phụng Pokémon của Hisui (bên kia là Pearl Clan). Các bộ tộc canh giữ năm Pokémon quý tộc và năm thú cưỡi của vùng, hậu duệ của đồng đội của một anh hùng thời thượng cổ. Gặp Mai là giới thiệu hệ thống bộ tộc chạy suốt cốt truyện: mỗi quý tộc và mỗi thú cưỡi đều có một warden riêng."
+      },
+      {
+        "heading": "Trận chiến ở Grandtree Arena",
+        "text": "Tại đấu trường bạn gặp Kleavor đang phát cuồng — lớn hơn và hung hãn hơn bình thường, bị năng lượng từ khe nứt thời không phía trên Mount Coronet thôi thúc. Bạn chiến đấu cùng Galaxy Team và Pokémon đồng đội. Trận quý tộc rất khó: mang đội cân bằng, đầy vật phẩm hồi phục, và nhớ rằng chiến đấu ở đây là để làm suy yếu đối thủ chứ không phải hạ trong một đòn."
+      },
+      {
+        "heading": "Dẹp cuồng bằng balm",
+        "text": "Sau khi làm suy yếu Kleavor trong chiến đấu, thử thách thật sự bắt đầu: cơn cuồng phải được dẹp bằng cách ném balm làm từ thức ăn yêu thích của nó cho đến khi thanh cuồng về không. Warden Lian giúp chế balm. Mô típ 'chiến đấu rồi balm' này lặp lại cho mọi Pokémon quý tộc ở Hisui — học ngay bây giờ vì bạn sẽ làm năm lần. Kleavor được dẹp thưởng bạn Insect Plate và quay về canh giữ lãnh thổ."
+      },
+      {
+        "heading": "Celestica Flute và Wyrdeer",
+        "text": "Trong chuyến đi này, Adaman của Diamond Clan trao cho bạn Celestica Flute — cho phép triệu hồi thú cưỡi. Thú cưỡi đầu tiên là Wyrdeer, do warden Mai dạy: một mount trên cạn chạy rất nhanh, bạn triệu hồi bằng cách thổi sáo. Cưỡi thú thay đổi hoàn toàn việc khám phá — có thể phi nước đại khắp fieldlands, nhảy qua chướng ngại vật và đến những nơi không thể đi bộ. Bấm + ngoài thực địa để triệu hồi mount."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: đến Grandtree Arena, đánh bại Kleavor cuồng, hoàn thành giai đoạn ném balm, nhận Insect Plate và có được Celestica Flute cùng thú cưỡi Wyrdeer. Sau khi Kleavor yên, Galaxy Team hướng sự chú ý sang Crimson Mirelands — vùng kế tiếp mở ra khi hạng khảo sát tăng, với Requests và khe nứt mới chờ đợi."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/343439",
+      "https://bulbapedia.bulbagarden.net/wiki/Ride_Pok%C3%A9mon_(Hisui)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Chương 6: Crimson Mirelands — Nỗi lo của Arezu",
+    "description": "Bước vào Crimson Mirelands ở hạng cao hơn: giúp warden Arezu đối phó Ursaluna điên cuồng, trả phiến đá thất lạc về Solaceon Ruins, mở khóa thú cưỡi đào kho báu Ursaluna, và gặp nhà tiên tri Lillian.",
+    "sections": [
+      {
+        "heading": "Mở khóa Crimson Mirelands",
+        "text": "Khi hạng khảo sát tăng, Crimson Mirelands — đầm lầy mù sương với bãi lầy, tàn tích và hố sụt — mở ra để khám phá. Vùng này đòi hỏi hạng Survey Corps cao hơn Obsidian Fieldlands, nên hãy hoàn thành nhiệm vụ nghiên cứu trước khi lên đường. Dự trữ đầy đủ ở Jubilife; đầm lầy rất nguy hiểm và dễ lạc, nhất là trong sương mù và ban đêm."
+      },
+      {
+        "heading": "Nỗi lo của Arezu",
+        "text": "Nhiệm vụ chính 'Arezu's Predicament' đưa warden Arezu đến Jubilife trong tình trạng lo lắng: Ursaluna — Pokémon quý tộc do đồng warden Calaba chăm sóc — đã cuồng nộ gần Sludge Mound. Arezu nhờ Galaxy Team giúp đỡ, và bạn quay lại Crimson Mirelands điều tra. Nguyên nhân, giống Kleavor, bắt nguồn từ khe nứt thời không — các quý tộc của Hisui lần lượt bị đẩy vào cơn cuồng."
+      },
+      {
+        "heading": "Trận chiến ở Ursa's Ring",
+        "text": "Bạn đối đầu Ursaluna đang nổi giận trong đấu trường của nó. Khác với hầu hết trận story, trận này là chứng minh bản thân với một Pokémon quý tộc: đánh bại nó trong chiến đấu và nó sẽ lắng nghe. Sau trận, bạn nhận được khúc hát cần để triệu hồi Ursaluna làm thú cưỡi — do warden Calaba dạy — biến một đối thủ đáng sợ thành mount tin cậy."
+      },
+      {
+        "heading": "Thú cưỡi Ursaluna: săn kho báu",
+        "text": "Mount Ursaluna chậm hơn Wyrdeer nhưng có khả năng độc nhất: đánh hơi kho báu chôn dưới đất. Khi cưỡi, radar trước mặt Ursaluna báo hiệu vật phẩm ẩn — chỉ báo lớn dần và chuyển đỏ khi gần kho báu, và bạn bấm nút để đào. Điều này khiến Ursaluna vô giá để tìm vật phẩm hiếm, vitamin và đồ quest ẩn khắp Hisui."
+      },
+      {
+        "heading": "Solaceon Ruins và Unown",
+        "text": "Một bước then chốt của nhiệm vụ đưa bạn đến Solaceon Ruins — di tích cổ trong đầm lầy. Khi quay về base camp, Giáo sư Laventon nhận ra một sinh vật kỳ lạ bám trên lưng bạn — một Unown, Pokémon bản địa của thời đại khác chỉ xuất hiện trong khe nứt thời không. Laventon thêm Unown Research Notes vào Pokédex, mở đầu bộ sưu tập dài hơi gồm hai mươi tám dạng Unown ẩn khắp Hisui."
+      },
+      {
+        "heading": "Lillian và lời tiên tri về quý tộc",
+        "text": "Lillian — một nhà tiên tri trẻ trong Crimson Mirelands — đưa ra điềm báo về các quý tộc cuồng loạn; lời cô định hình cách bạn tiếp cận những trận sắp tới. Các warden khắp Hisui đang vật lộn dẹp cuồng cho thú của mình, và Galaxy Team giao bạn giúp từng vùng. Requests và mass outbreak cũng thường xuyên hơn ở đây; dùng chúng để nâng nghiên cứu giữa các nhịp cốt truyện."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: đến Crimson Mirelands, hoàn thành 'Arezu's Predicament', đánh bại Ursaluna ở Ursa's Ring, học thú cưỡi Ursaluna và điều tra Solaceon Ruins. Tiếp theo bạn dẹp quý tộc của vùng — Hisuian Lilligant, Lady of the Ridge — tại Brava Arena, và Galaxy Team chuẩn bị mở Cobalt Coastlands."
+      }
+    ],
+    "references": [
+      "https://www.dexerto.com/pokemon/unlock-rideable-pokemon-legends-arceus-1757728/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus/Unown_locations",
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/344164"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Chương 7: Lady of the Ridge — Dẹp cuồng Lilligant",
+    "description": "Tại Brava Arena trong Crimson Mirelands, đánh bại Hisuian Lilligant cuồng loạn và dẹp bằng balm cùng warden Arezu để nhận Meadow Plate — hoàn tất chu kỳ gặp quý tộc đầu tiên.",
+    "sections": [
+      {
+        "heading": "Quý tộc mới phát cuồng",
+        "text": "Khủng hoảng quý tộc thứ hai bùng nổ tại Brava Arena trong Crimson Mirelands. Hisuian Lilligant — Lady of the Ridge — bị đẩy vào cuồng loạn bởi cùng nguồn năng lượng khe nứt khiến Kleavor gục ngã. Warden Arezu đã chuẩn bị marsh balm từ thức ăn yêu thích của Lilligant, nhưng cô không thể tự dẹp nổi; Galaxy Team giao nhiệm vụ cho bạn."
+      },
+      {
+        "heading": "Chiến đấu và balm ở Brava Arena",
+        "text": "Cuộc gặp theo mô típ bạn đã học với Kleavor: làm suy yếu quý tộc trong chiến đấu, rồi ném balm cho đến khi thanh cuồng về không. Lilligant chiến đấu bằng các đợt sóng xung kích quét ngang đấu trường — né tránh, hồi máu và giữ áp lực. Phối hợp với Arezu, người ném balm đúng thời điểm; để ý tín hiệu của cô."
+      },
+      {
+        "heading": "Meadow Plate",
+        "text": "Lilligant được dẹp trao Meadow Plate — một trong các phiến đá hệ gắn với lịch sử cổ xưa của Hisui. Thu thập plate là mục tiêu dài hạn: mỗi quý tộc và mỗi thú cưỡi đều cho một plate, và chúng quan trọng trở lại về cuối cốt truyện. Ghi lại vào sổ quest và đi tiếp — năm quý tộc cộng năm thú cưỡi nghĩa là nhiều plate phải kiếm."
+      },
+      {
+        "heading": "Khe nứt thời không chính thức hoạt động",
+        "text": "Với hai quý tộc yên ổn, space-time distortion — những khe nứt lấp lánh xuất hiện khắp Hisui — trở nên đáng tin cậy để vào. Bước vào một distortion đưa bạn đến phiên bản bất thường của một vùng đầy vật phẩm quý và Pokémon không tìm thấy ở đâu khác, gồm Unown và sau này một số loài huyền thoại. Distortion cũng sinh Alpha Pokémon và rất nguy hiểm: địch bên trong đánh mạnh hơn, nên hãy vào với sự chuẩn bị."
+      },
+      {
+        "heading": "Requests và chuẩn bị",
+        "text": "Giữa các quest quý tộc, dành thời gian trong đầm lầy dọn Requests và hoàn thành nghiên cứu — đặc biệt các loài hệ Water và Grass phổ biến ở đây. Nâng hạng khảo sát đều đặn; vùng kế tiếp, Cobalt Coastlands, đòi hỏi hạng cao hơn. Chế thêm balm và vật phẩm hồi phục, và cân nhắc xem thành viên đội nào khắc chế các đấu trường sắp tới: Arcanine, Electrode và Avalugg mỗi con đòi một câu trả lời khác nhau."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: đánh bại Lilligant cuồng, hoàn thành giai đoạn balm cùng Arezu, nhận Meadow Plate, và vào ít nhất một khe nứt thời không. Với Crimson Mirelands yên bình, Galaxy Team mở Cobalt Coastlands — vùng ven biển nơi quý tộc kế tiếp, Hisuian Arcanine, chờ một cuộc giải cứu biến thành chiến đấu."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/343439",
+      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Chương 8: Cobalt Coastlands và đoàn Miss Fortunes",
+    "description": "Đến Cobalt Coastlands ở hạng cao hơn: giúp warden Iscan với mount Basculegion, giải cứu Hisuian Growlithe khỏi tay cướp Miss Fortunes, và chuẩn bị cho Chúa tể Quần đảo.",
+    "sections": [
+      {
+        "heading": "Mở khóa vùng ven biển",
+        "text": "Hạng sao khảo sát thứ ba mở Cobalt Coastlands — bờ biển nắng của Hisui với bãi tắm, vịnh nhỏ và rạn san hô. Giống các vùng trước, nó đòi hỏi hạng cao hơn, nên hãy hoàn thành nghiên cứu ở đầm lầy trước. Coastlands giới thiệu khám phá gần mặt nước và một số phong cảnh đẹp nhất game; nhiều Requests ở đây liên quan dạo bãi biển và bắt Pokémon hệ Water."
+      },
+      {
+        "heading": "Đoàn Miss Fortunes",
+        "text": "Cốt truyện chính của vùng xoay quanh Miss Fortunes — băng cướp kho báu đã cướp bóc các bờ biển Hisui, và cả người của chính Hisui. Trò quậy phá của chúng đẩy cốt truyện tiến lên và trực tiếp gây ra khủng hoảng quý tộc kế tiếp. Điều tra chúng đưa bạn khắp coastlands đến Ginkgo Landing và xa hơn."
+      },
+      {
+        "heading": "Warden Iscan và mount Basculegion",
+        "text": "Warden Iscan chăm sóc Basculegion — mount hệ Water/Ghost hậu duệ quý tộc thuộc phía Pearl Clan trong đội ngũ bảo vệ Hisui. Để giành lòng tin, bạn giúp Iscan chuẩn bị thức ăn yêu thích của Basculegion, rồi gặp nó tại Ginkgo Landing trong một cuộc gặp đầu tiên. Khi kết bạn xong, Basculegion gia nhập đội mount — nó lướt trên mặt nước, thay thế việc bơi và mở các khu vực ven biển cùng đường tắt."
+      },
+      {
+        "heading": "Khám phá mặt nước mở khóa",
+        "text": "Basculegion thay đổi cách bạn đi lại Hisui: cưỡi nó ra hồ, sông và vùng biển ven bờ để đến đảo, điểm lặn và vịnh ẩn. Nhiều Requests, vật phẩm hiếm và thậm chí địa điểm cốt truyện đòi hỏi di chuyển trên nước, nên hãy mở khóa sớm trong vùng. Kết hợp nó với Wyrdeer cho đất liền và Ursaluna cho kho báu — đội mount của bạn đang lớn dần."
+      },
+      {
+        "heading": "Con Growlithe được giải cứu",
+        "text": "Một nhịp cốt truyện then chốt: Miss Fortunes bắt cóc một chú Hisuian Growlithe. Cha nó — một quý tộc Arcanine — lao đến giải cứu, và trong hỗn loạn tiến hóa thành dạng quý tộc. Warden Palina, người đã chăm chú cún này, vô cùng đau buồn. Điều sắp xảy ra là khung cho quý tộc cuồng tiếp theo: tia sét khe nứt thời không đánh vào Arcanine vừa tiến hóa, khiến Chúa tể Quần đảo cuồng loạn tại Molten Arena."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: đến Cobalt Coastlands, tiến triển cốt truyện Miss Fortunes, giúp Warden Iscan và nhận thú cưỡi Basculegion, và chứng kiến cảnh giải cứu/tiến hóa Arcanine. Tiếp theo bạn đánh và dẹp quý tộc cuồng Chúa tể Quần đảo tại Molten Arena — trận hệ Fire/Rock trừng phạt đội chưa chuẩn bị."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon",
+      "https://bulbapedia.bulbagarden.net/wiki/Ride_Pok%C3%A9mon_(Hisui)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Chương 9: Chúa tể Quần đảo — Dẹp cuồng Arcanine",
+    "description": "Đánh bại Hisuian Arcanine cuồng loạn tại Molten Arena, dẹp bằng flame balm cùng warden Palina, và nhận Flame Plate.",
+    "sections": [
+      {
+        "heading": "Molten Arena",
+        "text": "Khủng hoảng quý tộc thứ ba diễn ra tại Molten Arena trong Cobalt Coastlands. Hisuian Arcanine — Chúa tể Quần đảo, biến thể vùng hệ Fire/Rock — bị đẩy cuồng sau khi tia sét từ khe nứt thời không đánh trúng nó trong lúc tiến hóa. Warden Palina nhờ bạn giúp đỡ, vẫn đau buồn cho chú cún cô nuôi và người cha mất vì biển cả."
+      },
+      {
+        "heading": "Chuẩn bị chống lửa",
+        "text": "Arcanine đánh rất đau bằng chiêu hệ Fire và tấn công vật lý. Pokémon hệ Water và Ground kháng được đòn của nó, và chiêu trạng thái như tê liệt hay ru ngủ cho bạn khoảng thở. Hãy mang đội mạnh nhất — hạng khảo sát và cấp nghiên cứu của bạn hẳn đã tiến xa đến lúc này. Hồi phục ở base camp trước và chế thêm balm cùng vật phẩm hồi sinh."
+      },
+      {
+        "heading": "Chiến đấu, rồi balm",
+        "text": "Như với Kleavor và Lilligant, trận đánh có hai giai đoạn: làm suy yếu quý tộc trong chiến đấu cho đến khi nó choáng, rồi để Palina ném flame balm cho đến khi thanh cuồng cạn. Chọn thời điểm ném giữa các đợt tấn công; đấu trường rộng và những cú lao của nó phủ nhiều đất — hãy di chuyển liên tục. Bạn có thể cần xuống mount cho trận chiến."
+      },
+      {
+        "heading": "Flame Plate và hậu quả",
+        "text": "Arcanine được dẹp trao Flame Plate và trở lại vai trò bảo vệ bờ biển. Với ba trên năm quý tộc yên ổn, mô típ đã rõ: mỗi vùng có warden, đấu trường, thức ăn yêu thích và plate riêng. Hai khủng hoảng còn lại — Electrode ở Coronet Highlands và Avalugg ở Alabaster Icelands — là khó khăn nhất."
+      },
+      {
+        "heading": "Khe nứt và đồ hiếm",
+        "text": "Coastlands cùng các khe nứt ẩn chứa những lần bắt hiếm nhất Hisui. Pokémon hệ Water, động vật có vỏ và các cuộc chạm trán kiểu sự kiện xuất hiện trong vùng bất thường; các dạng Unown rải rác dọc bờ biển và đảo. Nếu một distortion trùng mass outbreak, hãy chờ Alpha — cực mạnh nhưng là mục tiêu nghiên cứu đáng giá."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: hoàn thành cốt truyện Arcanine, đánh và dẹp Chúa tể Quần đảo, nhận Flame Plate và nâng hạng khảo sát thêm. Với coastlands yên bình, Galaxy Team tiến vào Coronet Highlands — trục núi trung tâm Hisui, nhà của quý tộc kế tiếp Hisuian Electrode và một mount leo núi mới."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "https://progameguides.com/pokemon-legends-arceus/all-frenzied-noble-pokemon-in-pokemon-legends-arceus/",
+      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Chương 10: Coronet Highlands — Sneasler và Chúa tể Hư không",
+    "description": "Leo lên Coronet Highlands: vượt Wayward Cave và đánh bại Warden Ingo để nhận mount leo núi Sneasler, rồi dẹp Hisuian Electrode cuồng loạn tại Moonview Arena.",
+    "sections": [
+      {
+        "heading": "Vào vùng cao nguyên",
+        "text": "Hạng cao hơn mở Coronet Highlands — vùng núi ở trung tâm Hisui. Vách đá dựng đứng, không khí loãng và những đoạn leo dọc dài định nghĩa vùng này — đúng lý do mount kế tiếp quan trọng. Nhiệm vụ chính 'Scaling Perilous Heights' đưa bạn qua Wayward Cave và lên cao nguyên, nơi warden Ingo chờ đợi."
+      },
+      {
+        "heading": "Warden Ingo và mount Sneasler",
+        "text": "Đánh bại Warden Ingo trong trận chiến tại Clamberclaw Cliffs để giành lòng tin; ông sau đó dạy bạn triệu hồi Sneasler — mount hệ Fighting/Poison có thể leo mặt đá dựng đứng và xuống dốc an toàn. Sneasler thay đổi hoàn toàn khám phá theo chiều dọc — leo vách đến đền núi ẩn, vật phẩm giấu và địa điểm cốt truyện không thể tới bằng cách khác. Đây là mount chuyên dụng nhất trong năm mount của Hisui."
+      },
+      {
+        "heading": "Khe nứt thời không lộ diện",
+        "text": "Từ vùng cao nguyên bạn lần đầu nhìn rõ khe nứt thời không lơ lửng phía trên đỉnh Mount Coronet — nguồn gốc của mọi distortion, mọi cơn cuồng và phần lớn bí ẩn của cốt truyện. NPC giải thích rằng khe nứt nối Hisui với những thời đại và nơi khác, và có thứ gì đó đang dùng nó để gây hỗn loạn. Hãy nhớ hình ảnh này; nó định khung mọi thứ sắp tới."
+      },
+      {
+        "heading": "Chúa tể Hư không",
+        "text": "Khủng hoảng quý tộc thứ tư xoay quanh Hisuian Electrode — Chúa tể Hư không — bị đẩy cuồng tại Moonview Arena. Warden Melli, được thủ lĩnh Diamond Clan Adaman giao nhiệm vụ, giúp chế balm cho trận chiến. Electrode là hệ Electric: tốc độ và đòn phóng điện khiến nó hỗn loạn, nên ưu tiên khống chế tốc độ và sát thương dồn trong giai đoạn làm suy yếu."
+      },
+      {
+        "heading": "Chiến đấu và balm ở Moonview Arena",
+        "text": "Dẹp Electrode bằng quy trình quen thuộc: làm suy yếu trong chiến đấu, rồi hoàn thành giai đoạn balm cùng Melli. Để ý chuyển động thất thường của nó — nó lăn và phóng điện khắp đấu trường, nên giữ phương hướng và dùng địa hình. Electrode được dẹp trao Zap Plate, chỉ còn Avalugg giữa bạn và một Hisui yên bình."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: vượt Wayward Cave, đánh bại Warden Ingo, nhận mount Sneasler, quan sát khe nứt phía trên Mount Coronet và dẹp Chúa tể Hư không để nhận Zap Plate. Vùng cuối, Alabaster Icelands, mở tiếp — nhà của Avalugg, quý tộc cuồng cuối cùng, và mount Braviary."
+      }
+    ],
+    "references": [
+      "https://www.dexerto.com/pokemon/unlock-rideable-pokemon-legends-arceus-1757728/",
+      "https://bulbapedia.bulbagarden.net/wiki/Ride_Pok%C3%A9mon_(Hisui)",
+      "https://bulbapedia.bulbagarden.net/wiki/Space-time_distortion"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Chương 11: Alabaster Icelands — Chúa tể Lãnh nguyên",
+    "description": "Bước vào vùng băng tuyết Alabaster Icelands: nhận mount bay Hisuian Braviary từ warden Sabi, khám phá Snowpoint Temple và dẹp Avalugg — quý tộc cuồng cuối cùng.",
+    "sections": [
+      {
+        "heading": "Vào vùng băng",
+        "text": "Alabaster Icelands — vùng phía bắc phủ tuyết của Hisui — mở ra khi cốt truyện tiến gần cao trào. Bão tuyết, tảng băng và Snowpoint Temple định nghĩa vùng này. Toàn bộ đội mount của bạn quan trọng ở đây: Wyrdeer cho tốc độ đất liền, Basculegion cho nước tan, Sneasler cho vách đá, và Ursaluna cho kho báu dưới tuyết."
+      },
+      {
+        "heading": "Warden Sabi và mount Braviary",
+        "text": "Warden Sabi chăm sóc Hisuian Braviary — mount biết bay hậu duệ một trong những đồng đội của anh hùng thời thượng cổ. Bạn phải chứng minh bản thân trong chiến đấu trước khi nó chấp nhận; sau đó học khúc triệu hồi và có được khả năng lượn trên không — cách nhanh nhất băng qua đồng bằng băng rộng lớn của vùng và đến những ngôi đền xa xôi."
+      },
+      {
+        "heading": "Snowpoint Temple",
+        "text": "Snowpoint Temple là trung tâm của vùng — công trình cổ gắn với quá khứ Hisui và phần kết của cốt truyện. Khám phá nó đẩy nhiệm vụ chính tiến về Mount Coronet và giới thiệu các yếu tố thần thoại của game: anh hùng thời thượng cổ, mười đồng đội, và vị thần mà toàn bộ cuộc phiêu lưu hướng tới. Dọn Requests và nghiên cứu Pokémon hệ Ice và Flying trong lúc ở đây."
+      },
+      {
+        "heading": "Cơn cuồng của Avalugg",
+        "text": "Khủng hoảng quý tộc cuối cùng: Hisuian Avalugg — Chúa tể Lãnh nguyên — trỗi dậy tại Icepeak Arena. Warden Gaeric ban đầu miễn cưỡng, cho rằng con cự nhân hệ Ice/Ground khổng lồ chưa làm hại ai, nhưng đồng ý khi hiểu rằng cơn cuồng phải kết thúc. Avalugg là quý tộc lớn nhất game — lớn gấp vài lần Avalugg thường — và đánh bằng những đòn băng giá tàn khốc."
+      },
+      {
+        "heading": "Trận balm cuối cùng",
+        "text": "Dẹp Avalugg bằng quy trình quen thuộc: làm suy yếu trong chiến đấu, rồi hoàn thành giai đoạn balm cùng Gaeric. Kích thước của nó nghĩa là đòn đánh phủ vùng cực lớn — liên tục di chuyển, dùng vật phẩm hồi phục thỏa mái và khai thác điểm yếu hệ Ground nơi có thể. Avalugg được dẹp trao Icicle Plate — phiến plate quý tộc thứ năm."
+      },
+      {
+        "heading": "Cả năm quý tộc yên ổn",
+        "text": "Với Avalugg lắng xuống, cả năm quý tộc — Kleavor, Lilligant, Arcanine, Electrode và Avalugg — đều yên bình, và cả năm mount cưỡi đều là của bạn. Galaxy Team tuyên bố cuộc khảo sát Hisui gần hoàn thành và điều tất cả tiến về Mount Coronet, nơi khe nứt thời không cháy sáng nhất. Hồi kết bắt đầu: ba thử thách hồ, đỉnh núi, và mưu đồ của Volo."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: nhận mount Braviary, khám phá Snowpoint Temple, dẹp Chúa tể Lãnh nguyên để nhận Icicle Plate, và hoàn thành nghiên cứu ở vùng băng. Tiếp theo là các Trial ở Lake Verity, Lake Valor và Lake Acuity, rồi cuộc tiến công lên đỉnh Mount Coronet."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Ride_Pok%C3%A9mon_(Hisui)",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Chương 12: Ba hồ và Mount Coronet",
+    "description": "Hoàn thành Trial ở Lake Verity, Valor và Acuity, theo Red Chain đến Ancient Retreat, chọn bộ tộc ở đỉnh núi, và đối mặt mưu đồ Origin Ball của Volo.",
+    "sections": [
+      {
+        "heading": "Sudden Changes",
+        "text": "Sau khi Avalugg yên ổn, nhiệm vụ 'Sudden Changes' báo hiệu hồi kết đã gần. Galaxy Team biết được Volo — giám đốc Aether Foundation đã bám theo cuộc khảo sát của bạn — đang chuẩn bị điều gì đó ở Mount Coronet. Tin đồn về khe nứt thời không càng sâu, và các bộ tộc huy động. Hãy chuẩn bị đội mạnh nhất: những gì sắp đến là cao trào của game."
+      },
+      {
+        "heading": "Các Trial của những hồ",
+        "text": "Ba nhiệm vụ thử thách bạn tại Lake Verity, Lake Valor và Lake Acuity — mỗi hồ có đối thủ trial mạnh gắn với hệ của hồ. Những trận này bắt buộc và mạnh tương xứng tiến độ của bạn, nên vào với đội đầy máu và mạnh nhất. Giữa các trial, khám phá tàn tích xung quanh; các hồ cũng gắn với lịch sử cổ xưa mà cốt truyện đã ám chỉ."
+      },
+      {
+        "heading": "Red Chain và Ancient Retreat",
+        "text": "Đi theo Red Chain — dấu vết rối loạn liên kết khe nứt thời không — đưa bạn qua những vùng hoang dã nhất Hisui đến Ancient Retreat, nơi trú ẩn cổ nơi bạn gặp Cogita, một tồn tại gắn với truyền thuyết vùng đất. Cogita giải thích lore đằng sau Arceus, mười đồng đội, và khe nứt — định khung trận đối đầu cuối cùng và chuỗi quest hậu truyện phía sau."
+      },
+      {
+        "heading": "Chọn bộ tộc ở đỉnh núi",
+        "text": "Cuộc leo Mount Coronet buộc một lựa chọn: bạn liên minh với Diamond Clan hoặc Pearl Clan — hai bộ tộc của Hisui — và thủ lĩnh của họ gia nhập cuộc tiến công. Lựa chọn này quan trọng: nó quyết định bạn đối mặt với vị thần sáng tạo nào trước, Dialga hay Palkia, và ở dạng nào. Cả hai đường hội tụ tại khe nứt, nhưng trận chiến và trình tự sự kiện khác nhau."
+      },
+      {
+        "heading": "Volo và Origin Ball",
+        "text": "Tại đỉnh núi sự thật lộ ra: Volo đã dẫn năng lượng khe nứt thời không qua một tạo vật gọi là Origin Ball, bắt và tăng sức mạnh Pokémon — gồm cả ý đồ với các loài huyền thoại. Cao trào gồm hàng loạt trận chiến khi khe nứt mất ổn định, và bạn phải chặn mưu đồ của Volo trong khi Dialga và Palkia va chạm ở dạng Origin."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: hoàn thành cả ba lake trial, lần theo Red Chain đến Ancient Retreat, chọn bộ tộc của mình, và sống sót qua đối đầu trên đỉnh. Tiếp theo: Temple of Sinnoh, kết cục của Volo, đoạn credits và thế giới hậu truyện mở ra sau đó."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://www.neoseeker.com/pokemon-legends-arceus/walkthrough",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Chương 13: Temple of Sinnoh và lễ hội",
+    "description": "Đến Temple of Sinnoh, giải quyết Origin Ball và số phận Volo, chứng kiến cảnh Lưu đày, ăn mừng tại Great Festival ở Jubilife, và lăn credits vào thế giới hậu truyện Hisui.",
+    "sections": [
+      {
+        "heading": "Temple of Sinnoh",
+        "text": "Các nhiệm vụ cuối của cốt truyện đưa bạn đến Temple of Sinnoh trên đỉnh Mount Coronet — thánh địa gắn với các vị thần sáng tạo và bản thân Arceus. Tại đây vai trò của Origin Ball được giải quyết: con thứ hai trong Dialga hoặc Palkia được thu hồi, mối đe từ khe nứt được khống chế, và bản chất thật của các vị thần lộ ra qua chiến đấu và cảnh truyện."
+      },
+      {
+        "heading": "Đánh bại Volo",
+        "text": "Kết cục của Volo diễn ra trong đền — mưu đồ về Origin Ball và các vị thần đạt đỉnh điểm trong chiến đấu. Đánh bại đội hình của hắn, thu hồi những gì bị đánh cắp, và chứng kiến hậu quả: Volo bị lưu đày khỏi Hisui, bị trục xuất khỏi vùng đất hắn định chiếm. 'Banishment' này khép lại tuyến phản diện chính và trả quyền lực cho Galaxy Team cùng các bộ tộc."
+      },
+      {
+        "heading": "Great Festival",
+        "text": "Sau cao trào, Jubilife tổ chức Great Festival — lễ hội mừng cuộc khảo sát của Galaxy Team và Hisui trở lại yên bình. Cảnh truyện khép các mối: quý tộc yên ổn, mount cưỡi được chấp nhận, bộ tộc hòa giải và nghiên cứu của Giáo sư Laventon được minh chứng. Lễ hội cũng mở trạng thái tự do hậu truyện của game."
+      },
+      {
+        "heading": "Credits và Hisui mở",
+        "text": "Credits lăn, nhưng Hisui vẫn mở hoàn toàn. Quay lại thực địa cho thấy game đã lớn đến đâu: khe nứt thời không giờ sinh đều, mass outbreak tăng cường, và nhiệm vụ cùng Requests mới xuất hiện. Cốt truyện đã xong, nhưng Pokédex thì chưa — bộ dex vùng 242 loài vẫn còn mục cần hoàn thành, và kết thúc thật sự chờ những ai làm đến cùng."
+      },
+      {
+        "heading": "Những bước đầu sau credits",
+        "text": "Nói chuyện với Đội trưởng Cyllene ở Galaxy Hall, rồi gặp Giáo sư Laventon — ông có hội thoại mới và, sau credits, sẽ trao cho bạn Pokémon khởi đầu bạn không chọn lúc đầu game, để bạn đủ bộ ba mà không cần trao đổi. Kiểm tra sổ quest: các nhiệm vụ hậu truyện về plate, Turnback Cave và các lực lượng tự nhiên giờ đã xuất hiện."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: hoàn thành nhiệm vụ Temple of Sinnoh, đánh bại Volo, chứng kiến Banishment và Great Festival, và nhận starter thứ hai từ Laventon. Chương tiếp theo nói về hậu truyện: huyền thoại khe nứt thời không, Giratina, Enamorus và trận Arceus cuối cùng."
+      }
+    ],
+    "references": [
+      "https://samurai-gamers.com/pokemon-legends-arceus/post-game-unlockables-24/",
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Chương 14: Hậu truyện — Khe nứt thời không và các Huyền thoại",
+    "description": "Sau credits, săn huyền thoại trong khe nứt thời không (Uxie, Azelf, Mesprit, Heatran, Cresselia, Regigigas, Tornadus, Thundurus, Landorus), thu hồi Giratina ở Turnback Cave, triệu hồi Enamorus, và cuối cùng đối mặt Arceus.",
+    "sections": [
+      {
+        "heading": "Nhiệm vụ hậu truyện mở khóa",
+        "text": "Đánh bại cốt truyện chính mở một chuỗi nhiệm vụ hậu truyện đầy đủ. Khe nứt thời không giờ sinh huyền thoại của thời đại khác một cách đáng tin — Uxie, Azelf và Mesprit; Heatran; Cresselia; Regigigas; và bộ ba Forces of Nature Tornadus, Thundurus và Landorus — thường ở cấp cao. Những trận này bắt buộc theo chuỗi story để đến vị thần cuối, nên hãy chờ những trận chiến nghiêm túc."
+      },
+      {
+        "heading": "Săn các plate",
+        "text": "Một chuỗi nhiệm vụ hậu truyện cử bạn thu hồi plate khắp Hisui — ở các hồ, Firespit Island, Moonview Arena, Snowpoint Temple, bờ biển và cuối cùng plate cuối. Các quest plate này gắn với cốt truyện Giratina và dẫn ngược về Mount Coronet, nơi mối đe còn sót của Volo phải được giải quyết trước hồi cuối."
+      },
+      {
+        "heading": "Giratina ở Turnback Cave",
+        "text": "Sau các quest plate và chuyến quay lại Mount Coronet, Request 'On the Trail of Giratina' đưa bạn đến Turnback Cave ở Cobalt Coastlands. Giratina xuất hiện ở Origin Forme — chính tồn tại đứng sau khe nứt thời không đã đẩy quý tộc Hisui vào cuồng loạn. Đánh bại và bắt nó để nhận Griseous Core, cho phép Giratina đổi giữa hai dạng."
+      },
+      {
+        "heading": "Enamorus ở Scarlet Bog",
+        "text": "Request 'Incarnate Forces of Hisui' yêu cầu cho Cogita ở Ancient Retreat xem các mục Pokédex đã hoàn thành của Tornadus, Thundurus và Landorus. Khi chứng minh xong, Enamorus — Mythical 'hiện thân của tri thức' — xuất hiện ở Scarlet Bog thuộc Crimson Mirelands. Đây là cuộc gặp Mythical thật sự và mục tiêu hoàn thành dài hạn."
+      },
+      {
+        "heading": "Arceus: trận cuối cùng",
+        "text": "Nhiệm vụ hậu truyện tối thượng, 'The Deified Pokémon', đòi hỏi Pokédex gần hoàn chỉnh: bắt mọi loài trừ chính Arceus và một số ít Mythical không thể có (Darkrai và Shaymin không lấy được trong game này). Khi Pokédex đầy, quay lại Temple of Sinnoh, thổi Azure Flute, và đối mặt Arceus trong trận cấp cao tại đài thờ. Đánh bại nó hoàn thành kết thúc thật của game — và mở Legendary Plate, cho phép Arceus đổi hệ."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: hoàn thành huyền thoại khe nứt, xong các quest plate, bắt Giratina và Enamorus, và hoàn thành Pokédex để đối mặt Arceus. Với cốt truyện khép hẳn, nội dung còn lại là bản cập nhật miễn phí Daybreak in Hisui, hàng trăm Requests, và mục tiêu hoàn thành — nói ở chương sau."
+      }
+    ],
+    "references": [
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
+      "https://samurai-gamers.com/pokemon-legends-arceus/post-game-unlockables-24/",
+      "https://bulbapedia.bulbagarden.net/wiki/Space-time_distortion"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Chương 15: Daybreak in Hisui và thêm Requests",
+    "description": "Bản cập nhật miễn phí Daybreak in Hisui thêm cốt truyện hậu game với Mai và Munchlax, massive mass outbreak, giới hạn cấp nâng cao, và hàng chục Requests mới — cùng tái đấu quý tộc cấp 70.",
+    "sections": [
+      {
+        "heading": "Daybreak thêm gì",
+        "text": "Bản cập nhật miễn phí 'Daybreak in Hisui' (phát hành sau khi game ra mắt) mở rộng đáng kể hậu truyện. Nó thêm một chuỗi nhiệm vụ story mới — 'The Researcher of Myths' — trong đó Mai của Diamond Clan và đồng đội Munchlax điều tra hiện tượng bí ẩn quét qua Hisui. Hoàn thành nội dung cốt truyện chính là cánh cửa vào các quest của bản cập nhật này."
+      },
+      {
+        "heading": "Massive mass outbreak",
+        "text": "Daybreak giới thiệu massive mass outbreak: khác outbreak thường tụ họp một loài, các sự kiện này kéo nhiều Pokémon khác nhau đến một khu vực, thường kèm mưa bão. Chúng là nơi săn đặc trưng của bản cập nhật — tuyệt vời để hoàn thành nghiên cứu Pokédex, tìm vật phẩm hiếm, và gặp biến thể Alpha trên quy mô lớn."
+      },
+      {
+        "heading": "Requests mới và giới hạn cấp nâng cao",
+        "text": "Bản cập nhật thêm khoảng hai chục Requests mới gắn với cốt truyện, và nâng giới hạn cấp để huyền thoại hậu truyện và tái đấu đánh mạnh hơn. Nhiều Requests giờ đòi hỏi cơ chế do Daybreak giới thiệu, nên hãy kiểm tra bảng Requests ở Jubilife sau khi hoàn thành chuỗi nhiệm vụ của nó."
+      },
+      {
+        "heading": "Tái đấu quý tộc",
+        "text": "Hậu truyện, mỗi warden đề nghị tái đấu quý tộc của họ tại đấu trường — giờ ở cấp 70 với effort level tối đa, tính giờ kỷ lục cá nhân. Đây là những trận tuyệt vời để thử đội hình và là cây cầu tự nhiên giữa hoàn thành cốt truyện và hoàn thành Pokédex."
+      },
+      {
+        "heading": "Lấp khoảng trống",
+        "text": "Dùng nội dung bản cập nhật để làm nốt phần game gốc để lại: hoàn thành các mục Pokédex còn lại (gồm loài chỉ có trong distortion), săn dạng Unown, và dọn Requests bạn đã bỏ qua. Chu kỳ ngày/đêm và thời tiết vẫn chặn một số hoạt động, nên hãy chơi vào nhiều khung giờ khác nhau."
+      },
+      {
+        "heading": "Checklist và nội dung tiếp theo",
+        "text": "Checklist: mở và tiến triển chuỗi nhiệm vụ Daybreak, sống sót qua một massive mass outbreak, thử ít nhất một tái đấu quý tộc, và dọn Requests mới. Với nội dung hậu truyện đang chạy, cú đẩy cuối cùng là thuần hoàn thành — nói ở chương sau."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Daybreak",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Chương 16: Hoàn thành Hisui — Pokédex, Shiny và 100%",
+    "description": "Hồi kết hoàn thành: lấp đầy cả 242 mục Pokédex Hisui đến bốn sao nghiên cứu, sưu tập 28 Unown, kiếm 107 wisps cho Spiritomb, săn shiny và Alpha, và chơi game đến 100%.",
+    "sections": [
+      {
+        "heading": "Đích đến của Pokédex",
+        "text": "Pokédex vùng Hisui có 242 loài. Hoàn thành mọi mục đến cấp nghiên cứu cao nhất là thử thách lớn nhất game — nhiệm vụ trải từ bắt đơn giản đến hành động khó như dùng chiêu trong chiến đấu hay tiến hóa loài. Dùng danh sách nhiệm vụ trong Pokédex làm checklist, và ưu tiên loài chỉ có trong distortion và outbreak trước vì chúng khó sắp lịch nhất."
+      },
+      {
+        "heading": "Unown và wisps",
+        "text": "Hai bộ sưu tập nổi tiếng còn lại: 28 dạng Unown (tìm qua Unown Research Notes, bắt bằng cách ném Poké Ball — chúng không thể chiến đấu) và Spiritomb, đòi hỏi thu 107 wisps lạc ẩn khắp mọi vùng. Cả hai phiền nhưng thẳng thắn; gợi ý Unown viết bằng chữ Unown, và wisps phát sáng vào ban đêm."
+      },
+      {
+        "heading": "Săn shiny và Alpha",
+        "text": "Săn shiny ở Hisui thưởng cho kiên nhẫn: shiny có thể xuất hiện ngoài tự nhiên, trong outbreak, và trong distortion. Mass và massive mass outbreak là nông trại shiny hiệu quả nhất, nhất là khi có Shiny Charm kiếm được muộn trong quá trình hoàn thành. Alpha Pokémon — biến thể khổng lồ, mắt phát sáng — xuất hiện trong outbreak và là mục tiêu nghiên cứu lẫn chiến đấu tuyệt vời."
+      },
+      {
+        "heading": "Tiền, vật phẩm và tiện ích",
+        "text": "Tiền đến từ nghiên cứu hoàn thành, Requests và bán vật phẩm dư; nó mua vitamin, bóng quý và nguyên liệu công thức. Radar đào kho báu của mount Ursaluna và các điểm khai quật là cách tốt nhất tìm vật phẩm ẩn giá trị. Ghé base camp thường xuyên — chúng hồi phục đội và mở dịch chuyển nhanh khi bạn khám phá."
+      },
+      {
+        "heading": "Checklist 100%",
+        "text": "Hoàn thành 100% nghĩa là: mọi mục Pokédex nghiên cứu xong, đủ ba starter, có mọi huyền thoại và Mythical (gồm Arceus với Legendary Plate), 28 Unown, wisps của Spiritomb, mọi Requests, mọi plate quý tộc và plate mount, và lý tưởng là một living dex shiny. Hisui là game khảo sát — hãy coi hoàn thành như báo cáo khảo sát cuối cùng."
+      },
+      {
+        "heading": "Vượt qua hoàn thành",
+        "text": "Sau credits và hoàn thành, Hisui vẫn chơi tiếp được — tái đấu, outbreak và distortion tiếp diễn vô hạn. Không có 'new game+' theo nghĩa truyền thống, nhưng một save hoàn thành là một trong những trải nghiệm Pokémon thế giới mở trọn vẹn nhất trên Switch. Chúc mừng, nhà khảo sát — vùng Hisui là của bạn."
+      }
+    ],
+    "references": [
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus/Unown_locations"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

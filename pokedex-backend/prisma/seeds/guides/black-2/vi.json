@@ -1,0 +1,645 @@
+[
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Bình minh mới tại Aspertia City",
+    "description": "Bắt đầu Black 2: gặp Bianca tại đài quan sát Aspertia, chọn starter hệ Gen 5, đấu với đối thủ Hugh và khám phá Route 19 cùng Floccesy Ranch.",
+    "sections": [
+      {
+        "heading": "Mở đầu trò chơi",
+        "text": "Pokémon Black 2 diễn ra hai năm sau sự kiện của Black and White. Bạn tạo nhân vật (Nate nếu nam, Rosa nếu nữ), thức dậy trong phòng ngủ ở Aspertia City — quê nhà hoàn toàn mới nằm ở rìa phía tây Unova, có Pokémon Center và Trường Huấn luyện Thủ lĩnh. Mẹ bạn nói chuyện qua Xtransceiver rồi bảo bạn lên Aspertia Outlook ở phía bắc thành phố."
+      },
+      {
+        "heading": "Gặp Bianca và chọn starter",
+        "text": "Tại đài quan sát, bạn gặp Bianca — trợ lý mới của Giáo sư Juniper. Cô đưa ba quả Poké Ball chứa ba starter Gen 5: Snivy (hệ Cỏ), Tepig (hệ Lửa) và Oshawott (hệ Nước), đều cấp 5. Lựa chọn này ảnh hưởng cả game: Hugh, đối thủ của bạn, luôn chọn hệ khắc chế starter của bạn, nên đội hình của cậu ấy bị quyết định bởi lựa chọn của bạn. Bianca cũng trao cho bạn Pokédex. Sau khi đặt tên cho starter, Hugh khiêu chiến ngay trước nhà — dù thắng hay thua, cốt truyện vẫn tiếp tục."
+      },
+      {
+        "heading": "Nhận Poké Ball",
+        "text": "Bianca đưa bạn một túi Poké Ball và dẫn bạn ra Route 19 phía đông. Hãy đi theo và nói chuyện với cô mỗi khi cô dừng lại — game sẽ không cho bạn rời Aspertia cho đến khi buổi tham quan kết thúc. Mẹ bạn đưa Running Shoes ngay từ đầu, giúp di chuyển nhanh hơn nhiều."
+      },
+      {
+        "heading": "Route 19 và Floccesy Town",
+        "text": "Cỏ trên Route 19 có Patrat và Purrloin; câu cá cũng có thể gặp Basculin. Purrloin là hệ Bóng nhanh, học chiêu hệ Bóng sớm — một lựa chọn đáng giá. Route 20 qua Floccesy Town có Sewaddle, Pidove và Sunkern — Sewaddle tiến hóa thành Leavanny, rất hữu ích trước các phòng gym hệ Đất và hệ Nước sau này. Cổng vào Floccesy Ranch nằm trên Route 20."
+      },
+      {
+        "heading": "Điểm phụ Floccesy Ranch",
+        "text": "Chủ trại nhờ tìm chú Herdier bị lạc. Hãy chiến đấu qua các trainer trong trại và khám phá cỏ cao: Riolu, Lillipup, Mareep, Psyduck và Azurill xuất hiện ở đây. Riolu là lựa chọn nổi bật — tiến hóa thành Lucario khi độ thân mật cao và lên cấp vào ban ngày, cho bạn một trong những Pokémon mạnh nhất giai đoạn đầu. Nó cũng khiến phòng gym đầu tiên dễ dàng hơn vì hệ Đấu khắc hệ Thường của Cheren."
+      },
+      {
+        "heading": "Checklist và điều mở khóa tiếp theo",
+        "text": "Trước khi quay về Aspertia, hãy chắc chắn bạn đã có: quyết định đặt tên cho starter, Pokédex, vài Pokémon đồng đội và lý tưởng là một con Riolu từ trại. Sau khi về Aspertia City, các trận luyện tập ở Trường Huấn luyện Thủ lĩnh mở ra và Phòng gym Aspertia phía sau trường trở nên khả dụng — nơi Cheren đang chờ để trao Huy hiệu Cơ bản cho bạn."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/aspertia-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Gym 1: Cheren tại Trường Huấn luyện Thủ lĩnh",
+    "description": "Đánh hai trận luyện tập tại Trường Huấn luyện của Aspertia, sau đó đánh bại thủ lĩnh Cheren để nhận Huy hiệu Cơ bản và mở đường tới Virbank City.",
+    "sections": [
+      {
+        "heading": "Trường Huấn luyện Thủ lĩnh",
+        "text": "Trường Huấn luyện Thủ lĩnh của Aspertia City — vốn đóng cửa khi bạn mới đến — giờ đã mở. Bên trong bạn có thể nói chuyện với nhân viên, tìm hiểu kiến thức cơ bản như trạng thái bất thường, và tham gia hai trận luyện tập ngắn nhằm dạy bạn cơ chế game. Thắng chúng sẽ mở quyền thách đấu phòng gym."
+      },
+      {
+        "heading": "Phòng gym Aspertia của Cheren",
+        "text": "Phòng gym Aspertia nằm ở sân sau của Trường Huấn luyện Thủ lĩnh. Thủ lĩnh là Cheren — đối thủ của bạn trong Pokémon Black and White, nay đã trở thành Thủ lĩnh trẻ. Cậu ấy là thủ lĩnh đầu tiên trong tám phòng gym Unova của Black 2, thay thế Lenora của các game trước."
+      },
+      {
+        "heading": "Trận gym: Cheren (hệ Thường)",
+        "text": "Trong chế độ Normal, Cheren dùng Patrat khoảng cấp 11 và Lillipup khoảng cấp 13; chế độ Challenge nâng đội hình (Patrat và Pidove tầm cấp thấp mười mấy cùng Lillipup cấp 14). Lillipup là Pokémon mạnh nhất của cậu ấy, nên hãy giữ chiêu mạnh nhất cho nó. Một Pokémon hệ Đấu cấp 12–14 như Riolu sẽ hạ gục trận này dễ dàng; nếu không có thì chỉ cần vượt cấp vài bậc. Hệ Thường yếu trước hệ Đấu nên các chiêu khắc chế rất hữu ích."
+      },
+      {
+        "heading": "Phần thưởng",
+        "text": "Thắng Cheren nhận được Huy hiệu Cơ bản và TM83 Work Up. Bianca cũng trao TM27 Return sau trận đấu. Ở thế hệ V, bạn không cần huy hiệu để dùng chiêu ngoài thực địa, nên Surf, Fly và các chiêu tương tự dùng được ngay khi có."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Có Huy hiệu Cơ bản, bạn có thể đi tự do: quay lại qua Floccesy Town ra Route 20 rồi vào Virbank City. Virbank là thành phố cảng công nghiệp, và thủ lĩnh Roxie điều hành phòng gym hệ Độc theo phong cách sân khấu hòa nhạc rock. Dọc đường, ghé Pokémon Center hồi phục và mua Antidote — bạn sẽ cần cho Roxie."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/aspertia-city/",
+      "https://pokemonblack2.org/gym-leaders/cheren/",
+      "https://www.serebii.net/black2white2/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Gym 2: Roxie tại Virbank City",
+    "description": "Quét cỏ Virbank Complex tìm Growlithe và Magnemite, đánh bại các trận hệ Độc trên sân khấu của Roxie để nhận Huy hiệu Độc, rồi mở Pokéstar Studios và phà tới Castelia.",
+    "sections": [
+      {
+        "heading": "Đến Virbank City",
+        "text": "Từ Aspertia, đi qua Floccesy Town và tiếp tục về phía đông theo Route 20 vào Virbank City — thành phố công nghiệp xây quanh Virbank Complex. Hãy hồi phục tại Pokémon Center và ghé Poké Mart: Antidote rẻ mà là bảo hiểm tốt trước các chiêu hệ Độc của Roxie."
+      },
+      {
+        "heading": "Virbank Complex",
+        "text": "Complex là khu công nghiệp lớn phía đông nam thành phố với nhiều cỏ cao và vật phẩm ẩn (Dowsing Machine mà Bianca đưa ở Castelia Gate sẽ giúp khi đã có). Hãy bắt Growlithe — tiến hóa thành Arcanine bằng Fire Stone và cực mạnh trước Roxie — cùng Magnemite, sau này thành Magneton và kháng hệ Độc."
+      },
+      {
+        "heading": "Trận gym: Roxie (hệ Độc)",
+        "text": "Roxie dẫn một ban nhạc các trainer hệ Độc và chiến đấu từ sân khấu phía sau gym; bạn phải đánh bại các thành viên ban nhạc theo thứ tự trước khi đối mặt cô ấy. Đội hình Normal của cô là Koffing khoảng cấp 16 và Whirlipede khoảng cấp 18 (chế độ Challenge thêm Grimer, ace lên cấp 19). Khả năng Levitate của Koffing khiến chiêu hệ Đất vô hiệu — hãy chuẩn bị Psychic hoặc hệ Lửa. Whirlipede là Bug/Độc, tan chảy trước hệ Lửa, Bay và Psychic."
+      },
+      {
+        "heading": "Phần thưởng",
+        "text": "Chiến thắng nhận Huy hiệu Độc, TM09 Venoshock và HM01 Cut (dù không cấp thiết ngay, vì thế hệ V không yêu cầu huy hiệu cho chiêu ngoài thực địa). Cut vẫn hữu ích để chặt cây nhỏ chặn các khu vực tùy chọn."
+      },
+      {
+        "heading": "Pokéstar Studios và chuyến phà",
+        "text": "Sau huy hiệu, đi về phía bắc tới Pokéstar Studios — tòa nhà chỉ mở sau khi đánh bại Roxie — nơi bạn có thể quay phim đầu tiên và nhận Poké Ball cùng các giải thưởng khác. Từ bến cảng Virbank, bắt phà qua vùng nước tới Castelia City, thành phố lớn nhất Unova tính đến lúc này."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/virbank-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Cống ngầm Castelia và Huy hiệu Côn trùng của Burgh",
+    "description": "Quay phim tại Pokéstar Studios, qua Castelia City, nhận Exp. Share, chiến đấu với Team Plasma trong cống ngầm Castelia cùng Hugh, và đánh bại Burgh để nhận Huy hiệu Côn trùng.",
+    "sections": [
+      {
+        "heading": "Pokéstar Studios",
+        "text": "Trước khi rời Virbank, ghé Pokéstar Studios và quay cảnh phim đầu tiên mà nhân viên gợi ý — tòa nhà mở sau khi đánh bại Roxie. Bạn có thể quay thêm cảnh bất cứ lúc nào; diễn xuất tốt nhận Poké Ball và giải thưởng, và có cả phim hậu kỳ (Brycen-Man 4)."
+      },
+      {
+        "heading": "Đến Castelia City",
+        "text": "Bắt phà từ bến cảng Virbank tới Castelia City — thành phố lớn với kênh đào và những con phố. Các TM hữu ích rải rác: TM70 Flash ở Mode Street, TM45 Attract ở North Street và TM44 Rest ở tầng 11 tòa nhà Game Freak. Ghé tòa nhà Battle Company để nhận Exp. Share — vật phẩm cho Pokémon dự bị cùng nhận kinh nghiệm — và tìm Quick Ball ở đó."
+      },
+      {
+        "heading": "Cống ngầm Castelia",
+        "text": "Theo cốt truyện, bạn đi vào cống ngầm Castelia nơi Neo Team Plasma đang hoạt động. Hugh tham gia trận double battle theo kịch bản chống lại lính Plasma (Pokémon của cậu ấy khoảng cấp 20) và trao bạn HM04 Strength sau đó. Strength cần để đẩy tảng đá trong cống và các nơi khác."
+      },
+      {
+        "heading": "Trận gym: Burgh (hệ Côn trùng)",
+        "text": "Gym của Burgh là mê cung tổ ong với các bức tường mật ong cần đẩy qua. Đội hình Normal của ông là Swadloon, Dwebble và Leavanny ace khoảng cấp 24 (Challenge thêm Shelmet và Karrablast, ace lên cấp 26). Chú ý hệ: Dwebble là Bug/Rock nên hệ Lửa chỉ trung lập — hệ Nước, Đá hoặc Thép đánh tốt hơn — còn Leavanny là Bug/Cỏ chịu gấp bốn lần sát thương hệ Lửa và Bay. Growlithe từ Virbank là lựa chọn lý tưởng."
+      },
+      {
+        "heading": "Phần thưởng và bước tiếp theo",
+        "text": "Thắng Burgh nhận Huy hiệu Côn trùng và TM76 Struggle Bug. Hai vật phẩm ở Castelia cố tình khóa lại cho sau: Black Glasses ở hẻm sau (cần Surf và đúng mùa) và Eevee quà từ Amanita (cần Hall of Fame). Eevee hoang dã đã có thể bắt trong cỏ công viên đi qua cống ngầm. Tiếp theo: ra cổng bắc lên Route 4 hướng Desert Resort và Nimbasa City."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/castelia-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Sa mạc Route 4, Desert Resort và Huy hiệu Sấm sét của Elesa",
+    "description": "Vượt Route 4 đầy cát, quét Desert Resort tìm Fire Stone ẩn, đặt tên Join Avenue và đánh bại thủ lĩnh hệ Điện Elesa tại Nimbasa City.",
+    "sections": [
+      {
+        "heading": "Route 4 phía bắc Castelia",
+        "text": "Từ Castelia City đi về phía bắc ra Route 4 — đường sa mạc với bão cát không ngừng. Cỏ nơi đây có Sandile, Darumaka, Scraggy, Minccino và Trubbish — Sandile tiến hóa thành Krookodile hệ Đất/Bóng cực mạnh, và một Pokémon hệ Đất chính là thứ bạn cần trước phòng gym kế. TM28 Dig nằm trên route này."
+      },
+      {
+        "heading": "Desert Resort",
+        "text": "Phía tây Route 4 là Desert Resort — khu nghỉ dưỡng lớn giữa các cồn cát. Bão cát không bao giờ tạnh và rút máu các Pokémon không phải hệ Đá/Đất/Thép mỗi lượt — hệ Đất, Đá và Thép không bị ảnh hưởng. Sigilyph, Dwebble, Maractus, Sandshrew và Trapinch xuất hiện; Trapinch tiến hóa thành Flygon. Fire Stone là vật phẩm ẩn ở đây: chỉ hiện khi quét bằng Dowsing Machine mà Bianca đưa ở Castelia Gate."
+      },
+      {
+        "heading": "Tùy chọn: Relic Castle và Join Avenue",
+        "text": "Relic Castle, đi từ khu Desert Resort, là di tích tùy chọn chứa TM39 Rock Tomb cùng gặp Yamask và Krokorok. Quay lại Route 4, ghé Join Avenue — đặt tên khu phố và nó bắt đầu đầy cửa hàng, hàng hóa và giảm giá tăng dần theo hạng (mục tiêu hậu kỳ)."
+      },
+      {
+        "heading": "Nimbasa City",
+        "text": "Route 4 kết thúc tại Nimbasa City — nhà của phòng gym và vòng đu quay. Một Thunder Stone ẩn đâu đó trong thành phố (lại dùng Dowsing Machine), Soothe Bell được trao ở đây để tăng độ thân mật, và Musical Hall chứa TM49 Echoed Voice. Phòng gym Nimbasa theo phong cách đường băng sân bay với băng chuyền."
+      },
+      {
+        "heading": "Trận gym: Elesa (hệ Điện)",
+        "text": "Gym Elesa bắt bạn đi trên các bệ băng chuyền di chuyển. Đội hình Normal của cô là Emolga, Flaaffy và Zebstrika ace khoảng cấp 30 (Challenge thêm Joltik, ace lên cấp 32). Emolga là Điện/Bay nên chiêu hệ Đất trượt — hãy dùng hệ Đá hoặc Băng. Hệ Đất quét sạch Flaaffy và Zebstrika. Chiến thắng nhận Huy hiệu Sấm sét và TM72 Volt Switch."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Có Huy hiệu Sấm sét, đi về phía tây Nimbasa ra Route 5. Bianca đón bạn ở đó và trao HM02 Fly, sau đó bạn qua cầu Driftveil Drawbridge tới Driftveil City — nơi Clay điều hành gym mỏ ngầm và cốt truyện giới thiệu Pokémon World Tournament."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/nimbasa-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Driftveil City, Gym mỏ của Clay và PWT",
+    "description": "Nhận HM02 Fly từ Bianca trên Route 5, gặp nhóm của Rood ở Driftveil để có Zorua của N, đánh bại gym toa tàu mỏ của Clay, rồi chơi Pokémon World Tournament đầu tiên.",
+    "sections": [
+      {
+        "heading": "Route 5 và cầu bắc qua",
+        "text": "Rời Nimbasa về phía tây và đi Route 5 — cỏ nơi đây có Gothita ở Black 2 (Solosis ở White 2), cùng Minccino, Trubbish, Liepard, Emolga và Foongus. Bianca đuổi kịp và trao HM02 Fly — cho phép dịch chuyển tới mọi thị trấn đã ghé. Tiếp theo qua cầu Driftveil Drawbridge; để ý các vệt bóng trên cầu nơi Ducklett bay lượn."
+      },
+      {
+        "heading": "Driftveil City và nhóm Rood",
+        "text": "Driftveil City là thị trấn cảng với hai phe Pokémon: nhóm cải tổ của Rood và một phe Team Plasma mới thù địch. Theo cốt truyện, bạn gặp Rood và đồng đội; Rood tặng Zorua của N cấp 25 — giống đực, tính tình Hasty, mọi IV đều 30 — một trong những Pokémon quà tốt nhất game. Zorua nhanh và đánh đau bằng chiêu hệ Bóng."
+      },
+      {
+        "heading": "Trận gym: Clay (hệ Đất)",
+        "text": "Gym Clay là mê cung toa mỏ ngầm rẽ nhánh và vòng lặp; trainer đứng trên các bệ nên bạn có thể chọn đánh để lấy kinh nghiệm hoặc đi xe qua. Đội hình Normal của ông là Krokorok, Sandslash và Excadrill ace khoảng cấp 33 (Challenge thêm Onix, ace lên cấp 36). Excadrill rất nhanh với chiêu hệ Đất và Thép mạnh — hãy trả lời bằng hệ Nước, Cỏ hoặc Đấu. Phần thưởng: Huy hiệu Động đất và TM78 Bulldoze."
+      },
+      {
+        "heading": "Pokémon World Tournament — lần đầu",
+        "text": "Phía nam Driftveil City là tòa nhà Pokémon World Tournament, mở sau Huy hiệu Động đất. Cốt truyện yêu cầu bạn chơi Driftveil Tournament một lần. Quy tắc quan trọng: lần đầu vào, Pokémon của bạn giữ nguyên cấp thật — đối thủ chỉ cấp 25 còn bạn KHÔNG bị chỉnh — nên đội quá cấp sẽ thắng dễ dàng. Từ lần thứ hai trở đi, mọi người đều về cấp 25. Tòa nhà cũng có Move Reminder (một Heart Scale mỗi chiêu quên)."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Sau giải đấu, cốt truyện đưa bạn ra phía tây lên Route 6 hướng Mistralton. Cheren trao HM03 Surf ở đó, và Weather Institute, Mistralton Cave cùng Chargestone Cave đều nằm trên đường tới gym của Skyla."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/driftveil-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_World_Tournament"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Chargestone Cave, Mistralton City và Huy hiệu Bay của Skyla",
+    "description": "Nhận HM03 Surf từ Cheren trên Route 6, ghé Mistralton Cave bắt Axew, xuyên Chargestone Cave, và đánh bại Skyla tại gym sân bay để nhận Huy hiệu Bay.",
+    "sections": [
+      {
+        "heading": "Route 6 và HM03 Surf",
+        "text": "Từ Driftveil City đi về phía bắc ra Route 6. Cheren đón bạn ở đây và trao HM03 Surf — ở thế hệ V chiêu ngoài thực địa không cần huy hiệu nên dùng được ngay. Cỏ Route 6 có Deerling, Karrablast, Shelmet, Foongus và Castform; Karrablast và Shelmet tiến hóa bằng cách đổi cho nhau qua trade."
+      },
+      {
+        "heading": "Weather Institute và Mistralton Cave",
+        "text": "Weather Institute trên Route 6 tặng Deerling cấp 30 với khả năng Serene Grace — giữ nó để tiến hóa thành Sawsbuck. Đi Surf ra Mistralton Cave: bên trong có Axew (tiến hóa thành Haxorus, một trong những Pokémon mạnh nhất game), tuyến Aron/Boldore, Woobat và Drilbur trong bụi, cùng TM80 Rock Slide. Hang tối bên trong nên mang Flash (TM70 từ Castelia)."
+      },
+      {
+        "heading": "Chargestone Cave",
+        "text": "Tiếp tục về phía bắc là Chargestone Cave — hang động với các tảng đá từ nổi trôi, có thể đẩy vào khe hở để mở đường. Hệ Điện và Thép chiếm ưu thế: Joltik, Ferroseed, Tynamo, Klink, Nosepass và Drilbur. Compound Eyes của Joltik và độ trâu của Ferroseed đều mang giá trị đến cuối game. Có một Thunder Stone nằm đâu đó trong hang."
+      },
+      {
+        "heading": "Mistralton City và Master Ball",
+        "text": "Mistralton City nằm chân Celestial Tower, bao quanh bởi đường băng sân bay — chính là gym của Skyla. Giáo sư Juniper trao Master Ball ở đây — hãy giữ lại; mục tiêu tốt nhất đến sau credits. TM58 Sky Drop và TM40 Aerial Ace nằm trên đường băng, TM55 Acrobatics là phần thưởng của Skyla. Một phụ nữ ở nhà phía đông nam tặng HP Up khi số TM sưu tầm tăng."
+      },
+      {
+        "heading": "Trận gym: Skyla (hệ Bay)",
+        "text": "Gym Skyla phóng bạn qua các bệ đạn pháo. Đội hình Normal của cô là Swoobat, Skarmory và Swanna ace khoảng cấp 39 (Challenge thêm Sigilyph, ace lên cấp 42). Skarmory là Thép/Bay — Điện và Lửa phá nó, Băng thì không. Swanna là Nước/Bay nên Điện đánh rất đau. Độ phủ hệ Điện, Băng và Đá thắng gym này; phần thưởng là Huy hiệu Bay và TM62 Acrobatics."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Phía bắc Mistralton là Route 7 (nhà của Celestial Tower tùy chọn) dẫn tới Lentimas Town và Reversal Mountain — chặng đầu của hành trình dài phía đông tới gym Rồng của Drayden ở Opelucid."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/mistralton-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Reversal Mountain, Undella và Huy hiệu Huyền thoại của Drayden",
+    "description": "Đi Route 7 tới Lentimas Town, vượt Reversal Mountain ra Undella, đấu Hugh hai lần, băng qua bờ đông tới Opelucid và đánh bại Drayden để nhận Huy hiệu Huyền thoại.",
+    "sections": [
+      {
+        "heading": "Route 7 và Celestial Tower",
+        "text": "Phía bắc Mistralton City, Route 7 có TM81 X-Scissor và cỏ gặp Zangoose, Seviper, Cubchoo, Zebstrika — Cubchoo cho bạn hệ Băng sớm rất giá trị trước gym Rồng sắp tới. Celestial Tower phía bắc là tùy chọn: chứa TM61 Will-O-Wisp, TM65 Shadow Claw và tuyến Litwick tiến hóa thành Chandelure."
+      },
+      {
+        "heading": "Lentimas Town và Reversal Mountain",
+        "text": "Bay hoặc đi bộ tới Lentimas Town — thị trấn xây trong thung lũng (có TM57 Charge Beam và Fire Stone). Từ đó vào Reversal Mountain — hang xuyên dài chứa TM30 Shadow Ball và TM69 Rock Polish, cùng gặp Skarmory, Vibrava, Drifblim, Skorupi và Excadrill. Nội thất bên trong khác nhau đôi chút giữa Black 2 và White 2."
+      },
+      {
+        "heading": "Undella Town và trận Hugh thứ nhất",
+        "text": "Reversal Mountain mở ra Undella Town trên bờ đông. Hugh khiêu chiến bạn lần đầu trong hai trận cốt truyện của chặng này — đội hình xoay quanh starter của cậu ấy khoảng cấp 41. Undella Bay là vùng nước lớn bạn sẽ quay lại hậu kỳ cho Dive."
+      },
+      {
+        "heading": "Route 13, Lacunosa và Hugh lần nữa",
+        "text": "Đi Route 13 về phía tây tới Lacunosa Town; Hugh đánh bạn lần thứ hai với starter khoảng cấp 43. Cỏ Route 13 có Absol, Lunatone/Solrock, Tangela và Pelipper — và Cobalion đứng chờ ở đây cho hậu kỳ. Tiếp tục qua Route 12, Village Bridge (vùng nước có Mantyke, Alomomola) và Route 11 tới Opelucid City; Virizion đứng trên Route 11 sau credits."
+      },
+      {
+        "heading": "Trận gym: Drayden (hệ Rồng)",
+        "text": "Gym Drayden ở Opelucid City mang chủ đề rồng. Đội hình Normal của ông là Druddigon, Flygon và Haxorus ace khoảng cấp 48 (Challenge thêm Altaria, ace lên cấp 52). Haxorus đánh cực đau và hay setup — hãy kết thúc nhanh bằng hệ Băng hoặc Đấu. Rough Skin của Druddigon phạt chiêu tiếp xúc. Băng đánh gấp bốn lần Flygon và gấp đôi các Rồng khác; tích trữ Full Heal vì chặng này dài giữa các Pokémon Center."
+      },
+      {
+        "heading": "Phần thưởng và thành phố đóng băng",
+        "text": "Chiến thắng nhận Huy hiệu Huyền thoại và TM82 Dragon Tail — và với huy hiệu này, Pokémon trade sẽ nghe lệnh bạn tới cấp 80. Ngay sau đó Neo Team Plasma tấn công và đóng băng Opelucid City. Cốt truyện rồi chuyển bạn quay lại phía tây: đường duy nhất là Marine Tube từ Undella Town — đường hầm dưới biển tới Humilau City."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/opelucid-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Đường ống Marine Tube và Huy hiệu Sóng của Marlon",
+    "description": "Lặn qua Marine Tube từ Undella tới Humilau City, quét Seaside Cave, và đánh bại thủ lĩnh hệ Nước Marlon để nhận Huy hiệu Sóng.",
+    "sections": [
+      {
+        "heading": "Marine Tube",
+        "text": "Với Opelucid bị đóng băng, cốt truyện đưa bạn quay lại Undella Town. Đi qua Marine Tube — đường hầm dưới biển nối hai bờ tây và đông — chứa TM42 Facade và mở ra Humilau City. Đây là đường hầm đơn dài nhất Unova; hãy hồi phục đội hình trước khi vào."
+      },
+      {
+        "heading": "Route 22, Route 21 và Seaside Cave",
+        "text": "Quanh Humilau, cỏ Route 22 có Mienfoo, Delibird, Amoonguss và Pelipper, còn vùng nước ngoài Route 21 có Mantyke, Remoraid và Alomomola. Seaside Cave là hang tùy chọn trên route phía tây chứa Golduck, Boldore, Woobat, Tynamo/Eelektrik, Shuckle và Seel — một Black Belt chặn một phần cho tới khi cốt truyện tiến triển."
+      },
+      {
+        "heading": "Humilau City",
+        "text": "Humilau City là thị trấn ven biển nhỏ mà thủ lĩnh Marlon lướt trên các bệ nước. Lướt quanh thành phố và vịnh lộ Corsola, Staryu và Frillish. Tích trữ Potion trước gym — chiêu hệ Nước cộng sát thương chip kiểu Seismic Toss sẽ đội lên đáng kể."
+      },
+      {
+        "heading": "Trận gym: Marlon (hệ Nước)",
+        "text": "Gym Marlon chiến đấu trên các bệ nước di chuyển. Đội hình Normal của ông là Carracosta, Wailord và Jellicent ace khoảng cấp 51 (Challenge thêm Mantine, ace lên cấp 55). Hệ Điện và Cỏ là khắc chế của ông; một Pokémon hệ Cỏ hoặc Điện được train tốt sẽ kết thúc nhanh. Chiến thắng nhận Huy hiệu Sóng và TM55 Scald."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Huy hiệu Sóng hoàn tất cả tám phòng gym Unova. Cốt truyện giờ quay về Neo Team Plasma: lên tàu bay Plasma Frigate cùng Hugh, phá các cửa khóa mật mã, và truy đuổi chúng tới Giant Chasm nơi số phận của Kyurem và N được định đoạt."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/humilau-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Đột kích tàu chiến Plasma Frigate",
+    "description": "Lên tàu bay Neo Team Plasma cùng Hugh, giải mật mã các cửa ngẫu nhiên, đánh Colress và Zinzolin, rồi theo tàu về hướng Giant Chasm.",
+    "sections": [
+      {
+        "heading": "Bối cảnh cốt truyện",
+        "text": "Sau Huy hiệu Sóng, Neo Team Plasma tái xuất. Hugh và một nhóm nhỏ lên Plasma Frigate — thiết giáp hạm bay khổng lồ của Team Plasma — để ngăn chúng trước khi đạt mục tiêu. Đây là cao trào của cốt truyện: con tàu bay ngang Unova trong khi bạn chiến đấu qua từng boong."
+      },
+      {
+        "heading": "Cửa mật mã",
+        "text": "Nhiều cửa trên Frigate khóa bằng mật mã được tạo ngẫu nhiên cho mỗi file save — chép mật mã từ internet sẽ không dùng được. Thay vào đó, hãy nói chuyện với lính Plasma bạn đánh bại: mỗi người đưa một gợi ý về mật mã hiện tại. Thu thập gợi ý và nhập đáp án tại cửa khi cần."
+      },
+      {
+        "heading": "Các trận chiến trên tàu",
+        "text": "Hãy chuẩn bị các trận battle theo kịch bản với lãnh đạo Plasma khi bạn đẩy sâu vào trong: Colress (nhà khoa học cũ) và Zinzolin (thủ lĩnh Neo Team Plasma mới) đều đánh bạn trên tàu. TM67 Retaliate nằm trên tàu. Tích trữ vật phẩm hồi phục — Frigate có những đoạn dài không có Pokémon Center."
+      },
+      {
+        "heading": "Hải trình tới Giant Chasm",
+        "text": "Khi Frigate băng qua vùng, cốt truyện tiết lộ mục tiêu của Neo Team Plasma: dùng Pokémon rồng Kyurem trong kế hoạch liên quan tới nhà nghiên cứu plasma N. Con tàu cuối cùng cập bến tại Giant Chasm — hố rừng trên núi trở thành sân khấu cho đối đầu cuối cùng."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Tại Giant Chasm bạn chiến đấu qua lực lượng Plasma trong rừng, đối mặt Kyurem, rồi N, và cuối cùng là kẻ chủ mưu Ghetsis. Chiến thắng mở Route 23 và Victory Road — con đường cuối tới Pokémon League."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/humilau-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Giant Chasm: Ghetsis và Black Kyurem thức tỉnh",
+    "description": "Chiến đấu qua Neo Team Plasma trong Giant Chasm, chứng kiến Kyurem hấp thụ rồng của N, đánh bại đội hình sáu Pokémon của Ghetsis, và nhận HM05 Waterfall.",
+    "sections": [
+      {
+        "heading": "Giant Chasm",
+        "text": "Giant Chasm là hố rừng nơi Plasma Frigate cập bến. Chiến đấu qua từng đợt lính Neo Team Plasma trong rừng — mang độ phủ hệ Đấu và Băng cùng nhiều vật phẩm hồi phục, vì các trận cao trào đánh rất đau."
+      },
+      {
+        "heading": "Kyurem và hai con rồng",
+        "text": "Giữa chasm, cốt truyện đạt đỉnh: Pokémon rồng huyền thoại Kyurem xuất hiện, và rồng của N (Zekrom ở Black 2, Reshiram ở White 2) hiện thân. Kyurem hấp thụ rồng của N vào cơ thể — Black Kyurem ở Black 2 — rồi tấn công. Bạn không thể bắt Kyurem trong cốt truyện; đó là sự kiện theo kịch bản."
+      },
+      {
+        "heading": "Trận N",
+        "text": "N — thiếu niên nghiên cứu plasma đã dẫn dắt Neo Team Plasma — bước vào đánh bạn với đội hình đầy đủ của mình. Hãy coi đây là trận boss lớn: hồi phục trước và mang sáu Pokémon mạnh nhất."
+      },
+      {
+        "heading": "Thủ lĩnh Gym Ghetsis",
+        "text": "Boss cuối cùng là Ghetsis — chủ tịch bí ẩn của Team Plasma. Đội hình Normal của ông gồm sáu Pokémon tới cấp 52: Cofagrigus, Seismitoad (Nước/Đất — chỉ hệ Cỏ đánh siêu hiệu quả), Eelektross (Levitate khiến nó miễn hệ Đất), Drapion, Toxicroak và Hydreigon cầm Life Orb làm ace. Hãy lên kế hoạch độ phủ cho mọi hệ — Life Orb của Hydreigon khiến nó là mối đe lớn nhất."
+      },
+      {
+        "heading": "Chiến thắng và HM05 Waterfall",
+        "text": "Sau khi Ghetsis ngã, Neo Team Plasma sụp đổ và chasm yên tĩnh. Tại lối vào Victory Road, N trao HM05 Waterfall trước khi chia tay. Chương cốt truyện kết thúc ở đây — bạn đã có đủ tám huy hiệu và con đường tới League đã mở."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Hãy tới Route 23 và Victory Road. Bên trong Victory Road, Hugh chặn bạn cho một trận cốt truyện cuối cùng trước khi bạn thách đấu Elite Four và Champion Iris."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/humilau-city/",
+      "https://www.serebii.net/black2white2/gyms.shtml",
+      "https://www.thonky.com/pokemon-black-2-white-2/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Victory Road và Elite Four",
+    "description": "Vượt Route 23, thắng trận cốt truyện cuối của Hugh, vượt các thác nước Victory Road bằng Waterfall và Strength, rồi đánh bại cả bốn thành viên Elite Four theo thứ tự tùy ý.",
+    "sections": [
+      {
+        "heading": "Route 23",
+        "text": "Route 23 kéo dài từ Opelucid City tới cổng Victory Road. Cỏ và vật phẩm nơi đây có TM35 Flamethrower, TM12 Taunt và TM05 Roar — hãy lên cấp đội hình tại đây trước League."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Victory Road là mạng hang động lớn cần HM05 Waterfall cho các thác nước và HM04 Strength cho các câu đố tảng đá — lần dùng cuối của cả hai HM trong cốt truyện chính. TM93 Wild Charge nằm bên trong, TM01 Hone Claws gần Pokémon Center. Hang rẽ quanh các thác nước; đi theo đường về phía bắc và dùng Waterfall nơi dòng chảy chặn đường."
+      },
+      {
+        "heading": "Trận cuối của Hugh",
+        "text": "Trước League, Hugh chặn bạn trong Victory Road cho trận cốt truyện cuối cùng. Starter của cậu ấy khoảng cấp 57 với phần còn lại đội hình tầm trung năm mươi mấy — trận đối thủ khó nhất game. Sau đó cậu ấy trao TM24 Thunderbolt."
+      },
+      {
+        "heading": "Pokémon League — Elite Four",
+        "text": "Các phòng Elite Four có thể thách đấu theo thứ tự tùy ý. Cả bốn thành viên dùng đội bốn Pokémon khoảng cấp 56 với ace cấp 58 (Challenge đẩy tất cả lên 60–62). Đội theo hệ: Shauntal (Bóng — Cofagrigus, Drifblim, Golurk, Chandelure; thêm Banette ở Challenge), Marshal (Đấu — Throh, Sawk, Mienshao, Conkeldurr; thêm Lucario), Grimsley (Bóng tối — Liepard, Scrafty, Krookodile, Bisharp; thêm Absol) và Caitlin (Siêu năng — Musharna, Reuniclus, Sigilyph, Gothitelle; thêm Metagross). Khắc chế theo hệ: Bóng tối/Hồn ma cho Shauntal và Caitlin, Bay/Psychic cho Marshal, Đấu/Bọ cho Grimsley."
+      },
+      {
+        "heading": "Chuẩn bị cho League",
+        "text": "Nhắm tới sáu thành viên khoảng cấp 55–58 và tích trữ ít nhất 15 Hyper Potion trở lên — giữa các trận Elite Four bạn có thể hồi phục từ túi và đổi vật phẩm cầm. Nếu thua Caitlin, các Pokémon Siêu năng trâu của cô sẽ gục trước Pokémon hệ Bóng tối như Krookodile."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Sau trận thắng thứ tư của Elite Four, phòng Champion mở ra — Iris, nhà vô địch Unova trong Pokémon Black and White, đang chờ bên trong với đội hình đặc trưng của mình."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/pokemon-league/",
+      "https://www.serebii.net/black2white2/elitefour.shtml",
+      "https://www.serebii.net/black2white2/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Champion Iris: Đối đầu cuối cùng",
+    "description": "Đối mặt đội hình hỗn hợp nhiều Rồng của Champion Iris với Haxorus cầm Focus Sash dẫn đầu, giành Hall of Fame và mở khóa toàn bộ hậu kỳ.",
+    "sections": [
+      {
+        "heading": "Phòng Champion",
+        "text": "Sau khi đánh bại cả bốn thành viên Elite Four, vào phòng Champion trong Pokémon League. Iris — nhà vô địch Unova và người bạn lúc vui lúc buồn của đối thủ — đang đứng đó, là boss cuối cùng của cốt truyện chính."
+      },
+      {
+        "heading": "Đội hình của Iris",
+        "text": "Đội hình Normal của Iris gồm lõi cấp 57: Hydreigon, Druddigon, Archeops, Aggron và Lapras, đỉnh điểm là Haxorus cấp 59 cầm Focus Sash (Challenge nâng tất cả lên 61–63). Sự phối hợp là cố ý: một chiêu Băng đơn lẻ không đủ — hệ Đấu phủ Aggron và Lapras còn Băng xử lý các Rồng, và bạn cần hai đòn cho Haxorus được sash bảo vệ vì nó sống sót mọi đòn từ máu đầy."
+      },
+      {
+        "heading": "Mẹo chiến đấu",
+        "text": "Dẫn đầu bằng Pokémon gây áp lực setup đồng thời kháng độ phủ của cô. Các Rồng và Haxorus mới là mối đe thật — một chiêu Băng nhanh (hoặc Đấu mạnh cho các thành viên không phải Rồng) kết thúc nhanh. Nếu bạn thiếu cấp, farm trong cỏ Victory Road — nơi có Pokémon tầm cấp cao bốn mươi mấy và năm mươi mấy."
+      },
+      {
+        "heading": "Hall of Fame",
+        "text": "Đánh bại Iris và credits chạy — bạn đã trở thành Champion của Unova. File save giờ mở khóa toàn bộ hậu kỳ: nội dung thêm nổi tiếng của Black 2 bắt đầu ngay khi bạn thức dậy ở nhà."
+      },
+      {
+        "heading": "Điều mở khóa tiếp theo",
+        "text": "Hậu kỳ mở đầu với Alder chờ ở Floccesy Town — đánh bại ông mở cơ sở chiến đấu Black Tower. Sau đó một con Zoroark xuất hiện trong Victory Road dẫn tới N's Castle, rồi Zekrom tại Dragonspiral Tower, Kyurem trong Giant Chasm và đợt quét huyền thoại đầy đủ."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/walkthrough/pokemon-league/",
+      "https://www.serebii.net/black2white2/elitefour.shtml",
+      "https://pokemonblack2.org/post-game/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Hậu kỳ: Black Tower và Black Kyurem",
+    "description": "Sau credits: đánh Alder để mở Black Tower, nhận Gible shiny từ Benga, đánh thức Zekrom, bắt và hợp thể Kyurem, cùng tìm hiểu khác biệt Black 2 vs White 2.",
+    "sections": [
+      {
+        "heading": "Alder và Black Tower",
+        "text": "Điểm dừng hậu kỳ đầu tiên là Floccesy Town, nơi Alder — đồng nghiệp của Giáo sư Juniper — khiêu chiến bạn. Đánh bại ông và ông mở Black Tower (White 2 có White Treehollow thay thế) — cơ sở chiến đấu mười khu vực với cấp độ tăng dần khi leo. Dọn sạch cả mười khu vực, Benga sẽ tặng Gible shiny đảm bảo (người chơi White 2 nhận Dratini shiny)."
+      },
+      {
+        "heading": "N's Castle và Zekrom",
+        "text": "Sau Hall of Fame, một con Zoroark xuất hiện trong Victory Road dẫn bạn xuống dưới Pokémon League tới N's Castle. Đánh N ở đó; sau đó mang Light/Dark Stone tới Dragonspiral Tower trên Route 8 để đánh thức rồng đặc trưng của phiên bản — Zekrom ở Black 2 (Reshiram ở White 2) — cấp 70."
+      },
+      {
+        "heading": "Kyurem và DNA Splicers",
+        "text": "Quay lại Giant Chasm: Kyurem giờ chờ ở đó cấp 70 và có thể bắt. Bạn cũng nhận DNA Splicers — cho phép hợp thể Kyurem với Zekrom hoặc Reshiram thành Black Kyurem hoặc White Kyurem, các Pokémon bìa game. Dạng hợp thể cực mạnh nhưng không thể sinh sản."
+      },
+      {
+        "heading": "Khác biệt Black 2 vs White 2",
+        "text": "Hai game có cùng cốt truyện nhưng khác nhiều điểm. Black 2 có chế độ khó Challenge Mode (chìa khóa độ khó nhận qua Unova Link hậu kỳ) còn White 2 có Easy Mode; Key System cho hai phiên bản đổi chìa khóa để mở thành phố và chế độ của nhau. Thành phố hậu kỳ của Black 2 là Black City với Black Tower; White 2 có White Forest với White Treehollow. Rồng của N là Zekrom (B2) vs Reshiram (W2), Kyurem bìa là Black vs White, huyền thoại Dreamyard là Latios vs Latias, chìa khóa Regis cho Registeel vs Regice, và danh sách Pokémon độc quyền khác nhau (ví dụ Cottonee/Whimsicott, Volbeat, Heracross, tuyến Gothita, tuyến Vullaby ở Black 2; Petilil/Lilligant, Illumise, Pinsir, tuyến Solosis, tuyến Rufflet ở White 2). Một số khu vực cũng trông khác giữa hai phiên bản."
+      },
+      {
+        "heading": "Mục tiêu hậu kỳ khác",
+        "text": "Ngoài các huyền thoại: thắng World Leaders Tournament mười lần để mở Champions Tournament (nơi Red xuất hiện), nâng Join Avenue tới hạng cao để giảm giá cửa hàng, hoàn thành phim hậu kỳ của Pokéstar, hoàn thành National Pokédex để nhận Shiny Charm từ Cedric và Giáo sư Juniper, và lấp đầy Pokédex Unova để nhận giấy phép Nature Preserve cùng Haxorus shiny."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/post-game/",
+      "https://pokemonblack2.org/version-differences/",
+      "https://www.serebii.net/black2white2/ingametrade.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Toàn tập HM và vật phẩm cạnh tranh thiết yếu",
+    "description": "Tham khảo mọi HM trong Black 2 — cách lấy và nơi mở khóa — cùng các vật phẩm cầm và vật phẩm battle quan trọng cho chơi cạnh tranh.",
+    "sections": [
+      {
+        "heading": "HM01 Cut",
+        "text": "Cut do Roxie trao tại Virbank City sau trận Huy hiệu Độc. Nó chặt cây nhỏ chặn các khu vực tùy chọn và cần cho vài đường vòng."
+      },
+      {
+        "heading": "HM02 Fly",
+        "text": "Fly do Bianca trao trên Route 5 sau Huy hiệu Sấm sét. Nó dịch chuyển bạn tới mọi Pokémon Center hoặc thị trấn đã ghé — công cụ tiết kiệm thời gian lớn nhất game."
+      },
+      {
+        "heading": "HM03 Surf",
+        "text": "Surf do Cheren trao trên Route 6 sau Huy hiệu Động đất. Ở thế hệ V chiêu thực địa không cần huy hiệu nên dùng được ngay; nó mở Mistralton Cave, Undella Bay và nhiều khu vực tùy chọn."
+      },
+      {
+        "heading": "HM04 Strength",
+        "text": "Strength do Hugh trao trong cống ngầm Castelia trong chuỗi Team Plasma. Nó đẩy tảng đá trong cống và cần thiết bên trong Victory Road."
+      },
+      {
+        "heading": "HM05 Waterfall",
+        "text": "Waterfall do N trao tại lối vào Victory Road sau khi đánh bại Ghetsis. Nó bắt buộc cho các đoạn thác nước Victory Road và chặng cuối cốt truyện chính."
+      },
+      {
+        "heading": "HM06 Dive",
+        "text": "Dive do Hugh trao trước cổng Undella Town sau khi vào Hall of Fame. Nó mở Abyssal Ruins dưới Undella Bay — nơi chứa mọi Plate hệ, thiết yếu cho Arceus nếu bạn dùng phân phối sự kiện."
+      },
+      {
+        "heading": "Không phải HM: Rock Smash và Flash",
+        "text": "Khác các thế hệ trước, Rock Smash là TM (TM94) trong Black 2 và White 2 chứ không phải HM — hữu ích cho quặng và đá nứt. Flash là TM70 từ Mode Street ở Castelia và cần để nhìn rõ trong các hang tối như Mistralton Cave."
+      },
+      {
+        "heading": "Vật phẩm cạnh tranh thiết yếu",
+        "text": "Cho chơi cạnh tranh, vật phẩm quan trọng chia vài nhóm. Vật phẩm cầm: Life Orb, Choice Specs/Band/Scarf, Expert Belt, Assault Vest, Focus Sash, Eviolite và Prism Scale cho Pokémon chưa tiến hóa, các loại Gem tăng hệ, Air Balloon, Big Root và Silk Scarf. Vật phẩm battle: X Attack/Defense/Special Attack/Special Defense/Speed, Dire Hit, Guard Spec và Full Restore cho tình huống khẩn cấp. Vật phẩm hỗ trợ: vitamin (HP Up, Protein, Calcium, Iron, Zinc, Carbos, PP Up/Max), Rare Candy, Heart Scale cho Move Reminder và EXP Share. Nguồn gồm Poké Mart, Battle Company, cửa hàng Join Avenue, giải thưởng Pokéstar Studios và vật phẩm nhặt qua khả năng Pickup."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/black-white-2/hms",
+      "https://www.serebii.net/black2white2/tmhm.shtml",
+      "https://www.dittobase.com/black-2-white-2/hms"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Bí mật các thần thú siêu hiếm và huyền thoại",
+    "description": "Vị trí mọi huyền thoại có thể bắt trong hậu kỳ Black 2 — từ Tam Kiếm sĩ tới Regigigas — cùng những loài không thể có trong game.",
+    "sections": [
+      {
+        "heading": "Kyurem bìa và rồng đặc trưng",
+        "text": "Zekrom (Black 2) hoặc Reshiram (White 2) chờ ở Dragonspiral Tower trên Route 8 sau khi bạn đánh N trong N's Castle — cấp 70. Kyurem chờ trong Giant Chasm cấp 70 sau sự kiện đó, và DNA Splicers cho phép hợp thể nó với rồng của bạn thành Black/White Kyurem."
+      },
+      {
+        "heading": "Tam Kiếm sĩ",
+        "text": "Ba Kiếm sĩ đứng ngay trước mắt trong hậu kỳ: Cobalion trên Route 13, Terrakion trên Route 22 và Virizion trên Route 11 — tất cả khoảng cấp 45. Bạn đi ngang chúng trong cốt truyện chính; chúng chỉ kích hoạt sau credits."
+      },
+      {
+        "heading": "Tam Hồ",
+        "text": "Uxie, Mesprit và Azelf xuất hiện sau khi hoàn thành sự kiện Cave of Being trên Route 20. Uxie ở ngoài Nacrene Museum, Mesprit đỉnh Celestial Tower và Azelf đứng trên Route 23 — tất cả khoảng cấp 65."
+      },
+      {
+        "heading": "Các Regis và Regigigas",
+        "text": "Trong Underground Ruins dưới Clay Tunnel (đi từ Driftveil City), Regirock xuất hiện đầu tiên; bắt nó mở chìa khóa của phiên bản — Iron Key cho Registeel ở Black 2 (Iceberg Key cho Regice ở White 2) — mở buồng Registeel. Mang cả ba Regis tới Twist Mountain để gặp Regigigas khoảng cấp 68; Dusk Ball giúp trước tỷ lệ bắt thấp của các Regis."
+      },
+      {
+        "heading": "Latios, Cresselia và Heatran",
+        "text": "Latios (Black 2) hoặc Latias (White 2) xuất hiện ở Dreamyard trong Pinwheel Forest cấp 68. Cresselia ở Marvelous Bridge cấp 68, nhưng chỉ sau khi bạn lấy Lunar Wing từ Strange House trong khu Reversal Mountain. Heatran sống trong Reversal Mountain cấp 68, mở bằng cách tìm Magma Stone trên Route 18."
+      },
+      {
+        "heading": "Những loài không bắt được",
+        "text": "Shaymin, Arceus, Deoxys và Genesect không thể có qua phương thức thường trong Black 2 — chúng cần phân phối sự kiện không còn được phát hành. Dream Radar (ứng dụng 3DS, chỉ dùng được nếu đã tải trước) có thể chuyển một số Pokémon gồm các Forme Therian của Forces of Nature và chuỗi trứng Manaphy, nhưng việc đóng eShop nghĩa là không thể tải mới."
+      }
+    ],
+    "references": [
+      "https://pokemonblack2.org/post-game/",
+      "https://pokemonblack2.org/version-differences/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black-2",
+    "language": "vi",
+    "order": 17,
+    "chapterTitle": "Hướng dẫn giao dịch với NPC",
+    "description": "Mọi giao dịch NPC trong Black 2: bạn đưa gì, nhận gì, tìm trader ở đâu, và chuỗi nhiệm vụ trade hàng ngày dài hơi với Yancy/Curtis.",
+    "sections": [
+      {
+        "heading": "Route 4: Petilil đổi Cottonee",
+        "text": "Chỉ ở Black 2, một cô gái tên Calla trong ngôi nhà thứ hai phía bắc đài phun nước phía đông trên Route 4 đổi Petilil của cô (cái, Own Tempo, Power Anklet) cấp 20 lấy Cottonee của bạn. Người chơi White 2 nhận giao dịch ngược — Cottonee đực Prankster lấy Petilil. Đây là cặp trade độc quyền phiên bản duy nhất."
+      },
+      {
+        "heading": "Route 7: Gigalith đổi Emolga",
+        "text": "Trong ngôi nhà phía nam Celestial Tower trên Route 7, một trainer tên Manny đổi Gigalith cấp 35 (đực, Sturdy, Leppa Berry, tính Adamant) lấy Emolga của bạn. Gigalith là một trong những Pokémon hệ Đá mạnh nhất không cần sự kiện."
+      },
+      {
+        "heading": "Humilau City: Tangrowth đổi Mantine",
+        "text": "Trong ngôi nhà tây nam Humilau City, một trainer tên Slick đổi Tangrowth cấp 45 (đực, Chlorophyll, Sitrus Berry, tính Hardy) lấy Mantine của bạn."
+      },
+      {
+        "heading": "Route 15: Rotom đổi Ditto",
+        "text": "Trong xe caravan trên Route 15, một trainer tên Lillian đổi Rotom cấp 60 của cô (Levitate, Max Elixir, tính Calm) lấy Ditto của bạn — giống giao dịch trong Black and White. Rotom là Pokémon toàn diện mạnh, và bản trade không thể shiny."
+      },
+      {
+        "heading": "Accumula Town: Hai lần trade với Diana",
+        "text": "Trong tòa nhà cực nam Accumula Town, Diana đổi Ambipom cấp 40 (Pickup, Sitrus Berry, tính Jolly) lấy Excadrill của bạn. Sau trade đó cô ấy mở lần hai: Alakazam cấp 40 (Synchronize, Lum Berry, tính Timid) lấy Hippowdon. Diana có thể đánh lại sau mỗi trade nên bạn có thể thách đấu cô ấy."
+      },
+      {
+        "heading": "Yancy và Curtis: Trader hàng ngày",
+        "text": "Các trade lớn nhất là trao đổi hàng ngày với Yancy (nếu bạn là nam) hoặc Curtis (nếu bạn là nữ). Nhiệm vụ rất dài: tìm Dropped Item ở Nimbasa City, trả lại sau khoảng mười cuộc gọi theo khu vực qua Xtransceiver, đạt 30 cuộc gọi, gặp họ tại vòng đu quay Nimbasa quanh cuộc gọi thứ 50, rồi chờ một ngày và gọi lại để mở trade. Khi mở, họ đưa danh sách Pokémon cấp 50 xoay vòng — Meowth, Wobbuffet, Ralts, Shieldon, Rhyhorn, Shellos, Mawile, Spiritomb, Snorlax, Teddiursa, Spinda và Togepi cho Yancy; Mankey, Wobbuffet, Ralts, Cranidos, Rhyhorn, Shellos, Sableye, Spiritomb, Snorlax, Phanpy, Spinda và Togepi cho Curtis — và chấp nhận bất kỳ Pokémon nào bạn đưa, mỗi ngày một lần. Pokémon của họ có tính cách và vật phẩm cầm cố định."
+      },
+      {
+        "heading": "Lưu ý",
+        "text": "Hầu hết trade NPC chỉ một lần và Pokémon nhận được không thể shiny, dù có tính cách, khả năng và vật phẩm cầm cố định. Trade Yancy/Curtis lặp lại hàng ngày và là cách duy nhất có một số loài không cần sự kiện hay Dream Radar. Luôn gửi Pokémon định trade vào PC trước nếu muốn giữ — Pokémon đưa đi mất vĩnh viễn."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/black2white2/ingametrade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_2_and_White_2",
+      "https://pokemonblack2.org/post-game/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

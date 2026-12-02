@@ -1,0 +1,661 @@
+[
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Chapter 1: The Adventure Begins at Vaniville Town",
+    "description": "Start in Vaniville Town, meet your friends, pick one of three Kalos starters in Aquacorde Town, get your Pokédex, and win Shauna's first battle.",
+    "sections": [
+      {
+        "heading": "Wake-up call and first steps",
+        "text": "Pokémon Y opens in the bedroom of your new home in Vaniville Town. A Fletchling wakes you by dive-bombing the bed. Use the mirror on the wall to change from pajamas into street clothes, then go downstairs and talk to your mother. She suggests greeting the neighbors, and outside you meet your childhood friend and rival — Serena if you chose Calem, or Calem if you chose Serena — plus Shauna."
+      },
+      {
+        "heading": "Route 1 and Aquacorde Town",
+        "text": "Follow the group north along Route 1 (Vaniville Pathway), a short route with no wild Pokémon, to Aquacorde Town. Note that Aquacorde has no Poké Center; a woman in the house near the top right of town heals your party instead. In town, your friends gather at an outdoor table in the southwest."
+      },
+      {
+        "heading": "Choosing your starter",
+        "text": "Tierno, Trevor, your rival and Shauna meet you at the table. After a nickname prompt, Professor Sycamore's three starter Pokémon are presented: Chespin (Grass), Fennekin (Fire) and Froakie (Water). Pick one at level 5 — this choice is permanent for the file. Your rival and Shauna each take one of the other two; Shauna receives the starter that is weak to yours, and your rival receives the one strong against yours."
+      },
+      {
+        "heading": "Pokédex, letter and Town Map",
+        "text": "After the choice, Trevor gives you the Pokédex and Tierno hands you a letter for your mother. A man near a blue sign gives out a free Potion. Take the letter back to Vaniville Town, where your mother reads it and gives you the Town Map. Return to Aquacorde Town to continue."
+      },
+      {
+        "heading": "Shauna's challenge",
+        "text": "Just south of Aquacorde Town, Shauna challenges you to a battle with her level 5 starter. This is a gentle first fight; win and she heals your team afterward. Use the time to check your Pokédex registration and plan a party of three or four Pokémon."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: changed clothes, met all four friends, received Pokédex and Town Map, chose and nicknamed a starter, beat Shauna's Lv5 battle. Head west from Aquacorde onto Route 2 (Avance Trail) toward Santalune Forest and Santalune City for the first Gym Badge."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_1",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-1/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Chapter 2: Santalune City and the Bug Badge",
+    "description": "Cross Route 2 and Santalune Forest to Santalune City, solve Viola's web puzzle in the Bug-type Gym, earn the Bug Badge and head for Lumiose City.",
+    "sections": [
+      {
+        "heading": "Route 2 — Avance Trail",
+        "text": "Leave Aquacorde Town westward onto Route 2, also called Avance Trail. The route features ledges and patches of tall grass with early Kalos Pokémon. Follow the path north through the forested area toward Santalune Forest."
+      },
+      {
+        "heading": "Santalune Forest and Route 3",
+        "text": "Santalune Forest is a long, winding bug-heavy forest with trainers scattered along the paths. After exiting north, Route 3 (Ouvert Way) leads directly into Santalune City. Stock up on Potions at the local Poké Mart and heal at the Poké Center before challenging the Gym."
+      },
+      {
+        "heading": "Santalune Gym puzzle",
+        "text": "Gym Leader Viola runs a Bug-type Gym built around a giant web. You navigate a network of threads, and many paths are blocked by webbing; the passable routes are visibly thicker. Battle the trainers along the way to open your path to Viola at the center."
+      },
+      {
+        "heading": "Gym Leader Viola",
+        "text": "Viola fields Surskit at level 10 and Vivillon at level 12, both Bug-type with a Water/Flying secondary typing. Fire-, Flying- and Rock-type moves hit them super effectively; an early Fletchling line or any Fire-type covers this well. Defeating her awards the Bug Badge and TM83 Infestation, and raises the obedience level of traded Pokémon to 30."
+      },
+      {
+        "heading": "Route 4 to Lumiose City",
+        "text": "With the Bug Badge, return to Santalune City and take Route 4 (Parterre Way) north. This route leads into Lumiose City, the first major city of Kalos. Upon entering for the first time you will be drawn into the main story event involving Professor Sycamore's lab."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: crossed Routes 2-3, explored Santalune Forest, beat Viola for the Bug Badge. In Lumiose City, visit the Sycamore Pokémon Lab on the west side to trigger the Kanto starter event covered in the next chapter."
+      }
+    ],
+    "references": [
+      "https://serebii.net/xy/gyms.shtml",
+      "https://pokemondb.net/x-y/gymleaders-elitefour",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_2"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Chapter 3: Lumiose City, Kanto Starter and Mega Evolution",
+    "description": "First visit to Lumiose City: battle Professor Sycamore, choose a Kanto starter with its Mega Stone, obtain the Mega Ring, then follow the story to Camphrier Town and Parfum Palace.",
+    "sections": [
+      {
+        "heading": "Arriving in Lumiose City",
+        "text": "Route 4 (Parterre Way) opens into Lumiose City, a grand metropolis split by a river. Your friends split up; Sina and Dexio lead you west to the Sycamore Pokémon Lab. Note that northern Lumiose City is initially inaccessible due to a blackout, so focus on the southern district first."
+      },
+      {
+        "heading": "Professor Sycamore's challenge",
+        "text": "Take the elevator to the third floor of the lab and meet Professor Sycamore, who explains why you were chosen to complete the Pokédex. He challenges you to a battle using a level 10 Bulbasaur, Charmander and Squirtle. Defeat him to trigger the Kanto starter event."
+      },
+      {
+        "heading": "Choosing a Kanto starter and Mega Stone",
+        "text": "After the battle, Sycamore offers one of the Kanto starters at level 10: Bulbasaur, Charmander or Squirtle. In Pokémon Y, choosing Charmander grants Charizardite Y (Charizardite X is exclusive to Pokémon X), Bulbasaur grants Venusaurite, and Squirtle grants Blastoisinite. Only one Kanto starter can be obtained per file; the other two require trading."
+      },
+      {
+        "heading": "Lab rewards and first look at Mega Evolution",
+        "text": "The lab also yields useful items: a researcher on the first floor gives TM54 False Swipe, and someone near the second-floor cylinder gives five Luxury Balls. A scene at the lab entrance introduces Lysandre of Team Flare. Sycamore then recommends traveling to Camphrier Town to learn more about Mega Evolution."
+      },
+      {
+        "heading": "Route 5 and Camphrier Town",
+        "text": "Take Route 5 (Versant Road) east out of Lumiose City to Camphrier Town. Here you learn about Mega Evolution — a temporary transformation powered by a held Mega Stone during battle — and obtain the Mega Ring, the device that enables it. The story also introduces Shabboneau Castle and the first signs of Team Flare's interest in Kalos' ancient stones."
+      },
+      {
+        "heading": "Parfum Palace detour",
+        "text": "From Camphrier Town, head along Route 7 (Rivière Walk) to Route 6 (Palais Lane) and Parfum Palace. The palace contains a hedge maze with HM01 Cut hidden inside, plus Team Flare activity to investigate. This sets up the path toward Cyllage City for the second Gym Badge."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: beat Sycamore's three-starter battle, picked a Kanto starter and its Mega Stone, got TM54 False Swipe, learned about and unlocked Mega Evolution, reached Camphrier Town and Parfum Palace. Continue west through Connecting Cave toward Cyllage City."
+      }
+    ],
+    "references": [
+      "https://www.thonky.com/pokemon-x-y/lumiose-city",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_3"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Chapter 4: Cyllage City and the Cliff Badge",
+    "description": "Explore Route 6-9 including Parfum Palace, the Connecting Cave and Ambrette Town, then defeat Rock-type Gym Leader Grant in Cyllage City for the Cliff Badge.",
+    "sections": [
+      {
+        "heading": "Route 7 and Parfum Palace",
+        "text": "From Camphrier Town, Route 7 (Rivière Walk) offers a Day Care, berry fields and a split path: east toward Route 6 and Parfum Palace, west toward Pyro Pass and the Connecting Cave. Parfum Palace is a large manor with a hedge maze; search it thoroughly for HM01 Cut, which is required to clear small trees blocking progress across Kalos."
+      },
+      {
+        "heading": "Connecting Cave",
+        "text": "The Connecting Cave links Cyllage City and the western routes. It is a Zubat Roost-style cave with trainer battles and items; bring a Pokémon that can handle Flying- and Bug-types, or stock up on Repels."
+      },
+      {
+        "heading": "Route 8 and Ambrette Town",
+        "text": "Route 8 (Muraille Coast) runs along the coast and connects to Ambrette Town, a smaller town with a Poké Mart, a Gym-adjacent feel and fossil-related content. Continue north through Route 9 (Spikes Passage), a cave-like route, then through the Glittering Cave, a crystal-filled cavern with strong trainers."
+      },
+      {
+        "heading": "Cyllage Gym — Grant",
+        "text": "In Cyllage City, find Gym Leader Grant near the cycle track. His Rock-type Gym is a climb up a cliff face with multiple trainers. Grant fields Tyrunt at level 25 and Amaura at level 25 — both Rock-type with Dragon and Ice secondary typings. Fighting-, Water-, Grass-, Steel- and Ground-type moves hit them super effectively; TM39 Rock Tomb is his badge reward."
+      },
+      {
+        "heading": "Cliff Badge rewards",
+        "text": "The Cliff Badge raises traded-Pokémon obedience to level 40 and lets you use HM04 Strength in the field. Grant himself gives you HM04 Strength outside the Gym — required for moving large boulders such as those blocking Cycling Road."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: got HM01 Cut in Parfum Palace, crossed Connecting Cave and Route 9, beat Grant for the Cliff Badge, received HM04 Strength. Head east through Geosenge Town and Route 11 (Reflection Cave) toward Shalour City for the third badge."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_5",
+      "https://serebii.net/xy/gyms.shtml",
+      "https://pokemondb.net/x-y/hms"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Chapter 5: Shalour City, the Rumble Badge and Tower of Mastery",
+    "description": "Push through Route 10 and the abandoned Team Flare base in Geosenge Town, clear Reflection Cave, then beat Korrina's roller-rink Gym and the Tower of Mastery rematch.",
+    "sections": [
+      {
+        "heading": "Route 10 and Geosenge Town",
+        "text": "East of Cyllage City, Route 10 leads to Geosenge Town. Explore the town's abandoned Team Flare base — the group's first secret headquarters — and clear out the Team Flare grunts inside. You may also cross paths with Korrina here before her formal Gym challenge."
+      },
+      {
+        "heading": "Route 11 — Reflection Cave",
+        "text": "Continue east into Route 11's Reflection Cave, a crystal cavern with strong trainers. TM70 Flash is found here, which permanently lights dark caves like this one and the Glittering Cave. Stock up before pushing on to Shalour City."
+      },
+      {
+        "heading": "Shalour City and Korrina",
+        "text": "Shalour City is a port town. Gym Leader Korrina runs her Fighting-type Gym inside a roller-skating rink: you must defeat trainers to build a path across the rink floor to reach her. Her team is Mienfoo at level 29, Machoke at level 28 and Hawlucha at level 32 — Flying-, Psychic- and Fairy-type moves hit them super effectively."
+      },
+      {
+        "heading": "Rumble Badge and Surf",
+        "text": "Defeating Korrina awards the Rumble Badge and TM98 Power-Up Punch, and raises obedience to level 50. Immediately after, your rival (Calem or Serena) gives you HM03 Surf — the signature gift of this badge — letting you travel across water."
+      },
+      {
+        "heading": "Tower of Mastery",
+        "text": "Before or after the badge, enter the Tower of Mastery on the city's east side for a harder rematch against Korrina with a stronger team. Winning here is optional for the story but worthwhile training and item rewards."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: cleared Geosenge Town's Team Flare base, got TM70 Flash in Reflection Cave, beat Korrina for the Rumble Badge, received HM03 Surf from your rival. Continue to Azure Bay and Coumarine City for the Plant Badge."
+      }
+    ],
+    "references": [
+      "https://serebii.net/xy/gyms.shtml",
+      "https://pokemondb.net/x-y/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_6"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Chapter 6: Coumarine City and the Plant Badge",
+    "description": "Travel Route 12 through Azure Bay to Coumarine City, solve Ramos's vine maze in the Grass-type Gym, earn the Plant Badge and receive HM02 Fly.",
+    "sections": [
+      {
+        "heading": "Route 12 — Azure Bay",
+        "text": "South of Shalour City, Route 12 runs along Azure Bay, a scenic coastal route with water areas you can now cross using HM03 Surf. The route has multiple paths and some ledges; explore both the upper and lower sections for items and trainers."
+      },
+      {
+        "heading": "Coumarine City",
+        "text": "Coumarine City is a canal-side city famous for its flower markets, accessible by monorail. It has a full Poké Center, mart and the lower monorail station that becomes relevant for HM02 Fly. Prepare your party for the Grass-type Gym ahead."
+      },
+      {
+        "heading": "Coumarine Gym — Ramos",
+        "text": "Gym Leader Ramos presides over a Grass-type Gym built as a giant tree wrapped in vines. Navigate the maze of roots and vines while battling trainers; the correct paths open as you progress. Ramos fields Jumpluff at level 30, Weepinbell at level 31 and Gogoat at level 34. Fire-, Ice-, Flying- and Poison-type moves hit super effectively — a mid-game Fire or Ice Pokémon trivializes this fight."
+      },
+      {
+        "heading": "Plant Badge rewards",
+        "text": "The Plant Badge awards TM86 Grass Knot and raises the traded-Pokémon obedience cap. More importantly, HM02 Fly becomes available: Professor Sycamore gives it to you at the lower monorail station in Coumarine City, unlocking fast travel to any town you have visited."
+      },
+      {
+        "heading": "Optional city activities",
+        "text": "Coumarine also hosts the first Battle Institute-style activities and shopping; the city is a good place to restock Rare Candies, TMs and Poké Balls before tackling the Kalos Power Plant."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: crossed Route 12/Azure Bay, beat Ramos for the Plant Badge, got HM02 Fly from Sycamore at the lower station. Head north on Route 13 toward the Kalos Power Plant, where Team Flare's scheme escalates."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/x-y/gymleaders-elitefour",
+      "https://pokemondb.net/x-y/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_7"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Chapter 7: Kalos Power Plant and the Voltage Badge",
+    "description": "Storm the Kalos Power Plant to stop Team Flare's energy theft, reopen northern Lumiose City, then beat Clemont's quiz-tower Electric Gym for the Voltage Badge.",
+    "sections": [
+      {
+        "heading": "Route 13 and the Power Plant",
+        "text": "North of Coumarine City, Route 13 leads toward the Kalos Power Plant, a massive facility Team Flare has infiltrated to steal electricity. The plant interior is a maze of machinery and Team Flare grunts; stock up on healing items before entering."
+      },
+      {
+        "heading": "Inside the Kalos Power Plant",
+        "text": "Fight through the plant's floors, disabling Team Flare's operations. Along the way you learn their plan involves the ancient stones of Route 10 and a weapon powered by stolen energy. Key story scenes play out here, including encounters with Team Flare's leadership and a notable Pokémon battle."
+      },
+      {
+        "heading": "Lumiose City unlocked",
+        "text": "With the plant secured, the blackout plaguing Lumiose City is resolved and the northern districts — including the Pokémon Center, cafes and the northern boulevard — become accessible. Return to Lumiose City and restock before the Gym challenge."
+      },
+      {
+        "heading": "Lumiose Gym — Clemont",
+        "text": "Gym Leader Clemont runs an Electric-type Gym inside a quiz tower. Answer his quiz questions correctly to ascend; wrong answers send you back down. At the top he fields Emolga at level 35, Magneton at level 35 and Heliolisk at level 37. Ground-type moves hit hard, but watch out — Emolga is also Flying-type, so carry a coverage move like Rock or Ice."
+      },
+      {
+        "heading": "Voltage Badge rewards",
+        "text": "The Voltage Badge awards TM24 Thunderbolt and raises obedience further. More importantly, access to the northern part of Lumiose City and the road toward Route 14/Laverre City opens up."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: cleared the Kalos Power Plant, restored power to Lumiose City, beat Clemont for the Voltage Badge. Continue east on Route 14 toward Laverre City and the Fairy-type Gym."
+      }
+    ],
+    "references": [
+      "https://serebii.net/xy/gyms.shtml",
+      "https://pokemondb.net/x-y/gymleaders-elitefour",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_8"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Chapter 8: Laverre City, the Fairy Badge and the Poké Ball Factory",
+    "description": "Journey Route 14 to Laverre City, beat Valerie's dollhouse Fairy Gym, then push through the Lost Hotel and the Team Flare-infested Poké Ball Factory for the Master Ball.",
+    "sections": [
+      {
+        "heading": "Route 14 to Laverre City",
+        "text": "Route 14 runs east from Lumiose City toward Laverre City, a gothic coastal town famous for its doll theme and the Poké Ball Factory on the eastern side. The route has water sections navigable with HM03 Surf and several trainer gauntlets."
+      },
+      {
+        "heading": "Laverre City",
+        "text": "Explore Laverre's gothic streets, visit the Poké Center and check the harbor. The city is home to the Laverre Gym and is a gateway to Route 15 (Lost Hotel) and Route 16 (Poké Ball Factory), both heavy with Team Flare activity."
+      },
+      {
+        "heading": "Laverre Gym — Valerie",
+        "text": "Gym Leader Valerie runs a Fairy-type Gym styled as a dollhouse. Navigate the dollhouse rooms while battling trainers; the Fairy typing resists Fighting-, Bug- and Dark-type moves, so bring Steel- or Poison-type coverage. Valerie fields Mawile at level 38, Mr. Mime at level 39 and Sylveon at level 42. The badge rewards TM99 Dazzling Gleam."
+      },
+      {
+        "heading": "Fairy Badge significance",
+        "text": "The Fairy Badge is thematically important in Kalos — it is the first Fairy-type Gym Badge in a main-series game — and marks the halfway point of the badge quest. It also unlocks further progression toward Anistar City and Snowbelle."
+      },
+      {
+        "heading": "Lost Hotel and Poké Ball Factory",
+        "text": "Route 15's Lost Hotel contains Team Flare operatives and a distorted-space segment; search every floor for items. Route 16's Poké Ball Factory is a Team Flare stronghold: fight through conveyor-belt rooms of grunts to reach the top, where you earn a Master Ball — an invaluable asset for the legendaries ahead."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: crossed Route 14, beat Valerie for the Fairy Badge, cleared the Lost Hotel and Poké Ball Factory, obtained the Master Ball. Continue north to Dendemille Town and Frost Cavern toward Anistar City for the Psychic Badge."
+      }
+    ],
+    "references": [
+      "https://serebii.net/xy/gyms.shtml",
+      "https://pokemondb.net/x-y/gymleaders-elitefour",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_9"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Chapter 9: Dendemille Town, Frost Cavern and the Psychic Badge",
+    "description": "Cross Route 17's snowy Frost Cavern to Dendemille Town, find items on the ice puzzles, then beat Olympia's planetarium Psychic Gym in Anistar City.",
+    "sections": [
+      {
+        "heading": "Route 17 — Dendemille Town",
+        "text": "North of Laverre City, Route 17 is a snowbound route leading to Dendemille Town. A Mamoswine on a bridge near town refuses to move until you investigate the Frost Cavern to the north; help it and it may offer rides through the deep snow."
+      },
+      {
+        "heading": "Frost Cavern ice puzzles",
+        "text": "Frost Cavern is a cave of ice puzzles spanning multiple floors. Slide on ice patches to reach hidden items including an Ice Heal, an Ice Rock, a Never-Melt Ice and various Potions. The cave also contains wild Ice- and Water-types; bring Pokémon that resist or hit them neutrally."
+      },
+      {
+        "heading": "Dendemille Town services",
+        "text": "Dendemille Town offers the Madam Reminder (which can change a Pokémon's Nature for a Heart Scale) and the Move Deleter, both post-game/optional utility services worth knowing about. The town connects onward toward Anistar City to the east."
+      },
+      {
+        "heading": "Anistar City",
+        "text": "Anistar City is a science-themed city dominated by its giant sundial. The sundial becomes important post-game for upgrading your Mega Ring, but for now focus on the Gym. The city has a Poké Center and mart for final pre-League shopping."
+      },
+      {
+        "heading": "Anistar Gym — Olympia",
+        "text": "Gym Leader Olympia runs a Psychic-type Gym inside a planetarium. Navigate the star-field exhibits while battling trainers, then face Olympia: Sigilyph at level 44, Slowking at level 45 and Meowstic at level 48. Dark-, Ghost- and Bug-type moves hit super effectively; her Meowstic knows Calm Mind, so consider a Dark-type attacker or status disruption. TM04 Calm Mind is her reward."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: crossed Route 17, solved Frost Cavern's ice puzzles, reached Anistar City, beat Olympia for the Psychic Badge. With seven badges, return to Lumiose City to investigate Lysandre's café — the path to Team Flare's final base and the version legendary begins."
+      }
+    ],
+    "references": [
+      "https://serebii.net/xy/gyms.shtml",
+      "https://pokemondb.net/x-y/gymleaders-elitefour",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_10"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Chapter 10: Team Flare's Secret HQ and Yveltal",
+    "description": "Infiltrate Lysandre Labs beneath Lumiose City using the password, fight through Geosenge Town's Team Flare fortress, capture the awakened Yveltal, and face Lysandre.",
+    "sections": [
+      {
+        "heading": "Lysandre Café",
+        "text": "Start in Lumiose City's Magenta Plaza at Lysandre Café, a known Team Flare hangout. Defeat the two Team Flare grunts inside to learn the secret door's password: 'open sesame'. Return to the china cabinet at the far wall, recite the password, and the cabinet slides away to reveal the entrance to Lysandre Labs. Stock up on Revives and healing items first — the labs are brutal."
+      },
+      {
+        "heading": "Lysandre Labs floors",
+        "text": "The labs span three basement floors with warp panels, spinner puzzles and scientist battles. Defenders of Kalos are also searching here for a very tall person Team Flare is hunting; they hand you three Revives. Farther in, scientists Celosia and Bryony reveal the plan: stolen electricity fuels an ultimate weapon, and the ancient stones on Route 10 will siphon power from the Pokémon buried there."
+      },
+      {
+        "heading": "Key items in the labs",
+        "text": "Search thoroughly for the Black Glasses, Rare Candies and research documents detailing Kalos' dark history — the labs reward thorough exploration with strong items and lore."
+      },
+      {
+        "heading": "Geosenge Town — Team Flare Secret HQ",
+        "text": "After the labs, travel back to Geosenge Town's Team Flare Secret HQ. Fight upward through the facility's floors of grunts and scientists, learning the full scope of Lysandre's plan to awaken an ancient force and remake Kalos in Team Flare's image."
+      },
+      {
+        "heading": "Capturing Yveltal",
+        "text": "At the HQ's depths, the legendary Pokémon is awakened and attacks. In Pokémon Y this is Yveltal at level 50 — a Dark/Flying-type with Dark Aura. You must capture it to proceed; if it is defeated it respawns, so you cannot lose it permanently. Bring Ultra Balls, a Master Ball (earned at the Poké Ball Factory) and status moves to raise catch rates."
+      },
+      {
+        "heading": "Lysandre's defeat and story end",
+        "text": "After capturing Yveltal, face Lysandre in the final battle of the main story. Defeating Team Flare concludes the main questline; a parade in Lumiose City and a final battle against AZ close the credits sequence."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: unlocked Lysandre Labs with 'open sesame', cleared the labs and Geosenge HQ, captured Yveltal Lv50, defeated Lysandre. The eighth Gym Badge in Snowbelle City is still required before the Pokémon League — head north via Couriway Town."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_11",
+      "https://dexvoyage.com/walkthrough/x-y/12-lysandre-labs-team-flare-secret-hq/",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Chapter 11: Snowbelle City and the Iceberg Badge",
+    "description": "Travel north through Couriway Town and the snow routes to Snowbelle City, earn HM05 Waterfall from Shauna, and defeat Wulfric's ice Gym for the eighth badge.",
+    "sections": [
+      {
+        "heading": "Route north — Couriway Town",
+        "text": "North of the Anistar area, the mountain routes lead through Couriway Town toward Snowbelle City. Route 19 (Grand Vallée Way) is the main corridor; partway along it, Shauna gives you HM05 Waterfall on a bridge. You cannot use it until you earn the Iceberg Badge in Snowbelle, but the gift arrives during this leg of the journey."
+      },
+      {
+        "heading": "HM05 Waterfall",
+        "text": "Shauna hands over HM05 Waterfall on Route 19. The Iceberg Badge is required to use it in the field, so this gift arrives together with gym progress. Waterfall lets you ascend and descend waterfalls — required for several post-game areas including parts of Victory Road's surroundings."
+      },
+      {
+        "heading": "Route 20 and Route 21",
+        "text": "Route 20's Winding Woods connects Couriway Town toward Pokémon Village (relevant post-game for Mewtwo). Route 21 continues north into Snowbelle City's outskirts with strong Ice- and Dragon-types; restock in Couriway before the final Gym."
+      },
+      {
+        "heading": "Snowbelle Gym — Wulfric",
+        "text": "In Snowbelle City, Gym Leader Wulfric runs an Ice-type Gym filled with ice puzzles and slippery floors alongside trainer battles. His team is Abomasnow at level 56, Avalugg at level 59 and Cryogonal at level 55 — all Ice-types with Grass, Rock and pure-Ice typings. Fire-, Fighting-, Rock- and Steel-type moves hit super effectively; this is the hardest Gym fight, so arrive with a well-trained team."
+      },
+      {
+        "heading": "Iceberg Badge",
+        "text": "The Iceberg Badge completes your set of eight Kalos Gym Badges. It unlocks HM05 Waterfall in the field and, more importantly, removes the final story gate: you can now challenge the Pokémon League."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: reached Snowbelle City, got HM05 Waterfall from Shauna, beat Wulfric for the Iceberg Badge — all eight badges collected. Fly or travel to Lumiose City and take the northern exit toward Route 23 and Victory Road."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/x-y/gymleaders-elitefour",
+      "https://pokemondb.net/x-y/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_13"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Chapter 12: Victory Road, the Elite Four and Champion Diantha",
+    "description": "Clear Victory Road, then defeat the Elite Four — Malva, Wikstrom, Drasna and Siebold — and Champion Diantha to become Kalos' strongest Trainer.",
+    "sections": [
+      {
+        "heading": "Reaching the Pokémon League",
+        "text": "With all eight badges, return to Lumiose City and head north out of the city toward Route 23 and the entrance of Victory Road. The route north is blocked until the badge quest is complete. Save your game before entering — the League is the ultimate test."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Victory Road is a long cave complex with dozens of trainers, strong wild Pokémon and key items. It is the hardest gauntlet before the League; bring a balanced team covering multiple types, stock up on full heals, and expect to need several attempts."
+      },
+      {
+        "heading": "Elite Four — Malva",
+        "text": "The Elite Four are Kalos' champions: Malva (Fire), Wikstrom (Steel), Drasna (Dragon) and Siebold (Water). Malva opens with a Fire-type team — Water-, Ground- and Rock-type moves are essential. Bring a bulky Water or Ground Pokémon to anchor the fight."
+      },
+      {
+        "heading": "Elite Four — Wikstrom, Drasna, Siebold",
+        "text": "Wikstrom's Steel-types fall to Fire- and Fighting-type moves; watch for his ace. Drasna's Dragon-types demand Ice- or Fairy-type answers — a Fairy-type is strongly recommended here. Siebold's Water-types are countered by Grass- and Electric-type moves. Heal between each member and keep your strongest team for the Champion."
+      },
+      {
+        "heading": "Champion Diantha",
+        "text": "Champion Diantha is the final boss, using a diverse team with a Fairy-type ace. She is the strongest Trainer in Kalos and will test your coverage moves. Defeating her awards the Champion title, and after the credits the post-game of Pokémon Y unlocks."
+      },
+      {
+        "heading": "Checklist and next step",
+        "text": "Checklist: cleared Victory Road, defeated all four Elite Four members and Champion Diantha. Watch the ending, then explore the post-game: Kiloude City, the Battle Maison, Friend Safari and the remaining legendary Pokémon covered in the next chapters."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_15",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/after-the-league/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Chapter 13: Post-Game — Kiloude City, Battle Maison and Friend Safari",
+    "description": "After the credits: watch the Lumiose parade and battle AZ, ride the maglev train to Kiloude City, conquer the Battle Maison, use the Friend Safari and investigate Looker's cases.",
+    "sections": [
+      {
+        "heading": "Story wrap-up — parade and AZ",
+        "text": "After becoming Champion, return to Lumiose City for the victory parade. A final story battle against AZ (Gladion) concludes the narrative; he lends you a borrowed Mega-capable Pokémon for the fight. Once it ends, the credits roll and Kalos' post-game opens fully."
+      },
+      {
+        "heading": "Kiloude City via maglev",
+        "text": "Kiloude City is Kalos' southernmost city, inspired by Lyon. Reach it by riding the magnetic train from Lumiose Station. It hosts the Battle Maison (the gold mansion in the center) and is the hub for post-game activities including your rival's daily gift."
+      },
+      {
+        "heading": "Battle Maison",
+        "text": "The Battle Maison is a streak-based battle facility: win as many consecutive battles as possible with one unchanging team, no bag items and healing between fights. Battles are Flat Battles at level 50 with adjusted stats, and most mainstream legendaries are banned. Earn BP to exchange for rare items, TMs and accessories. After your first Battle Maison win, your rival waits in Kiloude City's park and gifts you Absolite, Absol's Mega Stone."
+      },
+      {
+        "heading": "Friend Safari",
+        "text": "The Friend Safari, accessed from Kiloude City, lets you register a friend's friend code to determine which rare Pokémon appear. Different friend codes unlock different habitats and species — including Pokémon not otherwise found in Kalos, such as some legendary beasts. It is the primary post-game hunting ground."
+      },
+      {
+        "heading": "Battle Institute and Terminal",
+        "text": "The Battle Institute in Lumiose City offers multi-battle facilities similar to Battle Maison rules. The Terminal in Lumiose City provides the Poké Pelago, Super Training, Secret Super Training and other passive training minigames for EV training and bottle-cap-style stat work."
+      },
+      {
+        "heading": "Agent Looker and Team Flare post-game",
+        "text": "Detective Looker's bureau in Lumiose City kicks off a post-game investigation storyline: a series of cases involving Team Flare remnants that culminates in discovering their hidden treasure. This is optional but rewarding content tied to the main story's villains."
+      },
+      {
+        "heading": "Mega Ring upgrade",
+        "text": "Return to Anistar City's sundial in the evening (roughly 8-9 PM) with Professor Sycamore to upgrade your Mega Ring. The upgraded ring reveals hidden Mega Stones that only appear during that evening window — essential for completing your Mega collection."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Checklist: finished the parade/AZ battle, reached Kiloude City, won Battle Maison streaks for BP, used Friend Safari, claimed Absolite from your rival, explored Looker's cases and upgraded the Mega Ring. Remaining legendaries are covered in the next chapter."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/after-the-league/",
+      "https://www.gamerguides.com/pokemon-xy/guide/post-game-walkthrough-352/to-new-heights/battle-maison",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_16"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Chapter 14: HMs and Essential Competitive Items",
+    "description": "Kalos has only five HMs — Cut, Fly, Surf, Strength and Waterfall — each tied to a badge. Learn their locations, plus where to find key competitive TMs and items.",
+    "sections": [
+      {
+        "heading": "HM overview in Kalos",
+        "text": "Pokémon X and Y drastically reduced the HM count to just five field moves. Other former HMs like Rock Smash and Flash exist only as TMs (Rock Smash is TM94, Flash is TM70), so plan your moveset around that."
+      },
+      {
+        "heading": "HM01 Cut",
+        "text": "Cut is found inside the hedge maze at Parfum Palace, south of Camphrier Town. Requires the Bug Badge to use in the field. Essential for clearing small trees blocking routes across Kalos."
+      },
+      {
+        "heading": "HM02 Fly",
+        "text": "Professor Sycamore gives HM02 Fly at the lower monorail station in Coumarine City. Requires the Plant Badge. Your main fast-travel tool — fly to any town you have visited."
+      },
+      {
+        "heading": "HM03 Surf",
+        "text": "Your rival (Calem or Serena) gifts HM03 Surf in Shalour City right after you earn the Rumble Badge. Requires the Rumble Badge. Opens all water routes, including Azure Bay shortcuts and post-game areas."
+      },
+      {
+        "heading": "HM04 Strength",
+        "text": "Gym Leader Grant gives HM04 Strength in Cyllage City after you earn the Cliff Badge. Requires the Cliff Badge. Needed for large boulders, including the block on Cycling Road and cave puzzles."
+      },
+      {
+        "heading": "HM05 Waterfall",
+        "text": "Shauna gives HM05 Waterfall on Route 19 during the push toward Snowbelle City. Requires the Iceberg Badge (the eighth badge). Needed for waterfalls blocking post-game content."
+      },
+      {
+        "heading": "Field-move TMs and key items",
+        "text": "For Rock Smash use TM94 (found in Ambrette Town); for Flash use TM70 (Reflection Cave). Competitive staples to collect: Rare Candies, PP Ups, TMs like Thunderbolt (Clemont's reward) and Dazzling Gleam (Valerie's), plus Battle Maison BP for rare held items and other post-game rewards."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Checklist: HM01 Cut (Parfum Palace), HM02 Fly (Coumarine monorail), HM03 Surf (rival, Shalour City), HM04 Strength (Grant, Cyllage City), HM05 Waterfall (Shauna, Route 19). Assign them to a dedicated field team and keep battle TMs on your main squad."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/x-y/hms",
+      "https://www.dittobase.com/x-y/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_VI"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Chapter 15: Post-Game Legendaries and Mythical Secrets",
+    "description": "Hunt Kalos' remaining legendaries — Zygarde, Mewtwo and your starter-linked bird — plus what is and is not obtainable for Mythicals in Pokémon Y.",
+    "sections": [
+      {
+        "heading": "Already caught: Yveltal",
+        "text": "In Pokémon Y you captured Yveltal at Team Flare's Secret HQ during the story. Xerneas is exclusive to Pokémon X — Y players cannot obtain it legitimately in-game."
+      },
+      {
+        "heading": "Zygarde in Terminus Cave",
+        "text": "After entering the Hall of Fame, explore deeper into Terminus Cave on Route 18. At the cave's final chamber you encounter Zygarde at level 70, a Dragon/Ground-type with Aura Break. Bring Ice-, Dragon- and Fairy-type coverage; its Dragon Pulse and Earthquake hit hard."
+      },
+      {
+        "heading": "Mewtwo in the Unknown Dungeon",
+        "text": "Fly to Snowbelle City and surf upriver through Route 20's Winding Woods to Pokémon Village. The man who blocked the Unknown Dungeon cave has left, and inside waits a solitary Mewtwo at level 70. After catching it, the floor where it stood yields your version's Mega Stone — in Pokémon Y, Mewtwonite Y."
+      },
+      {
+        "heading": "The legendary bird",
+        "text": "One Kanto bird roams Kalos after the credits, determined by your starter: Articuno if you chose Chespin, Zapdos if Fennekin, Moltres if Froakie. It flees from battle automatically; each time you find it counts toward a threshold (roughly ten sightings). After enough sightings it retreats to the Sea Spirit's Den in Laverre City, where you can finally battle and catch it at level 70. If you defeat it, it resumes roaming — save before fighting."
+      },
+      {
+        "heading": "Legendary beasts and Friend Safari",
+        "text": "Beasts like Raikou, Entei and Suicune, along with some birds, can appear in the Friend Safari depending on your friend's friend code — they are the most reliable way to hunt pseudo-legendary beasts in Kalos. Friend Safari Pokémon have fixed attributes per friend and can be shiny-locked or not depending on the friend; check the daily reset."
+      },
+      {
+        "heading": "Mythical Pokémon status",
+        "text": "Kalos Mythicals — Diancie, Hoopa and Volcanion — were distributed only through limited-time Mystery Gift events, and with the 3DS online services ended, they can no longer be obtained legitimately. Any already-received event Pokémon remains usable and tradable locally. Other Mythicals from earlier generations (Victini, Keldeo, Meloetta, Genesect) similarly depend on past distributions or transfers."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Checklist: Zygarde (Terminus Cave), Mewtwo + Mewtwonite Y (Unknown Dungeon), one legendary bird via Sea Spirit's Den, beasts via Friend Safari. Version exclusives to remember for trading: Y-exclusive lines include Shellder/Cloyster, Omanyte/Omastar, Kabuto/Kabutops, Heracross, Larvitar line, Electrike/Manectric, Purrloin/Liepard, Throh, Spritzee/Aromatisse, Skrelp/Dragalge; Y-exclusive Mega Stones include Aggronite, Heracronite and Houndoominite."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/xy/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_17",
+      "https://serebii.net/xy/exclusives.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "y",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Chapter 16: NPC Trades Guide",
+    "description": "Every in-game NPC trade in Pokémon Y: town traders, rotating hotel guests, and the post-game trades from Shauna and Diantha.",
+    "sections": [
+      {
+        "heading": "How NPC trades work",
+        "text": "In-game trades let you swap a specified Pokémon for a fixed NPC Pokémon with a set Original Trainer, nickname and sometimes a held item. They are one-time only per save file — choose what you offer carefully, especially for trades requesting 'any Pokémon'."
+      },
+      {
+        "heading": "Santalune City — Cliff",
+        "text": "In the southwesternmost house of Santalune City (near the Trainer School), a man named Cliff offers to trade his Farfetch'd nicknamed Quacklin' (level 10) for a Bunnelby."
+      },
+      {
+        "heading": "Cyllage City — Farris",
+        "text": "In Cyllage City's Poké Center, a man named Farris trades his Steelix nicknamed Thumper (level 20) for a Luvdisc."
+      },
+      {
+        "heading": "Snowbelle City — Punky",
+        "text": "In the northwesternmost house of Snowbelle City, a woman named Punky trades her Bisharp nicknamed Pierce (level 50) for a Jigglypuff. This is a strong post-game addition."
+      },
+      {
+        "heading": "Rotating hotel guests",
+        "text": "Six Kalos hotels (all except the luxury Hotel Richissime) rotate the same guests daily. Speak to the same guest on three separate days and on the fourth they offer rewards: the Hiker Caveat eventually trades a Magikarp for a Gyarados; the Maid Elena trades an Eevee holding a Rare Candy for any Pokémon; the Waiter gives a Rage Candy Bar; the Madame gives a Lava Cookie; and the Backpacker gives a Strange Souvenir."
+      },
+      {
+        "heading": "Post-game: Shauna",
+        "text": "After becoming Champion, Shauna appears outside your house in Vaniville Town. She offers to trade the unevolved form of her starter — the one your starter was strongest against — for any Pokémon you choose. For example, a Chespin player receives Froakie."
+      },
+      {
+        "heading": "Post-game: Diantha",
+        "text": "After becoming Champion, Diantha appears at Café Soleil on Southern Boulevard in Lumiose City. She trades a Ralts holding Gardevoirite for any Pokémon you choose — a valuable haul for competitive play."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Checklist: Cliff (Santalune), Farris (Cyllage), Punky (Snowbelle), hotel guest trades (speak to guests over multiple days), Shauna and Diantha post-game trades. Plan which 'any Pokémon' you are willing to give away before triggering each trade."
+      }
+    ],
+    "references": [
+      "https://serebii.net/xy/ingametrade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
+      "https://bulbapedia.bulbagarden.net/wiki/Kalos_hotels"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

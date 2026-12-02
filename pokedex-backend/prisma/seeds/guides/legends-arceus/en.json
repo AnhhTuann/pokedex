@@ -1,0 +1,634 @@
+[
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Chapter 1: Falling into Hisui",
+    "description": "Begin your adventure in Pokémon Legends: Arceus: wake on the shore of Hisui after a fall from the sky, customize your character, meet the Galaxy Team, and make the journey to Jubilife Village.",
+    "sections": [
+      {
+        "heading": "The fall from the sky",
+        "text": "Pokémon Legends: Arceus opens with a crash: your character plummets from the sky and washes ashore in a strange, untamed land. Unlike a traditional RPG, there are no gym badges here — the game blends open-world exploration with Pokémon research. After the opening sequence you choose your appearance and name your character; this is the only point in the game where you define who you are."
+      },
+      {
+        "heading": "Waking on the shore",
+        "text": "You wake near the ruins of an old temple on the coast and are befriended by a Pokémon. What follows is a short interactive prologue where you decide how to treat your new companion — the choices you make here set the tone for the game's theme of building trust with wild Pokémon rather than battling them into submission."
+      },
+      {
+        "heading": "The Galaxy Team finds you",
+        "text": "The Galaxy Team — an organization studying Pokémon across the galaxy — locates your trail and brings you aboard their ship. You learn that you have fallen into the Hisui region, a land centuries removed from the Sinnoh you know. The Galaxy Team wants to establish a research base in Hisui, and you volunteer to survey the land with them."
+      },
+      {
+        "heading": "Landing in Hisui",
+        "text": "You land on a beach and are guided toward Jubilife Village, the main settlement of Hisui. Along the way you meet early Galaxy Team members and are introduced to the core loop: observe wild Pokémon in their natural habitats, weaken them in battle or catch them outright, and record what you learn in your Pokédex. Hisui has no tall grass — Pokémon are visible roaming the overworld, and how you approach them (stealth, battle, or Poké Ball) shapes every encounter."
+      },
+      {
+        "heading": "Arrival and first steps",
+        "text": "Jubilife Village becomes your home base. Visit the Wallflower for meals that grant temporary stat boosts, find the Galaxy Team headquarters, and learn that Professor Laventon's lab holds the key to your Pokédex. Before long you are assigned quarters with the Survey Corps — the field research unit of the Galaxy Team — and your first tasks begin."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: complete the prologue, customize your character, meet the Galaxy Team, land in Hisui, and reach Jubilife Village. Next you take on 'In an Unfamiliar Land' — settling into the Wallflower and your Survey Corps quarters — followed by the Galaxy Team's entry trial, which requires catching a Bidoof, a Starly, and a Shinx in the Obsidian Fieldlands."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus",
+      "https://dexvoyage.com/walkthrough/legends-arceus/",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Chapter 2: Life in Jubilife Village",
+    "description": "Settle into Hisui life: complete 'In an Unfamiliar Land', pass the Galaxy Team's entry trial by catching a Bidoof, Starly and Shinx, choose your partner, and earn your Survey Corps rank.",
+    "sections": [
+      {
+        "heading": "In an Unfamiliar Land",
+        "text": "Your first main mission sends you to the Wallflower, Jubilife's canteen, and then to the Survey Corps quarters you have been assigned. These early quests are deliberately gentle — they teach you to talk to villagers, follow map markers, and use the basics of Hisui's open world. Villagers give you Requests (the game's side quests) as you build rapport, and the town gradually opens up as you progress."
+      },
+      {
+        "heading": "The Galaxy Team's entry trial",
+        "text": "Captain Cyllene of the Galaxy Team sets you a trial: catch a Bidoof, a Starly, and a Shinx in the Obsidian Fieldlands to prove you can survey Hisui. Depart through Jubilife's front gate, travel to the fieldlands, and use stealth and well-aimed Poké Balls — early on, battle is often the riskier option. You may also use any Pokémon you already own toward the trial; catching fresh species is usually easiest."
+      },
+      {
+        "heading": "Choosing your partner",
+        "text": "After the trial you pick one of your caught Pokémon as your first partner — the species you choose matters little mechanically, but it will be the face of your team for the opening hours. Report back to Cyllene to confirm your place with the Galaxy Team and receive your first Survey Corps rank."
+      },
+      {
+        "heading": "Survey Corps ranks and time",
+        "text": "Hisui runs on a day/night cycle with changing weather, and many activities are time-sensitive. Your Survey Corps rank is your progression meter: completing Pokédex research and main missions raises your star rank, which unlocks new crafting recipes, new areas of the region, and eventually the next zone. Treat rank-ups as milestones — they gate the story rather than raw levels."
+      },
+      {
+        "heading": "Getting around Hisui",
+        "text": "Jubilife's front gate leads to the Obsidian Fieldlands, the first explorable zone. Travel between zones happens through gates or by foot across connected regions; there are no traditional routes or gyms. Base camps scattered across the field let you return, heal your party, and fast-travel once discovered. Learn to mark locations on your map early — the fieldlands are large and easy to get lost in."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: finish 'In an Unfamiliar Land', catch Bidoof/Starly/Shinx, choose a partner, report to Cyllene, and raise your first Survey Corps rank. Next comes 'The Art of Crafting' — learning the field crafting table — and 'Starting the Research: Pokédex Tasks', which begins the star-rated research system that drives the whole game."
+      }
+    ],
+    "references": [
+      "https://pokemondb.net/legends-arceus/missions-requests",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus",
+      "https://www.neoseeker.com/pokemon-legends-arceus/walkthrough"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Chapter 3: Crafting, Research and Requests",
+    "description": "Learn Hisui's crafting system, start Pokédex research tasks with star ratings, and discover Requests — the NPC-driven side quests that teach the region's culture.",
+    "sections": [
+      {
+        "heading": "The Art of Crafting",
+        "text": "The Galaxy Team's crafting table turns gathered materials into Poké Balls, potions, and tools. New recipes unlock as your Survey Corps rank rises, so revisit the crafting menu after every rank-up. Crafting is essential: better Poké Balls raise catch rates, medicines keep your party alive, and specialty items feed later quests. Materials come from shaking trees, mining ore, and picking up items across the field."
+      },
+      {
+        "heading": "Pokédex research tasks",
+        "text": "'Starting the Research: Pokédex Tasks' introduces the game's defining system. Each Pokédex entry has research tasks — things like catching the species, observing it in the wild, seeing it use a move, or evolving it — and completing them fills the entry's star rating (up to four stars). Finishing a species' research earns experience and money, and some tasks require you to battle, ride, or interact in specific ways."
+      },
+      {
+        "heading": "Professor Laventon's lab",
+        "text": "Professor Laventon runs the Pokédex laboratory in Jubilife and explains how research works. Check in with him regularly: he assigns task guidance, comments on your progress, and later becomes central to the story. His lab is also where your Pokédex lives — press the Pokédex button to review entries, research levels, and habitat notes."
+      },
+      {
+        "heading": "Requests from the villagers",
+        "text": "Requests are small quests given by Hisui's residents — catching a specific Pokémon, finding an item, or helping with a local problem. They are not mandatory for the main story, but they are the fastest way to learn about the region, unlock new crafting recipes, and earn rewards. Talk to every villager you meet; many Requests only appear after story progress, so revisit towns periodically."
+      },
+      {
+        "heading": "Working the systems together",
+        "text": "Crafting, research, and Requests form a loop: Requests often ask for specific Pokémon or items, which pushes you into new areas and new research. Prioritize completing research on common species early — their star progress feeds your Survey Corps rank, and rank gates the regions you need for the story. Keep potions and Poké Balls stocked before long expeditions."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: learn a crafting recipe or two, complete your first Pokédex research tasks to reach at least one star on an entry, accept your first Request, and check in with Laventon. With the basics down, the Galaxy Team sends you on fieldwork in the Obsidian Fieldlands — the first real survey assignment, which pushes you toward your first Survey Corps star rank."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus/Requests_1-30",
+      "https://game8.co/games/Pokemon-Legends-Arceus"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Chapter 4: First Star — Surveying the Obsidian Fieldlands",
+    "description": "Complete the Galaxy Team's fieldwork across the Obsidian Fieldlands — sharpening your blade, excavating relics, exploring Grandtree Arena and calming trouble at Gapejaw Bog — to reach your first survey star rank.",
+    "sections": [
+      {
+        "heading": "Fieldwork begins",
+        "text": "With the basics mastered, the Galaxy Team assigns you fieldwork across the Obsidian Fieldlands, Hisui's first zone. These missions send you to specific landmarks: honing a sharp edge at Whetstone Hill, excavating a buried relic at the Dig Site, pushing through Grandtree Arena, investigating disturbances at Gapejaw Bog, and reporting on conditions around the Aeon Volcano. Follow the markers, photograph what the Galaxy Team asks for, and return to base camp to report."
+      },
+      {
+        "heading": "Learning to observe",
+        "text": "Fieldwork doubles as research training. The Galaxy Team wants photos and observations, not just captures — use the camera to document Pokémon behaviors and environments. Watching a species perform its signature move, eat, or interact with others often completes research tasks faster than battling. Take the Poké Ball camera out often; it is one of the game's most underrated tools."
+      },
+      {
+        "heading": "Alpha Pokémon and outbreaks",
+        "text": "As you raise your survey rank, mass outbreaks begin: events where many of one species gather in a single area, often including Alpha Pokémon — larger, stronger variants with glowing red eyes. Outbreaks are prime hunting grounds for research tasks and rare items. Alphas hit harder and can be tough early on; learn to weaken them with status effects and strong moves before attempting the catch."
+      },
+      {
+        "heading": "Weather, time and space-time hints",
+        "text": "The Obsidian Fieldlands has a full day/night cycle and dynamic weather — rain, fog, and storms change which Pokémon appear and which Requests are active. Keep an eye on the sky; villagers begin mentioning strange 'space-time distortions' around this point in the story, foreshadowing events tied to the rift above Mount Coronet."
+      },
+      {
+        "heading": "Reaching the first survey star",
+        "text": "Your survey star rank is calculated from completed Pokédex research. Finishing fieldwork plus research on common fieldlands species should push you toward your first rank-up. Rank-ups reward you with new recipes and items, and the Galaxy Team will eventually send you beyond the fieldlands — the Crimson Mirelands becomes accessible as your rank grows."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: complete the Obsidian Fieldlands fieldwork missions, photograph requested subjects, catch or observe enough species to approach your first star rank, and stock up on supplies at base camps. Next, the story takes a dramatic turn: a lightning strike from a space-time distortion sends the noble Kleavor — the Lord of the Woods — into a frenzy at Grandtree Arena."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/legends-arceus/",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Chapter 5: The Frenzy of the Lord of the Woods",
+    "description": "A lightning bolt from a space-time distortion sends Kleavor into a frenzy at Grandtree Arena. Battle alongside the Galaxy Team, earn the Celestica Flute, and unlock the Wyrdeer ride.",
+    "sections": [
+      {
+        "heading": "Kleavor's frenzy",
+        "text": "The main mission 'The Frenzy of the Lord of the Woods' begins when reports reach Jubilife that Kleavor — a noble Pokémon worshiped by the local clans as the Lord of the Woods — has gone berserk at Grandtree Arena in the Obsidian Fieldlands. Villagers at the Wallflower connect the incident to strange light from the sky, and Galaxy Team members accompany you into the field to investigate."
+      },
+      {
+        "heading": "Traveling with Mai and the Diamond Clan",
+        "text": "On this expedition you travel with Mai, a member of the Diamond Clan — one of Hisui's two great Pokémon-worshipping factions (the other is the Pearl Clan). The clans guard the region's five noble Pokémon and five ride Pokémon, descendants of the companions of an ancient hero. Meeting Mai introduces the clan system that runs through the whole story: each noble and each ride Pokémon has a dedicated warden."
+      },
+      {
+        "heading": "The battle at Grandtree Arena",
+        "text": "At the arena you find the frenzied Kleavor — larger and more aggressive than usual, driven mad by energy from the space-time rift above Mount Coronet. You battle it alongside the Galaxy Team and your partner Pokémon. Noble battles are tough: bring a balanced party with healing items, and remember that battles here are about wearing the foe down rather than one-shotting it."
+      },
+      {
+        "heading": "Quelling with balms",
+        "text": "After weakening Kleavor in battle, the real test begins: its frenzy must be calmed by throwing balms made from its favorite food until its frenzy gauge empties. The warden Lian helps craft the balms. This 'battle then balm' pattern repeats for every noble Pokémon in Hisui — learn it now, because you will do it five times. A quelled Kleavor rewards you with the Insect Plate and returns to guarding its territory."
+      },
+      {
+        "heading": "The Celestica Flute and Wyrdeer",
+        "text": "During this expedition Adaman of the Diamond Clan gives you the Celestica Flute, which lets you summon ride Pokémon. Your first mount is Wyrdeer, taught by its warden Mai: a fast land mount you summon by playing the flute. Riding transforms exploration — you can dash across the fieldlands, leap obstacles, and reach places impossible on foot. Press + in the overworld to summon your mount."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: reach Grandtree Arena, defeat the frenzied Kleavor, complete the balm-throwing phase, receive the Insect Plate, and obtain the Celestica Flute with the Wyrdeer ride. With Kleavor calmed, the Galaxy Team turns its attention to the Crimson Mirelands — the next zone opens as your survey rank rises, and new Requests and distortions await."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/343439",
+      "https://bulbapedia.bulbagarden.net/wiki/Ride_Pok%C3%A9mon_(Hisui)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Chapter 6: Crimson Mirelands — Arezu's Predicament",
+    "description": "Enter the Crimson Mirelands at higher survey rank: help warden Arezu with the raging Ursaluna, return a lost slab to the Solaceon Ruins, unlock the treasure-digging Ursaluna ride, and meet the seer Lillian.",
+    "sections": [
+      {
+        "heading": "Opening the Crimson Mirelands",
+        "text": "As your survey rank grows, the Crimson Mirelands — a foggy wetland of bogs, ruins, and sinkholes — opens for exploration. The zone requires a higher Survey Corps rank than the Obsidian Fieldlands, so keep completing research tasks before heading out. Stock up on supplies in Jubilife; the mirelands are hostile and easy to get lost in, especially in fog and at night."
+      },
+      {
+        "heading": "Arezu's predicament",
+        "text": "Main mission 'Arezu's Predicament' brings warden Arezu to Jubilife in distress: Ursaluna, the noble Pokémon served by her fellow warden Calaba, has gone into a rage near Sludge Mound. Arezu asks the Galaxy Team for help, and you return to the Crimson Mirelands to investigate. The cause, like Kleavor's, traces back to the space-time rift — the nobles of Hisui are being driven to frenzy one by one."
+      },
+      {
+        "heading": "The battle at Ursa's Ring",
+        "text": "You confront the enraged Ursaluna in its arena. Unlike most story battles, this fight is about proving yourself to a noble Pokémon: defeat it in combat and it will listen. After the battle you receive the song needed to summon Ursaluna as a ride — taught by warden Calaba — turning a feared foe into a trusted mount."
+      },
+      {
+        "heading": "The Ursaluna ride: treasure hunting",
+        "text": "The Ursaluna mount is slower than Wyrdeer but has a unique ability: it can sniff out buried treasure. While riding, a radar in front of Ursaluna signals hidden items — the indicator grows and turns red when treasure is near, and you press a button to dig. This makes Ursaluna invaluable for finding rare items, vitamins, and quest objects hidden across all of Hisui."
+      },
+      {
+        "heading": "Solaceon Ruins and the Unown",
+        "text": "A key step of the mission sends you to the Solaceon Ruins, an ancient site in the mirelands. On your return to a base camp, Professor Laventon notices a strange creature stuck to your back — an Unown, a Pokémon native to other eras that can only be encountered inside space-time distortions. Laventon adds Unown Research Notes to your Pokédex, beginning a long side-collection of twenty-eight Unown forms hidden across Hisui."
+      },
+      {
+        "heading": "Lillian and the prophecy of the nobles",
+        "text": "Lillian, a young seer in the Crimson Mirelands, delivers a vision about the frenzied nobles — her words frame how you approach the coming battles. Wardens across Hisui are struggling to calm their charges, and the Galaxy Team assigns you to help each region. Requests and mass outbreaks also become more frequent here; use them to level your research between story beats."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: reach the Crimson Mirelands, complete 'Arezu's Predicament', defeat Ursaluna at Ursa's Ring, learn the Ursaluna ride, and investigate the Solaceon Ruins. Next you quell the region's noble — Hisuian Lilligant, the Lady of the Ridge — at Brava Arena, and the Galaxy Team prepares to open the Cobalt Coastlands."
+      }
+    ],
+    "references": [
+      "https://www.dexerto.com/pokemon/unlock-rideable-pokemon-legends-arceus-1757728/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus/Unown_locations",
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/344164"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Chapter 7: The Lady of the Ridge — Quelling Lilligant",
+    "description": "At Brava Arena in the Crimson Mirelands, battle the frenzied Hisuian Lilligant and calm her with balms to claim the Meadow Plate, completing the first full noble encounter cycle.",
+    "sections": [
+      {
+        "heading": "A new frenzied noble",
+        "text": "The second noble crisis erupts at Brava Arena in the Crimson Mirelands. Hisuian Lilligant — the Lady of the Ridge — has been driven into frenzy by the same rift energy that felled Kleavor. Warden Arezu has prepared marsh balms from Lilligant's favorite food, but she cannot calm the Pokémon alone; the Galaxy Team entrusts you with the task."
+      },
+      {
+        "heading": "Battle and balm at Brava Arena",
+        "text": "The encounter follows the pattern you learned with Kleavor: weaken the noble in battle, then throw balms until its frenzy gauge empties. Lilligant fights with sweeping shockwave attacks that spread across the arena — dodge, heal, and keep pressure on. Coordinate with Arezu, who throws balms at the right moments; watch her cues."
+      },
+      {
+        "heading": "The Meadow Plate",
+        "text": "A quelled Lilligant grants the Meadow Plate, one of the type plates tied to Hisui's ancient history. Collecting plates is a long-term goal: each noble and each ride Pokémon yields one, and they matter again late in the story. Log it in your quest notes and move on — five nobles and five ride Pokémon mean many plates to earn."
+      },
+      {
+        "heading": "Space-time distortions go live",
+        "text": "With two nobles calm, space-time distortions — shimmering rifts that spawn across Hisui — become reliably available. Entering one warps you to an anomalous version of a region filled with rare items and Pokémon that cannot be found elsewhere, including Unown and later some legendary species. Distortions also spawn Alpha Pokémon and are dangerous: enemies inside hit harder, so enter prepared."
+      },
+      {
+        "heading": "Requests and preparation",
+        "text": "Between noble quests, spend time in the mirelands clearing Requests and completing research — especially on Water- and Grass-type species common here. Raise your survey rank steadily; the next zone, the Cobalt Coastlands, requires a higher rank. Craft extra balms and healing items, and consider which party members counter the arenas ahead: Arcanine, Electrode, and Avalugg each demand different answers."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: defeat the frenzied Lilligant, complete the balm phase with Arezu, receive the Meadow Plate, and enter at least one space-time distortion. With the Crimson Mirelands calm, the Galaxy Team opens the Cobalt Coastlands — a coastal zone where the next noble, Hisuian Arcanine, awaits a rescue-turned-battle."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/343439",
+      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Chapter 8: Cobalt Coastlands and the Miss Fortunes",
+    "description": "Reach the Cobalt Coastlands at higher survey rank: help warden Iscan with the Basculegion mount, rescue Hisuian Growlithe from the Miss Fortune bandits, and prepare for the Lord of the Isles.",
+    "sections": [
+      {
+        "heading": "Opening the coastlands",
+        "text": "A third survey star opens the Cobalt Coastlands — Hisui's sunny shoreline of beaches, coves, and coral reefs. Like previous zones it demands a higher rank, so finish research in the mirelands first. The coastlands introduce swimming-adjacent exploration and some of the game's most beautiful scenery; several Requests here involve beachcombing and catching Water-types."
+      },
+      {
+        "heading": "The Miss Fortunes",
+        "text": "The zone's main storyline centers on the Miss Fortunes, a band of treasure-hunting rogues who have been raiding Hisui's coasts — and one of Hisui's own. Their antics drive the story forward and directly cause the next noble crisis. Investigating them leads you across the coastlands to Ginkgo Landing and beyond."
+      },
+      {
+        "heading": "Warden Iscan and the Basculegion mount",
+        "text": "Warden Iscan tends Basculegion, the noble-descended Water/Ghost mount of the Pearl Clan side of Hisui's guardians. To earn its trust you help Iscan prepare Basculegion's favorite food, then meet it at Ginkgo Landing for an introductory encounter. Once befriended, Basculegion joins your ride roster — it skims across water, replacing the need to swim and opening coastal areas and shortcuts."
+      },
+      {
+        "heading": "Water exploration unlocked",
+        "text": "Basculegion changes how you traverse Hisui: ride it onto lakes, rivers, and coastal waters to reach islands, dive spots, and hidden coves. Several Requests, rare items, and even story locations require water travel, so unlock it early in the zone. Combine it with Wyrdeer for land and Ursaluna for treasure — your mount stable is growing."
+      },
+      {
+        "heading": "The rescued Growlithe",
+        "text": "A pivotal story beat: the Miss Fortunes kidnap a Hisuian Growlithe pup. Its father — a noble Arcanine — charges to the rescue, and in the chaos evolves into its noble form. Warden Palina, who nursed the pup, is devastated. What follows is the setup for the next frenzied noble: the space-time rift's lightning strikes the evolved Arcanine, sending the Lord of the Isles into frenzy at the Molten Arena."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: reach the Cobalt Coastlands, progress the Miss Fortunes storyline, help Warden Iscan and obtain the Basculegion ride, and witness the Arcanine rescue/evolution. Next you battle and balm the frenzied Lord of the Isles at the Molten Arena — a Fire/Rock-type fight that punishes unprepared teams."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon",
+      "https://bulbapedia.bulbagarden.net/wiki/Ride_Pok%C3%A9mon_(Hisui)"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Chapter 9: The Lord of the Isles — Quelling Arcanine",
+    "description": "Battle the frenzied Hisuian Arcanine at the Molten Arena, calm it with flame balms alongside warden Palina, and claim the Flame Plate.",
+    "sections": [
+      {
+        "heading": "The Molten Arena",
+        "text": "The third noble crisis takes place at the Molten Arena in the Cobalt Coastlands. Hisuian Arcanine — the Lord of the Isles, a Fire/Rock regional variant — has gone frenzied after lightning from the space-time rift struck it during its evolution. Warden Palina asks for your help, still grieving the pup she raised and the father it lost to the sea."
+      },
+      {
+        "heading": "Preparing for fire",
+        "text": "Arcanine hits hard with Fire-type moves and physical attacks. Water- and Ground-type Pokémon resist its offense, and status moves like paralysis or sleep give you breathing room. Bring your strongest party — your survey rank and research levels should be well along by now. Heal at a base camp beforehand and craft extra balms and revives."
+      },
+      {
+        "heading": "Battle, then balm",
+        "text": "As with Kleavor and Lilligant, the fight has two phases: wear down the noble in combat until it is dazed, then have Palina throw flame balms until the frenzy gauge empties. Time your throws between its attacks; the arena is open and its charges cover ground quickly. Stay mobile on Wyrdeer or Basculegion if needed — though you may need to dismount for the battle itself."
+      },
+      {
+        "heading": "The Flame Plate and aftermath",
+        "text": "A quelled Arcanine grants the Flame Plate and settles back into its role protecting the coast. With three of five nobles calm, the pattern is clear: each region's warden, arena, favorite food, and plate. The remaining crises — Electrode in the Coronet Highlands and Avalugg in the Alabaster Icelands — are the hardest yet."
+      },
+      {
+        "heading": "Distortions and rare finds",
+        "text": "The coastlands and their distortions hide some of Hisui's rarest catches. Water-types, shellfish, and event-style encounters appear in anomalous zones; Unown forms are scattered along the shores and islands. If a distortion overlaps a mass outbreak, expect Alpha variants — extremely strong but rewarding research targets."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: complete the Arcanine storyline, defeat and balm the Lord of the Isles, receive the Flame Plate, and raise your survey rank further. With the coastlands calm, the Galaxy Team pushes into the Coronet Highlands — Hisui's mountainous spine, home of the next noble, Hisuian Electrode, and a new climbable mount."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "https://progameguides.com/pokemon-legends-arceus/all-frenzied-noble-pokemon-in-pokemon-legends-arceus/",
+      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Chapter 10: Coronet Highlands — Sneasler and the Lord of the Hollow",
+    "description": "Scale the Coronet Highlands: pass Wayward Cave and defeat Warden Ingo to earn the climbing Sneasler ride, then quell the frenzied Hisuian Electrode at Moonview Arena.",
+    "sections": [
+      {
+        "heading": "Into the highlands",
+        "text": "Higher survey rank opens the Coronet Highlands, the mountainous region at Hisui's center. Steep cliffs, thin air, and long vertical climbs define the zone — which is exactly why the next ride matters. The main mission 'Scaling Perilous Heights' sends you through Wayward Cave and up into the highlands proper, where warden Ingo awaits."
+      },
+      {
+        "heading": "Warden Ingo and the Sneasler ride",
+        "text": "Defeat Warden Ingo in battle at the Clamberclaw Cliffs to earn his trust; he then teaches you to summon Sneasler, a Fighting/Poison mount that can climb sheer rock faces and descend safely. Sneasler transforms vertical exploration — scale cliffs to reach mountain shrines, hidden items, and story locations unreachable by any other means. It is the most specialized of Hisui's five mounts."
+      },
+      {
+        "heading": "The space-time rift revealed",
+        "text": "From the highlands you get your first clear view of the space-time rift hovering above Mount Coronet's peak — the source of every distortion, every frenzy, and much of the story's mystery. NPCs explain that the rift links Hisui to other times and places, and that something is using it to stir chaos. Remember this sight; it frames everything that follows."
+      },
+      {
+        "heading": "The Lord of the Hollow",
+        "text": "The fourth noble crisis centers on Hisuian Electrode — the Lord of the Hollow — driven frenzied at Moonview Arena. Warden Melli, tasked by Diamond Clan leader Adaman, helps craft balms for the battle. Electrode is an Electric-type: its speed and discharge attacks make it chaotic, so prioritize speed control and burst damage in the weakening phase."
+      },
+      {
+        "heading": "Battle and balm at Moonview Arena",
+        "text": "Weaken Electrode through combat, then complete the balm phase with Melli. Watch for its erratic movement — it rolls and discharges across the arena, so keep your bearings and use the terrain. A quelled Electrode grants the Zap Plate, leaving only Avalugg between you and a calm Hisui."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: traverse Wayward Cave, defeat Warden Ingo, obtain the Sneasler ride, observe the rift over Mount Coronet, and quell the Lord of the Hollow for the Zap Plate. The final zone, the Alabaster Icelands, opens next — home of Avalugg, the last frenzied noble, and the Braviary mount."
+      }
+    ],
+    "references": [
+      "https://www.dexerto.com/pokemon/unlock-rideable-pokemon-legends-arceus-1757728/",
+      "https://bulbapedia.bulbagarden.net/wiki/Ride_Pok%C3%A9mon_(Hisui)",
+      "https://bulbapedia.bulbagarden.net/wiki/Space-time_distortion"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Chapter 11: Alabaster Icelands — The Lord of the Tundra",
+    "description": "Enter the frozen Alabaster Icelands: earn the gliding Hisuian Braviary mount from warden Sabi, explore the Snowpoint Temple, and quell Avalugg — the final frenzied noble.",
+    "sections": [
+      {
+        "heading": "Into the ice",
+        "text": "The Alabaster Icelands — Hisui's snowbound north — opens as the story advances toward its climax. Blizzards, ice sheets, and the Snowpoint Temple define the zone. Your full mount roster matters here: Wyrdeer for land speed, Basculegion for meltwater, Sneasler for the cliffs, and Ursaluna for treasure under the snow."
+      },
+      {
+        "heading": "Warden Sabi and the Braviary mount",
+        "text": "Warden Sabi tends Hisuian Braviary, the flying mount descended from another of the ancient hero's companions. You must prove yourself to it in battle before it accepts you; afterward you learn the summoning tune and gain the ability to glide through the air — the fastest way to cross the region's vast icy plains and reach remote temples."
+      },
+      {
+        "heading": "The Snowpoint Temple",
+        "text": "The Snowpoint Temple is the zone's centerpiece — an ancient structure tied to Hisui's past and the story's endgame. Exploring it advances the main missionline toward Mount Coronet and introduces elements of the game's mythology: the ancient hero, the ten companions, and the deity the whole adventure circles. Clear Requests and research Ice- and Flying-types while you are here."
+      },
+      {
+        "heading": "Avalugg's frenzy",
+        "text": "The final noble crisis: Hisuian Avalugg — the Lord of the Tundra — stirs at the Icepeak Arena. Warden Gaeric is initially reluctant, arguing the massive Ice/Ground-type has hurt no one, but agrees once he understands the frenzy must end. Avalugg is the largest noble in the game — several times a normal Avalugg's size — and hits with devastating Ice attacks."
+      },
+      {
+        "heading": "The final balm battle",
+        "text": "Quell Avalugg with the familiar routine: weaken it in combat, then complete the balm phase with Gaeric. Its size means its attacks cover huge areas — keep moving, use healing items freely, and exploit its Ground typing weaknesses where possible. A quelled Avalugg grants the Icicle Plate, the fifth noble plate."
+      },
+      {
+        "heading": "All five nobles calm",
+        "text": "With Avalugg settled, all five nobles — Kleavor, Lilligant, Arcanine, Electrode, and Avalugg — are at peace, and all five ride mounts are yours. The Galaxy Team declares the Hisui survey nearly complete and redirects everyone toward Mount Coronet, where the space-time rift burns brightest. The endgame begins: the Three Lakes trials, the summit, and Volo's endgame."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: obtain the Braviary ride, explore the Snowpoint Temple, quell the Lord of the Tundra for the Icicle Plate, and complete research in the icelands. Next come the Trials of Lake Verity, Lake Valor, and Lake Acuity, followed by the push to the summit of Mount Coronet."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/legendsarceus/noblepokemon.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Ride_Pok%C3%A9mon_(Hisui)",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Chapter 12: The Three Lakes and Mount Coronet",
+    "description": "Complete the Trials of Lake Verity, Valor and Acuity, follow the Red Chain to the Ancient Retreat, choose your clan at the summit, and face Volo's Origin Ball scheme.",
+    "sections": [
+      {
+        "heading": "Sudden Changes",
+        "text": "After Avalugg falls calm, the mission 'Sudden Changes' signals that the endgame is near. The Galaxy Team learns that Volo — the Aether Foundation executive who has shadowed your survey — is preparing something at Mount Coronet. Rumors of the space-time rift deepen, and the clans mobilize. Prepare your strongest party: what follows is the game's climax."
+      },
+      {
+        "heading": "The Trials of the Lakes",
+        "text": "Three missions test you at Lake Verity, Lake Valor, and Lake Acuity — each guarded by a powerful trial opponent tied to the lake's element. These battles are mandatory and level with your progress, so enter with a full, healed party and your best team. Between trials, explore the surrounding ruins; the lakes are also tied to the ancient history the story has been hinting at."
+      },
+      {
+        "heading": "The Red Chain and the Ancient Retreat",
+        "text": "Following the Red Chain — a trail of disturbances linked to space-time distortions — leads you through Hisui's wildest areas to the Ancient Retreat, an old sanctuary where you meet Cogita, a being tied to the region's legends. Cogita explains the lore behind Arceus, the ten companions, and the rift, framing the final confrontation and the post-game questline that follows."
+      },
+      {
+        "heading": "Choosing your clan at the summit",
+        "text": "The ascent of Mount Coronet forces a choice: you align with either the Diamond Clan or the Pearl Clan — Hisui's two factions — and their leader joins your push to the summit. This choice matters: it determines which of the creation deities, Dialga or Palkia, you face first, and in what form. Both paths converge at the rift, but the battles and the order of events differ."
+      },
+      {
+        "heading": "Volo and the Origin Ball",
+        "text": "At the summit the truth emerges: Volo has been channeling the space-time rift through an artifact called the Origin Ball, catching and empowering Pokémon — including attempts on the legendary beasts. The climax involves battle after battle as the rift destabilizes, and you must stop Volo's scheme while the deities Dialga and Palkia collide in their Origin forms."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: complete all three lake trials, trace the Red Chain to the Ancient Retreat, choose your clan, and survive the summit confrontation. Next: the Temple of Sinnoh, the resolution of Volo's threat, the credits, and the post-game world that opens afterward."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://www.neoseeker.com/pokemon-legends-arceus/walkthrough",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Chapter 13: Temple of Sinnoh and the Festival",
+    "description": "Reach the Temple of Sinnoh, settle the Origin Ball and Volo's fate, witness the Banishment, celebrate at the Great Festival in Jubilife, and roll the credits into post-game Hisui.",
+    "sections": [
+      {
+        "heading": "The Temple of Sinnoh",
+        "text": "The story's final missions take you to the Temple of Sinnoh at Mount Coronet's summit — a sacred site tied to the creation deities and Arceus itself. Here the Origin Ball's role resolves: the second of Dialga or Palkia is recovered, the rift's threat is contained, and the deities' true nature is revealed through battles and story scenes."
+      },
+      {
+        "heading": "Defeating Volo",
+        "text": "Volo's endgame plays out in the temple — his plans for the Origin Ball and the deities come to a head in battle. Defeat his team, recover what was stolen, and watch the consequences land: Volo is banished from Hisui, removed from the region he tried to conquer. This 'Banishment' closes the main villain arc and returns power to the Galaxy Team and the clans."
+      },
+      {
+        "heading": "The Great Festival",
+        "text": "After the climax, Jubilife hosts the Great Festival — a celebration marking the Galaxy Team's survey and Hisui's return to calm. Story scenes wrap up the threads: the nobles at peace, the ride mounts accepted, the clans reconciled, and Professor Laventon's research vindicated. The festival also unlocks the game's post-story free-roam state."
+      },
+      {
+        "heading": "The credits and open Hisui",
+        "text": "The credits roll, but Hisui remains fully open. Returning to the field reveals how much the game has grown: space-time distortions now spawn regularly, mass outbreaks intensify, and new missions and Requests appear. The story is over, but the Pokédex is not — Hisui's 242-species regional dex still has entries to complete, and the true endgame waits for those who finish it."
+      },
+      {
+        "heading": "First steps after the credits",
+        "text": "Talk to Captain Cyllene at Galaxy Hall, then visit Professor Laventon — he has new dialogue and, once the credits are done, will hand you the starter Pokémon you did not choose at the game's start, so you can complete the trio without trading. Check your quest log: post-game missions involving plates, the Turnback Cave, and the forces of nature now appear."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: finish the Temple of Sinnoh missions, defeat Volo, witness the Banishment and Great Festival, and collect your second starter from Laventon. Next chapter covers the post-game: space-time distortion legendaries, Giratina, Enamorus, and the final Arceus encounter."
+      }
+    ],
+    "references": [
+      "https://samurai-gamers.com/pokemon-legends-arceus/post-game-unlockables-24/",
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Chapter 14: Post-Game — Distortions and the Legends",
+    "description": "After the credits, hunt space-time distortion legendaries (Uxie, Azelf, Mesprit, Heatran, Cresselia, Regigigas, Tornadus, Thundurus, Landorus), recover Giratina at the Turnback Cave, summon Enamorus, and finally face Arceus.",
+    "sections": [
+      {
+        "heading": "Post-game missions unlock",
+        "text": "Beating the main story unlocks a full post-game mission chain. Space-time distortions now reliably spawn legendaries of other eras — Uxie, Azelf, and Mesprit; Heatran; Cresselia; Regigigas; and the Forces of Nature trio Tornadus, Thundurus, and Landorus — usually at high levels. These battles are mandatory story steps toward the final deity, so expect serious fights."
+      },
+      {
+        "heading": "Seeking the plates",
+        "text": "A post-game missionline sends you recovering plates across Hisui — at the lakes, Firespit Island, Moonview Arena, the Snowpoint Temple, the beachside, and finally the last plate. These plate quests tie into Giratina's storyline and lead back toward Mount Coronet, where Volo's lingering threat must be settled before the final act."
+      },
+      {
+        "heading": "Giratina at the Turnback Cave",
+        "text": "After the plate quests and a return to Mount Coronet, the Request 'On the Trail of Giratina' sends you to the Turnback Cave in the Cobalt Coastlands. Giratina appears in its Origin Forme — the very being behind the space-time rift that drove Hisui's nobles to frenzy. Defeat and catch it to claim the Griseous Core, which lets Giratina change between its two forms."
+      },
+      {
+        "heading": "Enamorus in the Scarlet Bog",
+        "text": "The Request 'Incarnate Forces of Hisui' requires showing Cogita at the Ancient Retreat the completed Pokédex entries of Tornadus, Thundurus, and Landorus. Once proven, Enamorus — the Mythical 'incarnation of knowledge' — appears in the Scarlet Bog of the Crimson Mirelands. This is a true Mythical encounter and a long-term completion goal."
+      },
+      {
+        "heading": "Arceus: the final encounter",
+        "text": "The ultimate post-game mission, 'The Deified Pokémon', requires a nearly complete Pokédex: catch every species except Arceus itself and a handful of unobtainable Mythicals (Darkrai and Shaymin cannot be obtained in this game). Once your Pokédex is full, return to the Temple of Sinnoh, play the Azure Flute, and face Arceus in a high-level battle at its dais. Defeating it completes the game's true ending — and unlocks the Legendary Plate, letting Arceus change type."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: complete the distortion legendaries, finish the plate quests, catch Giratina and Enamorus, and complete the Pokédex to face Arceus. With the story fully closed, the remaining content is the free Daybreak in Hisui update, hundreds of Requests, and completionist goals — covered next."
+      }
+    ],
+    "references": [
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
+      "https://samurai-gamers.com/pokemon-legends-arceus/post-game-unlockables-24/",
+      "https://bulbapedia.bulbagarden.net/wiki/Space-time_distortion"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Chapter 15: Daybreak in Hisui and More Requests",
+    "description": "The free Daybreak in Hisui update adds a post-game story with Mai and Munchlax, massive mass outbreaks, a raised level cap, and dozens of new Requests — plus noble rematches at level 70.",
+    "sections": [
+      {
+        "heading": "What Daybreak added",
+        "text": "The 'Daybreak in Hisui' free update (released after launch) expanded the post-game substantially. It adds a new story missionline — 'The Researcher of Myths' — in which Mai of the Diamond Clan and her partner Munchlax investigate mysterious phenomena sweeping Hisui. Completing main-story content is the gateway to this update's quests."
+      },
+      {
+        "heading": "Massive mass outbreaks",
+        "text": "Daybreak introduces massive mass outbreaks: unlike normal outbreaks that gather one species, these events pull many different Pokémon together in one area, often accompanied by rainstorms. They are the update's signature hunting grounds — excellent for completing Pokédex research, finding rare items, and encountering Alpha variants at scale."
+      },
+      {
+        "heading": "New Requests and raised level cap",
+        "text": "The update adds roughly two dozen new Requests tied to its story, and raises the level cap so post-game legendaries and rematches hit harder. Many Requests now require the mechanics introduced by Daybreak, so check the Requests board in Jubilife after finishing its missionline."
+      },
+      {
+        "heading": "Noble rematches",
+        "text": "Post-game, each warden offers a rematch against their noble Pokémon at its arena — now at level 70 with full effort levels, timed for personal records. These are superb battles for testing your team and a natural bridge between story completion and Pokédex completion."
+      },
+      {
+        "heading": "Filling in the gaps",
+        "text": "Use the update's content to finish what the base game left: complete remaining Pokédex entries (including distortion-only species), hunt Unown forms, and work through Requests you skipped. The day/night cycle and weather still gate some activities, so play across different times."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: unlock and progress the Daybreak missionline, survive a massive mass outbreak, attempt at least one noble rematch, and clear new Requests. With post-game content underway, the final push is pure completion — covered in the next chapter."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Daybreak",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Noble_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-arceus",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Chapter 16: Completing Hisui — Pokédex, Shinies and 100%",
+    "description": "The completionist endgame: finish all 242 Hisui Pokédex entries to four research stars, collect 28 Unown, earn Spiritomb's 107 wisps, hunt shinies and alphas, and see the game through to 100%.",
+    "sections": [
+      {
+        "heading": "The Pokédex finish line",
+        "text": "Hisui's regional Pokédex holds 242 species. Completing every entry to its highest research level is the game's biggest challenge — tasks range from simple catches to obscure actions like using a move in battle or evolving a species. Use the Pokédex's task list as your checklist, and prioritize distortion-only and outbreak-only species early since they are the hardest to schedule."
+      },
+      {
+        "heading": "Unown and the wisps",
+        "text": "Two famous collectibles remain: the 28 Unown forms (found via the Unown Research Notes, caught by throwing Poké Balls at them — they cannot be battled) and Spiritomb, which requires collecting 107 stray wisps hidden across every zone. Both are tedious but straightforward; the Unown hints are written in Unown script, and the wisps glow at night."
+      },
+      {
+        "heading": "Shiny hunting and alphas",
+        "text": "Shiny hunting in Hisui rewards patience: shinies can appear in the wild, in outbreaks, and inside distortions. Mass and massive mass outbreaks are the most efficient shiny farms, especially with the Shiny Charm earned late in completion. Alpha Pokémon — oversized, glowing variants — appear during outbreaks and are superb research and battle targets."
+      },
+      {
+        "heading": "Money, items and quality of life",
+        "text": "Money comes from completed research, Requests, and selling surplus items; it buys vitamins, rare balls, and recipe materials. The Ursaluna ride's treasure radar and the excavation sites are the best ways to find valuable hidden items. Revisit base camps often — they heal your party and unlock fast travel as you discover them."
+      },
+      {
+        "heading": "The 100% checklist",
+        "text": "A full completion means: all Pokédex entries researched, all three starters owned, all legendaries and Mythicals obtained (including Arceus with its Legendary Plate), 28 Unown, Spiritomb's wisps, all Requests cleared, all noble plates and ride plates collected, and ideally a living dex of shinies. Hisui is a survey game — treat completion as the final survey report."
+      },
+      {
+        "heading": "Beyond completion",
+        "text": "After the credits and completion, Hisui remains playable — rematches, outbreaks, and distortions continue indefinitely. There is no 'new game+' in the traditional sense, but a finished save stands as one of the most complete open-world Pokémon experiences on Switch. Congratulations, surveyor — the Hisui region is yours."
+      }
+    ],
+    "references": [
+      "https://game8.co/games/Pokemon-Legends-Arceus/archives/353710",
+      "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus/Unown_locations"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

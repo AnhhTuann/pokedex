@@ -1,0 +1,570 @@
+[
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "The Adventure Begins at Melemele Island & Starter Selection",
+    "description": "Sun opens with the journey to the Alola region. Choose your starter, battle your rival Hau, receive a Z-Ring at the Iki Town festival, and meet Professor Kukui at his lab.",
+    "sections": [
+      {
+        "heading": "Opening: The Crash on Mahalo Trail",
+        "text": "Pokémon Sun begins with the player character and Lillie arriving in the Alola region aboard a small plane that crashes on Mahalo Trail on Melemele Island. After the crash, Lillie leads you to Iki Town to meet your cousin Hau. This is where you learn the basics: movement, battles, the Bag, and the Pokémon Center. Walk slowly along the coastal path and talk to the locals — Alolans are chatty and often give out useful items or hints."
+      },
+      {
+        "heading": "Choosing Your Starter",
+        "text": "Professor Kukui will offer you a choice of three Alola-region starters: Rowlet (Grass/Flying, evolving into Dartrix then Decidueye), Popplio (Water, evolving into Brionne then Primarina), or Litten (Fire, evolving into Torracat then Incineroar). Both Sun and Moon share the same trio, so pick whichever playstyle you prefer — each has its own battle rhythm. After choosing, you receive a wild partner Pokémon to help in your first battle."
+      },
+      {
+        "heading": "Rival Hau and the Iki Town Festival",
+        "text": "On the way to Iki Town you will encounter Hau, your childhood friend. Hau uses Fire-type Pokémon and will challenge you multiple times throughout the story. At the Iki Town festival (Ikimanoshi), after defeating Hau once more, island kahuna Hala gives you a Z-Ring forged from a Sparkling Stone. The Z-Ring combines with Z-Crystals to unleash a Pokémon's Z-Power, enabling powerful Z-Moves once per battle — the foundation of your strength for the entire journey."
+      },
+      {
+        "heading": "Professor Kukui's Lab",
+        "text": "Professor Kukui is your guide for the Island Challenge in Alola. At his lab in Iki Town, he explains the history of the four islands, the four guardian deities (Tapu Koko, Tapu Lele, Tapu Bulu, Tapu Fini), and your goal of becoming the Island Challenge champion. Kukui also gives you a journey journal and reminds you to equip the Z-Ring on your Pokémon."
+      },
+      {
+        "heading": "Chapter 1 Checklist",
+        "text": "Completed: cross Mahalo Trail; choose your starter; defeat Hau for the first time; attend the Iki Town festival; receive the Z-Ring; meet Kukui and Lillie at the lab. After the conversation, Kukui will suggest heading to Hau'oli City to officially begin the Melemele Island trial."
+      },
+      {
+        "heading": "Preparing for Trials",
+        "text": "Before leaving, heal your Pokémon at the Pokémon Center, buy supplies (Potions, Poké Balls), and think about team composition. Alola features many Pokémon with different type combinations than classic Kanto — prioritize Pokémon with super-effective moves like Flying or Psychic for later use against Hala's Fighting-type team."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Ilima's Trial at Verdant Cavern & the Gumshoos Totem Battle",
+    "description": "Explore Hau'oli City, learn how trials work, clear Captain Ilima's trial inside Verdant Cavern, and defeat the Totem Pokémon Gumshoos to earn the Normalium Z.",
+    "sections": [
+      {
+        "heading": "Hau'oli City and the Shopping Mall",
+        "text": "From Kukui's lab, head to Hau'oli City — the hub of Melemele Island. The city has a Pokémon Center, a shopping mall, and many NPCs. This is a great spot to level up, buy items, and save your game. Some NPCs hand out items or explain the trial system: Alola's trials differ from traditional gyms — no badges, just Totem Pokémon giants empowered by ally Pokémon in SOS Battles."
+      },
+      {
+        "heading": "Entering Verdant Cavern",
+        "text": "Captain Ilima's trial takes place in Verdant Cavern, a cave north of the city. Captain Ilima specializes in Normal-type Pokémon and explains the trial rules: you cannot flee from battles, wild Pokémon cannot be caught, and leaving the trial area forces you to restart. Bring a well-trained team before entering."
+      },
+      {
+        "heading": "Running the Trial",
+        "text": "Inside the cave, you must push through tall grass and face many wild Normal-type Pokémon blocking the path. Good tactics involve using super-effective moves (Fighting, Flying) to clear enemies quickly and avoid getting surrounded. At the end, you face the Totem Pokémon Gumshoos — notably different from Moon, where the Totem is an Alolan Raticate. Gumshoos has a Defense-boosting aura and can call a Yungoos ally in an SOS Battle. Defeat it to receive the Normalium Z, your first Z-Crystal."
+      },
+      {
+        "heading": "After the Trial",
+        "text": "Winning the trial earns you a stamp on your Trainer Passport and the Normalium Z for your Z-Ring. The Normalium Z unlocks the Normal-type Z-Move Breakneck Blitz, which is extremely powerful when used by a Fighting-type Pokémon. Afterward, you can explore the rest of Melemele (Routes 2 and 3) and catch more Pokémon before returning to Iki Town for the Grand Trial."
+      },
+      {
+        "heading": "Chapter 2 Checklist",
+        "text": "Completed: explore Hau'oli City; clear the Verdant Cavern trial; defeat Totem Gumshoos; receive Normalium Z; earn the trial stamp. Next step: return to Iki Town to face island kahuna Hala in the Grand Trial."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Totem_Pok%C3%A9mon",
+      "https://bulbapedia.bulbagarden.net/wiki/Island_challenge"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Grand Trial: Kahuna Hala and Conquering Melemele",
+    "description": "Return to Iki Town for the Grand Trial against island kahuna Hala. His Fighting-type team hits hard — bring Flying, Psychic, or Fairy moves to win and unlock Akala Island.",
+    "sections": [
+      {
+        "heading": "Preparing for the Grand Trial",
+        "text": "Hala's Grand Trial takes place on the stage at Iki Town, where he first gifted you the Z-Ring. Before the fight, Kukui reminds you that Hala uses Fighting-type Pokémon — avoid Normal-types, which take increased damage from Fighting. Flying-types like Rowlet or Pikipek are excellent choices, and Psychic-types like Kadabra also work well. Heal your team fully and stock up on recovery items before the battle."
+      },
+      {
+        "heading": "Hala's Team",
+        "text": "Hala is a Fighting specialist whose team includes Mankey, Makuhita, and stronger evolved Fighting-types. Mankey can use Focus Energy to boost the already-high critical rate of Karate Chop — avoid landing critical hits yourself, since its Anger Point ability would max its Attack. Makuhita uses Fake Out to cause flinching and multi-hit Arm Thrust. Overall, bring high-HP Pokémon or types that resist Fighting and hit super-effectively, such as Flying, Psychic, or Fairy."
+      },
+      {
+        "heading": "Victory and Rewards",
+        "text": "Defeating Hala completes the Melemele Grand Trial, earns you the second stamp on your Passport, and raises your Pokémon's obedience level cap. You also receive the Ride Pager, which lets you summon Ride Pokémon like Tauros for faster travel — Alola's replacement for traditional HMs. Afterward, explore the Hau'oli City shopping mall and Melemele Meadow before taking the ferry to Akala Island."
+      },
+      {
+        "heading": "From Melemele to Akala",
+        "text": "With Melemele conquered, return to Hau'oli City and prepare for the crossing. Akala Island offers new trials with Captain Lana at Brooklet Hill — culminating in the Wishiwashi Totem. Bring Water-resistant or coverage moves and re-check your team, since later trials grow tougher."
+      },
+      {
+        "heading": "Chapter 3 Checklist",
+        "text": "Completed: return to Iki Town; defeat Hala in the Grand Trial; earn the Melemele stamp; unlock the Ride Pager; prepare to sail for Akala. Next: Lana's Brooklet Hill trial on Akala with the Totem Wishiwashi."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Hala",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Ride"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Akala Island - Lana's Brooklet Hill Trial and Totem Wishiwashi",
+    "description": "Arrive on Akala Island, explore Heahea City, complete Captain Lana's Brooklet Hill trial, and defeat the Totem Pokémon Wishiwashi in School Form to earn the Waterium Z.",
+    "sections": [
+      {
+        "heading": "Journey to Akala",
+        "text": "After clearing Melemele, return to Hau'oli City and take the ferry to Akala Island — the southern island with a different climate. Heahea City is the new hub with a Pokémon Center, shopping, and fresh NPCs. Akala is famous for Alolan forms (regional variants) such as Alolan Exeggutor, Alolan Vulpix (Sun exclusive), and Alolan Raticate (Moon exclusive)."
+      },
+      {
+        "heading": "Captain Lana and Brooklet Hill",
+        "text": "Captain Lana specializes in Water-type Pokémon and leads you to Brooklet Hill — a small town with waterfalls and rope bridges. Lana's trial at Brooklet Hill asks you to prove yourself with Water-type challenges before facing the Totem. This is Akala's first trial; afterward you can explore the island's other routes before continuing."
+      },
+      {
+        "heading": "The Totem Wishiwashi",
+        "text": "The trial ends in a battle against the Totem Pokémon Wishiwashi — in its giant School Form. Totem Wishiwashi carries a Defense-boosting aura and can call Alomomola or another Wishiwashi as SOS Battle allies. School Form Wishiwashi is weak to Electric and Grass moves; Water-types resist its attacks. Defeat it to earn the Waterium Z, unlocking the devastating Hydro Vortex Z-Move."
+      },
+      {
+        "heading": "Exploring Akala",
+        "text": "After the trial, explore Wela Volcano Park (home of Captain Kiawe's Fire trial), Lush Jungle (Captain Mallow's Grass trial), Poni Breaker Coast, and other locations. New NPCs and Sun-exclusive Alolan Pokémon like Alolan Vulpix appear — Moon instead features Alolan Sandshrew. Level up your team and gather supplies before pressing on."
+      },
+      {
+        "heading": "Chapter 4 Checklist",
+        "text": "Completed: reach Akala Island; explore Heahea City; clear Lana's Brooklet Hill trial; defeat Totem Wishiwashi School Form; earn the Waterium Z. Next: back-to-back trials from Kiawe at Wela Volcano Park and Mallow at Lush Jungle."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Totem_Pok%C3%A9mon",
+      "https://bulbapedia.bulbagarden.net/wiki/Version-exclusive_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Kiawe's Wela Volcano Trial and Mallow's Lush Jungle Trial",
+    "description": "Clear Akala's two remaining trials: spot the difference in Alolan Marowak's dances to earn the Firium Z from Kiawe, and gather cooking ingredients to lure out Totem Lurantis for Mallow's Grassium Z.",
+    "sections": [
+      {
+        "heading": "Captain Kiawe's Trial - Wela Volcano Park",
+        "text": "Captain Kiawe, a Fire-type specialist, leads you to Wela Volcano Park — a volcanic park with blistering heat. His trial is an observation challenge: you watch three pairs of dances performed by Alolan Marowak and must identify what differs in each pair. Answer wrong and Marowak battles you, forcing a retry; a Hiker battle sits between the dance sets. Answer all three correctly to reach the Totem."
+      },
+      {
+        "heading": "The Totem Salazzle",
+        "text": "After the observation portion, you face the Totem Pokémon Salazzle — a Sun/Moon difference, since Moon's Totem here is Alolan Marowak. Totem Salazzle has a Special Defense-boosting aura and is hit super-effectively by Ground (4x), Water, Psychic, and Rock moves. It can call a Salandit ally. Victory earns the Firium Z plus 10 Quick Balls."
+      },
+      {
+        "heading": "Captain Mallow's Trial - Lush Jungle",
+        "text": "Captain Mallow, a Grass-type specialist, takes you into Lush Jungle — dense tropical forest. His trial requires finding hidden ingredients around the area: you battle two Fomantis and a Sudowoodo to collect them (skilled players can avoid some fights by knowing the terrain). Once you have everything, Mallow cooks a fragrant dish that attracts the Totem Pokémon."
+      },
+      {
+        "heading": "The Totem Lurantis",
+        "text": "Totem Lurantis is a Grass-type with a doubled Speed aura, letting it strike before you. It can call Castform or Trumbeak as SOS allies. Defeating it earns the Grassium Z and 10 Nest Balls. Note: in retail Sun/Moon, Lurantis is Mallow's Totem — Ultra Sun/Ultra Moon swap in different allies, but that does not apply to this version."
+      },
+      {
+        "heading": "Chapter 5 Checklist",
+        "text": "Completed: clear Kiawe's trial (Firium Z); clear Mallow's trial (Grassium Z); defeat Totem Salazzle and Totem Lurantis. Next: return for island kahuna Olivia's Grand Trial, then your first visit to Aether Paradise."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Island_challenge",
+      "https://www.serebii.net/sunmoon/islandtrials.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Grand Trial Olivia and First Contact with Aether Paradise",
+    "description": "Face island kahuna Olivia's Rock-type Grand Trial, then accept Faba's invitation to Aether Paradise — meet Lusamine and witness the first Ultra Beast emerge through an Ultra Wormhole.",
+    "sections": [
+      {
+        "heading": "Olivia's Grand Trial",
+        "text": "After clearing Akala's three trials (Lana, Kiawe, Mallow), you return to island kahuna Olivia for the Grand Trial. Olivia specializes in Rock-type Pokémon — her team includes heavy hitters like Lycanroc, Sudowoodo, and Tyrantrum. Water, Grass, Fighting, and Steel all strike super-effectively; remember Sudowoodo's Sturdy ability makes it survive any single hit, so plan multi-hit or heavy strikes accordingly."
+      },
+      {
+        "heading": "Grand Trial Rewards",
+        "text": "Defeating Olivia completes the Akala Grand Trial, earning you the third Passport stamp and raising your Pokémon's obedience cap. Afterward, return to Heahea City and prepare for the next leg — a surprising detour: Faba of the Aether Foundation invites you to Aether Paradise, a luxurious resort facility."
+      },
+      {
+        "heading": "First Visit to Aether Paradise",
+        "text": "At Aether Paradise you meet Wicke (your tour guide), Lusamine — president of the Aether Foundation and Lillie's mother — and Gladion for the first time, Lillie's cousin who owns a Type: Null. The meeting is interrupted by an Ultra Wormhole: a strange creature (the first Ultra Beast) emerges and attacks, then retreats after a brief battle. Lusamine shows keen interest in the creature and sends you onward to Ula'ula Island to continue the Island Challenge."
+      },
+      {
+        "heading": "Chapter 6 Checklist",
+        "text": "Completed: defeat Olivia in the Grand Trial; earn the Akala stamp; visit Aether Paradise; meet Lusamine, Faba, Wicke, and Gladion; witness the first Ultra Beast. Next: Ula'ula Island with Sophocles' Hokulani Observatory trial and Acerola's abandoned megamart trial."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Aether_Paradise",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Ula'ula Island - Sophocles' Hokulani Observatory Trial",
+    "description": "Reach Ula'ula Island, explore Malie City, and clear Captain Sophocles' trial at the Hokulani Observatory — answer audio questions, battle through, and defeat the Totem Vikavolt.",
+    "sections": [
+      {
+        "heading": "Ula'ula Island and Malie City",
+        "text": "Ula'ula is Alola's third major island, with a mild climate and varied terrain. Malie City is the hub, featuring a Pokémon Center, the Sushi High Roller restaurant, and many NPCs. The island hosts Sophocles' Electric-type trial at the Hokulani Observatory and Acerola's Ghost-type trial at the abandoned megamart. Along the way you'll reunite with familiar faces and encounter new Pokémon types."
+      },
+      {
+        "heading": "Sophocles' Trial - Hokulani Observatory",
+        "text": "Captain Sophocles, an Electric-type specialist, leads you up to the Hokulani Observatory. His trial is a knowledge challenge: you must answer audio-based questions about Pokémon and sounds through the observatory's speaker system, interspersed with battles. Listen carefully to each question and bring Electric-resistant or Electric-attacking Pokémon to help."
+      },
+      {
+        "heading": "The Totem Vikavolt",
+        "text": "After answering correctly, you face the Totem Pokémon Vikavolt — a Sun/Moon difference, since Moon's Totem here is Togedemaru. Vikavolt carries an all-stats-boosting aura, making it exceptionally dangerous. It can call Charjabug twice as SOS allies. Vikavolt is Electric/Dragon — Ground and Dragon moves strike it super-effectively; watch out for its signature Flying Press Z-Move. Defeat it to earn the Electrium Z."
+      },
+      {
+        "heading": "After the Trial - Preparing for Acerola",
+        "text": "With Sophocles' trial done, you can explore the rest of Ula'ula: Route 8, Malie Garden, Poni Breaker Coast, and more. Next is Acerola's trial at the abandoned Thrifty Megamart — a mysterious captain whose Ghost-type team is backed by Team Skull. Level up and stock Dark- or Normal-type counters before facing her."
+      },
+      {
+        "heading": "Chapter 7 Checklist",
+        "text": "Completed: reach Ula'ula Island; explore Malie City; clear the Hokulani Observatory trial; defeat Totem Vikavolt; earn the Electrium Z. Next: Acerola's abandoned megamart trial and the ghostly Totem Mimikyu."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Totem_Pok%C3%A9mon",
+      "https://www.serebii.net/sunmoon/islandtrials.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Acerola's Abandoned Megamart Trial and the Ghostly Mimikyu",
+    "description": "Clear Captain Acerola's trial at the abandoned Thrifty Megamart, where Team Skull's Crasher Wake battles you before the Totem Mimikyu appears. Earn the Ghostium Z and unlock Nanu's Grand Trial.",
+    "sections": [
+      {
+        "heading": "Captain Acerola and the Abandoned Megamart",
+        "text": "Captain Acerola, a cold and aloof Ghost-type specialist, leads you to the abandoned Thrifty Megamart on Ula'ula. This trial is unusual: instead of fighting Acerola directly, you battle Team Skull member Crasher Wake inside the ruined store while Acerola watches from afar, lending her power to empower the enemy."
+      },
+      {
+        "heading": "Crasher Wake's Battle",
+        "text": "Crasher Wake is Team Skull's Ghost-type ace, fielding heavy hitters like Gengar and Mismagius. You must defeat him while Acerola bolsters the opposition — remember that during trials you cannot flee and wild Pokémon cannot be caught. Bring Dark- or Normal-type Pokémon to counter Ghost moves, and watch for his diverse coverage."
+      },
+      {
+        "heading": "The Totem Mimikyu",
+        "text": "After Crasher Wake falls, Acerola summons the Totem Pokémon Mimikyu — a Ghost/Normal-type that disguises itself as an object. Totem Mimikyu carries an all-stats-boosting aura and can call Haunter, then Gengar, as SOS allies. Mimikyu is weak to Dark and Fire — Dark-types like Umbreon or Fire-types like Arcanine work excellently. Defeat it to earn the Ghostium Z."
+      },
+      {
+        "heading": "After the Trial - Po Town",
+        "text": "With both Ula'ula trials cleared, one task remains before Nanu's Grand Trial: Team Skull has stolen a Yungoos belonging to a child at the Aether House. You must travel to Po Town — Team Skull's headquarters — to rescue it and face their boss Guzma head-on."
+      },
+      {
+        "heading": "Chapter 8 Checklist",
+        "text": "Completed: clear Acerola's trial; defeat Crasher Wake and Totem Mimikyu; earn the Ghostium Z. Next: raid Po Town to rescue the Yungoos and defeat Guzma, then take on Nanu's Grand Trial."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Totem_Pok%C3%A9mon",
+      "https://www.serebii.net/sunmoon/islandtrials.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Raiding Team Skull's Po Town Hideout and Defeating Guzma",
+    "description": "Infiltrate Team Skull's Po Town headquarters to rescue the stolen Yungoos, crack the secret passwords, and defeat boss Guzma — setting the stage for the push to Poni Island.",
+    "sections": [
+      {
+        "heading": "Arriving at Po Town",
+        "text": "Po Town sits at Ula'ula's northwestern tip, overrun by Team Skull, who even run its Pokémon Center for a price. Your mission: rescue a Yungoos stolen from the Aether House where Lillie is staying with her cousin Gladion. To do that you must infiltrate the Shady House, Team Skull's base, and take on their boss Guzma."
+      },
+      {
+        "heading": "Infiltrating the Shady House",
+        "text": "The Shady House is defended by layers of Team Skull Grunts. You must battle through them, uncover secret passwords (Beat Up, Golisopod, Tapu Cocoa), and answer the door questions correctly to advance. Many rooms hide items and NPCs — explore thoroughly before heading upstairs. Not every Grunt is hostile; some cooperate if you respond properly."
+      },
+      {
+        "heading": "Facing Guzma",
+        "text": "On the Shady House's top floor you confront Guzma — Team Skull's boss, fielding Golisopod (Bug/Water), Pinsir, Masquerain, and Ariados. Guzma is one of the toughest opponents in the game with a varied, well-rounded team. After losing, he returns the Yungoos and grudgingly admits defeat, though his grudge remains."
+      },
+      {
+        "heading": "The Lillie Kidnapping",
+        "text": "After the Yungoos is rescued, you learn the shocking truth: Lillie has been kidnapped by Plumeria, Team Skull's Admin. Gladion defects from Team Skull and recruits you and Hau to rescue Lillie from Aether Paradise — where Lusamine and Team Skull are secretly cooperating. This is a major story turning point."
+      },
+      {
+        "heading": "Chapter 9 Checklist",
+        "text": "Completed: reach Po Town; infiltrate the Shady House; rescue the Yungoos; defeat Guzma; discover Lillie's kidnapping. Next: Nanu's Grand Trial, then the raid on Aether Paradise to free Lillie."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Guzma",
+      "https://bulbapedia.bulbagarden.net/wiki/Po_Town"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Grand Trial Nanu and the Raid on Aether Paradise",
+    "description": "Finish Ula'ula's last Grand Trial against Dark-type kahuna Nanu, then join Hau and Gladion in raiding Aether Paradise to rescue Lillie from Lusamine.",
+    "sections": [
+      {
+        "heading": "Nanu's Grand Trial",
+        "text": "Before leaving Ula'ula, you must face island kahuna Nanu in the Grand Trial. Nanu specializes in Dark-type Pokémon, fielding Sableye, Krokorok, and an Alolan Persian. Dark types crush Psychic and Ghost — bring Fighting, Bug, Fairy, or Dark coverage. Defeating Nanu earns the Ula'ula stamp and the Darkinium Z-Crystal."
+      },
+      {
+        "heading": "The Road to Aether Paradise",
+        "text": "After the Grand Trial, Gladion reveals the plan: Lillie is being held at Aether Paradise, and Team Skull is secretly working under Lusamine's direction. You, Hau, and Gladion must return to Aether Paradise, fight through the guards, and reach Lusamine's mansion to free Lillie."
+      },
+      {
+        "heading": "Raiding Aether Paradise",
+        "text": "At Aether Paradise you battle Aether Foundation Employees and Team Skull members led by Guzma. Guzma appears once more with a stronger team — his final battle in the game. After Guzma falls, you push into Lusamine's mansion and confront her in the trophy room."
+      },
+      {
+        "heading": "Lusamine and the Ultra Wormhole",
+        "text": "Lusamine uses Nebby's (Cosmog's) power to tear open an Ultra Wormhole and unleash a giant Ultra Beast. You must defeat Lusamine in this climactic battle — she fields a powerful Psychic-type team. Once she falls, the wormhole closes, Nebby is freed, and you can continue your journey with your Cosmog companion restored."
+      },
+      {
+        "heading": "Chapter 10 Checklist",
+        "text": "Completed: defeat Nanu in the Grand Trial; earn the Darkinium Z; raid Aether Paradise; defeat Guzma for the last time; defeat Lusamine; rescue Lillie and Nebby. Next: Poni Island — Alola's final island and Kahuna Hapu's Ground-type Grand Trial."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Lusamine"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Poni Island - Seeking the Sun Flute and Kahuna Hapu's Grand Trial",
+    "description": "Reach Poni Island, explore Seafolk Village and the Ruins of Hope, retrieve the Sun Flute from Exeggutor Island, and defeat Ground-type kahuna Hapu in Vast Poni Canyon.",
+    "sections": [
+      {
+        "heading": "Poni Island and Seafolk Village",
+        "text": "Poni Island is Alola's final island, watched over by Tapu Fini. Seafolk Village is the main port town with a ferry terminal and many NPCs. From here you can reach the Ruins of Hope — where Tapu Fini grants Hapu her Sparkling Stone and kahuna status — and Exeggutor Island, home of the Sun Flute needed to summon Solgaleo."
+      },
+      {
+        "heading": "The Ruins of Hope and Hapu",
+        "text": "At the Ruins of Hope you meet Hapu, a young woman chosen by Tapu Fini as Poni's new kahuna after her grandfather's sudden death left the island leaderless. Hapu explains Solgaleo and the two-flute summoning ceremony: Lillie carries the Moon Flute, while the Sun Flute waits on Exeggutor Island. You must fetch it before the ritual can proceed."
+      },
+      {
+        "heading": "Exeggutor Island and the Sun Flute",
+        "text": "Exeggutor Island is a small uninhabited nature preserve reached by ferry from Seafolk Village. Atop the northern hill stands the Sun Flute — one of the two instruments required to summon Solgaleo. The island also teems with Alolan Exeggutor and unique Grass-type Pokémon worth catching."
+      },
+      {
+        "heading": "Hapu's Grand Trial",
+        "text": "With the Sun Flute in hand, return to Vast Poni Canyon for Hapu's Grand Trial — notably, Poni's Grand Trial happens before its regular trial, unlike the other islands. Hapu specializes in Ground-type Pokémon: Alolan Dugtrio, Gastrodon, Flygon, and Mudsdale. Bring Water, Grass, or Ice coverage; beware Flygon's Levitate, which makes Ground moves useless against it. Victory earns the Groundium Z."
+      },
+      {
+        "heading": "Chapter 11 Checklist",
+        "text": "Completed: reach Poni Island; explore Seafolk Village; visit the Ruins of Hope; retrieve the Sun Flute from Exeggutor Island; defeat Hapu in the Grand Trial; earn the Groundium Z. Next: the final Totem trial at Vast Poni Canyon against Kommo-o."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Exeggutor_Island",
+      "https://bulbapedia.bulbagarden.net/wiki/Hapu"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "The Final Totem Trial at Vast Poni Canyon and the Altar of the Sunne",
+    "description": "Finish the Island Challenge's last trial deep in Vast Poni Canyon — battle Jangmo-o and Hakamo-o, then face Totem Kommo-o for the Dragonium Z — before reaching the Altar of the Sunne.",
+    "sections": [
+      {
+        "heading": "Vast Poni Canyon - the Captainless Trial",
+        "text": "Vast Poni Canyon links the Ancient Poni Path to the Altar of the Sunne. Its trial is unique: there is no captain — it is said to be the very first trial ever held in Alola. You enter the trial grounds at the canyon's north end, where an ancient stone tablet describes a trial and a Totem. Leaving the area resets the trial entirely."
+      },
+      {
+        "heading": "Jangmo-o and Hakamo-o",
+        "text": "Inside the canyon you are ambushed by a wild Jangmo-o leaping down from above, followed by a Hakamo-o. These mandatory battles clear the path to the Z-Crystal pedestal at the tunnel's end. Hakamo-o is Dragon/Fighting with Bulletproof, so Normal- and Fighting-type moves bounce off — use Flying, Psychic, or Fairy attacks instead."
+      },
+      {
+        "heading": "The Totem Kommo-o",
+        "text": "As you approach the pedestal, the Totem Pokémon Kommo-o attacks — the final Totem of the Island Challenge. Totem Kommo-o carries an all-stats aura and is extremely dangerous. It calls Hakamo-o on its first turn, then calls Scizor once its HP drops below two-thirds. Its weaknesses: Fairy (4x super-effective), Flying, Psychic, Ice, and Dragon. If you have the Fairium Z, a Fairy-type Z-Move can end the fight quickly."
+      },
+      {
+        "heading": "Dragonium Z and the Altar",
+        "text": "Defeating Totem Kommo-o earns the Dragonium Z — the final Z-Crystal of the Island Challenge. TM02 Dragon Claw can also be found inside the tunnel. With the trial complete, head out of the canyon to the Altar of the Sunne, where the ceremony to summon Solgaleo will take place — the last step before becoming Alola's champion."
+      },
+      {
+        "heading": "Chapter 12 Checklist",
+        "text": "Completed: enter Vast Poni Canyon; defeat Jangmo-o and Hakamo-o; defeat Totem Kommo-o; earn the Dragonium Z; reach the Altar of the Sunne. Next: the Solgaleo summoning ceremony and the journey through Ultra Space."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_23",
+      "https://bulbapedia.bulbagarden.net/wiki/Vast_Poni_Canyon",
+      "https://bulbapedia.bulbagarden.net/wiki/Totem_Pok%C3%A9mon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Summoning Solgaleo, the Solar Deity, and the Ultra Space Battle",
+    "description": "At the Altar of the Sunne, you and Lillie play the Sun Flute and Moon Flute to summon Solgaleo — Sun's Legendary Pokémon. Then ride Solgaleo through Ultra Space to complete the Island Challenge.",
+    "sections": [
+      {
+        "heading": "The Altar of the Sunne",
+        "text": "The Altar of the Sunne sits at the far end of Vast Poni Canyon, a sacred site of Poni Island. When you and Lillie arrive, Nebby (Cosmog) in Lillie's bag reacts — it has already evolved into Cosmoem. The summoning ritual requires two instruments: you play the Sun Flute while Lillie plays the Moon Flute, each standing on opposite sides of the altar."
+      },
+      {
+        "heading": "Solgaleo Awakens",
+        "text": "As the flutes resonate, the altar begins to glow. Cosmoem floats free from Lillie's bag, hovers to the altar's center, and evolves into Solgaleo — the Psychic/Steel Legendary Pokémon exclusive to Sun. Solgaleo tears open an Ultra Wormhole, granting passage through Ultra Space, the realm between worlds where the Ultra Beasts dwell."
+      },
+      {
+        "heading": "The Ultra Space Journey",
+        "text": "You ride on Solgaleo's back through Ultra Space — a perilous journey past countless Ultra Wormholes and looming Ultra Beasts. Solgaleo leads the way through the void, dodging the giant creatures. This cinematic sequence showcases Solgaleo's power and its deep bond with Nebby/Cosmog."
+      },
+      {
+        "heading": "Island Challenge Complete",
+        "text": "After crossing Ultra Space, you return to the normal world — and the Island Challenge is complete. You have defeated all seven Totem Pokémon (Gumshoos, Wishiwashi, Salazzle, Lurantis, Vikavolt, Mimikyu, Kommo-o) and all four island kahunas. You may now travel to the summit of Mount Lanakila to enter the Alola Pokémon League and claim the title of champion."
+      },
+      {
+        "heading": "Chapter 13 Checklist",
+        "text": "Completed: reach the Altar of the Sunne; play the Sun Flute and Moon Flute; witness Nebby's evolution into Solgaleo; ride Solgaleo through Ultra Space; finish the Island Challenge. Next: the Alola Pokémon League and the champion's coronation."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_24",
+      "https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Sunne",
+      "https://bulbapedia.bulbagarden.net/wiki/Solgaleo"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Inaugurating the Alola Pokémon League and Champion Coronation",
+    "description": "With the Island Challenge complete, climb Mount Lanakila to enter the Alola Pokémon League — a gauntlet of elite trainers ending with champion Lusamine to claim the Alola crown.",
+    "sections": [
+      {
+        "heading": "Mount Lanakila and the Alola Pokémon League",
+        "text": "After finishing the Island Challenge, you are invited to the summit of Mount Lanakila, home of the Alola Pokémon League — the game's final trial, far harder than anything before. You face a gauntlet of powerful trainers, including rematches against the island captains and kahunas with significantly upgraded teams."
+      },
+      {
+        "heading": "The League Gauntlet",
+        "text": "The League runs through a series of battles: local trainers first, then the trial captains (Ilima, Lana, Kiawe, Mallow, Sophocles, Acerola) and finally the island kahunas (Hala, Olivia, Nanu, Hapu) in rematches with stronger teams. Every fight is a genuine challenge — arrive fully healed with a diverse, well-leveled roster."
+      },
+      {
+        "heading": "The Final against Lusamine",
+        "text": "The final battle is against Lusamine — president of the Aether Foundation and Alola's reigning champion. Lusamine fields an extremely strong Psychic-type team featuring Legendary and Ultra Beast Pokémon. This is the hardest fight in the game, demanding perfect tactics, well-timed Z-Moves, and patience. Defeat her to be crowned Alola's champion!"
+      },
+      {
+        "heading": "Post-Champion Unlocks",
+        "text": "After the credits roll, extensive post-game content opens: the Battle Tree at Poni Gauntlet against Red and Blue; the Battle Agency at Festival Plaza; Tapu guardians in the island ruins; Zygarde assembly; a gift Type: Null from Gladion; a second Cosmog at the Lake of the Sunne; and Ultra Beast missions from Looker. You can also revisit trials for extra items and team upgrades."
+      },
+      {
+        "heading": "Chapter 14 Checklist",
+        "text": "Completed: reach Mount Lanakila; clear the Alola Pokémon League; defeat Lusamine in the final; become Alola's champion; watch the credits. Next: explore post-game content — Ultra Beasts, Tapu guardians, Zygarde, and more secrets."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_25",
+      "https://bulbapedia.bulbagarden.net/wiki/Alola_Pok%C3%A9mon_League",
+      "https://bulbapedia.bulbagarden.net/wiki/Lusamine"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Secrets of Ultra Rare, Legendary & Mythical Beasts",
+    "description": "Explore Sun's post-game: Ultra Beasts via Looker's missions, the Tapu guardians, Zygarde assembly, gift Type: Null, a second Cosmog, the Battle Tree, and Alola's hidden secrets.",
+    "sections": [
+      {
+        "heading": "Looker and the Ultra Beasts",
+        "text": "After becoming champion, you receive an Enigmatic Card from Looker, the Interpol agent who hunts Ultra Beasts. He gives you Beast Balls — specially effective against Ultra Beasts — and missions to capture them. Sun/Moon features seven Ultra Beasts: Nihilego, Buzzwole (Sun exclusive), Pheromosa (Moon exclusive), Xurkitree, Celesteela (Moon), Kartana (Sun), and Guzzlord. Each appears at a different location at high levels (55-70) and resists capture — sleep or paralyze them and finish with Beast Balls."
+      },
+      {
+        "heading": "Tapu Guardians and the Ruins",
+        "text": "The four Tapu guardians — Tapu Koko (Ruins of Conflict), Tapu Lele (Ruins of Life), Tapu Bulu (Ruins of Abundance), and Tapu Fini (Ruins of Hope) — can be caught after becoming champion. Each waits at level 60 in its island's ruins and is a powerful Legendary with an exclusive Z-Move (Nature's Madness, Guardian of Alola, Wood Hammer, and company). They are must-haves for any endgame team."
+      },
+      {
+        "heading": "Zygarde and Type: Null",
+        "text": "Zygarde is a Ground/Dragon Legendary assembled from Zygarde Cells and Cores scattered across Alola. You need the Zygarde Cube (found in Poni Grove) and the Reassembly Machine on Route 16 in Ula'ula to combine them into different forms. Type: Null is a Normal-type gift from Gladion at Aether Paradise after championing — it evolves into Silvally at high friendship. Both are superb post-game team options."
+      },
+      {
+        "heading": "A Second Cosmog and the Lake of the Sunne",
+        "text": "After becoming champion, a second Cosmog can be found at the Lake of the Sunne — a lake in the parallel world. To reach it, pass through the Ultra Wormhole at the Altar of the Sunne, the gateway Solgaleo opened during the story. This is the only way to obtain a second Cosmog in retail Sun/Moon (Ultra Sun/Ultra Moon use a different method)."
+      },
+      {
+        "heading": "Battle Tree and Battle Agency",
+        "text": "The Battle Tree at Poni Gauntlet is a brutal post-game challenge run by the legends Red and Blue, offering Singles, Doubles, and Multi battles that earn Battle Points (BP) for items and Mega Stones. The Battle Agency at Festival Plaza lets you battle with borrowed Pokémon — a different kind of tactical test. Both are essential stops for perfecting your team and stockpiling resources."
+      },
+      {
+        "heading": "Chapter 15 Checklist",
+        "text": "Completed: take Looker's missions; catch Ultra Beasts (Buzzwole and Kartana are Sun exclusives); catch the Tapu guardians; assemble Zygarde; receive Type: Null from Gladion; find the second Cosmog; challenge the Battle Tree and Battle Agency. This chapter unlocks Alola's vast post-game for completionists."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_26",
+      "https://bulbapedia.bulbagarden.net/wiki/Ultra_Beast",
+      "https://bulbapedia.bulbagarden.net/wiki/Zygarde"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sun",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Z-Crystals, Mega Stones & NPC Trades Guide",
+    "description": "A complete guide to Sun's Z-Ring/Z-Crystal system, where to earn all nine Z-Crystals, post-game Mega Stones, and every NPC trade available in Alola.",
+    "sections": [
+      {
+        "heading": "The Z-Ring and Z-Crystal System",
+        "text": "The Z-Ring lets a Pokémon unleash its Z-Power, powered by a held Z-Crystal. Each Z-Crystal corresponds to a type (Normal, Water, Fire, Grass, Electric, Ghost, Dragon, Fairy, Ground) and unlocks one signature Z-Move — for example Hydro Vortex for Waterium Z or Inferno Overdrive for Firium Z. A Z-Move can be used once per battle, replacing the Pokémon's normal move for that turn. Z-Crystals are earned from the island Captains after clearing their trials."
+      },
+      {
+        "heading": "All Z-Crystals in Sun",
+        "text": "Sun features nine main Z-Crystals: Normalium Z (Ilima - Verdant Cavern), Waterium Z (Lana - Brooklet Hill), Firium Z (Kiawe - Wela Volcano Park), Grassium Z (Mallow - Lush Jungle), Electrium Z (Sophocles - Hokulani Observatory), Ghostium Z (Acerola - the megamart), Dragonium Z (Totem Kommo-o - Vast Poni Canyon), Fairium Z (Mina - Poni Island), and Groundium Z (Hapu's Grand Trial). Experiment with matching-type Pokémon to maximize each Z-Move's damage."
+      },
+      {
+        "heading": "Mega Stones in Sun",
+        "text": "Unlike earlier generations, Sun and Moon have no Mega Evolution in the main story. However, some Mega Stones are obtainable post-game: the Alakazite comes from Dexio at the Ancient Poni Path after reaching the Battle Tree area, and additional Mega Stones can be acquired through Battle Points at the Battle Tree or event distributions. Note that Sun/Moon rely on Z-Crystals rather than Mega Evolution — a defining difference of generation VII."
+      },
+      {
+        "heading": "NPC Trades - The Full List",
+        "text": "Alola offers seven notable NPC trades: (1) Spearow for Machop at the Route 2 Pokémon Center; (2) Lillipup for Bounsweet at the Route 5 Pokémon Center; (3) Zubat for Poliwhirl at the Konikoni City Pokémon Center; (4) Pancham for Happiny at the Sushi High Roller in Malie City; (5) Haunter for an Alolan Graveler (which auto-evolves into Golem) at the Tapu Village Pokémon Center; (6) Granbull for Steenee in Seafolk Village; and (7) Bewear for Talonflame at Poni Gauntlet before the Battle Tree. Each trade yields a Pokémon with unique stats or traits — complete them early for an edge."
+      },
+      {
+        "heading": "Ride Pokémon and Utilities",
+        "text": "After defeating Hala you receive the Ride Pager, letting you summon Ride Pokémon: Tauros (fast travel), Stoutland (item detection), Lapras (surfing), Charizard (flying), Mudsdale (rough terrain), Sharpedo (diving), and Machamp (rock breaking). Solgaleo also functions as a Ride Pokémon after its summoning. This system replaces traditional HM field moves — simply register them on the Ride Pager instead of teaching field techniques."
+      },
+      {
+        "heading": "Chapter 16 Checklist",
+        "text": "Completed: understand the Z-Ring/Z-Crystal system; know how to earn all nine Z-Crystals; know where post-game Mega Stones come from; finish all seven NPC trades; use the Ride Pager effectively. This chapter wraps up everything you need to optimize your Sun journey and post-game."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Z-Ring",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Sun_and_Moon",
+      "https://www.serebii.net/sunmoon/ingametrades.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

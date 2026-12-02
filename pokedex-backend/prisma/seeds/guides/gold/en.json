@@ -1,0 +1,532 @@
+[
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "New Bark Town and the Mystery Egg",
+    "description": "Choose your first Pokémon, visit Mr. Pokémon and bring the Mystery Egg back to Elm.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Choose your first Pokémon, visit Mr. Pokémon and bring the Mystery Egg back to Elm."
+      },
+      {
+        "heading": "1. Prepare in New Bark Town",
+        "text": "Talk to your mother for the Pokégear and set the day. Go to Elm’s lab in the northwest. Pick Lv. 5 Chikorita, Cyndaquil or Totodile. The aide gives you a Potion on the way out.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 152,
+            "key": "chikorita",
+            "label": "Chikorita",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 155,
+            "key": "cyndaquil",
+            "label": "Cyndaquil",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 158,
+            "key": "totodile",
+            "label": "Totodile",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Walk to Cherrygrove",
+        "text": "Leave west on Route 29 and follow the path between patches of tall grass. Look for Pidgey during daylight or Hoothoot at night. Accept the old man’s tour in Cherrygrove for the Map Card, then heal before leaving north."
+      },
+      {
+        "heading": "3. Get the Egg and Pokédex",
+        "text": "Follow Route 30 north. Take the right fork past the trainers battling on the left. At the house at the north end, receive the Mystery Egg from Mr. Pokémon and the Pokédex from Oak. Leave the house and respond to Elm’s urgent call by returning south."
+      },
+      {
+        "heading": "4. Battle the stolen starter",
+        "text": "On leaving Cherrygrove to the east, meet the rival, who uses a Lv. 5 starter strong against yours. Use Tackle with Chikorita or Cyndaquil, or Scratch with Totodile. Use the Potion if necessary. Go east to Elm’s lab, give the officer the rival’s name and hand over the Egg."
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Get the Pokédex, deliver the Egg and collect five Poké Balls from the aide. Catching practice is optional. Return to Route 30 and take the western fork toward Violet City."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_1"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Violet City: Sprout Tower and the Zephyr Badge",
+    "description": "Reach Violet City, collect Flash in Sprout Tower and defeat Falkner for Johto’s first badge.",
+    "sections": [
+      {
+        "heading": "Reach Violet City",
+        "text": "After returning the Mystery Egg to Elm in chapter 1, head through Cherrygrove and continue north on Route 30. Take the Route 31 road west into Violet City. Dark Cave is an optional detour."
+      },
+      {
+        "heading": "Sprout Tower",
+        "text": "Cross the bridge north of town and climb Sprout Tower. Battle the Sages along the way. After your rival leaves the top floor, defeat the Elder to receive HM05 Flash."
+      },
+      {
+        "heading": "Falkner’s Flying team",
+        "text": "In Violet Gym defeat Falkner’s Pidgey (Lv. 7) and Pidgeotto (Lv. 9). Both use Mud-Slap, which lowers accuracy, and Pidgeotto also uses Gust. Heal before entering and bring a second attacker in case accuracy drops. Win the Zephyr Badge and TM31 Mud-Slap. The badge permits Flash outside battle."
+      },
+      {
+        "heading": "Togepi Egg and the southern exit",
+        "text": "After the Gym, speak to Elm’s aide in Violet’s Pokémon Center with a free party slot to receive the Egg that can hatch into Togepi. Optionally trade a Bellsprout for Onix in town. Once you have the badge, continue south onto Route 32 toward Union Cave."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Collect Flash, earn the Zephyr Badge and TM31, pick up the Egg, and leave for Union Cave."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/master/maps/VioletGym.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/master/maps/SproutTower3F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/master/maps/VioletPokecenter1F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/master/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Azalea Town: Slowpoke Well and Bugsy’s Hive Badge",
+    "description": "Cross Union Cave, clear Team Rocket from Slowpoke Well, then unlock Cut to cross Ilex Forest.",
+    "sections": [
+      {
+        "heading": "Violet to Azalea",
+        "text": "Go south down Route 32, then cross Union Cave to Route 33. Follow Route 33 west into Azalea. Heal before tackling the well."
+      },
+      {
+        "heading": "Slowpoke Well",
+        "text": "Speak with Kurt in his house. Follow him to the well at the east end of town. Enter the well, speak to Kurt inside and beat the Team Rocket Grunts to free the Slowpoke. Kurt returns home and gives you a Lure Ball."
+      },
+      {
+        "heading": "Bugsy’s Bug team",
+        "text": "Once Team Rocket is gone, challenge the Azalea Gym. Bugsy uses Metapod (Lv. 14), Kakuna (Lv. 14) and Scyther (Lv. 16). Scyther’s Fury Cutter gains power on consecutive successful hits. Fire or Flying attacks are effective. Win the Hive Badge, which permits Cut outside battle, and TM49 Fury Cutter."
+      },
+      {
+        "heading": "Ilex Forest",
+        "text": "Heal before leaving Azalea to the west because your rival challenges you near the gate. In the forest, approach the charcoal maker’s Farfetch’d from the side that sends it toward the apprentice. The charcoal maker gives you HM01 Cut after the recovery. Teach Cut to a compatible Pokémon and clear the small tree on the main path. Continue north via Route 34 to Goldenrod City."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Rescue the Slowpoke, earn the Hive Badge and TM49, defeat the rival, obtain Cut, and reach Route 34."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/master/maps/AzaleaTown.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/master/maps/SlowpokeWellB1F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/master/maps/AzaleaGym.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/master/maps/IlexForest.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/master/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Goldenrod City and Whitney’s Plain Badge",
+    "description": "From Ilex Forest follow Route 34 north past the Day Care.",
+    "sections": [
+      {
+        "heading": "Enter the city",
+        "text": "From Ilex Forest follow Route 34 north past the Day Care. Heal at Goldenrod’s Pokémon Center and stock up in the Department Store. Look for the Gym in its own building."
+      },
+      {
+        "heading": "Face Whitney",
+        "text": "Whitney leads with Clefairy (Lv. 18) and follows with Miltank (Lv. 20). Fighting moves are effective. Miltank can heal with Milk Drink, immobilize an opposite-sex Pokémon with Attract, and build up Rollout damage with consecutive hits. Keep a healthy reserve and interrupt the Rollout chain if you can."
+      },
+      {
+        "heading": "Badge and next stop",
+        "text": "After she stops crying, speak to Whitney again for the Plain Badge and TM45 Attract. Head north through Route 35 and the National Park, then follow Route 36 to Sudowoodo. Get the SquirtBottle from the flower shop by the Gym first."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/GoldenrodGym.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/GoldenrodFlowerShop.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route36.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Ecruteak City: Surf, the Burned Tower and Morty",
+    "description": "Use the SquirtBottle on Sudowoodo (Lv.",
+    "sections": [
+      {
+        "heading": "Clear Route 36",
+        "text": "Use the SquirtBottle on Sudowoodo (Lv. 20). Catch it if you want it, then go north via Route 37 to Ecruteak."
+      },
+      {
+        "heading": "Two Ecruteak stops",
+        "text": "In the Dance Theater, defeat all five Kimono Girls and speak to the spectator with a Rhydon for HM03 Surf. At the Burned Tower, beat the rival, then go down to the basement and approach the three beasts to release them."
+      },
+      {
+        "heading": "Morty and the Fog Badge",
+        "text": "Follow the Gym’s safe path across the dark floor. Morty uses Gastly (21), Haunter (21), Gengar (25) and Haunter (23). Expect Hypnosis, Shadow Ball and Dream Eater from Gengar. Win the Fog Badge and TM30 Shadow Ball. Surf now works in the field. Leave west toward Olivine."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/EcruteakGym.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/DanceTheater.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/BurnedTower1F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/BurnedTowerB1F.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Olivine Lighthouse, Cianwood and the Storm Badge",
+    "description": "Travel west from Ecruteak through Routes 38–39.",
+    "sections": [
+      {
+        "heading": "Meet Jasmine",
+        "text": "Travel west from Ecruteak through Routes 38–39. Climb Olivine Lighthouse to meet Jasmine and the sick Ampharos, Amphy. Jasmine asks for medicine from Cianwood."
+      },
+      {
+        "heading": "Cross the sea",
+        "text": "Bring a Pokémon that knows Surf. Cross Routes 40 and 41 to Cianwood and visit the pharmacy for the SecretPotion. Pick up HM04 Strength from the Sailor in the Olivine Café if you need it for Chuck’s boulder puzzle."
+      },
+      {
+        "heading": "Chuck and Fly",
+        "text": "Chuck sends out Primeape (Lv. 27) and Poliwrath (Lv. 30). Prepare for Poliwrath’s Hypnosis, Surf and DynamicPunch. Win the Storm Badge and TM01 DynamicPunch, then talk to Chuck’s wife outside for HM02 Fly. Teach it to a compatible Pokémon or Surf back to Olivine with the medicine."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineLighthouse6F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineCafe.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodPharmacy.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodGym.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodCity.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Jasmine’s Mineral Badge and Lake of Rage",
+    "description": "Take the SecretPotion up the lighthouse and give it to Jasmine.",
+    "sections": [
+      {
+        "heading": "Heal Amphy",
+        "text": "Take the SecretPotion up the lighthouse and give it to Jasmine. Once Amphy has recovered, challenge Jasmine at the Olivine Gym."
+      },
+      {
+        "heading": "Steel Gym",
+        "text": "Jasmine uses two Magnemite (both Lv. 30) and Steelix (Lv. 35). Ground moves are especially effective against Magnemite. Use Water, Fire or other effective moves against Steelix. Win the Mineral Badge and TM23 Iron Tail."
+      },
+      {
+        "heading": "Lake of Rage",
+        "text": "Return to Ecruteak, go east along Route 42 to Mahogany, then north on Route 43 to the lake. Surf out to the red Gyarados (Lv. 30). After its encounter collect the Red Scale, speak to Lance by the shore and agree to help. Follow him to Mahogany’s shop."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineLighthouse6F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineGym.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/LakeOfRage.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Team Rocket’s Mahogany hideout and the Glacier Badge",
+    "description": "Enter the Mahogany shop after agreeing to help Lance.",
+    "sections": [
+      {
+        "heading": "Find the hideout",
+        "text": "Enter the Mahogany shop after agreeing to help Lance. Follow him down the concealed stairs. Persian statues trigger guards until you turn off the security system at the computer."
+      },
+      {
+        "heading": "Passwords and generator",
+        "text": "Defeat the Grunts downstairs and talk to them afterward for the boss-room passwords. Beat the Executive and talk to the Murkrow to learn the generator-room password. Return to the locked generator door, fight the Executive while Lance handles the other Rocket, and take care of your three Electrode (Lv. 23). Lance gives you HM06 Whirlpool."
+      },
+      {
+        "heading": "Pryce",
+        "text": "Slide across the ice in Mahogany Gym. Pryce uses Seel (27), Dewgong (29) and Piloswine (31). Electric attacks help against Seel and Dewgong. Pick a different answer for Piloswine because its Ground typing makes it immune to Electric. The Glacier Badge permits field Whirlpool. The Gym also gives TM16 Icy Wind."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/MahoganyMart1F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/TeamRocketBaseB1F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/TeamRocketBaseB2F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/TeamRocketBaseB3F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/MahoganyGym.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Goldenrod Radio Tower, Ice Path and Clair",
+    "description": "When Elm calls about the takeover after your seventh Johto badge, return to Goldenrod.",
+    "sections": [
+      {
+        "heading": "Free Goldenrod’s Radio Tower",
+        "text": "When Elm calls about the takeover after your seventh Johto badge, return to Goldenrod. Climb to the fake Director and win the Basement Key. Enter the Underground Warehouse via the Underground, defeat the rival, operate the shutters and free the real Director for the Card Key. Back at the tower, open the locked shutter and beat the remaining Executives. The Director gives you the Rainbow Wing in Gold."
+      },
+      {
+        "heading": "Cross Ice Path",
+        "text": "Travel east from Mahogany on Route 44. In Ice Path, pick up HM07 Waterfall. Use Strength to drop boulders through the holes and create stopping points on the lower ice. Exit into Blackthorn."
+      },
+      {
+        "heading": "Clair and Dragon’s Den",
+        "text": "Use the boulders upstairs in Blackthorn Gym to cross the lava floor. Clair fields three Dragonair (Lv. 37) and Kingdra (Lv. 40). Ice helps against Dragonair. Kingdra’s Water typing cancels its Ice weakness. After winning, Surf to Dragon’s Den behind the Gym and cross the whirlpool to collect the Dragon Fang. Clair then gives the Rising Badge and TM24 DragonBreath."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/RadioTower5F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/GoldenrodUndergroundWarehouse.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/IcePath1F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/BlackthornGym1F.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/DragonsDenB1F.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Tohjo Falls and Victory Road",
+    "description": "After earning eight Johto badges, return to New Bark Town.",
+    "sections": [
+      {
+        "heading": "Return to New Bark",
+        "text": "After earning eight Johto badges, return to New Bark Town. Use Surf east onto Route 27 and enter Tohjo Falls. A Pokémon that knows Waterfall can climb the falls with the Rising Badge. Cross the cave and continue east on Route 27, then take Route 26 north."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Pass the badge check at the League Reception Gate. In Victory Road, consider the optional TM26 Earthquake detour. Heal before approaching the exit because the rival challenges you there, with a final team that depends on the starter you chose. Enter Indigo Plateau and heal before challenging the League."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/TohjoFalls.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route26.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/VictoryRoad.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/IndigoPlateauPokecenter1F.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Indigo Plateau: the Elite Four and Champion Lance",
+    "description": "Heal, buy recovery and status items, and distribute coverage for the five consecutive opponents.",
+    "sections": [
+      {
+        "heading": "Prepare at Indigo Plateau",
+        "text": "Heal, buy recovery and status items, and distribute coverage for the five consecutive opponents. Levels below are for Pokémon Gold."
+      },
+      {
+        "heading": "Will",
+        "text": "Xatu 40, Jynx 41, Exeggutor 41, Slowbro 41, Xatu 42. Bring several attacks that cover their secondary types. Prepare for Jynx’s Lovely Kiss."
+      },
+      {
+        "heading": "Koga",
+        "text": "Ariados 40, Venomoth 41, Forretress 43, Muk 42, Crobat 44. Bring status cures. Fire is especially effective against Forretress, which can use Explosion."
+      },
+      {
+        "heading": "Bruno",
+        "text": "Hitmontop 42, Hitmonlee 42, Hitmonchan 42, Onix 43, Machamp 46. Use Psychic or Flying attacks against the Fighting Pokémon and a Water or Grass move for Onix. Machamp carries Rock Slide."
+      },
+      {
+        "heading": "Karen",
+        "text": "Umbreon 42, Vileplume 42, Gengar 45, Murkrow 44, Houndoom 47. Vary your coverage and watch for Gengar’s Destiny Bond when it is about to faint."
+      },
+      {
+        "heading": "Lance and Hall of Fame",
+        "text": "Gyarados 44, two Dragonite 47, Aerodactyl 46, Charizard 46, Dragonite 50. Electric moves work well on Gyarados and Ice on Dragonite. Lance’s Lv. 47 Dragonite carry Thunder and Blizzard respectively. After the Hall of Fame, speak with Elm to get the S.S. Ticket for the next chapter."
+      }
+    ],
+    "references": [
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/WillsRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/KogasRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/BrunosRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/KarensRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/LancesRoom.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/HallOfFame.asm",
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/ElmsLab.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "From S.S. Aqua to Red at Mt. Silver",
+    "description": "Travel to Kanto after the Hall of Fame, restore power, earn all 16 badges and unlock Red’s battle.",
+    "sections": [
+      {
+        "heading": "Board the S.S. Aqua",
+        "text": "After entering the Hall of Fame, visit Elm’s lab in New Bark Town for the S.S. Ticket. Board in Olivine City. Find the missing granddaughter aboard, then leave the ship in Vermilion City."
+      },
+      {
+        "heading": "Restore the Power Plant",
+        "text": "Visit the Power Plant via Route 9 and Route 10 and speak to its manager. Follow the Rocket Grunt from the Cerulean Gym to Route 24. Recover the hidden Machine Part from the Cerulean Gym pool and return it to the manager."
+      },
+      {
+        "heading": "Wake Snorlax and reach western Kanto",
+        "text": "With power restored, visit the Lavender Radio Tower and obtain the EXPN Card. Near Snorlax outside Diglett’s Cave, play the Poké Flute station on the Pokégear radio and interact with Snorlax. Defeat or catch it, then use Diglett’s Cave to reach Route 2."
+      },
+      {
+        "heading": "Collect the eight Kanto badges",
+        "text": "The leaders are Lt. Surge in Vermilion, Sabrina in Saffron, Erika in Celadon, Janine in Fuchsia, Misty in Cerulean, Brock in Pewter, Blaine on the Seafoam Islands and Blue in Viridian. Find Misty on Route 25 after resolving the Power Plant incident. Speak to Blue on Cinnabar Island before looking for him in Viridian Gym."
+      },
+      {
+        "heading": "Defeat Red inside Mt. Silver",
+        "text": "With 16 badges, visit Oak in Pallet Town. He authorizes access to Mt. Silver through Route 28. Take Flash for the dark entrance and save before talking to Red. His team is Pikachu Lv. 81, Espeon Lv. 73, Snorlax Lv. 75 and Venusaur, Charizard and Blastoise at Lv. 77. Ground attacks are useful against Pikachu and Fighting attacks against Snorlax. Watch for Blastoise’s Rain Dance and Surf."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/ElmsLab.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/FastShipCabins_SE_SSE_CaptainsCabin.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PowerPlant.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CeruleanGym.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route24.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/LavRadioTower1F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/VermilionCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CinnabarIsland.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/OaksLab.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Johto HMs, quest items and NPC trades",
+    "description": "Find all seven HMs, check the badge requirements and identify this version’s NPC trades.",
+    "sections": [
+      {
+        "heading": "HM01 Cut and HM02 Fly",
+        "text": "Recover Farfetch’d in Ilex Forest for HM01 Cut. The Hive Badge enables field use. Speak to Chuck’s wife outside the Cianwood Gym after winning the Storm Badge to obtain HM02 Fly and use it outside battle."
+      },
+      {
+        "heading": "HM03 Surf and HM04 Strength",
+        "text": "Defeat the five Kimono Girls in Ecruteak Dance Theatre and then speak to the spectator with Rhydon for HM03 Surf. Field use requires the Fog Badge. Get HM04 Strength from a sailor in the Olivine Café. Field use requires the Plain Badge."
+      },
+      {
+        "heading": "HM05 Flash, HM06 Whirlpool and HM07 Waterfall",
+        "text": "Defeat the elder at the top of Sprout Tower for HM05 Flash (Zephyr Badge). Lance gives HM06 Whirlpool after the Rocket Hideout’s generator is shut down (Glacier Badge). Pick up HM07 Waterfall on Ice Path (Rising Badge)."
+      },
+      {
+        "heading": "Quest items",
+        "text": "Use the Basement Key and Card Key during the Goldenrod Radio Tower rescue. Collect the S.S. Ticket from Elm after the Hall of Fame. The Radio Tower Director gives the Rainbow Wing for Ho-Oh. The old man in Pewter City gives the Silver Wing for Lugia."
+      },
+      {
+        "heading": "NPC trades by location",
+        "text": "Violet City — give Bellsprout for Onix.\nGoldenrod Department Store — give Drowzee for Machop.\nOlivine City — give Krabby for Voltorb.\nBlackthorn City — give female Dragonair for Rhydon.\nPewter City — give Gloom for Rapidash.\nRoute 14 — give Chansey for Aerodactyl."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/events/npc_trades.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/IlexForest.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/DanceTheater.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineCafe.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/SproutTower3F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/TeamRocketBaseB2F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/IcePath1F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RadioTower5F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PewterCity.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Gold’s legendary Pokémon and the Ruins of Alph",
+    "description": "Find Ho-Oh and Lugia, release the roaming beasts and complete the Unown alphabet.",
+    "sections": [
+      {
+        "heading": "Ho-Oh at Tin Tower",
+        "text": "Rescue the Radio Tower Director in Goldenrod to receive the Rainbow Wing. Go to Tin Tower in Ecruteak, climb to the roof and save before interacting with the level 40 Ho-Oh."
+      },
+      {
+        "heading": "Lugia at the Whirl Islands",
+        "text": "After reaching Kanto, speak to the old man in Pewter City for the Silver Wing. Return to the Whirl Islands. Bring Surf, Whirlpool and Flash so you can reach the inner chamber and encounter Lugia at level 70."
+      },
+      {
+        "heading": "Raikou, Entei and Suicune",
+        "text": "Enter the Burned Tower basement and approach the three beasts to release them into Johto. Their routes change as you travel. Once you have seen one, consult its Pokédex Area page. Prepare a fast user of Mean Look or another move that can prevent fleeing."
+      },
+      {
+        "heading": "The 26 Unown forms",
+        "text": "Solve the four picture puzzles at the Ruins of Alph to open groups of Unown encounters. Keep track of the letters A–Z. After catching at least three different forms, ask the researcher about the Unown Mode."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RadioTower5F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PewterCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/WhirlIslandLugiaChamber.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/BurnedTowerB1F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RuinsOfAlphResearchCenter.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/constants/pokemon_constants.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "gold",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Pokémon Gold postgame checklist",
+    "description": "Finish Kanto, open the Magnet Train and revisit Johto’s optional activities.",
+    "sections": [
+      {
+        "heading": "Kanto and the Magnet Train",
+        "text": "Collect the S.S. Ticket from Elm after the Hall of Fame and sail from Olivine. Restore power by returning the Machine Part. Ask Copycat in Saffron about her lost doll, collect it from the Pokémon Fan Club in Vermilion and return it for the Pass. The Magnet Train connects Saffron and Goldenrod."
+      },
+      {
+        "heading": "Optional Johto activities",
+        "text": "Visit the National Park gate on Tuesday, Thursday or Saturday to enter the Bug-Catching Contest. Bring Apricorns to Kurt in Azalea for custom Poké Balls. Solve the Ruins of Alph puzzles for more Unown forms."
+      },
+      {
+        "heading": "Finish your Gold checklist",
+        "text": "Earn the eight Kanto badges, talk to Oak and challenge Red. Check the Rainbow Wing and Silver Wing encounters, the three roaming beasts and the 26 Unown forms. Compare your Pokédex with a Silver save and use trades for version exclusives, or exchange Chansey for Aerodactyl on Route 14."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/ElmsLab.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PowerPlant.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CopycatsHouse2F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PokemonFanClub.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/SaffronMagnetTrainStation.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route35NationalParkGate.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/KurtsHouse.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/events/npc_trades.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/WhirlIslandLugiaChamber.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

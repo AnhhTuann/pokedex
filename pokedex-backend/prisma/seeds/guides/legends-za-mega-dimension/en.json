@@ -1,0 +1,149 @@
+[
+  {
+    "gameVersion": "legends-za-mega-dimension",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Ansha, Hoopa, and the first distortions",
+    "description": "Unlock Mega Dimension and open a path into Hyperspace Lumiose.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Install Mega Dimension for Pokémon Legends: Z-A and finish the base-game main story. Return to Hotel Z, follow the DLC event involving Ansha, and complete Side Mission 120, Donuts of Unworldly Deliciousness!, before starting Corbeau’s survey."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Have Ansha make a donut and feed it to Hoopa to cross a distortion. Berries affect the donut’s properties. Read the tasks shown for that distortion and prioritize the survey objectives while time remains. Bring enough balls for catch objectives and a team that can handle battle objectives."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Complete the first survey, battle Korrina as directed and defeat Rogue Mega Absol Z. Check the Hyperspace Missions list for the next Hotel Z event before looking for a new survey."
+      }
+    ],
+    "references": [
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://legends.pokemon.com/en-us/news/new_allies",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za-mega-dimension",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Surveys and the Rogue Mega Evolutions",
+    "description": "Advance Hyperspace Missions 2 through 7 and learn how the repeat visits work.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Respond to Lebanne at Hotel Z and complete the battle with Lebanne and Gwynn. Resume the surveys for Mission 3, then clear the distortion with Rogue Mega Staraptor."
+      },
+      {
+        "heading": "Main objective",
+        "text": "In Mission 4, accompany Ansha and Korrina to the museum and Café Soleil. Investigate the strategy room in Mission 5. In Mission 6, return to the survey loop and clear Rogue Mega Tatsugiri. Back at Hotel Z, check on Naveen to finish Mission 7."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Read the map focus when a survey ends. A hotel or city event can be the next required mission. Collect berries in hyperspace for later donuts and track side missions separately from the numbered surveys."
+      }
+    ],
+    "references": [
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://legends.pokemon.com/en-us/news/new_allies",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za-mega-dimension",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "The threat to Lumiose and Darkrai",
+    "description": "Complete Surveys 4–6 and stop Hyperspace Lumiose from overwhelming the city.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Use the new mission markers to complete Mission 8’s survey and defeat Rogue Mega Meowstic. Continue to Mission 9’s survey and face Rogue Mega Heatran. Afterward, return to Hotel Z and check on Lida for Mayhem at Midnight."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Complete the final survey and follow the story instructions into Darkrai’s distortion. During Rogue Mega Darkrai, watch its attack patterns and move out of telegraphed areas before sending your Pokémon back in. Catch Darkrai after the encounter, then watch the ending.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 491,
+            "key": "darkrai",
+            "label": "Darkrai",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Mission 11 closes the DLC main story. Return to the team at Hotel Z when ready to pursue Ansha’s wish and the three Legendary Pokémon in the remaining missions."
+      }
+    ],
+    "references": [
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://legends.pokemon.com/en-us/news/new_allies",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "legends-za-mega-dimension",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Ansha’s wish and the three post-game legendaries",
+    "description": "Use special recipes to reach Groudon, Kyogre, and Rayquaza.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Start The Greatest Gift and follow the clues to the ruby and sapphire distortions. Complete their linked missions, A Ruby-Red Legend and A Sapphire-Blue Legend, using the Omega Old-Fashioned and Alpha Old-Fashioned Donuts respectively. Defeat and catch Groudon and Kyogre after their Primal encounters.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 383,
+            "key": "groudon",
+            "label": "Groudon",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 382,
+            "key": "kyogre",
+            "label": "Kyogre",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Main objective",
+        "text": "Continue the Rayquaza research and use Ansha’s Delta Old-Fashioned Donut recipe for the emerald distortion. Prepare for both phases of the Rayquaza encounter and keep moving when the twisters form. Catch Rayquaza, then report back to Ansha at Hotel Z.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 384,
+            "key": "rayquaza",
+            "label": "Rayquaza",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Check Hyperspace Missions 12–14, then continue optional Hyperspace Pokédex entries, Mega Stone collection, or side missions. These activities can continue after Ansha’s story concludes."
+      }
+    ],
+    "references": [
+      "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
+      "https://legends.pokemon.com/en-us/news/new_allies",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions/thegreatestgift.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

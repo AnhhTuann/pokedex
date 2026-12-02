@@ -1,0 +1,172 @@
+[
+  {
+    "gameVersion": "sword-shield-isle-of-armor",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Từ Wedgehurst đến Master Dojo",
+    "description": "Đến Isle of Armor và gia nhập võ đường của Mustard.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Cài Expansion Pass đúng phiên bản. Khi đã vào được Wild Area, trở về Wedgehurst Station và xử lý cuộc gặp Galarian Slowpoke. Đưa Armor Pass cho nhân viên nhà ga rồi chọn Armor Station.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 1597,
+            "key": "armor-pass",
+            "label": "Armor Pass"
+          }
+        ]
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Đối thủ trên đảo là Klara trong Sword và Avery trong Shield. Đấu với họ ngoài nhà ga rồi qua Fields of Honor đến Master Dojo. Theo Honey vào trong và đấu trận nhập môn với Mustard."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Kiểm tra đã gia nhập võ đường và có thể bắt đầu thử thách đầu tiên. Mở bản đồ khu vực trước khi sang Soothing Wetlands."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-isle-of-armor",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Ba thử thách ở võ đường",
+    "description": "Thu hồi võ phục, hái nấm và thắng đối thủ để nhận Kubfu.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Theo ba Galarian Slowpoke chạy quanh Soothing Wetlands. Đón đầu một con trên đường chạy và đánh bại nó, rồi lặp lại với hai con còn lại. Mang các phần võ phục về võ đường. Honey cho chọn Bulbasaur hoặc Squirtle."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Qua Forest of Focus đến Warm-Up Tunnel. Kiểm tra Max Mushrooms và thắng đối thủ trước khi mang nấm về. Thử thách giới thiệu Max Soup, món có thể cho Pokémon tương thích khả năng Gigantamax."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Đấu Klara hoặc Avery tại sân đấu của võ đường. Chuẩn bị đối phó Toxic Spikes trong Sword hoặc Psychic Terrain trong Shield. Thắng thử thách cuối và nói chuyện với Mustard để nhận Kubfu.",
+        "entities": [
+          {
+            "kind": "move",
+            "id": 277,
+            "key": "toxic-spikes",
+            "label": "Toxic Spikes"
+          },
+          {
+            "kind": "move",
+            "id": 501,
+            "key": "psychic-terrain",
+            "label": "Psychic Terrain"
+          },
+          {
+            "kind": "pokemon",
+            "id": 891,
+            "key": "kubfu",
+            "label": "Kubfu",
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-isle-of-armor",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Kubfu và Towers of Two Fists",
+    "description": "Kết bạn với Kubfu và chọn dạng Urshifu muốn huấn luyện.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Giữ Kubfu trong đội và đến các điểm ngắm cảnh được võ đường đánh dấu. Nói với học viên tại mỗi điểm, rồi nhờ Mustard kiểm tra tình bạn. Hãy luyện Kubfu trước khi vào tháp vì Kubfu phải tự đấu."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Chọn Tower of Waters để được Urshifu Rapid Strike Style hệ Fighting/Water, hoặc Tower of Darkness để được Urshifu Single Strike Style hệ Fighting/Dark. Cả hai phiên bản đều có lựa chọn này. Thắng các huấn luyện viên và Mustard rồi cho Kubfu xem cuộn bí kíp trên đỉnh.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 892,
+            "key": "urshifu-single-strike",
+            "label": "Urshifu (Single Strike Style)",
+            "artwork": true
+          },
+          {
+            "kind": "ability",
+            "id": 246,
+            "key": "unseen-fist",
+            "label": "Unseen Fist"
+          }
+        ]
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Kiểm tra Kubfu đã tiến hóa. Nếu Hop chưa có mặt khi trở lại võ đường, hãy trở thành Champion và hoàn thành phần truyện tiếp theo liên quan đến Zacian hoặc Zamazenta."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-isle-of-armor",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Max Honey và trận cuối với Mustard",
+    "description": "Cùng Hop chuẩn bị Max Soup cho Urshifu và khép lại câu chuyện võ đường.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Gặp Hop tại võ đường rồi cùng kiểm tra Forest of Focus. Đến Honeycalm Island và tương tác với cây lớn để mở trận raid Dynamax Vespiquen. Thắng Vespiquen để nhận Max Honey."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Mang mật về. Max Soup dành cho Urshifu cần Max Honey bên cạnh Max Mushrooms. Nói chuyện với Mustard và đánh bại đội hình đầy đủ của ông tại sân đấu để kết thúc cốt truyện.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 1554,
+            "key": "max-honey",
+            "label": "Max Honey"
+          },
+          {
+            "kind": "item",
+            "id": 1582,
+            "key": "max-mushrooms",
+            "label": "Max Mushrooms"
+          }
+        ]
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Sau trận cuối, có thể tìm Alolan Diglett ẩn trên đảo, dùng Watts nâng cấp võ đường qua Honey và hoàn thiện Pokédex Isle of Armor. Các hoạt động này tách biệt với việc hoàn thành cốt truyện."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

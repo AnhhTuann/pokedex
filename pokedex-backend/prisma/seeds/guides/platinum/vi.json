@@ -1069,9 +1069,9 @@
           },
           {
             "kind": "pokemon",
-            "id": 487,
-            "key": "giratina-altered",
-            "label": "Giratina",
+            "id": 10007,
+            "key": "giratina-origin",
+            "label": "Giratina Origin Forme",
             "artwork": true
           }
         ]

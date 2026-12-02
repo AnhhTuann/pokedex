@@ -116,5 +116,821 @@
       "https://www.nintendo.com/eu/media/downloads/migration_1/BROCHURE_POK_GOLD_SILVER_EN.pdf"
     ],
     "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Slowpoke Well và Hive Badge của Bugsy",
+    "description": "Qua Union Cave tới Azalea, đuổi Team Rocket khỏi Slowpoke Well và lấy Hive Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Qua Union Cave tới Azalea, đuổi Team Rocket khỏi Slowpoke Well và lấy Hive Badge."
+      },
+      {
+        "heading": "1. Từ Violet đến Azalea",
+        "text": "Đi về nam trên Route 32. Có thể nhận Miracle Seed gần đầu phía bắc nếu dùng chiêu Cỏ. Theo lối cỏ hoặc qua cầu có người câu cá tới Pokémon Center. Người câu cá bên trong trao Old Rod. Vào Union Cave, theo tầng 1 về nam rồi đông để ra Route 33. Để nhánh tầng hầm lại đến khi có Surf. Từ cửa hang rẽ tây vào Azalea. Trong HeartGold, tìm Mareep cấp 6 trong cỏ Route 32 (20% vào sáng hoặc ngày, 10% ban đêm). Cỏ trên tuyến này không có Ekans."
+      },
+      {
+        "heading": "2. Giải cứu Slowpoke",
+        "text": "Grunt chặn giếng phía đông. Ghé nhà Kurt ở góc tây bắc để ông chạy ra giếng. Quay lại cửa giếng, xuống thang và nói chuyện với Kurt. Đi bắc gặp Grunt đầu, lên gờ đông bắc nhặt Super Potion và đấu tiếp. Xuống bậc, sang tây qua Grunt thứ ba rồi lên bắc gặp Proton. Zubat cấp 8 có Leech Life và Supersonic. Koffing cấp 12 dùng Poison Gas, Tackle, Smog và SmokeScreen. Dùng Điện hoặc Đá với Zubat. Dùng Tâm linh nếu có với Koffing vì Levitate giúp nó né chiêu Đất. Thắng nhận ₽480. Kurt đưa bạn về nhà và trao Fast Ball."
+      },
+      {
+        "heading": "3. Đi qua các bệ nhện trong Gym",
+        "text": "Đi bệ nhện bên trái từ cửa để đấu Bug Catcher đầu tiên, rồi đi bệ tiếp theo tới cặp song sinh ở tây bắc. Tắt đường xanh dương tại công tắc gần họ và đi bệ tới khu giữa phía tây. Tắt đường đỏ tại đó rồi đi bệ lần nữa để gặp Bugsy."
+      },
+      {
+        "heading": "4. Thắng Bugsy",
+        "text": "Bugsy mở trận với Scyther cấp 17, có Technician và cầm Sitrus Berry. Nó dùng Quick Attack, Leer, U-turn và Focus Energy. Onix hoặc Geodude có Rock Throw là lựa chọn tốt. U-turn cho phép Scyther đổi sang Metapod cấp 15 biết Tackle hoặc Kakuna cấp 15 biết Poison Sting. Chuẩn bị Antidote. Thắng nhận ₽1.800, Hive Badge và TM89 U-turn. Huy hiệu mở Cut ngoài trận khi bạn đã lấy HM01.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "scyther",
+            "id": 123,
+            "label": "Scyther",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "metapod",
+            "id": 11,
+            "label": "Metapod",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kakuna",
+            "id": 14,
+            "label": "Kakuna",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã giải cứu Slowpoke và lấy Hive Badge. Có thể nhờ Kurt làm bóng từ Apricorn sau. Hồi phục trước khi rời về phía tây, nơi trận đối thủ mở đầu chương 4."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_5"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Ilex Forest, Goldenrod và Plain Badge của Whitney",
+    "description": "Thắng đối thủ ở phía tây Azalea, lấy Cut tại Ilex Forest rồi giành huy hiệu thứ ba ở Goldenrod.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Thắng đối thủ ở phía tây Azalea, lấy Cut tại Ilex Forest rồi giành huy hiệu thứ ba ở Goldenrod."
+      },
+      {
+        "heading": "1. Đấu đối thủ và tìm Farfetch’d",
+        "text": "Hồi phục trước khi tới cổng tây Azalea. Đối thủ dùng Gastly, Zubat và dạng tiến hóa của starter có lợi thế hệ trước bạn. Tránh chiêu Thường với Gastly và chuẩn bị Điện hoặc Đá cho Zubat. Trong Ilex Forest, nhận tìm cả hai Farfetch’d. Giẫm cành khô để chim quay về phía tiếng động, rồi vòng qua đất trống và tiếp cận từ phía sau. Khi trả đủ hai con, nhận HM01 Cut và dùng lên cây nhỏ chắn lối bắc. Có thể ghé người dạy Headbutt nếu muốn."
+      },
+      {
+        "heading": "2. Tới Goldenrod qua Route 34",
+        "text": "Rời rừng theo lối bắc rồi đi qua Day Care trên Route 34. Vượt các trainer trên đường vào Goldenrod. Bike Shop cho mượn Bicycle. Có thể đổi Drowzee lấy Machop tại Department Store để chuẩn bị đấu Whitney. Làm bài đố tại Radio Tower để Whitney trở lại Gym. Trả lời theo thứ tự Có, Có, Không, Có, Không để lấy Radio Card."
+      },
+      {
+        "heading": "3. Tìm và đấu Whitney",
+        "text": "Vào Gym phía đông bắc Goldenrod. Men theo lối ngoài của bố cục hình Clefairy và dùng cầu thang để đổi tầng, rồi tới Whitney từ phía sau các vách giữa. Clefairy cấp 17 dùng DoubleSlap, Mimic, Encore và Metronome. Miltank cấp 19 dùng Rollout, Attract, Stomp và Milk Drink, có Scrappy và cầm Lum Berry. Hệ Ma vẫn có thể trúng Stomp. Dùng chiêu Giác đấu, chuẩn bị Pokémon kháng Rollout và cân nhắc Pokémon cái để tránh Attract. Thắng nhận ₽2.280. Sau khi trainer gần đó lên tiếng, nói chuyện lại với Whitney để nhận Plain Badge và TM45 Attract. Huy hiệu mở Strength ngoài trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "clefairy",
+            "id": 35,
+            "label": "Clefairy",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "miltank",
+            "id": 241,
+            "label": "Miltank",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "id": 66,
+            "label": "Machop",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy Cut, Radio Card và Plain Badge. Nhận SquirtBottle tại tiệm hoa cạnh Gym rồi đi về bắc tới Route 35 và National Park."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_7"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Ecruteak, Burned Tower và Fog Badge",
+    "description": "Mở đường tới Ecruteak, giải phóng bộ ba huyền thoại rồi lấy quyền dùng Surf.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Mở đường tới Ecruteak, giải phóng bộ ba huyền thoại rồi lấy quyền dùng Surf."
+      },
+      {
+        "heading": "1. Từ Route 35 đến chỗ Sudowoodo",
+        "text": "Từ phía bắc Goldenrod, theo Route 35 qua National Park rồi ra cổng đông tới Route 36. Bug-Catching Contest là hoạt động tùy chọn vào thứ Ba, thứ Năm và thứ Bảy. Lưu tại cây lạ rồi dùng SquirtBottle để gặp Sudowoodo cấp 20. Bắt hoặc thắng đều mở đường. Theo Route 37 về bắc vào Ecruteak."
+      },
+      {
+        "heading": "2. Điều tra Burned Tower",
+        "text": "Vào tháp phía tây bắc Ecruteak. Đấu đối thủ ở tầng chính. Hắn dùng Gastly và Zubat cấp 20, Magnemite và starter đã tiến hóa cấp 22. Dùng Bóng tối với Gastly và Lửa hoặc Giác đấu với Magnemite. Sau trận, xuống thang tới tầng hầm và đến gần bộ ba. Raikou và Entei bắt đầu đi lang thang. Suicune có chuỗi sự kiện riêng."
+      },
+      {
+        "heading": "3. Lấy HM03 và qua lối Gym",
+        "text": "Đánh bại Rocket Grunt đang quấy rối Kimono Girl trong Dance Theater. Gặp người xem trong rạp để lấy Surf. Trong Gym, theo các tấm ván được soi sáng và rẽ ở chỗ trainer đứng. Nếu rơi, bạn quay về cửa. Khi đèn của trainer tắt, đi theo các góc rẽ đã nhìn trước trận."
+      },
+      {
+        "heading": "4. Giành Fog Badge",
+        "text": "Morty dùng Gastly cấp 21, Haunter cấp 21, Gengar cấp 25 và Haunter cấp 23. Cả bốn có Levitate. Dùng chiêu Bóng tối; Pokémon hệ Thường biết chiêu Bóng tối còn miễn nhiễm Shadow Ball. Mang Awakening để xử lý Hypnosis, đặc biệt trước Dream Eater của Haunter đầu và đòn tiếp theo của Gengar. Gengar cũng có Sucker Punch và cầm Sitrus Berry. Thắng nhận ₽2.760, Fog Badge và TM30 Shadow Ball. Dạy Surf để dùng ngoài trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "gastly",
+            "id": 92,
+            "label": "Gastly",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "haunter",
+            "id": 93,
+            "label": "Haunter",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "gengar",
+            "id": 94,
+            "label": "Gengar",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã qua Sudowoodo, giải phóng bộ ba, lấy HM03 và thắng Morty. Tùy chọn: sau khi gặp Bill ở Ecruteak, đến nhà anh ở Goldenrod với một ô trống để nhận Eevee. Tiếp theo đi về tây theo Route 38 và 39 tới Olivine."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_8"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Olivine Lighthouse, Cianwood và Chuck",
+    "description": "Gặp Jasmine tại Olivine Lighthouse, lấy SecretPotion ở Cianwood rồi giành Storm Badge và Fly.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Gặp Jasmine tại Olivine Lighthouse, lấy SecretPotion ở Cianwood rồi giành Storm Badge và Fly."
+      },
+      {
+        "heading": "1. Đến ngọn hải đăng",
+        "text": "Rời Ecruteak về tây. Theo Route 38 tới Moomoo Farm rồi rẽ nam theo Route 39 vào Olivine. Gym đang vắng. Vào ngọn hải đăng ở đông nam thành phố, đi cầu thang và đấu các trainer. Lần đầu, dùng riêng thang máy sẽ chưa tới được Jasmine. Ở tầng 4, đi qua ô mở ra gờ bên ngoài rồi vào lại thấp hơn một tầng. Leo thang ở phía bên kia lên phòng đèn để gặp Jasmine cạnh Ampharos đang bệnh."
+      },
+      {
+        "heading": "2. Dùng Surf tới Cianwood",
+        "text": "Rời Olivine về phía tây ra Route 40 rồi Surf xuống nam và vòng về tây qua Whirl Islands ở Route 41. Đi qua vùng nước thoáng và để các đảo lại sau. Đến Cianwood, hồi phục và ghé hiệu thuốc phía nam Gym. Nếu đã gặp Jasmine, dược sĩ sẽ trao SecretPotion. Ở bãi biển phía bắc có cảnh gặp Suicune và trận với Eusine tùy chọn."
+      },
+      {
+        "heading": "3. Dừng thác nước trong Gym",
+        "text": "Leo bậc phía tây để đấu Yoshi và Nob. Khi lối lên phía tây bị chặn, dùng cầu thang phía đông qua Lao rồi băng cầu. Bấm nút đỏ ở bệ tây trên cùng để dừng thác, sau đó xuống nói chuyện với Chuck."
+      },
+      {
+        "heading": "4. Giành Storm Badge",
+        "text": "Primeape cấp 29 dùng Rock Slide, Double Team, Focus Punch và Leer. Poliwrath cấp 31 có Water Absorb, cầm Sitrus Berry và dùng Surf, Hypnosis, Body Slam, Focus Punch. Chiêu Tâm linh hiệu quả với cả hai, còn Điện hiệu quả với Poliwrath. Tấn công liên tục để ngắt Focus Punch và mang Awakening. Pokémon hệ Bay cần đề phòng Rock Slide. Thắng nhận ₽3.720, TM01 Focus Punch và Storm Badge. Gặp vợ Chuck bên ngoài để nhận HM02 Fly.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "primeape",
+            "id": 57,
+            "label": "Primeape",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "poliwrath",
+            "id": 62,
+            "label": "Poliwrath",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "ampharos",
+            "id": 181,
+            "label": "Ampharos",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã gặp Jasmine, lấy SecretPotion, thắng Chuck và nhận Fly. Dạy Fly để quay lại Olivine giao thuốc trong chương sau."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_10"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Mineral Badge của Jasmine và Lake of Rage",
+    "description": "Chữa Ampharos, thắng Jasmine rồi điều tra Gyarados đỏ ở Lake of Rage.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Chữa Ampharos, thắng Jasmine rồi điều tra Gyarados đỏ ở Lake of Rage."
+      },
+      {
+        "heading": "1. Khôi phục ngọn hải đăng",
+        "text": "Mang SecretPotion về Olivine. Dùng thang máy lên gặp Jasmine và đưa thuốc. Khi Ampharos khỏe lại, Jasmine về Gym. Sau khi Baoba gọi, có thể ghé tuyến Safari Zone ở phía tây Cianwood."
+      },
+      {
+        "heading": "2. Thắng Jasmine",
+        "text": "Đi thẳng qua Gym. Jasmine dùng hai Magnemite cấp 30 và Steelix cấp 35. Chiêu Đất đặc biệt hiệu quả với Magnemite, còn Pokémon hệ Đất miễn nhiễm Điện. Dùng Surf hoặc chiêu đặc biệt mạnh để vượt Defense cao của Steelix. Đề phòng Iron Tail và Rock Throw. Thắng nhận Mineral Badge và TM23 Iron Tail."
+      },
+      {
+        "heading": "3. Qua Mahogany",
+        "text": "Từ Ecruteak đi về đông trên Route 42. Nhận HM04 Strength từ Hiker ở cửa tây Mt. Mortar. Dùng Surf qua các hồ trên tuyến để đi vòng ngoài, hoặc khám phá trong hang nếu muốn. Từ Mahogany đi lên bắc qua Route 43. Có thể dùng lối qua cỏ để tránh cổng có Rocket thu phí."
+      },
+      {
+        "heading": "4. Điều tra Gyarados đỏ",
+        "text": "Hồi phục và lưu rồi dùng Surf từ bờ nam ra hồ. Gyarados shiny cố định ở cấp 30. Nếu muốn bắt, hạ HP từ từ vì chiêu Điện mạnh có thể hạ gục nó ngay. Bắt hoặc thắng đều nhận Red Scale. Trở lại bờ gặp Lance và đồng ý điều tra. Có thể đổi Red Scale cho Mr. Pokémon ở Route 30 để nhận Exp. Share.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "magnemite",
+            "id": 81,
+            "label": "Magnemite",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "steelix",
+            "id": 208,
+            "label": "Steelix",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "gyarados",
+            "id": 130,
+            "label": "Gyarados",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã chữa Ampharos, lấy Mineral Badge, xử lý trận Gyarados đỏ và gặp Lance. Tiếp theo trở về cửa hàng lưu niệm ở Mahogany."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_11"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Căn cứ Rocket ở Mahogany và Glacier Badge của Pryce",
+    "description": "Cùng Lance tắt tín hiệu dưới Mahogany rồi vượt Gym của Pryce.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Cùng Lance tắt tín hiệu dưới Mahogany rồi vượt Gym của Pryce."
+      },
+      {
+        "heading": "1. Xuống căn cứ bí mật",
+        "text": "Gặp Lance ở cửa hàng lưu niệm và dùng cầu thang anh phát hiện. Đi ngang tượng Persian sẽ kích hoạt các trận Grunt. Muốn giảm số trận, tới máy tính do Scientist canh ở tầng hầm 1 để tắt camera. Xuống tiếp, nhận hồi phục khi Lance đề nghị rồi tìm các Grunt tầng hầm 3 có mật khẩu."
+      },
+      {
+        "heading": "2. Mở các cửa khóa",
+        "text": "Sau khi thắng, nói chuyện lại với hai Grunt để biết SlowpokeTail và RaticateTail. Dùng cả hai ở văn phòng chỉ huy. Hạ Zubat, Koffing và Raticate của Petrel rồi theo Murkrow tới cửa máy phát để nó nhại giọng Petrel. Đấu Ariana và Grunt cùng Lance. Sau đó xử lý ba Electrode ở phía mình; có thể bắt hoặc hạ từng con để tắt máy. Lance trao HM05 Whirlpool khi xong."
+      },
+      {
+        "heading": "3. Qua sàn băng và thắng Pryce",
+        "text": "Hồi phục rồi vào Mahogany Gym. Vòng ra sau các khối băng xanh và trượt đẩy chúng sát nhau để tạo điểm dừng. Dựa vào mặt khối đã ghép để đổi hướng sang phòng sau. Pryce dùng Seel cấp 30, Dewgong cấp 32 và Piloswine cấp 34. Dùng Điện với hai con đầu, sau đó dùng Nước hoặc Giác đấu với Piloswine vì nó miễn nhiễm Điện. Giữ đủ HP để chịu Blizzard và tránh kéo trận chỉ bằng đòn yếu. Nhận Glacier Badge và TM07 Hail. Huy hiệu mở Whirlpool ngoài trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "seel",
+            "id": 86,
+            "label": "Seel",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dewgong",
+            "id": 87,
+            "label": "Dewgong",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "piloswine",
+            "id": 221,
+            "label": "Piloswine",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã tắt tín hiệu, nhận Whirlpool và thắng Pryce. Khi Elm gọi báo chương trình phát sóng mới, trở về Goldenrod Radio Tower ở chương sau."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_12"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Goldenrod Radio Tower, Ice Path và Clair",
+    "description": "Giải phóng Goldenrod Radio Tower, qua Ice Path và lấy Rising Badge ở Blackthorn.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Giải phóng Goldenrod Radio Tower, qua Ice Path và lấy Rising Badge ở Blackthorn."
+      },
+      {
+        "heading": "1. Giải cứu giám đốc",
+        "text": "Lấy đồng phục Rocket tại quầy chụp ảnh trong Goldenrod Tunnel. Vào Radio Tower; đối thủ sẽ làm lộ việc cải trang. Đấu các Grunt trên đường lên rồi thắng Petrel đang giả làm giám đốc để lấy Basement Key. Về đường hầm mở cửa tầng hầm. Hạ đối thủ, dùng các công tắc màu mở lối đông nam tới kho. Nếu bị cửa chắn, rời phòng công tắc rồi vào lại để đặt lại. Tìm giám đốc giữa các thùng hàng để lấy Card Key. Dùng thang máy Department Store để trở lên mặt đường. Trong HeartGold, phần thưởng cuối của giám đốc là Rainbow Wing."
+      },
+      {
+        "heading": "2. Giải phóng Radio Tower",
+        "text": "Dùng Card Key mở cửa chắn ở tầng 3. Vượt các trận phía trên, sau đó dùng thang máy lên đài quan sát. Archer dùng Houndour, Koffing và Houndoom cấp 38. Dùng Nước hoặc Giác đấu cho Houndoom và tránh chiêu Đất với Koffing có Levitate. Giám đốc trao chiếc cánh dùng cho sự kiện huyền thoại của phiên bản."
+      },
+      {
+        "heading": "3. Qua Ice Path",
+        "text": "Trở về Mahogany rồi đi đông theo Route 44. Trong Ice Path, lấy HM07 Waterfall ở đoạn trượt nhỏ gần câu đố chính đầu tiên. Ở tầng có đá, dùng Strength đẩy bốn tảng xuống các lỗ, rồi xuống tầng dưới và dùng chúng làm điểm dừng để tới thang ở giữa. Gần lối ra, tiếp cận Kimono Girl từ phía sau để giúp cô. Đi tiếp tới Blackthorn."
+      },
+      {
+        "heading": "4. Hạ Clair và vượt thử thách",
+        "text": "Dùng nút di chuyển và xoay trên các bệ Gym để qua những phòng dung nham. Clair dùng Gyarados cấp 38, hai Dragonair cấp 38 và Kingdra cấp 41. Dùng Điện với Gyarados, Băng với Dragonair. Trong thế hệ này Kingdra yếu trước Rồng và chịu sát thương trung tính từ Băng. Sau khi thắng, dùng Surf phía sau Gym vào Dragon’s Den, dùng Whirlpool rồi vào đền. Chọn Friend, Strategy, Anyone, Love, Both. Nhận Rising Badge và lấy TM59 Dragon Pulse từ Clair khi ra. Có thể trở lại gặp trưởng lão để nhận Dratini biết ExtremeSpeed nếu trả lời đúng ngay từ đầu.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "houndoom",
+            "id": 229,
+            "label": "Houndoom",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dragonair",
+            "id": 148,
+            "label": "Dragonair",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kingdra",
+            "id": 230,
+            "label": "Kingdra",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã cứu giám đốc, lấy cánh, Waterfall và Rising Badge. Tiếp theo gặp Elm rồi trở lại Dance Theater ở Ecruteak."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_13"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Các Kimono Girl ở Ecruteak và Ho-Oh",
+    "description": "Thắng năm Kimono Girl và hoàn tất trận với Ho-Oh trước khi sang Kanto.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Thắng năm Kimono Girl và hoàn tất trận với Ho-Oh trước khi sang Kanto."
+      },
+      {
+        "heading": "1. Chuẩn bị tới Dance Theater",
+        "text": "Gặp Elm ở New Bark Town sau khi nhận Rising Badge. Nhận Master Ball rồi theo lời chỉ dẫn tới Ecruteak. Hồi phục và mang đồ chữa trị trước khi vào rạp vì năm trận diễn ra liên tiếp."
+      },
+      {
+        "heading": "2. Thắng năm trận",
+        "text": "Cả năm đối thủ đều cấp 38. Thứ tự là Umbreon, Espeon, Flareon, Jolteon và Vaporeon. Chuẩn bị Giác đấu cho Umbreon, Bóng tối cho Espeon, Nước cho Flareon, Đất cho Jolteon và Cỏ hoặc Điện cho Vaporeon. Giữ PP cho các trận sau và đề phòng Speed cao của Jolteon."
+      },
+      {
+        "heading": "3. Tới nơi triệu hồi",
+        "text": "Bạn nhận Clear Bell. Mang Rainbow Wing tới nhà gác phía đông bắc Ecruteak, qua Bellchime Trail vào Bell Tower, leo qua các gờ một chiều rồi dùng ô dịch chuyển tầng trên để lên mái."
+      },
+      {
+        "heading": "4. Đối mặt Ho-Oh",
+        "text": "Lưu trước khi tiếp cận Pokémon cấp 45. Ho-Oh hệ Lửa/Bay, vì vậy tránh chiêu Đá mạnh nếu định bắt. Nếu muốn bắt, gây trạng thái rồi hạ HP từ từ. Đánh thắng cũng mở tiếp cốt truyện nếu bạn bỏ qua việc bắt.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "ho-oh",
+            "id": 250,
+            "label": "Ho-Oh",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "umbreon",
+            "id": 197,
+            "label": "Umbreon",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "espeon",
+            "id": 196,
+            "label": "Espeon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã hoàn tất các trận ở rạp và cuộc gặp huyền thoại. Về New Bark Town rồi chuẩn bị dùng Surf về đông qua Route 27 ở chương sau."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_14",
+      "https://www.serebii.net/heartgoldsoulsilver/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Indigo Plateau và Nhà vô địch Lance",
+    "description": "Qua Tohjo Falls và Victory Road rồi đánh bại Elite Four và Lance.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Qua Tohjo Falls và Victory Road rồi đánh bại Elite Four và Lance."
+      },
+      {
+        "heading": "1. Tới Victory Road",
+        "text": "Dùng Surf về đông từ New Bark Town ra Route 27. Vào Tohjo Falls, dùng Waterfall leo thác đầu rồi xuống thác còn lại. Ra ngoài, đi đông trên Route 27 rồi rẽ bắc qua Route 26. Hồi phục tại nhà nghỉ trên Route 26 trước khi trình tám huy hiệu tại League Reception Gate. Mang Strength để qua hang."
+      },
+      {
+        "heading": "2. Vượt hang",
+        "text": "Theo cầu thang tới khu có tảng đá, dùng Strength mở lối đi. Lên tầng cao và dùng các hố cùng cầu thang để đổi tầng. Cầu thang phía tây dẫn tới TM26 Earthquake tùy chọn. Đối thủ thách đấu gần cửa cuối. Chuẩn bị Điện hoặc Đá cho Golbat, Bóng tối hoặc Tâm linh cho Haunter, Đất cho Magneton và một phương án đối phó starter. Sau trận, đi bắc tới Indigo Plateau."
+      },
+      {
+        "heading": "3. Đấu Elite Four",
+        "text": "Hồi phục và mua đồ trước khi vào. Pokémon mạnh nhất của Will là Xatu cấp 42. Dùng Điện hoặc Bóng tối và dành cách khắc chế riêng cho Jynx và Exeggutor. Gặp Koga, dùng Lửa cho Forretress và Điện cho Crobat cấp 44; đừng để độc bào mòn HP. Machamp cấp 46 của Bruno yếu trước Tâm linh hoặc Bay, còn Onix yếu trước Nước hoặc Cỏ. Umbreon và Houndoom cấp 47 của Karen yếu trước Giác đấu. Mang chiêu Lửa cho Vileplume và Bóng tối cho Gengar."
+      },
+      {
+        "heading": "4. Thắng Lance",
+        "text": "Lance mở trận với Gyarados cấp 46, rồi dùng ba Dragonite cấp 47, 47 và 50, Aerodactyl cấp 48 và Charizard cấp 48. Dùng Điện với Gyarados và Băng với Dragonite. Ba Dragonite có các đòn phủ hệ Thunder, Blizzard hoặc Fire Blast, nên đổi Pokémon khi cần. Aerodactyl nhanh và có Rock Slide. Dùng Nước cho Aerodactyl và Charizard; chiêu Đá đặc biệt hiệu quả với Charizard.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "xatu",
+            "id": 178,
+            "label": "Xatu",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "houndoom",
+            "id": 229,
+            "label": "Houndoom",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dragonite",
+            "id": 149,
+            "label": "Dragonite",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã thắng League và ghi danh đội vào Hall of Fame. Về New Bark Town gặp Elm lấy S.S. Ticket trước khi tới cảng Olivine ở chương sau."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_16"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Tám huy hiệu Kanto và Red ở Mt. Silver",
+    "description": "Sang Kanto, khôi phục Power Plant, lấy tám huy hiệu còn lại rồi thách đấu Red.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Sang Kanto, khôi phục Power Plant, lấy tám huy hiệu còn lại rồi thách đấu Red."
+      },
+      {
+        "heading": "1. Đi tàu tới Vermilion",
+        "text": "Trình S.S. Ticket tại cảng Olivine. Trên tàu, tìm thủy thủ ở cabin cạnh phòng mình để anh quay lại làm nhiệm vụ. Đến gặp thuyền trưởng, tìm cô bé lần nữa ở tầng dưới rồi đưa cô về với ông. Tại Vermilion, dùng Cut hoặc Surf vào Gym của Lt. Surge. Tìm công tắc đầu trong thùng rác rồi kiểm thùng liền kề để tìm công tắc thứ hai. Dùng Đất với đội hệ Điện của Surge, gồm Electabuzz cấp 53."
+      },
+      {
+        "heading": "2. Khám phá trung tâm Kanto",
+        "text": "Qua Route 6 tới Saffron. Dùng các ô dịch chuyển ở Gym Sabrina và chuẩn bị Bóng tối hoặc Bọ cho Alakazam cấp 55. Rẽ tây theo Route 7 tới Celadon. Dùng Cut trong Gym Erika, chuẩn bị Lửa hoặc Bay cho Victreebel và Bellossom cấp 56. Đi xe về nam trên Cycling Road tới Fuchsia. Lách vách vô hình để tìm Janine thật trong nhóm cải trang. Dùng Tâm linh hoặc Đất cho đội hệ Độc có Venomoth cấp 50, nhưng tránh Đất với Crobat."
+      },
+      {
+        "heading": "3. Sửa Power Plant",
+        "text": "Từ Cerulean đi đông trên Route 9 rồi dùng Surf xuống nhà máy. Gặp quản lý, về Cerulean Gym rồi đuổi Rocket Grunt lên Route 24. Hạ hắn, về Gym lấy Machine Part gần các phao tròn rồi đem trả. Gặp Misty trên Route 25 để cô về Gym. Dùng Điện với Starmie cấp 54 và Cỏ với Quagsire."
+      },
+      {
+        "heading": "4. Mở đường sang tây Kanto",
+        "text": "Nhận bản mở rộng radio tại Lavender Radio Tower. Ở Vermilion, chỉnh tới Poké Flute cạnh Snorlax để đánh thức nó rồi bắt hoặc đánh bại. Qua Diglett’s Cave ra Route 2 rồi đi bắc tới Pewter. Dùng Nước hoặc Cỏ đấu Brock, đặc biệt với Rhyhorn và Onix, và đề phòng Omastar cấp 53. Đi nam qua Viridian và Pallet rồi Surf xuống Route 21 tới Cinnabar, sau đó đi đông đến Seafoam Islands. Leo thang tới Gym mới của Blaine. Dùng Nước hoặc Đất với đội Lửa có Magmar cấp 59."
+      },
+      {
+        "heading": "5. Lấy huy hiệu cuối",
+        "text": "Sau bảy huy hiệu Kanto, gặp Blue ở Cinnabar. Về Viridian và dùng các ô chỉ hướng để tới chỗ anh. Đội đa hệ của Blue có Pidgeot cấp 60. Dành Điện cho Pidgeot và Gyarados, Nước cho Rhydon và Arcanine. Nhận Earth Badge rồi gặp Oak ở Pallet để lấy HM08 Rock Climb và mở Mt. Silver."
+      },
+      {
+        "heading": "6. Tới chỗ Red",
+        "text": "Từ cổng kiểm huy hiệu League đi tây theo Route 28. Vào Mt. Silver rồi dùng Rock Climb qua các vách trong hang và gờ ngoài để lên đỉnh. Red mở trận với Pikachu cấp 88 cầm Light Ball. Đội còn có Lapras cấp 80, Snorlax cấp 82, Venusaur, Charizard và Blastoise đều cấp 84. Mở trận bằng Đất. Dành Giác đấu cho Snorlax, Đá cho Charizard và Điện mạnh cho Lapras, Blastoise. Chuẩn bị cho mưa đá và Blizzard. Lưu trước khi nói chuyện với Red.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pikachu",
+            "id": 25,
+            "label": "Pikachu",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "id": 131,
+            "label": "Lapras",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "snorlax",
+            "id": 143,
+            "label": "Snorlax",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã sửa nhà máy, giành tám huy hiệu Kanto và hạ Red. Sau đó có thể nhận starter Kanto từ Oak và starter Hoenn từ Steven. Các chương tiếp theo trình bày HM, nhiệm vụ huyền thoại và Frontier."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_21",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_23",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_24"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "HM, vật phẩm mở đường và trao đổi Pokémon",
+    "description": "Rà các chiêu ngoài trận còn thiếu và chọn trao đổi phù hợp với tuyến muốn khám phá.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Rà các chiêu ngoài trận còn thiếu và chọn trao đổi phù hợp với tuyến muốn khám phá."
+      },
+      {
+        "heading": "1. Rà bốn HM đầu",
+        "text": "HM01 Cut do người làm than trao khi trả đủ hai Farfetch’d ở Ilex Forest, cần Hive Badge để dùng ngoài trận. HM02 Fly do vợ Chuck trao ngoài Cianwood Gym, cần Storm Badge. HM03 Surf do người trong Dance Theater trao sau trận Grunt, cần Fog Badge. HM04 Strength do Hiker gần cửa tây Mt. Mortar ở Route 42 trao, cần Plain Badge."
+      },
+      {
+        "heading": "2. Hoàn thiện các chiêu còn lại",
+        "text": "HM05 Whirlpool do Lance trao sau khi tắt máy phát ở Mahogany, cần Glacier Badge. HM06 Rock Smash do người phía đông chỗ Sudowoodo chắn đường ở Route 36 trao, cần Zephyr Badge. HM07 Waterfall ở Ice Path, cần Rising Badge. Oak trao HM08 Rock Climb tại Pallet khi có đủ 16 huy hiệu. Muốn thay HM đã học, ghé Move Deleter ở Blackthorn."
+      },
+      {
+        "heading": "3. Dùng vật phẩm để mở tuyến",
+        "text": "Nhận SquirtBottle ở tiệm hoa Goldenrod sau Whitney. Nếu Magnet Train chưa chạy, sửa Power Plant, gặp Copycat tại Saffron rồi lấy Lost Item từ Pokémon Fan Club ở Vermilion trả cho cô để nhận Pass. Từ đây có thêm đường tàu giữa Saffron và Goldenrod."
+      },
+      {
+        "heading": "4. Chọn trao đổi tùy ý",
+        "text": "Ở Violet đổi Bellsprout lấy Onix. Tại tầng 5 Goldenrod Department Store đổi Drowzee lấy Machop. Ở Olivine đổi Krabby lấy Voltorb, còn tại Blackthorn đổi Dragonair cái lấy Dodrio. Khi Power Plant Kanto hoạt động lại, có thể đổi Dugtrio lấy Magneton. Trao đổi giúp bổ sung hệ cần cho Gym, nhưng Pokémon nhận qua trao đổi có thể không nghe lời nếu vượt cấp huy hiệu cho phép.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "machop",
+            "id": 66,
+            "label": "Machop",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "voltorb",
+            "id": 100,
+            "label": "Voltorb",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dodrio",
+            "id": 85,
+            "label": "Dodrio",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Kiểm các HM cần cho hang hoặc đường sắp tới, thực hiện trao đổi muốn làm rồi chọn nhiệm vụ huyền thoại ở chương 14."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_24"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Săn Pokémon huyền thoại ở Johto và Kanto",
+    "description": "Chọn cuộc gặp muốn thực hiện rồi kiểm phiên bản và điều kiện mở trước khi lên đường.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Chọn cuộc gặp muốn thực hiện rồi kiểm phiên bản và điều kiện mở trước khi lên đường."
+      },
+      {
+        "heading": "1. Tìm Pokémon ở địa điểm còn lại",
+        "text": "Gặp ông lão ở Pewter để lấy chiếc cánh mà cốt truyện phiên bản của bạn chưa trao. Pokémon ở địa điểm thứ hai có cấp 70. Lưu ở phòng hoặc mái tháp trước khi tương tác và mang đủ bóng cùng vật phẩm hồi phục. HeartGold có Silver Wing để gặp Lugia tại Whirl Islands, Latias lang thang và Blue Orb để gặp Kyogre."
+      },
+      {
+        "heading": "2. Theo dấu bộ ba",
+        "text": "Sau Burned Tower, dùng bản đồ Pokégear để theo Raikou và Entei cấp 40. Đi bộ qua ranh giới tuyến gần đó rồi kiểm lại vị trí; dùng Fly thường làm chúng đổi chỗ. Với Suicune, lần lượt đến bắc Cianwood, Route 42 ngoài Mt. Mortar, Vermilion và Route 14. Sau khi Misty trở lại Gym, đấu Suicune cấp 40 cạnh nhà Bill trên Route 25. Suicune chờ ở điểm cuối theo sự kiện."
+      },
+      {
+        "heading": "3. Tìm ở Kanto",
+        "text": "Sau khi nhận Lost Item của Copycat từ Fan Club và gặp Steven khi đi ra, dùng bản đồ theo dõi Pokémon Eon của phiên bản ở Kanto. Khi đủ huy hiệu, tìm Articuno tại Seafoam Islands, Zapdos ngoài Power Plant và Moltres ở Mt. Silver, đều cấp 50. Khi có đủ 16 huy hiệu, dùng Surf và các chiêu đi hang cần thiết để gặp Mewtwo cấp 70 trong Cerulean Cave."
+      },
+      {
+        "heading": "4. Thăm Embedded Tower",
+        "text": "Sau khi thắng Red và nhận starter Kanto từ Oak, gặp Mr. Pokémon lấy orb của phiên bản. Mang Surf và Rock Climb đến Embedded Tower trên Route 47 rồi tiếp cận Pokémon huyền thoại cấp 50. Muốn gặp Rayquaza cấp 50, cho Oak xem cả Kyogre và Groudon bắt trong các bản DS này, đổi lấy con còn thiếu, rồi trở lại với Jade Orb.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "suicune",
+            "id": 245,
+            "label": "Suicune",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "mewtwo",
+            "id": 150,
+            "label": "Mewtwo",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "rayquaza",
+            "id": 384,
+            "label": "Rayquaza",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Kiểm các sự kiện Pokémon lang thang, cánh và orb của phiên bản trước khi đi. Lưu trước cuộc gặp cố định. Frontier và các thử thách lặp lại nằm ở chương 15."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_25",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_26",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_27",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_28",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_29",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_30",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_31",
+      "https://www.serebii.net/heartgoldsoulsilver/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "heartgold",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Battle Frontier và các thử thách hậu truyện",
+    "description": "Thử các thể thức Frontier, kiếm Battle Points và chọn có đấu lại Gym hay League với đội mạnh hơn.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Thử các thể thức Frontier, kiếm Battle Points và chọn có đấu lại Gym hay League với đội mạnh hơn."
+      },
+      {
+        "heading": "1. Đến Frontier",
+        "text": "Sau lần đầu vào Hall of Fame, đi từ Olivine về phía tây qua Route 40 tới Frontier Access. Hồi phục, đọc luật tại quầy rồi mới chọn đội. Nên bắt đầu bằng đội bù điểm yếu cho nhau."
+      },
+      {
+        "heading": "2. Chọn một thể thức",
+        "text": "Tower đấu theo chuỗi trận thông thường. Factory cấp Pokémon thuê và cho đổi giữa các vòng. Hall dùng một Pokémon đấu theo nhóm hệ. Castle yêu cầu quản lý Castle Points để hồi phục hoặc lấy thông tin. Arcade dùng bảng để đổi điều kiện trận đấu. Đấu đơn Tower dùng ba Pokémon bổ trợ nhau. Palmer xuất hiện ở trận 21 và 49. Trong trận đầu, chuẩn bị Băng cho Dragonite, Cỏ cho Milotic và Nước hoặc Cỏ cho Rhyperior."
+      },
+      {
+        "heading": "3. Đổi điểm và chuẩn bị tái đấu",
+        "text": "Dùng BP đổi vật phẩm hoặc TM. Chuẩn bị một Pokémon tấn công chính ổn định, một con khắc chế các đối thủ của nó và một con chịu đòn tốt. Để đấu lại Gym, gặp từng thủ lĩnh ngoài Gym để lấy số, gọi vào thời gian họ rảnh rồi tới Fighting Dojo ở Saffron. Muốn đấu Elite Four mạnh hơn, lấy đủ 16 huy hiệu rồi trở lại Indigo Plateau."
+      },
+      {
+        "heading": "4. Chọn hoạt động nhẹ hơn",
+        "text": "Từ cổng National Park, rẽ vào Pokéathlon Dome và thử các môn phù hợp với chỉ số thi đấu của đội. Từ Cianwood, đi Route 47 và 48 tới Safari Zone khi đường mở. Hoàn thành thử thách đầu của Baoba để mở thêm cách bố trí khu và tìm Pokémon hiếm.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "dragonite",
+            "id": 149,
+            "label": "Dragonite",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "milotic",
+            "id": 350,
+            "label": "Milotic",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "rhyperior",
+            "id": 464,
+            "label": "Rhyperior",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Thử một vòng Frontier và ghi lại thể thức, đội, mục tiêu BP. Có thể trở lại Dojo, League, Safari Zone hoặc Pokéathlon khi muốn thử thách khác."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_30",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_31",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_32",
+      "https://www.serebii.net/heartgoldsoulsilver/battletower.shtml",
+      "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/DS_Pokemon_SoulSilver"
+    ],
+    "verifiedOn": "2026-12-02"
   }
 ]

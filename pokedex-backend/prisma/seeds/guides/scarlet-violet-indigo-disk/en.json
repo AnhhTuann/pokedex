@@ -1,0 +1,124 @@
+[
+  {
+    "gameVersion": "scarlet-violet-indigo-disk",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Exchange student at Blueberry Academy",
+    "description": "Meet Cyrano and open the BB League challenge.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Verify both the base-game credits and The Teal Mask story are complete. Meet Cyrano at your original academy. After arriving at Blueberry Academy, battle Lacey and follow the introduction to the Terarium."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Complete the introductory Terarium lesson and talk to Drayton to learn about the League Club Room and the BB League challenge. Blueberry Quests earn BP, which you spend on Elite Trials and later on club upgrades."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Prepare a team for Double Battles, including options that can protect a vulnerable partner. Keep some Poké Balls for Drayton’s trial, which has a separate team restriction."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
+      "https://www.youtube.com/watch?v=3ODyCFBZSDk",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-indigo-disk",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "The BB League Elite Trials",
+    "description": "Complete four regional trials and defeat the Elite Four in Double Battles.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "In the Savanna Biome, get ingredients from the trainers by battling or trading, and assemble Crispin’s spicy sandwich. In the Canyon Biome, use the temporary flight on Scarlet’s Koraidon or Violet’s Miraidon to pass through Amarys’s rings before time expires."
+      },
+      {
+        "heading": "Main objective",
+        "text": "At Coastal Plaza, answer Lacey’s five Pokémon identification questions. In the Polar Biome, beat Drayton’s three trial opponents using Pokémon you caught yourself in the Terarium. After that trial, you can return to your regular team for Drayton’s own battle."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Prepare for Crispin’s Fire, Amarys’s Steel, Lacey’s Fairy, and Drayton’s Dragon specializations, with coverage for their other types. Confirm all four wins before heading to challenge Kieran."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
+      "https://www.youtube.com/watch?v=3ODyCFBZSDk",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-indigo-disk",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Kieran and the Area Zero Underdepths",
+    "description": "Win the championship and follow Briar to the Legendary Pokémon Terapagos.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Challenge Kieran at Blueberry Academy after clearing all four trials. After winning the Double Battle, meet Briar and join the expedition into Area Zero. Take the Indigo Disk to the Zero Lab and activate the elevator for the Area Zero Underdepths."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Follow the passage down and defeat the Stellar Tera Pokémon that power the barriers. At the bottom, battle Terapagos after Kieran catches it, then prepare for the final fight when its power goes out of control."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Use Terastallization when the encounter allows it to help break the final shield. Catch Terapagos when prompted, then watch the concluding scenes.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 1024,
+            "key": "terapagos",
+            "label": "Terapagos",
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
+      "https://www.youtube.com/watch?v=3ODyCFBZSDk",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-indigo-disk",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Permanent flight, Snacksworth, and post-game projects",
+    "description": "Unlock the permanent upgrades and choose your next Blueberry Academy objectives.",
+    "sections": [
+      {
+        "heading": "Classroom 3-2 and Legendary treats",
+        "text": "After the story, speak to Amarys in the Blueberry Academy classroom to unlock permanent flight for your ride Pokémon. Find Snacksworth at the academy entrance. Complete solo and group Blueberry Quests for his Legendary Pokémon treats, then use the location hints to search in Paldea. Amarys is in Classroom 3-2. For example, Groudon’s treat is in Scarlet’s solo and Violet’s group pools, while Kyogre’s is in Violet’s solo and Scarlet’s group pools."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Snacksworth’s solo and group reward pools vary by game; check the route associated with the version you are playing. Use BP to upgrade Terarium biomes and unlock more encounters, or invite special coaches to the League Club Room."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Once Terapagos is caught and the other prerequisites are met, continue with Mochi Mayhem in Kitakami. The side activities described here are optional for the DLC story clear."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
+      "https://www.youtube.com/watch?v=3ODyCFBZSDk",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-indigo-disk/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

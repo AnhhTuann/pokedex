@@ -1,0 +1,564 @@
+[
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Đến Alola và giải cứu Cosmog",
+    "description": "Ultra Sun mở đầu bằng màn tiền truyện bí ẩn về siêu không gian, rồi vụ rơi máy bay trên Mahalo Trail. Cứu Cosmog (Nebby), đến Hau'oli và chọn hệ khởi đầu.",
+    "sections": [
+      {
+        "heading": "Mở đầu: Trốn thoát qua siêu không gian",
+        "text": "Pokémon Ultra Sun bắt đầu bằng một đoạn tiền truyện khó hiểu: một cô gái trẻ và một Pokémon lơ lửng không rõ lai lịch đang chạy trốn đội vệ sĩ áo trắng trên một hòn đảo tương lai. Bị dồn vào chân tường, Pokémon đó phát ra luồng sức mạnh xé toạc một cánh cổng không gian và đưa cả hai biến mất. Ngay sau đó là logo game hiện lên. Đoạn này báo trước toàn bộ cốt truyện Ultra Sun và Ultra Moon xoay quanh Siêu Không Gian thần bí và Legendary Pokémon Necrozma, nên hãy ghi nhớ hình ảnh này khi chơi."
+      },
+      {
+        "heading": "Vụ rơi máy bay trên Mahalo Trail",
+        "text": "Ba tháng sau cuộc gọi video của Giáo sư Kukui, bạn và mẹ đến Alola bằng máy bay. Chuyến bay bị bọn đảng Team Skull chặn đứng, buộc phải hạ cánh khẩn cấp trên Mahalo Trail thuộc đảo Melemele. Giữa lúc hỗn loạn, một Cosmog tí hon đang bị bọn đảng buôn lậu làm rơi ra và lăn xuống bụi cỏ — nó lập tức gắn bó với bạn. Cứu Pokémon này, biệt danh Nebby, là sợi chỉ đỏ cảm xúc xuyên suốt toàn bộ câu chuyện."
+      },
+      {
+        "heading": "Đến Hau'oli và Iki Town",
+        "text": "Đi theo biển chỉ dẫn về phía tây đến Iki Town, khu định cư đầu tiên của đảo Melemele. Dọc Route 1 bạn sẽ gặp Pokémon hoang dã vùng Alola và những trainer đầu tiên. Hãy nói chuyện với mọi NPC — người dân Alola rất nhiệt tình và thường tặng vật phẩm hoặc gợi ý hữu ích. Từ Route 1 bạn cũng có thể ra bãi biển và bắt đầu hoàn thiện Pokédex sớm."
+      },
+      {
+        "heading": "Chọn Pokémon khởi đầu",
+        "text": "Khi đến Iki Town, Giáo sư Kukui và mẹ bạn sắp xếp ba Pokémon khởi đầu vùng Alola được giao đến nhà: Rowlet (Hệ Cỏ), Litten (Hệ Lửa) và Popplio (Hệ Nước). Hãy chọn con hợp với lối đánh của bạn — mỗi con sẽ tiến hóa thành dạng hoàn chỉnh (Decidueye, Incineroar hoặc Primarina) và có Z-Crystal riêng về sau."
+      },
+      {
+        "heading": "Lên đường làm thử thách đảo",
+        "text": "Trước khi lên đường làm thử thách đảo, hãy chắc chắn Nebby đang ở trong đội hình hoặc PC — cốt truyện coi nó là người đồng hành suốt hành trình. Mua đầy đủ Poké Ball và Potion ở cửa hàng địa phương, rồi xuất phát từ Iki Town về phía Hau'oli City. Thử thách ở Verdant Cavern đang chờ ngay phía bắc thành phố."
+      },
+      {
+        "heading": "Checklist Ultra Sun",
+        "text": "Đã cứu Nebby trên Mahalo Trail; đã chọn Pokémon khởi đầu; đã gặp Giáo sư Kukui; đã đến Iki Town và Hau'oli City. Tùy chọn: bắt vài Pokémon đầu Route 1, nói chuyện với dân địa phương để nhận vật phẩm. Điểm đến tiếp theo: thử thách đầu tiên tại Verdant Cavern và trận Totem của Ilima."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Lễ hội Iki Town, thử thách Verdant Cavern và Totem Gumshoos",
+    "description": "Hala tổ chức lễ hội ở Iki Town để giới thiệu thử thách đảo. Vượt qua thử thách 1 tại Verdant Cavern và đánh bại Totem Gumshoos — Totem độc quyền của Ultra Sun — để nhận Z-Crystal đầu tiên.",
+    "sections": [
+      {
+        "heading": "Lễ hội ở Iki Town",
+        "text": "Kahuna của Hau'oli, Hala, tụ họp dân làng tại Iki Town để tổ chức lễ hội tạ ơn thần hộ vệ của đảo Melemele, Tapu Koko. Trong sự kiện bạn lần đầu hiểu cấu trúc thử thách đảo: mỗi đảo do một đội trưởng và Totem Pokémon của họ bảo vệ, và vượt qua mọi thử thách trên các đảo sẽ mang về tem của từng đội trưởng."
+      },
+      {
+        "heading": "Trận đấu với Muk",
+        "text": "Giữa lễ hội, một con Alolan Muk hoang dã xông vào ăn cắp thức ăn — và dồn Hau vào chân tường. Hãy cùng Hau và dân làng tham chiến để đánh đuổi nó. Trận đấu kịch bản này là bài khởi động tốt cho các trận trainer thật, và thắng nó sẽ mở thử thách đảo chính thức."
+      },
+      {
+        "heading": "Thử thách 1: Verdant Cavern",
+        "text": "Đội trưởng Ilima chờ tại Verdant Cavern, phía bắc bắc Hau'oli City. Thử thách là mê cung các bậc thấp và đường hầm tối đầy dơi và Pokémon hang động; hãy tìm đường lên trên và chú ý các trận trainer tùy chọn dọc đường. Gần đỉnh là trận gặp Totem đầu tiên của bạn."
+      },
+      {
+        "heading": "Totem Gumshoos — bản Ultra Sun",
+        "text": "Totem của Verdant Cavern trong Ultra Sun là Gumshoos cỡ Totem (Ultra Moon dùng Alolan Raticate). Giống mọi Totem Pokémon trong game này, nó có kích thước lớn bất thường và hào quang cam tăng chỉ số. Điểm khác biệt lớn của Ultra Sun và Ultra Moon: Totem giờ yếu trước chiêu Hệ Bọ, Đá và Đấu — thay cho điểm yếu Cỏ/Độc/Điện của bản gốc — nên hãy mang theo các chiêu hệ đó. Đánh bại nó sẽ nhận Normalium Z."
+      },
+      {
+        "heading": "Tem 1 và những gì mở ra",
+        "text": "Sau thử thách, quay lại gặp Hala ở Iki Town để nhận tem của đảo Melemele. Tem này mở Route 3 phía nam Hau'oli City và hệ thống phà đến các đảo khác về sau. Hãy tiếp tục khám phá khu vực Big Wave Beach trên Route 2 để chơi minigame Mantine Surf khi nó mở sau đại thử thách của Hala."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Totem_Pok%C3%A9mon",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Đại thử thách: Kahuna Hala, Ride Pager và Mantine Surf",
+    "description": "Đánh bại Kahuna Hala trên đỉnh Ten Carat Hill để hoàn thành đại thử thách đảo Melemele, nhận Ride Pager và tem thứ hai.",
+    "sections": [
+      {
+        "heading": "Leo Ten Carat Hill",
+        "text": "Với tem 1 trong tay, hãy lên phía bắc Hau'oli City vào Route 2 và đi theo con đường lên Ten Carat Hill — con đường núi dốc đứng có các học trò của đội trưởng canh giữ. Đỉnh núi là đấu trường đại thử thách của Kahuna Hala, nơi ông kiểm tra sự sẵn sàng của bạn cho các đảo phía trước. Hãy hồi đầy máu trước khi leo; dọc đường có nhiều trận trainer."
+      },
+      {
+        "heading": "Trận: Kahuna Hala",
+        "text": "Hala mang đội hình mạnh với trụ cột là Alolan Raichu đặc trưng, và trong Ultra Sun/Ultra Moon các trận cốt truyện cũng có thể áp dụng chỉ số cường hóa kiểu Totem. Hãy lên cấp starter và vài đồng đội lên khoảng giữa teen đến đầu hai mươi trước khi thách đấu. Mang theo Potion và đừng ngại dùng Revive — Hala đánh rất đau nhưng vẫn thắng được nếu khắc hệ."
+      },
+      {
+        "heading": "Phần thưởng: Ride Pager",
+        "text": "Thắng đại thử thách mang về tem đảo Melemele và, quan trọng nhất, Ride Pager từ Hala. Ride Pager (mở bằng nút Y) cho phép gọi Pokémon cưỡi như Tauros Charge để chạy nhanh trên đất liền và Lapras Paddle để lướt sóng — thay thế hoàn toàn hệ HM cũ. Bạn cũng nhận Fightium Z."
+      },
+      {
+        "heading": "Tem 2 và Mantine Surf",
+        "text": "Nhận tem 2 từ Hala để hoàn tất đảo Melemele. Khoảng thời gian này Hau gợi ý thử Mantine Surf ở Big Wave Beach: minigame lướt sóng trên lưng Mantine giữa các đảo, né Tentacool, Sharpedo, Wailmer và Wailord, kết hợp các pha nhào lộn để ghi điểm cao. Bốn sân (Normal, Super, Hyper, Master) xuất phát từ bốn bãi biển các đảo, và đứng đầu cả bốn sẽ nhận Pikachu biết lướt sóng đặc biệt."
+      },
+      {
+        "heading": "Sang đảo Akala",
+        "text": "Với đủ hai tem Melemele, thử thách đảo chuyển sang Akala. Đi phà từ bến Melemele (hoặc Mantine Surf khi đã mở) đến Heahea Beach ở bờ đông đảo Akala. Thử thách Brooklet Hill của Lana và loạt tem tiếp theo đang chờ bạn."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Mantine_Surf",
+      "https://www.serebii.net/ultrasunultramoon/pokeride.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Đảo Akala: Brooklet Hill và Totem Araquanid",
+    "description": "Đến Heahea City, khám phá Paniola Town và trang trại, rồi vượt qua thử thách Brooklet Hill của Lana trước Totem Araquanid để nhận tem 3.",
+    "sections": [
+      {
+        "heading": "Heahea Beach và Heahea City",
+        "text": "Đến đảo Akala bạn sẽ cập bến tại Heahea Beach, một thị trấn nghỉ dưỡng sầm uất có trung tâm thương mại, khách sạn và tòa nhà Game Freak nơi một NPC cho phép đổi cách điều khiển Mantine Surf giữa phím Circle Pad và con quay hồi chuyển. Mua đầy đủ TM và Vitamin ở đây — cửa hàng Royal Avenue sẽ mở về sau."
+      },
+      {
+        "heading": "Paniola Town và trang trại",
+        "text": "Đi về phía tây qua Route 4 (coi chừng các Totem canh giữ khu vực ẩn và các bí mật tùy chọn) đến Paniola Town — ngôi làng nông nghiệp. Paniola Ranch là trung tâm quan trọng: bạn có thể gửi Pokémon về đây để lên cấp và tăng gắn kết, và nói chuyện với Mallow sẽ mở Stoutland Search — Pokémon cưỡi giúp phát hiện vật phẩm ẩn khi đi bộ."
+      },
+      {
+        "heading": "Thử thách 2: Brooklet Hill",
+        "text": "Đội trưởng Lana chờ tại Brooklet Hill, vùng bãi bùn triều ở phía nam Paniola. Thử thách yêu cầu Lapras Paddle — Lana cho bạn mượn sau khi bạn điều tra tiếng nước vỗ ở bãi nông. Câu đố gồm tìm bốn linh hồn ẩn dưới nước; hãy lướt tới từng điểm và tương tác để xua đuổi, rồi leo lên đỉnh."
+      },
+      {
+        "heading": "Totem Araquanid",
+        "text": "Trên đỉnh Brooklet Hill, Totem của Lana là Araquanid — một trong những loài được đổi riêng cho Ultra Sun và Ultra Moon (bản gốc dùng Wishiwashi). Nó gọi đồng minh Dewpider và Masquerain. Nhớ quy tắc điểm yếu mới: chiêu Hệ Bọ, Đá và Đấu đánh siêu hiệu quả lên Totem. Thắng trận nhận Waterium Z."
+      },
+      {
+        "heading": "Tem 3 và bước tiếp theo",
+        "text": "Báo cáo với Lana để nhận tem đầu tiên của đảo Akala, rồi đến Heahea City nhận tem chính thức. Các thử thách tiếp theo đưa bạn đến Wela Volcano Park (Lửa) và Lush Jungle (Cỏ) trong nội địa đảo, đi qua Dividing Peak Tunnel hoặc Route 5."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Ride",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Thử thách Lửa và Cỏ: Wela Volcano và Lush Jungle",
+    "description": "Vượt qua thử thách Wela Volcano Park của Kiawe trước Totem Marowak và thử thách Lush Jungle của Mallow trước Totem Lurantis, cùng hóa thạch và Route 9.",
+    "sections": [
+      {
+        "heading": "Thử thách 3: Wela Volcano Park",
+        "text": "Đội trưởng Kiawe chờ ở vùng đất núi lửa Wela Volcano Park, đến được qua Dividing Peak Tunnel từ Route 6 hoặc phía bắc Route 5. Công viên là mê cung miệng phun hơi, dung nham và đường leo núi với nhiều trainer Hệ Lửa canh giữ. Bạn sẽ cần Charizard Glide để vượt qua các khe hở — nó mở khóa qua tiến trình Ride Pokémon trong giai đoạn này."
+      },
+      {
+        "heading": "Totem Marowak",
+        "text": "Totem của Wela Volcano là Alolan Marowak với đồng minh Salazzle — lưu ý Ultra Sun và Ultra Moon đã đổi một số loài Totem và đồng minh so với bản gốc. Hãy dùng quy tắc điểm yếu Bọ/Đá/Đấu. Qua thử thách nhận Firium Z."
+      },
+      {
+        "heading": "Route 8 và Fossil Restoration Center",
+        "text": "Phía nam Wela Volcano, Route 8 uốn lượn qua khu hóa thạch đến Fossil Restoration Center, nơi bạn có thể phục hồi hóa thạch đúng phiên bản (Helix hoặc Dome — dòng hóa thạch còn lại độc quyền của phiên bản kia). Pokémon được phục hồi sẽ vào đội và là trợ thủ mạnh về cuối game."
+      },
+      {
+        "heading": "Thử thách 4: Lush Jungle",
+        "text": "Đội trưởng Mallow chủ trì Lush Jungle ở phía nam xa xôi — mê cung rừng rậm với nhiều đường quanh co, đi qua Diglett's Tunnel hoặc đường phía nam. Thử thách đòi hỏi tìm vị trí đấu trường qua các lối mòn và đối mặt Pokémon hoang Cỏ/Hệ Bọ. Totem của Mallow là Lurantis (lại là loài đổi riêng USUM), với đồng minh Kecleon và Comfey."
+      },
+      {
+        "heading": "Tem 4 và Route 9",
+        "text": "Nhận tem 4 từ Mallow, rồi tiến về phía bắc Akala qua Route 9 — nơi có Dimensional Research Lab và đường tắt Diglett's Tunnel quay lại rừng. Đại thử thách Akala tại Ruins of Life và trận Kahuna Olivia tiếp theo."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_10",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Konikoni City, Ruins of Life và đại thử thách Olivia",
+    "description": "Khám phá Konikoni City và Memorial Hill, vượt qua đại thử thách Ruins of Life của Olivia, rồi đến Aether Paradise nơi cốt truyện rẽ sang hướng tối.",
+    "sections": [
+      {
+        "heading": "Konikoni City và Route 9",
+        "text": "Sau các thử thách nội địa, đi theo Route 9 đến Konikoni City — đô thị lớn nhất đảo Akala với trung tâm thương mại, sòng bạc và Battle Royal Dome, đấu trường tùy chọn để chiến đấu lấy BP và phần thưởng bất cứ lúc nào. Memorial Hill gần đó có nhiều cảnh cốt truyện và NPC tùy chọn quan trọng."
+      },
+      {
+        "heading": "Akala Outskirts và Ruins of Life",
+        "text": "Phía nam Konikoni City, Akala Outskirts dẫn đến Ruins of Life — đấu trường đá cổ nơi Kahuna Olivia tổ chức đại thử thách. Đường vào có hoạt động của Team Skull và Pokémon hoang mạnh — hãy lên cấp trước. Bản thân phế tích là chiến trường mở rộng lớn."
+      },
+      {
+        "heading": "Trận: Kahuna Olivia",
+        "text": "Đội hình Olivia gồm các dạng Alola mạnh và chiêu khắc chế đa dạng nhằm thử thách sự cân bằng đội hình của bạn. Trong Ultra Sun/Ultra Moon, các trận cốt truyện cũng có thể áp dụng chỉ số kiểu Totem, nên hãy đến với đội đa dạng hệ. Thắng trận nhận tem đảo Akala và Rockium Z."
+      },
+      {
+        "heading": "Tiếp xúc đầu tiên với Aether Paradise",
+        "text": "Sau đại thử thách, một vụ náo động thu hút sự chú ý đến Aether Paradise — khu nghỉ dưỡng trên đảo của Aether Foundation nhìn thấy từ xa. Bạn và Lillie đi thuyền đến đó và chứng kiến hoạt động của Foundation, gồm cả những giao dịch liên quan đến Cosmog bí ẩn. Chuyến đi này mở đường cho cốt truyện Nebby thống trị nửa sau game."
+      },
+      {
+        "heading": "Tem 5 và đảo tiếp theo",
+        "text": "Với tem của Olivia, đảo Akala hoàn tất. Thử thách đảo chuyển sang Ula'ula — đến bằng các tuyến phà hoặc các sân Mantine Surf khi đã mở. Thử thách đài quan sát Mount Hokulani của Sophocles và thử thách Thrifty Megamart của Acerola đang chờ."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_12",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Đảo Ula'ula: Malie City và thử thách Mount Hokulani",
+    "description": "Khám phá thư viện và vườn Malie City, vượt qua thử thách Mount Hokulani Observatory của Sophocles trước Totem Togedemaru, và nhận tem 6.",
+    "sections": [
+      {
+        "heading": "Malie City và Malie Library",
+        "text": "Đến đảo Ula'ula bạn sẽ tới Malie City, nơi có Malie Library — một trong những tòa nhà quan trọng nhất vùng. Bên trong, câu đố của Đội trưởng Machop yêu cầu giúp anh ấy lên tầng trên; giải được là nội dung tùy chọn nhưng cho phần thưởng và lore hữu ích. Malie Garden phía sau thành phố có thêm các trận tùy chọn."
+      },
+      {
+        "heading": "Outer Cape và Route 10",
+        "text": "Phía tây Malie City, Outer Cape dẫn vào Route 10 — tuyến đường vách núi lửa với trainer mạnh. Một phòng gym Kanto trên mũi đất mang đến trận đấu phong cách cổ điển để vui và nhận BP. Hãy giữ chỉ số — Pokémon hoang Ula'ula đánh mạnh hơn rõ rệt so với Akala."
+      },
+      {
+        "heading": "Thử thách 5: Mount Hokulani Observatory",
+        "text": "Đội trưởng Sophocles tổ chức thử thách tại Mount Hokulani Observatory — trạm nghiên cứu trên cao đến được bằng cáp treo hoặc leo Route 11. Câu đố đài quan sát gồm xoay kính thiên văn và biểu đồ sao để căn chỉnh quan sát — minigame nhiều bước đòi hỏi đọc kỹ manh mối."
+      },
+      {
+        "heading": "Totem Togedemaru",
+        "text": "Totem của Sophocles là Togedemaru với đồng minh Skarmory và Dedenne — một trong những loài được đổi riêng cho Ultra Sun và Ultra Moon (bản gốc dùng Totem khác). Hệ Điện/Thép của Togedemaru tạo matchup khó; quy tắc điểm yếu Bọ/Đá/Đấu vẫn áp dụng cho chỉ số cường hóa Totem. Thử thách thưởng Electrium Z, và Molayne tặng Steelium Z gần đó."
+      },
+      {
+        "heading": "Tem 6 và Blush Mountain",
+        "text": "Báo cáo với Sophocles và nhận tem 6, rồi đi về phía nam qua Route 12 đến Blush Mountain và Geothermal Power Plant — địa điểm cốt truyện lớn nơi hoạt động của Aether Foundation giao thoa với Team Skull."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_16",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Blush Mountain, Ula'ula Beach và thử thách Totem Mimikyu",
+    "description": "Vượt qua Geothermal Power Plant, đến Ula'ula Beach và Tapu Village, rồi vượt qua thử thách Thrifty Megamart của Acerola trước Totem Mimikyu.",
+    "sections": [
+      {
+        "heading": "Geothermal Power Plant",
+        "text": "Geothermal Power Plant trên Blush Mountain là mê cung đường hầm hơi nước và máy móc công nghiệp — một trong những dungeon lớn nhất game. Nó chứa các beat cốt truyện quan trọng và vật phẩm hiếm, và mê cung đòi hỏi khám phá. Hãy mang Pokémon biết Dig hoặc chuẩn bị Escape Rope; các hành lang vòng rất dễ lạc."
+      },
+      {
+        "heading": "Ula'ula Beach và Route 13",
+        "text": "Phía nam nhà máy điện, Ula'ula Beach mở ra Route 13 — tuyến bờ biển đẹp dẫn đến Tapu Village, khu định cư của thần hộ vệ Ula'ula là Tapu Lele. Khu bãi biển cũng có điểm khởi hành cho một sân Mantine Surf khi đã mở."
+      },
+      {
+        "heading": "Tapu Village",
+        "text": "Tapu Village là khu định cư yên tĩnh nơi bạn có thể trao đổi Totem Sticker với một NPC — vật phẩm sưu tầm nhận từ đánh bại Totem Pokémon và giấu khắp các đảo. Gom đủ sticker sẽ cho phép Samson Oak ở Heahea Beach tặng Pokémon cỡ Totem (riêng cho phiên bản: Ultra Sun có Gumshoos, Marowak, Lurantis, Vikavolt và Mimikyu ở các mốc khác nhau)."
+      },
+      {
+        "heading": "Thử thách 6: Thrifty Megamart",
+        "text": "Thử thách của đội trưởng Acerola diễn ra trong Thrifty Megamart bỏ hoang trên Royal Avenue ở Heahea City — quay lại đó khi được chỉ dẫn. Siêu thị là mê cung sương mù tối tăm nơi Pokémon Hệ Ma hoang dã lang thang tự do. Câu đố gồm tìm ba manh mối giấu trong các gian hàng."
+      },
+      {
+        "heading": "Totem Mimikyu",
+        "text": "Totem của Acerola là Mimikyu với đồng minh Banette và Jellicent — một trong số ít Totem không đổi so với bản gốc, nhưng giờ chịu quy tắc điểm yếu USUM. Khả năng Disguise của Mimikyu chặn trạng thái và đòn đầu tiên, nên hãy mang chiêu Hệ Đấu. Thử thách thưởng Ghostium Z."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_18",
+      "https://pokemondb.net/ultra-sun-ultra-moon/totems"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Đột kích Po Town: Shady House của Team Skull và trận Guzma",
+    "description": "Team Skull chiếm siêu thị bỏ hoang ở Po Town. Đánh xuyên cứ điểm và đánh bại trùm Guzma để đẩy cốt truyện tiến về đảo Poni.",
+    "sections": [
+      {
+        "heading": "Cứ điểm của Team Skull",
+        "text": "Trên đường sang đảo Poni, tin tình báo cho biết Team Skull đã chiếm tòa nhà thương mại bỏ hoang ở Po Town và biến nó thành căn cứ kiên cố. Cốt truyện cử bạn xông vào tòa nhà đối đầu trực tiếp — hãy chuẩn bị một chuỗi dài trận grunt và các chiêu khắc chế hệ từ đội hình chủ đề của bọn đảng."
+      },
+      {
+        "heading": "Trận: Guzma",
+        "text": "Guzma là một trong những đối thủ mạnh nhất ngoài champion của Ultra Sun và Ultra Moon, mang đội hình cực kỳ mạnh, cân bằng và trừng phạt đội hình thiếu cấp hoặc đơn hệ. Hãy vào trận ở khoảng level 45 trở lên với đội sáu Pokémon cân bằng, đầy đủ Full Restore và Z-Crystal tốt nhất sẵn sàng. Đây là trận cốt truyện bắt buộc mạnh nhất trước Elite Four."
+      },
+      {
+        "heading": "Hệ quả cốt truyện",
+        "text": "Đánh bại Guzma đẩy cuộc điều tra về Aether Foundation và số phận của Nebby. Sự tham gia của Team Skull gắn trực tiếp với bí ẩn siêu không gian, và chiến thắng này mở đường đến đại thử thách của Kahuna Nanu cùng các sự kiện cao trào trên đảo Poni."
+      },
+      {
+        "heading": "Những gì mở ra tiếp theo",
+        "text": "Sau khi cứ điểm sụp đổ, đường đã thông đến đại thử thách Kahuna Nanu ở Ula'ula Beach và rồi đảo cuối cùng, Poni. Hãy tích trữ Rare Candy và Vitamin trước khi bước vào khu vực hoang dã khó nhất game."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_20",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Đại thử thách: Kahuna Nanu và sự cố Aether Paradise",
+    "description": "Đánh bại Kahuna Nanu để hoàn thành đại thử thách đảo Ula'ula, rồi chứng kiến Lusamine dùng Nebby xé toạc Siêu Không Gian tại Aether Paradise.",
+    "sections": [
+      {
+        "heading": "Đại thử thách của Nanu",
+        "text": "Kahuna Nanu, chuyên gia hệ Bóng tối của đảo Ula'ula, tổ chức đại thử thách tại Ula'ula Beach. Đội hình của bà nghiêng về Pokémon hệ Bóng và chiến thuật kéo dài trận đấu nhằm hãm hại đội hình thiếu chuẩn bị. Đây là trận khoảng giữa level 40 — hãy mang đội mạnh nhất, hồi đầy máu trước và khai thác chiêu hệ Đấu và Tiên."
+      },
+      {
+        "heading": "Tem Ula'ula",
+        "text": "Chiến thắng mang về tem đảo Ula'ula và Z-Crystal đặc trưng của nó. Với tem của ba đảo đã có, chỉ còn đảo Poni — đảo hoang dã và nguy hiểm nhất, nơi chứa các thử thách cuối cùng của game."
+      },
+      {
+        "heading": "Sự cố tại Aether Paradise",
+        "text": "Cốt truyện lên đến cao trào tại Aether Paradise: Lusamine tiết lộ kế hoạch khai thác năng lượng Siêu Không Gian, và trong bước ngoặt gây sốc bà dùng Nebby — Cosmog bạn đã cứu trên Mahalo Trail — để xé toạc một Siêu Không Gian và bước qua, với Guzma truy đuổi phía sau. Cánh cổng khép lại sau lưng họ. Hành động này thả Siêu Không Gian tràn ngập Alola và dựng nên toàn bộ cốt truyện Necrozma."
+      },
+      {
+        "heading": "Những gì mở ra tiếp theo",
+        "text": "Với Lusamine biến mất và siêu không gian mở khắp nơi, đảo thử thách cuối cùng — Poni — trở thành điểm đến. Đi phà hoặc lướt Mantine đến Seafolk Village và chuẩn bị cho các thử thách khó nhất cùng những beat cốt truyện quan trọng nhất của game."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_21",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Đảo Poni: Blacephalon, Sun Flute và Kahuna Hapu",
+    "description": "Đến Seafolk Village, chứng kiến chiến dịch săn Blacephalon của Ultra Recon Squad, tìm Sun Flute, và đánh bại Kahuna Hapu trên Ancient Poni Path.",
+    "sections": [
+      {
+        "heading": "Đến đảo Poni",
+        "text": "Đi phà từ bến Hau'oli (hoặc lướt Mantine giữa các bãi biển khi đã mở) đến Seafolk Village trên đảo Poni — hòn đảo hoang dã và hẻo lánh nhất Alola, không có phòng gym truyền thống mà thay bằng thử thách đảo mang tính tự nhiên. Thần hộ vệ của đảo là Tapu Fini. Pokémon hoang nơi đây thuộc nhóm mạnh nhất vùng."
+      },
+      {
+        "heading": "Chiến dịch săn Blacephalon",
+        "text": "Tại Poni Grove, bạn và Hau đến hỗ trợ Ultra Recon Squad bắt Blacephalon — một Ultra Beast độc quyền của Ultra Sun. Họ cho bạn mượn Beast Ball và dẫn bạn qua cuộc chạm trán: Blacephalon phá vỡ Siêu Không Gian và chiến đấu với nhóm trước khi bị khuất phục. Bạn không giữ được con này, nhưng cảnh tượng cho thấy mối đe dọa siêu không gian thúc đẩy cốt truyện."
+      },
+      {
+        "heading": "Ancient Poni Path và Sun Flute",
+        "text": "Từ Seafolk Village, Ancient Poni Path dẫn vào nội địa đảo — con đường đổ nát qua rừng rậm với Pokémon hoang và trainer mạnh. Dọc đường bạn nhận được Sun Flute, một trong hai nhạc cụ cần cho nghi lễ tế đàn. Địa điểm đại thử thách của Kahuna Hapu nằm trên con đường này."
+      },
+      {
+        "heading": "Trận: Kahuna Hapu",
+        "text": "Đội hình Hapu thiên về hệ Rồng, với đối thủ cấp cao và đòn vật lý mạnh. Chiêu hệ Băng đánh siêu hiệu quả lên Rồng của ông, và chỉ số kiểu Totem cũng áp dụng ở đây. Thắng trận nhận tem đảo Poni và Groundium Z, nâng giới hạn nghe lời của Pokémon."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Xác nhận bạn đã có Sun Flute, đã thắng Hapu, và đội hình đủ mạnh cho thử thách tự nhiên phía trước. Totem Kommo-o ở Vast Poni Canyon và thử thách Rồng tùy chọn tiếp theo, rồi đến nghi lễ tại Altar of the Sunne."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_21",
+      "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Vast Poni Canyon: Totem Kommo-o và thử thách Rồng",
+    "description": "Vượt qua thử thách cuối đảo Poni trên đỉnh Vast Poni Canyon trước Totem Kommo-o, tùy chọn thắng thử thách Rồng, và đến Altar of the Sunne.",
+    "sections": [
+      {
+        "heading": "Thử thách tự nhiên",
+        "text": "Ở đầu phía bắc Vast Poni Canyon là địa điểm thử thách của đảo Poni — thử thách tự nhiên không có đội trưởng, được cho là thử thách đầu tiên từng tổ chức ở Alola. Bản thân hẻm núi là màn trình diễn ấn tượng của thác nước, phế tích cổ và những trận Pokémon hoang mạnh nhất vùng. Hãy mang đội đầy đủ máu, cấp cao."
+      },
+      {
+        "heading": "Totem Kommo-o",
+        "text": "Khi bạn chạm vào tinh thể, Totem Kommo-o tấn công — Totem hệ Rồng/Đấu với hào quang cường hóa chỉ số và đồng minh Scizor cùng Noivern. Kommo-o hệ Rồng kháng nhiều chiêu phổ biến, nên hãy nghiêng về chiêu hệ Băng và Tiên, và nhớ quy tắc điểm yếu Bọ/Đá/Đấu của Totem. Đây là trận Totem khó nhất game."
+      },
+      {
+        "heading": "Dragonium Z và thử thách đảo",
+        "text": "Đánh bại Totem Kommo-o hoàn thành toàn bộ thử thách đảo của Alola và trao Dragonium Z — một trong những Z-Crystal mạnh nhất game. Với mọi tem đã thu thập, cốt truyện dẫn bạn đến Altar of the Sunne trên đỉnh hẻm núi để làm nghi lễ thổi sáo."
+      },
+      {
+        "heading": "Thử thách Rồng tùy chọn",
+        "text": "Bên cạnh thử thách chính, thử thách Rồng tùy chọn đưa bạn qua chuỗi trainer hệ Rồng kết thúc bằng trận đấu với một Pokémon Rồng quyền lực. Qua nó sẽ nhận phần thưởng đi kèm Dragonium Z — đáng làm trước chung kết nếu đội hình chịu được."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Trước chung kết: hồi đầy máu toàn đội, tích trữ Revive và Max Potion, và chắc chắn Nebby đang ở đội hình hoặc kho — cốt truyện phụ thuộc vào nó. Nghi lễ Altar of the Sunne, sự xuất hiện của Necrozma và trận Siêu Không Gian đều diễn ra tiếp theo."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_24",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_25",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Altar of the Sunne: Solgaleo, Necrozma và Ultra Necrozma",
+    "description": "Thổi Sun Flute tại Altar of the Sunne, tiến hóa Nebby thành Solgaleo, sống sót qua hợp thể Necrozma, và đánh bại Ultra Necrozma trong Ultra Megalopolis.",
+    "sections": [
+      {
+        "heading": "Nghi lễ thổi sáo",
+        "text": "Tại Altar of the Sunne — tương đương Altar of the Moone của Ultra Moon — bạn và Lillie cùng thổi sáo (Sun Flute trong phiên bản này). Một chùm sáng bắn ra từ tế đàn, và Nebby bị hút vào, tiến hóa thành Solgaleo ngay trước mắt hai người. Đây là cảnh cutscene hoành tráng nhất game."
+      },
+      {
+        "heading": "Hợp thể Necrozma",
+        "text": "Chưa kịp phản ứng, một Siêu Không Gian xé toạc trên tế đàn. Lusamine và Guzma rơi ra, tiếp theo là Necrozma — Legendary lơ lửng hút ánh sáng. Necrozma lập tức tấn công Nebby, đánh bại nó, và cưỡng ép hợp thể với sức mạnh Solgaleo, tạo ra Dusk Mane Necrozma (Hệ Siêu/Linh). Bạn phải chiến đấu với nó; thua không ngăn được nó, nhưng thắng sẽ trì hoãn nó trốn thoát."
+      },
+      {
+        "heading": "Chuyến đi đến Ultra Megalopolis",
+        "text": "Ánh sáng Alola cạn dần và Siêu Không Gian mở khắp nơi, Ultra Recon Squad cho bạn mượn Solgaleo của họ — đối lập với Lunala của Ultra Moon. Bạn cưỡi xuyên cánh cổng vào Siêu Không Gian, điều hướng các cổng xoáy để đến Ultra Megalopolis, quê hương của đội trinh sát."
+      },
+      {
+        "heading": "Megalo Tower: Ultra Necrozma",
+        "text": "Trên đỉnh Megalo Tower ở Ultra Megalopolis, Necrozma trải qua Ultra Burst — biến hình được bơm đầy Z-Power và tăng toàn bộ chỉ số. Đây là trùm cuối thật sự của game: một con rồng ánh sáng thuần túy với sức mạnh áp đảo. Đánh bại nó và ánh sáng sẽ trở lại Alola."
+      },
+      {
+        "heading": "Hệ quả: Bắt Solgaleo và Necrozma",
+        "text": "Sau trận chiến, Necrozma tách hợp thể và biến mất — nhưng có thể tìm thấy nó sau tại Mount Lanakila trên Victory Road. Solgaleo có thể bắt ở Mahalo Trail sau khi đánh bại Elite Four, khi Gladion tiết lộ Lillie đã đến đó. Cả hai đều cần thiết cho hệ thống hợp thể N-Solarizer hậu game."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_25",
+      "https://bulbapedia.bulbagarden.net/wiki/Necrozma_(game)",
+      "https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Pokémon League Alola và đăng quang Champion",
+    "description": "Thách đấu bốn Kahuna đảo và Elite Four tại Pokémon League trên Mount Lanakila, rồi đánh bại Champion Lusamine để trở thành người cai trị mới của Alola.",
+    "sections": [
+      {
+        "heading": "Điều kiện dự League",
+        "text": "Để thách đấu Pokémon League, bạn phải thu thập đủ các tem đảo bằng cách hoàn thành đại thử thách của từng đảo. League nằm trên Mount Lanakila — đỉnh cao nhất Alola, đến được qua Victory Road sau khi kết thúc cốt truyện chính. Hãy lên cấp đội vào khoảng cuối level 40 đến 50 trước khi thử."
+      },
+      {
+        "heading": "Trận các Kahuna đảo",
+        "text": "Vòng đầu đưa bạn đối đầu lần lượt cả bốn Kahuna đảo: Hala, Olivia, Nanu và Hapu. Mỗi người mang Pokémon chủ lực đặc trưng của mình cùng đội hình đầy đủ. Đây là tái đấu với đội mạnh hơn lần gặp đầu — hãy xem như khởi động cho Elite Four."
+      },
+      {
+        "heading": "Elite Four",
+        "text": "Sau các Kahuna, Elite Four chờ đợi: Acerola, Kiawe, Mallow và Sophocles — bốn Đội trưởng đã tổ chức các thử thách đảo. Mỗi người mang đội hình theo hệ của thử thách mình. Độ khó tổng hợp ngang Elite Four các game gốc; hãy tích trữ vật phẩm hồi phục và cân nhắc dùng mạnh Z-Crystal."
+      },
+      {
+        "heading": "Champion Lusamine",
+        "text": "Trận cuối là đối đầu Lusamine — cựu champion của Alola và giám đốc Aether Foundation. Đội hình của bà là màn trình diễn Pokémon mạnh nhất game, gồm cả các bán huyền thoại. Đây là trận trainer khó nhất game; hãy đến với đội cân bằng, đủ cấp và mọi Z-Crystal đã nạp."
+      },
+      {
+        "heading": "Trở thành Champion",
+        "text": "Đánh bại Lusamine sẽ đăng quang bạn làm Champion mới của Alola. Credit chạy, nhưng phiêu lưu vẫn tiếp tục: nội dung hậu game mở ra gồm Battle Tree, Siêu Không Gian, việc bắt Solgaleo/Necrozma, các nhiệm vụ của các thần hộ vệ, và Episode RR của Team Rainbow Rocket."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_26",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_27",
+      "https://www.serebii.net/ultrasunultramoon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Hậu game: Guardians of Alola, Siêu Không Gian và Solgaleo/Necrozma",
+    "description": "Sau khi đăng quang Champion, bắt Solgaleo và Necrozma, làm các nhiệm vụ Ruins of Alola, và săn Ultra Beast qua siêu không gian.",
+    "sections": [
+      {
+        "heading": "Bắt Solgaleo",
+        "text": "Sau khi đánh bại Elite Four, Gladion tiết lộ Lillie đã đến Mahalo Trail — cùng bãi biển nơi bạn cứu Nebby. Tại đó bạn có thể chiến đấu và bắt Solgaleo. Nó cần thiết để tạo Dusk Mane Necrozma bằng N-Solarizer về sau."
+      },
+      {
+        "heading": "Bắt Necrozma",
+        "text": "Necrozma ẩn trong hang động gần Mount Lanakila trên Victory Road — tìm tảng đá phủ băng có lỗ dẫn vào buồng nơi Necrozma chờ. Bắt được nó cho phép hợp thể với Solgaleo qua N-Solarizer (Giáo sư Colress tặng) để tạo dạng đặc trưng của Ultra Sun: Dusk Mane Necrozma (Hệ Siêu/Linh). Ultra Moon dùng Dawn Wings Necrozma (Hệ Siêu/Ma) với Lunala."
+      },
+      {
+        "heading": "Guardians of Alola",
+        "text": "Bốn nhiệm vụ thần hộ vệ tùy chọn chờ tại Ruins of Alola: Ruins of Conflict (tàn dư Team Skull), Ruins of Abundance (tái đấu Totem nơi bạn đặt Z-Crystal cho người thử sau), Ruins of Life (mạch Siêu Không Gian/Necrozma) và Ruins of Hope (liên hệ Ultra Beast). Mỗi nhiệm vụ thưởng vật phẩm hiếm và hoàn thiện cốt truyện thần hộ vệ Alola."
+      },
+      {
+        "heading": "Siêu Không Gian và Ultra Beast",
+        "text": "Khi cốt truyện kết thúc, Siêu Không Gian mở tự do khắp Alola — cổng cố định tại Precinct Seafolk Village cùng các điểm xuất hiện xoay vòng. Đi vào sẽ đưa bạn đến Ultra Space, nơi cưỡi Solgaleo qua các cổng xoáy để săn Ultra Beast. Ultra Beast độc quyền Ultra Sun gồm Buzzwole, Kartana và Blacephalon; UB chung gồm Nihilego, Poipole/Naganadel, Xurkitree và Guzzlord."
+      },
+      {
+        "heading": "Dạng Rotom tại tế đàn",
+        "text": "Altar of the Sunne có thêm chức năng hậu game: thao tác núm xoay cho phép cấu hình lại Rotom thành các dạng thiết bị (Heat, Wash, Frost, Fan, Mow). Đây là cách duy nhất để có đủ mọi dạng Rotom trong Ultra Sun và Ultra Moon."
+      },
+      {
+        "heading": "Battle Tree",
+        "text": "Ở cuối Poni Gauntlet, Battle Tree gồm các cơ sở như Battle Factory, Battle Arcade, Battle Maison, Battle Palace và Battle Tower. Chuỗi thắng liên tiếp đổi lấy BP để mua vật phẩm độc quyền — gồm cả các Mega Stone từng chỉ có qua sự kiện. Đánh bại Red hoặc Blue ở lối vào để mở các cơ sở, và đạt chuỗi 20 trận ở chế độ đơn hoặc đôi để nhận bộ Mega Stone Kanto."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_29",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_32",
+      "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "ultra-sun",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Tài liệu hậu game: Episode RR, thử thách Eevee và cơ chế game",
+    "description": "Chương tham khảo về Episode RR của Team Rainbow Rocket, tám trainer Eevee để nhận Eevium Z, và các cơ chế đặc trưng của Ultra Sun.",
+    "sections": [
+      {
+        "heading": "Episode RR: Team Rainbow Rocket",
+        "text": "Sau khi đăng quang Champion và hoàn thành nhiệm vụ Ultra Beast, Sophocles báo cho bạn biết Team Rainbow Rocket đã chiếm Festival Plaza và Aether Paradise. Tập hậu game này gồm các trận grunt, rồi trận đôi với Faba, và cuối cùng là lực lượng hợp nhất của các thủ lĩnh Team Rocket từ các game trước — Archie, Maxie, Cyrus, Lysandre và Ghetsis — được triệu hồi từ các thế giới song song."
+      },
+      {
+        "heading": "Thử thách tám trainer Eevee",
+        "text": "Là Champion, đến Thrifty Megamart trên Royal Avenue và nói chuyện với Kagetora sau quầy. Ông thách bạn đi tìm và đánh bại tám trainer khắp Alola, mỗi người dùng một tiến hóa Eevee khác nhau — Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon và Sylveon. Đánh bại cả tám mở trận của chính Kagetora với Eevee, và thắng sẽ nhận Eevium Z."
+      },
+      {
+        "heading": "Z-Power và Z-Move",
+        "text": "Z-Move là cơ chế chiến đấu đặc trưng của Ultra Sun và Ultra Moon: một lần mỗi trận, Pokémon cầm Z-Crystal có thể tung Z-Move siêu mạnh. Z-Crystal hệ (Normalium, Firium, Waterium,...) nhận từ thử thách và kahuna; Z-Crystal riêng của Pokémon như Pikanium Z, Decidium Z và Eevium Z là phần thưởng ẩn. Z-Crystal độc quyền của Solgaleo là Solganium Z, mở Searing Sunraze Smash."
+      },
+      {
+        "heading": "Tóm tắt Poké Ride và Mantine Surf",
+        "text": "Ride Pager thay thế HM: Tauros Charge để chạy nhanh và phá đá, Stoutland Search tìm vật phẩm ẩn, Lapras Paddle lướt sóng và câu cá, Charizard Glide vượt khe hở trên không, Sharpedo Jet phá khối nước, và Ride Sharpedo đi biển nhanh. Mantine Surf là minigame lướt sóng mở sau đại thử thách của Hala — bốn sân độ khó tăng dần giữa các bãi biển đảo."
+      },
+      {
+        "heading": "Nội dung độc quyền Ultra Sun",
+        "text": "Nội dung độc quyền Ultra Sun gồm: Solgaleo (đối lập Lunala), Dusk Mane Necrozma (đối lập Dawn Wings), Altar of the Sunne, Lake of the Sunne, UB Blacephalon, Buzzwole và Kartana, các phần thưởng Totem cỡ lớn, và Sun Flute. Nội dung độc quyền của phiên bản kia cần trao đổi hoặc chơi lại."
+      },
+      {
+        "heading": "Checklist hậu game",
+        "text": "Checklist hoàn thành Ultra Sun: đủ tem đảo, Elite Four + Champion, đã bắt Solgaleo + Necrozma, đã tạo Dusk Mane Necrozma, đã khám phá mọi Siêu Không Gian, săn UB độc quyền (Buzzwole, Kartana, Blacephalon), chuỗi Battle Tree, đã qua Episode RR, đánh bại tám trainer Eevee để nhận Eevium Z, đã thu thập các dạng Rotom."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Episode_RR",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Peony, the Max Lair, and Freezington",
+    "description": "Reach the Crown Tundra, try Dynamax Adventures, and collect Peony’s clues.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "After reaching the Wild Area and resolving the Wedgehurst Station Slowpoke encounter, present your Crown Pass at that station. Take the train to Crown Tundra Station and meet Peony and Peonia outside. The story continues even if you lose the opening battle against Peony.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 1600,
+            "key": "crown-pass",
+            "label": "Crown Pass"
+          }
+        ]
+      },
+      {
+        "heading": "Main objective",
+        "text": "Follow them to the Max Lair. Dynamax Adventures use rental Pokémon. Pick routes for their type matchups and swap a rental when the next fight favors it. If you defeat the Legendary Pokémon at the end, a thrown Poké Ball will catch it. You may keep one caught Pokémon per run."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Meet Peony at the house in Freezington. Obtain his legendary clues. The king, the giants, and the birds are separate investigations, so use the clue that matches your next destination."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Calyrex and the choice of steed",
+    "description": "Restore the statue, grow the right carrot, and reunite Calyrex with its steed.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Take the Wooden Crown from Peony’s base and fit it to the statue in Freezington. Follow Calyrex after the statue event and speak to the villagers and mayor as its requests direct. A villager trades Carrot Seeds for eight Dynite Ore."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Plant at Snowslide Slope for Iceroot Carrot and Glastrier, or at the Old Cemetery for Shaderoot Carrot and Spectrier. This choice is available in both versions. Return to Freezington when the steed attacks and defeat it to obtain a tuft of its mane."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Follow Calyrex and the mayor’s dialogue to obtain the Reins of Unity. Place the carrot at the Crown Shrine, then prepare to catch the mounted Calyrex. Complete the base-game Champion story if the game prevents you from catching it. Report the completed clue to Peony.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 1629,
+            "key": "reins-of-unity",
+            "label": "Reins of Unity"
+          },
+          {
+            "kind": "pokemon",
+            "id": 898,
+            "key": "calyrex",
+            "label": "Calyrex",
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "The ruins and the legendary giants",
+    "description": "Open the four ruins and choose between Regieleki and Regidrago.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Whistle at the Iron Ruins entrance for Registeel. Equip your lead Pokémon with an Everstone for the Rock Peak Ruins and Regirock. Put Cryogonal first for the Iceberg Ruins and Regice. Inside each ruin, light the floor panels and interact with the statue.",
+        "entities": [
+          {
+            "kind": "item",
+            "id": 250,
+            "key": "everstone",
+            "label": "Everstone"
+          }
+        ]
+      },
+      {
+        "heading": "Main objective",
+        "text": "Bring all three captured giants to Split-Decision Ruins at Three-Point Pass. Trace the floor pattern of either Regieleki or Regidrago and approach the statue. One save can obtain only one of this pair from the ruin, regardless of game version.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 894,
+            "key": "regieleki",
+            "label": "Regieleki",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 895,
+            "key": "regidrago",
+            "label": "Regidrago",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Once the clue is resolved, report to Peony. For the optional Regigigas encounter, bring all five of the other Regi to the inactive den in Giant’s Bed and interact with it. Obtain the missing member through a trade or transfer."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Dyna Tree Hill and the roaming birds",
+    "description": "Scatter the three Galarian birds and track them across the world map.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Travel south to Dyna Tree Hill at Ballimere Lake and approach the huge tree. The scene sends the birds to different areas. Prepare Poké Balls and a Pokémon that can safely weaken a Legendary Pokémon before pursuing them."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Follow Galarian Articuno in the Crown Tundra and identify the real bird when it creates copies. Chase Galarian Zapdos on the Rotom Bike in the Wild Area. On the Isle of Armor, cut across Galarian Moltres’s flight path rather than following straight behind it."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Catch all three and report the bird clue to Peony. These birds are available in both Sword and Shield, and their types differ from the original forms."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "sword-shield-crown-tundra",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Final reports and the Crown Tundra post-game",
+    "description": "Finish the expedition and return to the Max Lair for additional hunts.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "After reporting the three clues, inspect the clue left in Peony’s Freezington home and take it to him at the Max Lair to open the Ultra Beast hunt. Check each Dynamax Adventure route for version availability. Joining a host from the other version can provide routes unavailable in your own version."
+      },
+      {
+        "heading": "Main objective",
+        "text": "For optional exploration, collect Sonia’s footprints for Cobalion, Terrakion, and Virizion. With those three in your party, make curry near the marked spot on the small island at Ballimere Lake to reveal Keldeo."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Check Wyndon for the Galarian Star Tournament after completing the base-game and expansion stories. Keep the expedition reports, optional hunts, and tournament as separate completion milestones."
+      }
+    ],
+    "references": [
+      "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
+      "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
+      "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

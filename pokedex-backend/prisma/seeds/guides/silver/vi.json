@@ -1,0 +1,524 @@
+[
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "New Bark Town và Mystery Egg",
+    "description": "Chọn Pokémon đầu tiên, tới gặp Mr. Pokémon rồi mang Mystery Egg về cho Elm.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Chọn Pokémon đầu tiên, tới gặp Mr. Pokémon rồi mang Mystery Egg về cho Elm."
+      },
+      {
+        "heading": "1. Chuẩn bị ở New Bark Town",
+        "text": "Gặp mẹ để nhận Pokégear và đặt ngày. Tới phòng thí nghiệm Elm ở tây bắc, chọn Chikorita, Cyndaquil hoặc Totodile cấp 5. Trợ lý trao Potion trên đường ra.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 152,
+            "key": "chikorita",
+            "label": "Chikorita",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 155,
+            "key": "cyndaquil",
+            "label": "Cyndaquil",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 158,
+            "key": "totodile",
+            "label": "Totodile",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Đi bộ tới Cherrygrove",
+        "text": "Rời thị trấn về tây qua Route 29, theo lối giữa các thảm cỏ. Có thể gặp Pidgey ban ngày hoặc Hoothoot ban đêm. Đi tham quan Cherrygrove với ông lão để nhận Map Card rồi hồi phục trước khi rời thành phố về bắc."
+      },
+      {
+        "heading": "3. Lấy trứng và Pokédex",
+        "text": "Theo Route 30 lên bắc. Chọn nhánh phải để đi qua nhóm trainer đang đấu chặn nhánh trái. Tại nhà cuối đường, nhận Mystery Egg từ Mr. Pokémon và Pokédex từ Oak. Ra khỏi nhà, nhận cuộc gọi của Elm rồi lập tức quay về nam."
+      },
+      {
+        "heading": "4. Đấu starter bị đánh cắp",
+        "text": "Khi rời Cherrygrove về đông, đối thủ dùng starter cấp 5 có hệ khắc chế bạn. Dùng Tackle với Chikorita hoặc Cyndaquil, Scratch với Totodile và Potion khi cần. Về phòng thí nghiệm Elm ở phía đông, báo tên đối thủ cho cảnh sát rồi giao trứng."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy Pokédex, giao trứng và nhận năm Poké Ball từ trợ lý. Học cách bắt là tùy chọn. Quay lại Route 30, chọn nhánh tây đi về Violet City."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_1"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Thành phố Violet & Phần 2: Huy hiệu Zephyr từ Falkner",
+    "description": "Vượt Route 32 và Union Cave đến Violet City, chinh phục Sprout Tower và giành Zephyr Badge từ Gym Leader Falkner.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi về phía tây từ nhà Mr. Pokémon trên Route 46 để vào thành phố Violet. Nhiệm vụ chính là gặp Gym Leader Falkner, giành Zephyr Badge và mở đường đến Azalea Town. Dọc đường bạn sẽ nhặt được hai vật phẩm quan trọng: Flash từ Sprout Tower và Headbutt trong Department Store."
+      },
+      {
+        "heading": "Route 32 & Tàn tích Alph",
+        "text": "Route 32 dẫn về phía tây vào Violet City và đi qua Tàn tích Alph — nơi có thể đào Unown. Tàn tích ẩn chứa các dạng chữ cái của Unown; khi đã có National Pokédex, người chơi cố gắng sẽ thu thập đủ 28 dạng. Puzzle trên tường cho phép di chuyển giữa các phòng trong tàn tích."
+      },
+      {
+        "heading": "Union Cave",
+        "text": "Phía nam Route 32 là Union Cave, một hang động dưới nước dài đòi hỏi HM01 Cut để vào. Cut được ông thợ than ở Ilex Forest trao sau khi bạn dồn Farfetch'd của cậu bé về đúng chỗ — bản thân việc này cần đi vào bụi cỏ cao nơi có thể gặp Sudowoodo. Trong Union Cave có nhiều Pokémon hệ Water và Rock cùng các loài hoang như Poliwag và Slowpoke; hãy mang đội hình mạnh khoảng cấp 16-18."
+      },
+      {
+        "heading": "Sprout Tower",
+        "text": "Sprout Tower nằm ở góc tây bắc Violet. Hãy nói chuyện với cả ba nhà sư (Nolan, Oliver và Sherry) để biết luật chơi của tháp, sau đó chiến đấu xuyên qua các trận Gastly và Haunter hoang dã để đối đầu lão sư ở đỉnh. Đánh bại lão sư sẽ nhận được HM05 Flash — thứ soi sáng vô số hang động tối trong Johto. Tầng hầm có thể bỏ qua nếu đội hình còn yếu."
+      },
+      {
+        "heading": "Gym Leader Falkner",
+        "text": "Đội hình của Falkner chủ yếu là Pokémon hệ Flying và Normal, dẫn đầu bởi một Pidgeot rất mạnh, kèm theo Fearow và Doduo. Các đòn hệ Electric và Rock là câu trả lời an toàn nhất. Chiến thắng sẽ nhận Zephyr Badge — huy hiệu cần để dùng Flash ngoài chiến đấu và tăng chỉ số Speed cho đội."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Trước khi rời Violet, hãy lấy TM02 Headbutt ở quầy Department Store Goldenrod, kiểm tra bạn đã có Cut cho Union Cave và hồi phục tại Poké Center. Điểm đến tiếp theo là Azalea Town qua Route 33 — nơi có Slowpoke Well và Hive Badge của Bugsy."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_in_Generation_II",
+      "https://www.serebii.net/gs/tmhm.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Giếng Slowpoke & Phần 3: Hive Badge tại Azalea Town",
+    "description": "Đột nhập Slowpoke Well phá âm mưu Team Rocket, sau đó dọn sạch Ilex Forest và đánh bại Bugsy để giành Hive Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đi về phía bắc trên Route 33 đến Azalea Town. Bạn phải xông vào Slowpoke Well sau thị trấn để phá vỡ hoạt động của Team Rocket, rồi giành Hive Badge của Bugsy trong Ilex Forest. Huy hiệu này cho phép dùng HM01 Cut ngoài thực địa — mở khóa toàn bộ nửa đông của Johto."
+      },
+      {
+        "heading": "Slowpoke Well",
+        "text": "Một grunt Team Rocket canh giữ lối vào giếng bên ngoài Azalea. Bên trong, bạn chiến đấu xuống qua nhiều grunt để gặp đối thủ cấp cao hơn. Bối cảnh cốt truyện là băng nhóm chặt đuôi Slowpoke để bán sản phẩm 'sữa'; một con Slowpoke bị thương có thể được chữa lành như một hành động tốt bụng tùy chọn. Chiến thắng sẽ dẹp giếng và cho biết Kurt — giáo viên di chuyển — đứng sau vụ náo động."
+      },
+      {
+        "heading": "Gym Ilex Forest của Bugsy",
+        "text": "Gym của Bugsy nằm cuối khu rừng cây khổng lồ trong Ilex Forest. Rừng đầy Pokémon hệ Bug, nhiều con chỉ tiếp cận được qua cây Headbutt và bụi Cut. Hãy mang theo Pokémon hệ Electric, Fire, Flying hoặc Rock. Bugsy dẫn đầu bằng Scyther và Pinsir cùng đàn Beedrill; Hive Badge cho phép dùng HM01 Cut ở mọi nơi."
+      },
+      {
+        "heading": "Phần thưởng tùy chọn",
+        "text": "Khu rừng giấu HM01 Cut: ông thợ than trao nó sau khi Farfetch'd của cậu bé được bắt và trả về. Có cả vật phẩm ẩn và một rương Great Ball quanh sàn rừng. Nếu đã bắt được Slowpoke trước đó, giờ là lúc nó phát huy tác dụng — xem phần nhiệm vụ bên dưới."
+      },
+      {
+        "heading": "Nhiệm vụ Slowpoke & Spell Tag",
+        "text": "Nếu bỏ lỡ trước đó: quay lại Slowpoke Well sau khi qua gym sẽ tiếp tục nhiệm vụ của Kurt — bạn có thể nhận con Slowpoke mất đuôi cùng phần quà Spell Tag. Trong Gold và Silver, Slowpoke cầm Spell Tag tiến hóa thành Slowking, còn cầm King's Rock (tìm thấy trong Dark Cave ở Route 45) sẽ thành Slowbro — một trong số ít lựa chọn tiến hóa trong game."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Mua sắm tại Poké Mart Azalea, xác nhận bạn có thể Cut lối ra Ilex Forest và giữ đội hình cân bằng cho hành trình đầy trainer ở Goldenrod. Route 34 phía bắc dẫn đến Goldenrod — trung tâm Johto với Department Store, Game Corner và cốt truyện Radio Tower."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_5",
+      "https://www.serebii.net/gs/teamrocket.shtml",
+      "https://retrogameindex.com/games/pokemon-gold-silver/tms-and-hms/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Thành phố Goldenrod & Phần 4: 'Ác mộng Rollout' của Miltank",
+    "description": "Vượt mê cung trainer dày đặc của Goldenrod, đánh bại Whitney và Miltank, đồng thời mở đầu điều tra Radio Tower.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đến Goldenrod City qua Route 34 từ Azalea hoặc Route 35 từ phía bắc. Goldenrod là thành phố lớn nhất Johto: có ba gym (Gold, Silver và Crystal mỗi bản khóa một gym khác nhau), Department Store, Game Corner, Radio Tower, Underground và cổng Safari Zone. Chương này nói về gym của Whitney và manh mối cốt truyện Radio Tower."
+      },
+      {
+        "heading": "Đi lại trong Goldenrod",
+        "text": "Nửa nam nối với Azalea; Route 35 đi bắc đến National Park và Ecruteak. Route 34 phía tây xuyên thành phố ra Route 33. Department Store Goldenrod bán TM ở tầng trên và chứa một trong sáu giao dịch NPC trong game. Trung tâm thương mại ngầm có thể bỏ qua lúc đầu, nhưng nó là lối duy nhất đến Rocket Warehouse về sau."
+      },
+      {
+        "heading": "Gym của Whitney",
+        "text": "Gym của Whitney nằm phía tây Goldenrod, phải vượt mê cung tảng đá — chỉ Black Belt bên trong mới đi qua được, bạn phải chờ anh ta hoặc dùng bạn bè. Đội chủ lực là Miltank hệ Normal với Milk Drink hồi phục khiến trận đấu kéo dài. Đòn hệ Fighting hoặc Fire rất lý tưởng. Chiến thắng nhận Plain Badge — huy hiệu cần cho Strength."
+      },
+      {
+        "heading": "Manh mối Radio Tower",
+        "text": "Sau khi dọn gym và đánh bại Team Rocket ở Radio Tower trong cốt truyện, giám đốc sẽ trao một vật phẩm cánh chim — ở Silver là Silver Wing, mở Whirl Islands và Lugia. Trước khi âm mưu Rocket được giải quyết, các tầng trên của tháp vẫn bị khóa."
+      },
+      {
+        "heading": "Hoạt động tùy chọn",
+        "text": "Goldenrod Game Corner cho đổi xu lấy Pokémon độc quyền theo bản — ở Silver, phần thưởng gồm Sandshrew (tương ứng Ekans ở Gold). Bug-Catching Contest ở tòa nhà phía bắc có cả hai dòng Caterpie và Weedle. Goldenrod Underground giấu vật phẩm cho ai dám đi hang tối với Flash."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Đảm bảo đội hình chịu được tường hệ Normal (Milk Drink của Miltank). Đi bắc đến National Park và Ecruteak City để săn bộ ba thú huyền thoại và Fog Badge mở Surf."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_6",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Gold_and_Silver_Versions",
+      "https://retrogameindex.com/games/pokemon-gold-silver/legendary-and-gift-pokemon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Thành phố Ecruteak & Bộ Ba Thần Thú trỗi dậy",
+    "description": "Giành Fog Badge tại gym Ecruteak, nhận Surf từ cha của các chị em Eevee, và lần theo Entei, Raikou, Suicune.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Ecruteak City nằm phía bắc Goldenrod qua Route 35 xuyên National Park. Bạn cần Fog Badge của Janine để Surf, và nên săn ba con thú hoang — Suicune trên Route 44, Entei quanh Route 40-42, Raikou gần Route 44 — trong hoặc trong lúc cốt truyện đẩy về phía nam."
+      },
+      {
+        "heading": "National Park & Route 35",
+        "text": "Route 35 bị chặn bởi các trainer Bug Catcher và một con Snorlax cần Poké Flute từ cô gái trong tòa nhà Bug-Catching Contest ở Goldenrod (thắng contest hoặc mua giai điệu). National Park dẫn vào Ecruteak và chứa khu vực gặp ba con thú ngay sau cổng."
+      },
+      {
+        "heading": "Gym Ecruteak — Janine",
+        "text": "Trận của Janine dùng Pokémon hệ Water với các con bơi chậm, trâu bò. Đòn hệ Electric và Grass là điểm mạnh; hãy chuẩn bị một special attacker khỏe. Fog Badge cho phép dùng HM03 Surf trên bản đồ — mở Route 40-44 và các tuyến biển phía nam."
+      },
+      {
+        "heading": "Bộ ba thần thú",
+        "text": "Khác với các thế hệ sau, ba con thú không di chuyển ngẫu nhiên — chúng chiếm khu vực cố định. Suicune xuất hiện trên Route 44 gần lối vào Ice Path; Entei lang thang trong bụi cỏ Route 40-42; Raikou ở Route 44. Chúng ít nhiều đứng yên nhưng có thể dịch chuyển giữa các bụi cỏ, nên quét kỹ các tuyến. Mang đội mạnh — đây là đối thủ cấp 40 trở lên."
+      },
+      {
+        "heading": "Surf & gợi ý Tin Tower",
+        "text": "Surf được một người cha ở nhà hát múa Ecruteak trao sau khi bạn đánh bại năm Kimono Girl canh giữ nhà các chị em Eevee — chuỗi bắt buộc trong cốt truyện, đồng thời tặng một Eevee cho một chị. Với Surf bạn có thể ra Olivine City bằng đường biển — chặng tiếp theo của hành trình."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Đảm bảo Surf đã có trong túi và đội hình chịu được Ice và Dark. Tiếp theo: Olivine Lighthouse và gym Chuck ở Cianwood để lấy Storm Badge, rồi quay lại phía đông cho Mineral Badge của Jasmine."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_7",
+      "https://www.serebii.net/gs/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Hải đăng Olivine & Phần 6: Thử thách biển cả Cianwood City",
+    "description": "Vượt hải đăng Olivine, đánh bại Chuck ở Cianwood để giành Storm Badge và nhận Fly từ vợ anh.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đến Olivine City bằng Surf từ Ecruteak hoặc qua Route 40. Dọn sạch hải đăng, đánh bại Chuck ở Cianwood City để lấy Storm Badge, và nhận HM02 Fly từ vợ anh — Fly là công cụ di chuyển nhanh nhất trong Johto."
+      },
+      {
+        "heading": "Olivine Lighthouse",
+        "text": "Hải đăng bị Team Rocket và một con Totodile chặn ở lối vào với puzzle. Giải trình tự màu đèn ở tầng trệt, sau đó chiến đấu qua các thành viên Rocket và khu vực Marill/Slowpoke hoang dã. Hải đăng cũng giấu vật phẩm; gần bến cảng có nhà của người thủy thủ."
+      },
+      {
+        "heading": "HM04 Strength",
+        "text": "Một thủy thủ ở Olivine (khu cảng/quán cà phê) sẽ trao HM04 Strength khi bạn đã có Plain Badge từ Whitney. Strength cho phép đẩy tảng đá — cần cho lối tắt Rocket Hideout ở Mahogany và nhiều hang động như Dark Cave ở Route 45."
+      },
+      {
+        "heading": "Cianwood & Chuck",
+        "text": "Cianwood là thị trấn nhỏ mang chủ đề nước ở cuối Route 42. Gym của Chuck nằm trên mặt nước; đội anh dùng Pokémon hệ Water và Electric dẫn đầu bởi Poliwrath rất mạnh. Đòn hệ Electric và Grass hiệu quả. Storm Badge cho phép dùng HM02 Fly ngoài thực địa."
+      },
+      {
+        "heading": "Fly",
+        "text": "Khi đã có Storm Badge, vợ của Chuck ở Cianwood trao HM02 Fly — một trong những HM được dùng nhiều nhất. Hãy đăng ký điểm Fly tại các Poké Center khi ghé thăm; Fly trở thành công cụ di chuyển chính suốt Johto và hậu kỳ Kanto."
+      },
+      {
+        "heading": "Tùy chọn: Route 42 & câu cá",
+        "text": "Route 42 là tuyến câu cá và lướt sóng tuyệt vời. Ở Silver bạn có thể câu Octillery hoang dã ở đây; ở Gold loài này phải trao đổi — khác biệt phiên bản đáng chú ý. Goodrod và Krabby/Magikarp cũng xuất hiện, và tuyến này nối Cianwood với lối đông của Ilex Forest."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Xác nhận Fly đã đăng ký và Strength đã có trong túi. Huy hiệu tiếp theo là Mineral Badge của Jasmine ở Goldenrod — quay về phía nam qua Route 35/36/37 hoặc quay lại qua Ilex Forest."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_10",
+      "https://retrogameindex.com/games/pokemon-gold-silver/tms-and-hms/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Phần 7: Mineral Badge & Hồ Phẫn Nộ Lake of Rage",
+    "description": "Đánh bại Jasmine với Steelix trong gym Goldenrod, sau đó xuyên Safari Zone đến Lake of Rage và con Red Gyarados.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Quay lại Goldenrod và giành Mineral Badge từ Jasmine — gym của cô bảo vệ cổng Safari Zone. Sau đó xuyên Safari Zone đến Route 43-44 và chiến đấu hoặc bắt Red Gyarados ở Lake of Rage — bước bắt buộc đẩy cốt truyện tín hiệu radio của Team Rocket tiến lên."
+      },
+      {
+        "heading": "Gym của Jasmine",
+        "text": "Gym của Jasmine là gym khó giải đố nhất Johto: sàn nứt, khối đá và mê cung hành lang. Đội cô chủ yếu hệ Steel và Ground, trụ cột là Steelix. Đòn hệ Fighting và Fire là khắc chế. Chiến thắng nhận Mineral Badge — huy hiệu bắt buộc để vào Safari Zone."
+      },
+      {
+        "heading": "Safari Zone",
+        "text": "Safari Zone nằm phía tây Goldenrod sau Route 35, chỉ vào được với Mineral Badge. Bạn trả tiền cho mồi và đá; không giới hạn số Safari Ball cứng, nhưng quản lý cú ném cẩn thận — mồi dụ Pokémon lại gần, đá làm choáng để bắt dễ hơn. Các khu vực khác nhau có loài khác nhau; ở Silver có thể gặp Phanpy/Donphan trong một số sector."
+      },
+      {
+        "heading": "Lake of Rage & Red Gyarados",
+        "text": "Phía nam Safari Zone, Route 43 và 44 dẫn đến Lake of Rage — vùng nước khổng lồ nơi ẩn náu một Red Gyarados mạnh mẽ. Cốt truyện yêu cầu bạn làm suy yếu và bắt nó; kích thước và chỉ số vượt xa Gyarados tiến hóa từ Magikarp thường. Đòn hệ Electric siêu hiệu quả; chuẩn bị sẵn Ultra Ball hoặc Great Ball."
+      },
+      {
+        "heading": "Red Gyarados mở khóa gì",
+        "text": "Bắt hoặc đánh bại Red Gyarados kích hoạt cuộc gọi của Lance và đẩy điều tra tín hiệu radio của Team Rocket tại hideout Mahogany tiến lên. Đây là một trong số ít trận 'trùm' bắt buộc trước khi tiến ra Pokémon League."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Lúc này bạn đã có Surf, Fly, Strength, Cut, Flash và ít nhất bốn huy hiệu. Hãy đến Mahogany Town qua Route 43/44 hoặc quay lại qua Goldenrod để đối đầu căn cứ ẩn của Team Rocket và Gym Leader Pryce."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_11",
+      "https://www.serebii.net/gs/teamrocket.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Phần 8: Hang ổ Team Rocket tại Mahogany & Glacier Badge",
+    "description": "Đột nhập căn cứ Team Rocket ở Mahogany qua mê cung puzzle, dập tắt tín hiệu radio và đánh bại Pryce để lấy Glacier Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Tín hiệu của Team Rocket được truy ra ở Mahogany Town. Bạn phải dọn gym của Pryce, xâm nhập căn cứ ẩn của Rocket phía sau khu nhà gỗ, vô hiệu hóa máy phát sóng, và đánh bại cuộc phục kích của Lance ở lõi căn cứ."
+      },
+      {
+        "heading": "Mahogany & gym Pryce",
+        "text": "Mahogany Town là thị trấn khai thác gỗ yên tĩnh ở rìa Lake of Rage. Gym của Pryce dùng puzzle băng và sàn đóng băng; đội anh chủ yếu hệ Ice dẫn đầu bởi Dewgong/Seel và kèm Jynx, Piloswine. Đòn hệ Fire và Fighting là câu trả lời. Glacier Badge cho phép dùng HM06 Whirlpool."
+      },
+      {
+        "heading": "Rocket Hideout",
+        "text": "Căn cứ là mê cung nhiều tầng gồm hành lang, cửa khóa và bảng mật khẩu. Mật khẩu học được bằng cách đánh bại grunt và nói chuyện với các thành viên có tên; một lối phổ biến dùng mã phòng máy phát điện gần lối vào. Các tầng dưới có Pokémon hoang và kho vật phẩm; trạm thu phí có thể lách qua."
+      },
+      {
+        "heading": "Dập tắt tín hiệu & Whirlpool",
+        "text": "Ở lõi căn cứ bạn đối đầu Lance (với tư cách phó tướng Rocket) rồi cắt tín hiệu phát sóng. Phần thưởng là HM06 Whirlpool do Lance trao — đòn xóa xoáy nước chặn các tuyến biển, đáng chú ý lối đến bờ nam Cianwood và nhiều đường tắt quan trọng. Yêu cầu huy hiệu là Glacier Badge."
+      },
+      {
+        "heading": "Chiến lợi phẩm & tượng đá",
+        "text": "Puzzle tượng trong hideout có thể tắt qua terminal máy tính để tiết kiệm thời gian khi quay lại. Rương vật phẩm ẩn và TM hiếm nằm rải rác trong căn cứ; không có Master Ball nhưng khu vực đáng lùng đồ sót lại."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Với Whirlpool trong tay, các tuyến biển mở ra. Tiếp theo là cuộc vây chiếm Radio Tower ở Goldenrod và gym Dragon-type của Clair — huy hiệu cuối trước Victory Road."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_12",
+      "https://www.serebii.net/gs/teamrocket.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Phần 9: Giải phóng Goldenrod & Vượt ải Thần Long Clair",
+    "description": "Giành lại Radio Tower từ Team Rocket, giải cứu giám đốc, và đánh bại Clair — gym leader cuối — để lấy Rising Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Team Rocket đã chiếm Goldenrod Radio Tower và phát sóng tín hiệu ép tiến hóa khắp Johto. Bạn phải dọn từng tầng của tháp, gặp giám đốc, rồi thắng gym Dragon-type của Clair để lấy Rising Badge — chìa khóa mở Victory Road và Indigo Plateau."
+      },
+      {
+        "heading": "Đột kích Radio Tower",
+        "text": "Tháp là leo dọc qua các tầng do Rocket canh giữ. Mỗi tầng có grunt và lính gác cấp cao; puzzle và vật phẩm chìa khóa mở đường tắt. Các tầng sâu hơn giới thiệu đe dọa hệ Dark và Ghost, nên giữ đội hình cân bằng. Cao trào là trận với trùm Rocket canh phòng giám đốc."
+      },
+      {
+        "heading": "Phần thưởng cánh chim",
+        "text": "Sau khi tháp sụp đổ, giám đốc trao vật phẩm cánh chim huyền thoại. Ở Silver đây là Silver Wing — chìa khóa mở Whirl Islands và đối mặt Lugia cấp 40 trước Elite Four. (Ở Gold thứ tự ngược lại: bạn nhận Rainbow Wing trước và đối đầu Ho-Oh.) Đây là khác biệt cốt truyện phiên bản lớn nhất trong game."
+      },
+      {
+        "heading": "Gym của Clair",
+        "text": "Gym Dragon-type của Clair nằm trong hang ở cuối hướng Dragon's Den của Route 45. Đội cô gồm Dragon-type với Dragonair/Dragonite mạnh và đòn phủ sóng từ loại khác. Đòn hệ Ice là khắc chế kinh điển; Dragon Rage và attacker vật lý mạnh cũng hiệu quả. Rising Badge cần cho HM07 Waterfall và vào Victory Road."
+      },
+      {
+        "heading": "Route 45 & Ice Path",
+        "text": "Route 45 nối lối tây Goldenrod với Blackthorn City và chứa hang Ice Path dẫn về phía Seafoam/Whirl Islands. Ice Path có HM07 Waterfall ở tầng dưới — chỉ dùng được với Rising Badge, đến đúng lúc cho khám phá biển hậu kỳ."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Với đủ tám huy hiệu (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier, Rising), đi về phía nam qua Route 46 và Victory Road. Lối qua Tohjo Falls dẫn đến Indigo Plateau và Elite Four."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_13",
+      "https://www.serebii.net/gs/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Phần 10: Vượt Thác Tohjo Falls & Con đường Victory Road",
+    "description": "Xuống Tohjo Falls nhiều tầng, vượt ba tầng Victory Road, và bước ra cổng Indigo Plateau.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Với đủ tám huy hiệu, đi về phía nam từ Blackthorn/Goldenrod qua Route 46 và xuống Tohjo Falls — hang động thác nước ba phần — rồi qua ba tầng Victory Road đến Indigo Plateau nơi các nhà vô địch Pokémon League chờ sẵn."
+      },
+      {
+        "heading": "Route 46 & Tohjo Falls",
+        "text": "Route 46 là đường ngắn nối khu Blackthorn/Dragon's Den với lối vào Tohjo Falls. Thác nước gồm nhiều tầng cần lướt sóng và đi lại cẩn thận trên platform. Pokémon hệ Water hoang và đôi khi Dragon-type xuất hiện; đường đi tuyến tính nhưng có thể chí mạng nếu đội yếu trước Ice hoặc Dragon."
+      },
+      {
+        "heading": "Victory Road 1F",
+        "text": "Tầng một là mê cung hang tối cần Flash, với Pokémon hoang hệ Psychic, Fighting và Dragon. Vật phẩm ẩn và vài đường một chiều thưởng cho người khám phá. Mang Pokémon biết Cut hoặc Strength nếu cần cho đường tắt."
+      },
+      {
+        "heading": "Victory Road 2F-3F",
+        "text": "Các tầng trên có đội hoang mạnh hơn và mê cung phức tạp hơn. Tầng cuối trước lối ra có phòng mở lớn với encounter cấp cao. Trữ đầy Full Restore và Revive trước khi vào; không có Poké Center nào giữa đây và Elite Four."
+      },
+      {
+        "heading": "Kiểm tra cấp độ",
+        "text": "Mốc hợp lý trước Indigo Plateau là cấp 45-50 cho Pokémon chủ lực, với đội cân bằng chịu được Dragon, Ice, Psychic và Fighting. Elite Four đánh rất đau; đội thiếu cấp thường gục trước bức tường Weezing/Crabominable của Koga hoặc cú quét Dragonite của Lance."
+      },
+      {
+        "heading": "Checklist & mở khóa tiếp theo",
+        "text": "Khi thoát ra đỉnh Victory Road, bạn đã ở lối vào Indigo Plateau. Hãy save, hồi phục và chuẩn bị cho chuỗi năm trainer liên tiếp: Will, Koga, Bruno, Karen và Lance."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_15"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Phần 11: Đỉnh cao Indigo Plateau - Con đường xưng vương Johto",
+    "description": "Chinh phục Elite Four và nhà vô địch Lance tại Indigo Plateau để trở thành nhà vô địch Johto League và mở hậu kỳ.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Indigo Plateau là nơi tổ chức Pokémon League. Bạn phải đánh bại cả năm thành viên Elite Four — Will, Koga, Bruno và Karen — rồi Champion Lance để giành danh hiệu và kích hoạt lễ Hall of Fame."
+      },
+      {
+        "heading": "Will",
+        "text": "Will là thành viên Elite Four đầu tiên, dùng Pokémon hệ Water gồm một Slowbro rất trâu và đội hỗ trợ. Đòn hệ Electric và Grass là chìa khóa; hãy giữ một special attacker khỏe sẵn. Đội anh được thiết kế để thử độ phủ sóng của bạn, không chỉ sức mạnh thuần."
+      },
+      {
+        "heading": "Koga",
+        "text": "Koga tung Pokémon hệ Poison với attacker vật lý mạnh như Muk và Weezing. Đòn hệ Psychic và Ground gây sát thương nặng; tránh dựa hoàn toàn vào special attacker mà Koga có thể chặn đứng."
+      },
+      {
+        "heading": "Bruno",
+        "text": "Đội Fighting của Bruno đánh vật lý rất đau với Hitmonlee/Hitmonchan và phủ sóng từ loại khác. Đòn hệ Flying và Psychic là câu trả lời; một Pokémon trâu có thể chịu đòn rồi phản công là lý tưởng."
+      },
+      {
+        "heading": "Karen",
+        "text": "Karen là thành viên Elite Four khó nhất: đội Dark và Poison gồm tường Umbreon và attacker mạnh. Đòn hệ Fighting và Bug siêu hiệu quả với Dark — cực kỳ cần thiết. Hãy kỳ vọng trận đấu dài, hao mòn."
+      },
+      {
+        "heading": "Champion Lance",
+        "text": "Đội Dragon của Lance là bức tường cuối, gồm Dragonite và các mối đe dọa cấp cao cùng đòn phủ sóng mạnh. Đòn hệ Ice là khắc chế kinh điển; Dragon Rage, Outrage và attacker vật lý mạnh cũng hiệu quả. Đây là trận khó nhất game — mang đội tốt nhất của bạn."
+      },
+      {
+        "heading": "Sau credits",
+        "text": "Đánh bại Lance kích hoạt Hall of Fame và credits, đồng thời mở toàn bộ hậu kỳ: vào Kanto, trận chim huyền thoại thứ hai, Battle Tower, tái đấu Safari Zone, và khả năng câu Mewtwo trong Cerulean Cave. Ở Silver, bạn cũng đủ điều kiện nhận Rainbow Wing từ ông lão Pewter — mở Ho-Oh ở Tin Tower."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Gold_and_Silver/Part_15",
+      "https://www.serebii.net/gs/legends.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Pokémon huyền thoại của Silver và Ruins of Alph",
+    "description": "Tìm Ho-Oh, Lugia, thả ba thần thú và thu thập các dạng Unown.",
+    "sections": [
+      {
+        "heading": "Ho-Oh ở Tin Tower",
+        "text": "Sau khi sang Kanto, nói chuyện với ông lão ở Pewter City để nhận Rainbow Wing. Quay lại Tin Tower ở Ecruteak, leo lên mái tháp và lưu game trước khi tương tác với Ho-Oh cấp 70."
+      },
+      {
+        "heading": "Lugia ở Whirl Islands",
+        "text": "Giải cứu giám đốc Radio Tower ở Goldenrod để nhận Silver Wing. Đến Whirl Islands với Surf, Whirlpool và Flash để vào phòng trong cùng gặp Lugia cấp 40."
+      },
+      {
+        "heading": "Raikou, Entei và Suicune",
+        "text": "Xuống tầng hầm Burned Tower và tiến đến chỗ ba thần thú để chúng tản ra khắp Johto. Chúng đổi tuyến đường khi bạn di chuyển. Sau lần chạm trán đầu tiên, tra mục Area trong Pokédex. Chuẩn bị Pokémon nhanh có Mean Look hoặc chiêu khác giúp giữ mục tiêu khỏi bỏ chạy."
+      },
+      {
+        "heading": "26 dạng Unown",
+        "text": "Giải bốn câu đố xếp hình ở Ruins of Alph để mở các nhóm Unown. Theo dõi các chữ cái A–Z đã bắt. Khi có ít nhất ba dạng khác nhau, hỏi nhà nghiên cứu để thêm chế độ Unown vào Pokédex."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RadioTower5F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PewterCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/WhirlIslandLugiaChamber.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/BurnedTowerB1F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RuinsOfAlphResearchCenter.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/constants/pokemon_constants.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "silver",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Danh sách việc hậu truyện của Pokémon Silver",
+    "description": "Hoàn tất Kanto, mở Magnet Train và quay lại các hoạt động phụ tại Johto.",
+    "sections": [
+      {
+        "heading": "Kanto và Magnet Train",
+        "text": "Sau Hall of Fame, lấy S.S. Ticket từ Elm rồi đi tàu ở Olivine. Trả Machine Part để khôi phục điện. Hỏi Copycat ở Saffron về búp bê bị mất, lấy búp bê tại Pokémon Fan Club ở Vermilion và trả lại để nhận Pass. Magnet Train nối Saffron với Goldenrod."
+      },
+      {
+        "heading": "Hoạt động phụ ở Johto",
+        "text": "Đến cổng National Park vào thứ Ba, thứ Năm hoặc thứ Bảy để dự Bug-Catching Contest. Mang Apricorn đến gặp Kurt ở Azalea để chế tạo Poké Ball. Giải các câu đố tại Ruins of Alph để mở thêm dạng Unown."
+      },
+      {
+        "heading": "Hoàn tất mục tiêu của bản Silver",
+        "text": "Thu đủ tám huy hiệu Kanto, gặp Oak và đấu với Red. Kiểm tra hai cuộc chạm trán cần Rainbow Wing và Silver Wing, ba thần thú đi lang thang và 26 dạng Unown. So Pokédex với bản Gold để trao đổi Pokémon độc quyền, hoặc đổi Chansey lấy Aerodactyl tại Route 14."
+      }
+    ],
+    "references": [
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/ElmsLab.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PowerPlant.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CopycatsHouse2F.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/PokemonFanClub.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/SaffronMagnetTrainStation.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route35NationalParkGate.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/KurtsHouse.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/data/events/npc_trades.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/WhirlIslandLugiaChamber.asm"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

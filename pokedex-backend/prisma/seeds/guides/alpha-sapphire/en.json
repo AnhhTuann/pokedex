@@ -1,0 +1,655 @@
+[
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "The Adventure Begins at Littleroot Town & Starters Selection",
+    "description": "Move to Littleroot Town, rescue Professor Birch on Route 101, pick your starter, and win your first rival battle on Route 103.",
+    "sections": [
+      {
+        "heading": "Moving to Littleroot Town",
+        "text": "Alpha Sapphire opens with your family moving from the Johto region to Littleroot Town in southwest Hoenn by moving truck. Your father Norman is the leader of Petalburg Gym. Your mother suggests you introduce yourself to Professor Birch, a friend of Norman's who lives in Littleroot with his wife."
+      },
+      {
+        "heading": "Choosing Brendan or May",
+        "text": "When you meet Birch, you choose to play as Brendan (male) or May (female). The other one becomes your neighbor and rival — if you pick May, Brendan is your rival, and vice versa. Both are Professor Birch's children in this game."
+      },
+      {
+        "heading": "Rescuing Birch on Route 101",
+        "text": "Birch is being chased by a wild Poochyena on Route 101 north of town. You choose one of three Poké Balls from his bag: Treecko, Torchic, or Mudkip. The battle starts immediately — your starter defeats the Poochyena and stays with you as your partner. This is your first taste of battle mechanics."
+      },
+      {
+        "heading": "First battle against your rival",
+        "text": "After rescuing Birch, he takes you to his lab and gives you the Pokédex plus some Poké Balls. You meet your rival in Oldale Town and then battle them on Route 103. The rival always picks the starter that counters yours: Treecko gets Torchic, Torchic gets Mudkip, Mudkip gets Treecko. Each side only fields one Pokémon, so avoid moves of your own starter's type."
+      },
+      {
+        "heading": "Early route overview",
+        "text": "Head north from Littleroot through Route 101 to Oldale Town, then Route 103 connects to Route 102 leading to Petalburg City — home of Petalburg Gym, run by your father. Route 102 features wild Ralts and a scene where Wally asks for help catching his first Pokémon. You can return to Littleroot anytime to heal at the Pokémon Center and shop at the Poké Mart."
+      },
+      {
+        "heading": "Chapter checklist",
+        "text": "Before moving on: pick and name your starter, win the Route 103 rival battle, receive the Pokédex and Poké Balls from Birch, and explore Oldale Town and Petalburg City. Get your party stronger — tougher trainers and the first Gym Badge await in Rustboro City."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/01-littleroot-town-route-101-route-103/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/02-route-102-petalburg-city-petalburg-woods/",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "The First Gym - Stone Badge & Saving Devon Goods",
+    "description": "Cross Petalburg Woods for the Exp. Share, beat Roxanne in Rustboro City for the Stone Badge, and recover the stolen Devon Parts in Rusturf Tunnel.",
+    "sections": [
+      {
+        "heading": "Petalburg City and Wally",
+        "text": "Route 102 connects Oldale Town to Petalburg City. Here your father Norman talks with you at the gym. On the way to Route 102, Wally asks you to help catch his first Ralts — winning together begins a friendship that lasts the whole game. Petalburg City has a Pokémon Center, Poké Mart, and Petalburg Gym (not enterable yet)."
+      },
+      {
+        "heading": "Petalburg Woods and the Exp. Share",
+        "text": "Petalburg Woods to the east is a dense forest maze. Inside, a Team Aqua grunt (Team Magma in Omega Ruby) steals research papers from a Devon researcher. Defeat the grunt and talk to the researcher to receive the Exp. Share — it lets benched Pokémon gain experience too. Enable it in Key Items so weaker party members still level up."
+      },
+      {
+        "heading": "Route 104 to Rustboro City",
+        "text": "Route 104 north of Petalburg has a flower shop, berries, and trainers before reaching Rustboro City. In town your rival appears at the Poké Mart. In the house left of the Pokémon Center, a man gives you HM01 Cut to clear blocking trees. TM54 False Swipe is sold at the Rustboro Poké Mart and TM39 Rock Tomb is the Gym reward."
+      },
+      {
+        "heading": "Defeating Roxanne - Stone Badge",
+        "text": "Rustboro Gym is led by Roxanne with an all-Rock team (Geodude, Nosepass). Water, Grass, Fighting, Ground, and Steel moves hit hard. Beat Roxanne for the Stone Badge and TM39 Rock Tomb. With the badge you can use Cut in the field to open new paths."
+      },
+      {
+        "heading": "The Devon Parts theft in Rusturf Tunnel",
+        "text": "Right after the badge battle, a Team Aqua grunt steals the Devon Parts and flees toward Rusturf Tunnel — Mr. Briney's Peeko is taken too. Chase into the tunnel, defeat the grunt to recover the parts and return Peeko. Back in Rustboro, the Devon researcher gives you a Great Ball and Mr. Stone gives you a letter for Steven in Dewford Town."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Checklist: Stone Badge earned, Devon Parts recovered in Rusturf Tunnel, HM01 Cut obtained, Exp. Share active, letter for Steven in hand. Next: take Mr. Briney's boat to Dewford Town to battle Brawly and reach Granite Cave."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/02-route-102-petalburg-city-petalburg-woods/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/03-rustboro-city-roxanne-rusturf-tunnel/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_2"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Dewford Ocean Lanes & Brawly's Knuckle Badge",
+    "description": "Mr. Briney ferries you to Dewford Town, you beat Brawly for the Knuckle Badge, deliver the letter to Steven in Granite Cave, and carry the Devon Parts to Slateport via Route 109.",
+    "sections": [
+      {
+        "heading": "Ferry to Dewford Town",
+        "text": "Mr. Briney takes you from Rustboro to Dewford Town by boat across Route 106 — a fishing village with Dewford Gym. A fisherman next to the gym gives you the Old Rod, needed for fishing battles later (requires the Knuckle Badge to use on water)."
+      },
+      {
+        "heading": "Defeating Brawly - Knuckle Badge",
+        "text": "Dewford Gym is led by Brawly with a Fighting team (Machop, Makuhita). Flying, Psychic, and Fairy moves counter it well. Beat Brawly for the Knuckle Badge and TM08 Bulk Up. The badge lets you use the Old Rod in the field to fish for Magikarp and other water Pokémon."
+      },
+      {
+        "heading": "Granite Cave and the letter for Steven",
+        "text": "In Granite Cave north of Dewford, deliver the letter to Steven Stone — he gives you TM51 Steel Wing in return. A hiker near the entrance gives TM70 Flash to light dark caves. Deeper floors require the Mach Bike, so this visit stays on the first floor."
+      },
+      {
+        "heading": "Routes 107-109 and Slateport City",
+        "text": "Route 107 has wild Slugma; Route 108 connects northward. Mr. Briney continues carrying the Devon Parts to Slateport City via the long Route 109 beach packed with trainers and hidden items. In Slateport, hand the parts to Captain Stern at the Oceanic Museum — two Team Aqua grunts appear but Stern keeps the goods."
+      },
+      {
+        "heading": "Slateport and Route 110",
+        "text": "At the Oceanic Museum, a ground-floor grunt gives TM46 Thief. Route 110 north of Slateport hides the Trick House — a shifting maze with the Trick Master that needs certain field moves, so return later. Your rival battles you on Route 110 and gives you the Dowsing Machine for finding hidden items. The Seaside Cycling Road needs a bike, so come back after Mauville."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Owned: Knuckle Badge, Old Rod, HM01 Cut, Exp. Share, Dowsing Machine. Devon Parts delivered to Captain Stern. Next continue along Route 110 to Mauville City to buy a bike and battle Wattson — remember to revisit Granite Cave's lower floors once you have the Mach Bike."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/04-dewford-town-granite-cave-slateport-city/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_4"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Granite Cave Steven Stone & Wattson's Dynamo Badge",
+    "description": "Return to Granite Cave's deep floors with the Mach Bike, settle Slateport business, then reach Mauville City to pick a bike and defeat Wattson for the Dynamo Badge.",
+    "sections": [
+      {
+        "heading": "Revisiting Granite Cave's lower floors",
+        "text": "With the Mach Bike you can descend into Granite Cave's lower floors — steep terrain only a cycling Pokémon can climb. This area offers extra Pokémon and items after your letter delivery on floor 1. If you don't have the bike yet, come back after reaching Mauville."
+      },
+      {
+        "heading": "Mauville City and Wally",
+        "text": "Route 110 leads to Mauville City — an industrial town with a Pokémon Center, Poké Mart, and Crooner's Cafe. On the way to the Gym, Wally challenges you with his Ralts; win to receive HM06 Rock Smash from Wally's uncle. Note: Rock Smash only works in the field after you have the Dynamo Badge."
+      },
+      {
+        "heading": "Choosing a bicycle",
+        "text": "Mauville's bike shop lets you choose the Mach Bike (fast, climbs steep cave slopes) or the Acro Bike (balanced, needed on Jagged Pass ledges). You can switch anytime by talking to the shop again — very useful since different areas need each bike."
+      },
+      {
+        "heading": "Defeating Wattson - Dynamo Badge",
+        "text": "Mauville Gym is led by Wattson with an Electric team (Magnemite, Voltorb, Magneton). Ground moves are the perfect answer — Ground-type Pokémon are immune to Electric and hit Wattson's team hard. Beat him for the Dynamo Badge and TM72 Volt Switch. Other Mauville items: TM48 Round from Crooner's Cafe and TM58 Sky Drop from the Poké Mart."
+      },
+      {
+        "heading": "Errands after the badge",
+        "text": "Back on Route 110, the Seaside Cycling Road is now rideable by bike, shortening the trip between Slateport and Mauville. The Trick House to the north of Route 110 can be retried — some maze rooms need field moves like Rock Smash or Strength. Granite Cave's deep floors are also fully open now."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Owned: Dynamo Badge (3/8), HM06 Rock Smash, a bicycle. The main path continues north on Route 111 from Mauville (use Rock Smash on boulders). An optional shortcut runs west on Route 117 to Verdanturf Town and through Rusturf Tunnel back to western Hoenn — a Pokémon Day Care sits just outside Mauville."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/05-mauville-city-wattson/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/04-dewford-town-granite-cave-slateport-city/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_5"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Crushing Maxie at Mt. Chimney & Flannery's Heat Badge",
+    "description": "Cross Routes 111-114 to rescue Professor Cozmo from Team Aqua, climb Mt. Chimney to defeat leader Archie, and earn the Heat Badge from Flannery in Lavaridge.",
+    "sections": [
+      {
+        "heading": "Route 111 and Rock Smash",
+        "text": "Ride north from Mauville onto Route 111 — use Rock Smash (Dynamo Badge) to break blocking boulders. A desert to the north is sealed by a sandstorm, so detour west to Route 112. On southern Route 112, your rival/neighbor heals your party and gives you HM04 Strength — usable in the field after the Heat Badge."
+      },
+      {
+        "heading": "Routes 113, 111 North, and Fallarbor Town",
+        "text": "On northern Route 111, Aarune introduces Secret Bases and gives TM94 Secret Power. Route 113 has a Glass Workshop whose owner gives you the Soot Sack. Fallarbor Town is a garden town with a third Contest Spectacular Hall, a Move Maniac, and Professor Cozmo's house — the professor studying Hoenn's fallen meteorite."
+      },
+      {
+        "heading": "Cozmo's kidnapping and Meteor Falls",
+        "text": "Team Aqua (in Alpha Sapphire) kidnaps Cozmo over his meteorite research. You and your rival chase to Route 114 and into Meteor Falls — a cave with rapids requiring field moves to explore deeply. Inside you fight a tag battle alongside your rival against admin Shelly of Team Aqua (Mightyena and Carvanha in Alpha Sapphire). Freeing Cozmo earns you TM23 Smack Down."
+      },
+      {
+        "heading": "Mt. Chimney - confronting Archie",
+        "text": "The cable car on Route 112 opens after Meteor Falls, carrying you up Mt. Chimney. At the summit, fight admin Shelly and then Team Aqua's leader Archie (Mightyena, Golbat, Sharpedo). Archie is called away to Mt. Pyre and leaves you the Meteorite — a key plot item. Bring healing items before this boss fight."
+      },
+      {
+        "heading": "Jagged Pass and Lavaridge Town",
+        "text": "Jagged Pass connects Mt. Chimney down to Lavaridge Town over one-way ledges — the Acro Bike is needed to climb back, so swap bikes at Mauville if you want to return. In Lavaridge, an old woman gives you a Pokémon Egg (keep a free party slot), a Black Belt outside the Mart gives TM75 Swords Dance, and the herb shop gives Charcoal."
+      },
+      {
+        "heading": "Defeating Flannery - Heat Badge",
+        "text": "Lavaridge Gym is led by Flannery with a Fire team — Water, Ground, and Rock moves work well. Beat her for the Heat Badge and TM50 Overheat; the badge unlocks field Strength. After the Gym, your rival gives you the Go-Goggles and you travel back to Petalburg together."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Owned: 4/8 badges (Stone, Knuckle, Dynamo, Heat), HM04 Strength, the Meteorite, and the Lavaridge Egg. After the Heat Badge the Route 111 desert opens — its northeast corner holds the Root and Claw Fossils to revive at Devon Corporation. Next, return to Petalburg City to face your father Norman and receive Surf to open the sea routes."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/06-route-111-fallarbor-town-meteor-falls/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/07-mt-chimney-jagged-pass-lavaridge-flannery/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_7"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Defeating Father Norman & Acquiring HM03 Surf",
+    "description": "Return to Petalburg to beat Norman for the Balance Badge and HM03 Surf, then surf the sea to Southern Island to meet Latias and receive the Mega Bracelet.",
+    "sections": [
+      {
+        "heading": "Defeating Norman - Balance Badge",
+        "text": "Petalburg Gym is now open. Its leader is Norman — your father — with a Normal-type team (Slaking, Vigoroth, Slaking). Slaking's Truant ability makes it act only every other turn, but it hits hard, so heal well and bring Fighting-types. You must beat the Gym trainers before reaching Norman. Win the Balance Badge and TM67 Retaliate."
+      },
+      {
+        "heading": "Receiving HM03 Surf",
+        "text": "Right outside the Gym, Wally and a relative give you HM03 Surf. The Balance Badge lets you use Surf in the field — unlocking all of Hoenn's sea routes: Routes 118, 122, 124, 127, and the sea paths to Lilycove, Mossdeep, and Sootopolis. Surf is also the key to Southern Island."
+      },
+      {
+        "heading": "Route 118 and Southern Island",
+        "text": "Surf across Route 118 eastward to a beach. Steven appears and leads you to Southern Island — a mysterious isle south of Hoenn. A fisherman near the beach gives the Good Rod (better fishing). You cannot Fly or Soar to Southern Island."
+      },
+      {
+        "heading": "The Latias battle and the Mega Bracelet",
+        "text": "On Southern Island you fight a multi battle against Matt (Team Aqua admin in Alpha Sapphire) and a grunt to protect Latias — the Eon that appears in Alpha Sapphire (Omega Ruby has Latios). After winning, Latias joins your party holding Latiasite, its Mega Stone. Steven recognizes its power and gives you the Mega Bracelet, enabling Mega Evolution."
+      },
+      {
+        "heading": "What the Balance Badge opens",
+        "text": "The Balance Badge unlocks field Surf. Newly reachable areas include the rest of Route 118 toward Fortree City, Route 122 (the sea route south of Fortree), and the waterways to Lilycove, Mossdeep, and Sootopolis. Expect tougher trainers on Route 118 and preparation for the Weather Institute further north."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Owned: 5/8 badges (added Balance), HM03 Surf, Mega Bracelet, Latias with Latiasite. Next stop: the Weather Institute on Route 119 is occupied by Team Aqua — liberate it to unlock Fly and reach Fortree City."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/08-petalburg-gym-norman-southern-island-route-119/",
+      "https://bulbapedia.bulbagarden.net/wiki/Southern_Island",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_8"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Weather Institute & Winona's Feather Badge",
+    "description": "Liberate the Weather Institute on Route 119, get Fly from your rival, collect the Devon Scope and your starter Mega Stone on Route 120, then beat Winona at Fortree City.",
+    "sections": [
+      {
+        "heading": "Route 119 - the occupied Weather Institute",
+        "text": "Head north from Petalburg onto Route 119 — Winona's Weather Institute is held by Team Aqua grunts. Defeat the grunts and then admin Shelly (her Castform appears in Alpha Sapphire). After liberation, a researcher gives you a Castform and a scientist gives you a Rocky Helmet — a useful defensive item for upcoming boss fights."
+      },
+      {
+        "heading": "Receiving HM02 Fly",
+        "text": "On Route 119 after freeing the Institute, your rival battles you with a strong team (Wailmer, Shroomish, and your evolved starter). Win to receive HM02 Fly — usable in the field only after the Feather Badge, so remember that requirement."
+      },
+      {
+        "heading": "Route 120 - Devon Scope and a Mega Stone",
+        "text": "Route 120 contains the Safari Zone, and Steven appears to demonstrate the invisible Kecleon. He gives you the Devon Scope (to reveal hidden Pokémon) and the Mega Stone matching your starter — Sceptilite, Blazikenite, or Swampertite. This is your first chance to Mega Evolve your starter."
+      },
+      {
+        "heading": "Fortree City - the invisible Kecleon",
+        "text": "Fortree City is a treetop town with Fortree Gym. The Gym entrance is blocked by an invisible Kecleon — only the Devon Scope reveals and lets you battle it. The town has many treehouses: an old woman in one gives TM10 Hidden Power through a guessing game, and several trainers live in the trees."
+      },
+      {
+        "heading": "Defeating Winona - Feather Badge",
+        "text": "Fortree Gym is led by Winona with an all-Flying team (Swellow, Pelipper, Skarmory, Altaria). Electric, Ice, and Rock moves work well — Altaria in particular is weak to Ice and Dragon. Beat her for the Feather Badge and TM19 Roost; the badge unlocks field Fly to any visited Pokémon Center."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Owned: 6/8 badges (added Feather), HM02 Fly, Devon Scope, starter Mega Stone. Next: head south on Route 120 to Route 121 then Mt. Pyre, where Team Aqua is after the ancient orbs, followed by the Lilycove trip."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/08-petalburg-gym-norman-southern-island-route-119/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/09-fortree-city-route-120-winona/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_11"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Storming Lilycove Magma Hideout & Tate & Liza's Mind Badge",
+    "description": "Climb Mt. Pyre for the orbs, chase the stolen submarine to Lilycove, storm the Team Aqua Hideout for the Master Ball, then reach Mossdeep and beat Tate & Liza for the Mind Badge and HM07 Dive.",
+    "sections": [
+      {
+        "heading": "Routes 121-122 and Mt. Pyre",
+        "text": "From Fortree go south on Route 120 to Route 121 then Route 122 — a short sea route requiring Surf. On Mt. Pyre, Team Aqua grunts discuss taking an orb. On floor 1 an old woman gives you the Cleanse Tag; climb to floor 3, take the south hallway outside, and follow the exterior path to the summit — the Dowsing Machine finds hidden items near the top."
+      },
+      {
+        "heading": "The summit orb battle",
+        "text": "At the summit, defeat the grunts; the Team Aqua leader takes one orb and leaves while admin Matt stays behind to fight with a strong Sharpedo in Alpha Sapphire. Afterwards the elders give you the other orb — you end up keeping both orbs needed for Kyogre's Primal Reversion."
+      },
+      {
+        "heading": "Lilycove City - rival battle and Altarianite",
+        "text": "Fly to Slateport where two Team Aqua grunts steal the submarine at the harbor — Captain Stern ferries you to Lilycove City. On the stairs north of the Pokémon Center, your rival battles you with their strongest team yet (levels 37-39). Winning opens the north half of town: the department store and Move Deleter. In the house east of the Pokémon Center, show an Altaria to the man for Altarianite."
+      },
+      {
+        "heading": "The Team Aqua Hideout",
+        "text": "Surf northeast from Lilycove's beach into the cove to enter the hideout — a warp-tile maze with a horde of five Poochyena-using grunts near the end. Route 124 stays blocked until the admin is beaten. The admin waits at the end; the leader escapes by submarine. Important: take the Master Ball from the leader's room BEFORE fighting the admin — the two balls beside it are wild Electrode. TM97 Dark Pulse lies inside."
+      },
+      {
+        "heading": "Route 124 and Mossdeep City",
+        "text": "Leave and Surf east along Route 124 to Mossdeep City. Here: a girl in the Mart gives TM60 Quash, a fisherman's house gives the Super Rod (catches rarer species), and a sailor on Space Center floor 1 gives a Sun Stone. The Gym is a double battle against Tate and Liza with Lunatone and Solrock. Win the Mind Badge and TM04 Calm Mind."
+      },
+      {
+        "heading": "Steven's house and HM07 Dive",
+        "text": "After the Gym, a disturbance near Route 128 pulls Steven away — he takes you to his house and gives you HM07 Dive plus the Devon Scuba Gear. Dive lets you explore dark underwater areas — the key to Seafloor Cavern. The Mind Badge enables field Dive. Stock up on Potions and Revives before the deep cave ahead."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Owned: 7/8 badges (added Mind), Master Ball, HM07 Dive, Scuba Gear, Altarianite. Only Wallace at Sootopolis remains — the path runs through Seafloor Cavern where Team Aqua prepares to revive Kyogre."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/10-mt-pyre-slateport-harbor-lilycove-city/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/11-lilycove-hideout-mossdeep-city-tate-and-liza/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_14"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Awakening Primal Kyogre & Wallace's Rain Badge",
+    "description": "Dive through Seafloor Cavern to defeat Archie for the last time, face Primal Kyogre in the Cave of Origin, receive the Eon Flute, then beat Wallace for the Rain Badge and HM05 Waterfall.",
+    "sections": [
+      {
+        "heading": "Routes 127-128 and Seafloor Cavern",
+        "text": "From Mossdeep take Route 127 south to Route 128 — dark water around a ring-shaped island. Use Dive to enter Seafloor Cavern (the Dowsing Machine doesn't work underwater). Push boulders and ride currents inside; TM55 Scald sits on a small island and TM26 Earthquake before the final descent."
+      },
+      {
+        "heading": "The final battle with Archie",
+        "text": "The last room of Seafloor Cavern holds the battle against Team Aqua's leader Archie — a team of Mightyena, Muk, Crobat, and Sharpedo. This is his final story confrontation. Afterwards Kyogre awakens, covering Hoenn in heavy rain."
+      },
+      {
+        "heading": "Reaching Sootopolis and the Cave of Origin",
+        "text": "Return north on Route 127, then northwest to Route 126 — Surf to the south of the central crater, dive, and surface inside Sootopolis City. Just before the Cave of Origin you receive the Aqua Suit (Magma Suit in Omega Ruby). Save first — there's an exit door if you're not ready."
+      },
+      {
+        "heading": "The Primal Kyogre battle",
+        "text": "Descend to the bottom of the Cave of Origin to meet Kyogre at level 45 — it automatically undergoes Primal Reversion as the battle begins (Primordial Sea replaces Drizzle). Kyogre can be caught, is coded to never be Shiny, and holds its orb after the fight — you keep both orbs. If you run or defeat it, it reappears after the credits."
+      },
+      {
+        "heading": "The Eon Flute and normalized weather",
+        "text": "After the battle, Steven gives you the Eon Flute — use it to have Mega Latias escort you, unlocking Soaring across Hoenn. The abnormal weather caused by Kyogre fades and the sea returns to normal. The Eon Flute is the key to major post-game content."
+      },
+      {
+        "heading": "Defeating Wallace - Rain Badge",
+        "text": "Surf to Sootopolis's central island, step on every ice tile in the Gym (falling drops you to a lower floor, so hit each one). Wallace fields a strong Water team; Electric and Grass moves work well. Beat him for the Rain Badge — the 8th badge — and HM05 Waterfall for climbing falls. Afterwards fly to Littleroot and talk to Professor Birch to upgrade the National Pokédex."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Owned: all 8/8 badges, Primal Kyogre faced (and catchable), Eon Flute, HM05 Waterfall, National Pokédex. Final stretch: Ever Grande City via the waterfall, Victory Road, and the Pokémon League."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/12-seafloor-cavern-sootopolis-city-wallace/",
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Cave_of_Origin"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Victory Road Challenge & Hoenn Elite Four Showdown",
+    "description": "Climb the waterfall to Ever Grande City, conquer Victory Road and Wally, then battle Sidney, Phoebe, Glacia, Drake, and Champion Steven back-to-back.",
+    "sections": [
+      {
+        "heading": "Ever Grande City and Victory Road",
+        "text": "From Sootopolis use Waterfall to climb the giant waterfall to Ever Grande City — Hoenn's largest city with a Pokémon Center at the summit. Victory Road lies to the north: a long cave needing Surf, Strength, and Waterfall. Restock healing items — there is no Pokémon Center inside."
+      },
+      {
+        "heading": "Wally's final Victory Road battle",
+        "text": "At the end of Victory Road, Wally — your companion rival all journey — challenges you with a strong team (Altaria, Delcatty, Roselia, Magneton, Gallade; his Gallade can Mega Evolve). Beat him to receive the Dawn Stone for evolving many species."
+      },
+      {
+        "heading": "The Pokémon League - five battles in a row",
+        "text": "Ever Grande's League runs five consecutive battles with NO Pokémon Center between them — though items still work. Order: Sidney (Dark), Phoebe (Ghost), Glacia (Ice), Drake (Dragon), then Champion Steven Stone. Heal fully before each fight and bring a diverse, type-covered team."
+      },
+      {
+        "heading": "Champion Steven Stone",
+        "text": "Steven is Hoenn's strongest champion with a diverse team including Metagross holding Metagrossite — it can Mega Evolve mid-battle into a Steel/Psychic powerhouse. Prepare Pokémon covering its weaknesses and expect heavy damage. This is the final hurdle before the Hall of Fame."
+      },
+      {
+        "heading": "The Hall of Fame and after the credits",
+        "text": "Defeating Steven enters you into the Hall of Fame, the credits roll, and you officially become Hoenn's new Champion. However the story isn't over — a 'to be continued' card teases the major post-game: Soaring with the Eon Flute, Mirage Spots, the Delta Episode, and catchable legends."
+      },
+      {
+        "heading": "Checklist and what unlocks next",
+        "text": "Completed: Victory Road, all four Elite Four, and Champion Steven. You're now free to explore: use the Eon Flute to soar, hunt Mirage Spots, and prepare for the Delta Episode — the remake's signature story chapter."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_25"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Coronation - Champion Steven Stone & Mega Metagross Climax",
+    "description": "Defeat Steven and enter the Hall of Fame — the crowning moment as Hoenn's new Champion, plus what Mega Evolution unlocks for the journey ahead.",
+    "sections": [
+      {
+        "heading": "The final battle with Steven",
+        "text": "Champion Steven Stone fields Metagross holding Metagrossite — a Steel/Psychic Pokémon that can Mega Evolve mid-battle with overwhelming offense and defense. His team covers many types, so bring broadly super-effective coverage (Ground, Fire, Dark, Psychic) and heal fully beforehand. This is the last challenge before the Hall of Fame."
+      },
+      {
+        "heading": "Entering the Hall of Fame",
+        "text": "After Steven falls, the coronation ceremony plays: your name is recorded in Hoenn's Hall of Fame and you earn the Champion title as the credits roll. The game does NOT end — you can keep hunting Pokémon, challenge the Battle Maison tower in Kiloude City, and explore all of Hoenn with 8 badges and every HM."
+      },
+      {
+        "heading": "Mega Evolution is now open",
+        "text": "With the Mega Bracelet you can Mega Evolve any Pokémon holding its matching Mega Stone. Stones you already own include your starter stone (Sceptilite/Blazikenite/Swampertite), Altarianite, Latiasite, and others found in-game via events, the Battle Maison, or Mirage Spots. Check your Pokédex to see which of your Pokémon can Mega Evolve."
+      },
+      {
+        "heading": "What opens after the Hall of Fame",
+        "text": "As Champion you can: rematch the Elite Four and Gym Leaders, access the Battle Maison in Kiloude City for rewards, and take on daily/weekly-style challenges. Most importantly, the Eon Flute is ready for Soaring, and the Delta Episode is about to begin."
+      },
+      {
+        "heading": "Checklist before the Delta Episode",
+        "text": "Before the final chapter, make sure to: fully heal your strongest team, stock Potions/Revives/Ethers, review your Mega Stones, and brace for tough Delta Episode boss fights — most notably the level 70 Rayquaza atop Sky Pillar and Deoxys afterwards."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/",
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/14-delta-episode/",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "The Delta Episode - Saving Earth, Rayquaza & Deoxys Space Showdown",
+    "description": "After the credits the Delta Episode begins: Team Aqua threatens Earth with a meteorite, you climb Sky Pillar to catch Rayquaza, fly into space to destroy the meteor, and face Deoxys.",
+    "sections": [
+      {
+        "heading": "After the credits - 'To be continued'",
+        "text": "After beating Steven and the credits, your rival challenges you to one more friendly battle on Route 103, then the scene ends with a 'to be continued' card. The next time you load the game, the Delta Episode officially begins — you wake up in your Littleroot bedroom."
+      },
+      {
+        "heading": "Littleroot and Zinnia's arrival",
+        "text": "You wake and receive a pair of tickets to the Mossdeep star show. Outside you meet Zinnia — a mysterious woman — and your rival says their Key Stone has been stolen. At Wally's house in Petalburg, a Team Aqua admin demands Wally's Key Stone: defeat the admin, then Steven calls you to Devon Corporation."
+      },
+      {
+        "heading": "Meteorite shards and Zinnia's team",
+        "text": "Steven and his father explain the meteorite threat. You need two Meteorite Shards: one in Granite Cave (battle Zinnia in the cave-painting room with Tyrantrum, Altaria, Salamence around levels 55-57), and one in Meteor Falls' back room (use Waterfall, climb ladders, win a double battle against an old couple, then meet Steven at the top). Zinnia then reveals herself as Team Aqua's ally."
+      },
+      {
+        "heading": "The Mossdeep Space Center attack",
+        "text": "Grunts attack Devon Corp then Mossdeep Space Center — a horde battle against five grunts followed by a double battle with an admin and grunt (Steven assists). Afterwards you navigate the hideout's warp-tile maze; in a cutscene, Archie hands you Sharpedonite (Cameruptite in Omega Ruby)."
+      },
+      {
+        "heading": "Sky Pillar and Rayquaza",
+        "text": "Wallace tells you to go to Sky Pillar and battles you at the Route 131 entrance. Climb the pillar while Zinnia recounts Draconid history. At the top, Rayquaza is summoned and devours the Meteorite — you MUST catch it at level 70 (if you run or defeat it, you must battle again until caught). Rayquaza learns Dragon Ascent, enabling Mega Evolution without a stone at full HP."
+      },
+      {
+        "heading": "Flying to space and Deoxys",
+        "text": "Use Rayquaza to fly into space and destroy the meteorite before it hits Earth. Deoxys appears — you may battle or catch it (it has multiple forms). After the fight you return, and Zinnia's Whismur delivers a farewell letter — the Delta Episode ends."
+      },
+      {
+        "heading": "Rewards after the Delta Episode",
+        "text": "Back in Littleroot, Norman gives you the S.S. Ticket and your mother gives you Latiosite (Alpha Sapphire gets Latiosite; Omega Ruby gets Latiasite — matching each version's Eon). Birch on Route 101 then offers Johto starters, followed by Unova starters. This concludes the game's entire main story."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/14-delta-episode/",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Soaring in the Sky & Discovering Mirage Spots",
+    "description": "Use the Eon Flute to Mega Evolve Latias and fly across Hoenn, discovering Mirage Spots with rare Pokémon and special legendary encounters.",
+    "sections": [
+      {
+        "heading": "Unlocking Soaring",
+        "text": "After receiving the Eon Flute from Steven in the Cave of Origin, use it anytime to summon Latias (Latios in Omega Ruby) — it Mega Evolves and lets you fly. Important: Soaring works even if you don't own Latias/Latios and don't need the Mega Stone — only the Eon Flute matters."
+      },
+      {
+        "heading": "How to fly and land",
+        "text": "In the sky you fly freely around Hoenn in a manner similar to Fly but more flexible. When passing over locations marked on the Hoenn map that you've visited on foot, press A to land — the same restriction as Fly applies. You can also land at Mirage Spots and special islands."
+      },
+      {
+        "heading": "What are Mirage Spots",
+        "text": "Mirage Spots are strange phenomena appearing randomly in the sky, marked by bright red beams. One new spot appears each day and vanishes at day's end. There are four types: Mirage Island, Mirage Cave, Mirage Forest, and Mirage Mountain, plus the rarer Crescent Isle. Meeting other players via StreetPass exchanges Mirage Spots — spots received this way contain no hidden items."
+      },
+      {
+        "heading": "Pokémon on Mirage Spots",
+        "text": "Each spot has its own Pokémon table by location. Examples: the Mirage Forest north of Route 111 has Kricketune and Larvesta (plus a one-time TM74 Gyro Ball); the Mirage Island west of Route 104 has Darmanitan, Venomoth, Xatu, Zebstrika; other spots feature Audino, Sunkern, Purugly, Cherrim and more. Spots also hide one-time items/TMs like Ether, Big Pearl, and Star Piece."
+      },
+      {
+        "heading": "Legendaries in the sky and on Mirage Spots",
+        "text": "Some legendaries only appear while Soaring with specific party requirements: south of Dewford, Dialga (Alpha Sapphire only) or Palkia (Omega Ruby only) appears with Uxie, Mesprit, and Azelf in your party; south of Route 131 has Landorus with Tornadus and Thundurus; Thundurus (Alpha Sapphire) appears with Castform; Giratina needs both Dialga and Palkia; Kyurem north of Mt. Chimney needs both Reshiram and Zekrom. Mirage Spot legendaries include Nameless Cavern's lake trio (needs 3 max-friendship Pokémon), Cresselia on Crescent Isle, Cobalion on Pathless Plain, and Entei on Trackless Forest during set hours."
+      },
+      {
+        "heading": "Practical benefits of Soaring",
+        "text": "Soaring is the only way to reach certain areas (Crescent Isle, distant islands) and meet Pokémon absent from Hoenn's normal tables — including older-generation legendaries. It's also extremely convenient for fast travel after exploring the map. Check Mirage Spots daily since they rotate and hold rare items."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/jeux-video/rubis-omega-saphir-alpha/mirage-spots/",
+      "https://www.serebii.net/pokearth/hoenn/soaringinthesky.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Soaring_in_the_sky"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "HMs & Essential Competitive Items Reference",
+    "description": "A complete list of all 7 Hidden Machines in Alpha Sapphire — where to get each, the required badge, and practical field uses.",
+    "sections": [
+      {
+        "heading": "All 7 HMs at a glance",
+        "text": "Alpha Sapphire has 7 Hidden Machines: HM01 Cut, HM02 Fly, HM03 Surf, HM04 Strength, HM05 Waterfall, HM06 Rock Smash, HM07 Dive. Each works in the field only with its matching badge — Surf needs the Balance Badge, Fly needs Feather, Strength needs Heat, Dive needs Mind, Waterfall needs Rain, Rock Smash needs Dynamo, and Cut needs Stone."
+      },
+      {
+        "heading": "HM01 Cut - slicing trees",
+        "text": "Received from the man inside the house left of Rustboro's Pokémon Center. Clears blocking trees across routes, opening shortcuts and new areas. Requires the Stone Badge."
+      },
+      {
+        "heading": "HM02 Fly - fast travel",
+        "text": "Your rival gives it after the Route 119 battle (post-Weather Institute liberation). Fly to any discovered Pokémon Center — extremely convenient for healing. Requires the Feather Badge."
+      },
+      {
+        "heading": "HM03 Surf - riding waves",
+        "text": "Wally and a relative give it outside Petalburg Gym after you beat Norman. Opens all of Hoenn's sea routes: Routes 118, 122, 124, 127, and the waterways to Lilycove, Mossdeep, and Sootopolis. Requires the Balance Badge."
+      },
+      {
+        "heading": "HM04 Strength - pushing boulders",
+        "text": "Your rival gives it on southern Route 112 before Fallarbor. Pushes large boulders blocking paths in caves and routes. Requires the Heat Badge."
+      },
+      {
+        "heading": "HM05 Waterfall - climbing falls",
+        "text": "Wallace gives it after you defeat him at Sootopolis Gym. Ascends waterfalls — most importantly the giant fall leading to Ever Grande City and Victory Road. Requires the Rain Badge."
+      },
+      {
+        "heading": "HM06 Rock Smash - breaking rocks",
+        "text": "Wally's uncle gives it in Mauville City after you beat Wally's Ralts battle. Smashes cracked boulders on routes and in caves (Granite Cave, Seafloor Cavern) for items and Pokémon. Requires the Dynamo Badge."
+      },
+      {
+        "heading": "HM07 Dive - underwater exploration",
+        "text": "Steven gives it at his house after the Mossdeep Gym (Mind Badge). Dives into dark water — required for Seafloor Cavern and other deep-sea areas. Requires the Mind Badge."
+      },
+      {
+        "heading": "Competitive and utility items",
+        "text": "Beyond HMs, battle-supporting items exist: choice items (Choice Specs/Scarf/Band), Leftovers, Life Orb and more are sold at major Poké Marts and Lilycove's department store. Held items also come from the Pickup ability, the Battle Maison, Mirage Spots, and NPCs. The Dowsing Machine (Route 110) finds hidden items — use it constantly."
+      },
+      {
+        "heading": "HM usage tips",
+        "text": "An HM only needs to be taught once, then can be deleted to free move slots — but a Pokémon must know it to use it in the field. Fly only reaches visited Pokémon Centers; Surf/Waterfall need water terrain; Strength/Dive need the right obstacles. Always keep a Fly user and a Surf user in your reserve party."
+      }
+    ],
+    "references": [
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/",
+      "https://bulbapedia.bulbagarden.net/wiki/Hidden_Machine"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Secrets of Ultra Rare & Legendary Beasts",
+    "description": "How to obtain Alpha Sapphire's rarest legendaries: Primal Kyogre, Mega Rayquaza, Latias, Deoxys, plus event and version-exclusive rare Pokémon.",
+    "sections": [
+      {
+        "heading": "Primal Kyogre - Alpha Sapphire's mascot beast",
+        "text": "Kyogre is Sapphire's mascot and Alpha Sapphire's signature legend. It's catchable in the Cave of Origin (Sootopolis) at level 45 after the Primal Reversion battle — it enters battle already Primal but the caught specimen is regular Kyogre. To make it Primal Revert again it must hold the Blue Orb (the one Team Aqua used); you receive both the Red and Blue Orbs during the story. Kyogre can never be Shiny."
+      },
+      {
+        "heading": "Rayquaza - the super-ancient dragon",
+        "text": "Rayquaza has only one source: catch it during the Delta Episode atop Sky Pillar at level 70. It learns Dragon Ascent — the signature move enabling Mega Evolution into Mega Rayquaza WITHOUT a Mega Stone (requires knowing Dragon Ascent and full HP). If you run or defeat it, you must battle again until it's caught — don't give up mid-fight."
+      },
+      {
+        "heading": "Latias - Alpha Sapphire's Eon",
+        "text": "Latias is Alpha Sapphire's Eon (Omega Ruby has Latios). You receive Latias free on Southern Island during the story — it already holds Latiasite. The other Eon (Latios in AS) is only available through limited Eon Ticket/Mystery Gift events. After the Delta Episode, your mother gives you Latiosite in preparation."
+      },
+      {
+        "heading": "Deoxys - the alien Pokémon",
+        "text": "Deoxys appears at the end of the Delta Episode after you use Rayquaza to destroy the meteorite in space. You may battle or catch it — and it has multiple forms (Normal, Attack, Defense, Speed) that change by location/conditions. It's the only legendary 'from beyond Earth' in the game."
+      },
+      {
+        "heading": "Soaring and Mirage Spot legendaries",
+        "text": "Beyond the story, older-generation legendaries are huntable via Soaring: Dialga (Alpha Sapphire only) south of Dewford with the full lake trio Uxie/Mesprit/Azelf in your party; Thundurus (AS only) with Castform; Landorus with Tornadus + Thundurus; Giratina with Dialga + Palkia; Kyurem north of Mt. Chimney with Reshiram + Zekrom. Mirage Spot legends include Cresselia (Crescent Isle), Cobalion (Pathless Plain), Entei (Trackless Forest), and the Azelf/Mesprit/Uxie trio (Nameless Cavern needs 3 max-friendship Pokémon)."
+      },
+      {
+        "heading": "Event legendaries and Mythicals",
+        "text": "Some legendary Pokémon can't be caught in-game and only came via ended Mystery Gift events: Jirachi (2016 event), Mew, Celebi and others — check Pokémon Bank or any still-open distributions. Absol appears wild on Route 120 in Alpha Sapphire (not available the same way in Omega Ruby) — no event needed. Seviper and Lunatone are Alpha Sapphire version exclusives on Route 114/Meteor Falls."
+      },
+      {
+        "heading": "Legendary hunting checklist",
+        "text": "To complete the legendary collection: catch Kyogre at the Cave of Origin, catch Rayquaza at Sky Pillar, own Latias from Southern Island, find Deoxys after the Delta Episode, and use the Eon Flute to Soar for older legendaries. Check party requirements carefully before each encounter — many spots demand specific Pokémon in your team."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Primal_Reversion",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Soaring_Legendaries"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "alpha-sapphire",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "NPC Trades Guide",
+    "description": "Only 3 NPC trades exist in Alpha Sapphire — the full list of required Pokémon, locations, and what you receive in return.",
+    "sections": [
+      {
+        "heading": "NPC trade overview",
+        "text": "Alpha Sapphire (and Omega Ruby) contains only 3 NPC trades in the entire game — far fewer than earlier generations. Each trade swaps one of your Pokémon for an NPC's. In Generation VI you CAN trade the Pokémon back to the NPC later — unlike Generations II-V. Received Pokémon nicknames cannot be changed."
+      },
+      {
+        "heading": "Trade 1: Slakoth → Makuhita (Rustboro)",
+        "text": "Location: Rustboro City, house directly next to Rustboro Gym. Boy Darrell (Japanese: Maureen) trades your Slakoth for Makuhita named 'Makit' at level 9, OT Darrell, Brave nature, holding X Attack, knowing Tackle/Focus Energy/Sand Attack/Arm Thrust. Slakoth is found fastest in Petalburg Woods (about 5% grass rate)."
+      },
+      {
+        "heading": "Trade 2: Spinda → Skitty (Fortree)",
+        "text": "Location: Fortree City, treehouse directly right of the Pokémon Center. Girl Elyssa (Japanese: Yukipon) trades your Spinda for Skitty named 'Skitit' at level 30, Naughty nature, holding Magost Berry, knowing Copycat/Feint Attack/Charm/Wake-Up Slap. Spinda is common on Route 113 (about 60%)."
+      },
+      {
+        "heading": "Trade 3: Bellossom → Corsola (Pacifidlog)",
+        "text": "Location: Pacifidlog Town, southeast house by the Pokémon Center. Woman Lane (Japanese: Satochin) trades your Bellossom for Corsola named 'Coroso' at level 50, Calm nature, holding Heart Scale, knowing Power Gem/Mirror Coat/Earth Power/Flail. Bellossom evolves from Gloom via Sun Stone — wild Gloom appears on Routes 119, 120, 121, 123."
+      },
+      {
+        "heading": "Pokémon you need to prepare",
+        "text": "The three Pokémon to bring: Slakoth (Petalburg Woods), Spinda (Route 113), and Bellossom (evolve Gloom with a Sun Stone). Catch or obtain them BEFORE reaching each trade — some routes need HMs or deep progression. Check the received Pokémon's level and moveset before trading — some NPC offers are weaker or poorly suited to your team."
+      },
+      {
+        "heading": "Notes and tips",
+        "text": "With only 3 trades, don't rush — weigh whether each received Pokémon actually helps your team. Makuhita is weak but evolves into Hariyama; Skitty evolves into Delcatty; Corsola evolves into Cursola (uncommon). You can trade back anytime if you change your mind — Generation VI allows returning Pokémon to the NPC. Some trades have hidden requirements (e.g., talking to another NPC first) — speak with everyone in the house before trading."
+      }
+    ],
+    "references": [
+      "https://oraswiki.com/misc-info/in-game-trades/",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire",
+      "https://www.serebii.net/omegarubyalphasapphire/ingametrade.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

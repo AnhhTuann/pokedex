@@ -1,0 +1,606 @@
+[
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Arrival in Postwick",
+    "description": "Your journey to the Galar region begins at Postwick Port: a demonstration battle with Leon, the nursery, and meeting your new rival.",
+    "sections": [
+      {
+        "heading": "Getting to Galar",
+        "text": "After the opening boat ride, create your character and head ashore at Postwick Port. The local lead Professor is Magnolia, and the Professor's son is Hop, who quickly becomes your rival for the Galar Pokémon League. Leon, the undefeated Champion of Galar, is also on the docks."
+      },
+      {
+        "heading": "Battling Leon",
+        "text": "On the way into town, Leon challenges you to a battle to test your potential. Treat it as a first taste of real battles rather than something to win; a balanced team of a few trained Pokémon is enough. After the fight, Leon leaves you to continue your adventure."
+      },
+      {
+        "heading": "The nursery and Yamper",
+        "text": "The player's house sits next to the Pokémon Nursery in Postwick, where Hop is staying while studying with Professor Magnolia. A young Yamper has wandered into the nursery and is adopted as your partner; it fights beside you and can be used to clear debris blocking paths and doors around Galar."
+      },
+      {
+        "heading": "What to do next",
+        "text": "Explore Postwick, talk to the residents, and check the local Pokémon Center and Poké Mart for supplies. When you are ready, leave town southward through the tall grass into the Slumbering Weald, Galar's forested region, where your first serious catches and battles await."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Defeat Leon's demonstration battle, get Yamper as your partner, buy a few healing items and Poké Balls at the Poké Mart, and confirm your Bag and options menus work before leaving Postwick."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Slumbering Weald and Wedgehurst",
+    "description": "Cross Galar's great forest, battle your first rival, and choose your starter Pokémon at Rowe's house in Wedgehurst.",
+    "sections": [
+      {
+        "heading": "Entering the Slumbering Weald",
+        "text": "Head south from Postwick into the Slumbering Weald, a dense forest full of tall grass. Wild Pokémon here include early Galar species; catch a handful so you have options before your first real trainer battles. Keep an eye on your party's health and use the items you bought in Postwick if needed."
+      },
+      {
+        "heading": "First rival battle",
+        "text": "Rival Hop appears during the forest sequence and challenges you to a battle. This fight is a good gauge of how your early team performs; winning is satisfying but the story continues either way."
+      },
+      {
+        "heading": "Reaching Wedgehurst",
+        "text": "Exit the forest eastward into Wedgehurst, a small town with a Pokémon Center, Poké Mart, and the local dojo run by a martial artist named Rowe. Rest at the Pokémon Center to heal your team before continuing."
+      },
+      {
+        "heading": "Choosing your starter",
+        "text": "Rowe is impressed by your progress and invites you into his house, where you choose your first partner Pokémon from three options: Grookey the Grass-type, Scorbunny the Fire-type, or Rookidee the Flying-type. Whichever you pick becomes a cornerstone of your party, though in this game you can still catch other Galar starters later through trades or special encounters, so choose the one you like."
+      },
+      {
+        "heading": "After the choice",
+        "text": "Battle Rowe himself for a test of your new starter, then leave Wedgehurst. The road north leads toward Galar Route 1 and the wider Galar region; the Pokémon Center in Wedgehurst remains your healing hub for the early game."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Catch several wild Pokémon in the Slumbering Weald, beat Hop and Rowe's battles, pick your starter, and restock Potions and Poké Balls before heading to Route 1."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Routes 1-2 and the Wild Area Gate",
+    "description": "Travel north through Galar's first routes, meet Professor Magnolia, and unlock the vast Wild Area at the city's edge.",
+    "sections": [
+      {
+        "heading": "Route 1 north",
+        "text": "From Wedgehurst, follow the road north onto Galar Route 1. The route winds through rolling fields with tall grass, berry trees, and a few optional trainer battles you can avoid or take. Stock up on Poké Balls and healing items at the last town before the Wild Area; once you enter it there are no shops until you reach a town inside."
+      },
+      {
+        "heading": "Route 2",
+        "text": "Route 2 continues the journey through more grassland and a small river area before the Wild Area Station, where Professor Magnolia and Hop await you with directions for what comes next."
+      },
+      {
+        "heading": "Professor Magnolia and the lab",
+        "text": "Meet Professor Magnolia properly at the research lab. She explains the Galar League and the Gym Challenge system: defeat eight Gym Leaders across the region to earn Badges, then compete in the Champion Cup. She also gives you the expedition-grade supplies that mark the next stage of your journey."
+      },
+      {
+        "heading": "Unlocking the Wild Area",
+        "text": "The Wild Area is a huge shared outdoor zone where wild Pokémon roam in visible overworld encounters at levels far higher than route grass. Use the camera to spot them, sneak up for an advantage, or trigger battles by walking into them. Weather changes affect which species appear, and Max Raid dens scattered around the area offer powerful Dynamax battles for rare items and Pokémon."
+      },
+      {
+        "heading": "Arriving in Motostoke",
+        "text": "Cross the Wild Area westward to reach Motostoke, the industrial city that serves as the hub for the first stretch of the Gym Challenge. The city has a Pokémon Center and Poké Mart; heal and restock here before the story events with Team Yell unfold."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Finish Routes 1-2, meet Professor Magnolia at the lab, enter the Wild Area for the first time, and reach Motostoke with a stocked Bag."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.serebii.net/swordshield/ss.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Motostoke and Team Yell",
+    "description": "Team Yell's ceremony in Motostoke goes wrong, pushing you toward Route 3 and the Galar Mine.",
+    "sections": [
+      {
+        "heading": "The opening ceremony",
+        "text": "Motostoke hosts the Gym Challenge opening ceremony, where Chairman Rose introduces himself and the stakes of the season's competition. Team Yell, the region's most powerful faction, arrives in force to cheer on their champion."
+      },
+      {
+        "heading": "Chaos and escape",
+        "text": "During the ceremony, Team Yell's supporters and Pokémon cause a commotion that disrupts the event. The player is swept up in the chaos and must escape Motostoke with the help of local allies while Team Yell's true intentions begin to surface."
+      },
+      {
+        "heading": "Route 3",
+        "text": "The only way onward runs through Galar Route 3, a long route east of Motostoke blocked partway by a tired Corviknight that forces you onto detours through grass. The route has berry trees, a flying taxi stop, and optional trainers; an Escape Rope key item is given along the way to exit dungeons quickly."
+      },
+      {
+        "heading": "Heading for the mine",
+        "text": "Route 3 leads directly into Galar Mine, a multi-part dungeon that is mandatory for the story. Heal at the Pokémon Center or a camp along the route before entering; the mine's interior has trainers and narrow paths."
+      },
+      {
+        "heading": "What this unlocks",
+        "text": "Clearing the mine opens Route 4 and the road to Turffield, where the first Gym Badge awaits. Keep collecting items and leveling along the way since Gym battles enforce catch and training level caps."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Watch the opening ceremony events, escape Motostoke, cross Route 3, and arrive at Galar Mine ready for the dungeon segment."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Galar Mine No. 1 and Route 4",
+    "description": "Fight through the Galar Mine's first section, meet its guardian, and exit onto Route 4 toward Turffield Stadium.",
+    "sections": [
+      {
+        "heading": "Entering the mine",
+        "text": "Galar Mine No. 1 is reached at the east end of Route 3. Follow the mine tracks north through narrow passages with optional trainer battles. Stock up on Repels or use careful movement to avoid unnecessary fights if your party is weak."
+      },
+      {
+        "heading": "The mine's guardians",
+        "text": "Deep in the mine you encounter the area's ancient guardian Pokémon defending its territory; the encounter escalates into a real battle you must win to proceed. This is also a good place to look for Galarian Slowpoke, whose evolved forms are notable collectors' targets in this game."
+      },
+      {
+        "heading": "Exit and Route 4",
+        "text": "After the guardian battle, leave the mine via its far exit onto Galar Route 4. The route leads south to Turffield, home of the first Gym in the region. Heal and check your team level before the Stadium."
+      },
+      {
+        "heading": "Gym Challenge basics",
+        "text": "In Galar, each Gym Leader enforces catch and training level limits so challengers cannot overlevel. After earning a Badge you can catch Pokémon up to a higher level and train party members further, so the first Badge meaningfully changes how you play."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Clear Galar Mine No. 1 including the guardian battle, exit to Route 4, reach Turffield, and arrive at the Stadium with a healthy team under the current level cap."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.serebii.net/swordshield/gyms.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Turffield Gym - Milo's Badge",
+    "description": "Complete Turffield Stadium's Wooloo herding mission and defeat Grass-type Gym Leader Milo for your first Badge.",
+    "order": 6,
+    "sections": [
+      {
+        "heading": "Entering Turffield Stadium",
+        "text": "Turffield Stadium is reached from Route 4 in Turffield, Galar's agricultural heartland. Before the leader battle, you must complete the Gym mission: herd groups of Wooloo into three pens while avoiding Gym Trainers stationed inside."
+      },
+      {
+        "heading": "The Wooloo mission",
+        "text": "Yamper helps drive the Wooloo toward the pens, but trainers inside each pen will challenge you, and wandering Pokémon can scatter the flock. Work methodically: clear the pens one at a time and use Yamper's ability when the Wooloo stray."
+      },
+      {
+        "heading": "Gym Leader Milo",
+        "text": "After the mission, face Milo, the Grass-type Gym Leader. He Dynamaxes his signature Pokémon during the battle, so come prepared with strong moves and ideally Pokémon that resist Grass or hit it super-effectively."
+      },
+      {
+        "heading": "Rewards and unlocks",
+        "text": "Winning grants the Grass-type Badge plus a TM, raises your catch and training level caps, and unlocks new features. Head out onto Route 5 south of Turffield toward Hulbury, the next city on the Gym Challenge path."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Finish all three Wooloo pens, defeat Milo, collect the Badge and TM, and heal at Turffield's Pokémon Center before Route 5."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Route 5, Hulbury and Galar Mine No. 2",
+    "description": "Head south to Hulbury, find Nessa by the lighthouse, clear the water maze, and earn the Water Badge.",
+    "order": 7,
+    "sections": [
+      {
+        "heading": "Route 5 south",
+        "text": "Leave Turffield south onto Galar Route 5, which crosses open fields and waterways toward Hulbury, a coastal city. Optional trainers and berry trees dot the route; restock at Turffield before the long walk."
+      },
+      {
+        "heading": "Finding Nessa",
+        "text": "In Hulbury, Gym Leader Nessa is not at the Stadium at first; you must find her near the city's lighthouse to trigger the challenge. Talk to townsfolk if you are unsure where to look."
+      },
+      {
+        "heading": "The water maze mission",
+        "text": "Hulbury Stadium's mission is a maze of paths blocked by massive pillars of water. Activate switches to redirect the flow and open routes while fighting Gym Trainers along the way; the layout rewards patience more than speed."
+      },
+      {
+        "heading": "Gym Leader Nessa",
+        "text": "Nessa Dynamaxes her signature Water-type Pokémon in the leader battle. Electric- and Grass-type moves are reliable answers; bring a team that can survive a strong Water hit if your coverage is thin."
+      },
+      {
+        "heading": "The second mine crossing",
+        "text": "After the Badge, the story sends you back through Galar Mine No. 2, a different section of the mine network that connects Hulbury's side of the region to Motostoke. Follow the tracks and clear the trainers to reach the Motostoke side."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Cross Route 5, locate Nessa at the lighthouse, clear the water maze, defeat her for the Water Badge, and traverse Galar Mine No. 2 to Motostoke."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Motostoke Gym - Kabu's Badge",
+    "description": "Return to Motostoke and beat Fire-type Gym Leader Kabu in the Stadium's point-earning mission.",
+    "order": 8,
+    "sections": [
+      {
+        "heading": "Back in Motostoke",
+        "text": "Arriving from Galar Mine No. 2 puts you back in industrial Motostoke. Before challenging the Gym, seek out Kabu in the mine or around town; he has been training for the Gym Challenge and is known as the wall many trainers hit."
+      },
+      {
+        "heading": "The fire mission",
+        "text": "Motostoke Stadium's mission is a race against other Gym Challengers: earn five points before they do by battling trainers and completing objectives around the Stadium floor. Stay aggressive but don't neglect healing between rounds."
+      },
+      {
+        "heading": "Gym Leader Kabu",
+        "text": "Kabu leads a Fire-type team and can Dynamax his ace in battle. Water-, Ground-, and Rock-type coverage is the standard answer; if you struggled here, revisit Route trainers or Max Raid dens to shore up levels within the cap."
+      },
+      {
+        "heading": "Rewards and onward path",
+        "text": "The Fire Badge raises your level caps again and grants a TM. The story now pushes you into the Wild Area's northern reaches toward Hammerlocke, where more of Team Yell's plot waits."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Complete Motostoke Stadium's point mission, defeat Kabu for the Fire Badge, then prepare for the Wild Area's northern section and Hammerlocke."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Stow-on-Side Gym - Allister's Badge",
+    "description": "Cross Route 6 to Stow-on-Side and take on Ghost-type Gym Leader Allister in the spinning-cup mission.",
+    "order": 9,
+    "sections": [
+      {
+        "heading": "Through the Wild Area north",
+        "text": "From Motostoke, head north through the Wild Area's second section toward Hammerlocke. The dens here are stronger than the southern ones; bring a full team and use Max Raid Battles for rare items when your party is ready."
+      },
+      {
+        "heading": "Hammerlocke town",
+        "text": "Hammerlocke is a grimy harbor town tied to Team Yell's operations. Visit its Pokémon Center and Poké Mart, and pick up any story items waiting here before pushing east to Route 6 and Stow-on-Side."
+      },
+      {
+        "heading": "Route 6",
+        "text": "Route 6 runs from the Wild Area toward Stow-on-Side, the region's fighting-sports town. Expect trainer battles and tall grass; heal in Hammerlocke or the route's camp before the Stadium."
+      },
+      {
+        "heading": "The cup-car mission",
+        "text": "Stow-on-Side Stadium's mission is one of the most unusual in Galar: ride a cup-shaped car along a track, steering left or right with the controls, dodging obstacles and using glowing green hands to boost over gaps, while Gym Trainers battle you between sections."
+      },
+      {
+        "heading": "Gym Leader Allister",
+        "text": "In Pokémon Shield, Allister leads the Ghost-type Gym here (the Fighting-type gym belongs to the sister version). His team punishes unprepared teams with status and tricky Ghost moves; Dark-, Steel-, and Ghost-type counters are recommended. He Dynamaxes his ace for the finale."
+      },
+      {
+        "heading": "Rewards",
+        "text": "The Ghost Badge, a TM, and raised level caps. From Stow-on-Side, continue toward the Glimwood Tangle and Ballonlea for the Fairy-type Gym."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Cross Wild Area II to Hammerlocke, traverse Route 6, complete the cup-car mission, and defeat Allister for the Ghost Badge."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://pokemondb.net/sword-shield/gymleaders",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Glimwood Tangle and Ballonlea Gym",
+    "description": "Push through the haunted Glimwood Tangle to Ballonlea and earn Opal's Fairy-type Badge.",
+    "order": 10,
+    "sections": [
+      {
+        "heading": "The Glimwood Tangle",
+        "text": "From Stow-on-Side, head east into the Glimwood Tangle, a foggy forest maze of hedges and identical-looking paths. The area is home to ghostly and psychic Pokémon; a good Ghost- or Dark-type helps both battles and navigation feel easier."
+      },
+      {
+        "heading": "Ancient Mural",
+        "text": "A large Ancient Mural stands in the Tangle and is tied to Galar's history and the legends of the region. Studying it is worthwhile lore and hints at the scale of the story to come, even though it is not strictly required to progress."
+      },
+      {
+        "heading": "Ballonlea",
+        "text": "The Tangle opens into Ballonlea, a pretty town with a Pokémon Center and Poké Mart. Heal here before the Gym; the Fairy-type challenge is one of the trickier mid-game fights because of how Fairy resists common attacking types."
+      },
+      {
+        "heading": "Gym Leader Opal",
+        "text": "Opal leads Ballonlea Stadium with a Fairy-type team and Dynamaxes her ace in battle. Poison- and Steel-type moves hit Fairy super-effectively; if your coverage is weak, consider catching or raising counters in the Wild Area first."
+      },
+      {
+        "heading": "Rewards and route onward",
+        "text": "The Fairy Badge and its TM raise your caps once more. The path forward runs back through the region's center toward Routes 7 and 8 and the mountain city of Circhester."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Cross the Glimwood Tangle, visit the Ancient Mural, heal in Ballonlea, defeat Opal for the Fairy Badge, and head toward Circhester."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Circhester Gym - Melony's Badge",
+    "description": "Climb to Circhester through Routes 7-8 and survive the ice-floe maze to defeat Melony.",
+    "order": 11,
+    "sections": [
+      {
+        "heading": "Routes 7 and 8",
+        "text": "From Ballonlea, travel through Routes 7 and 8, mountain roads with snow, cliffs, and strong trainers. The higher you climb, the more the party level matters; restock Potions and consider Max Raid rewards before the Stadium."
+      },
+      {
+        "heading": "Circhester",
+        "text": "Circhester is a gleaming city of glass and lights near the region's peak, home to the sixth Gym. Its Stadium specializes in Ice-type Pokémon in Pokémon Shield, led by Melony, the mother of Gordie."
+      },
+      {
+        "heading": "The ice mission",
+        "text": "The Circhester mission involves crossing a floor of ice floes that collapse underfoot; a detector warns you of weak spots, and Gym Trainers guard the path. Move deliberately and heal between attempts rather than rushing."
+      },
+      {
+        "heading": "Gym Leader Melony",
+        "text": "Melony Dynamaxes her Lapras during the leader battle and fields Ice-type Pokémon that punish slow or unprepared teams. Fighting-, Fire-, Rock-, and Steel-type coverage is the textbook answer."
+      },
+      {
+        "heading": "Rewards and onward",
+        "text": "The Ice Badge and TM raise your caps again. Only two Badges remain: Spikemuth's Dark-type Gym and Hammerlocke's Dragon-type Gym before the Champion Cup."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Traverse Routes 7-8 to Circhester, complete the ice-floe mission, defeat Melony for the Ice Badge, and continue toward Spikemuth."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Circhester_Stadium",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Spikemuth Gym - Piers' Badge",
+    "description": "Journey to the steel town of Spikemuth via Route 9 and earn the Dark-type Badge from Piers.",
+    "order": 12,
+    "sections": [
+      {
+        "heading": "Route 9",
+        "text": "From Circhester, take Route 9 east toward Spikemuth, a factory town built on steel and industry. The route has strong trainers and useful items; a tunnel cuts through the mountains later, but for now follow the main road."
+      },
+      {
+        "heading": "Spikemuth",
+        "text": "Spikemuth is dominated by Team Yell-aligned industry and has a Pokémon Center and Poké Mart for resupply. Story events here advance the Team Yell plot before the Gym battle."
+      },
+      {
+        "heading": "Gym Leader Piers",
+        "text": "Piers leads Spikemuth Stadium with a Dark-type team, the same in both game versions. Fairy-type moves hit Dark super-effectively, so a Fairy-type ace from Ballonlea is valuable here; he Dynamaxes his signature Pokémon in the finale."
+      },
+      {
+        "heading": "Mission structure",
+        "text": "As with the other Gyms, complete the Stadium's mission to reach Piers. Work through the required sections methodically and keep your team healed; the Dark-type fight rewards preparation more than raw levels."
+      },
+      {
+        "heading": "Rewards and onward",
+        "text": "The Dark Badge is the seventh Badge. To reach the final Gym, you must return through the Route 9 Tunnel, cross back over Route 7, and re-enter Hammerlocke for Raihan's Dragon-type challenge."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Cross Route 9 to Spikemuth, handle the story beats, complete the mission, defeat Piers for the Dark Badge, then take the Route 9 Tunnel back toward Hammerlocke."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://pokemondb.net/sword-shield/gymleaders",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Hammerlocke Gym - Raihan's Badge",
+    "description": "Return to Hammerlocke and earn the final Badge by beating Dragon-type Gym Leader Raihan.",
+    "order": 13,
+    "sections": [
+      {
+        "heading": "The Route 9 Tunnel",
+        "text": "After earning the Dark Badge, pass through the Route 9 Tunnel back to Route 7. The return trip crosses the same mountain region with stronger trainers; this is a good time to use Max Raids and camp to top up levels within the cap."
+      },
+      {
+        "heading": "Back in Hammerlocke",
+        "text": "Return to Hammerlocke, where the eighth and final Gym awaits. Story developments here reveal more of Chairman Rose and Team Yell's plan before the final challenge."
+      },
+      {
+        "heading": "The final mission",
+        "text": "Hammerlocke Stadium's mission involves navigating the Stadium's layout while contending with Team Yell interference; complete the required sections and defeat the intervening trainers to reach Raihan."
+      },
+      {
+        "heading": "Gym Leader Raihan",
+        "text": "Raihan leads a Dragon-type team and Dynamaxes his ace in battle. Ice-type moves are the classic answer since Drag- ons are weak to Ice; Fairy-type coverage also helps against Dragon moves. This is the last Badge before the Champion Cup."
+      },
+      {
+        "heading": "Eighth Badge unlocked",
+        "text": "With all eight Badges earned, the Gym Challenge is complete and the Champion Cup opens. Travel to Wyndon via Route 10 for the League semifinals."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Take the Route 9 Tunnel back, re-enter Hammerlocke, finish the final Gym mission, defeat Raihan for the Dragon Badge, and head to Wyndon."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Route 10 and the Wyndon Semifinals",
+    "description": "Travel to the crown city of Wyndon and compete in the Champion Cup semifinals against the region's top trainers.",
+    "order": 14,
+    "sections": [
+      {
+        "heading": "Route 10",
+        "text": "With eight Badges in hand, take Route 10 east from Hammerlocke toward Wyndon, Galar's capital and crown jewel of the region. The route is long and trainer-dense; heal and top off your team before the city."
+      },
+      {
+        "heading": "Wyndon",
+        "text": "Wyndon is a gleaming metropolis with a huge Pokémon Center, Poké Mart, and the stadium hosting the Champion Cup. Rest here and prepare your strongest six-Pokémon team."
+      },
+      {
+        "heading": "The semifinals",
+        "text": "The Champion Cup begins with semifinals against the region's elite trainers, including rivals and champions from other parts of Galar. Each opponent fields a high-level team with no catch cap, so enter with your best six and a plan for type coverage."
+      },
+      {
+        "heading": "Preparation tips",
+        "text": "Before the bracket, use Pokémon Camp to bond with your party, teach TMs for coverage moves, and consider Max Raid rewards for rare held items or Pokémon that patch team weaknesses."
+      },
+      {
+        "heading": "What comes next",
+        "text": "Win both semifinals to advance to the finals, where Champion Leon awaits atop Rose Tower. Losing sends you back to the bracket to retry, so treat each loss as a chance to adjust your lineup."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Reach Wyndon via Route 10, heal and finalize your team, win both semifinal matches, and prepare for Leon in the finals."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.serebii.net/swordshield/battletower.shtml"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Rose Tower, Leon and Eternatus",
+    "description": "Face Chairman Rose and Champion Leon, stop Eternatus, and decide the fate of Galar.",
+    "order": 15,
+    "sections": [
+      {
+        "heading": "The finals",
+        "text": "The Champion Cup finals take place in Wyndon Stadium against Champion Leon, who fields a full team of his own ace Pokémon. This is the hardest single battle of the main story; heal before entering and be ready to retry with adjusted moves."
+      },
+      {
+        "heading": "Rose Tower",
+        "text": "After the finals, Chairman Rose reveals his true plan at Rose Tower in Wyndon. Team Yell's role and the legend behind the tower unfold as the story moves toward its climax; follow the on-screen guidance through the tower's events."
+      },
+      {
+        "heading": "The Energy Plant and Eternatus",
+        "text": "The climax sends you through the Energy Plant in Hammerlocke to stop the ancient Pokémon Eternatus, which Rose has drawn power from to attempt Dynamaxing it. Battles here are story-critical and feature Dynamax mechanics at full force."
+      },
+      {
+        "heading": "Rescuing Galar",
+        "text": "Defeat Eternatus to halt Rose's plan and restore Galar. The ending includes league ceremony scenes and sets up the post-game; make sure to save after the credits so post-game content is unlocked."
+      },
+      {
+        "heading": "Version note",
+        "text": "In Pokémon Shield, the cover Legendary is Zamazenta, which becomes available to encounter after the main story in the Slumbering Weald; see the post-game chapter for details."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Win the finals against Leon, clear Rose Tower's story events, defeat Eternatus at the Energy Plant, watch the ending, and save to unlock post-game content."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "shield",
+    "language": "en",
+    "chapterTitle": "Post-Game: Battle Tower and Beyond",
+    "description": "After becoming Champion, tackle the Battle Tower, hunt rare Pokémon in Max Raid dens, and work toward a complete Galar Pokédex.",
+    "order": 16,
+    "sections": [
+      {
+        "heading": "The Battle Tower",
+        "text": "Back home, Leon has rebuilt Rose Tower into the Battle Tower, a ranked battle facility. Instead of fixed floors, you climb tiers from Beginning through Poké Ball, Great Ball, Ultra Ball, and Master Ball based on wins; losses drop your placement, so build a resilient six-Pokémon team. Leon himself guards the higher ranks with teams exclusive to him, including a Gigantamax Charizard rematch-style battle."
+      },
+      {
+        "heading": "Zamazenta and the Slumbering Weald",
+        "text": "Your cover Legendary Zamazenta waits in the Slumbering Weald after the main story. Defeating or capturing it is a personal goal rather than a requirement; Professor Magnolia also gives a Master Ball after you return home, usable once on any Pokémon."
+      },
+      {
+        "heading": "Max Raid dens",
+        "text": "The Wild Area's dens keep spawning powerful Dynamax Pokémon every day. Raid with other players or NPCs to earn rare items, Ability Patches, and event Pokémon; some dens feature version-exclusive or event-only species worth hunting."
+      },
+      {
+        "heading": "Version exclusives",
+        "text": "Pokémon Shield has its own set of version exclusives, including Goomy-Goodra, Galarian Ponyta-Rapidash, Larvitar-Tyranitar, Lotad-Ludicolo, Sableye, Lunatone, Croagunk-Toxicroak, Solosis-Reuniclus, Vullaby-Mandibuzz, Spritzee-Aromatisse, Oranguru, Drampa, Appletun, Eiscue, Cursola, and female Indeedee. To get Sword exclusives like the Deino and Jangmo-o lines, you must trade with Sword players or join their Max Raids, since connecting during a raid lets you catch that version's exclusive."
+      },
+      {
+        "heading": "Pokédex completion and side content",
+        "text": "Post-game goals include finishing the Galar Pokédex, breeding at the Day Care for Egg moves and shinies, visiting Pokémon Camp for bonding, and checking the Rotom that appears in the Slumbering Weald. Higher-level rematches with Gym Leaders also become available through the League Card album system."
+      },
+      {
+        "heading": "Scope note",
+        "text": "This chapter covers the base game's post-game only. The Isle of Armor and Crown Tundra expansions add separate regions, Kubfu, and Galarian forms such as Slowbro-Galarian; those are DLC content outside this guide's scope."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Enter the Battle Tower and climb tiers, encounter Zamazenta, farm Max Raid dens daily, hunt version exclusives via raids or trades, and work toward Pokédex completion."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/swordshield/battletower.shtml",
+      "https://pokemondb.net/sword-shield/exclusive",
+      "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

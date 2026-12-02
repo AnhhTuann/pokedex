@@ -1,0 +1,857 @@
+[
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Pallet Town and Oak’s Parcel",
+    "description": "Obtain your first Pokémon, deliver Oak’s Parcel, and pick up the Pokédex.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Obtain your first Pokémon, deliver Oak’s Parcel, and pick up the Pokédex."
+      },
+      {
+        "heading": "1. Meet Oak at the north exit",
+        "text": "Leave your house and try to walk into the Route 1 grass. Oak stops you and takes you to the lab. Choose Lv. 5 Bulbasaur, Charmander, or Squirtle. Your rival picks the starter with the type advantage. Use Tackle or Scratch in the opening fight. You can take a Potion from your bedroom PC before setting out.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 1,
+            "key": "bulbasaur",
+            "label": "Bulbasaur",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 4,
+            "key": "charmander",
+            "label": "Charmander",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 7,
+            "key": "squirtle",
+            "label": "Squirtle",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Collect the parcel",
+        "text": "Head north from Pallet through the grass and around the ledges to Viridian City. Pidgey and Rattata appear in the Route 1 grass. Enter the Poké Mart for Oak’s Parcel and heal at the Pokémon Center if needed."
+      },
+      {
+        "heading": "3. Deliver it and prepare to catch",
+        "text": "Go south down Route 1, hopping the south-facing ledges to shorten your return. Deliver the parcel at Oak’s Lab to get the Pokédex. You can ask the rival’s sister for a Town Map. Return to Viridian to buy Poké Balls."
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Obtain the starter and deliver the parcel to earn the Pokédex. Optionally visit Route 22 to the west. Continue north toward Route 2 and Viridian Forest in the next chapter."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_1"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "Viridian Forest and Brock’s Boulder Badge",
+    "description": "Traverse the forest and win the first badge in Pewter City.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Traverse the forest and win the first badge in Pewter City."
+      },
+      {
+        "heading": "1. Prepare in Viridian",
+        "text": "Buy Poké Balls and Antidotes. Route 22 west of town has an optional rival battle before the badge. Heal before trying it. The route can also supply an extra teammate before you tackle the forest."
+      },
+      {
+        "heading": "2. Follow Route 2 through the woods",
+        "text": "Leave Viridian north and take the forest gate. From the forest entrance follow the path east, up the right side, then west and around to the path leading north to the exit. Fight Bug Catchers along the way. Use an Antidote if Poison Sting poisons a teammate, since poison also drains HP as you walk. The forest has Pikachu in the grass in this version. The Caterpie line is more common in Blue, while the Weedle line is more common in Red. Leave through the north gate and continue to Pewter."
+      },
+      {
+        "heading": "3. Challenge Brock",
+        "text": "Heal and enter Pewter Gym. Brock sends Geodude Lv. 12 and Onix Lv. 14. Both are Rock/Ground. Bulbasaur with Vine Whip or Squirtle with Bubble can exploit their weaknesses. With Charmander, Butterfree’s Confusion is an option after Lv. 12. If Onix starts storing energy with Bide, use a status move or wait out the stored-damage phase before continuing your attacks when appropriate. Win the Boulder Badge and TM34 Bide.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "id": 74,
+            "label": "Geodude",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "id": 95,
+            "label": "Onix",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Reach Pewter, earn the Boulder Badge, and heal before leaving east onto Route 3 toward Mt. Moon."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_2",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_3"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Route 3, Mt. Moon, and the Fossils",
+    "description": "Cross Route 3, choose a fossil and reach Cerulean City.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross Route 3, choose a fossil and reach Cerulean City."
+      },
+      {
+        "heading": "1. Reach the cave",
+        "text": "Leave Pewter east after the Boulder Badge. Fight the Route 3 trainers, then use the Pokémon Center beside Mt. Moon. The Magikarp seller inside is optional; the fish takes time to train before it becomes Gyarados."
+      },
+      {
+        "heading": "2. Follow Mt. Moon to the fossil chamber",
+        "text": "On 1F, use the outer passage to reach the ladder that continues through the mountain. The earlier ladders lead to item and battle detours. Zubat and Geodude are among the wild encounters. Use the ladder to reach the lower corridor and fight the Grunts. A Super Nerd blocks the two fossils. Beat him and take one. Choose the Dome Fossil for Kabuto or Helix Fossil for Omanyte; you can revive it much later at Cinnabar."
+      },
+      {
+        "heading": "3. Leave for Cerulean",
+        "text": "After choosing a fossil, follow the exit ladder to Route 4. The Rocket encounters here are ordinary Grunts. Follow Route 4 east and take the ledges only when ready to move on. Continue east to Cerulean and heal."
+      },
+      {
+        "heading": "4. Beat Misty",
+        "text": "Inside Cerulean Gym, take the walkways over the pool and battle your way to Misty. She uses Staryu Lv. 18 and Starmie Lv. 21. Grass and Electric work well, but Starmie is fast and can hit hard with BubbleBeam. Heal between battles. Win the Cascade Badge and TM11 BubbleBeam; Cut will work in the field once you obtain it.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "staryu",
+            "id": 120,
+            "label": "Staryu",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "starmie",
+            "id": 121,
+            "label": "Starmie",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Choose a fossil and earn the Cascade Badge. Next, cross Nugget Bridge to help Bill before heading to Vermilion."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Misty"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Bill, S.S. Anne, and the Thunder Badge",
+    "description": "Get the S.S. Ticket from Bill, learn Cut on the ship, and defeat Lt. Surge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Get the S.S. Ticket from Bill, learn Cut on the ship, and defeat Lt. Surge."
+      },
+      {
+        "heading": "1. From Cerulean to Vermilion",
+        "text": "Heal in Cerulean, head north and defeat the rival at the bridge. Beat the five Nugget Bridge trainers, collect the Nugget, then beat the Rocket recruiter. At the top turn east along Route 25 to Bill’s cottage. Talk to Bill in Pokémon form, then operate his PC once he steps inside the machine. He gives you the S.S. Ticket. Back in Cerulean, pass through the burgled house and beat the Rocket in the backyard for TM28 Dig. Go around the city to Route 5, then use the Underground Path to Route 6 and reach Vermilion."
+      },
+      {
+        "heading": "2. Get Cut from the captain",
+        "text": "Show the S.S. Ticket at the Vermilion dock. Board the ship and take the stairs to the upper corridor. Before the captain’s cabin, the rival stops you. Heal before approaching the corridor and bring a counter to the rival’s starter or Eevee. After beating him, speak to the captain and rub his back to receive HM01 Cut. Finish optional cabin battles and pickups before disembarking, because the ship departs after you leave with Cut."
+      },
+      {
+        "heading": "3. Beat Lt. Surge",
+        "text": "Teach Cut and remove the tree in front of the Gym. Search the bins for the first switch. The second is in a bin directly next to it. A wrong choice resets the locks, so search for the first switch again if needed. His Voltorb is Lv. 21, Pikachu Lv. 18 and Raichu Lv. 24. Diglett from Diglett’s Cave is immune to Electric attacks and can use Dig. Keep enough HP for Raichu’s strong attacks. Win the Thunder Badge and TM24 Thunderbolt. The badge allows Fly when you find it.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "voltorb",
+            "id": 100,
+            "label": "Voltorb",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "pikachu",
+            "id": 25,
+            "label": "Pikachu",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "raichu",
+            "id": 26,
+            "label": "Raichu",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Get the ticket, Cut and Thunder Badge. Next, prepare for Rock Tunnel and the road to Celadon."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_5",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_6"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Rock Tunnel, Celadon, and Erika",
+    "description": "Cross Rock Tunnel, reach Celadon and earn the Rainbow Badge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross Rock Tunnel, reach Celadon and earn the Rainbow Badge."
+      },
+      {
+        "heading": "1. Prepare for the tunnel",
+        "text": "For optional Flash, go from Vermilion through Diglett’s Cave to Route 2. Use Cut where needed and ask Oak’s aide for HM05 after catching ten different species. From Cerulean clear the tree east of town, cross Route 9 and follow Route 10 to the Pokémon Center at Rock Tunnel."
+      },
+      {
+        "heading": "2. Reach Celadon",
+        "text": "Enter Rock Tunnel and use Flash if available. Follow the corridors from ladder to ladder, alternating floors until the south exit. Bring Repels if you want to avoid cave encounters such as Zubat and Geodude, and heal in Lavender. Go west through Route 8 and take the Underground Path to Route 7, then enter Celadon. Explore the Department Store or take the back entrance of the mansion to find Eevee if desired."
+      },
+      {
+        "heading": "3. Beat Erika",
+        "text": "Go to southern Celadon and use Cut on the tree guarding the Gym approach. Follow the hedges and fight trainers as needed. Erika uses Victreebel Lv. 29, Tangela Lv. 24 and Vileplume Lv. 29. Fire or Flying damage works on all three. Bring status cures for sleep, paralysis and poisoning. Win the Rainbow Badge and TM21 Mega Drain. The badge permits field Strength once obtained.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "victreebel",
+            "id": 71,
+            "label": "Victreebel",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "tangela",
+            "id": 114,
+            "label": "Tangela",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "vileplume",
+            "id": 45,
+            "label": "Vileplume",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Reach Celadon and earn the Rainbow Badge. The next chapter takes you through the Game Corner hideout for the Silph Scope, then back to Lavender."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Erika"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Silph Scope, Pokémon Tower, and the Poké Flute",
+    "description": "Get the Silph Scope in Celadon, rescue Mr. Fuji and reopen at least one road blocked by Snorlax.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Get the Silph Scope in Celadon, rescue Mr. Fuji and reopen at least one road blocked by Snorlax."
+      },
+      {
+        "heading": "1. Infiltrate the Game Corner",
+        "text": "Defeat the Rocket by the poster and press the switch behind it. Go down to B2F, use the spinner tiles to reach the stairway to B3F, and follow the inner route down to the B4F guard with the Lift Key. Beat him and collect the key. In Red/Blue speak to him again to make him drop it. Go back to the B2F elevator and ride to B4F. The guards here and at the top of Pokémon Tower are regular Rocket Grunts. Beat Giovanni’s Onix Lv. 25, Rhyhorn Lv. 24 and Kangaskhan Lv. 29. Water or Grass handles the first two and Fighting handles the last. Pick up the Silph Scope before leaving."
+      },
+      {
+        "heading": "2. Climb Pokémon Tower",
+        "text": "Return to Lavender and enter the tower with the scope. Fight the rival and Channelers as you climb. Use the healing zone if you need to restore your team. The ghost guarding the final stairway is Marowak Lv. 30. Beat it with Water or Grass. It cannot be caught. Continue up, defeat the remaining Rockets and speak to Mr. Fuji. He takes you home and gives you the Poké Flute."
+      },
+      {
+        "heading": "3. Wake Snorlax",
+        "text": "Take the flute to Route 16 west of Celadon or the Route 12 bridge south of Lavender. Save and use it near Snorlax. Each is Lv. 30. Weaken it if you intend to catch it, or beat it to clear the route. From Route 16 you can use a Bicycle to ride Cycling Road; the Route 12 alternative runs through Routes 13–15.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "marowak",
+            "id": 105,
+            "label": "Marowak",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "snorlax",
+            "id": 143,
+            "label": "Snorlax",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kangaskhan",
+            "id": 115,
+            "label": "Kangaskhan",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Collect the Scope and Flute, rescue Fuji, and open a path to Fuchsia. Next, visit the Safari Zone and challenge Koga."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "Fuchsia, Safari Zone, and Koga’s Soul Badge",
+    "description": "Reach Fuchsia, recover Surf and the warden’s Gold Teeth, then earn the Soul Badge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Reach Fuchsia, recover Surf and the warden’s Gold Teeth, then earn the Soul Badge."
+      },
+      {
+        "heading": "1. Enter Fuchsia",
+        "text": "Take Cycling Road south from Route 16 with a Bicycle, or follow Route 12 down the coast and turn west on Route 15. Heal and visit the Safari Zone gate in north Fuchsia. Each paid visit has a step limit and supplies Safari Balls."
+      },
+      {
+        "heading": "2. Obtain Surf and Strength",
+        "text": "From the entrance zone head east into Area 1 and follow the raised paths toward the next exit. Cross Area 2 using the ledges and stairs to reach Area 3. Pick up the Gold Teeth nearby, then continue west to the Secret House for HM03 Surf. Leave the Safari Zone and return the teeth to the warden in the southeast house for HM04 Strength. On a later visit, try the Safari areas for rare Pokémon such as Chansey or Tauros. Wild Safari encounters use the Safari menu instead of ordinary attacks."
+      },
+      {
+        "heading": "3. Beat Koga",
+        "text": "Trace the inside edges of Fuchsia Gym to find gaps in the invisible walls. The narrow dotted tiles mark blocked spaces. Koga uses two Koffing Lv. 37, Muk Lv. 39 and Weezing Lv. 43. Ground and Psychic attacks work against all four in Generation I. Watch for Selfdestruct and poison. Win the Soul Badge and TM06 Toxic. Teach Surf to travel on water now that the badge enables it.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "koffing",
+            "id": 109,
+            "label": "Koffing",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "muk",
+            "id": 89,
+            "label": "Muk",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "weezing",
+            "id": 110,
+            "label": "Weezing",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Collect Surf and Strength and defeat Koga. Next, get into Saffron and clear Silph Co. before challenging Sabrina."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Koga"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Silph Co., Saffron Gym, and Sabrina",
+    "description": "Pass Saffron’s guards, rescue the Silph president and earn the Marsh Badge.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Pass Saffron’s guards, rescue the Silph president and earn the Marsh Badge."
+      },
+      {
+        "heading": "1. Open the gates",
+        "text": "Buy a Fresh Water, Soda Pop or Lemonade at the vending machine on the roof of Celadon Department Store. Give one to a gate guard. Walk to Silph Co. in central Saffron."
+      },
+      {
+        "heading": "2. Get the Card Key and reach the president",
+        "text": "Take the lift to 5F and look in the southern corridor east of the Rocket. Use the adjacent warp and return immediately if needed to get around the blocked passage. Collect the Card Key. On 3F, open the central locked room and step on its warp to 7F. Beat the rival, then speak to the employee for the optional Lapras gift. Take the other warp to 11F and open the president’s room."
+      },
+      {
+        "heading": "3. Defeat Giovanni",
+        "text": "He uses Nidorino Lv. 37, Kangaskhan Lv. 35, Rhyhorn Lv. 37 and Nidoqueen Lv. 41. Ground is useful against his Poison Pokémon, Water hits Rhyhorn hard, and Fighting works against Kangaskhan. After the battle, talk to the president for the Master Ball."
+      },
+      {
+        "heading": "4. Beat Sabrina",
+        "text": "Enter Saffron Gym after clearing Silph Co. Use the corner warp tiles; repeatedly using the tile directly above or below your arrival tile takes you through the rooms to Sabrina. She uses Kadabra Lv. 38, Mr. Mime Lv. 37, Venomoth Lv. 38 and Alakazam Lv. 43. Bring strong physical attacks against Kadabra and Alakazam’s low Defense and watch for Recover. Fire or Flying is useful for Venomoth. Win the Marsh Badge and TM46 Psywave.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "alakazam",
+            "id": 65,
+            "label": "Alakazam",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "id": 131,
+            "label": "Lapras",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoqueen",
+            "id": 31,
+            "label": "Nidoqueen",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Open Saffron, clear Silph Co., collect the Master Ball and win the Marsh Badge. Next, Surf to Cinnabar and explore Pokémon Mansion."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Sabrina"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "Cinnabar Mansion and Blaine’s Volcano Badge",
+    "description": "Reach the island, find the Secret Key and beat Blaine.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Reach the island, find the Secret Key and beat Blaine."
+      },
+      {
+        "heading": "1. Surf to Cinnabar",
+        "text": "From Pallet Town, Surf south down Route 21. Alternatively depart Fuchsia via Route 19 and cross the Seafoam Islands by Route 20. Heal at Cinnabar. At the Pokémon Lab, leave your fossil or Old Amber with the scientist and return after stepping outside to collect the revived Pokémon."
+      },
+      {
+        "heading": "2. Find the Secret Key",
+        "text": "Enter Pokémon Mansion. Use the statues’ switches to open passages, climb to 3F and drop through the large opening to the lower section. Take the nearby stairs to the basement. Use the basement statues to open the path to the item room and pick up the Secret Key. If a door closes in your way, return to the last statue and toggle it. An Escape Rope can shorten the return."
+      },
+      {
+        "heading": "3. Beat Blaine",
+        "text": "Use the key to enter the Gym. Answer the quiz machines correctly to open doors or fight the trainers to pass. Blaine uses Growlithe Lv. 42, Ponyta Lv. 40, Rapidash Lv. 42 and Arcanine Lv. 47. Use Surf or another strong Water attack. Rock and Ground are alternatives. Watch for Fire Spin on Rapidash and Fire Blast on Arcanine. Win the Volcano Badge and TM38 Fire Blast.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rapidash",
+            "id": 78,
+            "label": "Rapidash",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "arcanine",
+            "id": 59,
+            "label": "Arcanine",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Collect the Secret Key and win the Volcano Badge. Return to Viridian for the final Gym."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Blaine"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Viridian Gym and the Final Route 22 Rival Battle",
+    "description": "Beat Giovanni for the Earth Badge, rematch the rival and enter Victory Road.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Beat Giovanni for the Earth Badge, rematch the rival and enter Victory Road."
+      },
+      {
+        "heading": "1. Open Viridian Gym",
+        "text": "Return from Cinnabar after earning seven badges. Enter the Gym and follow the spinner lanes. Look at where each arrow stops before stepping on it, and use the outer paths and stop tiles to work back toward Giovanni."
+      },
+      {
+        "heading": "2. Win the Earth Badge",
+        "text": "Giovanni uses Rhyhorn Lv. 45, Dugtrio Lv. 42, Nidoqueen Lv. 44, Nidoking Lv. 45 and Rhydon Lv. 50. Water and Grass are strong against Rhydon. Use Psychic against Nidoqueen and Nidoking. Keep Water coverage for Dugtrio, and avoid letting its speed catch a weakened teammate. Win the Earth Badge and TM27 Fissure."
+      },
+      {
+        "heading": "3. Return to Route 22",
+        "text": "Heal and go west from Viridian. Your rival stops you before the gate. Bring answers to a mixed team and the final evolution of the starter that counters yours. Then show your badges on Route 23 and use Surf to cross its water. Bring Strength for Victory Road.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rhydon",
+            "id": 112,
+            "label": "Rhydon",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoqueen",
+            "id": 31,
+            "label": "Nidoqueen",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dugtrio",
+            "id": 51,
+            "label": "Dugtrio",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Collect all eight badges, win the Route 22 rematch and reach Victory Road. Next, cross the cave to Indigo Plateau."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_14",
+      "https://bulbapedia.bulbagarden.net/wiki/Giovanni",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_15"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Victory Road and the Indigo League",
+    "description": "Cross Victory Road, beat the Elite Four in order, then defeat the Champion.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Cross Victory Road, beat the Elite Four in order, then defeat the Champion."
+      },
+      {
+        "heading": "1. Open the cave gates",
+        "text": "From Route 23 enter Victory Road with Strength. Push the boulder on each floor onto its round switch to lower a barrier. On the upper floor, drop the boulder through the hole and follow it down, then push it onto the lower switch to open the exit. Moltres is an optional detour in the cave. Once outside, head north to Indigo Plateau. Heal and stock recovery items before entering the League."
+      },
+      {
+        "heading": "2. Fight Lorelei and Bruno",
+        "text": "Use Electric against Lorelei’s Dewgong, Cloyster, Slowbro and Lapras, and a separate Fire or strong physical answer for Jynx. For Bruno, use Water or Grass on both Onix and Psychic or Flying against Hitmonchan, Hitmonlee and Machamp. Save PP and heal between rooms."
+      },
+      {
+        "heading": "3. Fight Agatha and Lance",
+        "text": "Agatha uses two Gengar, Haunter, Golbat and Arbok. Psychic targets their Poison typing. Bring Awakening or Full Heal for Hypnosis and avoid Normal attacks against the ghosts. In Generation I, they have no Levitate, so Ground can also hit them. Against Lance, use Electric for Gyarados and Ice against the two Dragonair and Dragonite Lv. 62. Aerodactyl is fast and weak to Water. Hyper Beam can skip recharging if it knocks a Pokémon out in these games."
+      },
+      {
+        "heading": "4. Defeat the Champion",
+        "text": "Pidgeot, Alakazam and Rhydon are fixed. The other three depend on your starter choice, including Venusaur, Charizard or Blastoise at Lv. 65. Use Electric on Pidgeot and Water or Grass on Rhydon. Save a counter for his starter. Heal before facing him. Winning records your team in the Hall of Fame and opens Cerulean Cave.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "id": 131,
+            "label": "Lapras",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dragonite",
+            "id": 149,
+            "label": "Dragonite",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "alakazam",
+            "id": 65,
+            "label": "Alakazam",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Clear Victory Road, beat all five opponents and register your team. Next explore Kanto’s remaining optional encounters and Cerulean Cave."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_16"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Legendary Birds, Cerulean Cave, and Mewtwo",
+    "description": "Find the three legendary birds and explore the cave that opens after the League.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Find the three legendary birds and explore the cave that opens after the League."
+      },
+      {
+        "heading": "1. Find the birds",
+        "text": "Each is Lv. 50. Reach Articuno in Seafoam Islands by pushing the boulders down the holes with Strength to block the current, then Surf to its ledge. For Zapdos, Surf south along the water near Route 10’s Pokémon Center to the Power Plant and follow the building to the far end. Moltres waits in a side chamber of Victory Road. Save in front of each bird and bring Ultra Balls and recovery items."
+      },
+      {
+        "heading": "2. Enter Cerulean Cave",
+        "text": "After entering the Hall of Fame, head north from Cerulean over Nugget Bridge. Reach the west bank, then Surf south to the cave entrance. Bring Surf, healing items and Repels if desired. Follow the water and ladder network into the maze, then use the ladder route leading down to B1F."
+      },
+      {
+        "heading": "3. Face Mewtwo",
+        "text": "At the bottom, Surf to the platform with Mewtwo Lv. 70 and save. Mewtwo is fast, can recover HP and has strong special attacks. Use Master Ball if you kept it, or lower HP and apply sleep or paralysis before using Ultra Balls. Save after capturing it.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "articuno",
+            "id": 144,
+            "label": "Articuno",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "zapdos",
+            "id": 145,
+            "label": "Zapdos",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "mewtwo",
+            "id": 150,
+            "label": "Mewtwo",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Complete the optional encounters you want, then return to town to organize the catches. The next chapters cover HMs, trades and remaining collection goals."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/IGEP_%28Gen_I%29",
+      "https://bulbapedia.bulbagarden.net/wiki/Cerulean_Cave"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Kanto Field Moves and In-Game Trades",
+    "description": "Collect any missing field moves and use the trade list to fill gaps in your team or Pokédex.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Collect any missing field moves and use the trade list to fill gaps in your team or Pokédex."
+      },
+      {
+        "heading": "1. Find Cut and Fly",
+        "text": "Get HM01 Cut from the S.S. Anne captain and use it outside battle after the Cascade Badge. To find HM02 Fly, go west from Celadon onto Route 16, Cut the tree to take the upper path through the gatehouse and enter the secluded house. The Thunder Badge permits field Fly."
+      },
+      {
+        "heading": "2. Get Surf, Strength and Flash",
+        "text": "In the Safari Zone, visit the Secret House in the far area for HM03 Surf, which needs the Soul Badge outside battle. Pick up Gold Teeth in the same area and return them to the Fuchsia warden for HM04 Strength, enabled by the Rainbow Badge. Oak’s aide in the Route 2 gate gives HM05 Flash once ten species are registered as caught; the Boulder Badge permits field use."
+      },
+      {
+        "heading": "3. Review the key items",
+        "text": "For travel, keep track of the Bicycle voucher from the Pokémon Fan Club, the Poké Flute from Mr. Fuji and the Secret Key from Pokémon Mansion. Trade the Bike Voucher at the Cerulean shop. Generation I has no Move Deleter, so choose which Pokémon will learn each HM with care."
+      },
+      {
+        "heading": "4. Make the version’s trades",
+        "text": "Offer Abra for Mr. Mime on Route 2, Spearow for Farfetch’d in Vermilion, or Poliwhirl for Jynx in Cerulean. The Pokémon you give away leaves your team. Keep an alternative before trading a party member.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "farfetchd",
+            "id": 83,
+            "label": "Farfetch'd",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "jynx",
+            "id": 124,
+            "label": "Jynx",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Find the HMs and key items for your route, then make the trades you want. Next, check rare catches and version gaps."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/HM"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Rare Catches and the Legendary Birds",
+    "description": "Plan the remaining catches with your version’s encounter list and save before stationary battles.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Plan the remaining catches with your version’s encounter list and save before stationary battles."
+      },
+      {
+        "heading": "1. Pick your rare targets",
+        "text": "Red has wild Ekans and Growlithe, while Blue has wild Sandshrew and Vulpix instead. Use a link trade with another cartridge for missing species. Try the Safari Zone for rare encounters such as Chansey and Tauros. Save before waking either Lv. 30 Snorlax with the Poké Flute on Route 12 or 16 if you still have one available."
+      },
+      {
+        "heading": "2. Visit the three bird sites",
+        "text": "For Articuno, take Strength into Seafoam Islands and push boulders through holes to block the current before Surfing to its ledge. For Zapdos, Surf down the water from the north part of Route 10 and follow the Power Plant route to the far end. For Moltres, enter Victory Road and follow its side passage to the stationary bird. All three are Lv. 50. Weaken them and apply status before throwing balls."
+      },
+      {
+        "heading": "3. Visit Mewtwo after the League",
+        "text": "After the Hall of Fame, approach Cerulean Cave by Surf from north of Cerulean. Use the ladders to reach the basement and Surf to Mewtwo’s platform. It is Lv. 70 and can Recover. Save before speaking to it and consider using the Master Ball. Mew was originally a distribution Pokémon; it is not part of the ordinary capture route.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "articuno",
+            "id": 144,
+            "label": "Articuno",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "zapdos",
+            "id": 145,
+            "label": "Zapdos",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "moltres",
+            "id": 146,
+            "label": "Moltres",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Choose catches and trades based on your version. Continue to the final chapter for collection goals, rewards and useful pickups."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/IGEP_%28Gen_I%29",
+      "https://bulbapedia.bulbagarden.net/wiki/Cerulean_Cave",
+      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "red",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "Kanto Post-Game and the Pokédex Diploma",
+    "description": "Use the Hall of Fame save to complete captures, trade evolutions and claim the Pokédex diploma.",
+    "sections": [
+      {
+        "heading": "Objectives",
+        "text": "Use the Hall of Fame save to complete captures, trade evolutions and claim the Pokédex diploma."
+      },
+      {
+        "heading": "1. Finish late-game collection",
+        "text": "Return to Cerulean Cave if you have not caught Mewtwo. Check Seafoam Islands, Power Plant and Victory Road for any remaining legendary birds. Revisit Cinnabar Lab if your fossil or Old Amber has not been revived. A single fossil choice leaves the other fossil species for trading."
+      },
+      {
+        "heading": "2. Fill the trade gaps",
+        "text": "Check your caught count and arrange link trades for exclusives, the starters you lack and trade evolutions. Kadabra, Machoke, Graveler and Haunter evolve when traded. Plan to trade back if you want both trainers to register the evolved Pokémon. To get Porygon, take a Coin Case to Celadon’s Game Corner and exchange the required coins at the nearby Prize Exchange."
+      },
+      {
+        "heading": "3. Recover useful items",
+        "text": "If you missed them, visit Oak’s aides in the Route 11 gate for Itemfinder at 30 caught species and in the Route 15 gate for Exp. All at 50. Restock at Celadon before another League run. The original League remains available as a repeatable challenge."
+      },
+      {
+        "heading": "4. Claim the diploma",
+        "text": "When the first 150 Pokémon are registered as caught, visit the Game Freak developer in Celadon Condominiums for the diploma. Mew is optional for this goal. Keep the Hall of Fame save and continue collecting at your own pace.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "porygon",
+            "id": 137,
+            "label": "Porygon",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "gengar",
+            "id": 94,
+            "label": "Gengar",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "machamp",
+            "id": 68,
+            "label": "Machamp",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Completion checklist",
+        "text": "Verify caught entries, complete desired trades and visit the developer. This closes the main walkthrough for this version."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Celadon_Condominiums",
+      "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
+      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

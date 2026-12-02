@@ -1,0 +1,799 @@
+[
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Khởi đầu mới tại Nuvema Town",
+    "description": "Bắt đầu hành trình Unova: chọn một trong ba starter Snivy, Tepig hoặc Oshawott, đánh bại hai đối thủ và đi từ Nuvema Town đến Virbank City.",
+    "sections": [
+      {
+        "heading": "Chào mừng đến Unova",
+        "text": "Sau khi chọn New Game, bạn chọn giới tính nhân vật - lựa chọn này không thể thay đổi sau đó. Giáo sư Juniper, nhà nghiên cứu của vùng Unova, trình bày bài giảng giới thiệu quen thuộc, rồi bạn nhập tên nhân vật. Hãy kiểm tra kỹ chính tả vì tên không đổi được. Kết thúc phần intro, bạn tỉnh dậy trong phòng ngủ ở Nuvema Town cùng Cheren, người bạn thanh mai trúc mã đang đợi Bianca."
+      },
+      {
+        "heading": "Chọn Pokémon đồng hành",
+        "text": "Chiếc hộp quà tím của Giáo sư Juniper chứa ba Pokémon khởi đầu: Snivy (hệ Cỏ), Tepig (hệ Lửa) và Oshawott (hệ Nước). Bạn chọn trước, Bianca chọn tiếp, Cheren nhận con cuối cùng. Bianca thường chọn Pokémon khắc chế bạn, còn Cheren chọn con khắc chế đối thủ của bạn. Hai Pokémon bạn không chọn chỉ có thể có được hợp lệ qua trao đổi, nên hãy cân nhắc kỹ. Snivy có nhiều điểm yếu nhất trong ba con; Tepig là lựa chọn cân bằng; Oshawott khắc chế tốt nhiều trận đầu game."
+      },
+      {
+        "heading": "Những trận đấu đầu tiên",
+        "text": "Bianca thách đấu bạn ngay trong phòng; starter của cô ấy chỉ ở cấp 5 với Tackle và một chiêu cơ bản, nên gần như lựa chọn nào cũng thắng được. Sau đó Cheren hồi phục đội hình rồi đấu với bạn. Thắng các trận này giúp bạn nhận Pokédex từ Giáo sư Juniper và Xtransceiver - thiết bị dùng cho Entralink và ghi lại trận đấu. Mẹ bạn cũng tặng Town Map khi Pokédex được đăng ký."
+      },
+      {
+        "heading": "Route 1 và Accumula Town",
+        "text": "Đi về phía bắc ra khỏi Nuvema là Route 1 - nơi có đầy đủ Pokémon hoang dã Unova: dòng Patrat (bản Black tiến hóa thành Watchog hệ Thường rất mạnh), Pidove, Blitzle, Sewaddle, Venipig và nhiều loài khác, cùng các trainer muốn thử sức bạn. Đừng bỏ sót các item ball trong bụi cỏ cao. Accumula Town là điểm cuối route: một người mặc áo choàng tên Ghetsis diễn thuyết khả nghi về việc 'giải phóng' Pokémon, còn chàng trai trầm lặng tên N nói rằng cậu ấy nghe được Pokémon nói chuyện. Hãy ghi nhớ cả hai vì đây là manh mối cốt truyện."
+      },
+      {
+        "heading": "Tiếp tục đến Virbank",
+        "text": "Hồi phục tại Pokémon Center, mua Potion và Repel dự phòng, rồi đi qua Route 2 vào Virbank City. Mục tiêu tiếp theo là Striaton City - thành phố có Gym đầu tiên. Nếu sau này quay lại phòng thí nghiệm của Juniper ở Nuvema, bà sẽ tặng TM khi Pokédex đạt mốc như False Swipe, Protect và Hidden Power. Hãy giữ starter và ghi nhớ Pokémon của hai đối thủ khi nghĩ đến Gym leader bạn sẽ gặp."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Nuvema_Town",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 495,
+        "key": "snivy",
+        "label": "Snivy",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 498,
+        "key": "tepig",
+        "label": "Tepig",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 501,
+        "key": "oshawott",
+        "label": "Oshawott",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Trio Badge tại Striaton City",
+    "description": "Vượt qua Gym đố vui hệ trong Striaton City, nhận Trio Badge, lấy Cut, nhận quà elemental monkey ở Dreamyard và tiến về Nacrene City.",
+    "sections": [
+      {
+        "heading": "Đến Striaton City",
+        "text": "Striaton City là thành phố lớn đầu tiên trên hành trình. Nơi đây có Pokémon Center rộng lớn, cửa hàng, bảo tàng và Gym đầu tiên. Team Plasma đã hoạt động trong vùng: lũ grunt hành hạ một con Munna ở phế tích Dreamyard ngoài thành phố để hút Dream Mist của nó - một manh mối cốt truyện bạn sẽ gặp lại sau này. Hãy hồi phục và chuẩn bị trước khi vào Gym."
+      },
+      {
+        "heading": "Câu đố hệ trong Gym",
+        "text": "Gym Striaton thử thách kiến thức về hệ thay vì sức mạnh. Ba cánh cửa màn trong sảnh chính; bạn phải nhấn biểu tượng sàn có hệ khắc chế hệ đứng sau mỗi cửa (ví dụ biểu tượng Nước để chống đối thủ hệ Lửa). Trả lời đúng cả ba để vào phòng leader. Trả lời sai chỉ phải thử lại, nhưng tốn thời gian."
+      },
+      {
+        "heading": "Một trong ba leader",
+        "text": "Chỉ có một Gym Leader chờ bạn, tùy theo starter bạn chọn: chọn Snivy thì đấu với Chili (hệ Lửa, dùng Pansear), chọn Tepig thì đấu với Cress (hệ Nước, dùng Panpour), còn Oshawott thì đấu với Cilan (hệ Cỏ, dùng Pansage). Mỗi leader có một con Lillipup cộng một con khỉ hệ quanh cấp 12-14. Thắng sẽ nhận Trio Badge, một TM thưởng, và được dùng HM01 Cut - mở đường tắt qua cây cối khắp Unova."
+      },
+      {
+        "heading": "Quà tặng ở Dreamyard",
+        "text": "Trước khi rời thành phố, hãy nói chuyện với cô gái gần phế tích Dreamyard. Cô ấy tặng bạn một trong ba con khỉ hệ - Pansage, Pansear hoặc Panpour - được chọn sao cho yếu trước starter của bạn nhưng mạnh trước con khỉ của Gym Leader. Trong Pokémon Black, Pansage và dòng tiến hóa của nó là Pokémon độc quyền bản Black, nên món quà này là một trong số ít cách có con khỉ hệ Cỏ mà không cần trao đổi."
+      },
+      {
+        "heading": "Route 3 trở đi",
+        "text": "Có Trio Badge, hãy đi về phía bắc qua Route 3 - đường rừng có nhiều trainer và Pokémon hoang dã, dẫn đến Wellspring Cave rồi Nacrene City. Huy hiệu làm tăng mức phục tùng của Pokémon nhận qua trao đổi, nên các giao dịch cấp cao sẽ dễ sai bảo hơn. Mua đủ thuốc giải độc và Repel; Gym hệ Thường ở Nacrene là điểm đến tiếp theo."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/blackwhite/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_2",
+      "https://pokemondb.net/black-white/gymleaders-elitefour"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Basic Badge tại Nacrene City",
+    "description": "Khám phá Route 3 và Wellspring Cave, giải câu đố đố vui của Lenora trong Gym, nhận Basic Badge và theo dấu vụ trộm của Team Plasma về phía Castelia.",
+    "sections": [
+      {
+        "heading": "Route 3 và Wellspring Cave",
+        "text": "Route 3 là con đường rừng dài phía bắc Striaton với cỏ rậm, trainer và Pokémon tùy phiên bản (bản Black có độc quyền như dòng Houndour tiến hóa thành Houndoom). Wellspring Cave nằm giữa đường; không bắt buộc nhưng đáng dọn để lấy item và gặp Pokémon hiếm. Hãy tích trữ thuốc hồi phục trước khi đi tiếp - trainer trên route này mạnh hơn Striaton."
+      },
+      {
+        "heading": "Nacrene City",
+        "text": "Nacrene City là thị trấn yên tĩnh có bảo tàng trưng bày các cổ vật Unova - trong đó có Dragon Skull mà Team Plasma đang bí mật nhắm đến. Thành phố cũng có giao dịch NPC đầu tiên: một ngôi nhà gần Pokémon Center cho phép bạn đổi một con Cottonee lấy Petilil cấp 15 tên Lillil. Petilil là Pokémon độc quyền bản White, nên đây là cách duy nhất có nó trong Black."
+      },
+      {
+        "heading": "Gym đố vui của Lenora",
+        "text": "Câu đố trong Gym Nacrene là trò đố vui kiến thức đời thường: các câu đố về đồ vật quen thuộc mà bạn trả lời bằng cách nói chuyện với đúng kệ sách hoặc NPC. Rất dễ bị kẹt nếu trả lời sai thứ tự, nên hãy đọc kỹ từng manh mối. Khi các kệ sách khớp nhau, bạn sẽ gặp leader."
+      },
+      {
+        "heading": "Đối đầu Lenora",
+        "text": "Lenora chuyên hệ Thường, dùng một con Herdier và một con Watchog. Coi chừng chiêu Retaliate của Watchog: nó tăng sức mạnh sau khi đồng đội ngã xuống, nên đừng để nó dọn từng con yếu dần. TM67 thưởng cho bạn chính là Retaliate - rất hợp. Chiến thắng nhận Basic Badge và tăng thêm mức phục tùng."
+      },
+      {
+        "heading": "Hướng về Castelia",
+        "text": "Có Basic Badge, tiếp tục về phía Castelia City qua Pinwheel Forest và Skyarrow Bridge. Để ý hoạt động của Team Plasma - chúng đang trộm cổ vật và Pokémon khắp vùng, và Burgh - Gym Leader hệ Bọ - đã nghi ngờ chúng. Hãy nghỉ ở Pokémon Center Nacrene trước khi qua cầu."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_3",
+      "https://www.serebii.net/blackwhite/gyms.shtml",
+      "https://www.serebii.net/blackwhite/trade.shtml"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 546,
+        "key": "cottonee",
+        "label": "Cottonee",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 548,
+        "key": "petilil",
+        "label": "Petilil",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Castelia City & Insect Badge",
+    "description": "Vượt qua Skyarrow Bridge và Pinwheel Forest vào Castelia City, giúp Burgh đoạt lại Munna của Bianca và chinh phục Gym tổ ong để nhận Insect Badge.",
+    "sections": [
+      {
+        "heading": "Skyarrow Bridge và Pinwheel Forest",
+        "text": "Từ Nacrene, đi về phía tây qua Pinwheel Forest - khu rừng cao với các bụi cỏ tối - rồi băng qua Skyarrow Bridge, cây cầu dài trên hẻm núi với gió mạnh và nhiều trận đấu. Pokémon hoang dã khác nhau đôi chút giữa hai phiên bản; trong Black bạn sẽ gặp các loài độc quyền của Black tại đây. Cây cầu là nơi tốt để cày cấp trước Castelia."
+      },
+      {
+        "heading": "Castelia City",
+        "text": "Castelia City là thành phố lớn nhất từ đầu game, đầy cửa hàng bách hóa, cảng và văn phòng. Team Plasma hiện diện khắp nơi: grunt tuần tra đường phố và những bóng người bí ẩn dõi theo cảng. Munna của Bianca đã bị Team Plasma bắt trộm, kích hoạt nhiệm vụ Gym - hãy nói chuyện với Burgh ở phía đông thành phố để biết thêm."
+      },
+      {
+        "heading": "Vụ trộm Munna",
+        "text": "Đi theo Burgh để đối đầu Team Plasma ở khu vực cảng. Sau trận đánh, Burgh nhờ bạn giúp truy tìm chúng tiếp, và khi vụ việc kết thúc ông quay lại Gym để thách đấu bạn. Tích trữ thuốc giải độc và hồi phục trạng thái trước khi vào - hệ Bọ mang nhiều chiêu độc và choáng."
+      },
+      {
+        "heading": "Gym tổ ong",
+        "text": "Gym Castelia có hình tổ ong khổng lồ với các phòng lục giác ngăn bởi tường mật ong. Đạp lên các nút sàn để hạ cổng chặn từng khu vực; một số nút sẽ triệu hồi trainer Harlequin muốn chiến đấu. Đẩy xuyên qua lớp mật khi cổng đã mở và leo lên bệ cao nhất."
+      },
+      {
+        "heading": "Đối đầu Burgh",
+        "text": "Burgh - 'Họa sĩ Côn trùng hàng đầu' - dùng các Pokémon hệ Bọ quanh cấp 21-23: một con Whirlipede, một con Dwebble và một con Leavanny. Chiêu hệ Lửa, Bay và Đá gây sát thương lớn. Chiến thắng nhận Insect Badge và TM76 Struggle Bug - chiêu làm giảm Công đặc biệt của đối thủ. Với ba huy hiệu, sa mạc Nimbasa đang chờ bạn."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Castelia_Gym",
+      "https://www.supercheats.com/guides/pokemon-black/castelia-city-gym"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 542,
+        "key": "leavanny",
+        "label": "Leavanny",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Sa mạc cát lún & Bolt Badge tại Nimbasa",
+    "description": "Băng qua sa mạc qua Desert Resort và lần thăm đầu Relic Castle, rồi vượt Gym tàu lượn của Nimbasa để đánh bại Elesa lấy Bolt Badge.",
+    "sections": [
+      {
+        "heading": "Route 4 và Desert Resort",
+        "text": "Phía nam Castelia, Route 4 băng qua sa mạc mở về phía Nimbasa. Desert Resort là khu cát với các điểm đào - đi lên ô lấp lánh để đào item - và Pokémon hoang dã tùy phiên bản. Để ý điểm yếu hệ Đất của đội hình; sa mạc giấu nhiều Pokémon hệ Đất và Đá mạnh."
+      },
+      {
+        "heading": "Relic Castle - lần đầu",
+        "text": "Relic Castle ở Desert Resort là địa điểm khai quật của Team Plasma. Lần đầu vào, các tầng dưới bị cát chặn, nhưng bạn vẫn đánh được grunt ở tầng trên và thoáng thấy hoạt động của chúng: chúng đang đào thứ gì đó cổ xưa liên quan đến truyền thuyết vùng này. Hãy nhớ địa điểm này - nó sẽ trở thành điểm cốt truyện quan trọng sau này."
+      },
+      {
+        "heading": "Nimbasa City",
+        "text": "Nimbasa là trung tâm công nghệ và giải trí của Unova, xoay quanh ga tàu Gear Station. Đi tuyến tàu nâu để đến Anville Town đổi gió và nhận một Rare Candy từ Depot Agent. Gym nằm trong công viên giải trí và xoay quanh hệ thống tàu lượn thật sự."
+      },
+      {
+        "heading": "Gym tàu lượn",
+        "text": "Để gặp Elesa, bạn đi tàu lượn của công viên: dừng ở mỗi sân ga, đánh trainer ở đó, rồi kéo công tắc đổi hướng đường ray sang khu tiếp theo. Đây là câu đố nhẹ phủ lên các trận đấu thường - cứ theo bố cục đường ray và đừng bỏ qua các công tắc."
+      },
+      {
+        "heading": "Đối đầu Elesa",
+        "text": "Elesa dùng các Pokémon hệ Điện quanh cấp 25-27, gồm hai con Emolga và một con Zebstrika. Hệ Đất khắc chế hoàn toàn đội của cô; nếu không thì mang theo thuốc hồi và giải trạng thái. Bolt Badge cho phép Pokémon trao đổi cấp cao hơn phục tùng, kèm một TM thưởng khắc chế hệ cô. Sau trận, hãy xem cảnh vòng đu quay - danh tính thật của N, vua của Team Plasma, được tiết lộ."
+      },
+      {
+        "heading": "Điểm đến tiếp: Driftveil",
+        "text": "Có Bolt Badge, đi về phía tây qua Route 5 đến Driftveil City - thị trấn mỏ yên tĩnh. Team Plasma vừa dọn sạch Cold Storage, một kho bí mật dưới lòng thành phố, và Cheren sẽ đồng hành cùng bạn một phần trong cuộc điều tra. Coi chừng các trận đấu mạnh trong tầng hầm kho."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/blackwhite/gyms.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_5",
+      "https://retrogameindex.com/games/pokemon-black-white/unova-route-city-and-landmark-directory/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Driftveil City & Quake Badge của Clay",
+    "description": "Điều tra kho Cold Storage của Team Plasma dưới lòng Driftveil City và xuống mỏ Gym của Clay để nhận Quake Badge.",
+    "sections": [
+      {
+        "heading": "Route 5 và Driftveil Drawbridge",
+        "text": "Route 5 nối Nimbasa với Driftveil qua địa hình mưa và một cây cầu phao. Pokémon hoang dã chuyển sang hệ Nước, Bọ và Cỏ. Chính cây cầu là một beat cốt truyện - quân Team Plasma chặn lối qua, và dọn sạch chúng sẽ mở đường vào thành phố. Hãy hồi phục ở Pokémon Center Driftveil trước khi đụng vào kho."
+      },
+      {
+        "heading": "Driftveil City",
+        "text": "Driftveil là thị trấn mỏ yên tĩnh xây quanh mạng hang động. Lưu ý rằng nhiều trận đấu ở đây là Rotation Battle trong Pokémon Black (bản White thay bằng Triple Battle). Một quầy giao dịch trong thành phố cũng có NPC trade: đổi Minccino lấy Basculin sọc đỏ cấp 25 - chi tiết ở chương giao dịch."
+      },
+      {
+        "heading": "Kho Cold Storage",
+        "text": "Team Plasma đã khoét rỗng Cold Storage dưới lòng thành phố để chứa đồ trộm cắp và hóa thạch. Xuống qua khu phức hợp, đánh grunt và boss tầm trung cùng Cheren đồng hành, và tiến xuống đáy để phá hoạt động của chúng. Tích trữ Max Revive và thuốc giải trạng thái; trainer trong kho đánh mạnh hơn thị trấn."
+      },
+      {
+        "heading": "Gym mỏ của Clay",
+        "text": "Gym Driftveil là một hầm mỏ đang hoạt động. Đi thang máy xuống qua các tầng, băng qua xà hẹp dưới sự điều khiển của bạn, và xuống thang máy thấp nhất để gặp Clay. Quãng đường chủ yếu là loạt trainer Hiker và Worker với Pokémon hệ Đất mạnh."
+      },
+      {
+        "heading": "Đối đầu Clay",
+        "text": "Clay dùng một con Krokorok, một con Palpitoad và một con Excadrill quanh cấp 29-31. Hệ Thép của Excadrill lướt qua chiêu hệ Thường, còn Palpitoad chỉ yếu trước hệ Cỏ. Chiến thắng nhận Quake Badge và một TM thưởng. Với năm huy hiệu, bầu trời Mistralton City đang chờ qua Chargestone Cave."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_6",
+      "https://retrogameindex.com/games/pokemon-black-white/gym-leaders-teams-and-puzzles/",
+      "https://www.gamerguides.com/pokemon-black-white/guide/introduction/welcome/version-differences"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 530,
+        "key": "excadrill",
+        "label": "Excadrill",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Mistralton City & Jet Badge của Skyla",
+    "description": "Vượt Chargestone Cave - nơi có chiêu tiến hóa đặc biệt của Magneton và Nosepass - rồi rung chuông Celestial Tower để mở khóa Gym của Skyla.",
+    "sections": [
+      {
+        "heading": "Route 6 và Chargestone Cave",
+        "text": "Từ Driftveil, Route 6 dẫn vào Chargestone Cave - hang động từ tính phía nam Mistralton City. Nơi này nổi tiếng với một chiêu: Magneton và Nosepass lên cấp bên trong sẽ tiến hóa thành Magnezone và Probopass bất kể cấp độ. Mang chúng đến đây để tiến hóa miễn phí thay vì chờ cấp 30. Hang động cũng giấu hoạt động Team Plasma và Pokémon hoang dã mạnh."
+      },
+      {
+        "heading": "Mistralton City",
+        "text": "Mistralton là thị trấn đầy gió xây quanh sân bay, mang phong cách công viên giải trí và bến cảng. Gym của Skyla nằm ở khu nhà chứa máy bay, nhưng cô ấy sẽ không đấu cho đến khi bạn làm xong một việc nhỏ cho cô trên Route 7: rung chiếc chuông trên đỉnh Celestial Tower."
+      },
+      {
+        "heading": "Việc nhỏ ở Celestial Tower",
+        "text": "Đi cáp treo hoặc đường bộ lên Celestial Tower trên Route 7 và rung chuông ở đỉnh, rồi quay lại gặp Skyla. Rung chuông giúp cô ấy tin tưởng và mở trận Gym. Tháp cũng có trainer và item, nên hãy khám phá luôn khi ở đó."
+      },
+      {
+        "heading": "Đối đầu Skyla",
+        "text": "Gym nhà chứa máy bay của Skyla đưa bạn qua bằng đại bác trong khi cô dùng các Pokémon hệ Bay quanh cấp 33-35: một con Swoobat, một con Unfezant và một con Swanna. Chiêu hệ Điện và Băng là bạn tốt nhất. Chiến thắng nhận Jet Badge và một TM thưởng, mở đường về phía bắc đến Icirrus qua các khu vực tuyết."
+      },
+      {
+        "heading": "Đi vòng Route 17-18",
+        "text": "Trước khi đối mặt cái lạnh của Icirrus, bạn sẽ đi qua Route 17 và Route 18 - nhà của P2 Laboratory, một cơ sở nghiên cứu khác của Team Plasma - cùng Mistralton Cave và Rumination Field. Các khu vực này chứa hóa thạch, item hiếm và một số trận trainer mạnh nhất vùng sau Gym. Tích trữ Max Potion ở đây; Twist Mountain là điểm đến tiếp theo."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_7",
+      "https://www.serebii.net/blackwhite/gyms.shtml",
+      "https://www.psypokes.com/bw/evolution.php"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Twist Mountain & Freeze Badge của Brycen",
+    "description": "Băng qua Route 17-18, Mistralton Cave và Twist Mountain để đến Icirrus City đóng băng, giải câu đố trượt băng của Brycen và leo Dragonspiral Tower.",
+    "sections": [
+      {
+        "heading": "Con đường đến Icirrus",
+        "text": "Sau Jet Badge, đi về phía bắc qua Route 17 và Route 18 đến P2 Laboratory - một cơ sở Team Plasma bỏ hoang giấu hóa thạch và bí mật. Mistralton Cave và Rumination Field nối tiếp đến Twist Mountain, hệ thống hang động phủ tuyết. Tích trữ Antifreeze và Pokémon khắc chế hệ Băng trước khi cái lạnh ập đến."
+      },
+      {
+        "heading": "Twist Mountain",
+        "text": "Twist Mountain là hang động băng quanh co với đường một chiều, băng nhọn rơi và trainer mạnh. Dưới đáy là Ice Rock - nơi Eevee lên cấp bên cạnh sẽ tiến hóa thành Glaceon, hữu ích cho chương tiến hóa. Đường đỉnh dẫn đến Icirrus City, nơi lạnh nhất Unova."
+      },
+      {
+        "heading": "Icirrus City",
+        "text": "Icirrus là thành phố phủ tuyết nơi mọi người trượt trên băng. Gym của Brycen là câu đố trượt băng: bạn nhảy lên ô trượt, và các công tắc sàn xoay những thanh định hướng cong đổi hướng trượt của bạn về sân ga tiếp theo. Hãy tính toán từng đường trượt trước khi bước lên - sai thanh hướng sẽ đưa bạn quay lại điểm đầu."
+      },
+      {
+        "heading": "Đối đầu Brycen",
+        "text": "Đội Froslass, Beartic và Glaceon của Brycen tạo thành lõi hệ Băng mạnh quanh giữa cấp 30. Chiêu hệ Lửa, Đấu và Đá xuyên thủng tốt; Glaceon đặc biệt sợ hệ Đấu. Chiến thắng nhận Freeze Badge và một TM thưởng, và huy hiệu thứ bảy mở ra bước ngoặt lớn nhất của cốt truyện: Dragonspiral Tower."
+      },
+      {
+        "heading": "Dragonspiral Tower",
+        "text": "Team Plasma đã chiếm Dragonspiral Tower. Đánh qua lũ grunt, leo các cột gãy và lên đến đỉnh, nơi N thực hiện nước đi: cậu ấy đánh thức Zekrom - con rồng của Dark Stone - rồi rời đi trên lưng nó. Đây là rồng của bản Black, đối lập với Reshiram của bạn. Sau đó, cuộc khai quật của Team Plasma tiếp tục ở Relic Castle trong Desert Resort."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_9",
+      "https://retrogameindex.com/games/pokemon-black-white/complete-story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Opelucid City & Legend Badge của Drayden",
+    "description": "Xuống các tầng dưới của Relic Castle, nhận Light Stone ở bảo tàng Nacrene, băng qua Route 8-9 vào Opelucid tương lai và đánh bại Drayden.",
+    "sections": [
+      {
+        "heading": "Relic Castle - tầng dưới",
+        "text": "Quay lại Relic Castle ở Desert Resort khi cát đã được dọn sạch. Xuống qua B1F đến B5F, đánh qua các hố cát lún cùng Cheren và Alder. Ở đáy, Ghetsis tiết lộ mục đích thật của mình và rằng viên đá rồng không ở đây, rồi rút lui. Cả ba trồi lên lại ở Desert Resort."
+      },
+      {
+        "heading": "Light Stone",
+        "text": "Giáo sư Juniper gọi bạn đến bảo tàng Nacrene, nơi Lenora trao bạn Light Stone - dạng ngủ đông của Reshiram trong Pokémon Black. Alder cảnh báo rằng các chuyên gia hệ Rồng ở Opelucid có liên quan, nên hãy bay hoặc đi lại về Icirrus rồi tiếp tục qua Route 8, Tubeline Bridge và Route 9 để đến Opelucid City."
+      },
+      {
+        "heading": "Opelucid City",
+        "text": "Opelucid là thành phố tương lai lấp lánh với các tòa tháp và công nghệ - trong Pokémon Black nội thất nghiêng về kiểu Tron bóng bẩy, còn bản White trông mộc mạc hơn, một khác biệt nhỏ giữa hai phiên bản. Thành phố có Gym cuối cùng cùng con đường phía bắc dẫn đến Pokémon League."
+      },
+      {
+        "heading": "Đối đầu Drayden",
+        "text": "Trong Pokémon Black, Gym Leader thứ tám là Drayden - chuyên gia hệ Rồng điềm tĩnh (bản White thay bằng một cô bé tên Iris). Đội ông xoay quanh Fraxure và Druddigon rồi kết thúc bằng Haxorus cấp 43, kèm câu đố công tắc tượng rồng phải giải trước. Chiêu hệ Băng là đáp án an toàn nhất."
+      },
+      {
+        "heading": "Legend Badge và Master Ball",
+        "text": "Chiến thắng nhận Legend Badge - mọi Pokémon giờ phục tùng bạn bất kể cấp độ - cùng TM82 Dragon Tail. Khi ra khỏi Gym, Giáo sư Juniper tặng bạn một Master Ball để cảm ơn. Với tám huy hiệu, đi Route 10 về phía bắc, qua Badge Check Gates và vào Victory Road."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_11",
+      "https://retrogameindex.com/games/pokemon-black-white/complete-story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Elite Four & Lâu đài N trỗi dậy",
+    "description": "Dọn Badge Gates trên Route 10 và Victory Road, đánh bại cả bốn Elite Four, rồi chứng kiến Lâu đài N phun trào dưới Pokémon League.",
+    "sections": [
+      {
+        "heading": "Route 10 và Badge Gates",
+        "text": "Route 10 là con đường rừng cuối cùng nơi những trainer mạnh nhất vùng chờ đợi. Badge Check Gates ở cuối đường kiểm tra từng huy hiệu trong tám huy hiệu của bạn, mở ra các phòng theo chủ đề giữa các vệ binh. Dự kiến một trận trainer mạnh cuối cùng trước khi các cổng mở vào Victory Road."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Victory Road là mạng hang động dài đục vào vách đá. Các tầng ngoằn ngoèo với mép, máng trượt và đường tắt, và một số trainer khó nhất Unova tập luyện ở đây. Item và TM ẩn nằm dọc các mép ngoài - lấy những cái bạn nhìn thấy, nhưng đừng vội leo; hồi phục trước Elite Four."
+      },
+      {
+        "heading": "Elite Four",
+        "text": "Bốn nhà vô địch chờ sau Victory Road, và bạn có thể thách đấu theo thứ tự tùy ý. Shauntal dẫn hệ Linh, Grimsley hệ Bóng, Caitlin hệ Siêu và Marshal hệ Đấu, mỗi người dùng đội quanh cấp 48-50. Mang theo đội hình cân bằng đã hồi phục và xóa trạng thái trước mỗi trận."
+      },
+      {
+        "heading": "Bức tượng và lâu đài",
+        "text": "Sau trận thứ tư, quay lại sảnh Pokémon League và tương tác với bức tượng ở trung tâm. Một sàn thang máy hạ xuống phòng nhà vô địch, nơi bạn thấy N vừa đánh bại Alder. N triệu hồi lâu đài, thứ phun trào từ mặt đất và bám vào Pokémon League. Cheren đến động viên; bạn và Alder bước lên cầu thang đen."
+      },
+      {
+        "heading": "Bên trong Lâu đài N",
+        "text": "Trên đỉnh cầu thang, sáu trong bảy Sage của Team Plasma chặn đường bạn - nhưng các Gym Leader Unova đến cầm chân chúng (Bianca giải thích sau vì sao Cilan, Cress và Chili vắng mặt). Anthea hồi phục Pokémon ở tầng hai trong khi Concordia tiết lộ quá khứ của N; các tầng trên giấu item gồm Rare Candy, Max Revive, PC và đồ hồi phục. Tầng năm, Ghetsis bước ra khỏi phòng ngai vàng cho một cuộc đối đầu cuối trước khi bạn vào."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_and_White/Part_11",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Black_and_White/N%27s_Castle",
+      "https://www.thonky.com/pokemon-black-white/after-elite-four"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 643,
+        "key": "reshiram",
+        "label": "Reshiram",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Triệu hồi Reshiram & Hạ gục Ghetsis",
+    "description": "Trong phòng ngai vàng của N, Light Stone hóa thành Reshiram - hãy bắt lấy nó, đánh bại N, rồi chặn đứng Ghetsis để kết thúc câu chuyện Unova.",
+    "sections": [
+      {
+        "heading": "Phòng ngai vàng",
+        "text": "Bước vào phòng ngai vàng tầng năm. N triệu hồi rồng của cậu ấy - trong Pokémon Black đó là Zekrom, anh hùng rồng của bản đối lập - và nó đâm xuyên tường sau ngai vàng. Nhưng Light Stone trong túi bạn phản ứng: nó biến thành Reshiram, anh hùng rồng của phiên bản này, và một trận chiến bắt đầu."
+      },
+      {
+        "heading": "Bắt Reshiram",
+        "text": "Bạn phải bắt Reshiram để đi tiếp - làm nó suy yếu rồi ném Poké Ball là bước bắt buộc của cốt truyện, không phải tùy chọn. Reshiram ở khoảng cấp 50 với áp lực hệ Rồng và Lửa; mang theo đội hình khỏe và nhiều Ultra Ball/Great Ball. Nếu đội hình và PC đầy hoàn toàn, Reshiram sẽ xuất hiện lại trên đỉnh Dragonspiral Tower sau phần credit."
+      },
+      {
+        "heading": "Đánh bại N",
+        "text": "Với Reshiram về phe bạn, hãy đấu với chính N. Đội của cậu ấy rất mạnh, nên vào trận với sáu Pokémon mạnh nhất và đầy PP. Sau khi N ngã, Ghetsis thực hiện đòn cuối, được Hawk Moth trợ giúp, nhằm xóa bỏ mọi ranh giới giữa con người và Pokémon."
+      },
+      {
+        "heading": "Kết thúc và manh mối hậu game",
+        "text": "Đánh bại Ghetsis chấm dứt mối đe dọa của Team Plasma và phần credit chạy. Về nhà ở Nuvema, Cedric Juniper nâng cấp Pokédex của bạn thành National Dex, cho phép gặp và bắt Pokémon mọi vùng. Sau đó Looker - giả dạng mẹ bạn - chiêu mộ bạn đi truy tìm nốt Six Sages, và đông Unova mở ra."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Hãy chắc chắn bạn có: tám huy hiệu, đội hình cân bằng mạnh, nhiều Poké Ball và Repel cho các route hậu game. Đừng trao đổi Reshiram bất cẩn - nó là rồng mascot của bạn và chiến binh mạnh cho endgame."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
+      "https://bulbapedia.bulbagarden.net/wiki/Light_Stone",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 643,
+        "key": "reshiram",
+        "label": "Reshiram",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 644,
+        "key": "zekrom",
+        "label": "Zekrom",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Hậu game: Đông Unova & Cynthia",
+    "description": "Sau phần credit, Looker cử bạn đi săn Six Sages khắp các route phía đông vừa mở - và Champion Cynthia của Sinnoh đang chờ ở Undella Town.",
+    "sections": [
+      {
+        "heading": "Lời nhờ của Looker",
+        "text": "Sau khi Team Plasma bị đánh bại, Looker (giả dạng mẹ bạn) giải thích rằng sáu Sage còn lại đã trốn thoát. Đông Unova đột nhiên mở ra: cả một vùng route, thị trấn và hang động mới vốn bị chặn trong suốt cốt truyện. Trainer ở đây mạnh quanh cấp 60+, nên hãy luyện tập xong trước khi qua sông."
+      },
+      {
+        "heading": "Vòng đông Unova",
+        "text": "Bản đồ mới chạy từ Route 11 và Village Bridge qua Route 12 và Lacunosa Town, rồi Route 13 đến Undella Town, Route 14, Abundant Shrine, Route 15 và Marvelous Bridge. Dọc đường bạn tìm thấy Giant Chasm (nhà của Kyurem), Undella Bay để lặn, Undersea Ruins, Challenger's Cave và các huyền thoại mới. Hồi phục thường xuyên - trainer hậu game rất mạnh."
+      },
+      {
+        "heading": "Black City",
+        "text": "Khu vực độc quyền của Pokémon Black là Black City, phía đông Route 15. Nơi đây không có Pokémon hoang dã - thay vào đó là đầy trainer (tối đa 45 cư dân) và một khu chợ bán item hiếm như đá tiến hóa với giá đội lên. Dân số tăng giảm tùy số ngày bạn mất để đến nơi, nên hãy ghé sớm để có chợ tốt nhất."
+      },
+      {
+        "heading": "Cynthia ở Undella",
+        "text": "Champion Cynthia của Sinnoh nghỉ hè ở Undella Town và thách đấu du khách trong mùa xuân (và mùa hè), một lần mỗi ngày. Đội của cô ấy thuộc hàng mạnh nhất game - hãy coi như trận Champion và chỉ thách khi đội hình sẵn sàng. Đánh bại cô ấy giúp bạn được cô ấy nể phục và có thể tái đấu."
+      },
+      {
+        "heading": "Tái đấu và phần thưởng thêm",
+        "text": "Pokémon League vẫn mở: tái đấu cả bốn Elite Four và Champion Alder bất cứ lúc nào. Morimoto - nhân viên Game Freak - mời đấu hằng ngày trong tòa nhà công ty ở Castelia City. Các phòng huyền thoại trong Victory Road và Battle Subway trở thành mục tiêu hậu game dài hạn."
+      }
+    ],
+    "references": [
+      "https://retrogameindex.com/games/pokemon-black-white/unova-route-city-and-landmark-directory/",
+      "https://bulbapedia.bulbagarden.net/wiki/Black_City",
+      "https://pokemondungeon.com/pokemon-black-and-white/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "HM Guide & Tiến hóa đặc thù Unova",
+    "description": "Tất cả HM trong Pokémon Black - Cut, Fly, Surf, Strength, Waterfall, Rock Smash, Defog và Flash - cùng các phương thức tiến hóa qua trao đổi, tình bạn và vị trí.",
+    "sections": [
+      {
+        "heading": "Tám HM",
+        "text": "Unova có tám HM: Cut, Fly, Surf, Strength, Waterfall, Rock Smash, Defog và Flash. Chúng được trao ở các điểm cố định trong cốt truyện chứ không bán - Cut sớm ở Striaton, Strength trong một ngôi nhà ở Nimbasa phía bắc Battle Institute, Waterfall trên Route 18, còn lại rải rác ở các route cuối và hậu game. Sau khi có, dạy từ menu đội hình."
+      },
+      {
+        "heading": "Mỗi HM mở gì",
+        "text": "Cut cắt cây nhỏ chặn đường và item ball. Rock Smash phá đá nứt để lấy item và đường tắt. Surf băng qua nhiều sông và biển ở đông Unova. Waterfall leo thác trên Route 14 và 18. Strength đẩy tảng đá nặng. Defog xóa sương mù trong hang động như tầng dưới Mistralton Cave. Flash soi khu vực tối, còn Fly cho phép dịch chuyển nhanh giữa các thị trấn đã ghé."
+      },
+      {
+        "heading": "Tiến hóa qua trao đổi vẫn còn",
+        "text": "Gen V vẫn yêu cầu trao đổi cho nhiều tiến hóa: Slowpoke thành Slowking, Seadra thành Kingdra, Clamperl thành Huntail hoặc Gorebyss, Porygon thành Porygon2 rồi Porygon-Z, cùng các dòng Electabuzz, Magmar, Rhydon, Chansey và Gurdurr trong số khác. Hãy lên kế hoạch giao dịch NPC hoặc Entralink - đây cũng là cách có các tiến hóa độc quyền phiên bản như dòng Solosis và Gothita."
+      },
+      {
+        "heading": "Tiến hóa theo vị trí và đặc biệt",
+        "text": "Chargestone Cave cho Magneton tiến hóa thành Magnezone và Nosepass thành Probopass chỉ cần lên cấp bên trong. Moss Rock ở Pinwheel Forest biến Eevee thành Leafeon, còn Ice Rock ở đáy Twist Mountain biến Eevee thành Glaceon. Feebas tiến hóa đơn giản bằng lên cấp - yêu cầu 'vẻ đẹp' cũ đã bị bỏ. Rotom có thể đổi form ở các địa điểm nhiễm Plasma trong Unova."
+      },
+      {
+        "heading": "Tình bạn và cấp độ",
+        "text": "Tiến hóa theo tình bạn vẫn hoạt động: giữ các Pokémon như Riolu, Budew, Chansey hay Snorlax vui vẻ bằng đi bộ, chiến đấu và berry. Tiến hóa theo cấp và đá không đổi. Kiểm tra phương thức tiến hóa của từng Pokémon trong Pokédex - Unova không có hệ thống move tutor, nên các chiêu như Iron Tail hay Dragon Pulse đến từ TM."
+      }
+    ],
+    "references": [
+      "https://www.psypokes.com/bw/evolution.php",
+      "https://poketools.com/how-to-evolve/eevee",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Black_and_White/Nimbasa_City"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Thần thú cổ đại & Vấn đề Zekrom",
+    "description": "Nơi tìm Regis, Regigigas, Cresselia và các huyền thoại hệ tự nhiên trong Black - và vì sao Zekrom cần trao đổi.",
+    "sections": [
+      {
+        "heading": "Regis và Regigigas",
+        "text": "Khác với Pokémon Black 2, bản Black gốc không thể bắt Regirock, Regice, Registeel hay Regigigas trong Unova - chúng chỉ có qua trao đổi trong phiên bản này, thường đến từ game cũ qua Pal Park hoặc phân phối sự kiện. Nếu bạn có save Pokémon Diamond, Pearl hay Platinum, chuyển các Regis là cách chủ định; nếu không chúng vẫn là Pokémon sự kiện."
+      },
+      {
+        "heading": "Cresselia",
+        "text": "Cresselia là sự kiện phân phối trong Generation V và không xuất hiện hoang dã trong Black. Không có sự kiện thì phải trao đổi hoặc chuyển từ game khác. Nó quan trọng vì là chìa khóa đến Regis ở game khác, dù trong Black chuỗi đó không tồn tại trong game."
+      },
+      {
+        "heading": "Các lực lượng tự nhiên",
+        "text": "Sau phần credit, Tornadus lang thang ở các route phía đông - trong Black nó xuất hiện khi quay lại Route 7. Thundurus là độc quyền bản White, nên trong Black cần trao đổi với người chơi White. Đưa Tornadus và Thundurus đến Abundant Shrine trên Route 14 để kích hoạt Landorus - thành viên cuối của bộ ba; vì Thundurus cần trao đổi, Landorus trong Black thực tế cũng vậy."
+      },
+      {
+        "heading": "Kyurem và Giant Chasm",
+        "text": "Kyurem chờ trong Giant Chasm ở đông Unova, mở được sau khi mở khóa hậu game. Đây là trận hệ Rồng/Đất mạnh quanh cấp 70. Các dạng Black và White Kyurem có qua DNA Splicers sau này, nhưng dạng gốc là mục tiêu chính ở đây."
+      },
+      {
+        "heading": "Zekrom trong Black",
+        "text": "Zekrom là độc quyền bản White và không thể bắt trong Black bằng bất kỳ cách nào trong game - Zekrom của N ở Dragonspiral Tower bị khóa cốt truyện và không bắt được. Để sở hữu Zekrom trên máy Black bạn phải trao đổi từ người chơi White, qua link trade hoặc tiện ích Entralink. Rồng của bạn là Reshiram; hãy coi Zekrom là mục tiêu trao đổi."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+      "https://bulbapedia.bulbagarden.net/wiki/Dragon_Stones",
+      "https://bulbapedia.bulbagarden.net/wiki/Regigigas_(Pok%C3%A9mon)"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 644,
+        "key": "zekrom",
+        "label": "Zekrom",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 637,
+        "key": "kyurem",
+        "label": "Kyurem",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 641,
+        "key": "tornadus-incarnate",
+        "label": "Tornadus",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 645,
+        "key": "landorus-incarnate",
+        "label": "Landorus",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 460,
+        "key": "regigigas",
+        "label": "Regigigas",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Battle Subway & Cày Held Item",
+    "description": "Làm chủ Gear Station của Nimbasa: đấu bảy chuyến tàu Subway để lấy Battle Points và đổi lấy những held item tốt nhất game.",
+    "sections": [
+      {
+        "heading": "Gear Station",
+        "text": "Battle Subway nằm trong Gear Station ở Nimbasa City - nhà ga vòng kết nối Unova bằng đường sắt. Lên một trong các chuyến tàu chiến đấu - tuyến Single, Double, Multi hoặc Wi-Fi - là bạn được đưa vào Subway. Tuyến nâu đến Anville Town không chiến đấu; chỉ là phương tiện đi lại. Một cô gái ở ga cho phép lưu video trận đấu qua Vs. Recorder."
+      },
+      {
+        "heading": "Luật Subway",
+        "text": "Mọi Pokémon được đặt về cấp 50 trong suốt trận, bạn không được dùng item khi chiến đấu, và phải đấu một chuỗi trainer ngẫu nhiên - bảy đối thủ mỗi lượt Single. Thắng nhận Battle Points (BP) và xây chuỗi thắng, được ghi lại trên Vs. Recorder. Thua kết thúc lượt và đưa bạn về ga."
+      },
+      {
+        "heading": "Các loại tàu",
+        "text": "Tàu Single đặt bạn đấu từng đối thủ một; tàu Double là 2v2; tàu Multi là tag battle. Các biến thể Super Single, Super Double và Super Multi không bao giờ kết thúc và chỉ mở sau khi có National Dex cùng chuỗi 21 trận thắng trên phiên bản thường của từng chế độ. Tàu Wi-Fi cho phép đấu đội hình của người chơi khác."
+      },
+      {
+        "heading": "Exchange Corner",
+        "text": "Mỗi lối vào ga đều có Exchange Corner nơi BP mua held item - berry, item chọn lựa và các món chủ lực cho lối chơi cạnh tranh. Hãy trữ ở đây thay vì săn encounter ngẫu nhiên; đây là nguồn đáng tin nhất cho các item như King's Rock hay scope lens cho đội endgame."
+      },
+      {
+        "heading": "Mẹo Subway",
+        "text": "Hãy lai tạo hoặc luyện một đội cấp 50 cân bằng trước khi cày - Subway đưa mọi thứ về cùng cấp, nên chất lượng đội quyết định thắng thua. Độ bao phủ hệ quan trọng hơn sức mạnh thô. Xâu chuỗi thắng ở Single Train trước để mở Super Single, rồi lặp lại cho Double và Multi. Đây là dự án hậu game dài hạn, không phải việc một buổi chiều."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Battle_Subway",
+      "https://www.serebii.net/blackwhite/battlesubway.shtml",
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Black_and_White/Nimbasa_City"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Pokémon Thần thoại & Huyền thoại sự kiện",
+    "description": "Sự kiện Victini qua Liberty Pass, bộ ba Kiếm sĩ và thần thoại có trong game, cùng những huyền thoại nào thực sự có thể lấy ở Black.",
+    "sections": [
+      {
+        "heading": "Victini và Liberty Pass",
+        "text": "Victini gắn với Liberty Pass - item sự kiện được phát cho máy Black và White năm 2011. Có pass, hãy đi phà từ bến phía tây Castelia City đến Liberty Garden, đánh bại grunt Team Plasma giữ đảo, và gặp Victini bên trong bức tượng trung tâm. Pass không còn được phát nữa, nên trên hầu hết máy Victini thực tế không thể có mà không trao đổi."
+      },
+      {
+        "heading": "Bộ ba Kiếm sĩ có thể bắt",
+        "text": "Trái với các game cũ, Cobalion, Terrakion và Virizion THỰC SỰ có thể có trong Black hậu game: Cobalion chờ trong Mistralton Cave (cần Surf), sau đó Terrakion xuất hiện ở Victory Road và Virizion ở Rumination Field trong Pinwheel Forest - cả hai chỉ sau khi bạn đã gặp Cobalion. Ngoài ra còn săn được: Musharna hàng tuần ở tầng hầm Dreamyard, Darmanitan ở Desert Resort với Rage Candy Bar, Zoroark ở Lostlorn Forest nếu mang theo thú Shiny chuyển từ Gen IV, và Volcarona sâu trong Relic Castle sau phần credit."
+      },
+      {
+        "heading": "Thần thoại sự kiện thực sự",
+        "text": "Jirachi, Deoxys, Darkrai, Shaymin, Arceus, Manaphy và các thần thoại khác không bao giờ xuất hiện hoang dã ở Unova - chúng chỉ tồn tại qua phân phối trước đây hoặc chuyển từ game cũ (Pal Park, Poke Transfer, Pokemon Bank). Hãy coi chúng là mục tiêu sưu tầm chứ không phải mục tiêu walkthrough."
+      },
+      {
+        "heading": "Những gì bạn CÓ THỂ bắt",
+        "text": "Các huyền thoại có hợp lệ trong Black là Reshiram (cốt truyện), Tornadus (hậu game phía đông), Kyurem (Giant Chasm), Landorus (Abundant Shrine với Thundurus qua trao đổi), bộ ba Kiếm sĩ, Victini (chỉ khi có Liberty Pass) và Zekrom (chỉ qua trao đổi)."
+      },
+      {
+        "heading": "Lưu ý về sự kiện",
+        "text": "Huyền thoại qua sự kiện hoặc trao đổi thường đến ở cấp cố định với tính cách và Original Trainer cố định, không thể Shiny, và có thể không nghe lệnh trên mức huy hiệu của bạn. Kiểm tra màn hình tóm tắt trước khi đầu tư - một Zekrom trao đổi cấp 50 sẽ phớt lờ bạn cho đến khi bạn có Legend Badge cho mức phục tùng tối đa."
+      },
+      {
+        "heading": "Danh sách kiểm tra",
+        "text": "Ưu tiên: hoàn thành National Dex để mở Battle Subway, bắt Tornadus sớm (nó giới hạn phiên bản), trao đổi Zekrom nếu muốn cả hai rồng, và coi mọi thần thoại là phần thưởng chứ không phải kỳ vọng."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
+      "https://bulbapedia.bulbagarden.net/wiki/Victini_(Pok%C3%A9mon)",
+      "https://www.thonky.com/pokemon-black-white/catching-victini-liberty-island"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 494,
+        "key": "victini",
+        "label": "Victini",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 638,
+        "key": "cobalion",
+        "label": "Cobalion",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 639,
+        "key": "terrakion",
+        "label": "Terrakion",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 640,
+        "key": "virizion",
+        "label": "Virizion",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "black",
+    "language": "vi",
+    "order": 17,
+    "chapterTitle": "Hướng dẫn NPC Trade",
+    "description": "Tất cả năm giao dịch NPC trong Pokémon Black: đưa gì, nhận gì, tìm trader ở đâu và chúng mở khóa những độc quyền phiên bản nào.",
+    "sections": [
+      {
+        "heading": "Cách NPC trade hoạt động",
+        "text": "Khác với trade người chơi, NPC trade cho Pokémon nhận được cấp, Original Trainer, tính cách, bộ chiêu và đôi khi held item cố định - chúng không theo cấp của Pokémon bạn đưa. Pokémon nhận qua trade có thể không nghe lệnh trên mức phục tùng huy hiệu hiện tại, nên đừng mong Rotom cấp 60 nghe lời trước cuối game. Vài trade có thể tái đấu với NPC."
+      },
+      {
+        "heading": "Nacrene City - Petilil đổi Cottonee",
+        "text": "Trong một ngôi nhà ở Nacrene City, đổi một con Cottonee (Pokémon hoa của bản Black) lấy Petilil cấp 15 tên Lillil. Petilil và Lilligant là độc quyền bản White, khiến đây là cách duy nhất có chúng trên máy Black. Trade mở từ đầu game."
+      },
+      {
+        "heading": "Driftveil City - Basculin đổi Minccino",
+        "text": "Ở Driftveil, một ngôi nhà cách Pokémon Center hai căn đổi Basculin sọc đỏ tên Redeye (cấp 25) lấy Minccino của bạn. Dạng sọc xanh là phần thưởng bản White, nên người chơi Black nhận dạng đỏ ở đây. Minccino khá phổ biến ở các route gần."
+      },
+      {
+        "heading": "Route 7 - Emolga đổi Boldore",
+        "text": "Một ngôi nhà trên Route 7 đổi Emolga cấp 30 tên Minipete lấy Boldore. Emolga có thể bắt hoang dã ở cả hai phiên bản, nhưng con nhận qua trade có tính cách và bộ chiêu cố định. Hữu ích nếu bạn muốn một hệ Điện/Bay mạnh sớm."
+      },
+      {
+        "heading": "Route 15 - Rotom đổi Ditto",
+        "text": "Hậu game trên Route 15 ở đông Unova, đổi bất kỳ Ditto nào lấy Rotom cấp 60 tên Eeks cầm Max Elixir. Rotom vốn không thể có hợp lệ trong Black nếu không trade, và đây là nguồn sớm nhất. Hãy chuẩn bị - nó đến cấp 60 và sẽ phớt lờ bạn cho đến khi huy hiệu cho phép."
+      },
+      {
+        "heading": "Undella Town - Munchlax đổi Cinccino",
+        "text": "Ở Undella Town, một trader đổi Munchlax cấp 60 tên Gorge cầm Leftovers lấy Cinccino - nhưng chỉ trong mùa hè của chu kỳ thời tiết trong game. Munchlax tiến hóa thành Snorlax, khiến đây là trade dài hạn giá trị; kiểm tra mùa trước khi ghé nếu nó quan trọng với bạn."
+      },
+      {
+        "heading": "Danh sách kiểm tra trade",
+        "text": "Trước khi trade: hãy lai tạo hoặc nuôi Pokémon dự phòng để đưa, lưu ý Pokémon nhận giữ tính cách cố định, và nhớ vài con có thể tái đấu với NPC. Năm trade bao gồm Petilil, Basculin, Emolga, Rotom và Munchlax - cùng nhau chúng lấp gần hết khoảng trống độc quyền phiên bản của Black."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/blackwhite/trade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/In-game_trade",
+      "https://pokemondb.net/pokebase/61171/pokemon-b-w-special-trades"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 548,
+        "key": "petilil",
+        "label": "Petilil",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 550,
+        "key": "basculin-red-striped",
+        "label": "Basculin",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 587,
+        "key": "emolga",
+        "label": "Emolga",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 479,
+        "key": "rotom",
+        "label": "Rotom",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 446,
+        "key": "munchlax",
+        "label": "Munchlax",
+        "artwork": true
+      }
+    ]
+  }
+]

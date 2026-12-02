@@ -1,0 +1,124 @@
+[
+  {
+    "gameVersion": "scarlet-violet-indigo-disk",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Học sinh trao đổi tại Blueberry Academy",
+    "description": "Gặp Cyrano và mở thử thách BB League.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Xác nhận đã xem phần danh đề cuối game gốc và hoàn thành The Teal Mask. Gặp Cyrano ở học viện gốc. Khi đến Blueberry Academy, đấu Lacey và theo phần giới thiệu vào Terarium."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Hoàn thành buổi học nhập môn ở Terarium và nói chuyện với Drayton để biết về League Club Room và thử thách BB League. Blueberry Quests cho BP để tham gia Elite Trials và nâng cấp câu lạc bộ sau này."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Chuẩn bị đội cho Double Battles, gồm lựa chọn có thể bảo vệ đồng đội dễ bị hạ. Giữ một số Poké Ball cho thử thách của Drayton vì có điều kiện riêng về đội."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
+      "https://www.youtube.com/watch?v=3ODyCFBZSDk",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-indigo-disk",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Các Elite Trial của BB League",
+    "description": "Vượt bốn thử thách khu vực và đánh bại Elite Four trong Double Battles.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Tại Savanna Biome, đấu hoặc đổi nguyên liệu với các huấn luyện viên rồi làm sandwich cay cho Crispin. Tại Canyon Biome, dùng khả năng bay tạm thời của Koraidon trong Scarlet hoặc Miraidon trong Violet để qua các vòng của Amarys trước khi hết giờ."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Ở Coastal Plaza, trả lời năm câu nhận diện Pokémon của Lacey. Trong Polar Biome, thắng ba đối thủ thử thách của Drayton bằng Pokémon do bạn tự bắt trong Terarium. Sau thử thách, có thể dùng lại đội thường để đấu với chính Drayton."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Chuẩn bị đối phó các sở trường Fire của Crispin, Steel của Amarys, Fairy của Lacey và Dragon của Drayton, đồng thời dự phòng các hệ phụ. Xác nhận đủ bốn trận thắng rồi đi thách đấu Kieran."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
+      "https://www.youtube.com/watch?v=3ODyCFBZSDk",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-indigo-disk",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Kieran và Area Zero Underdepths",
+    "description": "Thắng trận vô địch và theo Briar tới Pokémon huyền thoại Terapagos.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Thách đấu Kieran tại Blueberry Academy sau khi qua đủ bốn thử thách. Sau khi thắng Double Battle, gặp Briar và gia nhập đoàn thám hiểm Area Zero. Mang Indigo Disk đến Zero Lab rồi kích hoạt thang máy xuống Area Zero Underdepths."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Theo đường xuống sâu và thắng các Pokémon Stellar Tera đang cấp sức mạnh cho rào chắn. Ở dưới cùng, đấu Terapagos sau khi Kieran bắt nó, rồi chuẩn bị trận cuối khi sức mạnh của nó mất kiểm soát."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Dùng Terastallization khi trận đấu cho phép để góp phần phá lá chắn cuối. Bắt Terapagos khi được nhắc rồi xem các cảnh kết thúc.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 1024,
+            "key": "terapagos",
+            "label": "Terapagos",
+            "artwork": true
+          }
+        ]
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
+      "https://www.youtube.com/watch?v=3ODyCFBZSDk",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-indigo-disk",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Bay tự do, Snacksworth và hoạt động hậu truyện",
+    "description": "Mở nâng cấp vĩnh viễn và chọn mục tiêu tiếp theo tại Blueberry Academy.",
+    "sections": [
+      {
+        "heading": "Phòng 3-2 và thức ăn cho Pokémon huyền thoại",
+        "text": "Sau cốt truyện, nói với Amarys trong phòng học Blueberry Academy để mở khả năng bay vĩnh viễn cho Pokémon cưỡi. Tìm Snacksworth tại lối vào. Hoàn thành Blueberry Quests cá nhân và nhóm để nhận món ăn cho Pokémon huyền thoại, rồi dựa vào gợi ý để tìm ở Paldea. Amarys ở phòng 3-2. Chẳng hạn, thức ăn của Groudon thuộc nhóm thưởng cá nhân trong Scarlet và thưởng nhóm trong Violet, còn Kyogre nhận theo chiều ngược lại."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Nhóm phần thưởng cá nhân và nhóm của Snacksworth thay đổi theo phiên bản. Kiểm tra tuyến của game đang chơi. Dùng BP nâng cấp các biome của Terarium để mở thêm cuộc gặp, hoặc mời Special Coach tới League Club Room."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Khi đã bắt Terapagos và đáp ứng các điều kiện khác, tiếp tục Mochi Mayhem tại Kitakami. Các hoạt động phụ ở đây là tùy chọn đối với việc hoàn thành cốt truyện DLC."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
+      "https://www.youtube.com/watch?v=3ODyCFBZSDk",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-indigo-disk/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "gameVersion": "scarlet-violet-teal-mask",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Kitakami and the school assignment",
+    "description": "Travel to Mossui Town and take the first photos with Kieran.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "Buy the DLC for your edition and unlock the Treasure Hunt. Follow Jacq’s call to Naranja Academy in Scarlet or Uva Academy in Violet, and speak to Briar in the entrance hall to leave for Kitakami."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Head to Mossui Town and battle Carmine. Continue through the Community Center scenes, then meet Kieran and battle him for the school assignment. Visit Loyalty Plaza and Kitakami Hall and take the requested photos at their signboards."
+      },
+      {
+        "heading": "Before moving on",
+        "text": "Visit the Dreaded Den with Kieran and follow his invitation to the Festival of Masks. The final signboard can wait until after the festival events."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://www.pokemon.com/us/pokedex/1017",
+      "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
+      "https://www.youtube.com/watch?v=vusyxAqEPqo",
+      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-teal-mask",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "The Festival of Masks and the Crystal Pool",
+    "description": "Meet the ogre at the festival and obtain the material needed to fix its mask.",
+    "sections": [
+      {
+        "heading": "Festival at Kitakami Hall",
+        "text": "Follow Kieran to the Festival of Masks at Kitakami Hall. Play the Ogre Oustin’ introduction, then investigate with Carmine. The ogre drops its mask. Bring the mask to Carmine’s grandfather and listen to his account before continuing the photo assignment. Before leaving for the festival, beat Carmine by the mask shed. Ogre Oustin’ awards the Exp. Charm after your first attempt."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Finish the assignment at the Paradise Barrens signboard with Kieran. When the story calls for a Crystal Cluster, head up Oni Mountain to Crystal Pool and defeat Milotic to get it."
+      },
+      {
+        "heading": "Loyalty Plaza and the shrine",
+        "text": "Return to the village and follow the objective to Loyalty Plaza. After the Loyal Three awaken, go to Kitakami Hall and find out where the other masks went. Bring the Crystal Cluster to Carmine’s house first, then defeat Kieran at the plaza to reclaim the Teal Mask."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://www.pokemon.com/us/pokedex/1017",
+      "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
+      "https://www.youtube.com/watch?v=vusyxAqEPqo",
+      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-teal-mask",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Recover the masks and catch Ogerpon",
+    "description": "Defeat the Loyal Three, follow Ogerpon to the den, and settle the rivalry with Kieran.",
+    "sections": [
+      {
+        "heading": "Start here",
+        "text": "At the Dreaded Den, defeat Munkidori to protect Ogerpon. Back in Mossui Town, ask the villagers for sightings. Find Munkidori at Wisteria Pond, Okidogi in Paradise Barrens, and Fezandipiti beyond Chilling Waterhead on Oni Mountain. Use the story markers to locate each battle and defeat the three enlarged Pokémon with Carmine to reclaim the masks."
+      },
+      {
+        "heading": "Main objective",
+        "text": "Follow Ogerpon to the Dreaded Den and beat Kieran. Ogerpon uses all four masks in the ensuing encounter. Prepare to handle Fire, Water, and Rock alongside its Grass typing, then catch Ogerpon when the game prompts you.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 1017,
+            "key": "ogerpon",
+            "label": "Ogerpon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "The last battle and Kitakami Pokédex",
+        "text": "Complete the remaining village scenes, including the closing battle with Carmine. Then revisit the Loyal Three locations to catch them, retry Ogre Oustin’, or look for Perrin’s photography request. Catching the Loyal Three is separate from the story battles. Have Ogerpon in your party for Carmine’s battle at Loyalty Plaza. For Kitakami Pokédex completion, Scarlet has Gligar and Cramorant, while Violet has Aipom and Morpeko. Trade for the other edition’s Pokémon when needed."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://www.pokemon.com/us/pokedex/1017",
+      "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
+      "https://www.youtube.com/watch?v=vusyxAqEPqo",
+      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/Game-exclusive_Pokemon"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

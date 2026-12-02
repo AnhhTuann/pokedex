@@ -1,0 +1,99 @@
+[
+  {
+    "gameVersion": "scarlet-violet-teal-mask",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Kitakami và bài tập của học viện",
+    "description": "Đến Mossui Town và chụp những bức ảnh đầu tiên với Kieran.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Mua DLC đúng phiên bản và mở Treasure Hunt. Theo cuộc gọi của Jacq đến Naranja Academy trong Scarlet hoặc Uva Academy trong Violet, rồi nói với Briar ở sảnh để lên đường đến Kitakami."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Đến Mossui Town và đấu Carmine. Xem các sự kiện ở Community Center, rồi gặp và đấu Kieran trong khuôn khổ bài tập. Đến Loyalty Plaza và Kitakami Hall, chụp ảnh theo yêu cầu tại các bảng thông tin."
+      },
+      {
+        "heading": "Trước khi đi tiếp",
+        "text": "Ghé Dreaded Den cùng Kieran rồi nhận lời đến Festival of Masks. Bảng thông tin cuối có thể để đến sau sự kiện lễ hội."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://www.pokemon.com/us/pokedex/1017",
+      "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
+      "https://www.youtube.com/watch?v=vusyxAqEPqo",
+      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-teal-mask",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Festival of Masks và Crystal Pool",
+    "description": "Gặp yêu tinh tại lễ hội và lấy nguyên liệu sửa mặt nạ.",
+    "sections": [
+      {
+        "heading": "Lễ hội tại Kitakami Hall",
+        "text": "Theo Kieran đến Festival of Masks tại Kitakami Hall. Thử phần mở đầu của Ogre Oustin’, rồi đi kiểm tra cùng Carmine. Yêu tinh đánh rơi mặt nạ. Mang mặt nạ tới ông của Carmine và nghe ông kể chuyện trước khi tiếp tục bài chụp ảnh. Trước khi đi lễ hội, thắng Carmine gần nhà kho mặt nạ. Ogre Oustin’ cho Exp. Charm sau lượt chơi đầu."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Hoàn thành bài tập với Kieran tại bảng thông tin ở Paradise Barrens. Khi cốt truyện yêu cầu Crystal Cluster, leo Oni Mountain đến Crystal Pool và thắng Milotic để lấy vật phẩm."
+      },
+      {
+        "heading": "Loyalty Plaza và đền thờ",
+        "text": "Về làng và theo mục tiêu tới Loyalty Plaza. Sau khi Loyal Three thức tỉnh, tới Kitakami Hall để tìm hiểu các mặt nạ còn lại đã đi đâu. Mang Crystal Cluster tới nhà Carmine trước, rồi thắng Kieran tại quảng trường để lấy lại Teal Mask."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://www.pokemon.com/us/pokedex/1017",
+      "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
+      "https://www.youtube.com/watch?v=vusyxAqEPqo",
+      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "scarlet-violet-teal-mask",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Thu hồi mặt nạ và bắt Ogerpon",
+    "description": "Đánh bại Loyal Three, theo Ogerpon tới hang và giải quyết cuộc đối đầu với Kieran.",
+    "sections": [
+      {
+        "heading": "Bắt đầu",
+        "text": "Tại Dreaded Den, thắng Munkidori để bảo vệ Ogerpon. Trở về Mossui Town hỏi dân làng về các lần nhìn thấy. Tìm Munkidori ở Wisteria Pond, Okidogi ở Paradise Barrens và Fezandipiti phía sau Chilling Waterhead trên Oni Mountain. Theo dấu nhiệm vụ tới từng trận rồi cùng Carmine thắng ba Pokémon khổng lồ để lấy lại mặt nạ."
+      },
+      {
+        "heading": "Mục tiêu chính",
+        "text": "Theo Ogerpon tới Dreaded Den và thắng Kieran. Ogerpon dùng cả bốn mặt nạ trong trận tiếp theo. Chuẩn bị đối phó hệ Fire, Water và Rock bên cạnh hệ Grass, rồi bắt Ogerpon khi trò chơi nhắc.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 1017,
+            "key": "ogerpon",
+            "label": "Ogerpon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Trận cuối và Pokédex Kitakami",
+        "text": "Hoàn thành các sự kiện còn lại ở làng, gồm trận kết với Carmine. Sau đó có thể quay lại các địa điểm của Loyal Three để bắt chúng, chơi lại Ogre Oustin’ hoặc tìm nhiệm vụ chụp ảnh của Perrin. Việc bắt Loyal Three tách biệt với các trận cốt truyện. Đưa Ogerpon vào đội khi đấu Carmine ở Loyalty Plaza. Khi hoàn thiện Pokédex Kitakami, Scarlet có Gligar và Cramorant, còn Violet có Aipom và Morpeko. Hãy trao đổi để lấy Pokémon của phiên bản kia khi cần."
+      }
+    ],
+    "references": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
+      "https://www.pokemon.com/us/pokedex/1017",
+      "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
+      "https://www.youtube.com/watch?v=vusyxAqEPqo",
+      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/Game-exclusive_Pokemon"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

@@ -1,0 +1,618 @@
+[
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Khởi đầu tại thị trấn Vaniville",
+    "description": "Bắt đầu Pokémon X: chuyển đến Vaniville Town, gặp nhóm bạn, chọn starter Kalos tại Aquacorde Town và lên đường qua Route 1.",
+    "sections": [
+      {
+        "heading": "Chuyển đến Vaniville Town",
+        "text": "Pokémon X mở đầu tại Vaniville Town, một ngôi làng nhỏ gồm ba căn nhà ở miền nam Kalos, lấy cảm hứng từ vùng Normandy. Sau khi thay đồ trước gương, bạn đi xuống lầu và gặp hàng xóm: một người sẽ là đối thủ cả hành trình — Calem nếu bạn chọn làm Serena, hoặc Serena nếu bạn chọn làm Calem — cùng Shauna. Giáo sư Sycamore đã chọn nhóm để thực hiện một sứ mệnh đặc biệt, và Shauna dẫn mọi người xuống con đường Vaniville Pathway tới Aquacorde Town. Con đường này chỉ là một đoạn đi bộ ngắn, không có Pokémon hoang dã hay Trainer."
+      },
+      {
+        "heading": "Ba starter tại Aquacorde Town",
+        "text": "Aquacorde Town không có Pokémon Center — một người phụ nữ trong ngôi nhà ở góc trên bên phải sẽ hồi phục Pokémon cho bạn. Tại bàn tiệc, bạn gặp Tierno, chàng trai mê khiêu vũ, và Trevor, người đam mê Pokédex. Sau hồi tranh luận về biệt danh, Tierno giới thiệu ba starter do Giáo sư Sycamore gửi gắm: Chespin (hệ Cỏ), Fennekin (hệ Lửa) và Froakie (hệ Nước), tất cả đều cấp 5. Chespin tiến hóa thành hệ Cỏ/Đấu, Fennekin thành hệ Lửa/Tâm linh, còn Froakie thành hệ Nước/Bóng tối."
+      },
+      {
+        "heading": "Lựa chọn starter và trận đầu tiên",
+        "text": "Shauna chọn con khắc chế starter của bạn, còn đối thủ chọn con khắc chế của bạn — tam giác hệ vẫn áp dụng như mọi game. Ngay sau khi nhận Pokémon, Shauna khiêu chiến bạn một trận tập ở cấp 5, thưởng 500 Poké Dollar. Sau đó Trevor trao Pokédex và Tierno đưa lá thư của Giáo sư cho mẹ bạn. Mẹo: Fennekin là khởi đầu dễ nhất trước Gym hệ Bug đầu tiên, Froakie nhanh và mạnh nhất về lâu dài, còn Chespin trâu nhất."
+      },
+      {
+        "heading": "Về nhà cùng vật phẩm",
+        "text": "Quay lại Vaniville Town và đưa lá thư cho mẹ. Mẹ chuẩn bị hành lý cho bạn: Town Map của Kalos, một Potion và Holo Caster — thiết bị hiển thị tin nhắn ba chiều từ bạn bè, rất quan trọng suốt hành trình. Con Rhyhorn nhà bạn nói lời tạm biệt: cuộc phiêu lưu chính thức bắt đầu — sau này bạn sẽ cưỡi nó ở Route 9 và Route 17."
+      },
+      {
+        "heading": "Khác biệt phiên bản và bước tiếp theo",
+        "text": "Ở Pokémon X, Pokémon biểu tượng là Xerneas — hệ Tiên hệ Sự sống, và logo dùng tông xanh lam; bản Y đổi sang Yveltal và màu đỏ. Cốt truyện, các phòng gym và starter hoàn toàn giống nhau giữa hai bản. Điểm đến tiếp theo là Route 2 và Rừng Santalune, nơi bạn học cách bắt Pokémon hoang dã — Serena hoặc Calem sẽ dạy bạn cách bắt một con Bunnelby."
+      },
+      {
+        "heading": "Checklist trước khi lên đường",
+        "text": "Đảm bảo bạn có: biệt danh cho starter, Pokédex đã ghi nhận, Holo Caster, Town Map và ít nhất một Potion. Cũng nên bắt thêm vài Pokémon trên Route 2 để đội hình luôn đầy nhờ việc Shauna hồi phục trong Rừng Santalune cho trận Bug Badge."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-1/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/getting-started/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/differences-x-y/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Huy hiệu đầu tiên: Bug Badge tại Santalune",
+    "description": "Vượt Route 2 và Rừng Santalune, tới Santalune City, nhận Roller Skates từ Grace và đánh bại Viola để lấy Bug Badge.",
+    "sections": [
+      {
+        "heading": "Route 2 — bụi cỏ đầu tiên",
+        "text": "Route 2 là màn giới thiệu về cỏ cao. Pidgey, Fletchling, Scatterbug, Zigzagoon, Weedle và Caterpie xuất hiện ở cấp 2-4. Đối thủ và nhóm bạn đưa bạn mười quả Poké Ball cho chặng đường, và những trận đầu tiên dạy bạn cách khắc chế hệ. Hãy bắt vài Pokémon ở đây — hệ Bug, Bay và Thường đều hữu ích ban đầu, còn một hệ Lửa như Pansear sau này sẽ rất giá trị trước Gym đầu tiên."
+      },
+      {
+        "heading": "Rừng Santalune",
+        "text": "Khu rừng gợi nhớ Rừng Viridian của các game Kanto và quy tụ toàn bộ dàn Bug huyền thoại: Caterpie, Weedle, Kakuna, Metapod, Pikachu cùng ba chú khỉ nguyên tố Pansage, Pansear, Panpour. Khác biệt phiên bản nhỏ nhưng có thật: ở bản X, Weedle phổ biến hơn và Kakuna xuất hiện trong cỏ; ở bản Y thì Caterpie phổ biến hơn và Metapod xuất hiện thay thế. Pikachu là lựa chọn đáng giá nhất. Shauna đi cùng bạn và hồi phục đội hình mỗi khi nói chuyện, đồng thời đưa bạn Paralyze Heal."
+      },
+      {
+        "heading": "Route 3 và Santalune City",
+        "text": "Trên Route 3, nhóm bạn tuyên bố ước mơ của mình và đối thủ đưa bạn Adventure Guide cho người mới. Bidoof, Azurill, Burmy và Dunsparce hiếm hơn xuất hiện, cùng các lựa chọn câu cá sớm. Tại Santalune City bạn có Pokémon Center đầu tiên — lưu ý Poké Mart giờ nằm trong mọi Center, tính năng mới của thế hệ này. Giáo viên Trường Huấn luyện đưa X Attack và X Defense, còn cửa hàng quần áo mở ra lựa chọn thời trang đầu tiên."
+      },
+      {
+        "heading": "Hai hoạt động phụ đáng làm",
+        "text": "Hai điểm phụ đáng giá tại Santalune City: một Hiker trong nhà phía tây nam đài phun nước đổi Farfetch'd của ông — biệt danh Quacklin' — lấy một con Bunnelby, một giao dịch NPC rất đáng làm từ sớm vì Quacklin' có chỉ số Tốc độ tối đa. Và trước Gym, Vận động viên trượt patin Grace chặn lối ra Route 4; đánh bại cô ấy để nhận Roller Skates tự động mang vào chân, trượt nhanh hơn chạy bộ nhiều. Nhà báo Alexa, chị gái Viola, đang chờ bạn sau Gym."
+      },
+      {
+        "heading": "Santalune Gym — mạng nhện khổng lồ",
+        "text": "Gym nằm sau một phòng trưng bày ảnh: đứng giữa phòng và nhấn A để được hạ xuống một mạng nhện khổng lồ, chỉ đi được trên các sợi đủ dày. Đi theo những giọt nước để tới chỗ Gym Leader Viola, hoặc đánh ba Trainer trên đường để lấy kinh nghiệm. Đội hình của cô gồm Surskit và Vivillon — cả hai hệ Bug; hệ Lửa, Bay, Đá và Điện đều hiệu quả, một con Pansear hoặc Fletchling bắt từ rừng là sự hỗ trợ lý tưởng."
+      },
+      {
+        "heading": "Bug Badge và Exp. Share",
+        "text": "Viola trao Bug Badge và TM83 Infestation. Trên đường ra, Alexa giới thiệu mình là phóng viên từ Lumiose City và tặng Exp. Share — chia kinh nghiệm cho cả đội kể cả Pokémon không ra trận, có thể bật/tắt trong Túi đồ nếu game thấy quá dễ. Có huy hiệu rồi, Route 4 mở ra Lumiose City và phòng thí nghiệm của Giáo sư Sycamore."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-2/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-3/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-4/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Kanto Starter và sức mạnh Tiến hóa Mega",
+    "description": "Vượt khu vườn hoa Route 4, gặp Giáo sư Sycamore tại Lumiose City, chọn starter Kanto kèm Mega Stone và tìm hiểu cơ chế Mega Evolution.",
+    "sections": [
+      {
+        "heading": "Route 4 — Parterre Way",
+        "text": "Route 4 là con đường vườn đối xứng với hàng rào, mê cung và Đài phun Pearl, không có cỏ cao — Pokémon hoang dã sống trong các luống hoa vàng và đỏ. Đây là nơi bạn phát hiện hệ Tiên mới qua Flabébé, loài hoa đổi màu theo luống; Florges sẽ trở thành một trong những hệ Tiên mạnh nhất Kalos. Cũng gặp Skitty, Budew, Ledyba, Combee và Ralts hiếm hơn. Các mê cung hàng rào giấu Repel, hũ Honey và vật tiến hóa. Cuối đường, hai trợ lý Sina và Dexio dẫn bạn tới phòng lab; Dexio đưa TM27 Return."
+      },
+      {
+        "heading": "Lumiose City trong tình trạng mất điện",
+        "text": "Lumiose City vẫn bị cúp điện một phần — bạn chỉ vào được South Boulevard và Vernal Avenue. Phần còn lại của thành phố, gồm Prism Tower và hầu hết cửa hàng, sẽ mở ra sau khi đánh đuổi Team Flare khỏi Nhà máy điện. Tại Café Soleil bạn gặp Diantha, nữ minh tinh nổi tiếng quan tâm tới Mega Evolution, và thoáng thấy Lysandre bí ẩn — người bạn của Giáo sư."
+      },
+      {
+        "heading": "Trận đấu trong lab Sycamore",
+        "text": "Tầng hai của lab, đối thủ và Shauna tới cùng bạn trong lúc Giáo sư Sycamore cho một trận đấu 'chờ đợi' với ba starter Kanto cấp 10: Bulbasaur, Charmander và Squirtle. Dù kết quả thế nào, ông cho bạn chọn một trong ba ở cấp 10 — hãy chọn con khắc chế lỗ hổng của starter bạn (Charmander đi với Chespin, Squirtle với Fennekin, Bulbasaur với Froakie)."
+      },
+      {
+        "heading": "Mega Stone của bạn",
+        "text": "Sycamore còn đưa Mega Stone tương ứng: Venusaurite cho Bulbasaur, Blastoisinite cho Squirtle, và với Charmander là Charizardite X ở bản Pokémon X hoặc Charizardite Y ở bản Y. Charizardite X là độc quyền bản này — biến Mega Charizard thành hệ Lửa/Rồng vật lý cực mạnh. Hai viên còn lại bán sau ở Stone Emporium trong Lumiose City với giá rất cao. Stone vô dụng cho tới khi bạn có Mega Ring tại Tháp Mastery."
+      },
+      {
+        "heading": "Cơ chế Mega Evolution",
+        "text": "Mega Evolution là tính năng lớn của Kalos: Pokémon cầm Mega Stone sẽ biến hình trong suốt trận đấu nếu Trainer đeo Mega Ring và có mối liên kết đủ mạnh. Mỗi trận chỉ một Mega Evolution, biến hình có thể đổi hệ và Ability, và kéo dài cả khi Pokémon đổi chỗ. Mega Ring đầu tiên nhận được giữa game; nhiều Mega Stone rải rác khắp Kalos hoặc phải mua — phần lớn chỉ xuất hiện 8-9 giờ tối sau khi nâng cấp Mega Ring hậu game."
+      },
+      {
+        "heading": "Vật phẩm trong lab và checklist",
+        "text": "Lab cũng có vật phẩm hữu ích: một Scientist đưa 5 Luxury Ball, người khác đưa TM54 False Swipe khi bạn đã gặp 20 Pokémon trong Pokédex Kalos Trung tâm; chuỗi Poké Radar thưởng từ Ultra Ball tới Rare Candy. Trước khi rời đi, ghi nhớ hướng Shalour City — Route 5, Camphrier Town và con đường tới Tháp Mastery nơi Mega Evolution sẽ được tiết lộ thật sự."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-5/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/mega-evolution/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/version-exclusives/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Huy hiệu thứ hai: Cliff Badge tại Cyllage City",
+    "description": "Gặp Korrina trên Route 5, lấy Poké Flute tại Parfum Palace, đánh thức Snorlax trên Route 7, khám phá hang động và bờ biển, rồi đánh bại Grant tại Cyllage City.",
+    "sections": [
+      {
+        "heading": "Route 5 và Lucario của Korrina",
+        "text": "Route 5, Versant Road, giới thiệu Horde Encounter — đôi khi năm Pokémon hoang dã đồng loạt xông ra, Tierno giải thích rồi khiêu chiến bạn. Trevor đưa 3 hũ Honey để rải trong cỏ thu hút bầy — cẩn thận, năm đấu một nên chiêu diện rộng như Surf sẽ giúp sau này. Công viên trượt patin dạy kỹ thuật nhảy dốc và giấu TM01 Hone Claws, còn một Delinquent ở Camphrier Town đưa TM46 Thief. Cặp song sinh Éva và Lyn mở màn Double Battle đầu tiên của game."
+      },
+      {
+        "heading": "Camphrier Town và Shabboneau Castle",
+        "text": "Camphrier Town có hệ thống lưu trữ Pokémon mới (quản lý Olivier) và Name Rater tại Pokémon Center. Castle Inn cho Full Heal và O-Power hằng ngày, nhà phía tây bắc cho một Berry mỗi ngày khi đưa Pokémon đúng hệ được yêu cầu. Tại Shabboneau Castle, Shauna bác tin đồn Mega Evolution là 'trò lừa đảo' — sự thật sẽ lộ tại Tháp Mastery."
+      },
+      {
+        "heading": "Parfum Palace và Poké Flute",
+        "text": "Route 6, Palais Lane, có chiêu mới: Pokémon nhảy ra từ bụi khi bạn đi trên dải cỏ. Cung điện tốn 1.000 Poké Dollar để vào; bên trong, một Amulet Coin giấu trong lò sưởi (nhân đôi tiền thưởng khi cầm) và mê cung vườn chứa HM01 Cut. Chủ cung điện đang tìm Furfrou thất lạc — đoàn tụ được ăn mừng bằng pháo hoa, quản gia cho mượn Poké Flute cùng TM17 Protect."
+      },
+      {
+        "heading": "Route 7 — Snorlax, Day Care và Battle Chateau",
+        "text": "Trở lại Route 7, Poké Flute đánh thức con Snorlax chặn cầu — trận cấp 15 chỉ có một cơ hội trước League; nếu nó ngất hoặc chạy, nó sẽ quay lại sau mỗi lần vô địch League. Cùng tuyến có Day Care Pokémon để ấp trứng, Berry Field bạn được giao (5 Oran, 5 Pecha Berry và một Sprinklotad), và Battle Chateau nơi quản gia phong bạn tước Baron/Baroness. Một Multi Battle ghép bạn và đối thủ đấu Tierno và Trevor kết thúc chặng."
+      },
+      {
+        "heading": "Hang động, bờ biển và lần đầu thấy Team Flare",
+        "text": "Connecting Cave có Zubat, Whismur, Meditite và Axew hiếm (Haxorus tương lai), TM21 Frustration bên trong. Route 8, Muraille Coast, được Sina và Dexio bổ sung Coastal Kalos Pokédex, cùng Zangoose — độc quyền bản X — trong khi bản Y có Seviper; Absol và Bagon hiếm cũng ở đây. Một Swimmer đưa Dowsing Machine tìm vật phẩm ẩn, và thủy cung Ambrette Town cho cần Old Rod câu cá cùng TM94 Rock Smash và TM96 Nature Power."
+      },
+      {
+        "heading": "Glittering Cave — màn ra mắt Team Flare",
+        "text": "Route 9 bắt bạn cưỡi Rhyhorn qua đoạn gai để tới Glittering Cave. Bên trong, Grunt Team Flare cố trộm hóa thạch để bán lại; đối thủ của bạn gia nhập Multi Battle cùng bạn. Ở cuối hang, chọn một trong hai hóa thạch — Jaw Fossil thành Tyrunt hoặc Sail Fossil thành Amaura — còn đối thủ lấy cái còn lại. Về Ambrette Town, Fossil Lab hồi sinh hóa thạch của bạn ở cấp 20 và một Scientist đưa Aerodactylite."
+      },
+      {
+        "heading": "Cyllage City và Gym của Grant",
+        "text": "Là khách hàng thứ 10.001 tại Bike Shop, bạn chọn Xe đạp vàng hoặc xanh lá — lựa chọn vĩnh viễn. Leo đường đua xe và Grant đưa HM04 Strength sau cuộc đua. Khách sạn ven biển có Destiny Knot cho breeding và TM44, TM88; một người ở Cyllage City đổi Steelix cấp 20 lấy Luvdisc bạn có thể câu bằng Old Rod. Lưu ý: nhà này ở bản X đưa Whipped Dream, bản Y đưa Sachet — vật tiến hóa cho các Pokémon khác nhau. Gym là bức tường leo khổng lồ với bốn Trainer; Grant dùng hai hóa thạch Kalos, Amaura và Tyrunt cấp 25. Ông trao Cliff Badge và TM39 Rock Tomb."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-6/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-7/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-8/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-9/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-10/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-11/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Huy hiệu Rumble và Mega Ring",
+    "description": "Vượt các tuyến menhir, biết sự thật về Mega Evolution tại Tháp Mastery, đánh bại Korrina lấy Rumble Badge và nhận Mega Ring.",
+    "sections": [
+      {
+        "heading": "Route 10 — Menhir Trail",
+        "text": "Những hàng đá đứng ngày càng cao về phía Geosenge Town, gợi nhớ khu Carnac nổi tiếng. Grunt Team Flare phục kích giữa các tảng đá — hãy nhớ họ. Eevee xuất hiện ở đây cho Sylveon; Houndour độc quyền bản X còn Electrike thuộc bản Y. Một câu đố boulder cần HM04 Strength dẫn tới TM73 Thunder Wave, và nhiều Plate cùng đá giấu dọc đường."
+      },
+      {
+        "heading": "Geosenge Town và cuộc phục kích của Korrina",
+        "text": "Geosenge Town trung tâm là ba tảng menhir cong lớn được đồn phát năng lượng bí ẩn — cư dân thì thầm về những cuộc đến đi lạ. Pokémon Center có ông lão đưa TM66 Payback và một Scientist đưa Everstone cho breeding. Lối ra phía đông, Korrina — Gym Leader Shalour bạn gặp trên Route 5 — chặn đường thách đấu với hai Lucario cấp 25, lần đầu một Gym Leader đánh bạn ngoài Gym."
+      },
+      {
+        "heading": "Route 11 và Reflection Cave",
+        "text": "Đỉnh pha lê Route 11 giấu Dedenne, Hariyama, Staravia và Chingling; Sawk độc quyền X còn Throh thuộc Y. TM69 Rock Polish cần Cut. Tường bóng loáng của Reflection Cave phản chiếu mọi thứ — Trainer nhìn thấy bạn qua gương trước. Tierno đưa TM70 Flash, và một Scientist đề nghị Reveal Glass nếu đội hình có legendary hệ Forces of Nature (không thể bắt trong Kalos). Tầng hầm hai giấu lối đi bí chỉ thấy trong gương với TM74 Gyro Ball."
+      },
+      {
+        "heading": "Shalour City và Tháp Mastery",
+        "text": "Shalour City là Saint-Malo ven biển; Tháp Mastery trên bãi biển gợi Mont-Saint-Michel. Tierno đưa Intriguing Stone mà một Hiker đổi lấy Sun Stone. Thành phố có Eviolite từ Scientist (khi cho xem Coastal Kalos Pokédex), Soothe Bell có điều kiện, và Stardust nếu đội có hệ Tâm linh hoặc Bay. Trong tháp, Gurkinn tiết lộ bí mật thật của Mega Evolution — Mega Stone, Mega Ring và sự gắn kết — và đối thủ của bạn đấu giành chiếc nhẫn duy nhất ông có."
+      },
+      {
+        "heading": "Shalour Gym — sân trượt patin",
+        "text": "Gym là một máng trượt patin khổng lồ nơi đánh bại Roller Skater sẽ ghép từng đoạn cầu tới Korrina. Đội hình của cô: Mienfoo và Machoke dùng Power-Up Punch, cùng Hawlucha với Flying Press đáng gờm. Hệ Bay, Tâm linh và Tiên đều mạnh. Cô trao Rumble Badge và TM98 Power-Up Punch."
+      },
+      {
+        "heading": "Mega Ring và Mega Lucario",
+        "text": "Trên đỉnh tháp, Korrina trao Mega Ring của Gurkinn và cho mượn con Lucario gắn kết với bạn — Mega Evolution đầu tiên của bạn. Bạn đấu với chính Mega Lucario của cô cầm Lucarionite; trận này không cho kinh nghiệm hay tiền và thua không sao, cứ thử thoải mái. Sau đó bạn giữ Lucario và Lucarionite. Rời thành phố về phía đông, đối thủ đưa HM03 Surf — du lịch đường thủy chính thức mở."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-12/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-13/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-14/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-15/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Huy hiệu Plant và Nhà máy điện của Team Flare",
+    "description": "Nhận quà Lapras, lướt sóng Azure Bay, lấy HM Fly tại Coumarine City, đánh bại Ramos lấy Plant Badge và đánh đuổi Team Flare khỏi Nhà máy điện Kalos.",
+    "sections": [
+      {
+        "heading": "Lapras và Route 12 — Fourrage Road",
+        "text": "Ở lối vào tây Route 12, một Breeder tặng bạn Lapras cấp 30 nếu đã có Rumble Badge và còn ô trống trong đội — một trong những quà tốt nhất game, hệ Nước/Băng học được Surf và khắc rồng. Trại Skiddo cho mượn thú cưỡi nhảy được ledge và đi qua cỏ không gặp trận; nó tới được Whipped Dream, Shiny Stone và vật phẩm ẩn. Tauros và Miltank gặm cỏ ở đây, Pinsir độc quyền X còn Heracross thuộc Y. Một cô gái đưa TM45 Attract và Cut lộ ra Leftovers — vật cầm phòng thủ lý tưởng."
+      },
+      {
+        "heading": "Azure Bay và Sea Spirit's Den",
+        "text": "Với HM03 Surf, các đảo Azure Bay — eo biển kiểu Anh của Kalos — mở ra. Ông lão trên đảo đầu tiên đưa Ampharosite, Mega Stone của Ampharos. Vịnh xoay quanh Sea Spirit's Den — hang động trống cho tới hậu game khi legendary chim của bản bạn về đây. Đảo tây nam có TM81 X-Scissor cùng Deep Sea Tooth và Deep Sea Scale để tiến hóa Clawitzer hoặc Dragalge."
+      },
+      {
+        "heading": "Coumarine City và HM Fly",
+        "text": "Coumarine City chia hai tầng: cảng dưới và thị trấn trên đồi, nối bằng monorail. Một Fisherman đưa Good Rod, cô gái ở Pier Hotel đưa Lucky Egg nếu Pokémon đầu đội thân thiết, và quiz hằng ngày thưởng một trong TM62, 63, 92 hoặc 100. Tại Coastal Station, Giáo sư Sycamore và Diantha bàn về Mega Evolution, Sycamore đưa HM02 Fly — bay tới mọi thị trấn đã thăm. Đối thủ của bạn sau đó đấu bạn trước Gym."
+      },
+      {
+        "heading": "Ramos và Plant Badge",
+        "text": "Coumarine Gym giấu trong một cây khổng lồ, leo vine và đu qua các dây để lên — bốn Pokémon Ranger chặn đường. Ramos dùng Jumpluff, Weepinbell và Gogoat — hệ Lửa, Băng, Độc, Bay và Bug đều tốt. Ông trao Plant Badge và TM86 Grass Knot, còn Sina và Dexio bổ sung Mountain Kalos Pokédex — hoàn thiện Pokédex vùng."
+      },
+      {
+        "heading": "Route 13 — Lumiose Badlands",
+        "text": "Sa mạc có Pokémon ẩn trong đám bụi di chuyển tới bạn — đứng yên vài giây thì đám bụi tan; Repel không tác dụng. Gible là kho báu — thành Garchomp, có thể Mega Evolution với stone tìm thấy sau ở Victory Road. Đây là route duy nhất ở Kalos Magneton và Nosepass tiến hóa chỉ bằng lên cấp. Một Grunt Team Flare canh Power Plant Pass giấu gần đó, Dowsing Machine sẽ lộ ra. TM57 Charge Beam, Flame Plate và Rare Candy nằm rải rác giữa đá."
+      },
+      {
+        "heading": "Kalos Power Plant — đèn lại sáng",
+        "text": "Trong nhà máy điện mặt trời, Team Flare thừa nhận công khai đang chuyển điện của Lumiose City cho mình; khoảng tám Grunt, một Boss và nhà khoa học Aliana (Mightyena đánh mạnh nhờ Intimidate) chặn đường. Sau chiến thắng, Dexio đưa Full Heal, một Worker đưa TM43 Flame Charge và một Scientist đưa Magnet. Cổng Lumiose mở lại — nhưng một tin nhắn Holo Caster bí ẩn của Lysandre gợi ý mối đe dọa thật lớn hơn nhiều Nhà máy điện."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-16/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-17/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-18/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Huy hiệu Voltage: Tháp Prism của Clemont",
+    "description": "Trở lại Lumiose City đã có điện, giải quiz hình bóng của Bonnie trên đường lên Tháp Prism và đánh bại Clemont lấy Voltage Badge.",
+    "sections": [
+      {
+        "heading": "Lumiose City đã có điện trở lại",
+        "text": "Khi Nhà máy điện được giải phóng, Lumiose City cuối cùng cũng mở hoàn toàn. Gặp Shauna tại Centrico Plaza trong lễ thắp sáng Tháp Prism, rồi khám phá thủ đô lấy cảm hứng Paris: South và North Boulevard vòng quanh cùng các đại lộ Vernal, Estival, Autumnal, Hibernal, cộng các con hẻm quảng trường màu sắc. Taxi và Gogoat Shuttle đưa bạn đi lại, Trainer ngẫu nhiên trong hẻm cho thêm trận, và Pokémon Center rải khắp thành phố."
+      },
+      {
+        "heading": "Cửa hàng, nhà hàng và điểm tham quan",
+        "text": "Poké Ball Boutique trên Autumnal Avenue là cửa hàng duy nhất bán Premier Ball lẻ; Stone Emporium bán đá tiến hóa; boutique thời trang mở khi style đủ cao; Lumiose Museum miễn phí (hoặc 200 cho thuyết minh); Grand Hotel Richissime chờ hậu game. Nhà hàng chiến đấu cho bạn đánh giữa các món ăn để nhận nấm Big/Tiny — nhà hàng ba sao chỉ mở sau League. Đừng bỏ lỡ màn kinh dị tầng hai tòa nhà ở North Boulevard, nơi cựu Dojo Master Koichi mở võ đường mới."
+      },
+      {
+        "heading": "Quiz hình bóng của Bonnie",
+        "text": "Lumiose Gym nằm trong Tháp Prism. Mỗi tầng, Bonnie chiếu hình bóng Pokémon và bạn chọn thang máy khớp số — nhưng mọi lựa chọn đều kích hoạt trận Trainer, nên trả lời sai tốn thêm trận. Đáp án theo thứ tự: Pikachu là 3, Fletchling là 1, Panpour là 3, và trong ba con bướm thì Vivillon là 2. Cố tình trả lời sai trước là mẹo hay để cày thêm trận mỗi tầng."
+      },
+      {
+        "heading": "Clemont và Voltage Badge",
+        "text": "Trên đỉnh, Clemont dùng Emolga (hệ Điện/Bay — miễn hệ Đất), Magneton (yếu bốn lần hệ Đất nhưng có Sturdy) và Heliolisk — quân chủ quét dọn với Thunderbolt và Grass Knot. Gible hoặc dòng Garchomp hệ Đất là lựa chọn lý tưởng, dù Emolga né và Heliolisk có Dry Skin phạt hệ Nước. Clemont trao Voltage Badge và TM24 Thunderbolt — một trong những TM tốt nhất game."
+      },
+      {
+        "heading": "Lysandre Café",
+        "text": "Sau Gym, Giáo sư Sycamore gọi bạn tới Lysandre Café gần Magenta Plaza — quán cà phê trang trí toàn màu đỏ giống chủ nhân. Sycamore và Lysandre bàn dài về Mega Evolution; Lysandre rồi diễn thuyết dài về lịch sử Kalos và thế giới quan của mình trước khi xin lỗi và tặng King's Rock. Cuộc gặp này là gợi ý mạnh đầu tiên rằng Lysandre không chỉ là bạn của Giáo sư — hãy nhớ cho về sau."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-19/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-20/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Huy hiệu Fairy và Nhà máy Poké Ball",
+    "description": "Đấu đối thủ trên Route 14, đánh bại Valerie trong Gym nhà búp bê của Laverre City lấy Fairy Badge, rồi đánh chiếm Nhà máy Poké Ball với Team Flare bên trong.",
+    "sections": [
+      {
+        "heading": "Route 14 — Laverre Nature Trail",
+        "text": "Sân chơi bỏ hoang và cây cong queo của Route 14 dẫn lên phía bắc qua đầm lầy hút bạn vào — lắc cần điều khiển để thoát. Đối thủ của bạn chờ sẵn ngay đầu đường cho trận tái đấu với starter đã tiến hóa ở cấp 37. 'Nhà ma' chỉ là trò đùa kể chuyện. Pokémon đáng bắt: Goomy (thành Goodra rồng cực mạnh ở cấp 50 khi trời mưa), Haunter, Stunfisk, Quagsire, Carnivine và cặp Karrablast/Shelmet phải đổi cho nhau. Một Hex Maniac đưa TM06 Toxic và TM61 Will-O-Wisp giấu sau bụi cần Cut."
+      },
+      {
+        "heading": "Laverre City — thành phố nấm",
+        "text": "Laverre City lớn trong bóng những cây nấm khổng lồ, gợi Lille. Điểm đáng chú ý: một cậu bé đưa TM41 Torment gần lối ra Route 14; nhân viên Poké Doll cho một búp bê mỗi ngày nếu Pokémon dưới 30 cm và một phụ nữ cho con khác nếu trên 3 m; Poké Fan Club đánh giá độ thân thiết của Pokémon đầu đội; và một Hex Maniac trước Fan Club đưa Gengarite — Mega Stone của Gengar, sớm hơn dự kiến."
+      },
+      {
+        "heading": "Valerie và Fairy Badge",
+        "text": "Laverre Gym là nhà búp bê nơi bạn tiến triển qua các trận Trainer. Valerie dùng Mawile, Mr. Mime và Sylveon — hệ Độc và Thép khắc Mawile, áp lực hệ Ma và Thép ép Sylveon. Cô trao Fairy Badge và TM99 Dazzling Gleam — Fairy TM tốt nhất có thể có."
+      },
+      {
+        "heading": "Đánh chiếm Nhà máy Poké Ball",
+        "text": "Shauna và Trevor hẹn bạn tại Nhà máy Poké Ball phía bắc Laverre — và Team Flare đã chiếm đóng. Bạn vào cùng đối thủ và Tierno trong khi bạn bè cầm chân lính canh. Bên trong, băng chuyền đưa bạn qua mê cung; một máy tính ở tây nam điều khiển hướng băng chuyền. Khoảng bốn Grunt, một Team Flare Boss và hai nhà khoa học Bryony, Mable chặn đường — trận cuối là Multi Battle nơi tốc độ Liepard và Lightning Rod của Manectric đòi hỏi chiến thuật khôn ngoan."
+      },
+      {
+        "heading": "Master Ball và chiến lợi phẩm",
+        "text": "Sau khi giải phóng nhà máy, giám đốc thưởng Master Ball — quả bóng bắt chắc chắn duy nhất trong game — cùng Big Nugget. Hãy giữ Master Ball cho legendary cực khó về sau; các chim hậu game và Zygarde bắt được mà không cần nó. Nhà máy cũng cho loot: Quick Ball, Metal Coat, Timer Ball, Max Ether và Max Revive nằm rải rác giữa các băng chuyền."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-21/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-22/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Huy hiệu Psychic: Gym mặt trời Anistar",
+    "description": "Đẩy qua Route 15-17 và Lost Hotel, cứu Abomasnow trong Frost Cavern, và đánh bại Olympia tại Gym thiên thể Anistar City.",
+    "sections": [
+      {
+        "heading": "Route 15 và Lost Hotel",
+        "text": "Lá mùa thu của Route 15 giấu vật phẩm và Ranger; Lysandre bình luận về nghiên cứu Mega Evolution của Sycamore qua Holo Caster. Để ý Pawniard (Bisharp tương lai), Klefki và — độc quyền X — Mightyena. Route 16 là điểm câu cá nổi tiếng: Super Rod từ người câu trong lều, ông cũng thưởng 20 Dive Ball nếu câu liên tiếp hơn bảy con. Lost Hotel đổ nát chứa Hoodlum và cơ chế đầu tiên của series: Pokémon hoang dã bật ra từ thùng rác — Trubbish/Garbodor hằng ngày, và mỗi thứ Ba là Rotom đủ mọi dạng, nơi duy nhất bắt được Rotom ở Kalos. 'Vua trượt patin' cuối phòng dạy chiêu cosmoflip."
+      },
+      {
+        "heading": "Dendemille Town và Frost Cavern",
+        "text": "Move House của Dendemille Town có Move Reminder (Heart Scale) và Move Deleter — cách duy nhất quên HM. Một cụ già đưa Shell Bell nếu bạn đã gặp 70 Pokémon trong Pokédex Kalos Núi; một đứa trẻ trả Big Nugget cho Gourgeist siêu khổ. Sàn đóng băng của Frost Cavern khiến bạn trượt tới khi gặp chướng ngại — hãy tính trước từng phòng. Bergmite, Avalugg và Cryogonal hiếm sống bên trong. Team Flare đã dồn một Abomasnow để hút năng lượng; sau khi đánh bại Grunt và Houndoom của nhà khoa học Celosia, Abomasnow tặng Abomasite. Hậu game Scizorite giấu sau nó, chỉ 8-9 giờ tối."
+      },
+      {
+        "heading": "Route 17 — Mamoswine Road",
+        "text": "Tuyết dày buộc bạn cưỡi lưng Mamoswine biết ơn, nó phá đá chặn đường bằng ngà. Pokémon hoang dã chỉ bật từ dưới chân thú cưỡi: Sneasel, Snover, Delibird và rất hiếm là Abomasnow hoang. Cực bắc có Icicle Plate, cực nam có Calcium, và một Rare Candy chờ trước Anistar City."
+      },
+      {
+        "heading": "Anistar City và truyền thuyết Kalos",
+        "text": "Sina đưa 10 Repeat Ball và dẫn bạn tới chuyên gia legendary giải thích thần thoại Kalos: Xerneas — Pokémon Sự sống, hoặc Yveltal — Pokémon Hủy diệt, chính là biểu tượng bản bạn. Đồng hồ mặt trời khổng lồ gợi Strasbourg và sẽ quan trọng hậu game. Hex Maniac đưa TM khác nhau theo khung giờ (Double Team, Flamethrower, Psych Up, Substitute), còn một Psychic đưa TM10 Hidden Power. Đối thủ đấu với một Eevee tiến hóa khớp starter của bạn."
+      },
+      {
+        "heading": "Gym thiên thể của Olympia",
+        "text": "Anistar Gym trông như nhà nhỏ nhưng bên trong là mê cung hình cầu đầy sao với ba lớp đường màu lam, lục, tím nối bằng điểm dịch chuyển — chỉ Psychic Lionel là không tránh được. Psychic Lionel, Keith, Patrick cùng Hex Maniac Helia, Colette chặn đường tới Olympia, dùng Sigilyph, Slowking và Meowstic. Hệ Bug, Ma và Bóng tối khắc đội hình cô. Cô trao Psychic Badge — huy hiệu thứ bảy của Kalos — và TM04 Calm Mind."
+      },
+      {
+        "heading": "Lysandre lộ diện",
+        "text": "Ngay khi ra khỏi Gym, mọi Holo Caster ở Kalos vang lên tuyên bố của Lysandre: ông là thủ lĩnh Team Flare và định dùng vũ khí tối thượng để 'thanh lọc' thế giới. Công nhân phong tỏa lối ra Route 18, buộc bạn quay lại Lumiose City — nơi sự thật về mặt tối của Mega Evolution chờ trong Lysandre Labs."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-23/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-24/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-25/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Đối đầu Team Flare và thu phục Xerneas",
+    "description": "Đột nhập Lysandre Labs, chặn vũ khí tối thượng, xâm nhập Sở chỉ huy bí mật của Team Flare dưới Geosenge Town và bắt Xerneas.",
+    "sections": [
+      {
+        "heading": "Lối đi bí dưới quán cà phê",
+        "text": "Trở lại Lumiose City, hai phục vụ ở Lysandre Café thực ra là Grunt Team Flare — đánh bại họ rồi đẩy giá sách cuối quán để lộ cửa vào Labs. Tầng hầm, chính Lysandre thách đấu với Mienfoo, Murkrow, Pyroar và Gyarados cấp 49, rồi bảo bạn đi tìm Lift Key mở thang máy sâu hơn. Sina và Dexio gia nhập cùng 3 Revive."
+      },
+      {
+        "heading": "Labs và phòng giam của AZ",
+        "text": "Tầng hầm một là mê cung teleport và ô xoay mũi tên quanh thang máy bị khóa. Bốn nhà khoa học canh các phòng xung quanh — Aliana (Mightyena/Druddigon), Mable (Manectric/Drapion), Bryony (Liepard/Bisharp) và Celosia (Houndoom/Weavile); Celosia rơi Lift Key ở phòng đông, một Grunt đưa TM12 Taunt ở ký túc xá. Tầng hầm hai, bạn gặp AZ trong buồng giam — ông kể truyền thuyết vị vua, Floette thất lạc và cỗ máy hồi sinh nó, nay bị Lysandre biến thành vũ khí."
+      },
+      {
+        "heading": "Xerosic và hai nút bấm",
+        "text": "Tầng hầm ba, Xerosic chỉ huy Crobat và Malamar — ability Contrary khiến Superpower tăng sức mạnh thay vì giảm, nhưng mọi chiêu hệ Bug đánh bốn lần hiệu quả. Trước mặt bạn là hai nút khổng lồ: đỏ kích hoạt vũ khí tối thượng, lam phá hủy nó. Dù chọn gì, Xerosic đều kích từ xa — một đóa hoa pha lê khổng lồ phun lên từ lòng đất Geosenge Town, và sở chỉ huy Team Flare mở ra dưới thị trấn."
+      },
+      {
+        "heading": "Sở chỉ huy bí mật Team Flare",
+        "text": "Bay tới Geosenge Town và vào HQ qua miệng hố ở tây bắc. Lysandre đấu bạn lần nữa — cùng đội hình, cấp cao hơn. Đối thủ gia nhập Double Battle qua hành lang đấu với Admin và Grunt thiên hệ Bóng; hệ Đấu và Tiên tỏa sáng. Ở trung tâm tổ hợp, Xerneas bị giam cấp 50 — Fairy Aura cường hóa mọi chiêu hệ Tiên trên sân, Geomancy tăng ba chỉ số sau một lượt tích."
+      },
+      {
+        "heading": "Bắt Xerneas",
+        "text": "Hãy save trước trận, làm yếu nó bằng chiêu bị kháng, rồi ru ngủ hoặc gây tê liệt và ném Ultra Ball hoặc Timer Ball — bắt được mà không cần Master Ball, và nếu nó ngất nó sẽ xuất hiện lại ngay để thử tiếp. Là biểu tượng bản X, Xerneas là bổ sung cực tốt: STAB hệ Tiên cộng coverage gần như toàn diện khiến nó thành attacker đỉnh cho phần còn lại của game và các legendary hậu game."
+      },
+      {
+        "heading": "Mega Gyarados và miệng hố",
+        "text": "Bắt được Xerneas hoang không kết thúc — Lysandre quay lại đeo Mega Ring, dùng Mienshao, Honchkrow, Pyroar và Gyarados cấp 53 cầm Gyaradosite. Mega Gyarados thành hệ Nước/Bóng với Mold Breaker, mất hệ Bay và miễn hệ Tâm linh. Sau khi Lysandre ngã, năng lượng còn lại của vũ khí tự hủy HQ, để lại miệng hố giữa Geosenge Town; AZ được giải phóng và Floette của ông cuối cùng cũng về. Giáo sư Sycamore gọi — Route 18 và đường tới huy hiệu thứ tám đã mở."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-26/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-27/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/team-flare/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Huy hiệu Iceberg: Gym đóng băng của Wulfric",
+    "description": "Vượt Route 18 và Couriway Town, đấu nhóm bạn trên Route 19-20, tìm Wulfric trong Pokémon Village và lấy huy hiệu thứ tám.",
+    "sections": [
+      {
+        "heading": "Route 18 — Vallée Étroite Way",
+        "text": "Sau khi Team Flare thất bại, phong tỏa của công nhân được gỡ và lối ra Anistar City mở. Hẻm mỏ có xe mỏ bỏ hoang, ba lối vào Terminus Cave (không bắt buộc nhưng giàu vật phẩm — và là nhà của Zygarde hậu game) cùng nhà Inverse Battle nơi Jeremiah đảo ngược điểm yếu mỗi ngày một lần. Durant bật từ bụi kèm thú săn Heatmor; Lairon độc quyền X còn Pupitar thuộc Y. Câu đố Strength dẫn tới TM73 Thunder Wave."
+      },
+      {
+        "heading": "Couriway Town và thử thách Sycamore",
+        "text": "Couriway Town là Molsheim với thác nước kiểu Alsace. Ga tàu đưa TM89 U-turn và giấu hộp thời gian của Sycamore trên ghế dài; Belvedere Hotel cho TM55 Scald qua quiz; nhà tây nam quiz về starter của bạn để nhận Miracle Seed, Charcoal hoặc Mystic Water. Sau đó Sycamore thách đấu với cả ba starter Kanto đã tiến hóa cấp 50 — Venusaur, Charizard và Blastoise. Về sau, leo thác nước cho TM80 Rock Slide và Gyaradosite ẩn (chỉ 8-9 giờ tối, sau nâng cấp)."
+      },
+      {
+        "heading": "Route 19 — Grande Vallée Way",
+        "text": "Mưa và đầm lầy nhường chỗ cho cây cầu treo nơi Shauna, Tierno, Trevor lần lượt đấu bạn với đội khoảng cấp 49-52. Phần thưởng của Shauna là HM05 Waterfall — HM cuối cùng, mở mọi thác nước và vật phẩm bỏ lại khắp Kalos. Route cũng có TM36 Sludge Bomb, Toxic Plate và PP Up cho người lướt sóng."
+      },
+      {
+        "heading": "Route 20 và Pokémon Village",
+        "text": "Winding Woods là mê cung rừng dẫn tới Pokémon Village, nơi Zoroark — chúa tể ảo ảnh — hiếm khi trốn trong cỏ; Mossy Rock gần đó tiến hóa Eevee thành Leafeon. Trong làng, Gym Leader Wulfric giải thích ông bảo vệ những Pokémon quá mạnh hoặc bị đối xử tệ để sống nơi khác, rồi quay về Gym. Ditto sống trong hoa cho breeding, thùng rác giấu Garbodor (Banette vào thứ Năm), và một hang động kín tới khi vào Hall of Fame — Mewtwo chờ bên trong hậu game."
+      },
+      {
+        "heading": "Snowbelle City",
+        "text": "Thị trấn đóng băng gợi Belfort. Move Tutor dạy Frenzy Plant, Blast Burn và Hydro Cannon cho starter Kanto đã tiến hóa hoàn toàn — nâng cấp vĩnh viễn đáng công sức. Một cô gái đưa TM08 Bulk Up; giao dịch cho Bisharp cấp 50 đổi Jigglypuff; cụ già đổi Revive lấy Pokémon biết Mat Block; và đưa Shaymin được Gracidea."
+      },
+      {
+        "heading": "Iceberg Gym và huy hiệu thứ tám",
+        "text": "Bên trong gym vàng là tảng băng khổng lồ giữa các sàn trượt bốn màu — giẫm công tắc để xoay đường đi, mỗi cái có một Ace Trainer không tránh được. Wulfric dùng Abomasnow (sợ Lửa bốn lần), Cryogonal và tường vật lý Avalugg ở cấp 56-59. Ông trao Iceberg Badge — huy hiệu thứ tám và cuối cùng của Kalos — cùng TM13 Ice Beam. Route 21 và Victory Road đang chờ."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-28/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-29/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-30/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Victory Road, Tứ Đại Thiên Vương và Nhà vô địch Diantha",
+    "description": "Vượt Route 21, sống sót qua đại quân lão luyện của Victory Road, đấu đối thủ lần cuối và chinh phục Tứ Đại Thiên Vương cùng Diantha.",
+    "sections": [
+      {
+        "heading": "Route 21 — Dernière Way",
+        "text": "Route chuẩn bị cuối cùng có Move Tutor dạy Draco Meteor cho Pokémon hệ Rồng rất thân thiết (tới được bằng Surf hoặc Strength), câu Dratini và Dragonair ra Dragonite, và câu đố đá cần cả ba HM di chuyển cho TM22 Solar Beam. Ace Trainer và Elder canh đường; Insect Plate giấu phía bắc lối ra Snowbelle khi lướt sóng."
+      },
+      {
+        "heading": "Victory Road",
+        "text": "Victory Road xen kẽ bốn hang và bốn khu ngoài trời giữa tàn tích trung cổ, chứa hơn hai mươi Trainer tinh anh gồm Veteran và Elder — tích trữ Hyper Potion và Revive. Bóng trên mặt đất ngoài trời phục kích Fearow và Skarmory, hiếm hơn là Hydreigon. Hang có Zweilous (tiến hóa cấp 64), Druddigon, Lickitung, Gurdurr và Noibat rơi từ trần. Vật phẩm chính: TM03 Psyshock (phòng Rock Smash), TM02 Dragon Claw (ngõ cụt thác nước), Dragon Fang, Carbos và Max Revive."
+      },
+      {
+        "heading": "Trận cuối với đối thủ",
+        "text": "Giữa hang hai và ba, đối thủ chờ trận cuối trước League với năm Pokémon — Meowstic, một Eevee tiến hóa và Absol khoảng cấp 57-59, Altaria và starter đã tiến hóa cấp 61. Hệ Băng đánh Altaria bốn lần. Thắng được 2 Max Revive và lời chào cuối trước cung điện League."
+      },
+      {
+        "heading": "Pokémon League",
+        "text": "Cung điện có Pokémon Center và Poké Mart riêng — mua sắm trước khi vào vì không hồi phục giữa các trận. Bốn phòng có thể đánh theo thứ tự tùy ý: đội Thép của Wikstrom (Klefki, Probopass, Aegislash, Scizor — hệ Lửa hủy diệt), đội Lửa của Malva (Pyroar, Torkoal, Chandelure, Talonflame — thành viên Team Flare vẫn oán Geosenge), đội Rồng của Drasna (Dragalge, Altaria, Noivern, Druddigon — Băng hoặc Tiên dọn sạch) và đội Nước của Siebold (Clawitzer, Barbaracle, Gyarados, Starmie — Cỏ và Điện tỏa sáng). Khuyến nghị cấp 63-68."
+      },
+      {
+        "heading": "Diantha, nhà vô địch",
+        "text": "Radiant Chamber có League Champion — Diantha, nữ minh tinh từ Café Soleil và Coumarine City. Đội hình: Hawlucha, Aurorus (yếu bốn lần hệ Đấu/Thép), Tyrantrum, Goodra, Gourgeist và Gardevoir cấp 68 cầm Gardevoirite Mega Evolution thành quái vật hệ Tiên yếu hệ Độc, Ma và Thép. Chuẩn bị sẵn câu trả lời hệ Độc hoặc Thép. Chiến thắng đưa bạn vào Hall of Fame."
+      },
+      {
+        "heading": "Phần thưởng Hall of Fame",
+        "text": "Sau credit, một cụ già phía nam Anistar Gym đổi Comet Shard nếu bạn cho mượn Pokémon cấp 5 trở xuống — hãy chuẩn bị trước một con mới bắt hoặc ấp. League cũng mở: các legendary hậu game, Mega Stone nâng cấp Mega Ring, TM BP của Battle Maison, và cơ hội bắt lại Snorlax trên cầu Route 7."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-31/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-32/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/elite-four-diantha/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "Hậu game: Kiloude City, Battle Maison và Looker Bureau",
+    "description": "Thưởng thức diễu hành Lumiose, đấu AZ, đi tàu TMV tới Kiloude City, cày BP tại Battle Maison, săn ở Friend Safari và nâng cấp Mega Ring.",
+    "sections": [
+      {
+        "heading": "Diễu hành và AZ",
+        "text": "Lumiose City tổ chức diễu hành vinh danh bạn và Giáo sư Sycamore trao Honor of Kalos. Sau đó AZ — vị vua cũ bị giam trong Labs — thách đấu để cuối cùng hiểu Trainer là gì: Torkoal, Golurk và Sigilyph cấp 60. Thua không sao. Khi ông ngã, Floette của ông quay về sau ba ngàn năm, khép lại câu chuyện chính của X và Y."
+      },
+      {
+        "heading": "Kiloude City và Battle Maison",
+        "text": "Tàu TMV miễn phí từ Lumiose Station tới Kiloude City — thành phố cực nam Kalos. Một Gentleman đưa Vs. Recorder; nhà phía đông Center cho TM91 Flash Cannon; nhà tây bắc cho TM58 Sky Drop. Battle Maison thay Battle Tower: Pokémon bị ép về cấp 50, vật phẩm Túi đồ bị cấm, mỗi trận thắng cho BP — bạn có thể dừng và tiếp tục bất cứ lúc nào. Bốn thể thức (Singles/Nita, Doubles/Evelyn, Triples/Dana, Rotation/Morgan) mỗi cái có Chatelaine ở trận 20 và trận Super mạnh hơn với legendary ở trận 50. Bạn bè Shauna, Tierno, Trevor có thể ghép Multi cùng bạn."
+      },
+      {
+        "heading": "Đối thủ và Absolite",
+        "text": "Sau chiến thắng đầu ở Battle Maison, đối thủ chờ bạn ở công viên phía bắc Kiloude cho trận tái đấu hằng ngày với đội gồm Clefable, một Eevee tiến hóa, Altaria, Absol có thể Mega và starter của họ tới cấp 70. Chiến thắng đầu tiên thưởng Absolite — Mega Stone của Absol. Sau đó bạn đấu họ mỗi ngày một lần."
+      },
+      {
+        "heading": "Friend Safari",
+        "text": "Tại Kiloude City, mỗi bạn bè trong danh sách friend của 3DS tạo một khu vực theo hệ với hai Pokémon có thể bắt — con thứ ba mở khi bạn đó vô địch League và online cùng bạn. Không phí vào, không Safari Ball: đấu và bắt bình thường ở cấp 30 với ít nhất hai IV hoàn hảo, tỉ lệ Shiny cao hơn, và Hidden Ability khi cả ba đã mở — gồm cả starter Kanto và Kalos không có ở đâu khác trong tự nhiên. Từ khi dịch vụ online 3DS đóng tháng 4/2024, không thêm bạn mới được; các khu vực đã đăng ký vẫn chơi được."
+      },
+      {
+        "heading": "Nâng cấp Mega Ring",
+        "text": "Sau khi thắng đối thủ ở Kiloude, tới đồng hồ mặt trời Anistar City nơi Sycamore cường hóa Mega Ring của bạn. Từ đó, 8-9 giờ tối, các Mega Stone ẩn phát sáng khắp Kalos: Alakazite (Reflection Cave), Banettite (Chamber of Emptiness), Garchompite (Victory Road), Medichamite (giếng Laverre), Scizorite (Frost Cavern), Kangaskhanite (Glittering Cave), Gyaradosite (Couriway Town), Mawilite (Shabboneau Castle), và stone chia theo bản — Manectite ở X so với Houndoominite ở Y trên Route 16, Pinsirite ở X so với Heracronite ở Y trong Rừng Santalune, Tyranitarite ở X so với Aggronite ở Y trong Gym Cyllage."
+      },
+      {
+        "heading": "Looker Bureau",
+        "text": "Một cuộc gọi Holo Caster hướng bạn tới ngôi nhà hiên xanh gần Rouge Plaza ở Lumiose City — Looker Bureau do thám tử quen thuộc từ Platinum và Black/White điều hành cùng trợ lý Emma. Qua nhiều vụ điều tra bạn đối mặt Essentia bí ẩn, cái bóng của Xerosic, và cả sự giúp đỡ của Malva, đỉnh điểm là Final Case tại Lysandre Café với trận đấu tới cấp 75. Đây là nội dung hậu game giàu cốt truyện nhất của game."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-33/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/after-the-league/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/battle-maison/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/friend-safari/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-35/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Toàn tập 5 HM và vật phẩm cạnh tranh",
+    "description": "Cẩm nang đầy đủ năm HM của Kalos, nơi nhận từng cái, cùng các vật cầm, TM và hệ thống quan trọng cho lối chơi cạnh tranh.",
+    "sections": [
+      {
+        "heading": "Năm HM",
+        "text": "HM01 Cut nhận từ quản gia Parfum Palace sau màn đoàn tụ Furfrou; chặt cây nhỏ khắp Kalos. HM02 Fly do Giáo sư Sycamore đưa tại Coastal Station Coumarine City sau Plant Badge; bay về mọi thị trấn đã thăm. HM03 Surf do đối thủ đưa khi rời Shalour City sau Rumble Badge. HM04 Strength là phần thưởng an ủi của Grant trên đỉnh đường đua xe Cyllage sau Cliff Badge. HM05 Waterfall là phần thưởng của Shauna sau ba trận bạn bè trên Route 19 — HM cuối cùng, mở mọi thác nước và vật phẩm bỏ lại ở Kalos. Chỉ Move Deleter ở Dendemille Town mới quên được chiêu HM, nên hãy giao chúng cho một hai ' Pokémon chở'."
+      },
+      {
+        "heading": "TM không bao giờ hỏng",
+        "text": "TM thế hệ VI dùng một lần nhưng dạy chiêu cho cả đội — một bản là đủ. Những cái không thể thiếu: TM24 Thunderbolt (Clemont), TM13 Ice Beam (Wulfric), TM35 Flamethrower (khung giờ Anistar), TM98 Power-Up Punch (Korrina), TM99 Dazzling Gleam (Valerie), TM94 Rock Smash, TM65 Shadow Claw và TM74 Gyro Ball ở bờ tây, cùng TM89 U-turn ở Couriway. Nhiều TM bán ở Pokémon Center giá 10.000-90.000 Poké Dollar; một nhóm khác đổi bằng BP tại quầy Battle Maison sau League."
+      },
+      {
+        "heading": "Vật cầm then chốt",
+        "text": "Leftovers từ khu vực Cut Route 12 là vật phòng thủ kinh điển; Eviolite từ Shalour City tăng chỉ số Pokémon chưa tiến hóa; Destiny Knot từ khách sạn Cyllage hỗ trợ breeding; Amulet Coin từ Parfum Palace nhân đôi tiền thưởng; Lucky Egg từ Pier Hotel Coumarine tăng nửa kinh nghiệm. Cửa hàng BP của Battle Maison bán vật cầm cạnh tranh và TM hiếm — hãy cày streak BP ở đó. Plate và Gem rải rác các route tăng sức mạnh chiêu theo hệ."
+      },
+      {
+        "heading": "Hệ thống rèn luyện",
+        "text": "Ba hệ thống định hình việc train thế hệ VI: Pokémon-Amie tăng độ thân thiết (cần cho Soothe Bell và đá tiến hóa như King's Rock, Reaper Cloth), Super Training cho phép minigame tăng chỉ số cá nhân, và O-Power — phát quanh thành phố và ở Castle Inn — tạm thời tăng chỉ số như độ chính xác, tỉ lệ bắt critical hay kinh nghiệm. Exp. Share chia toàn bộ kinh nghiệm và có thể tắt nếu game quá dễ."
+      },
+      {
+        "heading": "Breeding và Day Care",
+        "text": "Day Care Route 7 sản sinh Trứng; Destiny Knot truyền lại tính cách và, ở độ thân thiết cao, cả IV. Everstone từ Geosenge Town khóa tính cách, và breeding kiểu Masuda (đổi với game ngôn ngữ khác) cho Shiny — rất liên quan tới tỉ lệ bonus của Friend Safari. Vật cầm kiểu Silk Scarf, Black Sludge và các loại Berry hoàn thiện bộ phòng thủ và khống chế trạng thái."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/tm-hm/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/battle-maison/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/battle-chateau/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Bí mật gặp siêu hiếm và các thần thú",
+    "description": "Cẩm nang săn hậu game: Zygarde, Mewtwo và chim lang thang, cùng Zoroark, Hydreigon, Rotom, bầy đàn, hóa thạch và Pokémon quà.",
+    "sections": [
+      {
+        "heading": "Zygarde trong Terminus Cave",
+        "text": "Sau League, Trainer chặn Terminus Cave trên Route 18 sẽ nhường đường. Đi xuống đáy hang: Zygarde chờ ở cấp 70 dạng 50% — hệ Rồng/Đất, vệ thần hệ sinh thái. Các ngõ cụt trong hang cũng giấu Adamant, Lustrous và Griseous Orb (vật cầm tăng sức mạnh chiêu tương ứng) cùng Big Nugget."
+      },
+      {
+        "heading": "Mewtwo trong Unknown Dungeon",
+        "text": "Tại Pokémon Village, một người canh cửa hang tới khi bạn vô địch — lướt sóng tới và vào Unknown Dungeon một phòng, gợi nhắc Cerulean Cave. Mewtwo đứng giữa ở cấp 70. Sau khi bắt, Mega Stone của bản bạn xuất hiện tại chỗ nó đứng: Mewtwonite X ở Pokémon X (Mega Mewtwo hệ Đấu) hoặc Mewtwonite Y ở Y — viên kia cần đổi. Một Oval Stone giấu trên thạch nhũ."
+      },
+      {
+        "heading": "Chim legendary lang thang",
+        "text": "Chim Kanto bạn nhận tùy starter: Articuno cho Chespin, Zapdos cho Fenneken, Moltres cho Froakie. Nó lang thang trong cỏ cao Kalos và bỏ chạy khi thấy — sau mười lần gặp (lần xuất hiện đầu không tính), nó về Sea Spirit's Den giữa Azure Bay ở cấp 70. Bay giữa các thị trấn và cày cỏ; nó luôn chạy nên cứ đếm số lần gặp."
+      },
+      {
+        "heading": "Gặp hoang siêu hiếm",
+        "text": "Ngoài legendary: Zoroark hiếm trốn trong cỏ Route 20; bóng trên mặt đất ở Victory Road phục kích Fearow và Skarmory nhưng rất hiếm là Hydreigon; Rotom chỉ xuất hiện từ thùng rác Lost Hotel vào thứ Ba; Abomasnow hoang hiếm dưới chân thú cưỡi Route 17; và Pumpkaboo siêu khổ trả Big Nugget ở Dendemille Town. Horde Encounter — năm Pokémon cùng lúc — kích hoạt bằng Honey và cho kinh nghiệm khổng lồ."
+      },
+      {
+        "heading": "Hóa thạch và stone độc quyền bản",
+        "text": "Rock Smash ở Glittering Cave và hang hậu game cho hóa thạch: dòng Omanyte/Kabuto, Lileep/Anorith, Cranidos/Shieldon, Tirtouga/Archen, Tyrunt/Amaura, và — khóa theo bản — Root và Claw fossil ở X so với Dome và Helix fossil ở Y. Hồi sinh tất cả tại Fossil Lab Ambrette Town. Mega Ring nâng cấp cho stone 8-9 giờ tối gồm Manectite độc quyền X, Pinsirite độc quyền X và Tyranitarite độc quyền X trong khi Y có Houndoominite, Heracronite và Aggronite."
+      },
+      {
+        "heading": "Checklist Pokémon quà và một lần",
+        "text": "Đừng bỏ lỡ: Lapras ở Route 12, Lucario với Lucarionite từ Tháp Mastery, cơ hội duy nhất Snorlax trước League trên cầu Route 7 (nó quay lại sau khi vô địch nếu lỡ), giao dịch starter đã tiến hóa của Shauna ở Vaniville Town sau Champion, và Ralts của Diantha cầm Gardevoirite tại Café Soleil. Ba Pokémon Mythical — Diancie, Hoopa, Volcanion — chỉ phát qua sự kiện, không thể có trong game."
+      }
+    ],
+    "references": [
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-34/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/legendary-mythical/",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/gift-unique-pokemon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "x",
+    "language": "vi",
+    "order": 16,
+    "chapterTitle": "Toàn tập giao dịch NPC",
+    "description": "Mọi giao dịch Pokémon trong game của Pokémon X: ai muốn gì, tìm ở đâu, và các giao dịch lặp lại ở khách sạn.",
+    "sections": [
+      {
+        "heading": "Cách giao dịch NPC hoạt động",
+        "text": "Cư dân Kalos đề nghị giao dịch một lần: bạn đưa một Pokémon cụ thể và nhận lại của họ — kèm biệt danh và tên Trainer gốc cùng ID. Pokémon được đổi không thể đổi tiếp hay thả. Hãy lên kế hoạch: vài yêu cầu là Pokémon chỉ có ở khu vực hoặc sau huy hiệu nhất định."
+      },
+      {
+        "heading": "Giao dịch đầu game",
+        "text": "Santalune City: một Hiker trong nhà phía tây nam đài phun nước đổi Farfetch'd Quacklin' lấy Bunnelby — làm sớm vì Quacklin' có IV Tốc độ tối đa. Cyllage City: tại Pokémon Center, Farris đổi Steelix Thumper cấp 20 lấy Luvdisc, bạn có thể câu ngay tại đây bằng Old Rod. Snowbelle City: Punky trong nhà tây bắc đổi Bisharp Pierce cấp 50 lấy Jigglypuff tìm ở Route 20 hoặc 29 — hãy mang theo một con."
+      },
+      {
+        "heading": "Giao dịch sau Champion",
+        "text": "Vaniville Town: sau khi vô địch, Shauna xuất hiện trước nhà bạn và đổi một starter Kanto chưa tiến hóa lấy bất kỳ Pokémon nào — cô đưa con mà starter của bạn khắc chế (Froakie nếu bạn chọn Chespin, Chespin nếu Fennekin, Fennekin nếu Froakie). Lumiose City: sau Champion, Diantha xuất hiện tại Café Soleil và đổi Ralts cấp 5 cầm Gardevoirite lấy bất kỳ Pokémon nào — giao dịch cực giá trị cho Mega Gardevoir."
+      },
+      {
+        "heading": "Giao dịch khách sạn",
+        "text": "Ở các khách sạn Kalos (Castle Inn Camphrier Town và Pier Hotel Coumarine), khách qua đường đề nghị giao dịch sau vài ngày trò chuyện. Một Hiker tên Caveat đổi Magikarp Carpe Die cấp 5 lấy Gyarados — hãy mang con mạnh. Một Maid tên Elena đổi Eevee Stevie cấp 5 cầm Rare Candy lấy bất kỳ Pokémon nào. Cả hai xuất hiện lặp lại nên hãy nói chuyện mỗi ngày tới khi giao dịch mở."
+      },
+      {
+        "heading": "Khác biệt bản và mẹo",
+        "text": "Danh sách giao dịch giống hệt ở X và Y — không có độc quyền bản nào trong Pokémon được đổi. Ưu tiên cho người sưu tầm: Ralts Gardevoirite của Diantha và starter miễn phí của Shauna là hai việc hậu game bắt buộc; phần còn lại có thể chờ khi có Bunnelby, Luvdisc, Jigglypuff dư. Giao dịch khách sạn cần kiên nhẫn — kiểm tra mỗi ngày."
+      }
+    ],
+    "references": [
+      "https://www.serebii.net/xy/ingametrade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/gift-unique-pokemon/"
+    ],
+    "verifiedOn": "2026-12-02"
+  }
+]

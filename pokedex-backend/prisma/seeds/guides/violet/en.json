@@ -1,0 +1,687 @@
+[
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 1,
+    "chapterTitle": "Prologue: Cabo Poco and Your Starter",
+    "description": "Begin in Cabo Poco, meet Nemona and rival Kieran, choose your starter and make your first steps toward Uva Academy in Mesagoza.",
+    "sections": [
+      {
+        "heading": "Starting in Cabo Poco",
+        "text": "The story opens in Cabo Poco, a small seaside town in South Province (Area One) of the Paldea region. Your home sits on the cape, and the tutorial teaches you the basics: movement with the left stick, running, opening the menu, and checking your Map app. Take a few minutes to walk around the town and grab the item balls marked by light beams, including a Potion and other early supplies behind the house."
+      },
+      {
+        "heading": "Your three starters",
+        "text": "The academy provides every new student with one of three Pokémon: the Grass-type Sprigatito, the Fire-type Fuecoco, or the Water-type Quaxly. Nemona, the student council president and a three-time Champion-ranked student, appears at your home and gives you a free first battle against her own starter so you can test your pick. Choose the type that suits your preferred battle style; all three evolve into strong starters, and version-exclusive Pokémon elsewhere matter far more than the starter choice."
+      },
+      {
+        "heading": "Rival battles with Kieran",
+        "text": "Kieran, your classmate and rival, challenges you to casual battles at set points along the road. Treat these fights as leveling checkpoints: he uses the same starter type logic as you and fields low-level Pokémon, so do not hesitate to heal at a Pokémon Center or use potions. Winning also earns you items and keeps the pace of the story moving."
+      },
+      {
+        "heading": "Poké Ball Factory and the road north",
+        "text": "South of your home, the Poké Ball Factory introduces you to mass-produced Poké Balls and a delivery-boy errand that pays out items. North of Cabo Poco, Poco Path climbs toward Los Platos and the rest of South Province (Area One). Speak to every NPC you pass: several give you daily-style gifts such as Berries, Balls, and Medicine that smooth out early progression."
+      },
+      {
+        "heading": "Reaching Uva Academy",
+        "text": "Once you are comfortable battling, head north through South Province (Area One) toward Mesagoza and the Uva Academy. The gate scene introduces the other students and ends the prologue. Make sure your party is around level 5 or higher before crossing into the town, since the first wild areas north of Cabo Poco contain noticeably tougher Pokémon."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Pick one starter and nicknamed it if you like, win both Kieran rival battles on the road, collect the Cabo Poco item balls, and arrive at Uva Academy with a party of at least two or three Pokémon. Your save file is created at the very beginning, so there is no risk in experimenting."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet/Part_1",
+      "https://www.pokemon.com/us/pokedex/",
+      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-gym-order-which-path-should-i-do-first"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 906,
+        "key": "sprigatito",
+        "label": "Sprigatito",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 907,
+        "key": "fuecoco",
+        "label": "Fuecoco",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 908,
+        "key": "quaxly",
+        "label": "Quaxly",
+        "artwork": true
+      }
+    ]
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 2,
+    "chapterTitle": "South Province (Area One): First Steps and Rivals",
+    "description": "Explore the open Paldea overworld before and during the early school days: trainers, items, flying taxi unlocks and the first taste of free-roam battling.",
+    "sections": [
+      {
+        "heading": "Open-world freedom",
+        "text": "Unlike older Pokémon games, Scarlet and Violet drop you into Paldea with almost no gates. After the prologue you can wander South Province (Area One) freely, battle any trainer who spots you, and mark destinations on your Map app. Prioritize leveling your party to around 10–15 before pushing toward the first gym."
+      },
+      {
+        "heading": "Wild areas and items",
+        "text": "South Province (Area One) contains Los Platos, several watchtowers, a lighthouse at Poco Path Lighthouse, and scattered item balls. Dig spots sparkle on the ground and can be searched with a Pokémon holding an Ability like Pickup or by pressing the dig command; they often hide evolutionary stones and TMs relevant to this region's fauna. Talk to the young girl near the lighthouse and other locals for side gifts."
+      },
+      {
+        "heading": "Team Riggings early encounters",
+        "text": "You'll meet the Trouble Team Riggings gang early, running a scam near the southern entrance. You can either engage them in battle or simply walk past depending on story triggers; either way the game introduces the existence of Team Star as the rival organization you will later confront across Paldea."
+      },
+      {
+        "heading": "Flying taxi and fast travel",
+        "text": "Once you reach Mesagoza, speak to the station staff to unlock the Flying Taxi service between Pokémon Centers, which becomes essential for the long treks between gyms. In South Province (Area One), the Mesagoza gate is your main gateway north; the lighthouse and watchtowers are optional but hide useful items and Tera raid dens later."
+      },
+      {
+        "heading": "Version-exclusive encounters",
+        "text": "Violet players will start meeting its exclusive future-Paradox family (Iron Treads, Iron Bundle, Iron Hands, Iron Jugulis, Iron Moth, Iron Thorns) in late-game areas such as Area Zero, while Scarlet-exclusive past-Paradox beasts like Great Tusk and Scream Tail do not appear in your version's main areas. Note the Paradox forms you do find on the overworld as you explore; several are rare and tied to specific weather or terrain."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Reach Mesagoza/Uva Academy, unlock the Flying Taxi, sweep the Cabo Poco and Los Platos item balls, and keep your party healed between trainer gauntlets. Save often — the open world makes it easy to wander into a higher-level area unintentionally."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet/Part_2",
+      "https://www.serebii.net/scarletviolet/",
+      "https://game8.co/games/Pokemon-Scarlet-Violet/archives/378417"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 3,
+    "chapterTitle": "Uva Academy: The Treasure Hunt Begins",
+    "description": "Enroll at Uva Academy in Mesagoza, accept the Treasure Hunt assignment and learn how Victory Road, Path of Legends and Starfall Street connect.",
+    "sections": [
+      {
+        "heading": "Enrolling at Uva Academy",
+        "text": "On arrival at Mesagoza you register at Uva Academy (Naranja Academy is Scarlet's counterpart; the other school's story appears on in-game television). Director Clavell, the Headmaster, introduces the class structure: students follow three independent study projects — Victory Road (gyms and the Paldea League), Path of Legends (the Treasures of Ruin and Titans), and Starfall Street (Team Star). All three are open from the start and can be tackled in any order."
+      },
+      {
+        "heading": "The Treasure Hunt assignment",
+        "text": "Early in the school days, Clavell announces a class project called the Treasure Hunt: travel Paldea freely, challenge gyms, help people, and find your own 'treasure' of experience. Nemona completes her project first and earns Champion Rank, which unlocks her as your main rival and guide. Completing her questline also gives you the Gym locations on your Map."
+      },
+      {
+        "heading": "Your phone and the Map app",
+        "text": "The Rotom Phone is your central tool. Its Map app lets you set custom destination markers, view Gym badges progress, check Tera Raid dens, and fast-travel between discovered Pokémon Centers. Get in the habit of marking your next objective — Paldea is large and easy to get lost in."
+      },
+      {
+        "heading": "Badge quests explained",
+        "text": "Unlike older games, each Gym Leader's badge is earned not just by beating them but by first completing their personal 'badge quest' research task around Paldea. The quests are short errands (fetching items, clearing obstacles, taking photos, etc.) and unlock once you reach the relevant Gym's territory. You must finish the task before the Gym Test battle."
+      },
+      {
+        "heading": "Key academy NPCs",
+        "text": "Nemona is your rival and will battle you repeatedly; Kieran is your classmate rival with his own story questline; Ms. Raifort teaches History classes that later unlock the shrines of the Treasures of Ruin; Professor Sada and others at the academy research lab relate to Area Zero. Treat academy events as the connective tissue between the three paths."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Attend the opening ceremony, finish the starter badge-quest prerequisites for the first gym, set Map markers for Cortondo and the Mesagoza area, and start stocking potions and Poké Balls appropriate for a level 10–20 party."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet/Part_3",
+      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-gym-order-which-path-should-i-do-first",
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 4,
+    "chapterTitle": "Victory Road I: Cortondo Gym Badge",
+    "description": "Complete Katy's badge quest and Gym Test in Cortondo for the Bug Badge — the recommended first badge at the lowest Gym Leader level.",
+    "sections": [
+      {
+        "heading": "Why Cortondo first",
+        "text": "Paldea's eight Gym Leaders fight at fixed levels and the gyms are not level-scaled, so the recommended order runs from lowest to highest. Cortondo Gym (Gym Leader Katy, Bug-type) is the lowest at roughly levels 14–15 — a good first badge for a party around level 10–14."
+      },
+      {
+        "heading": "Getting to Cortondo",
+        "text": "Cortondo (Cercle Town) sits west of Mesagoza in South Province (Area Two), near the Grand Olive Orchard. From Mesagoza, head west into South Province (Area Two); the town is centered around olive groves and a windmill. Fly to a nearby Pokémon Center or use the taxi if you've unlocked it."
+      },
+      {
+        "heading": "Katy's badge quest",
+        "text": "Before challenging Katy you must complete her research task in Cortondo. Follow the quest marker on your Map; it typically involves gathering materials or observing Pokémon around the olive groves. The quest is short and cannot be failed — finish it to unlock the Gym Test."
+      },
+      {
+        "heading": "Gym Test and battle",
+        "text": "The Cortondo Gym Test sends you through a short trial in the gym hall (usually involving Bug-type puzzle elements) before you face Katy directly. Her team is Bug- and Normal-leaning, with a Sudowoodo or similar ally whose Tera Type may differ from its natural typing. Fire, Flying, and Rock moves are strong answers; a level 14–16 party should win comfortably."
+      },
+      {
+        "heading": "Reward and next steps",
+        "text": "Winning earns the Bug Badge and an item reward. With one badge banked, the recommended next stop is the Stony Cliff Titan for Path of Legends or Artazon Gym for Victory Road — both are at similar difficulty. Check your Map for the next badge quest marker."
+      }
+    ],
+    "references": [
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
+      "https://bulbapedia.bulbagarden.net/wiki/Paldea"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 5,
+    "chapterTitle": "Path of Legends I: The Stony Cliff Titan",
+    "description": "Recover the first Herba Mystica and challenge the Stony Cliff Titan in South Province (Area Three) — the start of the Path of Legends.",
+    "sections": [
+      {
+        "heading": "The Path of Legends explained",
+        "text": "The Path of Legends is Scarlet/Violet's story of the Treasures of Ruin — four sub-legendary Pokémon sealed away by Arven and his mother Professor Sada after a lab accident. Each Treasure of Ruin (Wo-Chien, Chien-Pao, Ting-Lu, Chi-Yu) was defeated by a giant 'Titan' Pokémon that absorbed its Herba Mystica energy. To weaken a Treasure you must first beat the Titan guarding it."
+      },
+      {
+        "heading": "First Herba Mystica",
+        "text": "Your first objective is to recover the Herba Mystica for the Grasswither Shrine (Wo-Chien's seal). The pickup point is in South Province (Area Three), reached by traveling east from Cortondo through the south of Paldea. Follow the yellow sparkle/icon for the first Herba Mystica along the path; the quest marker guides you precisely."
+      },
+      {
+        "heading": "The Stony Cliff Titan",
+        "text": "Once you hold the Herba Mystica, the Titan stirs. The Stony Cliff Titan is a Rock-type boss found near the South Province (Area Three) cliffs; it battles you directly at a level around 16. Defeat it in battle — you cannot catch it at this point — and it yields the power to weaken Wo-Chien later. Stock up on healing items beforehand."
+      },
+      {
+        "heading": "What this unlocks",
+        "text": "Beating the Titan marks the Grasswither Shrine's weakness on your Map and advances Arven's storyline, who begins appearing at intervals across Paldea. You now know the loop for all five Titans: find Herba Mystica → beat the Titan → weaken the Treasure of Ruin. The remaining four Herba Mystica are scattered through West, East and North Province."
+      },
+      {
+        "heading": "Violet note",
+        "text": "The Titans and Treasures of Ruin are identical in both versions; only the overworld Paradox Pokémon differ. Wo-Chien itself is Grass/Dark and can be caught post-game once its shrine is unsealed — see the post-game chapter for the stake locations."
+      }
+    ],
+    "references": [
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://game8.co/games/Pokemon-Scarlet-Violet/archives/378417",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 6,
+    "chapterTitle": "Victory Road II: Artazon Gym Badge",
+    "description": "Finish Brassius's badge quest and Gym Test in Artazon for the Grass Badge, the second recommended gym stop.",
+    "sections": [
+      {
+        "heading": "Artazon and Brassius",
+        "text": "Artazon (Bowl Town) sits east of Mesagoza, recognizable by its windmill, in South Province (Area One) past the canyon. Gym Leader Brassius fields a Grass- and Rock-leaning team at roughly levels 16–18 — bring Fire, Ice, Flying, or Bug moves. This is the second-easiest gym after Cortondo."
+      },
+      {
+        "heading": "Badge quest",
+        "text": "Brassius's research task is centered around Artazon's windmill and surrounding fields. Complete his errand per the quest marker, then return to him to open the Gym Test. As with all gyms, the quest itself is unmissable — just follow the objective text and Map pin."
+      },
+      {
+        "heading": "Gym Test",
+        "text": "The test is a short trial sequence inside the gym. Some trials require interacting with objects or ordering steps correctly; the Gym Test UI gives clear prompts, and you can leave and retry freely. After the test, challenge Brassius in a standard battle and earn the Grass Badge plus TM reward."
+      },
+      {
+        "heading": "Optional: Open Sky Titan nearby",
+        "text": "South of Artazon, the Open Sky Titan (a Flying-type) guards the second Herba Mystica area. If your party is around level 18–20 you can take it on now for Path of Legends; otherwise return later — Titans do not expire."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Emerge from Mesagoza east, reach Artazon, complete Brassius's quest, pass the Gym Test, win the badge battle. With Bug + Grass badges you can push toward Levincia or continue Path of Legends south of Cortondo."
+      }
+    ],
+    "references": [
+      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://bulbapedia.bulbagarden.net/wiki/Paldea"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 7,
+    "chapterTitle": "The Open Sky Titan and Team Star's Dark Crew",
+    "description": "Take on the Open Sky Titan and begin Starfall Street by clearing Team Star's Dark Crew blockade in South Province (Area Two).",
+    "sections": [
+      {
+        "heading": "Open Sky Titan",
+        "text": "The second Herba Mystica leads to the Open Sky Titan, a Flying-type boss encountered around South Province (Area Two) / near the path south of Artazon. It fights around level 19. Bring Electric, Ice, or Rock answers; status conditions help. Victory advances the Path of Legends and marks the next Treasure of Ruin's weakness."
+      },
+      {
+        "heading": "Starfall Street begins",
+        "text": "Starfall Street is the third storyline: Team Star, a gang posing as a 'rebel youth organization', has blockaded parts of Paldea and fights anyone who threatens its turf. You meet Team Star members through their bases and requests, doing favors for them before confronting each crew's boss."
+      },
+      {
+        "heading": "Team Star's Dark Crew",
+        "text": "The Dark Crew operates in South Province (Area Two) near the Grand Olive Orchard / south of Mesagoza approach. Complete the crew's missions — they involve tracking stolen goods, delivering items, or battling their underlings — then defeat the crew boss to clear the blockade. Boss levels are roughly 20–21."
+      },
+      {
+        "heading": "Cassiopeia on the case",
+        "text": "An academy student codenamed 'Cassiopeia' (distinct from Elite Four member Cassiopeia, a coincidence of naming) infiltrates Team Star as a double agent and gives you the Star Base access and story context. Accept her requests to progress the crew questlines."
+      },
+      {
+        "heading": "Unlocks",
+        "text": "Clearing the Dark Crew opens routes further south/east and contributes to your overall story completion percentage. Star Base in West Province (Area One) becomes your hub for Team Star missions; visit it whenever a crew marker appears on your Map."
+      }
+    ],
+    "references": [
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-gym-order-which-path-should-i-do-first",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 8,
+    "chapterTitle": "Victory Road III: Levincia Gym Badge",
+    "description": "Travel east to Levincia, complete Iono's badge quest and Gym Test for the Electric Badge — the third gym in the recommended order.",
+    "sections": [
+      {
+        "heading": "Levincia (Hakkō City)",
+        "text": "Levincia is the major city of East Province (Area One), east of Mesagoza. It houses the Electric-type Gym, the Pokémon League building (locked until you have badges), a large Pokémon Center, and shops. The path there crosses East Province (Area One) with stronger wild Pokémon — level your party to ~20+ first."
+      },
+      {
+        "heading": "Iono's badge quest",
+        "text": "Gym Leader Iono, a former pop idol, requires her research task before the Gym Test — it involves gathering items around Levincia and East Province. Follow the quest marker; the task is straightforward fetch-style work. Complete it, then return to Iono."
+      },
+      {
+        "heading": "Gym Test and battle",
+        "text": "The Levincia Gym Test is a rhythm/puzzle-style trial involving timing button presses — take your time; there is no penalty for mistakes. Iono's team is Electric-type at levels 23–24 and can hit hard; Ground-types are the classic answer, and a well-trained party handles it. Win to earn the Electric Badge."
+      },
+      {
+        "heading": "Note on the Team Star blockade",
+        "text": "Team Star's Fire Crew blockades the northern route toward East Province (Area Three) until dealt with — you can still reach Levincia and fight Iono before clearing them. The recommended order puts the Fire Crew right after Levincia because it gates further progress."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Reach Levincia, finish Iono's quest, pass the rhythm Gym Test, win the badge. You now have a path toward Cascarrafa (south) or the Team Star Fire Crew mission north."
+      }
+    ],
+    "references": [
+      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://www.pokemon.com/us/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 9,
+    "chapterTitle": "The Lurking Steel Titan and Team Star's Fire Crew",
+    "description": "Challenge the steel titan guarding the third Herba Mystica, then clear Team Star's Fire Crew blockade north of Levincia.",
+    "sections": [
+      {
+        "heading": "Lurking Steel Titan",
+        "text": "The third Herba Mystica is found in East Province (Area Three), beyond the Team Star Fire Crew blockade. Before you can reach the titan you must clear the Fire Crew (below), so plan the order: Levincia Gym → Fire Crew → then the titan. The Lurking Steel Titan fights around level 28 and is Steel-type; bring Fire or Ground answers."
+      },
+      {
+        "heading": "Team Star's Fire Crew",
+        "text": "The Fire Crew blockades the route north from Levincia into East Province (Area Three). Their missions are combat-heavy: defeat crew members, recover stolen items, and finally face the crew boss around level 26–27. Clearing them unblocks the eastern mountain paths and the Lurking Steel Titan area."
+      },
+      {
+        "heading": "Working with Team Star",
+        "text": "You interact with Team Star through requests at Star Base and at the crew's territory. Some missions are favors (delivering items) and some are battles. The crew bosses are the real fights; clear all missions for the crew to trigger the boss encounter."
+      },
+      {
+        "heading": "Story beats",
+        "text": "This stretch advances both Path of Legends (Arven's growing suspicion of Team Star) and Starfall Street (the crews' leader, 'Top Star', is revealed to be connected to Team Rocket's Giovanni — a major story reveal in Scarlet/Violet). Nemona may appear to battle you during these segments."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Beat the Fire Crew boss, retrieve the third Herba Mystica in East Province (Area Three), beat the Lurking Steel Titan, and return to Star Base or the academy to log progress. Next recommended: Cascarrafa Gym in the south."
+      }
+    ],
+    "references": [
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet",
+      "https://www.serebii.net/scarletviolet/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 10,
+    "chapterTitle": "Victory Road IV: Cascarrafa Gym Badge",
+    "description": "Cross the Asado Desert to Cascarrafa, complete Kofu's badge quest and Gym Test for the Water Badge.",
+    "sections": [
+      {
+        "heading": "The Asado Desert crossing",
+        "text": "Cascarrafa (Carafe City) lies in the southwest of Paldea, beyond the Asado Desert. The desert heat drains your party — watch for the weather and heal at the Pokémon Center in Porto Marinada (the desert's western outpost) before the final push. The route south from Levincia or east from Cortondo both work; Porto Marinada is a useful waypoint."
+      },
+      {
+        "heading": "Kofu's badge quest",
+        "text": "Gym Leader Kofu runs a Water-type gym. His research task involves the Cascarrafa area — follow the quest marker through the city and surrounding dunes. Complete it to unlock the Gym Test."
+      },
+      {
+        "heading": "Gym Test and battle",
+        "text": "The Cascarrafa Gym Test is a short traversal trial through the gym's flooded halls — straightforward and fail-safe. Kofu's team is Water-type at levels 29–30; Electric and Grass are the classic counters. A party around level 27–32 should handle it comfortably. Win for the Water Badge."
+      },
+      {
+        "heading": "Tagtree Thicket detour",
+        "text": "Optional: Tagtree Thicket, a forested area east of Cascarrafa, contains rare Pokémon and a hidden grotto — it is a good leveling spot before the harder northern gyms."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Cross the Asado Desert (via Porto Marinada if needed), reach Cascarrafa, finish Kofu's quest, pass the Gym Test, earn the Water Badge. Four badges down; remaining gyms are in the west and far north."
+      }
+    ],
+    "references": [
+      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 11,
+    "chapterTitle": "Team Star's Poison Crew and the Medali Badge",
+    "description": "Clear Team Star's Poison Crew in West Province (Area Two), then take Larry's Normal Badge in Medali — mid-to-late Paldea progression.",
+    "sections": [
+      {
+        "heading": "Team Star's Poison Crew",
+        "text": "The Poison Crew operates in West Province (Area Two), around the Tagtree Thicket / western routes at roughly level 32–33. Their missions follow the same pattern: do favors, clear members, then defeat the crew boss. Clearing them is required for the full Starfall Street completion and opens the western mountain routes."
+      },
+      {
+        "heading": "Medali (Chanpuru Town)",
+        "text": "Medali sits in West Province (Area Two), east of the Poison Crew territory. Gym Leader Larry fields a Normal-type team at levels 35–36. Bring Fighting moves — Normal is weak to Fighting — and expect Tera Type twists on some of his Pokémon."
+      },
+      {
+        "heading": "Larry's badge quest",
+        "text": "As with all gyms, Larry has a research task before the Gym Test. Medali is a small town; the quest area is nearby. Complete it, pass the Gym Test, and earn the Normal Badge plus reward TM."
+      },
+      {
+        "heading": "Progress check",
+        "text": "By now you should have 4–5 badges and a party around level 30–40. Remaining gyms (Montenevera, Alfornada, Glaseado) are in the snowy northwest and require crossing Team Star's Fairy Crew blockade later. The False Dragon Titan and Quaking Earth Titan are also still ahead in Path of Legends."
+      }
+    ],
+    "references": [
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
+      "https://bulbapedia.bulbagarden.net/wiki/Paldea"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 12,
+    "chapterTitle": "Victory Road V–VI: Montenevera and Alfornada Badges",
+    "description": "Push into the snowy northwest: Ryme's Ghost Badge in Montenevera and Tulip's Psychic Badge in Alfornada, plus the Quaking Earth Titan.",
+    "sections": [
+      {
+        "heading": "The frozen northwest",
+        "text": "Montenevera (Fridge Town) and Alfornada (Bake Town) are in West/North Province's snowy region, accessible after crossing Team Star's Fairy Crew blockade. The Quaking Earth Titan (Ground-type, ~level 44) guards the fourth Herba Mystica in this area — clear it for Path of Legends before or between gym pushes."
+      },
+      {
+        "heading": "Ryme's Ghost Badge (Montenevera)",
+        "text": "Gym Leader Ryme fields a Ghost-type team at levels 41–42. Her badge quest and Gym Test are in Montenevera; Ghost is weak to Dark and Normal — ensure you have coverage. The snowfield battles hit hard; heal between fights."
+      },
+      {
+        "heading": "Tulip's Psychic Badge (Alfornada)",
+        "text": "Gym Leader Tulip fields Psychic-types at levels 44–45 in Alfornada. Dark-type moves are the key answer; a good Dark-type sweeper makes this fight much easier. Both gyms are close together — do them back-to-back."
+      },
+      {
+        "heading": "Quaking Earth Titan",
+        "text": "The fourth Herba Mystica is in the northern reaches (near Montenevera/Glaseado approach). The Quaking Earth Titan is Ground-type around level 44; Flying, Grass, Ice, and Water moves work well. Defeat it to weaken the Groundblight Shrine's Treasure (Ting-Lu)."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Clear the Fairy Crew if it blocks your path, reach Montenevera and Alfornada, complete both badge quests and Gym Tests, and take down the Quaking Earth Titan. Six badges plus one titan — only Glaseado and the final titan/crew remain."
+      }
+    ],
+    "references": [
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
+      "https://bulbapedia.bulbagarden.net/wiki/Paldea"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 13,
+    "chapterTitle": "Victory Road VII & Path of Legends Finale",
+    "description": "Earn the final Ice Badge at Glaseado Mountain and defeat the False Dragon Titan — the last gym and last titan of the base game.",
+    "sections": [
+      {
+        "heading": "Glaseado Gym (Grusha)",
+        "text": "Glaseado Mountain's gym is the eighth and hardest, led by Gym Leader Grusha with Ice-types at levels 47–48. Bring Fire, Fighting, Rock, or Steel answers. Her badge quest is in the mountain area; complete it, pass the Gym Test, and win the Ice Badge."
+      },
+      {
+        "heading": "False Dragon Titan",
+        "text": "The final Herba Mystica lies deep in the northwest (West Province Area Three / near Glaseado). The False Dragon Titan is a Dragon-type boss around level 55 — the hardest titan fight. Ice, Fairy, or strong neutral STAB moves help; heal fully and bring your best party (level ~55+ recommended)."
+      },
+      {
+        "heading": "All eight badges",
+        "text": "With Glaseado's badge you hold all eight Gym Badges. The Paldea League building in Levincia now accepts you for the Champion Assessment (see next chapter), and Victory Road's story portion is complete."
+      },
+      {
+        "heading": "Path of Legends status",
+        "text": "All five Titans are now defeated and all four Treasures of Ruin weakened — Wo-Chien, Chien-Pao, Ting-Lu and Chi-Yu await capture at their shrines (the stake mechanic is covered in the post-game chapter). Arven's storyline concludes with his own team and the Lab's secrets."
+      },
+      {
+        "heading": "Remaining story",
+        "text": "Only Starfall Street remains: Team Star's Fairy Crew (~level 50) and Fighting Crew (~level 55–56), then the final mission against Top Star at the Ruins of Team Star. These are the hardest optional-but-story-required fights; save before attempting."
+      }
+    ],
+    "references": [
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 14,
+    "chapterTitle": "Starfall Street Finale: Team Star's Last Stands",
+    "description": "Clear the Fairy and Fighting Crews, then confront Top Star at the Ruins of Team Star to finish the base game's main story and roll the credits.",
+    "sections": [
+      {
+        "heading": "Team Star's Fairy Crew",
+        "text": "The Fairy Crew (~level 50) is in the far northwest of Paldea, around the Glaseado Mountain approaches / northern routes. Same mission structure: favors, member battles, then the crew boss. Their Fairy-type squads hit surprisingly hard — bring Steel and Poison coverage."
+      },
+      {
+        "heading": "Team Star's Fighting Crew",
+        "text": "The Fighting Crew (~level 55–56) is the final crew, based deep in the west near Star Base's heartland / the ruins area. This is the toughest Team Star fight; come with a level 55+ party and your best coverage. Defeating the crew boss unlocks the final story mission."
+      },
+      {
+        "heading": "The Ruins of Team Star",
+        "text": "The last mission takes you to the Ruins of Team Star in West Province (Area Three). You fight through the base's defenses and confront Top Star — revealed to be Giovanni of Team Rocket in disguise. The battle is a multi-phase fight; heal beforehand and bring a balanced team. Nemona and Arven may assist depending on story flags."
+      },
+      {
+        "heading": "Credits and what changes",
+        "text": "Victory triggers the story epilogue: Team Star is disbanded, the 'Biotope of Abundance' mission wraps the narrative, and the credits roll. You wake back at the academy. From here the post-game opens: the director's office gives you a Master Ball, and new activities unlock."
+      },
+      {
+        "heading": "Note",
+        "text": "If you haven't yet done the Paldea League Champion Assessment, you can still do it post-credits — it is part of Victory Road but not required for the ending. Many players finish Starfall Street first because the Fighting Crew is the hardest fight in the base game."
+      }
+    ],
+    "references": [
+      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
+      "https://gamefaqs.gamespot.com/switch/359434-pokemon-violet/faqs/80291/post-game",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 15,
+    "chapterTitle": "The Paldea League: Champion Assessment",
+    "description": "Pass Rika's interview, defeat the Elite Four in order, beat Geeta and Nemona to earn Champion Rank.",
+    "sections": [
+      {
+        "heading": "Champion Assessment structure",
+        "text": "The Paldea League headquarters sits on a hill beside Uva Academy in Cascarrafa. With all eight Gym Badges you may enter and pass an interview — Rika of the Elite Four questions you about your gym battles — before the Elite Test begins. The Elite Four are then faced in a fixed order in the adjacent halls."
+      },
+      {
+        "heading": "The Elite Four",
+        "text": "The Paldea Elite Four must be challenged in a fixed order: Rika (Ground), Poppy (Steel), Larry (Flying), and Hassel (Dragon). Each fields a high-level specialized team — bring coverage for Ground, Steel, Flying, and Dragon weaknesses respectively. These are the toughest story battles in the game; a level 60+ party is recommended."
+      },
+      {
+        "heading": "Top Champion Geeta",
+        "text": "After the Elite Four you face Chairwoman Geeta, Paldea's Top Champion, in the League's champion hall. Her team is the culmination of the region's strongest trainers — come fully healed with your best six and your strongest Tera-ready ace."
+      },
+      {
+        "heading": "Nemona's final battle",
+        "text": "Victory over Geeta earns you Champion Rank, but Nemona — finally your equal — challenges you to one more battle with nothing held back. Her team is among the strongest in the story; use your best coverage and Terastallization timing. Defeating her concludes the Victory Road storyline."
+      },
+      {
+        "heading": "Rewards and unlocks",
+        "text": "Champion Rank completes Victory Road, raises obedience fully, and is required — along with the Path of Legends and Starfall Street — to unlock The Way Home finale into Area Zero. Judge functionality at Pokémon Centers and the Academy Ace Tournament also become available post-game."
+      }
+    ],
+    "references": [
+      "https://bulbapedia.bulbagarden.net/wiki/Elite_Four",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/"
+    ],
+    "verifiedOn": "2026-12-02"
+  },
+  {
+    "gameVersion": "violet",
+    "language": "en",
+    "order": 16,
+    "chapterTitle": "Post-Game: Area Zero, Shrines and Star Base",
+    "description": "The full post-game: descend Area Zero for Paradox legendaries, unseal the Treasures of Ruin shrines, run Academy Ace Tournaments and Star Base missions.",
+    "sections": [
+      {
+        "heading": "First steps after credits",
+        "text": "After the credits, talk to Director Clavell in the academy office for a Master Ball. Pokémon Centers now offer the Judge function to check IVs. La Primera (Nemona) suggests students compete — the Academy Ace Tournament becomes available, a recurring battle format against other players' parties and NPC teams for prizes."
+      },
+      {
+        "heading": "Treasures of Ruin shrines",
+        "text": "Complete all of Ms. Raifort's History classes at the academy and progress her story; she will mark four shrine locations on your Map. Each shrine is sealed by eight ominous black stakes hidden across Paldea — find and remove all eight to unseal the shrine, then battle and catch the Treasure: Wo-Chien (Grasswither), Chien-Pao (Icerend), Ting-Lu (Groundblight), and Chi-Yu (Firescorge). Each shrine then becomes a fast-travel point."
+      },
+      {
+        "heading": "Area Zero",
+        "text": "The Great Crater's Area Zero — accessed through the Zero Gate — now allows deeper descent with your rideable Miraidon. Explore the Ruins of Remembrance floors to encounter the Paradox legendaries: in Violet, the Iron family (Iron Treads, Iron Bundle, Iron Hands, Iron Jugulis, Iron Moth, Iron Thorns) plus Iron Valiant in a hidden cave near Research Station 3. At the very bottom you can battle and catch a second, tradeable Miraidon (never Shiny)."
+      },
+      {
+        "heading": "Academy Ace Tournament",
+        "text": "The Ace Tournament lets you battle themed NPC and player-style parties for rewards; it can be repeated but prizes diminish. It's a good way to test your team post-game."
+      },
+      {
+        "heading": "Star Base post-game missions",
+        "text": "Team Star's Star Base continues to offer missions and rematches after the story: revisit each crew's base to rematch bosses (their teams are high-level, ~65+), and take on ongoing requests for items and battles. Star Base is also the hub for the 'Team Star' themed post-game quests."
+      },
+      {
+        "heading": "Other post-game activities",
+        "text": "Rematch all eight Gym Leaders (now at higher levels), rematch the Titans, complete the Paldea Pokédex, hunt Mass Outbreaks and Tera Raid events (5-star raids unlock after the League), do Hyper Training at the man in Montenevera, and breed for better stats with the Judge. Visit the Ten Sights of Paldea for rewards. Note: Kitakami (Teal Mask) and Blueberry Academy (Indigo Disk) are separate paid DLC scopes — they are not part of this version's base-game checklist."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Claim the Master Ball, finish History classes and all four shrines, descend Area Zero for the Iron Paradox legendaries and the second Miraidon, run Ace Tournaments, rematch gyms/titans/crews, and work toward Pokédex completion. Save before each legendary fight."
+      }
+    ],
+    "references": [
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/post-game/",
+      "https://gamefaqs.gamespot.com/switch/359434-pokemon-violet/faqs/80291/post-game",
+      "https://game8.co/games/Pokemon-Scarlet-Violet/archives/397590"
+    ],
+    "verifiedOn": "2026-12-02",
+    "entities": [
+      {
+        "kind": "pokemon",
+        "id": 1001,
+        "key": "wo-chien",
+        "label": "Wo-Chien",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 1002,
+        "key": "chien-pao",
+        "label": "Chien-Pao",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 1003,
+        "key": "ting-lu",
+        "label": "Ting-Lu",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 1004,
+        "key": "chi-yu",
+        "label": "Chi-Yu",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 1008,
+        "key": "miraidon",
+        "label": "Miraidon",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 990,
+        "key": "iron-treads",
+        "label": "Iron Treads",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 991,
+        "key": "iron-bundle",
+        "label": "Iron Bundle",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 992,
+        "key": "iron-hands",
+        "label": "Iron Hands",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 993,
+        "key": "iron-jugulis",
+        "label": "Iron Jugulis",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 994,
+        "key": "iron-moth",
+        "label": "Iron Moth",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 995,
+        "key": "iron-thorns",
+        "label": "Iron Thorns",
+        "artwork": true
+      },
+      {
+        "kind": "pokemon",
+        "id": 1006,
+        "key": "iron-valiant",
+        "label": "Iron Valiant",
+        "artwork": true
+      }
+    ]
+  }
+]
