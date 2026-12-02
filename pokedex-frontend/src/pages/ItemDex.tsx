@@ -113,7 +113,9 @@ export default function ItemDex() {
               <span className={styles.itemText}>
                 <EntryHeading>{capitalizeSlug(item.name)}</EntryHeading>
                 {item.category && <Label>{capitalizeSlug(item.category)}</Label>}
-                <span className={ui.summary}>{cleanText(item.flavorText) ?? 'No game description recorded.'}</span>
+                <span className={ui.summary} title={cleanText(item.flavorText) ?? 'No game description recorded.'}>
+                  {cleanText(item.flavorText) ?? 'No game description recorded.'}
+                </span>
               </span>
             </button>)}
           </div>

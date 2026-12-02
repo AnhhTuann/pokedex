@@ -149,6 +149,20 @@ a {
 html:has(dialog[open]) { overflow: hidden; }
 button, input, select, textarea { font-family: inherit; }
 h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; }
-.route-loading { padding-block: var(--space-8); color: var(--text-secondary); }
+@media (max-width: 768px) {
+  #main-content button,
+  #main-content summary,
+  #main-content select { min-height: 44px; }
+  #main-content button[aria-label],
+  #main-content summary[aria-label] { min-width: 44px; }
+  #main-content input:not([type='checkbox']):not([type='radio']):not([type='range']) { min-height: 44px; }
+}
+.route-loading {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: var(--space-3);
+  padding-block: var(--space-4);
+  min-height: 50dvh;
+}
 
 html { scroll-padding-top: calc(var(--topbar-height) + var(--space-2)); }

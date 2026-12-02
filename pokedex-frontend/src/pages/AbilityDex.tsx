@@ -82,7 +82,9 @@ export default function AbilityDex() {
           const summary = cleanText(ability.shortEffect) ?? cleanText(ability.flavorText) ?? cleanText(ability.effect);
           return <button type="button" key={ability.id} className={`${ui.entry} ${styles.card}`} aria-haspopup="dialog" onClick={() => setSelected(ability)}>
             <EntryHeading artwork={<EntryIcon icon={Zap} />}>{capitalizeSlug(ability.name)}</EntryHeading>
-            <span className={summary ? ui.summary : styles.unavailable}>{summary ?? 'Effect undocumented'}</span>
+            <span className={summary ? ui.summary : styles.unavailable} title={summary ?? 'Description unavailable'}>
+              {summary ?? 'Description unavailable'}
+            </span>
             <span className={`${ui.badges} ${styles.metadata}`}>
               {ability.generation && <Label>Gen {ability.generation}</Label>}
               <Label>{ability.pokemons.length} Pokémon</Label>

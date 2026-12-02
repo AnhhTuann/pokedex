@@ -41,6 +41,8 @@
   .mode { grid-column: 1 / -1; }
   .overflow > div { right: auto; left: 0; }
   .artwork { height: 112px; }
-  .cardTop button { width: 30px; }
+  .cardTop { flex-wrap: wrap; }
+  .cardTop > div { margin-inline-start: auto; }
+  .cardTop button { width: 44px; }
 }
 @media(prefers-reduced-motion:reduce) { .card { transition: none; } }

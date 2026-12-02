@@ -257,6 +257,8 @@
   .sidebar, .desktopToggle { display: none; }
   .mobileToggle { display: inline-flex; }
   .main { padding: var(--space-4) var(--space-4) var(--space-8); }
+  .iconButton, .versionTrigger { min-height: 44px; }
+  .iconButton { width: 44px; }
 }
 
 @media (max-width: $breakpoint-xs) {
@@ -264,6 +266,7 @@
   .actions { gap: var(--space-1); }
   .versionTrigger { padding-inline: var(--space-2); }
   .versionName { display: none; }
+  .currentPage { display: none; }
 }
 
 @media (max-width: 350px) {

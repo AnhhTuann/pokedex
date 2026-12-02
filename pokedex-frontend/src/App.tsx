@@ -3,6 +3,7 @@ import { Navigate, Routes, Route, useLocation } from 'react-router-dom';
 import { MotionConfig } from 'motion/react';
 import { useIsAdmin } from './hooks/useIsAdmin';
 import MainLayout from './components/MainLayout';
+import { CollectionSkeleton } from './components/common/CollectionState';
 const PokemonDex = lazy(() => import('./pages/PokemonDex'));
 const LocationDex = lazy(() => import('./pages/LocationDex'));
 const TypeDex = lazy(() => import('./pages/TypeDex'));
@@ -298,7 +299,9 @@ export function getVersionColorStyle(versionName: string) {
 }
 
 const PageWrapper = ({ children }: { children: React.ReactNode }) => (
-  <Suspense fallback={<p className="route-loading" role="status">Loading page…</p>}>
+  <Suspense fallback={<div className="route-loading" role="status" aria-label="Loading page">
+    <CollectionSkeleton count={6} />
+  </div>}>
     {children}
   </Suspense>
 );

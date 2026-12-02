@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom';
 import {
   BookOpen, Brain, ChevronDown, CircleDot, Flame, Gamepad2, Grid2X2, Heart, ListChecks,
@@ -76,6 +76,7 @@ const desktopQuery = '(width > 768px)';
 export default function MainLayout() {
   const { pathname } = useLocation();
   const navigationType = useNavigationType();
+  const mainRef = useRef<HTMLElement>(null);
   const { mode, toggleColorMode } = useColorMode();
   const [collapsed, setCollapsed] = useState(() => localStorage.getItem(sidebarKey) === 'collapsed');
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -98,6 +99,9 @@ export default function MainLayout() {
     setVersionOpen(false);
     setGameOpen(false);
     if (navigationType !== 'POP') window.scrollTo(0, 0);
+    if (navigationType !== 'POP') {
+      window.requestAnimationFrame(() => mainRef.current?.focus({ preventScroll: true }));
+    }
   }, [navigationType, pathname]);
 
   useEffect(() => {
@@ -151,7 +155,7 @@ export default function MainLayout() {
             <AccountMenu />
           </div>
         </header>
-        <main id="main-content" tabIndex={-1} className={styles.main}>
+        <main id="main-content" ref={mainRef} tabIndex={-1} className={styles.main}>
           <Outlet />
         </main>
       </div>

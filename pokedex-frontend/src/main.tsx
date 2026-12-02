@@ -61,12 +61,17 @@ export function useColorMode() {
 
 // ─── Root ──────────────────────────────────────────────────
 function Root() {
-  const [mode, setMode] = useState<"light" | "dark">("dark");
+  const [mode, setMode] = useState<"light" | "dark">(() => {
+    const saved = localStorage.getItem("elite-pokedex-theme");
+    if (saved === "light" || saved === "dark") return saved;
+    return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  });
 
   // Sync mode with HTML class for local SCSS themes
   useEffect(() => {
     document.documentElement.classList.toggle("dark", mode === "dark");
     document.documentElement.setAttribute("data-theme", mode);
+    localStorage.setItem("elite-pokedex-theme", mode);
   }, [mode]);
 
   const colorMode = useMemo(

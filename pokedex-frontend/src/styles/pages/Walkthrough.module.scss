@@ -122,6 +122,12 @@
 @media (max-width: 400px) {
   .actions :is(button,a,label) { font-size: var(--text-caption); }
 }
+@media (max-width: 820px) {
+  .chapters li :is(a,button),
+  .outline li :is(a,button),
+  .inlineContents li :is(a,button),
+  .drawerNav li :is(a,button) { min-height: 44px; }
+}
 
 .chapters li button[aria-current], .outline li a[aria-current], .inlineContents li a[aria-current] {
   border-color: color-mix(in srgb, var(--guide-color) 40%, var(--border-main));
