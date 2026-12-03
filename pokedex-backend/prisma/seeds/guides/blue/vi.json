@@ -177,7 +177,7 @@
       },
       {
         "heading": "2. Lấy Cut từ thuyền trưởng",
-        "text": "Trình S.S. Ticket tại bến Vermilion. Lên tàu và dùng cầu thang tới hành lang trên. Đối thủ chặn bạn trước cabin thuyền trưởng. Hồi phục trước khi đến hành lang và chuẩn bị cách khắc chế starter của đối thủ hoặc Eevee. Thắng rồi nói chuyện và xoa lưng cho thuyền trưởng để nhận HM01 Cut. Hãy đấu hoặc nhặt đồ tùy chọn trong các cabin trước khi xuống tàu, vì tàu rời bến sau khi bạn ra ngoài với Cut."
+        "text": "Trình S.S. Ticket tại bến Vermilion. Lên tàu và dùng cầu thang tới hành lang trên. Đối thủ chặn bạn trước cabin thuyền trưởng. Hồi phục trước khi đến hành lang và chuẩn bị đối phó dạng tiến hóa của starter mà đối thủ chọn ở Pallet, cùng Pidgeotto, Raticate và Kadabra. Thắng rồi nói chuyện và xoa lưng cho thuyền trưởng để nhận HM01 Cut. Hãy đấu hoặc nhặt đồ tùy chọn trong các cabin trước khi xuống tàu, vì tàu rời bến sau khi bạn ra ngoài với Cut."
       },
       {
         "heading": "3. Thắng Lt. Surge",
@@ -213,9 +213,10 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_5",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_6"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_6",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/data/trainers/parties.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "blue",
@@ -289,11 +290,11 @@
       },
       {
         "heading": "1. Đột nhập Game Corner",
-        "text": "Đánh Rocket cạnh áp phích rồi bấm công tắc phía sau. Xuống tầng hầm 2, dùng ô xoay tới thang xuống tầng hầm 3 và theo lối trong xuống tầng hầm 4 tìm lính giữ Lift Key. Hạ hắn để lấy chìa. Trong Red/Blue, nói chuyện lại để hắn làm rơi chìa. Quay về thang máy tầng hầm 2 rồi xuống tầng hầm 4. Những kẻ canh cửa ở đây và trên đỉnh Pokémon Tower là Rocket Grunt thông thường. Giovanni dùng Onix cấp 25, Rhyhorn cấp 24 và Kangaskhan cấp 29. Dùng Nước hoặc Cỏ với hai con đầu, Giác đấu với con cuối. Nhặt Silph Scope trước khi rời căn cứ."
+        "text": "Đánh Rocket cạnh áp phích rồi bấm công tắc phía sau. Xuống tầng hầm 2, dùng ô xoay tới thang xuống tầng hầm 3 và theo lối trong xuống tầng hầm 4 tìm lính giữ Lift Key. Hạ hắn rồi nói chuyện lại để hắn làm rơi chìa khóa. Sau đó nhặt chìa. Quay về thang máy tầng hầm 2 rồi xuống tầng hầm 4. Đánh bại cả hai lính Rocket canh cửa phòng Giovanni để mở lối vào. Giovanni dùng Onix cấp 25, Rhyhorn cấp 24 và Kangaskhan cấp 29. Dùng Nước hoặc Cỏ với hai con đầu, Giác đấu với con cuối. Nhặt Silph Scope trước khi rời căn cứ."
       },
       {
         "heading": "2. Leo Pokémon Tower",
-        "text": "Về Lavender và vào tháp mang theo Scope. Đấu đối thủ và các Channeler trên đường lên. Có thể dùng vùng hồi phục trong tháp. Hồn ma canh cầu thang cuối là Marowak cấp 30. Hạ nó bằng Nước hoặc Cỏ; không thể bắt nó. Lên tầng cuối hạ Rocket rồi gặp Mr. Fuji. Ông đưa bạn về nhà và trao Poké Flute."
+        "text": "Về Lavender và vào tháp mang theo Scope. Đấu đối thủ và các Channeler trên đường lên. Có thể dùng vùng hồi phục trong tháp. Hồn ma canh cầu thang cuối là Marowak cấp 30. Hạ nó bằng Nước hoặc Cỏ; không thể bắt nó. Lên tầng cuối hạ Rocket rồi gặp Mr. Fuji. Ông đưa bạn về nhà ông. Nói chuyện lại với ông ở đó để nhận Poké Flute."
       },
       {
         "heading": "3. Đánh thức Snorlax",
@@ -329,9 +330,12 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_9",
-      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout"
+      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/scripts/RocketHideoutB4F.asm",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/scripts/PokemonTower7F.asm",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/scripts/MrFujisHouse.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "blue",
@@ -703,7 +707,7 @@
       },
       {
         "heading": "4. Trao đổi theo phiên bản",
-        "text": "Đổi Abra lấy Mr. Mime ở Route 2, Spearow lấy Farfetch’d tại Vermilion hoặc Poliwhirl lấy Jynx ở Cerulean. Pokémon đem đổi sẽ rời đội. Hãy chuẩn bị Pokémon thay thế nếu muốn đổi thành viên đang dùng.",
+        "text": "Đổi Abra lấy Mr. Mime ở Route 2, Spearow lấy Farfetch’d tại Vermilion hoặc Poliwhirl lấy Jynx ở Cerulean. Tại nhà ga Underground Path phía Route 5, đổi Nidoran♂ lấy Nidoran♀. Lên tầng trên của cổng Route 11 để đổi Nidorino lấy Nidorina. Ở cổng Route 18, đổi Slowbro lấy Lickitung. Tại Cinnabar Lab, đổi Ponyta lấy Seel trong phòng hóa thạch, hoặc đổi Raichu lấy Electrode và Venonat lấy Tangela trong phòng trao đổi. Pokémon đem đổi sẽ rời đội. Hãy chuẩn bị Pokémon thay thế nếu muốn đổi thành viên đang dùng.",
         "entities": [
           {
             "kind": "pokemon",
@@ -730,9 +734,10 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_7",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_11",
-      "https://bulbapedia.bulbagarden.net/wiki/HM"
+      "https://bulbapedia.bulbagarden.net/wiki/HM",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/data/events/trades.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "blue",
@@ -809,7 +814,7 @@
       },
       {
         "heading": "2. Bổ sung qua trao đổi",
-        "text": "Kiểm số loài đã bắt rồi kết nối trao đổi loài độc quyền, starter còn thiếu và các dạng tiến hóa qua trao đổi. Kadabra, Machoke, Graveler và Haunter tiến hóa khi đổi. Có thể đổi lại để cả hai người đăng ký dạng tiến hóa. Muốn lấy Porygon, mang Coin Case đến Celadon Game Corner rồi đổi đủ xu tại Prize Exchange bên cạnh."
+        "text": "Kiểm số loài đã bắt rồi kết nối trao đổi loài độc quyền, starter còn thiếu và các dạng tiến hóa qua trao đổi. Kadabra, Machoke, Graveler và Haunter tiến hóa khi đổi. Có thể đổi lại để cả hai người đăng ký dạng tiến hóa. Lấy Coin Case tại quán ăn ở Celadon, rồi đổi 6.500 xu để nhận Porygon ở Prize Exchange gần đó."
       },
       {
         "heading": "3. Lấy các vật phẩm hữu ích",
@@ -850,8 +855,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Condominiums",
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
-      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability"
+      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/data/events/prizes.asm",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/scripts/CeladonDiner.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   }
 ]

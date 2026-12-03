@@ -34,6 +34,7 @@ export const GET_WALKTHROUGH_DLC_SCOPES = gql`
 
 export const guideArt: Record<string, readonly [number, string]> = {
   red: [6, 'charizard'], firered: [6, 'charizard'], blue: [9, 'blastoise'], leafgreen: [3, 'venusaur'],
+  green: [3, 'venusaur'], 'blue-japan': [9, 'blastoise'],
   yellow: [25, 'pikachu'], gold: [250, 'ho-oh'], heartgold: [250, 'ho-oh'], silver: [249, 'lugia'], soulsilver: [249, 'lugia'],
   crystal: [245, 'suicune'], ruby: [383, 'groudon'], 'omega-ruby': [383, 'groudon'], sapphire: [382, 'kyogre'],
   'alpha-sapphire': [382, 'kyogre'], emerald: [384, 'rayquaza'], diamond: [483, 'dialga'], pearl: [484, 'palkia'],

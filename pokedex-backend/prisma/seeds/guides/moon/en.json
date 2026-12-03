@@ -404,7 +404,7 @@
       },
       {
         "heading": "Face Lusamine",
-        "text": "Follow the path to Lusamine. She merges with Nihilego and challenges you to a Trainer battle. Prepare for Clefable, Lilligant, Mismagius, Milotic and Bewear. Bring several types of coverage and heal if necessary. Lunala separates Lusamine and Nihilego after your win."
+        "text": "Follow the path past Guzma and confront Lusamine. After fusing with Nihilego, she battles with Lv. 50 Clefable, Lilligant, Mismagius, Milotic and Bewear. Each begins with a boosted stat. Prepare for Clefable’s Moonblast and Milotic’s Recover. Win so Nebby can separate Lusamine from Nihilego."
       },
       {
         "heading": "Catch Lunala and head to the League",
@@ -414,7 +414,9 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
       "https://www.youtube.com/watch?v=QZ1999uoI0A",
-      "https://www.youtube.com/watch?v=xeHDZKBUXjs"
+      "https://www.youtube.com/watch?v=xeHDZKBUXjs",
+      "https://www.youtube.com/watch?v=5uiwnl9KmX0",
+      "https://www.serebii.net/sunmoon/aetherfoundation.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -458,33 +460,35 @@
     "sections": [
       {
         "heading": "The Tapu Guardians",
-        "text": "The four island guardians can be challenged post-game: Tapu Koko on Melemele Island, Tapu Lulu near Seafolk Village on Poni Island, Tapu Bulu in Blush Mountain on Ula'ula Island, and Tapu Fini on Poni Island's coast. Each is a powerful static encounter tied to its island's Z-Crystal theme; bring a full team and expect legendary-tier battles."
+        "text": "The four guardians wait at their ruins after the League: Tapu Koko at Ruins of Conflict on Melemele, Tapu Lele at Ruins of Life on Akala, Tapu Bulu at Ruins of Abundance on Ula’ula and Tapu Fini at Ruins of Hope on Poni. Each is Lv. 60."
       },
       {
-        "heading": "Ultra Wormholes and Ultra Beasts",
-        "text": "Ultra Wormholes scattered across Alola lead to a darkened version of the region where Ultra Beasts roam. In Pokémon Moon, key wormholes yield version-exclusive Ultra Beasts: Pheromosa in Verdant Cavern (Melemele) and Celesteela in the Haina Desert/Malie Garden area, while Nihilego and Guzzlord appear in wormholes on other islands. Poipole also appears as a special gift for finishing the story — it can evolve into Naganadel via trading."
+        "heading": "Looker and the Ultra Beast assignments",
+        "text": "After the League, follow the Enigmatic Card to the Route 8 motel. Meet Looker and Anabel, then visit Aether Paradise for Beast Balls. Complete each assignment and report back for the next: Nihilego, the local Buzzwole or Pheromosa, Xurkitree, the local Kartana or Celesteela, then Guzzlord at Resolution Cave. Moon’s exclusive targets are Pheromosa and Celesteela."
       },
       {
         "heading": "Cosmog via the Alternate World",
-        "text": "After becoming champion, a rift opens at the Altar of the Moone. With Lunala in your party during daytime (Moon's clock is inverted), you can enter the alternate world — a world with reversed day/night where wild encounters differ. There, at the Lake of the Moone, you receive a Cosmog at level 5; it evolves into Cosmoem at level 43 and then into another Lunala, letting you complete your Pokédex."
+        "text": "After the League, bring Lunala to the Altar of the Moone when the in-game clock shows daytime. Pass through the portal into the reverse world and visit the lake across Ula’ula Meadow to receive Cosmog."
       },
       {
-        "heading": "Zygarde and Resolution Cave",
-        "text": "Zygarde Cells are hidden across Alola, with several in Resolution Cave on Poni Meadow — a mandatory story visit that becomes explorable post-game. Collecting enough cells assembles Zygarde, the legendary dragon of order, at its Cube or Complete forms."
+        "heading": "Zygarde and Type: Null",
+        "text": "Get the Zygarde Cube in Heahea City and collect Cells and Cores across Alola. Use the Reassembly Unit at the Route 16 trailer. After the League, visit Gladion at Aether Paradise for Type: Null, which evolves with high friendship."
       },
       {
         "heading": "Fossils and Version Exclusives",
-        "text": "Konikoni City on Ula'ula Island sells fossils — in Pokémon Moon, the Armor Fossil (Shieldon) and Plume Fossil (Archen) are the Moon-exclusive options, which can be revived into Shieldon/Bastiodon and Archen/Archeops at the nearby fossil lab. Remember Moon's other exclusives: Alolan Sandshrew, Petilil, Vullaby, Oranguru, Drampa, and the Ultra Beasts Pheromosa and Celesteela."
+        "text": "In Moon, buy the Armor Fossil and Plume Fossil in Konikoni City on Akala. Take them to the Fossil Restoration Center on Route 8 for Shieldon and Archen. Moon also has Alolan Sandshrew, Petilil, Vullaby, Oranguru and Drampa."
       },
       {
         "heading": "The Battle Tree",
-        "text": "The Battle Tree on Poni Island is Alola's battle frontier: seven progressively harder battle facilities ending in the formidable Battle Tower. Victory earns BP to exchange for rare items, and top rankings can reward a special Pikachu. This is the ultimate test of your post-game team."
+        "text": "Reach the Battle Tree through Poni Gauntlet and defeat either Red or Blue at the entrance. Inside, challenge Singles, Doubles or Multi to earn BP for items."
       }
     ],
     "references": [
       "https://serebii.net/sunmoon/legendary.shtml",
       "https://serebii.net/sunmoon/altworld.shtml",
-      "https://serebii.net/sunmoon/exclusives.shtml"
+      "https://serebii.net/sunmoon/exclusives.shtml",
+      "https://www.youtube.com/watch?v=eU366jDTdkk",
+      "https://www.youtube.com/watch?v=TbYg6j2VpP0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -497,19 +501,19 @@
     "sections": [
       {
         "heading": "How Z-Moves Work",
-        "text": "In Alola, Pokémon use Z-Power instead of Mega Evolution or Zygarde Power. Once per battle, a Pokémon holding a Z-Crystal can transform its move into a Z-Move — devastating damage moves or powerful status effects depending on the crystal's type. Z-Moves are fueled by Z-Power, which builds as you battle. Each signature trial grants its own Z-Crystal (Normalium Z, Waterium Z, Firium Z, Grassium Z, Electrium Z, Ghostium Z, Dragonium Z), and other crystals can be bought or earned across Alola."
+        "text": "Once per battle, use a Z-Ring and a held Z-Crystal to power up a compatible move. Type crystals require a move of the matching type. Species crystals can require a specific Pokémon and move."
       },
       {
         "heading": "Finding More Z-Crystals",
-        "text": "Beyond the seven trial crystals, additional Z-Crystals — including Pikashunium Z, Eeviolite-style crystals for specific Pokémon, and type crystals — are hidden in the world or sold in shops in later islands. Check the Thrifty Megamart's upper floors, the Aether Paradise facilities, and side-quest rewards; the Rotom Dex map often flags points of interest. Each Z-Crystal must be assigned to a compatible Pokémon type to power its Z-Move."
+        "text": "In addition to trial rewards, explore for optional crystals. After the League, defeat the eight Eevee Evolution trainers for Kagetora and then beat Kagetora himself at the Royal Avenue Thrifty Megamart to earn Eevium Z."
       },
       {
         "heading": "Mega Stones in Alola",
-        "text": "Mega Evolution still exists in Sun and Moon through rare Mega Stones — including stones like Gengarite and Lucarionite — which are not common pickups. In the original games they are primarily tied to special events and certain story moments; expect to hunt them through the Battle Tree, Festival Plaza events, or by trading. Treat them as prestige collectibles rather than core progression."
+        "text": "After the League, meet Dexio and Sina on Ancient Poni Path. Defeat Dexio to get the Key Stone and Alakazite, then use BP at the Battle Tree for the stones in its stock. Some stones were originally distributed separately."
       },
       {
         "heading": "NPC Trades",
-        "text": "Alola features NPC trades that exchange version-flavored Pokémon for unique partners — for example, trading certain unevolved Pokémon for evolved counterparts unavailable in the wild. In Moon, note that trades involving version exclusives (like Alolan Sandshrew or Drampa) require you to already own them; check the Rotom Dex and townsfolk dialogue for trade offers as you progress."
+        "text": "The four standard NPC trades are Spearow → Machop at Route 2’s Pokémon Center, Lillipup → Bounsweet at Route 5’s Pokémon Center, Haunter → Alolan Graveler at Tapu Village’s Pokémon Center, and Bewear → Talonflame at Poni Gauntlet. The two traded Haunter and Graveler evolve after their exchange."
       },
       {
         "heading": "Time Reversal Reminder",
@@ -517,13 +521,14 @@
       },
       {
         "heading": "Poké Ride Recap",
-        "text": "Your Ride Pager mounts unlock progressively: Tauros Charge (smash rocks) from Hala, Lapras Paddle (surf) from Lana's trial, Charizard Glide (fly) from Kiawe, Stoutland Search (sniff items) from Mallow's ranch, Mudsdale Gallop (rocky terrain) from Hapu's side quest, and Sharpedo Jet (fast surf/smash) from Grimsley on Route 15. Mantine Surf between islands is exclusive to Pokémon Ultra Sun and Ultra Moon — in Sun/Moon you travel by ferry and Charizard Glide."
+        "text": "Use Tauros Charge to smash ground rocks, Stoutland Search to find hidden items, Lapras Paddle to cross water, Charizard Glide to fly to registered destinations, Mudsdale Gallop on rocky terrain, Sharpedo Jet to smash rocks in water, and Machamp Shove to push heavy blocks."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
       "https://www.serebii.net/sunmoon/exclusives.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Mantine_Surf"
+      "https://bulbapedia.bulbagarden.net/wiki/Mantine_Surf",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Sun_and_Moon"
     ],
     "verifiedOn": "2026-12-02"
   }

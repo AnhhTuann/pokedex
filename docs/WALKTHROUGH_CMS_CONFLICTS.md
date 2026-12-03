@@ -87,3 +87,57 @@ Snapshot hoàn chỉnh của 795 hàng CMS ứng dụng ở đầu và cuối đ
 Toàn bộ 12 bài xung đột vẫn nguyên vẹn. Sáu bản dịch mới cho vi 12–13 được lưu trong `finalization/{gold,silver,crystal}-vi-12-13-editorial/draft.json`. Ba dry-run cho đúng sáu xung đột và 0 đề xuất được phép ghi. Các lỗi nội dung Johto 2–11 đã được sửa vi/en qua reviewed update; các ví dụ lỗi cũ ở trên được giữ để truy vết.
 
 Sword cần duyệt tám thay đổi vị trí. Thứ tự đề xuất ở cả hai ngôn ngữ là Bea 9→6, Opal 6→7, Gordie 7→8 và Piers 8→9. Hồ sơ `finalization/sword-gym-order-proposal-after-review.json` giữ từng ID, tựa chương, SHA gốc và SHA hiện tại. Thứ tự đã lưu chưa đổi. [Trận Gym Sword](https://www.serebii.net/swordshield/gyms.shtml)
+
+## Kiểm lại ngày 2026-12-03
+
+Sáu đề xuất vẫn chọn Gold 249/254, Silver 547/549, Crystal 156/159 làm bài chính. Giữ ID và dữ liệu của sáu bài đồng vị trí. Sau khi duyệt bản dịch đối chiếu với en, đề xuất ưu tiên bài chính trong bộ chọn và giữ truy cập tới bài đồng vị trí qua URL theo ID. Cần quyết định cách hiển thị bài đồng vị trí trước khi thay đổi giao diện hoặc vị trí. Hồ sơ `resume-20261203/johto-editorial-proposals.json` lưu ID, SHA bài chính, SHA bài còn lại và SHA bản en dùng đối chiếu.
+
+Hoán vị Sword đã thử trong giao dịch có savepoint trên preview. Trước khi thử, tám ID, tựa, vị trí và SHA nội dung khớp đề xuất. Trong giao dịch, Bea → Opal → Gordie → Piers xuất hiện ở vị trí 6–9 vi/en và nội dung từng ID giữ nguyên. Sau khi trả lại savepoint, cả tám hàng được đối chiếu lại với bản chụp trước thử. Hồ sơ `resume-20261203/sword-reorder-trial.json` ghi kết quả. Việc áp dụng bền vững trên preview chờ duyệt biên tập.
+
+## Bảng quyết định dành cho chủ dự án
+
+| Phạm vi | Bài vi chính ↔ en | Bài vi lưu trữ | Quyết định cần duyệt |
+| --- | --- | --- | --- |
+| Gold 12 | 249 ↔ 250 | 251 | Duyệt bản vi theo bản en và cách mở bài lưu trữ |
+| Gold 13 | 254 ↔ 252 | 253 | Duyệt bản vi theo bản en và cách mở bài lưu trữ |
+| Silver 12 | 547 ↔ 546 | 545 | Duyệt bản vi theo bản en và cách mở bài lưu trữ |
+| Silver 13 | 549 ↔ 548 | 550 | Duyệt bản vi theo bản en và cách mở bài lưu trữ |
+| Crystal 12 | 156 ↔ 157 | 155 | Duyệt bản vi theo bản en và cách mở bài lưu trữ |
+| Crystal 13 | 159 ↔ 158 | 160 | Duyệt bản vi theo bản en và cách mở bài lưu trữ |
+| Sword vi/en 6–9 | 937/953 → 934/950 → 935/951 → 936/952 | | Duyệt hoán vị trên preview |
+
+### Bản gốc Johto
+
+| Phạm vi | ID | Tiêu đề gốc | Nội dung gốc | SHA-256 HTML |
+| --- | ---: | --- | --- | --- |
+| Gold 12 | 249 | Phần 12: Hành trình Kanto & Trận quyết chiến Red trên đỉnh Mt. Silver | Vé tàu, Gym Kanto và đội Red, sáu ảnh | `0c3323ff57dc7d5ee681d2931c42518e928342f9eaa4430b04a876674fa4c506` |
+| Gold 12 | 251 | Phần 12: Hành trình khám phá Kanto & Trận quyết chiến đỉnh cao với Red tại Mt. Silver | Hướng dẫn Gym Kanto và bảng khắc chế Red, mười ảnh | `4858f2bf05d2a5020e88e6810d4f18f02853029a86c2165e56d4bcf19451cedf` |
+| Gold 13 | 254 | Phần 13: Toàn tập HMs, Vật phẩm Nhiệm vụ & Trao đổi NPC bản Gold | Ba mục về HM, vật phẩm nhiệm vụ và trao đổi NPC, mười hai ảnh | `9ab42482a9ca26787fbca4ba45c27dcce118560819d7409ae41e94f8c7b2dfc0` |
+| Gold 13 | 253 | Phần 13: Toàn tập HMs, Vật phẩm Nhiệm vụ & Trao đổi Pokémon Johto | Hai mục về HM, vật phẩm và trao đổi NPC bằng văn bản | `b9288ee2ff42f7f35c3284b21200c083196614953742f5b028f7a5ac3eecffe9` |
+| Silver 12 | 547 | Phần 12: Hành trình Kanto & Trận quyết chiến Red trên đỉnh Mt. Silver | Vé tàu, Gym Kanto và đội Red, sáu ảnh | `0c3323ff57dc7d5ee681d2931c42518e928342f9eaa4430b04a876674fa4c506` |
+| Silver 12 | 545 | Phần 12: Hành trình khám phá Kanto & Trận quyết chiến đỉnh cao với Red tại Mt. Silver | Hướng dẫn Gym Kanto và bảng khắc chế Red, mười ảnh | `4858f2bf05d2a5020e88e6810d4f18f02853029a86c2165e56d4bcf19451cedf` |
+| Silver 13 | 549 | Phần 13: Toàn tập HMs, Vật phẩm Nhiệm vụ & Trao đổi NPC bản Silver | Ba mục về HM, vật phẩm nhiệm vụ và trao đổi NPC, mười hai ảnh | `501586284e4eb887ba182dca8babb3a1bdf0e1f5641cd57e2aa7d76aedd95e3c` |
+| Silver 13 | 550 | Phần 13: Toàn tập HMs, Vật phẩm Nhiệm vụ & Trao đổi Pokémon Johto | Hai mục về HM, vật phẩm và trao đổi NPC bằng văn bản | `b9288ee2ff42f7f35c3284b21200c083196614953742f5b028f7a5ac3eecffe9` |
+| Crystal 12 | 156 | Phần 12: Hành trình Kanto & Trận quyết chiến Red trên đỉnh Mt. Silver | Vé tàu, Gym Kanto và đội Red, sáu ảnh | `0c3323ff57dc7d5ee681d2931c42518e928342f9eaa4430b04a876674fa4c506` |
+| Crystal 12 | 155 | Phần 12: Hành trình khám phá Kanto & Trận quyết chiến đỉnh cao với Red tại Mt. Silver | Hướng dẫn Gym Kanto và bảng khắc chế Red, mười ảnh | `4858f2bf05d2a5020e88e6810d4f18f02853029a86c2165e56d4bcf19451cedf` |
+| Crystal 13 | 159 | Phần 13: Toàn tập HMs, Vật phẩm Nhiệm vụ & Trao đổi NPC bản Crystal | Ba mục về HM, vật phẩm nhiệm vụ và trao đổi NPC, mười hai ảnh | `40e8bd1f8145f970d5103625bd22c5192f64729dd52199d9a85490427d2dc4e0` |
+| Crystal 13 | 160 | Phần 13: Toàn tập HMs, Vật phẩm Nhiệm vụ & Trao đổi Pokémon Johto | Hai mục về HM, vật phẩm và trao đổi NPC bằng văn bản | `b9288ee2ff42f7f35c3284b21200c083196614953742f5b028f7a5ac3eecffe9` |
+
+Ưu tiên các bài chính vì cấu trúc và số ảnh tương ứng với bài en gốc. Duyệt bản vi mới theo bản en hiện hành, đặc biệt tên phiên bản và danh sách trao đổi Crystal ở chương 13. Giữ bài phụ tại khóa hiện tại và đề xuất giữ đường truy cập theo ID. Cách này giữ ánh xạ song ngữ của bảng mà không tạo thêm một vị trí chương độc lập.
+
+Sau phê duyệt, chụp toàn bộ 12 bài vi và sáu bài en trong giao dịch đọc trên preview. Xác minh ID, game, ngôn ngữ, vị trí, tiêu đề và SHA trước khi thử ánh xạ hiển thị. Thử bằng fixture hoặc giao dịch có savepoint. Nếu cần sửa bài chính, lưu HTML và metadata gốc riêng và yêu cầu một plan theo ID cho vị trí trùng, vì importer thông thường chặn khóa trùng. Để hoàn tác, gỡ ánh xạ ưu tiên và phục hồi bản chụp bài chính nếu từng áp dụng bản dịch, có kiểm SHA trạng thái sau khi ghi. Kiểm lại cả 12 SHA gốc.
+
+### Thứ tự Sword
+
+| Chương | Vị trí hiện tại → đề xuất | ID preview vi / en |
+| --- | --- | --- |
+| Bea và Huy hiệu Đấu | 9 → 6 | 937 / 953 |
+| Opal và Huy hiệu Tiên | 6 → 7 | 934 / 950 |
+| Gordie và Huy hiệu Đá | 7 → 8 | 935 / 951 |
+| Piers và Huy hiệu Bóng tối | 8 → 9 | 936 / 952 |
+
+Bea ở Stow-on-Side trước Opal ở Ballonlea. Sau đó đến Gordie tại Circhester rồi Piers tại Spikemuth. Tám ID chỉ thuộc preview. Lượt kiểm này xác nhận vị trí và SHA vẫn khớp đề xuất trước lần thử. Hồ sơ `resume-20261203/sword-reorder-trial.json` đối chiếu thứ tự thử, hash nội dung và bản chụp đã khôi phục qua savepoint. Khi được duyệt, dùng phép hoán vị ngược theo tám ID và kiểm lại toàn hàng để hoàn tác. [Các Gym Sword và Shield](https://www.serebii.net/swordshield/gyms.shtml)
+
+## Tái xác nhận hồ sơ ở lượt audit theo rủi ro
+
+Đối chiếu bản xuất CMS chỉ đọc và snapshot preview với hồ sơ đã duyệt để chuẩn bị quyết định. Cả 12 bài Johto khớp toàn hàng. Tám bài Sword khớp ID, tiêu đề, thứ tự hiện tại và SHA. Giữ nguyên đề xuất và bằng chứng savepoint trong bảng trên. Sáu khóa Johto không có seed gồm `gold/vi/12`, `gold/vi/13`, `silver/vi/12`, `silver/vi/13`, `crystal/vi/12` và `crystal/vi/13`. Mỗi khóa có hai hàng CMS và hai hàng preview. Tám vị trí Sword có seed và đã đồng bộ, nhưng vẫn chờ phê duyệt hoán vị.

@@ -170,7 +170,7 @@
     "references": [
       "https://www.thonky.com/pokemon-black-2-white-2/nimbasa-gym-elesa",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_2_and_White_2",
-      "https://www.thonky.com/pokemon-black-2-white-2/desert-resort"
+      "https://www.thonky.com/pokemon-black-2-white-2/journey-to-nimbasa"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -309,7 +309,7 @@
     ],
     "references": [
       "https://www.thonky.com/pokemon-black-2-white-2/humilau-gym-marlon",
-      "https://www.thonky.com/pokemon-black-2-white-2/marine-tube",
+      "https://www.thonky.com/pokemon-black-2-white-2/humilau-city",
       "https://www.thonky.com/pokemon-black-2-white-2/seaside-cave"
     ],
     "verifiedOn": "2026-12-02"
@@ -349,34 +349,40 @@
     "gameVersion": "white-2",
     "language": "vi",
     "order": 11,
-    "chapterTitle": "Trận chiến Giant Chasm — thức tỉnh Black Kyurem",
-    "description": "Vào Giant Chasm qua Route 22, đối đầu Colress và Black Kyurem hợp thể, nhận DNA Splicers, và học cách hợp thể Kyurem với Zekrom tạo Black Kyurem riêng.",
+    "chapterTitle": "Giant Chasm: White Kyurem và Ghetsis",
+    "description": "Lên Plasma Frigate ở Giant Chasm, hạ White Kyurem và Ghetsis, rồi đi Route 23 đến Victory Road.",
     "sections": [
       {
-        "heading": "Lối vào Giant Chasm",
-        "text": "Từ Humilau City, đi Route 22 đến góc tây bắc nơi lối vào Giant Chasm chờ đợi. Chasm là hẻm núi khổng lồ nơi sức mạnh Kyurem tập trung — không khí nứt nổ năng lượng, và vách đá cho thấy dạng đóng băng của Kyurem. Đây là cao trào cốt truyện Black 2/White 2."
+        "heading": "Trở lại Giant Chasm",
+        "text": "Sau khi Plasma Frigate rời Route 21, quay lại qua Humilau City và Route 22. Vào Giant Chasm, đi tiếp đến khu rừng trong hố sâu rồi lên Plasma Frigate."
       },
       {
-        "heading": "Bên trong Chasm",
-        "text": "Giant Chasm là địa ngục nhiều tầng đầy Pokémon hoang mạnh và tàn dư Team Plasma. Đẩy sâu qua các tầng để đến buồng trong cùng nơi màn đối đầu cuối cùng chờ. Bố cục chasm buộc bạn qua vài trận đánh trước khi đến trung tâm cơ sở."
+        "heading": "Plasma Frigate và Colress",
+        "text": "Ở lượt này trong White 2, theo các ống và gạt công tắc đỏ để đến các ô dịch chuyển. Đi qua các phòng dịch chuyển để bật bốn công tắc của màng chắn. Qua màng chắn đã mở tới khu chỉ huy, rồi dùng ô dịch chuyển tới Colress."
       },
       {
-        "heading": "Colress và Black Kyurem",
-        "text": "Sâu trong chasm, bạn đối đầu Colress — nhà khoa học đã quan sát Kyurem — rồi đến chính Black Kyurem hợp thể, con rồng cấp 70 kết hợp sức mạnh Kyurem và Zekrom. Đây là trận cốt truyện mạnh nhất game; mang đội tốt nhất với độ phủ Rồng, Băng và Đấu. Sau khi đánh bại, Colress đưa bạn DNA Splicers cần thiết để tự hợp thể Kyurem."
+        "heading": "White Kyurem cấp 55",
+        "text": "Sau khi thắng Colress, trở lại khu chỉ huy và bước lên ô dịch chuyển còn lại. Vượt qua Shadow Triad, rời tàu rồi vào hang phía bắc khu rừng. N đến cùng Reshiram. Ghetsis hợp thể Kyurem với Pokémon của N. Đánh bại White Kyurem cấp 55 bằng đòn Giác đấu, Đá, Thép hoặc Rồng. Bạn không thể dùng Poké Ball ở trận này."
       },
       {
-        "heading": "Hợp thể Black Kyurem",
-        "text": "Với DNA Splicers, bạn có thể hợp thể Kyurem của mình với Zekrom tạo Black Kyurem — dạng hợp thể phù hợp phiên bản White 2. Ở Black 2, hợp thể với Reshiram tạo White Kyurem. Để hợp thể, có Kyurem trong đội (không cầm vật phẩm) và dùng DNA Splicers từ túi đồ. Zekrom là độc quyền Black 2, nhưng người chơi White 2 có thể nhận nó qua Pokémon Dream Radar hoặc trao đổi từ chủ Black 2."
+        "heading": "Ghetsis",
+        "text": "Sau khi hai Pokémon tách ra, Ghetsis thách đấu. Ở chế độ Normal, ông dùng Cofagrigus, Seismitoad, Eelektross, Drapion và Toxicroak cấp 50, cùng Hydreigon cấp 52 cầm Life Orb. Đòn hệ Cỏ rất hiệu quả với Seismitoad còn Eelektross có Levitate."
       },
       {
-        "heading": "Sau Chasm",
-        "text": "Với Kyurem đã chắc và Black Kyurem đã tạo, cốt truyện gần hoàn tất. Quay lại qua Route 22 đến Route 23, rồi Victory Road — địa ngục cuối trước Pokémon League. Đội của bạn giờ khoảng cấp 45–50, sẵn sàng cho Elite Four và Champion."
+        "heading": "Đi tiếp đến Victory Road",
+        "text": "Sau khi hạ Ghetsis, quay qua khu rừng và ra lối dẫn đến Route 23. Trong hậu truyện, bạn có thể bắt Kyurem thường và lấy DNA Splicers sau khi bắt Reshiram ở Dragonspiral Tower."
       }
     ],
     "references": [
       "https://www.thonky.com/pokemon-black-2-white-2/giant-chasm",
       "https://www.thonky.com/pokemon-black-2-white-2/giant-chasm-2",
-      "https://bulbapedia.bulbagarden.net/wiki/Kyurem"
+      "https://bulbapedia.bulbagarden.net/wiki/Kyurem",
+      "https://www.youtube.com/watch?v=RM9Ov1AAx2U",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2/Part_14",
+      "https://www.youtube.com/watch?v=pQZx9E1rOtA",
+      "https://www.youtube.com/watch?v=tPCmIMe2IEA",
+      "https://bulbapedia.bulbagarden.net/wiki/Plasma_Frigate",
+      "https://www.serebii.net/pokearth/unova/plasmafrigate.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -549,11 +555,11 @@
     "sections": [
       {
         "heading": "Reshiram — rồng mascot của White 2",
-        "text": "Reshiram là hệ Rồng/Lửa, mascot của Pokémon White 2 và độc quyền phiên bản này. Nó có thể gặp trong nội dung hậu game — vị trí chính xác thay đổi nhưng có thể nhận mà không cần trao đổi. Reshiram có dạng Truth Drive và học chiêu mạnh như Blue Flare và Fusion Bolt."
+        "text": "Sau Hall of Fame, theo Zoroark từ Victory Road tới N’s Castle. Thắng N để nhận Light Stone rồi đưa lên đỉnh Dragonspiral Tower. Bắt Reshiram cấp 70. Sau đó trở lại Giant Chasm để gặp Kyurem và lấy DNA Splicers."
       },
       {
         "heading": "Zekrom — Eon còn lại",
-        "text": "Zekrom là hệ Rồng/Điện, mascot của Pokémon Black 2 và thường không có trong White 2. Tuy nhiên người chơi White 2 có thể nhận nó qua Pokémon Dream Radar (có thể tạo Pokémon sự kiện gồm cả độc quyền phiên bản) hoặc trao đổi từ chủ Black 2. Zekrom cần để hợp thể với Kyurem tạo Black Kyurem trong White 2."
+        "text": "Zekrom là rồng cốt truyện độc quyền Black 2. Trong White 2, nhận Zekrom qua trao đổi với bản tương thích nếu muốn hợp thể thành Black Kyurem."
       },
       {
         "heading": "Forces of Nature",
@@ -561,21 +567,23 @@
       },
       {
         "heading": "Regis và Lake Trio",
-        "text": "Regis (Regirock, Regice, Registeel) có thể nhận trong nội dung hậu game qua chìa khóa và khu vực mở khóa. White 2 bắt đầu với Iceberg Key cho Regice; Steel Head Key của Registeel đến từ việc bắt Regirock trong Underground Ruins. Lake Trio (Uxie, Mesprit, Azelf) cũng có trong khu vực hậu game — hãy khám phá kỹ các thành phố mới mở."
+        "text": "Sau cốt truyện, đi qua Clay Tunnel và bắt Regirock ở Underground Ruins để mở Iceberg Key cho Regice. Nhận Iron Key từ Black 2 qua Unova Link để gặp Registeel. Mang đủ ba Regis đến Twist Mountain để gặp Regigigas. Với bộ ba hồ, đến Cave of Being trên Route 20 trước, rồi tìm Uxie tại Nacrene Museum, Mesprit trên Celestial Tower và Azelf trên Route 23."
       },
       {
         "heading": "Các tìm thấy hiếm khác",
-        "text": "Các trận gặp hiếm khác gồm: Cobalion, Terrakion và Virizion (Swords of Justice) trong khu vực hậu game; Shaymin qua sự kiện; Victini qua phát hành đặc biệt; và nhiều Pokémon độc quyền phiên bản như Rufflet/Braviary (White 2) so với Vullaby/Mandibuzz (Black 2), Petilil/Lilligant so với Cottonee/Whimsicott, và nhánh Solosis so với nhánh Gothita."
+        "text": "Cobalion trên Route 13, Virizion trên Route 11 và Terrakion trên Route 22 xuất hiện ở cấp 45 trong cốt truyện. Sau cốt truyện, đuổi theo Latias ở Dreamyard trong White 2; Black 2 có Latios."
       },
       {
         "heading": "Mẹo săn shiny",
-        "text": "White 2 có vài shiny đảm bảo: Dratini từ Benga trong White Treehollow và các con khác qua sự kiện đặc biệt. Để săn shiny thường, dùng phương pháp soft-reset trên trận gặp cố định hoặc phương pháp chain. Poké Radar không có trong Gen 5, nên câu cá dây chuyền hoặc săn theo Pokédex là cách chính."
+        "text": "Sau khi thắng Benga ở White Treehollow, gặp cậu tại nhà Alder để nhận Dratini Shiny. Nhìn thấy các loài yêu cầu trong Pokédex Unova, xin Permit từ Giáo sư Juniper rồi bay từ Mistralton đến Nature Preserve để gặp Haxorus Shiny cố định."
       }
     ],
     "references": [
       "https://pokemondb.net/black-white-2/exclusive",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions_2",
-      "https://www.thonky.com/pokemon-black-2-white-2/shiny-charm"
+      "https://www.thonky.com/pokemon-black-2-white-2/shiny-charm",
+      "https://www.youtube.com/watch?v=ni-zWczWjos",
+      "https://www.youtube.com/watch?v=e79OAGBDBYE"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -584,11 +592,11 @@
     "language": "vi",
     "order": 17,
     "chapterTitle": "Hướng dẫn giao dịch với NPC",
-    "description": "Danh sách đầy đủ giao dịch trong game ở White 2 — bảy giao dịch có ở cả hai phiên bản cùng giao dịch độc quyền phiên bản cho Cottonee/Petilil và Pokémon hiếm khác.",
+    "description": "Các giao dịch NPC trong White 2, gồm giao dịch theo phiên bản ở Route 4, hai lần đổi với Diana và nhiệm vụ Dropped Item.",
     "sections": [
       {
         "heading": "Route 4 — giao dịch độc quyền phiên bản",
-        "text": "Trên Route 4 ở riêng White 2, một trainer trong tàn tích nhà lớn sẽ đổi cho bạn Cottonee tên Fluffee lấy Petilil. Fluffee có khả năng Prankster — độc quyền Black 2 với Hidden Ability. Ở Black 2, giao dịch ngược lại: bạn đưa Cottonee và nhận Petilil."
+        "text": "Tại Route 4, đưa Petilil để nhận Cottonee. Trong Black 2, giao dịch này đi theo chiều ngược lại."
       },
       {
         "heading": "Route 7 — Gigalith lấy Emolga",
@@ -607,18 +615,22 @@
         "text": "Trong ngôi nhà cực tây nam ở Accumula Town (khu vực hậu game), Lass Diana đề nghị hai giao dịch: đầu tiên Ambipom tên Ambidexter (cấp 40) lấy Excadrill, rồi sau khi đánh bại cô ấy một Alakazam tên Beardy (cấp 40) lấy Hippowdon. Cả hai là giao dịch độc quyền hậu game."
       },
       {
-        "heading": "Giao dịch nhiệm vụ FunFest",
-        "text": "Ở Nimbasa City, Yancy và Curtis đề nghị giao dịch đặc biệt trong các nhiệm vụ FunFest — chúng nhận mọi Pokémon và rẽ nhánh theo giới tính người chơi. Đây là sự kiện giới hạn thời gian và có thể không có ở mọi khu vực."
+        "heading": "Yancy và Curtis: Trader hàng ngày",
+        "text": "Nhặt Dropped Item ở Nimbasa City rồi nghe các cuộc gọi tại những điểm kích hoạt cho đến khi có thể trả món đồ tại vòng đu quay. Tiếp tục gọi chủ nhân qua Xtransceiver. Sau khi qua giải đấu, gọi lại sau khi sang ngày mới để hẹn đổi tại vòng đu quay. Nhân vật nam gặp Yancy, nhân vật nữ gặp Curtis. Họ đổi một Pokémon có Hidden Ability theo danh sách luân phiên lấy bất kỳ Pokémon đủ điều kiện nào, mỗi ngày một lần."
       },
       {
         "heading": "Mẹo giao dịch",
-        "text": "Hầu hết giao dịch trong game là một lần duy nhất — hãy chọn kỹ Pokémon đưa đi. Pokémon được đổi không thể trao đổi lại và có OT/Nature cố định. Một số giao dịch cho Pokémon có Hidden Ability (như Prankster của Fluffee). Luôn kiểm tra cấp và bộ chiêu trước khi quyết định — một giao dịch sai thời điểm có thể làm mất thành viên quý trong đội."
+        "text": "Hầu hết giao dịch NPC ở trên chỉ thực hiện một lần. Kiểm cấp, ability và vật phẩm Pokémon nhận được trước khi đổi, nhất là khi định đưa một thành viên trong đội."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_2_and_White_2",
       "https://www.serebii.net/black2white2/ingametrade.shtml",
-      "https://pokejungle.net/pokemon-black-2-white-2/version-differences/"
+      "https://pokejungle.net/pokemon-black-2-white-2/version-differences/",
+      "https://www.youtube.com/watch?v=sx5xk0L8ETQ",
+      "https://www.serebii.net/black2white2/droppeditem.shtml",
+      "https://github.com/fuddlesworth/pokebw2/tree/main/res/field/trades",
+      "https://www.youtube.com/watch?v=WJNv6unS1yQ"
     ],
     "verifiedOn": "2026-12-02"
   }

@@ -37,7 +37,7 @@
     "sections": [
       {
         "heading": "Lễ hội tại Kitakami Hall",
-        "text": "Theo Kieran đến Festival of Masks tại Kitakami Hall. Thử phần mở đầu của Ogre Oustin’, rồi đi kiểm tra cùng Carmine. Yêu tinh đánh rơi mặt nạ. Mang mặt nạ tới ông của Carmine và nghe ông kể chuyện trước khi tiếp tục bài chụp ảnh. Trước khi đi lễ hội, thắng Carmine gần nhà kho mặt nạ. Ogre Oustin’ cho Exp. Charm sau lượt chơi đầu."
+        "text": "Trước lễ hội, đấu Carmine cạnh nhà kho mặt nạ. Theo Kieran đến Festival of Masks ở Kitakami Hall và thử Ogre Oustin’ để nhận Exp. Charm. Nói chuyện với Carmine khi yêu tinh đánh rơi mặt nạ, rồi đưa mặt nạ cho ông Yukito vào ngày hôm sau."
       },
       {
         "heading": "Mục tiêu chính",
@@ -45,7 +45,7 @@
       },
       {
         "heading": "Loyalty Plaza và đền thờ",
-        "text": "Về làng và theo mục tiêu tới Loyalty Plaza. Sau khi Loyal Three thức tỉnh, tới Kitakami Hall để tìm hiểu các mặt nạ còn lại đã đi đâu. Mang Crystal Cluster tới nhà Carmine trước, rồi thắng Kieran tại quảng trường để lấy lại Teal Mask."
+        "text": "Mang Crystal Cluster về cho ông Yukito ở nhà Carmine. Kieran đã lấy Teal Mask. Hãy đến Loyalty Plaza và thắng Kieran để lấy lại mặt nạ. Loyal Three thức tỉnh sau trận đấu. Theo chúng đến Kitakami Hall để tìm hiểu chuyện gì đã xảy ra với các mặt nạ còn lại."
       }
     ],
     "references": [
@@ -53,7 +53,10 @@
       "https://www.pokemon.com/us/pokedex/1017",
       "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
       "https://www.youtube.com/watch?v=vusyxAqEPqo",
-      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/"
+      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Teal_Mask",
+      "https://www.youtube.com/watch?v=_CW_CdefyJk",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-teal-mask/"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -70,7 +73,7 @@
       },
       {
         "heading": "Mục tiêu chính",
-        "text": "Theo Ogerpon tới Dreaded Den và thắng Kieran. Ogerpon dùng cả bốn mặt nạ trong trận tiếp theo. Chuẩn bị đối phó hệ Fire, Water và Rock bên cạnh hệ Grass, rồi bắt Ogerpon khi trò chơi nhắc.",
+        "text": "Sau khi thu hồi đủ ba mặt nạ, quay lại Mossui Town gặp Kieran và dân làng. Hộ tống Ogerpon về Dreaded Den rồi thắng Kieran. Ogerpon dùng cả bốn mặt nạ trong trận tiếp theo. Chuẩn bị đối phó hệ Lửa, Nước và Đá bên cạnh hệ Cỏ, rồi bắt Ogerpon khi trò chơi nhắc.",
         "entities": [
           {
             "kind": "pokemon",
@@ -84,6 +87,14 @@
       {
         "heading": "Trận cuối và Pokédex Kitakami",
         "text": "Hoàn thành các sự kiện còn lại ở làng, gồm trận kết với Carmine. Sau đó có thể quay lại các địa điểm của Loyal Three để bắt chúng, chơi lại Ogre Oustin’ hoặc tìm nhiệm vụ chụp ảnh của Perrin. Việc bắt Loyal Three tách biệt với các trận cốt truyện. Đưa Ogerpon vào đội khi đấu Carmine ở Loyalty Plaza. Khi hoàn thiện Pokédex Kitakami, Scarlet có Gligar và Cramorant, còn Violet có Aipom và Morpeko. Hãy trao đổi để lấy Pokémon của phiên bản kia khi cần."
+      },
+      {
+        "heading": "Perrin và Bloodmoon Ursaluna",
+        "text": "Đăng ký 150 loài trong Pokédex Kitakami rồi gặp Perrin ở Mossui Town. Theo cô đến Timeless Woods, chụp ảnh mười Pokémon trong buổi khảo sát ban đêm, rồi hạ và bắt Bloodmoon Ursaluna khi trò chơi nhắc."
+      },
+      {
+        "heading": "Kitakami Ogre Clan",
+        "text": "Hỏi Muramasa gần lối vào Kitakami Hall để lấy manh mối. Đánh bại bảy huấn luyện viên đeo mặt nạ quanh Kitakami theo thứ tự tùy ý rồi quay lại nhận thưởng. Muramasa tiết lộ mình là người thứ tám. Thắng ông để nhận Ability Patch."
       }
     ],
     "references": [
@@ -92,7 +103,12 @@
       "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
       "https://www.youtube.com/watch?v=vusyxAqEPqo",
       "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/",
-      "https://bulbapedia.bulbagarden.net/wiki/Game-exclusive_Pokemon"
+      "https://bulbapedia.bulbagarden.net/wiki/Game-exclusive_Pokemon",
+      "https://www.youtube.com/watch?v=vyx6fj50ytU",
+      "https://www.youtube.com/watch?v=5grmeS0_wyQ",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Teal_Mask",
+      "https://www.youtube.com/watch?v=_CW_CdefyJk",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-teal-mask/"
     ],
     "verifiedOn": "2026-12-02"
   }

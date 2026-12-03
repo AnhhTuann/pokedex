@@ -1,5 +1,5 @@
 const baseGames = new Set([
-  'red', 'blue', 'yellow',
+  'red', 'blue', 'green', 'blue-japan', 'yellow',
   'gold', 'silver', 'crystal',
   'ruby', 'sapphire', 'emerald', 'firered', 'leafgreen',
   'diamond', 'pearl', 'platinum', 'heartgold', 'soulsilver',
@@ -24,5 +24,6 @@ export function isWalkthroughScope(scope: string): boolean {
 }
 
 export function walkthroughVersions(scope: string): readonly string[] {
+  if (scope === 'green') return ['green-japan'];
   return walkthroughDlcScopes.find(dlc => dlc.name === scope)?.parentGames ?? [scope];
 }

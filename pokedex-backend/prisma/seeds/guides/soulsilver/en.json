@@ -43,7 +43,7 @@
       },
       {
         "heading": "3. Visit Mr. Pokémon",
-        "text": "Stop at the first house on Route 30 for the Apricorn Box. Continue north on the eastern path past the trainers blocking the western fork. At Mr. Pokémon’s house, receive the Mystery Egg and get the Pokédex from Oak. Elm calls as you leave. Return south to Cherrygrove, heal, and prepare for a battle before taking the westward route home."
+        "text": "Stop at the first house on Route 30 for the Apricorn Box. Continue north on the eastern path past the trainers blocking the western fork. At Mr. Pokémon’s house, receive the Mystery Egg and get the Pokédex from Oak. Elm calls as you leave. Return south to Cherrygrove, heal, and prepare for a battle before leaving Cherrygrove east on Route 29 toward New Bark Town."
       },
       {
         "heading": "4. Beat your rival and deliver the Egg",
@@ -816,11 +816,11 @@
       },
       {
         "heading": "2. Follow the beasts",
-        "text": "After Burned Tower, track roaming Raikou and Entei Lv. 40 on the Pokégear map. Walk across a nearby route boundary and check their position again; Fly usually relocates them. For Suicune, visit northern Cianwood, Route 42 outside Mt. Mortar, Vermilion, and Route 14 in that order, then fight it at Lv. 40 by Bill’s house on Route 25 after Misty returns to her Gym. Suicune waits at the final location rather than roaming randomly."
+        "text": "After Burned Tower, track roaming Raikou and Entei Lv. 40 on the Pokégear map. Walk across a nearby route boundary and check their position again; Fly usually relocates them. For Suicune, visit northern Cianwood, Route 42 outside Mt. Mortar, Vermilion, and Route 14 in that order, then fight it at Lv. 40 by Bill’s house on Route 25 after Misty returns to her Gym. Suicune waits at the final location rather than roaming randomly. If you defeat or flee from Suicune on Route 25, enter the Hall of Fame again to find it in the basement of Burned Tower."
       },
       {
         "heading": "3. Search Kanto",
-        "text": "After collecting Copycat’s Lost Item from the Fan Club and meeting Steven outside, track your version’s Eon Pokémon in Kanto. With all badges, search Seafoam Islands for Articuno, the Power Plant exterior for Zapdos and Mt. Silver for Moltres, all Lv. 50. Use Surf and the field moves required by the cave to reach Mewtwo Lv. 70 in Cerulean Cave after all 16 badges."
+        "text": "After picking up Copycat’s Lost Item at the Fan Club, meet Steven outside to start your version’s Kanto roamer. Reach Articuno Lv. 50 in Seafoam Islands with Surf and Strength. After all 16 badges, look for Zapdos Lv. 50 outside the Power Plant. For Moltres Lv. 50 in Mt. Silver, bring Surf, Waterfall and Rock Climb. Once all 16 badges open Cerulean Cave, bring Surf, Rock Smash and Rock Climb for Mewtwo Lv. 70. Flash helps you see the route."
       },
       {
         "heading": "4. Visit Embedded Tower",
@@ -863,7 +863,10 @@
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_29",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_30",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_HeartGold_and_SoulSilver/Part_31",
-      "https://www.serebii.net/heartgoldsoulsilver/legends.shtml"
+      "https://www.serebii.net/heartgoldsoulsilver/legends.shtml",
+      "https://www.youtube.com/watch?v=yXceXevPfA0",
+      "https://www.smogon.com/ingame/guides/capturing_hgss_legendaries",
+      "https://bulbapedia.bulbagarden.net/wiki/Burned_Tower"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -888,7 +891,7 @@
       },
       {
         "heading": "3. Spend points and prepare rematches",
-        "text": "Exchange BP at the Frontier for items or TMs. Prepare one consistent primary attacker, one backup that handles its counters and one Pokémon that can take a hit. The Gym leaders’ rematches use the Pokégear: meet each leader outside their Gym to get a number, call during their availability, and go to Saffron’s Fighting Dojo for the match. For the upgraded Elite Four, earn all 16 badges before returning to Indigo Plateau."
+        "text": "Exchange BP at the Frontier for items or TMs. Prepare one consistent primary attacker, one backup that handles its counters and one Pokémon that can take a hit. The Gym leaders’ rematches use the Pokégear: meet each leader outside their Gym to get a number, collect all 16 badges, call during the leader’s rematch time window, and go to Saffron’s Fighting Dojo for the match. For the upgraded Elite Four, earn all 16 badges before returning to Indigo Plateau."
       },
       {
         "heading": "4. Choose a lighter activity",

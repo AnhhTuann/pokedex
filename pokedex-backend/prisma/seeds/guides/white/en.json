@@ -323,29 +323,32 @@
     "sections": [
       {
         "heading": "Route 10 and badge gates",
-        "text": "Route 10 is the final road to the Pokémon League, ending at a series of Badge Check Gates that verify your eight badges. Clear the local trainers, including another story battle with Cheren, and collect the route's item placements before passing the gates. The route's grass holds higher-level Unova Pokémon such as Rufflet and Vullaby lines, useful for last-minute training."
+        "text": "Take Route 10 from Opelucid, defeat Cheren and pass the eight Badge Check Gates to reach Victory Road. Rufflet can appear here in White; Vullaby is Black-exclusive."
       },
       {
         "heading": "Victory Road",
-        "text": "Victory Road is a long cave-and-cliff gauntlet leading to the Pokémon League entrance. It contains multiple paths, trainer battles, and item caches; take your time exploring side ledges for items rather than rushing to the exit. Heal at the Pokémon Center just before the road, and save at the entrance since the cave can be lengthy."
+        "text": "Climb the cave and cliff paths of Victory Road. Heal at the Pokémon Center on reaching the Pokémon League."
       },
       {
         "heading": "Elite Four",
         "text": "The Pokémon League's Elite Four can be challenged in any order: Shauntal's Ghost-types (Cofagrigus, Jellicent, Golurk, Chandelure), Grimsley's Dark-types (Scrafty, Liepard, Krookodile, Bisharp), Caitlin's Psychic-types (Reuniclus, Musharna, Sigilyph, Gothitelle), and Marshal's Fighting-types (Throh, Sawk, Conkeldurr, Mienshao). Each fields four Lv. 48-50 Pokémon with a Lv. 50 ace. Bring a balanced team with coverage for all four types and heal between battles at the league's facility."
       },
       {
-        "heading": "Champion Alder",
-        "text": "After the Elite Four, Unova's Champion Alder awaits as the final gate. His team is the strongest in the main story, so enter with a fully healed, well-leveled party and your best held items. Defeating Alder triggers the story's climax setup: Team Plasma's N is already waiting, and the castle he raises becomes the next battleground."
+        "heading": "Alder and N",
+        "text": "After defeating the four members, interact with the central statue to reach the Champion’s room. N has already defeated Alder and raises N’s Castle around the League. Enter the castle. Alder’s first battle with you is a postgame challenge."
       },
       {
         "heading": "N's Castle",
-        "text": "N's Castle rises in the Pokémon League, and you must navigate its floors toward the throne room. The castle contains item placements and a few trainer encounters, but its real purpose is the confrontation at the top. Save before each floor transition and keep your party healthy; the throne room battle is the game's most demanding sequence."
+        "text": "Climb the castle stairs. The Gym Leaders arrive to hold off the Sages. Anthea can heal your team on the second floor. Reach the throne room on the fifth floor to confront N."
       }
     ],
     "references": [
       "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-9-pokemon-league",
       "https://theroutepedia.com/pokemon-white/pokemon-league",
-      "https://gamefaqs.gamespot.com/ds/995081-pokemon-white-version/faqs/60956?page=3"
+      "https://gamefaqs.gamespot.com/ds/995081-pokemon-white-version/faqs/60956?page=3",
+      "https://www.pokemon-france.com/en/guides/black-and-white/walkthrough-28/",
+      "https://www.pokemon-france.com/en/guides/black-and-white/walkthrough-29/",
+      "https://www.supercheats.com/guides/pokemon-white/n-castle"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -358,7 +361,7 @@
     "sections": [
       {
         "heading": "The throne room",
-        "text": "In the throne room of N's Castle, N summons his own legendary Pokémon and your Dark Stone activates, causing Zekrom to appear before you. In Pokémon White, Zekrom is a Lv. 50 Dragon/Electric-type with the ability Teravolt and the moves Fusion Bolt, Zen Headbutt, Slash, and Dragonbreath. You must catch it to proceed; running or knocking it out forces a rematch, so weaken it carefully with non-lethal damage and status conditions."
+        "text": "In N’s Castle, N summons Reshiram and your Dark Stone awakens Lv. 50 Zekrom (Electric/Dragon) with Teravolt. Save before the fight, lower its HP and use Poké Balls to catch it. If all party and Box slots are full, the story can continue and Zekrom instead appears at Dragonspiral Tower after the credits."
       },
       {
         "heading": "Battle against N",
@@ -366,11 +369,11 @@
       },
       {
         "heading": "Ghetsis final battle",
-        "text": "Defeating N triggers Ghetsis's true form and the game's final boss battle. His team fields Cofagrigus, Bouffalant, Seismitoad, Bisharp, and Eelektross around Lv. 52, capped by Hydreigon at Lv. 54. This is the hardest battle in the main story; enter with full HP, your best held items, and a plan for each type. Winning ends Team Plasma's threat and rolls the credits."
+        "text": "After N, fight Ghetsis. He uses Lv. 52 Cofagrigus, Bouffalant, Seismitoad, Bisharp and Eelektross and Lv. 54 Hydreigon. Grass hits Seismitoad especially hard. Eelektross has Levitate, so Ground moves normally miss it."
       },
       {
         "heading": "After the credits",
-        "text": "Once the credits finish, Professor Juniper upgrades your Pokédex to the National Pokédex, unlocking the ability to register Pokémon from other regions. Eastern Unova opens up, including Route 11, the Undella region, and the version-exclusive White Forest. The game's daily activities, the Battle Subway, and the Entralink's Pass Powers all become more useful now that the story is complete."
+        "text": "After the credits, Cedric Juniper upgrades your Pokédex and Looker asks you to find six Sages. Eastern Unova opens, including White Forest. Continue there or return to the League after preparing for the stronger teams."
       },
       {
         "heading": "Story recap",
@@ -380,7 +383,10 @@
     "references": [
       "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-9-pokemon-league",
       "https://www.pokeballinsider.com/pokemon-black-white/legendary-pokemon/",
-      "https://gamefaqs.gamespot.com/ds/995081-pokemon-white-version/faqs/60956?page=3"
+      "https://gamefaqs.gamespot.com/ds/995081-pokemon-white-version/faqs/60956?page=3",
+      "https://www.pokemon-france.com/en/guides/black-and-white/walkthrough-28/",
+      "https://www.pokemon-france.com/en/guides/black-and-white/walkthrough-29/",
+      "https://www.supercheats.com/guides/pokemon-white/n-castle"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -464,7 +470,7 @@
     "sections": [
       {
         "heading": "Cobalion, Terrakion, Virizion",
-        "text": "The Swords of Justice are three Lv. 42 legendaries gated behind each other. Cobalion appears first in the Guidance Chamber at the end of Mistralton Cave, which requires Surf and Strength to reach. After catching Cobalion, Terrakion unlocks in Victory Road's Trial Chamber and Virizion unlocks in Pinwheel Forest's Rumination Field. Each knows Sacred Sword and has the Justified ability."
+        "text": "Meet Cobalion (Lv. 42) in the Guidance Chamber of Mistralton Cave. Bring Surf and Strength. Interacting with Cobalion unlocks Terrakion in Victory Road’s Trial Chamber and Virizion in Pinwheel Forest’s Rumination Field; catching Cobalion is optional for that unlock."
       },
       {
         "heading": "Thundurus, the White roamer",
@@ -472,11 +478,11 @@
       },
       {
         "heading": "Landorus at Abundant Shrine",
-        "text": "Landorus is a Lv. 70 Ground/Flying-type found only at Abundant Shrine in post-game eastern Unova. The shrine requires both Tornadus and Thundurus in your party or PC, but White players cannot obtain Tornadus locally, so a trade with a Black version owner is necessary. Bring both roamers, trigger the shrine, and come prepared for a long battle."
+        "text": "After the story, bring your own Thundurus and a traded Tornadus in your party to Abundant Shrine on Route 14. Inspect the shrine to encounter Landorus (Lv. 70)."
       },
       {
         "heading": "Kyurem at Giant Chasm",
-        "text": "Kyurem is a Lv. 75 Dragon/Ice-type found at Giant Chasm in post-game western Unova. Access the crater, trigger the frozen field encounter, and defeat or weaken it before capturing. It is one of the game's strongest legendaries and a cornerstone of endgame teams."
+        "text": "Giant Chasm is in eastern Unova. After the story, reach the pond in its crater to trigger the freeze and open the inner approach to Kyurem, a Lv. 75 Dragon/Ice Pokémon."
       },
       {
         "heading": "Reshiram in White",
@@ -486,7 +492,8 @@
     "references": [
       "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-14-legendaries-events",
       "https://www.pokeballinsider.com/pokemon-black-white/legendary-pokemon/",
-      "https://theroutepedia.com/pokemon-white/abundant-shrine"
+      "https://theroutepedia.com/pokemon-white/abundant-shrine",
+      "https://www.youtube.com/watch?v=OH0VKIfdA7M"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -499,19 +506,19 @@
     "sections": [
       {
         "heading": "Battle Subway basics",
-        "text": "The Battle Subway is located in Nimbasa City and becomes a major post-game activity. It offers six challenge lines: Single, Double, Multi, and their Super-hardened counterparts. Each set consists of seven consecutive battles against AI opponents whose levels scale to your progress, and your streak determines BP rewards. The Subway's Pokémon are scaled to a fixed level, making it ideal for testing competitive builds."
+        "text": "Use Gear Station in Nimbasa City. Each set has seven battles, with participating Pokémon set to Lv. 50. Win a set to earn BP. Beat the normal line before challenging its Super counterpart."
       },
       {
         "heading": "Bosses: Ingo and Emmet",
-        "text": "Ingo commands the Single and Multi lines, while Emmet commands Double and Super Double. Defeating Ingo at battle 21 and Emmet at battle 21 unlocks their Super-line rematches at battle 49, which are significantly harder. Multi battles pit you against both bosses simultaneously at the deeper milestones. These fights are the Subway's ultimate test and reward large BP payouts."
+        "text": "Ingo is the Singles boss and Emmet is the Doubles boss. Both appear together on the Multi lines. The boss checkpoints are battle 21 on the regular lines and battle 49 on the corresponding Super lines."
       },
       {
         "heading": "BP and the item shop",
-        "text": "Battle Points are the Subway's currency, earned from battle streaks and the Battle Institute assessment. The attendant shops sell vitamins for 1 BP, Power items such as Power Bracer, Power Belt, Power Lens, Power Band, Power Anklet, and Power Weight for 16 BP, orbs like Toxic Orb and Flame Orb, and TMs for 36-48 BP. The right-attendant stock also includes useful battle items, so prioritize purchases based on your team."
+        "text": "Spend BP at the Exchange Service Corner inside Gear Station. Check the attendants’ menus for held items, training items and TMs before choosing a target."
       },
       {
         "heading": "Battle Institute",
-        "text": "The Battle Institute offers a five-battle assessment that awards BP and unlocks the Subway's competitive preparation tools. Use it to test your team against the game's scaled opponents before committing to long streak runs. The institute also provides information on clauses and rules that apply to Subway battles, which differ from standard link battles."
+        "text": "The Battle Institute in Nimbasa City is a separate five-battle assessment. Use it for practice and the resulting rank. Win Subway sets to earn the BP used at the Exchange Service Corner."
       },
       {
         "heading": "Team building tips",
@@ -521,7 +528,8 @@
     "references": [
       "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-13-battle-subway",
       "https://theroutepedia.com/pokemon-white/battle-subway",
-      "https://pokedexgenerator.com/walkthroughs/pokemon-black-white"
+      "https://pokedexgenerator.com/walkthroughs/pokemon-black-white",
+      "https://manuals.plus/m/402d35bb85c2a89dad7e4c49f4587b66cc3e24682b4ddc11bea554d8ce50c9ce.pdf#page=27"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -585,7 +593,7 @@
       },
       {
         "heading": "Route 15: Rotom",
-        "text": "In the first house on Route 15, a girl named Lillian trades a Rotom nicknamed Eeks for a Ditto. Eeks is Lv. 60, with the ability Levitate, a Gentle nature, and a Max Elixir. Rotom is a powerful Electric/Ghost-type that can change forms with the Reveal Glass, making this one of the most valuable trades in the game."
+        "text": "On Route 15, trade a Ditto to Lillian for Eeks, a Lv. 60 Rotom holding a Max Elixir. To change Rotom’s form, check the appliances in the storage room at Shopping Mall Nine on Route 9."
       },
       {
         "heading": "Undella Town: Munchlax",
@@ -595,7 +603,11 @@
     "references": [
       "https://serebii.net/blackwhite/trade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
-      "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-12-systems"
+      "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-12-systems",
+      "https://www.youtube.com/watch?v=qe7VItSeZPM",
+      "https://www.serebii.net/blackwhite/trade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Rotom%27s_Room",
+      "https://www.youtube.com/watch?v=llhU9Q3y2-U"
     ],
     "verifiedOn": "2026-12-02"
   }

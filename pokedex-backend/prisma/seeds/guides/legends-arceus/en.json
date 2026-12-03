@@ -441,37 +441,36 @@
     "language": "en",
     "order": 12,
     "chapterTitle": "Chapter 12: The Three Lakes and Mount Coronet",
-    "description": "Complete the Trials of Lake Verity, Valor and Acuity, follow the Red Chain to the Ancient Retreat, choose your clan at the summit, and face Volo's Origin Ball scheme.",
+    "description": "After leaving Jubilife Village, choose Adaman or Irida at the Ancient Retreat and complete the lake trials to obtain the Red Chain.",
     "sections": [
       {
-        "heading": "Sudden Changes",
-        "text": "After Avalugg is calmed, return to Jubilife Village and report to Commander Kamado. The space-time crisis leads to your banishment and then to the lake trials; Volo is not revealed as the endgame villain here. The Volo and Giratina confrontation belongs to the postgame Plate quest."
+        "heading": "Exile and the Ancient Retreat",
+        "text": "Report back after calming Avalugg. Once Kamado orders you to leave Jubilife Village, follow the story until Volo takes you to Cogita at the Ancient Retreat. Choose Adaman or Irida as your companion here. You can complete the three lake trials in any order."
       },
       {
-        "heading": "The Trials of the Lakes",
-        "text": "After your banishment, the lake trials begin as separate missions: Verity (Mesprit), Valor (Azelf), then Acuity (Uxie). Each cavern has its own encounter and trial; these are not three elemental boss battles. Complete all three trials to obtain the lake guardians’ materials needed to forge the Red Chain."
+        "heading": "Lake Verity",
+        "text": "Use the Arc Phone to enter the cavern and defeat or catch Alpha Hisuian Goodra. Answer Mesprit’s questions to receive Mesprit’s Plume. Your choice of answers does not lock you out."
       },
       {
-        "heading": "The Red Chain and the Ancient Retreat",
-        "text": "Bring Mesprit’s Plume, Azelf’s Fang, and Uxie’s Claw from the lake trials to Cogita at the Ancient Retreat. These materials are used to forge the Red Chain. The Red Chain is not a trail to follow through the regions; after it is made, return to Jubilife and continue the Temple of Sinnoh mission."
+        "heading": "Lake Valor",
+        "text": "Defeat or catch Alpha Overqwil. Keep throwing balms and select the option to persist whenever prompted. Azelf gives you Azelf’s Fang after you refuse to give up."
       },
       {
-        "heading": "Choosing your clan at the summit",
-        "text": "At the Temple of Sinnoh, choose whether Adaman or Irida accompanies you. This choice determines which of Dialga or Palkia you encounter first; it does not make you join an entire clan or change the overall mission sequence."
+        "heading": "Lake Acuity",
+        "text": "Defeat or catch Alpha Hisuian Zoroark. Enter 60131 when Uxie asks how many eyes Combee, Zubat, Unown, Magneton and Dusclops have. You receive Uxie’s Claw."
       },
       {
-        "heading": "Volo and the Origin Ball",
-        "text": "The main-story Temple climax is not a battle against Volo. Use the Red Chain to catch the first almighty Sinnoh; after it is caught, the counterpart appears. In the next mission, obtain Origin Ore and use it to create the Origin Ball for the second legendary encounter. Volo’s reveal, six-Pokémon battle, Giratina battles, and final Plate are postgame events in the Plate quest."
-      },
-      {
-        "heading": "Checklist and what unlocks next",
-        "text": "Checklist: complete all three lake trials, trace the Red Chain to the Ancient Retreat, choose your clan, and survive the summit confrontation. Next: the Temple of Sinnoh, the resolution of Volo's threat, the credits, and the post-game world that opens afterward."
+        "heading": "Forge the Red Chain",
+        "text": "After the three trials, follow Volo to the Shrouded Ruins. The lake guardians use their gifts to form the Red Chain. Return to Jubilife and prepare for the Temple of Sinnoh."
       }
     ],
     "references": [
       "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
       "https://www.neoseeker.com/pokemon-legends-arceus/walkthrough",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends%3A_Arceus/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends%3A_Arceus/Part_11",
+      "https://www.youtube.com/watch?v=L9ohi-B3vDI"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -484,11 +483,11 @@
     "sections": [
       {
         "heading": "At the Temple of Sinnoh",
-        "text": "Ascend Mount Coronet and confront Commander Kamado at the temple. Bring Poké Balls and catch the first legendary. If you chose Adaman at the Ancient Retreat, you catch Dialga first. If you chose Irida, you catch Palkia first."
+        "text": "Carry the Red Chain to Mount Coronet during Mission 17. Fight Beni in Stone Portal: Mismagius and Sneasler at level 59, and Gardevoir and Gallade at level 60. At the summit, defeat Kamado’s level 61 Hisuian Braviary, Golem and Clefable, and level 62 Snorlax. Then take the Red Chain to the temple dais and catch the first legendary at level 65. If you chose Adaman at the Ancient Retreat, you catch Dialga first. If you chose Irida, you catch Palkia first."
       },
       {
         "heading": "The Origin Ball",
-        "text": "Retreat after the second legendary appears. Follow Mission 18 into the Primeval Grotto, defeat the Miss Fortune sisters to get Origin Ore, and report to Professor Laventon so the Origin Ball can be made. Prepare for the return to the temple."
+        "text": "Retreat to Jubilife Village after the second legendary appears. Follow Lian to Primeval Grotto during Mission 18 and beat Charm’s level 61 Rhydon and level 62 Gengar so Lian can extract Origin Ore. Return to Galaxy Hall in Jubilife Village with the ore so Akari or Rei can craft the Origin Ball."
       },
       {
         "heading": "Quell the second legendary",
@@ -501,7 +500,10 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
-      "https://www.serebii.net/legendsarceus/missions.shtml"
+      "https://www.serebii.net/legendsarceus/missions.shtml",
+      "https://www.youtube.com/watch?v=WnQIgbhYIZs",
+      "https://www.youtube.com/watch?v=L7qoEAPzseo",
+      "https://www.serebii.net/legendsarceus/missions/thecounterpart.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -518,11 +520,11 @@
       },
       {
         "heading": "Volo and Giratina",
-        "text": "After collecting the remaining plates, go to the Temple of Sinnoh for Mission 26. Prepare for Volo’s six Pokémon and Giratina’s two forms in consecutive fights. Afterward, follow Request 91 to catch Giratina separately in Turnback Cave in the Cobalt Coastlands."
+        "text": "After the plate missions, return to Cogita at the Ancient Retreat with three pieces of Wood to obtain the Pixie Plate. Meet Volo at the Celestica Ruins, then proceed to the Temple of Sinnoh for Mission 26. Volo opens with Spiritomb and also uses Roserade, Togekiss, Hisuian Arcanine, Lucario and Garchomp, all level 68. Giratina then fights in its Altered Forme and Origin Forme in succession. After winning, obtain the Spooky Plate and Azure Flute. Back in Jubilife Village, take Laventon’s Request 91 and catch Giratina in Turnback Cave in the Cobalt Coastlands."
       },
       {
         "heading": "Incarnate Forces of Hisui",
-        "text": "For Request 94, seek Tornadus in the Alabaster Icelands during a blizzard, Thundurus in the Cobalt Coastlands during a thunderstorm, and Landorus on Ramanas Island in the Obsidian Fieldlands. Show Cogita all three entries at research level 10, then seek Enamorus at Scarlet Bog in the Crimson Mirelands."
+        "text": "For Request 94, seek Tornadus in the Alabaster Icelands during a blizzard, Thundurus in the Cobalt Coastlands during a thunderstorm, and Landorus on Ramanas Island in the Obsidian Fieldlands. Show Cogita all three entries at research level 10, then seek Enamorus at Scarlet Bog in the Crimson Mirelands. After the Volo battle, speak to Cogita at Galaxy Hall to start this request. Once you catch Enamorus, raise its Pokédex entry to research level 10 and report to Cogita at the Ancient Retreat to receive the Reveal Glass."
       },
       {
         "heading": "The Deified Pokémon",
@@ -532,7 +534,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
       "https://legends.arceus.pokemon.com/en-us/shop/bonus-3/",
-      "https://www.serebii.net/legendsarceus/missions.shtml"
+      "https://www.serebii.net/legendsarceus/missions.shtml",
+      "https://www.youtube.com/watch?v=yXDVi2HsWow",
+      "https://www.youtube.com/watch?v=nl9v4d4MQoY",
+      "https://bulbapedia.bulbagarden.net/wiki/Volo/Quotes"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -553,16 +558,18 @@
       },
       {
         "heading": "Finish the outbreaks and try the challenges",
-        "text": "Follow the regional investigations through Request 101 in the Alabaster Icelands and Request 102, Daybreak. Check Jubilife’s Training Grounds for Path of Solitude and Path of Tenacity challenges. Try the optional noble rematches at their arenas."
+        "text": "Follow Mai through Requests 96–101. For each regional outbreak survey, investigate three marked groups by catching or defeating every Pokémon in each group, then report to Mai. Request 102, Daybreak, resolves automatically after Request 101 and awards a Dawn Stone, a Seed of Mastery and three Exp. Candy XL. Speak to Ingo at the Jubilife Training Grounds to try Path of Solitude with one Pokémon or Path of Tenacity against consecutive opponents. Noble rematches are available at their arenas."
       },
       {
         "heading": "Completion checklist",
-        "text": "Clear Request 102 to finish the Daybreak story. Check your log for additional requests and return to outbreaks to collect species or complete research tasks. For another challenge after meeting Arceus, look into Eternal Battle Reverie."
+        "text": "After Request 102, return to outbreaks to collect species or complete research. After also catching Arceus, sleep in your quarters in Jubilife Village to start Eternal Battle Reverie."
       }
     ],
     "references": [
       "https://legends.arceus.pokemon.com/en-us/update/",
-      "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)"
+      "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
+      "https://www.nintendo.com/au/support/articles/how-to-update-pokemon-legends-arceus/",
+      "https://altissimo1.github.io/Supplementary-Series/Legends/Legends-Arceus/requests.html"
     ],
     "verifiedOn": "2026-12-02"
   },

@@ -93,7 +93,7 @@
     "sections": [
       {
         "heading": "Start here",
-        "text": "Keep Kubfu in your party and visit the viewpoints marked by the dojo. Speak to the students there, then have Mustard check your bond. Train Kubfu before starting the tower because it must face the opponents alone."
+        "text": "Keep Kubfu in your party and visit the viewpoints marked by the dojo. Speak to the students there, then have Mustard check your bond. Train Kubfu before starting the tower because it must face the opponents alone. The tower trainers scale with story progress. Aim around Lv. 30 before becoming Champion or Lv. 70 afterward. These are preparation targets."
       },
       {
         "heading": "Main objective",
@@ -123,7 +123,8 @@
       "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
       "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
       "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:The_Isle_of_Armor/Part_4"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -135,12 +136,12 @@
     "description": "Work with Hop to prepare Urshifu’s Max Soup and finish the dojo story.",
     "sections": [
       {
-        "heading": "Start here",
-        "text": "Meet Hop at the dojo, then investigate Forest of Focus together. Continue to Honeycalm Island and interact with the large tree to trigger the Dynamax Vespiquen raid. Defeat Vespiquen to obtain Max Honey."
+        "heading": "Find Max Honey with Hop",
+        "text": "Meet Hop at the dojo and follow him to the Forest of Focus. Help reunite Petilil and Lilligant, then follow Hop to investigate Applin. After these scenes, travel to Honeycalm Island and shake the large central tree. Defeat the Dynamax Vespiquen to obtain Max Honey."
       },
       {
-        "heading": "Main objective",
-        "text": "Take the honey back. Urshifu needs Max Honey in addition to Max Mushrooms for its soup. Speak to Mustard and defeat his full team on the Battle Court to conclude the story.",
+        "heading": "Mustard’s final battle and Max Soup",
+        "text": "Return to the Master Dojo. You can use one Max Honey and three Max Mushrooms to make Max Soup for Urshifu. Challenge Mustard at the Battle Court. He Gigantamaxes the opposite style of Urshifu from the one you chose. Defeat him to receive his rare League Card.",
         "entities": [
           {
             "kind": "item",
@@ -157,15 +158,30 @@
         ]
       },
       {
-        "heading": "Before moving on",
-        "text": "After the final battle, consider finding the island’s hidden Alolan Diglett, spending Watts on Honey’s dojo upgrades, and filling the Isle of Armor Pokédex. These activities are separate from the story clear."
+        "heading": "Optional dojo activities",
+        "text": "After the final battle, talk to the student at the Battle Court for Restricted Sparring and to Hyde for a gift Porygon. You can rematch Klara in Sword or Avery in Shield. The Cram-o-matic is available separately after giving Hyde 500 Watts. Donations to Honey unlock dojo upgrades."
+      },
+      {
+        "heading": "Diglett and Galarian Slowpoke",
+        "text": "Meet the Diglett Trainer at the bridge in Fields of Honor. Check his sign to track how many are still hidden in each area. At 100 found you receive an Alolan first partner Pokémon matching the type of your original partner. For Galarian Slowpoke, give eight Galarica Twigs to the NPC in Workout Sea for a Galarica Cuff, then use it to evolve Slowpoke into Galarian Slowbro. Finish the search at 151 found to get the trainer’s Alolan Diglett. His sign tracks the locations; for individual hiding places, use the location footage in the sources."
+      },
+      {
+        "heading": "Honey’s major dojo upgrades",
+        "text": "The totals are cumulative. Donate 5,000 W for a hair stylist, 20,000 W for a working Rotomi, and 100,000 W for ingredients. The vitamin vending machine reaches its full vitamin selection at 400,000 W. At 800,000 W get Honey’s League Card, and at 1,000,000 W unlock battles against her. At 3,280,000 W, take a walk with Honey in the Fields of Honor to receive her rare League Card."
       }
     ],
     "references": [
       "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
       "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
       "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:The_Isle_of_Armor/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:The_Isle_of_Armor/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Fields_of_Honor",
+      "https://swordshield.pokemon.com/en-ca/expansionpass/features/",
+      "https://www.youtube.com/watch?v=L0P77LQhtjo",
+      "https://www.youtube.com/watch?v=baBgE2KTFLo",
+      "https://www.youtube.com/watch?v=j7vRGfYQQ5A"
     ],
     "verifiedOn": "2026-12-02"
   }

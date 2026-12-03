@@ -80,7 +80,7 @@
       },
       {
         "heading": "Trứng Togepi và lối ra phía nam",
-        "text": "Sau trận, chừa một chỗ trống trong đội rồi gặp trợ lý Elm tại Pokémon Center để nhận trứng nở thành Togepi. Nếu muốn, đổi Bellsprout lấy Onix với NPC trong thành phố. Sau khi có huy hiệu, đi xuống Route 32 hướng tới Union Cave."
+        "text": "Sau trận, chừa một chỗ trống trong đội rồi gặp trợ lý Elm tại Pokémon Center để nhận trứng nở thành Togepi. Nếu muốn, đổi Bellsprout lấy Onix với NPC trong thành phố. Người ở đầu bắc Route 32 kiểm tra cả Zephyr Badge lẫn việc bạn đã nhận trứng. Khi đủ hai điều kiện, gặp anh để nhận Miracle Seed rồi đi về nam tới Union Cave."
       },
       {
         "heading": "Checklist",
@@ -91,7 +91,9 @@
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VioletGym.asm",
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/SproutTower3F.asm",
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VioletPokecenter1F.asm",
-      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/Route32.asm#L45-L85",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VioletPokecenter1F.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -203,7 +205,7 @@
       },
       {
         "heading": "Vượt biển",
-        "text": "Mang theo Pokémon biết Surf. Vượt Route 40–41 đến Cianwood rồi ghé hiệu thuốc lấy SecretPotion. Nếu cần Strength để đẩy đá trong Gym của Chuck, lấy HM04 Strength từ thủy thủ ở Olivine Café."
+        "text": "Mang theo Pokémon biết Surf. Vượt Route 40–41 đến Cianwood rồi ghé hiệu thuốc lấy SecretPotion. Trước khi rời Olivine, lấy HM04 Strength từ thủy thủ trong quán café và dạy cho Pokémon tương thích. Plain Badge cho phép dùng chiêu ngoài trận. Dùng Strength dọn các tảng đá chắn đường tới Chuck."
       },
       {
         "heading": "Chuck và Fly",
@@ -216,7 +218,10 @@
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/OlivineCafe.asm",
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodPharmacy.asm",
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodGym.asm",
-      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodCity.asm"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodCity.asm",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodGym.asm",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/OlivineCafe.asm",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/engine/events/overworld.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -395,7 +400,7 @@
       },
       {
         "heading": "Ho-Oh và Lugia",
-        "text": "Sau khi vào Hall of Fame, bắt Suicune, Raikou và Entei trong cùng bản lưu rồi quay lại gặp các nhà hiền triết ở Tin Tower để lấy Rainbow Wing. Ho-Oh cấp 60 chờ trên mái tháp. Để gặp Lugia cấp 60, lấy Silver Wing từ ông lão ở Pewter City rồi mang Surf, Whirlpool và Flash đến Whirl Islands."
+        "text": "Bắt Suicune, Raikou và Entei trong cùng bản lưu. Khi đã bắt đủ ba con và vào Hall of Fame, gặp các nhà hiền triết ở Tin Tower để lấy Rainbow Wing. Ho-Oh cấp 60 chờ trên mái tháp. Để gặp Lugia cấp 60, lấy Silver Wing từ ông lão ở Pewter City rồi mang Surf, Whirlpool và Flash đến Whirl Islands."
       },
       {
         "heading": "Celebi trên Virtual Console của Nintendo 3DS",
@@ -413,7 +418,11 @@
       "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/KurtsHouse.asm",
       "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/IlexForest.asm",
       "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/engine/menus/save.asm",
-      "https://www.pokemon.com/fr/articles/souvenirs-dune-region-johto-en-vedette"
+      "https://www.pokemon.com/fr/articles/souvenirs-dune-region-johto-en-vedette",
+      "https://github.com/pret/pokecrystal/blob/master/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokecrystal/blob/master/maps/WhirlIslandLugiaChamber.asm",
+      "https://github.com/pret/pokecrystal/blob/master/maps/BurnedTowerB1F.asm",
+      "https://github.com/pret/pokecrystal/blob/master/maps/TinTower1F.asm"
     ],
     "verifiedOn": "2026-12-02"
   },

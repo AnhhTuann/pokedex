@@ -80,7 +80,7 @@
       },
       {
         "heading": "Togepi Egg and the southern exit",
-        "text": "After the Gym, speak to Elm’s aide in Violet’s Pokémon Center with a free party slot to receive the Egg that can hatch into Togepi. Optionally trade a Bellsprout for Onix in town. Once you have the badge, continue south onto Route 32 toward Union Cave."
+        "text": "After the Gym, speak to Elm’s aide in Violet’s Pokémon Center with a free party slot to receive the Egg that can hatch into Togepi. Optionally trade a Bellsprout for Onix in town. The man at the north end of Route 32 checks both the Zephyr Badge and whether you accepted the Egg. After collecting both, speak to him for a Miracle Seed and head south toward Union Cave."
       },
       {
         "heading": "Checklist",
@@ -91,7 +91,9 @@
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VioletGym.asm",
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/SproutTower3F.asm",
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VioletPokecenter1F.asm",
-      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/data/trainers/parties.asm",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/Route32.asm#L45-L85",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/VioletPokecenter1F.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -203,7 +205,7 @@
       },
       {
         "heading": "Cross the sea",
-        "text": "Bring a Pokémon that knows Surf. Cross Routes 40 and 41 to Cianwood and visit the pharmacy for the SecretPotion. Pick up HM04 Strength from the Sailor in the Olivine Café if you need it for Chuck’s boulder puzzle."
+        "text": "Bring a Pokémon that knows Surf. Cross Routes 40 and 41 to Cianwood and visit the pharmacy for the SecretPotion. Before leaving Olivine, pick up HM04 Strength from the Sailor in the café and teach it to a compatible Pokémon. The Plain Badge enables its field use. Use Strength to clear the boulders blocking the way to Chuck."
       },
       {
         "heading": "Chuck and Fly",
@@ -216,7 +218,10 @@
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/OlivineCafe.asm",
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodPharmacy.asm",
       "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodGym.asm",
-      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodCity.asm"
+      "https://raw.githubusercontent.com/pret/pokecrystal/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodCity.asm",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/CianwoodGym.asm",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/OlivineCafe.asm",
+      "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/engine/events/overworld.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -480,7 +485,7 @@
       },
       {
         "heading": "Ho-Oh and Lugia",
-        "text": "After the Hall of Fame, catch Suicune, Raikou and Entei in this save and return to the Tin Tower sages for the Rainbow Wing. Ho-Oh waits on the roof at level 60. For Lugia, talk to the old man in Pewter City for the Silver Wing and return to the Whirl Islands with Surf, Whirlpool and Flash. Lugia is level 60."
+        "text": "Catch Suicune, Raikou and Entei in this save. Once you have caught all three and entered the Hall of Fame, speak to the sages at Tin Tower for the Rainbow Wing. Ho-Oh waits on the roof at level 60. For Lugia, talk to the old man in Pewter City for the Silver Wing and return to the Whirl Islands with Surf, Whirlpool and Flash. Lugia is level 60."
       },
       {
         "heading": "Celebi on Nintendo 3DS Virtual Console",
@@ -498,7 +503,11 @@
       "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/KurtsHouse.asm",
       "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/maps/IlexForest.asm",
       "https://github.com/pret/pokecrystal/blob/96e5274b540c3b7f82be6622c18b6c419ea81f72/engine/menus/save.asm",
-      "https://www.pokemon.com/fr/articles/souvenirs-dune-region-johto-en-vedette"
+      "https://www.pokemon.com/fr/articles/souvenirs-dune-region-johto-en-vedette",
+      "https://github.com/pret/pokecrystal/blob/master/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokecrystal/blob/master/maps/WhirlIslandLugiaChamber.asm",
+      "https://github.com/pret/pokecrystal/blob/master/maps/BurnedTowerB1F.asm",
+      "https://github.com/pret/pokecrystal/blob/master/maps/TinTower1F.asm"
     ],
     "verifiedOn": "2026-12-02"
   },

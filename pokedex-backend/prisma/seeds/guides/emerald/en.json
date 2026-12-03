@@ -1101,7 +1101,7 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_19",
-      "https://www.serebii.net/emerald/elitefour.shtml"
+      "https://www.youtube.com/watch?v=6XlgKCccMIw"
     ],
     "verifiedOn": "2026-12-01"
   },
@@ -1227,7 +1227,7 @@
       },
       {
         "heading": "4. Event-ticket routes",
-        "text": "An Eon Ticket opens Southern Island for the other Lati. An AuroraTicket opens Birth Island and Emerald’s Speed Forme Deoxys. A MysticTicket opens Navel Rock for Lugia and Ho-Oh. An Old Sea Map opens Faraway Island for Mew in releases with a matching distribution. Verify ticket availability for your release."
+        "text": "An Eon Ticket opens Southern Island for the other Lati. An AuroraTicket opens Birth Island for Emerald’s Speed Forme Deoxys. A MysticTicket opens Navel Rock for Lugia and Ho-Oh. The Old Sea Map for Mew on Faraway Island was distributed only for Japanese-language Emerald, at events in Japan and Taiwan."
       },
       {
         "heading": "Completion checklist",
@@ -1237,9 +1237,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_%28Emerald%29",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
-      "https://www.serebii.net/emerald/regi.shtml"
+      "https://www.serebii.net/emerald/regi.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Old_Sea_Map"
     ],
-    "verifiedOn": "2026-12-01"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "emerald",

@@ -61,7 +61,7 @@
       },
       {
         "heading": "1. Prepare in Viridian",
-        "text": "Buy Poké Balls and Antidotes. Route 22 west of town has an optional rival battle before the badge. Heal before trying it. The route can also supply an extra teammate before you tackle the forest."
+        "text": "Buy Poké Balls and Antidotes. Route 22 west of town has an optional rival battle before the badge. Heal before trying it. If you lost the lab battle, Eevee will become Vaporeon. A lab win followed by a Route 22 win gives Jolteon; a lab win followed by a loss or skipping Route 22 gives Flareon. The route can also supply an extra teammate before you tackle the forest."
       },
       {
         "heading": "2. Follow Route 2 through the woods",
@@ -94,9 +94,11 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_2",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_3"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_3",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/OaksLab.asm",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/Route22.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -230,7 +232,7 @@
       },
       {
         "heading": "2. Help the captain",
-        "text": "Show the S.S. Ticket at the Vermilion dock. Board the ship and take the stairs to the upper corridor. Before the captain’s cabin, the rival stops you. Heal before approaching the corridor and bring a counter to the rival’s starter or Eevee. After beating him, speak to the captain and rub his back to receive HM01 Cut. Finish optional cabin battles and pickups before disembarking, because the ship departs after you leave with Cut."
+        "text": "Show the S.S. Ticket at the Vermilion dock. Board the ship and take the stairs to the upper corridor. Before the captain’s cabin, the rival stops you. Heal before approaching the corridor and prepare for Eevee Lv. 20, backed by Spearow Lv. 19, Rattata Lv. 16 and Sandshrew Lv. 18. After beating him, speak to the captain and rub his back to receive HM01 Cut. Finish optional cabin battles and pickups before disembarking, because the ship departs after you leave with Cut."
       },
       {
         "heading": "3. Win the Thunder Badge",
@@ -270,9 +272,10 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_6",
-      "https://www.serebii.net/yellow/gift.shtml"
+      "https://www.serebii.net/yellow/gift.shtml",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/trainers/parties.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -346,11 +349,11 @@
       },
       {
         "heading": "1. Infiltrate the Game Corner",
-        "text": "Defeat the Rocket by the poster and press the switch behind it. Go down to B2F, use the spinner tiles to reach the stairway to B3F, and follow the inner route down to the B4F guard with the Lift Key. Beat him and collect the key. In Red/Blue speak to him again to make him drop it. Go back to the B2F elevator and ride to B4F. In Yellow, Jessie and James guard Giovanni’s room and later confront you again at the top of Pokémon Tower. Beat Giovanni’s Onix Lv. 25, Rhyhorn Lv. 24 and Persian Lv. 29. Water or Grass handles the first two and Fighting handles the last. Pick up the Silph Scope before leaving."
+        "text": "Defeat the Rocket by the poster and press the switch behind it. Go down to B2F, use the spinner tiles to reach the stairway to B3F, and follow the inner route down to the B4F guard with the Lift Key. Beat him and pick up the key he drops after the battle. Go back to the B2F elevator and ride to B4F. In Yellow, Jessie and James guard Giovanni’s room and later confront you again at the top of Pokémon Tower. Beat Giovanni’s Onix Lv. 25, Rhyhorn Lv. 24 and Persian Lv. 29. Water or Grass handles the first two and Fighting handles the last. Pick up the Silph Scope before leaving."
       },
       {
         "heading": "2. Climb Pokémon Tower",
-        "text": "Return to Lavender and enter the tower with the scope. Fight the rival and Channelers as you climb. Use the healing zone if you need to restore your team. The ghost guarding the final stairway is Marowak Lv. 30. Beat it with Water or Grass. It cannot be caught. Continue up, defeat the remaining Rockets and speak to Mr. Fuji. He takes you home and gives you the Poké Flute."
+        "text": "Return to Lavender and enter the tower with the scope. Fight the rival and Channelers as you climb. Use the healing zone if you need to restore your team. The ghost guarding the final stairway is Marowak Lv. 30. Beat it with Water or Grass. It cannot be caught. Continue up, defeat the remaining Rockets and speak to Mr. Fuji. He takes you to his house. Speak to him again there to receive the Poké Flute."
       },
       {
         "heading": "3. Wake Snorlax",
@@ -387,9 +390,12 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_9",
       "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_trio",
-      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout"
+      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/RocketHideoutB4F.asm",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/PokemonTower7F.asm",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/MrFujisHouse.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -458,7 +464,7 @@
       },
       {
         "heading": "2. Cross the warp rooms",
-        "text": "Open the central locked room on 3F and warp to 7F. The rival uses Sandslash, Cloyster, Magneton, Kadabra, and the evolution of Eevee determined by the earlier rival battles. Bring coverage for Ground and Water as well as the appropriate Eeveelution. Take the optional Lapras from the employee and use the other warp to 11F. Defeat Jessie and James, whose Arbok, Meowth and Weezing are Lv. 31."
+        "text": "Open the central locked room on 3F and warp to 7F. He always uses Sandslash Lv. 38 and Kadabra Lv. 35. With Jolteon Lv. 40, he brings Ninetales Lv. 35 and Cloyster Lv. 37. With Flareon Lv. 40, he brings Cloyster Lv. 35 and Magneton Lv. 37. With Vaporeon Lv. 40, he brings Magneton Lv. 35 and Ninetales Lv. 37. Take the optional Lapras from the employee and use the other warp to 11F. Defeat Jessie and James, whose Arbok, Meowth and Weezing are Lv. 31."
       },
       {
         "heading": "3. Rescue the president",
@@ -499,9 +505,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_10",
       "https://www.serebii.net/yellow/Walkthrough/35-silph.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Sabrina"
+      "https://bulbapedia.bulbagarden.net/wiki/Sabrina",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/trainers/parties.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -698,7 +705,7 @@
       },
       {
         "heading": "4. Make the version’s trades",
-        "text": "Offer Clefairy for Mr. Mime on Route 2 and Lickitung for Dugtrio at the Route 11 gate. For a Farfetch’d, search Routes 12 and 13. The Pokémon you give away leaves your team. Keep an alternative before trading a party member.",
+        "text": "Offer Clefairy for Mr. Mime on Route 2 and Lickitung for Dugtrio at the Route 11 gate. For a Farfetch’d, search Routes 12 and 13. At the Route 5 Underground Path gatehouse, trade Cubone for Machoke. At the Route 18 gate, trade Tangela for Parasect. In Cinnabar Lab, trade Kangaskhan for Muk in the fossil room, and Golduck for Rhydon or Growlithe for Dewgong in the trade room. The Pokémon you give away leaves your team. Keep an alternative before trading a party member.",
         "entities": [
           {
             "kind": "pokemon",
@@ -725,9 +732,10 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_7",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_11",
-      "https://bulbapedia.bulbagarden.net/wiki/HM"
+      "https://bulbapedia.bulbagarden.net/wiki/HM",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/events/trades.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -804,7 +812,7 @@
       },
       {
         "heading": "2. Fill the trade gaps",
-        "text": "Check your caught count and arrange link trades for exclusives, the starters you lack and trade evolutions. Kadabra, Machoke, Graveler and Haunter evolve when traded. Plan to trade back if you want both trainers to register the evolved Pokémon. To get Porygon, take a Coin Case to Celadon’s Game Corner and exchange the required coins at the nearby Prize Exchange."
+        "text": "Check your caught count and arrange link trades for exclusives, the starters you lack and trade evolutions. Kadabra, Machoke, Graveler and Haunter evolve when traded. Plan to trade back if you want both trainers to register the evolved Pokémon. Get the Coin Case in the Celadon diner, then exchange 9,999 coins for Porygon at the nearby Prize Exchange."
       },
       {
         "heading": "3. Recover useful items",
@@ -845,8 +853,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Condominiums",
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
-      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability"
+      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/events/prizes.asm",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/CeladonDiner.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   }
 ]

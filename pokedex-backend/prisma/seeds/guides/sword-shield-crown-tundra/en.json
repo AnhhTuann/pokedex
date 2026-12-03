@@ -44,16 +44,16 @@
     "description": "Restore the statue, grow the right carrot, and reunite Calyrex with its steed.",
     "sections": [
       {
-        "heading": "Start here",
-        "text": "Take the Wooden Crown from Peony’s base and fit it to the statue in Freezington. Follow Calyrex after the statue event and speak to the villagers and mayor as its requests direct. A villager trades Carrot Seeds for eight Dynite Ore."
+        "heading": "Restore the statue and find Carrot Seeds",
+        "text": "Put the Wooden Crown from Peony’s base on the statue in Freezington. Battle Calyrex, ask the villagers about it, then find the mayor in Giant’s Bed and return to his house. Read Hardy Crops for the Tundra there and talk to Calyrex. Trade eight Dynite Ore for Carrot Seeds with the man next to Freezington’s crop pots."
       },
       {
         "heading": "Main objective",
         "text": "Plant at Snowslide Slope for Iceroot Carrot and Glastrier, or at the Old Cemetery for Shaderoot Carrot and Spectrier. This choice is available in both versions. Return to Freezington when the steed attacks and defeat it to obtain a tuft of its mane."
       },
       {
-        "heading": "Before moving on",
-        "text": "Follow Calyrex and the mayor’s dialogue to obtain the Reins of Unity. Place the carrot at the Crown Shrine, then prepare to catch the mounted Calyrex. Complete the base-game Champion story if the game prevents you from catching it. Report the completed clue to Peony.",
+        "heading": "Reins of Unity and Crown Shrine",
+        "text": "Show the tuft to Calyrex and receive a Radiant Petal. Visit the mayor and Peony to make the Reins of Unity. At the Crown Shrine, put the carrot in the stable basket. Catch mounted Calyrex after becoming Champion, then report to Peony.",
         "entities": [
           {
             "kind": "item",
@@ -76,7 +76,9 @@
       "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
       "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
       "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:The_Crown_Tundra/Part_2",
+      "https://www.youtube.com/watch?v=5kWNvCfmUkI"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -89,7 +91,7 @@
     "sections": [
       {
         "heading": "Start here",
-        "text": "Whistle at the Iron Ruins entrance for Registeel. Equip your lead Pokémon with an Everstone for the Rock Peak Ruins and Regirock. Put Cryogonal first for the Iceberg Ruins and Regice. Inside each ruin, light the floor panels and interact with the statue.",
+        "text": "Whistle at the Iron Ruins entrance for Registeel. Equip your lead Pokémon with an Everstone for the Rock Peak Ruins and Regirock. Put Cryogonal first for the Iceberg Ruins and Regice. Inside each ruin, light the floor panels and interact with the statue. If you knock out a temple Regi, relight the floor pattern and interact with the statue again.",
         "entities": [
           {
             "kind": "item",
@@ -129,7 +131,8 @@
       "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
       "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
       "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://www.smogon.com/ingame/guides/swsh_shiny_hunt"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -150,7 +153,7 @@
       },
       {
         "heading": "Before moving on",
-        "text": "Catch all three and report the bird clue to Peony. These birds are available in both Sword and Shield, and their types differ from the original forms."
+        "text": "Catch all three and report the bird clue to Peony. These birds are available in both Sword and Shield, and their types differ from the original forms. If you knock out one of the birds, look for it again in the same region. It respawns."
       }
     ],
     "references": [
@@ -158,7 +161,8 @@
       "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
       "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
       "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Roaming_Pok%C3%A9mon"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -170,16 +174,20 @@
     "description": "Finish the expedition and return to the Max Lair for additional hunts.",
     "sections": [
       {
-        "heading": "Start here",
-        "text": "After reporting the three clues, inspect the clue left in Peony’s Freezington home and take it to him at the Max Lair to open the Ultra Beast hunt. Check each Dynamax Adventure route for version availability. Joining a host from the other version can provide routes unavailable in your own version."
+        "heading": "Peony’s fourth clue and the Ultra Beasts",
+        "text": "After reporting all three clues, pick up the clue in Peony’s Freezington house and show it to him at the Max Lair to unlock Ultra Beasts in Dynamax Adventures. Receive a gift Poipole after catching five Ultra Beasts in the adventures. Join a host from the other version for routes exclusive to that version. For example, Ho-Oh is a Sword-native route and Lugia is Shield-native. Join a host with the other route and ask the scientist to record its location so you can try it again. Once you keep an end-of-route Legendary or Ultra Beast, you cannot keep another of that species from an Adventure on that save."
       },
       {
-        "heading": "Main objective",
-        "text": "For optional exploration, collect Sonia’s footprints for Cobalion, Terrakion, and Virizion. With those three in your party, make curry near the marked spot on the small island at Ballimere Lake to reveal Keldeo."
+        "heading": "Sonia’s footprints and Keldeo",
+        "text": "After becoming Champion, find the footprints near the Freezington base. Collect 50 pairs for each of Cobalion, Terrakion and Virizion and report to Sonia. After catching all three, show them to Sonia. Bring all three in your party and cook curry by the marked cooking pot on the small island in Ballimere Lake to attract Keldeo."
       },
       {
-        "heading": "Before moving on",
-        "text": "Check Wyndon for the Galarian Star Tournament after completing the base-game and expansion stories. Keep the expedition reports, optional hunts, and tournament as separate completion milestones."
+        "heading": "Galarian Star Tournament",
+        "text": "Finish the base-game post-game story as well as the Isle of Armor and Crown Tundra stories. When Leon calls, go to Wyndon Stadium to enter the doubles tournament with a partner."
+      },
+      {
+        "heading": "Cosmog and Galarian Slowking",
+        "text": "After saving Freezington from Glastrier or Spectrier, visit the elderly woman caring for Cosmog to receive it. For Galarian Slowking, find the NPC in the Roaring-Sea Caves who exchanges 15 Galarica Twigs for a Galarica Wreath, then use the wreath on Galarian Slowpoke."
       }
     ],
     "references": [
@@ -187,7 +195,11 @@
       "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
       "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
       "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Sword_and_Shield",
+      "https://bulbapedia.bulbagarden.net/wiki/Galarian_Star_Tournament",
+      "https://bulbapedia.bulbagarden.net/wiki/Roaring-Sea_Caves",
+      "https://bulbapedia.bulbagarden.net/wiki/Dynamax_Adventure"
     ],
     "verifiedOn": "2026-12-02"
   }

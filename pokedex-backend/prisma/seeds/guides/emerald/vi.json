@@ -1101,7 +1101,7 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_19",
-      "https://www.serebii.net/emerald/elitefour.shtml"
+      "https://www.youtube.com/watch?v=6XlgKCccMIw"
     ],
     "verifiedOn": "2026-12-01"
   },
@@ -1227,7 +1227,7 @@
       },
       {
         "heading": "4. Nhánh vé sự kiện",
-        "text": "Eon Ticket mở Southern Island để gặp Lati còn lại. AuroraTicket mở Birth Island và Deoxys dạng Speed trong Emerald. MysticTicket mở Navel Rock với Lugia và Ho-Oh. Old Sea Map mở Faraway Island và Mew ở những bản phát hành có phân phối phù hợp. Kiểm tra vé hợp lệ của bản bạn đang chơi."
+        "text": "Eon Ticket mở Southern Island để gặp Pokémon Eon còn lại. AuroraTicket mở Birth Island để gặp Deoxys Speed Forme trong Emerald. MysticTicket mở Navel Rock để gặp Lugia và Ho-Oh. Old Sea Map để gặp Mew tại Faraway Island chỉ được phát cho Emerald tiếng Nhật tại các sự kiện ở Nhật Bản và Đài Loan."
       },
       {
         "heading": "Checklist",
@@ -1237,9 +1237,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_%28Emerald%29",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Emerald/Part_18",
-      "https://www.serebii.net/emerald/regi.shtml"
+      "https://www.serebii.net/emerald/regi.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Old_Sea_Map"
     ],
-    "verifiedOn": "2026-12-01"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "emerald",

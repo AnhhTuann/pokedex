@@ -80,7 +80,7 @@
       },
       {
         "heading": "Togepi Egg and the southern exit",
-        "text": "After the Gym, speak to Elm’s aide in Violet’s Pokémon Center with a free party slot to receive the Egg that can hatch into Togepi. Optionally trade a Bellsprout for Onix in town. Once you have the badge, continue south onto Route 32 toward Union Cave."
+        "text": "After the Gym, speak to Elm’s aide in Violet’s Pokémon Center with a free party slot to receive the Egg that can hatch into Togepi. Optionally trade a Bellsprout for Onix in town. The man at the north end of Route 32 checks both the Zephyr Badge and whether you accepted the Egg. After collecting both, speak to him for a Miracle Seed and head south toward Union Cave."
       },
       {
         "heading": "Checklist",
@@ -91,7 +91,9 @@
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/VioletGym.asm",
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/SproutTower3F.asm",
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/VioletPokecenter1F.asm",
-      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm"
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route32.asm#L45-L85",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/VioletPokecenter1F.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -202,7 +204,7 @@
       },
       {
         "heading": "Cross the sea",
-        "text": "Bring a Pokémon that knows Surf. Cross Routes 40 and 41 to Cianwood and visit the pharmacy for the SecretPotion. Pick up HM04 Strength from the Sailor in the Olivine Café if you need it for Chuck’s boulder puzzle."
+        "text": "Bring a Pokémon that knows Surf. Cross Routes 40 and 41 to Cianwood and visit the pharmacy for the SecretPotion. Before leaving Olivine, pick up HM04 Strength from the Sailor in the café and teach it to a compatible Pokémon. The Plain Badge enables its field use. Use Strength to clear the boulders blocking the way to Chuck."
       },
       {
         "heading": "Chuck and Fly",
@@ -215,7 +217,10 @@
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineCafe.asm",
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodPharmacy.asm",
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodGym.asm",
-      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodCity.asm"
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodGym.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineCafe.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/engine/events/overworld.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -477,7 +482,7 @@
       },
       {
         "heading": "Raikou, Entei and Suicune",
-        "text": "Enter the Burned Tower basement and approach the three beasts to release them into Johto. Their routes change as you travel. Once you have seen one, consult its Pokédex Area page. Prepare a fast user of Mean Look or another move that can prevent fleeing."
+        "text": "Once you reach the three beasts in the Burned Tower basement, all three roam Johto at Lv. 40. Their routes change as you travel. Once you have seen one, consult its Pokédex Area page. Prepare a fast user of Mean Look or another move that can prevent fleeing."
       },
       {
         "heading": "The 26 Unown forms",
@@ -491,7 +496,11 @@
       "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/WhirlIslandLugiaChamber.asm",
       "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/BurnedTowerB1F.asm",
       "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RuinsOfAlphResearchCenter.asm",
-      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/constants/pokemon_constants.asm"
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/constants/pokemon_constants.asm",
+      "https://github.com/pret/pokegold/blob/master/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokegold/blob/master/maps/WhirlIslandLugiaChamber.asm",
+      "https://github.com/pret/pokegold/blob/master/maps/BurnedTowerB1F.asm",
+      "https://github.com/pret/pokegold/blob/master/engine/overworld/wildmons.asm"
     ],
     "verifiedOn": "2026-12-02"
   },

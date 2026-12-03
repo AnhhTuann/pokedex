@@ -436,21 +436,23 @@
       },
       {
         "heading": "The Ultra Space Journey",
-        "text": "You ride on Solgaleo's back through Ultra Space — a perilous journey past countless Ultra Wormholes and looming Ultra Beasts. Solgaleo leads the way through the void, dodging the giant creatures. This cinematic sequence showcases Solgaleo's power and its deep bond with Nebby/Cosmog."
+        "text": "Follow Lillie through the wormhole Solgaleo opens. Walk down the path ahead once you arrive in Ultra Space."
       },
       {
-        "heading": "Island Challenge Complete",
-        "text": "After crossing Ultra Space, you return to the normal world — and the Island Challenge is complete. You have defeated all seven Totem Pokémon (Gumshoos, Wishiwashi, Salazzle, Lurantis, Vikavolt, Mimikyu, Kommo-o) and all four island kahunas. You may now travel to the summit of Mount Lanakila to enter the Alola Pokémon League and claim the title of champion."
+        "heading": "Lusamine’s final battle",
+        "text": "Follow the path past Guzma and confront Lusamine. After fusing with Nihilego, she battles with Lv. 50 Clefable, Lilligant, Mismagius, Milotic and Bewear. Each begins with a boosted stat. Prepare for Clefable’s Moonblast and Milotic’s Recover. Win so Nebby can separate Lusamine from Nihilego."
       },
       {
-        "heading": "Chapter 13 Checklist",
-        "text": "Completed: reach the Altar of the Sunne; play the Sun Flute and Moon Flute; witness Nebby's evolution into Solgaleo; ride Solgaleo through Ultra Space; finish the Island Challenge. Next: the Alola Pokémon League and the champion's coronation."
+        "heading": "Catch Solgaleo and go to the League",
+        "text": "Back at the altar, save and catch Lv. 55 Solgaleo when it challenges you. Its Psychic/Steel typing resists many attacks; choose a move that safely lowers its HP. Then head from Tapu Village to Mount Lanakila for the Alola Pokémon League."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_24",
       "https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Sunne",
-      "https://bulbapedia.bulbagarden.net/wiki/Solgaleo"
+      "https://bulbapedia.bulbagarden.net/wiki/Solgaleo",
+      "https://www.youtube.com/watch?v=5uiwnl9KmX0",
+      "https://www.serebii.net/sunmoon/aetherfoundation.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -494,33 +496,35 @@
     "sections": [
       {
         "heading": "Looker and the Ultra Beasts",
-        "text": "After becoming champion, you receive an Enigmatic Card from Looker, the Interpol agent who hunts Ultra Beasts. He gives you Beast Balls — specially effective against Ultra Beasts — and missions to capture them. Sun/Moon features seven Ultra Beasts: Nihilego, Buzzwole (Sun exclusive), Pheromosa (Moon exclusive), Xurkitree, Celesteela (Moon), Kartana (Sun), and Guzzlord. Each appears at a different location at high levels (55-70) and resists capture — sleep or paralyze them and finish with Beast Balls."
+        "text": "After the League, follow the Enigmatic Card to the Route 8 motel. Meet Looker and Anabel, then visit Aether Paradise for Beast Balls. Complete each assignment and report back for the next: Nihilego, the local Buzzwole or Pheromosa, Xurkitree, the local Kartana or Celesteela, then Guzzlord at Resolution Cave."
       },
       {
         "heading": "Tapu Guardians and the Ruins",
-        "text": "The four Tapu guardians — Tapu Koko (Ruins of Conflict), Tapu Lele (Ruins of Life), Tapu Bulu (Ruins of Abundance), and Tapu Fini (Ruins of Hope) — can be caught after becoming champion. Each waits at level 60 in its island's ruins and is a powerful Legendary with an exclusive Z-Move (Nature's Madness, Guardian of Alola, Wood Hammer, and company). They are must-haves for any endgame team."
+        "text": "The four guardians wait at their ruins after the League: Tapu Koko at Ruins of Conflict on Melemele, Tapu Lele at Ruins of Life on Akala, Tapu Bulu at Ruins of Abundance on Ula’ula and Tapu Fini at Ruins of Hope on Poni. Each is Lv. 60."
       },
       {
         "heading": "Zygarde and Type: Null",
-        "text": "Zygarde is a Ground/Dragon Legendary assembled from Zygarde Cells and Cores scattered across Alola. You need the Zygarde Cube (found in Poni Grove) and the Reassembly Machine on Route 16 in Ula'ula to combine them into different forms. Type: Null is a Normal-type gift from Gladion at Aether Paradise after championing — it evolves into Silvally at high friendship. Both are superb post-game team options."
+        "text": "Get the Zygarde Cube in Heahea City and collect Cells and Cores across Alola. Use the Reassembly Unit at the Route 16 trailer. After the League, visit Gladion at Aether Paradise for Type: Null, which evolves with high friendship."
       },
       {
         "heading": "A Second Cosmog and the Lake of the Sunne",
-        "text": "After becoming champion, a second Cosmog can be found at the Lake of the Sunne — a lake in the parallel world. To reach it, pass through the Ultra Wormhole at the Altar of the Sunne, the gateway Solgaleo opened during the story. This is the only way to obtain a second Cosmog in retail Sun/Moon (Ultra Sun/Ultra Moon use a different method)."
+        "text": "At night in Sun after the League, bring Solgaleo to the Altar of the Sunne. Use the portal to the reverse world and visit the lake across Ula’ula Meadow to receive Cosmog."
       },
       {
-        "heading": "Battle Tree and Battle Agency",
-        "text": "The Battle Tree at Poni Gauntlet is a brutal post-game challenge run by the legends Red and Blue, offering Singles, Doubles, and Multi battles that earn Battle Points (BP) for items and Mega Stones. The Battle Agency at Festival Plaza lets you battle with borrowed Pokémon — a different kind of tactical test. Both are essential stops for perfecting your team and stockpiling resources."
+        "heading": "Battle Tree",
+        "text": "Reach the Battle Tree through Poni Gauntlet and defeat either Red or Blue at the entrance. Inside, challenge Singles, Doubles or Multi to earn BP for items."
       },
       {
         "heading": "Chapter 15 Checklist",
-        "text": "Completed: take Looker's missions; catch Ultra Beasts (Buzzwole and Kartana are Sun exclusives); catch the Tapu guardians; assemble Zygarde; receive Type: Null from Gladion; find the second Cosmog; challenge the Battle Tree and Battle Agency. This chapter unlocks Alola's vast post-game for completionists."
+        "text": "Finish the Ultra Beast assignments, visit the Tapu ruins, and pick up Type: Null and Cosmog. Use Battle Tree streaks as an optional challenge."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_26",
       "https://bulbapedia.bulbagarden.net/wiki/Ultra_Beast",
-      "https://bulbapedia.bulbagarden.net/wiki/Zygarde"
+      "https://bulbapedia.bulbagarden.net/wiki/Zygarde",
+      "https://www.youtube.com/watch?v=eU366jDTdkk",
+      "https://www.youtube.com/watch?v=TbYg6j2VpP0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -536,24 +540,24 @@
         "text": "The Z-Ring lets a Pokémon unleash its Z-Power, powered by a held Z-Crystal. Each Z-Crystal corresponds to a type (Normal, Water, Fire, Grass, Electric, Ghost, Dragon, Fairy, Ground) and unlocks one signature Z-Move — for example Hydro Vortex for Waterium Z or Inferno Overdrive for Firium Z. A Z-Move can be used once per battle, replacing the Pokémon's normal move for that turn. Z-Crystals are earned from the island Captains after clearing their trials."
       },
       {
-        "heading": "All Z-Crystals in Sun",
-        "text": "Sun features nine main Z-Crystals: Normalium Z (Ilima - Verdant Cavern), Waterium Z (Lana - Brooklet Hill), Firium Z (Kiawe - Wela Volcano Park), Grassium Z (Mallow - Lush Jungle), Electrium Z (Sophocles - Hokulani Observatory), Ghostium Z (Acerola - the megamart), Dragonium Z (Totem Kommo-o - Vast Poni Canyon), Fairium Z (Mina - Poni Island), and Groundium Z (Hapu's Grand Trial). Experiment with matching-type Pokémon to maximize each Z-Move's damage."
+        "heading": "Trial Z-Crystals",
+        "text": "The trial rewards include Normalium Z, Waterium Z, Firium Z, Grassium Z, Electrium Z, Ghostium Z and Dragonium Z. Hapu awards Groundium Z after her grand trial. In Sun, Mina gives Fairium Z at Seafolk Village."
       },
       {
         "heading": "Mega Stones in Sun",
-        "text": "Unlike earlier generations, Sun and Moon have no Mega Evolution in the main story. However, some Mega Stones are obtainable post-game: the Alakazite comes from Dexio at the Ancient Poni Path after reaching the Battle Tree area, and additional Mega Stones can be acquired through Battle Points at the Battle Tree or event distributions. Note that Sun/Moon rely on Z-Crystals rather than Mega Evolution — a defining difference of generation VII."
+        "text": "After the League, meet Dexio and Sina on Ancient Poni Path. Defeat Dexio to get the Key Stone and Alakazite, then use BP at the Battle Tree for the stones in its stock. Some stones were originally distributed separately."
       },
       {
         "heading": "NPC Trades - The Full List",
-        "text": "Alola offers seven notable NPC trades: (1) Spearow for Machop at the Route 2 Pokémon Center; (2) Lillipup for Bounsweet at the Route 5 Pokémon Center; (3) Zubat for Poliwhirl at the Konikoni City Pokémon Center; (4) Pancham for Happiny at the Sushi High Roller in Malie City; (5) Haunter for an Alolan Graveler (which auto-evolves into Golem) at the Tapu Village Pokémon Center; (6) Granbull for Steenee in Seafolk Village; and (7) Bewear for Talonflame at Poni Gauntlet before the Battle Tree. Each trade yields a Pokémon with unique stats or traits — complete them early for an edge."
+        "text": "The four standard NPC trades are Spearow → Machop at Route 2’s Pokémon Center, Lillipup → Bounsweet at Route 5’s Pokémon Center, Haunter → Alolan Graveler at Tapu Village’s Pokémon Center, and Bewear → Talonflame at Poni Gauntlet. The two traded Haunter and Graveler evolve after their exchange."
       },
       {
         "heading": "Ride Pokémon and Utilities",
-        "text": "After defeating Hala you receive the Ride Pager, letting you summon Ride Pokémon: Tauros (fast travel), Stoutland (item detection), Lapras (surfing), Charizard (flying), Mudsdale (rough terrain), Sharpedo (diving), and Machamp (rock breaking). Solgaleo also functions as a Ride Pokémon after its summoning. This system replaces traditional HM field moves — simply register them on the Ride Pager instead of teaching field techniques."
+        "text": "Use Tauros Charge to smash ground rocks, Stoutland Search to find hidden items, Lapras Paddle to cross water, Charizard Glide to fly to registered destinations, Mudsdale Gallop on rocky terrain, Sharpedo Jet to smash rocks in water, and Machamp Shove to push heavy blocks."
       },
       {
         "heading": "Chapter 16 Checklist",
-        "text": "Completed: understand the Z-Ring/Z-Crystal system; know how to earn all nine Z-Crystals; know where post-game Mega Stones come from; finish all seven NPC trades; use the Ride Pager effectively. This chapter wraps up everything you need to optimize your Sun journey and post-game."
+        "text": "Match each crystal to a compatible move, check Dexio’s post-game battle, and track which NPC trades or Ride Pokémon you still need."
       }
     ],
     "references": [

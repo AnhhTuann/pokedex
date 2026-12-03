@@ -365,38 +365,40 @@
     "gameVersion": "black-2",
     "language": "vi",
     "order": 11,
-    "chapterTitle": "Giant Chasm: Ghetsis và Black Kyurem thức tỉnh",
-    "description": "Chiến đấu qua Neo Team Plasma trong Giant Chasm, chứng kiến Kyurem hấp thụ rồng của N, đánh bại đội hình sáu Pokémon của Ghetsis, và nhận HM05 Waterfall.",
+    "chapterTitle": "Giant Chasm: Black Kyurem và Ghetsis",
+    "description": "Lên Plasma Frigate ở Giant Chasm, hạ Black Kyurem và Ghetsis, rồi đi Route 23 đến Victory Road.",
     "sections": [
       {
-        "heading": "Giant Chasm",
-        "text": "Giant Chasm là hố rừng nơi Plasma Frigate cập bến. Chiến đấu qua từng đợt lính Neo Team Plasma trong rừng — mang độ phủ hệ Đấu và Băng cùng nhiều vật phẩm hồi phục, vì các trận cao trào đánh rất đau."
+        "heading": "Trở lại Giant Chasm",
+        "text": "Sau khi Plasma Frigate rời Route 21, quay lại qua Humilau City và Route 22. Vào Giant Chasm, đi tiếp đến khu rừng trong hố sâu rồi lên Plasma Frigate."
       },
       {
-        "heading": "Kyurem và hai con rồng",
-        "text": "Giữa chasm, cốt truyện đạt đỉnh: Pokémon rồng huyền thoại Kyurem xuất hiện, và rồng của N (Zekrom ở Black 2, Reshiram ở White 2) hiện thân. Kyurem hấp thụ rồng của N vào cơ thể — Black Kyurem ở Black 2 — rồi tấn công. Bạn không thể bắt Kyurem trong cốt truyện; đó là sự kiện theo kịch bản."
+        "heading": "Plasma Frigate và Colress",
+        "text": "Ở lượt này trong Black 2, gạt công tắc đổi lối ống để gặp các Grunt ở hai bên. Thắng Grunt giữ Plasma Card, rồi hỏi các Grunt khác để lấy gợi ý mật khẩu. Dùng thẻ và nhập mật khẩu ở máy cạnh màng chắn. Qua khu chỉ huy, rồi dùng ô dịch chuyển tới Colress."
       },
       {
-        "heading": "Trận N",
-        "text": "N — thiếu niên nghiên cứu plasma đã dẫn dắt Neo Team Plasma — bước vào đánh bạn với đội hình đầy đủ của mình. Hãy coi đây là trận boss lớn: hồi phục trước và mang sáu Pokémon mạnh nhất."
+        "heading": "Black Kyurem cấp 55",
+        "text": "Sau khi thắng Colress, trở lại khu chỉ huy và bước lên ô dịch chuyển còn lại. Vượt qua Shadow Triad, rời tàu rồi vào hang phía bắc khu rừng. N đến cùng Zekrom. Ghetsis hợp thể Kyurem với Pokémon của N. Đánh bại Black Kyurem cấp 55 bằng đòn Giác đấu, Đá, Thép hoặc Rồng. Bạn không thể dùng Poké Ball ở trận này."
       },
       {
-        "heading": "Thủ lĩnh Gym Ghetsis",
-        "text": "Boss cuối cùng là Ghetsis — chủ tịch bí ẩn của Team Plasma. Đội hình Normal của ông gồm sáu Pokémon tới cấp 52: Cofagrigus, Seismitoad (Nước/Đất — chỉ hệ Cỏ đánh siêu hiệu quả), Eelektross (Levitate khiến nó miễn hệ Đất), Drapion, Toxicroak và Hydreigon cầm Life Orb làm ace. Hãy lên kế hoạch độ phủ cho mọi hệ — Life Orb của Hydreigon khiến nó là mối đe lớn nhất."
+        "heading": "Ghetsis",
+        "text": "Sau khi hai Pokémon tách ra, Ghetsis thách đấu. Ở chế độ Normal, ông dùng Cofagrigus, Seismitoad, Eelektross, Drapion và Toxicroak cấp 50, cùng Hydreigon cấp 52 cầm Life Orb. Đòn hệ Cỏ rất hiệu quả với Seismitoad còn Eelektross có Levitate."
       },
       {
-        "heading": "Chiến thắng và HM05 Waterfall",
-        "text": "Sau khi Ghetsis ngã, Neo Team Plasma sụp đổ và chasm yên tĩnh. Tại lối vào Victory Road, N trao HM05 Waterfall trước khi chia tay. Chương cốt truyện kết thúc ở đây — bạn đã có đủ tám huy hiệu và con đường tới League đã mở."
-      },
-      {
-        "heading": "Điều mở khóa tiếp theo",
-        "text": "Hãy tới Route 23 và Victory Road. Bên trong Victory Road, Hugh chặn bạn cho một trận cốt truyện cuối cùng trước khi bạn thách đấu Elite Four và Champion Iris."
+        "heading": "Đi tiếp đến Victory Road",
+        "text": "Sau khi hạ Ghetsis, quay qua khu rừng và ra lối dẫn đến Route 23. Trong hậu truyện, bạn có thể bắt Kyurem thường và lấy DNA Splicers sau khi bắt Zekrom ở Dragonspiral Tower."
       }
     ],
     "references": [
       "https://pokemonblack2.org/walkthrough/humilau-city/",
       "https://www.serebii.net/black2white2/gyms.shtml",
-      "https://www.thonky.com/pokemon-black-2-white-2/"
+      "https://www.thonky.com/pokemon-black-2-white-2/",
+      "https://www.youtube.com/watch?v=dQEUj8OOT4k",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2/Part_14",
+      "https://www.youtube.com/watch?v=pQZx9E1rOtA",
+      "https://www.youtube.com/watch?v=tPCmIMe2IEA",
+      "https://bulbapedia.bulbagarden.net/wiki/Plasma_Frigate",
+      "https://www.serebii.net/pokearth/unova/plasmafrigate.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -483,7 +485,7 @@
     "sections": [
       {
         "heading": "Alder và Black Tower",
-        "text": "Điểm dừng hậu kỳ đầu tiên là Floccesy Town, nơi Alder — đồng nghiệp của Giáo sư Juniper — khiêu chiến bạn. Đánh bại ông và ông mở Black Tower (White 2 có White Treehollow thay thế) — cơ sở chiến đấu mười khu vực với cấp độ tăng dần khi leo. Dọn sạch cả mười khu vực, Benga sẽ tặng Gible shiny đảm bảo (người chơi White 2 nhận Dratini shiny)."
+        "text": "Sau Hall of Fame, đấu Alder ở Floccesy Town để mở Black Tower. Qua mười khu vực và đánh bại Benga ở khu 10. Gặp lại Benga trong nhà Alder ở Floccesy Town để nhận Gible Shiny."
       },
       {
         "heading": "N's Castle và Zekrom",
@@ -499,13 +501,15 @@
       },
       {
         "heading": "Mục tiêu hậu kỳ khác",
-        "text": "Ngoài các huyền thoại: thắng World Leaders Tournament mười lần để mở Champions Tournament (nơi Red xuất hiện), nâng Join Avenue tới hạng cao để giảm giá cửa hàng, hoàn thành phim hậu kỳ của Pokéstar, hoàn thành National Pokédex để nhận Shiny Charm từ Cedric và Giáo sư Juniper, và lấp đầy Pokédex Unova để nhận giấy phép Nature Preserve cùng Haxorus shiny."
+        "text": "Tại Pokémon World Tournament, thắng World Leaders Tournament mười lần để mở Champions Tournament. Đăng ký những loài yêu cầu của Pokédex Unova ở trạng thái đã nhìn thấy, xin Permit từ Giáo sư Juniper rồi bay từ Mistralton đến Nature Preserve để gặp Haxorus Shiny. Shiny Charm yêu cầu mốc bắt Pokémon của National Pokédex."
       }
     ],
     "references": [
       "https://pokemonblack2.org/post-game/",
       "https://pokemonblack2.org/version-differences/",
-      "https://www.serebii.net/black2white2/ingametrade.shtml"
+      "https://www.serebii.net/black2white2/ingametrade.shtml",
+      "https://www.youtube.com/watch?v=e79OAGBDBYE",
+      "https://www.youtube.com/watch?v=ni-zWczWjos"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -534,7 +538,7 @@
       },
       {
         "heading": "HM05 Waterfall",
-        "text": "Waterfall do N trao tại lối vào Victory Road sau khi đánh bại Ghetsis. Nó bắt buộc cho các đoạn thác nước Victory Road và chặng cuối cốt truyện chính."
+        "text": "N trao Waterfall tại lối vào Victory Road. Dạy chiêu này để leo các thác dẫn tới đường phụ và vật phẩm."
       },
       {
         "heading": "HM06 Dive",
@@ -542,11 +546,11 @@
       },
       {
         "heading": "Không phải HM: Rock Smash và Flash",
-        "text": "Khác các thế hệ trước, Rock Smash là TM (TM94) trong Black 2 và White 2 chứ không phải HM — hữu ích cho quặng và đá nứt. Flash là TM70 từ Mode Street ở Castelia và cần để nhìn rõ trong các hang tối như Mistralton Cave."
+        "text": "Rock Smash là TM94 trong hai bản này. Một người trong hẻm hẹp ở Castelia trao TM70 Flash. Flash chiếu sáng hang tối như Mistralton Cave."
       },
       {
         "heading": "Vật phẩm cạnh tranh thiết yếu",
-        "text": "Cho chơi cạnh tranh, vật phẩm quan trọng chia vài nhóm. Vật phẩm cầm: Life Orb, Choice Specs/Band/Scarf, Expert Belt, Assault Vest, Focus Sash, Eviolite và Prism Scale cho Pokémon chưa tiến hóa, các loại Gem tăng hệ, Air Balloon, Big Root và Silk Scarf. Vật phẩm battle: X Attack/Defense/Special Attack/Special Defense/Speed, Dire Hit, Guard Spec và Full Restore cho tình huống khẩn cấp. Vật phẩm hỗ trợ: vitamin (HP Up, Protein, Calcium, Iron, Zinc, Carbos, PP Up/Max), Rare Candy, Heart Scale cho Move Reminder và EXP Share. Nguồn gồm Poké Mart, Battle Company, cửa hàng Join Avenue, giải thưởng Pokéstar Studios và vật phẩm nhặt qua khả năng Pickup."
+        "text": "Với vật phẩm cầm tay, xem quầy BP của Battle Subway hoặc Pokémon World Tournament để tìm Choice item và Life Orb. Eviolite hỗ trợ Pokémon còn khả năng tiến hóa. Prism Scale cho Feebas tiến hóa khi trao đổi có cầm vật phẩm này. Gặp Move Reminder để đổi Heart Scale lấy chiêu học lại."
       }
     ],
     "references": [
@@ -569,7 +573,7 @@
       },
       {
         "heading": "Tam Kiếm sĩ",
-        "text": "Ba Kiếm sĩ đứng ngay trước mắt trong hậu kỳ: Cobalion trên Route 13, Terrakion trên Route 22 và Virizion trên Route 11 — tất cả khoảng cấp 45. Bạn đi ngang chúng trong cốt truyện chính; chúng chỉ kích hoạt sau credits."
+        "text": "Có thể đấu Cobalion trên Route 13, Virizion trên Route 11 và Terrakion trên Route 22 ở cấp 45 ngay trong cốt truyện. Chuẩn bị khi lần đầu đi qua các tuyến này."
       },
       {
         "heading": "Tam Hồ",
@@ -591,7 +595,8 @@
     "references": [
       "https://pokemonblack2.org/post-game/",
       "https://pokemonblack2.org/version-differences/",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2",
+      "https://www.youtube.com/watch?v=ni-zWczWjos"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -616,25 +621,28 @@
       },
       {
         "heading": "Route 15: Rotom đổi Ditto",
-        "text": "Trong xe caravan trên Route 15, một trainer tên Lillian đổi Rotom cấp 60 của cô (Levitate, Max Elixir, tính Calm) lấy Ditto của bạn — giống giao dịch trong Black and White. Rotom là Pokémon toàn diện mạnh, và bản trade không thể shiny."
+        "text": "Gặp nhà khoa học Lillian trong xe kéo phía tây Poké Transfer Lab trên Route 15. Đưa Ditto để nhận Bucky, Rotom cấp 60 có Levitate, tính cách Calm và cầm Max Elixir."
       },
       {
         "heading": "Accumula Town: Hai lần trade với Diana",
-        "text": "Trong tòa nhà cực nam Accumula Town, Diana đổi Ambipom cấp 40 (Pickup, Sitrus Berry, tính Jolly) lấy Excadrill của bạn. Sau trade đó cô ấy mở lần hai: Alakazam cấp 40 (Synchronize, Lum Berry, tính Timid) lấy Hippowdon. Diana có thể đánh lại sau mỗi trade nên bạn có thể thách đấu cô ấy."
+        "text": "Trong căn nhà xa nhất về phía tây nam Accumula Town, Diana đổi Ambipom Ambidexter cấp 40 lấy Excadrill trước. Thắng trận đấu sau giao dịch để mở lần đổi thứ hai, Alakazam Beardy cấp 40 lấy Hippowdon. Cô có thể đấu với bạn một lần nữa sau giao dịch thứ hai."
       },
       {
         "heading": "Yancy và Curtis: Trader hàng ngày",
-        "text": "Các trade lớn nhất là trao đổi hàng ngày với Yancy (nếu bạn là nam) hoặc Curtis (nếu bạn là nữ). Nhiệm vụ rất dài: tìm Dropped Item ở Nimbasa City, trả lại sau khoảng mười cuộc gọi theo khu vực qua Xtransceiver, đạt 30 cuộc gọi, gặp họ tại vòng đu quay Nimbasa quanh cuộc gọi thứ 50, rồi chờ một ngày và gọi lại để mở trade. Khi mở, họ đưa danh sách Pokémon cấp 50 xoay vòng — Meowth, Wobbuffet, Ralts, Shieldon, Rhyhorn, Shellos, Mawile, Spiritomb, Snorlax, Teddiursa, Spinda và Togepi cho Yancy; Mankey, Wobbuffet, Ralts, Cranidos, Rhyhorn, Shellos, Sableye, Spiritomb, Snorlax, Phanpy, Spinda và Togepi cho Curtis — và chấp nhận bất kỳ Pokémon nào bạn đưa, mỗi ngày một lần. Pokémon của họ có tính cách và vật phẩm cầm cố định."
+        "text": "Nhặt Dropped Item ở Nimbasa City rồi nghe các cuộc gọi tại những điểm kích hoạt cho đến khi có thể trả món đồ tại vòng đu quay. Tiếp tục gọi chủ nhân qua Xtransceiver. Sau khi qua giải đấu, gọi lại sau khi sang ngày mới để hẹn đổi tại vòng đu quay. Nhân vật nam gặp Yancy, nhân vật nữ gặp Curtis. Họ đổi một Pokémon có Hidden Ability theo danh sách luân phiên lấy bất kỳ Pokémon đủ điều kiện nào, mỗi ngày một lần."
       },
       {
         "heading": "Lưu ý",
-        "text": "Hầu hết trade NPC chỉ một lần và Pokémon nhận được không thể shiny, dù có tính cách, khả năng và vật phẩm cầm cố định. Trade Yancy/Curtis lặp lại hàng ngày và là cách duy nhất có một số loài không cần sự kiện hay Dream Radar. Luôn gửi Pokémon định trade vào PC trước nếu muốn giữ — Pokémon đưa đi mất vĩnh viễn."
+        "text": "Các giao dịch ở thị trấn và các tuyến đường chỉ thực hiện một lần. Hãy lưu game và lấy lại vật phẩm đang cầm nếu muốn giữ trước khi trao đổi."
       }
     ],
     "references": [
       "https://www.serebii.net/black2white2/ingametrade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_2_and_White_2",
-      "https://pokemonblack2.org/post-game/"
+      "https://pokemonblack2.org/post-game/",
+      "https://www.youtube.com/watch?v=sx5xk0L8ETQ",
+      "https://www.serebii.net/black2white2/droppeditem.shtml",
+      "https://github.com/fuddlesworth/pokebw2/tree/main/res/field/trades"
     ],
     "verifiedOn": "2026-12-02"
   }

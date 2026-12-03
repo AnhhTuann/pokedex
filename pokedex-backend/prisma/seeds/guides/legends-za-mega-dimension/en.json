@@ -16,7 +16,7 @@
       },
       {
         "heading": "Before moving on",
-        "text": "Complete the first survey, battle Korrina as directed and defeat Rogue Mega Absol Z. Check the Hyperspace Missions list for the next Hotel Z event before looking for a new survey."
+        "text": "Complete the first survey, battle Korrina as directed and defeat Rogue Mega Absol Z. Check the Hyperspace Missions list for the next Hotel Z event before looking for a new survey. Catch Absol after winning to complete the objective and receive Absolite Z."
       }
     ],
     "references": [
@@ -41,7 +41,7 @@
       },
       {
         "heading": "Main objective",
-        "text": "In Mission 4, accompany Ansha and Korrina to the museum and Café Soleil. Investigate the strategy room in Mission 5. In Mission 6, return to the survey loop and clear Rogue Mega Tatsugiri. Back at Hotel Z, check on Naveen to finish Mission 7."
+        "text": "In Mission 4, accompany Ansha and Korrina to the museum and Café Soleil. Investigate the strategy room in Mission 5. In Mission 6, return to the survey loop and clear Rogue Mega Tatsugiri. Back at Hotel Z, check on Naveen to finish Mission 7. Catch Staraptor after its battle and Tatsugiri after its own battle. Both captures are survey objectives."
       },
       {
         "heading": "Before moving on",
@@ -52,7 +52,8 @@
       "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
       "https://legends.pokemon.com/en-us/news/new_allies",
       "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
-      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -65,11 +66,11 @@
     "sections": [
       {
         "heading": "Start here",
-        "text": "Use the new mission markers to complete Mission 8’s survey and defeat Rogue Mega Meowstic. Continue to Mission 9’s survey and face Rogue Mega Heatran. Afterward, return to Hotel Z and check on Lida for Mayhem at Midnight."
+        "text": "Use the new mission markers to complete Mission 8’s survey and defeat Rogue Mega Meowstic. Continue to Mission 9’s survey and face Rogue Mega Heatran. Afterward, return to Hotel Z and check on Lida for Mayhem at Midnight. Catch both Meowstic and Heatran after their respective fights to clear the surveys."
       },
       {
         "heading": "Main objective",
-        "text": "Complete the final survey and follow the story instructions into Darkrai’s distortion. During Rogue Mega Darkrai, watch its attack patterns and move out of telegraphed areas before sending your Pokémon back in. Catch Darkrai after the encounter, then watch the ending.",
+        "text": "In Hyperspace Mission 11, earn 50,000 survey points. Use Corbeau and Philippe’s recipe and Épice Noire to make the Bad Dreams Cruller, then take it to Prism Tower to open the distortion. Fight Darkrai first in its regular form and then in its Rogue Mega form. Move out of the marked attack areas and recall drowsy Pokémon before Darkrai’s Bad Dreams drains their HP. After the fight, catch Darkrai and receive its Mega Stone.",
         "entities": [
           {
             "kind": "pokemon",
@@ -89,7 +90,9 @@
       "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
       "https://legends.pokemon.com/en-us/news/new_allies",
       "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
-      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions/hyperspacelumiosesurveyno.6.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -122,7 +125,7 @@
       },
       {
         "heading": "Main objective",
-        "text": "Continue the Rayquaza research and use Ansha’s Delta Old-Fashioned Donut recipe for the emerald distortion. Prepare for both phases of the Rayquaza encounter and keep moving when the twisters form. Catch Rayquaza, then report back to Ansha at Hotel Z.",
+        "text": "After catching both Groudon and Kyogre, join Ansha on the roof of Hotel Z to reveal the portal. Earn 100,000 survey points for the Delta Old-Fashioned Donut recipe, then use the donut to reach Rayquaza. Prepare for both phases and keep moving when the twisters form. Catch Rayquaza, then report back to Ansha at Hotel Z.",
         "entities": [
           {
             "kind": "pokemon",
@@ -136,6 +139,14 @@
       {
         "heading": "Before moving on",
         "text": "Check Hyperspace Missions 12–14, then continue optional Hyperspace Pokédex entries, Mega Stone collection, or side missions. These activities can continue after Ansha’s story concludes."
+      },
+      {
+        "heading": "Mythical Pokémon in Side Missions 191–196",
+        "text": "Check the side mission list after the DLC story. Missions 191 and 192 lead to Genesect and Marshadow. Mission 193, Dreams of Meltan, covers both Meltan and Melmetal. Follow Missions 194–196 for Volcanion, Magearna and Hoopa. Track the individual mission markers to reach each encounter."
+      },
+      {
+        "heading": "EX3: Raging Lightning",
+        "text": "Finish The Greatest Gift and the Diancie and Mewtwo missions (EX1 and EX2). Obtain Popping Candy and show it to Ansha to make the Plasma-Glazed Donut. Follow EX3 to battle Rogue Mega Zeraora. Win the fight to catch Zeraora and obtain Zeraorite."
       }
     ],
     "references": [
@@ -143,7 +154,9 @@
       "https://legends.pokemon.com/en-us/news/new_allies",
       "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
       "https://www.youtube.com/watch?v=LQYL7Wpk7rc",
-      "https://www.serebii.net/legendsz-a/hyperspacemissions/thegreatestgift.shtml"
+      "https://www.serebii.net/legendsz-a/hyperspacemissions/thegreatestgift.shtml",
+      "https://www.youtube.com/watch?v=KfPPmPZe2lQ",
+      "https://www.youtube.com/watch?v=OyLnnOwKKdU"
     ],
     "verifiedOn": "2026-12-02"
   }

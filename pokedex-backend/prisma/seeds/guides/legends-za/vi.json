@@ -141,11 +141,11 @@
       },
       {
         "heading": "Bí mật của Mega Tiến Hóa (Mission 10)",
-        "text": "Trong nhiệm vụ 10, đấu đồng đội để tập Mega Evolution cho Absol bằng Mega Ring và Absolite. Tại Quasartico Inc., Vinnie sắp xếp một trận thăng hạng đặc biệt. Kiếm Challenger’s Ticket qua các trận đấu để đối đầu với ông."
+        "text": "Trong nhiệm vụ 10, đưa Absol vào đội và trang bị Absolite trước khi đấu Urbain hoặc Taunie. Bạn có thể đi tiếp dù thua trận tập. Sau đó gặp Vinnie tại sân đấu rồi kiếm 6.000 Ticket Points trong Battle Zone để lấy Challenger’s Ticket."
       },
       {
         "heading": "Đạt Rank F — Vinnie",
-        "text": "Vinnie cho bạn một cú hích hạng lớn, cho phép bỏ qua vài hạng trung gian và lên thẳng Rank F. Đối thủ vòng loại Rank F chính là Vinnie. Trận này là cột mốc: nó mở khóa các vụ Rogue Mega Evolution thành công việc chính thức của Team MZ và giới thiệu khuôn mẫu lặp lại cho phần còn lại của câu chuyện — Vinnie báo cáo một con rogue, team tách ra, và bạn dẹp yên từng con."
+        "text": "Dùng Challenger’s Ticket để đấu Vinnie. Chiến thắng đưa bạn thẳng lên Rank F. Đến văn phòng Quasartico Inc. nghe Vinnie phổ biến để mở các nhiệm vụ Rogue Mega Evolution tiếp theo."
       },
       {
         "heading": "Checklist",
@@ -154,11 +154,13 @@
     ],
     "references": [
       "https://www.serebii.net/legendsz-a/mainmissions/thesecretsofmegaevolution.shtml",
-      "https://advent.serebii.net/legendsz-a/mainmissions/chasethatmysteriouspokemon.shtml",
       "https://www.serebii.net/legendsz-a/mainmissions.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
       "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/",
-      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/"
+      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/",
+      "https://pokequery.com/games/legends-za/walkthrough",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A/Part_10",
+      "https://www.youtube.com/watch?v=yWUuNkqa7ZE"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -451,7 +453,7 @@
     "sections": [
       {
         "heading": "Cơ bản về khu",
-        "text": "Wild Zone là nơi duy nhất Pokémon hoang dã xuất hiện trong Legends: Z-A — không có route hay hang động theo nghĩa truyền thống. Các khu mở khóa theo tiến trình main mission: khu đầu tiên mở ở Mission 3, thêm nhiều khu ở Mission 5 và 10, một đợt khác ở Mission 15, và các khu sau mở dần khi cốt truyện tiến triển. Tổng cộng khoảng hai mươi khu với nhiều quần xã khác nhau."
+        "text": "Wild Zone là khu vực dành cho các điểm gặp, và Pokémon hoang dã cũng có thể xuất hiện ở những nơi khác tại Lumiose. Dùng bản đồ để biết khu nào trong 20 Wild Zone đã mở theo tiến trình."
       },
       {
         "heading": "Cơ chế bắt Pokémon",
@@ -463,21 +465,23 @@
       },
       {
         "heading": "Loài nổi bật theo đợt mở khóa",
-        "text": "Các khu sớm (1-6, mở quanh mission 3-5) có Fletchling, Bunnelby, Pidgey, Weedle, Mareep, Scatterbug, Pichu, Budew, Magikarp, Patrat, Binacle và Staryu. Khu giữa game (7-10, quanh mission 10) thêm Kadabra, Sableye, Mawile, Slowpoke, Carvanha, Tynamo và nhiều loài khác. Khu muộn (11+, quanh mission 15) có Slowbro, Gyarados, Stunfisk, Furfrou, Delibird, Snorunt và hơn nữa. Dùng checklist Wild Zone để theo dõi loài đã đăng ký."
+        "text": "Dùng bản đồ khu vực và kiểm tra các lối đi vì Pokémon không chỉ xuất hiện ở mặt đường. Với bộ ba Kalos, tìm Froakie ở Wild Zone 16, Chespin ở Wild Zone 17 và Fennekin ở Wild Zone 18."
       },
       {
         "heading": "Điểm đặc biệt và quà tặng",
-        "text": "Wild Zone 20 đáng chú ý: đây là nơi hai starter Johto còn lại (những con bạn không chọn) có thể tìm thấy, cho phép bạn hoàn thiện bộ ba starter. Một số Pokémon quà tặng không thể Shiny, nhưng cùng loài bắt trong Wild Zone thì không bị khóa shiny — mẹo hữu ích cho người sưu tầm."
+        "text": "Sau khi mở Wild Zone 20 ở hậu truyện, tìm Chikorita, Tepig, Totodile và bộ ba khởi đầu Kanto. Tepig đến từ Unova, còn Chikorita và Totodile đến từ Johto."
       },
       {
         "heading": "Checklist",
-        "text": "Học quần xã của từng khu, ưu tiên Alpha để lấy vật phẩm, bắt hai starter Johto chưa dùng ở Wild Zone 20, và dùng khu để level đội hình giữa các trận cốt truyện."
+        "text": "Dùng bản đồ theo dõi các khu đã mở, tìm Alpha khi cần và quay lại Wild Zone 20 sau khi mục tiêu hậu truyện mở khu này."
       }
     ],
     "references": [
       "https://www.serebii.net/legendsz-a/wildzones.shtml",
       "https://pokemondb.net/legends-z-a/missions",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.youtube.com/watch?v=FIY3__XyKnA",
+      "https://www.youtube.com/watch?v=VDZDHWxum18"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -490,11 +494,11 @@
     "sections": [
       {
         "heading": "Hệ thống side mission",
-        "text": "Side mission là nhiệm vụ tùy chọn đánh dấu bằng chấm than xanh dương trên bản đồ, khác với main mission dùng lục giác vàng. Mỗi lúc mở vài nhiệm vụ theo tiến trình cốt truyện, và có hơn hai trăm side mission trong bản gốc. Chúng thường gồm bắt Pokémon cụ thể, giúp cư dân hoặc chuỗi việc vặt, và cho vật phẩm, Poké Ball cùng tiến độ Pokédex."
+        "text": "Theo dõi các nhiệm vụ phụ trên bản đồ thành phố. Bản gốc có các nhiệm vụ đánh số 1–119 và hai nhiệm vụ đặc biệt EX1–EX2. Một số nhiệm vụ phụ đầu game là điều kiện của tuyến chính. Mega Dimension bổ sung một nhóm nhiệm vụ phụ riêng."
       },
       {
         "heading": "Nội dung liên quan starter",
-        "text": "Hoàn thành ba side mission cụ thể sau Mission 6 sẽ thưởng cho bạn Pokémon starter Kalos — Chespin, Fennekin và Froakie, mỗi loại một con. Các loài này cũng xuất hiện trong Wild Zone và không bị khóa ở đó. Cùng với hai starter Johto chưa dùng ở Wild Zone 20, bạn có thể sưu tầm đủ mọi dòng starter đầu game trong một file save."
+        "text": "Làm nhiệm vụ phụ 007 (A Feisty Chespin), 008 (Get Well, Fennekin) và 009 (A Challenge from Froakie) để nhận bộ ba Kalos. Ba loài cũng xuất hiện hoang dã lần lượt tại Wild Zone 17, 18 và 16."
       },
       {
         "heading": "Team MZ và Hotel Z",
@@ -510,13 +514,15 @@
       },
       {
         "heading": "Checklist",
-        "text": "Dọn side mission khi chúng xuất hiện, làm ba side mission starter sau Mission 6, ghé Hotel Z thường xuyên, và nói chuyện với mọi nhân vật mới gặp trong mạch royale."
+        "text": "Kiểm nhiệm vụ đang mở sau mỗi mốc cốt truyện, ưu tiên ba nhiệm vụ Pokémon khởi đầu Kalos nếu cần phần thưởng rồi quay lại Hotel Z để đi tiếp tuyến chính."
       }
     ],
     "references": [
       "https://pokemondb.net/legends-z-a/missions",
       "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
-      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/"
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://www.youtube.com/watch?v=VDZDHWxum18",
+      "https://www.youtube.com/watch?v=KfPPmPZe2lQ"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -529,7 +535,7 @@
     "sections": [
       {
         "heading": "Cơ chế",
-        "text": "Mega Tiến Hóa trở lại trong Legends: Z-A sau thế hệ VI. Để Mega Tiến Hóa một Pokémon bạn cần ba thứ: Mega Ring (nhận sớm trong cốt truyện), Mega Stone cho loài đó, và sự gắn kết đủ lớn với Pokémon. Trong chiến đấu thời gian thực, Mega Tiến Hóa tăng sức mạnh Pokémon giữa trận — thiết yếu cho các trận boss Rogue Mega."
+        "text": "Dùng Mega Ring có Key Stone cho Pokémon đủ điều kiện đang cầm Mega Stone phù hợp. Trong trận, nạp thanh Mega Power và kích hoạt Mega Evolution khi sẵn sàng. Khi đấu Rogue Pokémon, nhặt các quả cầu Mega Power khi chúng xuất hiện."
       },
       {
         "heading": "Mega Stone đến từ đâu",
@@ -545,13 +551,14 @@
       },
       {
         "heading": "Checklist",
-        "text": "Luôn mang Mega Ring, thu thập mọi đá từ nhiệm vụ rogue, săn đá bổ sung trong thành phố và Wild Zone, và tập Mega Tiến Hóa trong trận giao hữu trước các trận boss."
+        "text": "Thu thập Mega Stone tương thích, cho Pokémon bạn chọn cầm đá và tập nạp Mega Power trước trận Rogue tiếp theo."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A",
       "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
-      "https://legends.pokemon.com/en-us/dlc"
+      "https://legends.pokemon.com/en-us/dlc",
+      "https://legends.pokemon.com/en-au/mega-pokemon"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -591,7 +598,7 @@
       },
       {
         "heading": "Nhiệm vụ phụ và Mega Stone",
-        "text": "Nhiệm vụ phụ game gốc được đánh số 1–119, cộng EX1 và EX2. Mega Dimension thêm 120–200 cùng EX3. Mở nhật ký nhiệm vụ và tìm yêu cầu mới khi tiến triển cốt truyện. Theo dõi Mega Stone cùng Pokémon tương thích, gồm cả đá nhận từ các trận Rogue Mega."
+        "text": "Bản gốc có nhiệm vụ phụ 1–119 và EX1, EX2. Sau tuyến chính, nhận Diancite qua Mystery Gift rồi ghé Looker Bureau để làm EX1, Shine Bright like a Gemstone. Nhận Mewtwonite X và Y qua Mystery Gift cho EX2, Project M, rồi đến Lysandre Labs. Mega Dimension bổ sung nhiệm vụ phụ 120–200 và EX3."
       },
       {
         "heading": "Hoạt động có thể lặp lại",
@@ -602,7 +609,9 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A",
       "https://www.serebii.net/legendsz-a/hyperspacepokedex.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
-      "https://www.serebii.net/legendsz-a/z-aroyale.shtml"
+      "https://www.serebii.net/legendsz-a/z-aroyale.shtml",
+      "https://legends.pokemon.com/en-us/news/get-diancie",
+      "https://legends.pokemon.com/en-ca/news/get-mewtwo-and-mewtonite-stones"
     ],
     "verifiedOn": "2026-12-02"
   }

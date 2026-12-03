@@ -177,7 +177,7 @@
       },
       {
         "heading": "2. Get Cut from the captain",
-        "text": "Show the S.S. Ticket at the Vermilion dock. Board the ship and take the stairs to the upper corridor. Before the captain’s cabin, the rival stops you. Heal before approaching the corridor and bring a counter to the rival’s starter or Eevee. After beating him, speak to the captain and rub his back to receive HM01 Cut. Finish optional cabin battles and pickups before disembarking, because the ship departs after you leave with Cut."
+        "text": "Show the S.S. Ticket at the Vermilion dock. Board the ship and take the stairs to the upper corridor. Before the captain’s cabin, the rival stops you. Heal before approaching the corridor and prepare for the evolved starter your rival chose in Pallet, plus Pidgeotto, Raticate and Kadabra. After beating him, speak to the captain and rub his back to receive HM01 Cut. Finish optional cabin battles and pickups before disembarking, because the ship departs after you leave with Cut."
       },
       {
         "heading": "3. Beat Lt. Surge",
@@ -213,9 +213,10 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_5",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_6"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_6",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/data/trainers/parties.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "red",
@@ -289,11 +290,11 @@
       },
       {
         "heading": "1. Infiltrate the Game Corner",
-        "text": "Defeat the Rocket by the poster and press the switch behind it. Go down to B2F, use the spinner tiles to reach the stairway to B3F, and follow the inner route down to the B4F guard with the Lift Key. Beat him and collect the key. In Red/Blue speak to him again to make him drop it. Go back to the B2F elevator and ride to B4F. The guards here and at the top of Pokémon Tower are regular Rocket Grunts. Beat Giovanni’s Onix Lv. 25, Rhyhorn Lv. 24 and Kangaskhan Lv. 29. Water or Grass handles the first two and Fighting handles the last. Pick up the Silph Scope before leaving."
+        "text": "Defeat the Rocket by the poster and press the switch behind it. Go down to B2F, use the spinner tiles to reach the stairway to B3F, and follow the inner route down to the B4F guard with the Lift Key. Defeat him, then speak to him again to make him drop the key. Pick it up. Go back to the B2F elevator and ride to B4F. Defeat both Rocket Grunts guarding Giovanni’s door to open it. Beat Giovanni’s Onix Lv. 25, Rhyhorn Lv. 24 and Kangaskhan Lv. 29. Water or Grass handles the first two and Fighting handles the last. Pick up the Silph Scope before leaving."
       },
       {
         "heading": "2. Climb Pokémon Tower",
-        "text": "Return to Lavender and enter the tower with the scope. Fight the rival and Channelers as you climb. Use the healing zone if you need to restore your team. The ghost guarding the final stairway is Marowak Lv. 30. Beat it with Water or Grass. It cannot be caught. Continue up, defeat the remaining Rockets and speak to Mr. Fuji. He takes you home and gives you the Poké Flute."
+        "text": "Return to Lavender and enter the tower with the scope. Fight the rival and Channelers as you climb. Use the healing zone if you need to restore your team. The ghost guarding the final stairway is Marowak Lv. 30. Beat it with Water or Grass. It cannot be caught. Continue up, defeat the remaining Rockets and speak to Mr. Fuji. He takes you to his house. Speak to him again there to receive the Poké Flute."
       },
       {
         "heading": "3. Wake Snorlax",
@@ -329,9 +330,12 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_9",
-      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout"
+      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/scripts/RocketHideoutB4F.asm",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/scripts/PokemonTower7F.asm",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/scripts/MrFujisHouse.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "red",
@@ -703,7 +707,7 @@
       },
       {
         "heading": "4. Make the version’s trades",
-        "text": "Offer Abra for Mr. Mime on Route 2, Spearow for Farfetch’d in Vermilion, or Poliwhirl for Jynx in Cerulean. The Pokémon you give away leaves your team. Keep an alternative before trading a party member.",
+        "text": "Offer Abra for Mr. Mime on Route 2, Spearow for Farfetch’d in Vermilion, or Poliwhirl for Jynx in Cerulean. At the Route 5 Underground Path gatehouse, trade Nidoran♂ for Nidoran♀. Upstairs at the Route 11 gate, trade Nidorino for Nidorina. At the Route 18 gate, trade Slowbro for Lickitung. In Cinnabar Lab, trade Ponyta for Seel in the fossil room, or trade Raichu for Electrode and Venonat for Tangela in the trade room. The Pokémon you give away leaves your team. Keep an alternative before trading a party member.",
         "entities": [
           {
             "kind": "pokemon",
@@ -730,9 +734,10 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_7",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Red_and_Blue/Part_11",
-      "https://bulbapedia.bulbagarden.net/wiki/HM"
+      "https://bulbapedia.bulbagarden.net/wiki/HM",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/data/events/trades.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "red",
@@ -809,7 +814,7 @@
       },
       {
         "heading": "2. Fill the trade gaps",
-        "text": "Check your caught count and arrange link trades for exclusives, the starters you lack and trade evolutions. Kadabra, Machoke, Graveler and Haunter evolve when traded. Plan to trade back if you want both trainers to register the evolved Pokémon. To get Porygon, take a Coin Case to Celadon’s Game Corner and exchange the required coins at the nearby Prize Exchange."
+        "text": "Check your caught count and arrange link trades for exclusives, the starters you lack and trade evolutions. Kadabra, Machoke, Graveler and Haunter evolve when traded. Plan to trade back if you want both trainers to register the evolved Pokémon. Get the Coin Case in the Celadon diner, then exchange 9,999 coins for Porygon at the nearby Prize Exchange."
       },
       {
         "heading": "3. Recover useful items",
@@ -850,8 +855,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Condominiums",
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
-      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability"
+      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/data/events/prizes.asm",
+      "https://github.com/pret/pokered/blob/1982c0c7c5fee5ce28c6e3406cca1f4dc6b2b9c7/scripts/CeladonDiner.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   }
 ]

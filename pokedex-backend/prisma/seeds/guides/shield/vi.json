@@ -111,8 +111,7 @@
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_2",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_3",
       "https://www.pokemon.com/us/features/top-tips-to-begin-your-pokemon-sword-or-pokemon-shield-adventure",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
-      "https://www.serebii.net/swordshield/ss.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -203,16 +202,16 @@
         "text": "Turffield Stadium được đến từ Route 4 ở Turffield — vùng nông nghiệp trung tâm của Galar. Trước trận với Leader, bạn phải hoàn thành nhiệm vụ Gym: chăn các nhóm Wooloo vào ba chuồng trong khi tránh các Gym Trainer đóng trong đó."
       },
       {
-        "heading": "Nhiệm vụ Wooloo",
-        "text": "Yamper giúp dồn Wooloo về phía chuồng, nhưng các trainer trong mỗi chuồng sẽ thách đấu bạn, và Pokémon lang thang có thể làm đàn vật tản ra. Làm việc có hệ thống: dọn từng chuồng một và dùng khả năng của Yamper khi Wooloo lạc hướng."
+        "heading": "Lùa Wooloo",
+        "text": "Dồn đàn Wooloo về cổng chặn bằng kiện rơm. Nếu Yamper làm đàn tản ra, vòng ra phía sau để đưa chúng trở lại hướng cổng."
       },
       {
-        "heading": "Gym Leader Milo",
-        "text": "Sau nhiệm vụ, đối mặt Milo — Gym Leader hệ Cỏ. Ông Dynamax Pokémon tiêu biểu trong trận đấu, nên hãy đến với chiêu thức mạnh và lý tưởng là Pokémon kháng Cỏ hoặc đánh siêu hiệu quả."
+        "heading": "Thử thách và trận đấu với Milo",
+        "text": "Lùa Wooloo qua các cổng và tránh Yamper khiến chúng chạy tản ra. Milo dùng Gossifleur cấp 19 và Dynamax Eldegoss cấp 20. Chiêu Fire hoặc Flying hiệu quả với cả hai."
       },
       {
-        "heading": "Phần thưởng và mở khóa",
-        "text": "Chiến thắng mang lại Huy hiệu hệ Cỏ cùng một TM, nâng giới hạn cấp độ bắt và huấn luyện, đồng thời mở khóa tính năng mới. Hướng ra Route 5 phía nam Turffield về Hulbury — thành phố tiếp theo trên đường Thử thách Gym."
+        "heading": "Phần thưởng Grass Badge",
+        "text": "Thắng để nhận Grass Badge, Grass Uniform và TM10 Magical Leaf. Bạn có thể bắt Pokémon hoang dã đến cấp 25. Theo Route 5 về phía đông tới Hulbury."
       },
       {
         "heading": "Danh sách kiểm tra",
@@ -221,7 +220,9 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://bulbapedia.bulbagarden.net/wiki/Milo",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_TR_locations_%28Generation_VIII%29"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -233,8 +234,8 @@
     "description": "Đi về phía nam đến Hulbury, tìm Nessa bên hải đăng, vượt mê cung nước và lấy Huy hiệu hệ Nước.",
     "sections": [
       {
-        "heading": "Route 5 phía nam",
-        "text": "Rời Turffield về phía nam lên Galar Route 5 — tuyến đường băng qua đồng cỏ và vùng nước về phía Hulbury, một thành phố ven biển. Có các trận đấu tùy chọn và cây mọng dọc đường; mua đồ ở Turffield trước khi đi bộ đường dài."
+        "heading": "Route 5 đến Hulbury",
+        "text": "Rời Turffield về phía đông theo Route 5. Giúp bác sĩ trên cầu đối phó Team Yell để nhận Rotom Bike rồi đi tới Hulbury. Có thể ghé Pokémon Nursery nếu muốn."
       },
       {
         "heading": "Tìm Nessa",
@@ -245,12 +246,12 @@
         "text": "Nhiệm vụ của Hulbury Stadium là một mê cung đường đi bị chặn bởi các trụ nước khổng lồ. Kích hoạt công tắc để chuyển hướng dòng chảy và mở lối đi trong khi đấu với Gym Trainer dọc đường; bố cục này thưởng cho sự kiên nhẫn hơn tốc độ."
       },
       {
-        "heading": "Gym Leader Nessa",
-        "text": "Nessa Dynamax Pokémon hệ Nước tiêu biểu trong trận Leader. Chiêu hệ Điện và Cỏ là câu trả lời đáng tin; hãy mang đội hình chịu được một đòn Nước mạnh nếu độ phủ yếu."
+        "heading": "Đội của Nessa",
+        "text": "Nessa dùng Goldeen cấp 22, Arrokuda cấp 23 và Dynamax Drednaw cấp 24. Chiêu Grass đặc biệt hiệu quả với Drednaw hệ Water/Rock."
       },
       {
-        "heading": "Lần vượt mỏ thứ hai",
-        "text": "Sau Huy hiệu, cốt truyện đưa bạn quay lại qua Galar Mine số 2 — một phần khác của mạng lưới mỏ kết nối phía Hulbury với Motostoke. Đi theo đường ray và dọn các trainer để đến phía Motostoke."
+        "heading": "Water Badge và đường đi tiếp",
+        "text": "Thắng để nhận Water Badge, Water Uniform và TM36 Whirlpool. Bạn có thể bắt Pokémon hoang dã đến cấp 30. Gặp Rose ở nhà hàng hải sản rồi đi qua Galar Mine số 2."
       },
       {
         "heading": "Danh sách kiểm tra",
@@ -259,7 +260,9 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://bulbapedia.bulbagarden.net/wiki/Hulbury_Stadium",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_TR_locations_%28Generation_VIII%29"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -271,20 +274,20 @@
     "description": "Quay lại Motostoke và đánh bại Gym Leader hệ Lửa Kabu trong nhiệm vụ tích điểm của Stadium.",
     "sections": [
       {
-        "heading": "Trở lại Motostoke",
-        "text": "Đến từ Galar Mine số 2 đưa bạn về lại Motostoke công nghiệp. Trước khi thách đấu Gym, hãy tìm Kabu trong mỏ hoặc quanh thành phố; anh ấy đã huấn luyện cho Thử thách Gym và nổi tiếng là bức tường khiến nhiều trainer bỏ cuộc."
+        "heading": "Galar Mine số 2 và Motostoke",
+        "text": "Sau Hulbury, vào Galar Mine số 2, đấu Bede rồi cùng Hop đánh Team Yell. Gặp Kabu ở cuối hang, qua Motostoke Outskirts và nghỉ ở Budew Drop Inn trước khi thách đấu Gym."
       },
       {
-        "heading": "Nhiệm vụ lửa",
-        "text": "Nhiệm vụ của Motostoke Stadium là cuộc đua điểm số với các Gym Challenger khác: đạt năm điểm trước họ bằng cách đấu trainer và hoàn thành mục tiêu quanh sàn Stadium. Hãy chủ động nhưng đừng quên hồi phục giữa các lượt."
+        "heading": "Thử thách Gym Motostoke",
+        "text": "Kiếm đủ năm điểm qua các trận gặp Vulpix, Litwick và Sizzlipede. Bắt Pokémon hoang dã được hai điểm, hạ gục được một điểm. Huấn luyện viên Gym đối thủ có thể can thiệp trong mỗi trận."
       },
       {
-        "heading": "Gym Leader Kabu",
-        "text": "Kabu dẫn đội hình hệ Lửa và có thể Dynamax Pokémon chủ lực trong trận đấu. Độ phủ hệ Nước, Đất và Đá là đáp án chuẩn; nếu gặp khó, hãy quay lại Route hoặc Max Raid dens để bù cấp độ trong giới hạn."
+        "heading": "Đội của Kabu và Fire Badge",
+        "text": "Kabu dùng Ninetales cấp 25, Arcanine cấp 25 và Gigantamax Centiskorch cấp 27. Chiêu Rock đặc biệt hiệu quả với Centiskorch. Thắng để nhận Fire Badge, Fire Uniform và TM38 Will-O-Wisp. Giới hạn cấp Pokémon bắt được tăng lên 35."
       },
       {
-        "heading": "Phần thưởng và đường đi tiếp",
-        "text": "Huy hiệu hệ Lửa nâng giới hạn cấp độ lần nữa và trao một TM. Cốt truyện giờ đẩy bạn vào phần phía bắc của Wild Area hướng về Hammerlocke, nơi còn nhiều âm mưu của Team Yell."
+        "heading": "Điểm đến kế tiếp là Hammerlocke",
+        "text": "Sau khi rời Motostoke Stadium, đi qua phía bắc Wild Area đến Hammerlocke."
       },
       {
         "heading": "Danh sách kiểm tra",
@@ -293,7 +296,9 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://bulbapedia.bulbagarden.net/wiki/Motostoke_Stadium",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_8"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -310,33 +315,34 @@
       },
       {
         "heading": "Thị trấn Hammerlocke",
-        "text": "Hammerlocke là thị trấn cảng ảm đạm gắn liền với hoạt động của Team Yell. Ghé Trung tâm Pokémon và Cửa hàng Poké, đồng thời nhặt các vật phẩm cốt truyện đang chờ ở đây trước khi đẩy về phía đông đến Route 6 và Stow-on-Side."
+        "text": "Qua Motostoke Riverbank và Bridge Field đến cổng Hammerlocke. Sau các cảnh ở sân vận động và Vault, rời thành phố bằng lối tây vào Route 6."
       },
       {
         "heading": "Route 6",
-        "text": "Route 6 chạy từ Wild Area về phía Stow-on-Side — thị trấn thể thao đối kháng của vùng. Dự kiến các trận đấu trainer và cỏ cao; hồi phục ở Hammerlocke hoặc trại dọc đường trước Stadium."
+        "text": "Leo các thang trên Route 6 đến Stow-on-Side. Đấu Hop gần sân vận động trước khi vào Gym."
       },
       {
         "heading": "Nhiệm vụ xe chén",
-        "text": "Nhiệm vụ của Stow-on-Side Stadium là một trong những nhiệm vụ độc đáo nhất Galar: lái chiếc xe hình chén theo đường ray, xoay trái phải bằng cần điều khiển, tránh chướng ngại và dùng các bàn tay xanh phát sáng để nhảy qua khe hở, trong khi Gym Trainer thách đấu bạn giữa các đoạn."
+        "text": "Xoay cần điều khiển để lái cốc xuống từng dốc. Dùng găng lò xo để đổi hướng hoặc làn và đánh bại các huấn luyện viên Gym giữa các đoạn."
       },
       {
         "heading": "Gym Leader Allister",
-        "text": "Trong Pokémon Shield, Allister dẫn Gym hệ Ma tại đây (gym hệ Đấu thuộc về phiên bản còn lại). Đội hình của ông trừng phạt đội hình chưa chuẩn bị với hiệu ứng trạng thái và chiêu Ma khó chịu; độ phủ hệ Bóng tối, Thép và Ma là khuyến nghị. Ông Dynamax Pokémon chủ lực ở chặng cuối."
+        "text": "Allister dùng Galarian Yamask cấp 34, Mimikyu cấp 34, Cursola cấp 35 và Gigantamax Gengar cấp 36. Mang chiêu Ground, Ghost hoặc Dark. Disguise của Mimikyu đỡ đòn gây sát thương đầu tiên."
       },
       {
         "heading": "Phần thưởng",
-        "text": "Huy hiệu hệ Ma, một TM và giới hạn cấp độ tăng lên. Từ Stow-on-Side, tiếp tục về phía Rừng Glimwood Tangle và Ballonlea cho Gym hệ Tiên."
+        "text": "Thắng nhận Ghost Badge, Ghost Uniform và TM77 Hex. Bạn có thể bắt Pokémon hoang dã đến cấp 40. Lên cầu thang tới bức họa, thắng Bede rồi đi về phía đông bắc qua Glimwood Tangle."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Vượt Wild Area II đến Hammerlocke, đi Route 6, hoàn thành nhiệm vụ xe chén, và đánh bại Allister lấy Huy hiệu hệ Ma."
+        "text": "Qua Wild Area tới Hammerlocke, đi về phía tây qua Route 6, vượt thử thách xe cốc rồi thắng Allister và Bede."
       }
     ],
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
       "https://pokemondb.net/sword-shield/gymleaders",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.youtube.com/watch?v=XTOv35AlVGA"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -349,11 +355,11 @@
     "sections": [
       {
         "heading": "Rừng Glimwood Tangle",
-        "text": "Từ Stow-on-Side, đi về phía đông vào Rừng Glimwood Tangle — mê cung rừng sương mù với hàng rào và những lối đi trông giống hệt nhau. Khu vực này là nhà của các Pokémon hệ Ma và Siêu năng; một Pokémon hệ Ma hoặc Bóng tối tốt giúp cả trận đấu lẫn điều hướng dễ chịu hơn."
+        "text": "Rời Stow-on-Side theo lối đông bắc và theo đường qua Glimwood Tangle. Tương tác với nấm phát sáng để rọi đường."
       },
       {
         "heading": "Bích họa cổ",
-        "text": "Một Bích họa cổ lớn đứng trong Tangle gắn với lịch sử Galar và truyền thuyết của vùng. Nghiên cứu nó đáng giá về mặt lore và gợi ý về quy mô câu chuyện sắp tới, dù không bắt buộc để tiến triển."
+        "text": "Sự kiện bức họa và trận Bede diễn ra tại Stow-on-Side trước khu rừng. Hoàn thành sự kiện đó trước khi đi Ballonlea."
       },
       {
         "heading": "Ballonlea",
@@ -361,20 +367,22 @@
       },
       {
         "heading": "Gym Leader Opal",
-        "text": "Opal dẫn Ballonlea Stadium với đội hình hệ Tiên và Dynamax Pokémon chủ lực trong trận đấu. Chiêu hệ Độc và Thép đánh siêu hiệu quả lên Tiên; nếu độ phủ yếu, hãy cân nhắc bắt hoặc nuôi counter trong Wild Area trước."
+        "text": "Trong thử thách Gym, trả lời Poison hoặc Steel, Annette và omelets. Khi đấu Opal, chọn The Wizard, purple và 16. Đội của bà gồm Galarian Weezing cấp 36, Mawile cấp 36, Togekiss cấp 37 và Gigantamax Alcremie cấp 38. Ground hoặc Fire hữu ích trước Mawile."
       },
       {
         "heading": "Phần thưởng và đường đi tiếp",
-        "text": "Huy hiệu hệ Tiên và TM của nó nâng giới hạn cấp độ thêm lần nữa. Đường đi tiếp chạy về trung tâm vùng hướng đến Route 7-8 và thành phố trên núi Circhester."
+        "text": "Thắng nhận Fairy Badge, Fairy Uniform và TM87 Draining Kiss. Giới hạn bắt Pokémon hoang dã tăng lên cấp 45. Theo Opal trở lại Hammerlocke rồi tiếp tục về phía đông qua Route 7."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Vượt Rừng Glimwood Tangle, ghé Bích họa cổ, hồi phục ở Ballonlea, đánh bại Opal lấy Huy hiệu hệ Tiên, và hướng về Circhester."
+        "text": "Hoàn thành sự kiện bức họa ở Stow-on-Side, qua rừng, thắng Opal rồi quay về Hammerlocke để tới Route 7 và 8."
       }
     ],
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.youtube.com/watch?v=XTOv35AlVGA",
+      "https://www.youtube.com/watch?v=Nv2VNPa1ha0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -387,7 +395,7 @@
     "sections": [
       {
         "heading": "Route 7 và 8",
-        "text": "Từ Ballonlea, đi qua Route 7 và 8 — những con đường núi với tuyết, vách đá và trainer mạnh. Càng lên cao, cấp đội hình càng quan trọng; mua lại Potion và cân nhắc phần thưởng Max Raid trước Stadium."
+        "text": "Về Hammerlocke trước, rồi rời qua lối đông vào Route 7 và theo Route 8 về phía bắc đến Circhester phủ tuyết."
       },
       {
         "heading": "Circhester",
@@ -399,11 +407,11 @@
       },
       {
         "heading": "Gym Leader Melony",
-        "text": "Melony Dynamax Lapras của mình trong trận Leader và dẫn các Pokémon hệ Băng trừng phạt đội hình chậm hoặc chưa chuẩn bị. Độ phủ hệ Đấu, Lửa, Đá và Thép là đáp án kinh điển."
+        "text": "Melony dùng Frosmoth cấp 40, Galarian Darmanitan cấp 40, Eiscue cấp 41 và Gigantamax Lapras cấp 42. Rock hoặc Fighting hiệu quả trước Lapras, còn G-Max Resonance giảm sát thương cho phía Melony."
       },
       {
         "heading": "Phần thưởng và đường đi tiếp",
-        "text": "Huy hiệu hệ Băng và TM nâng giới hạn cấp độ thêm lần nữa. Chỉ còn hai Huy hiệu: Gym hệ Bóng tối ở Spikemuth và Gym hệ Rồng ở Hammerlocke trước Champion Cup."
+        "text": "Thắng nhận Ice Badge, Ice Uniform và TM27 Icy Wind. Giới hạn bắt Pokémon hoang dã tăng lên cấp 50. Gặp Sonia và Hop ở Bob’s Your Uncle, rồi ghé Hero’s Bath và đấu Hop trước khi đi lối nam tới Route 9."
       },
       {
         "heading": "Danh sách kiểm tra",
@@ -413,7 +421,8 @@
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Circhester_Stadium",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.youtube.com/watch?v=XTOv35AlVGA"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -466,23 +475,23 @@
     "sections": [
       {
         "heading": "Đường hầm Route 9",
-        "text": "Sau khi lấy Huy hiệu hệ Bóng tối, đi qua Đường hầm Route 9 trở lại Route 7. Chuyến quay lại băng qua cùng vùng núi với trainer mạnh hơn; đây là thời điểm tốt để dùng Max Raid và trại để nâng cấp trong giới hạn."
+        "text": "Rời Spikemuth qua Route 9 Tunnel để trở lại Route 7 gần Hammerlocke. Tiếp tục vào thành phố để dự thử thách của Raihan."
       },
       {
         "heading": "Trở lại Hammerlocke",
-        "text": "Quay lại Hammerlocke, nơi chờ Gym thứ tám và cuối cùng. Các diễn biến cốt truyện ở đây hé lộ thêm về Chủ tịch Rose và âm mưu của Team Yell trước thử thách cuối."
+        "text": "Đăng ký tại Hammerlocke Stadium. Các trận với huấn luyện viên Gym diễn ra ở Hammerlocke Vault."
       },
       {
         "heading": "Nhiệm vụ cuối cùng",
-        "text": "Nhiệm vụ của Hammerlocke Stadium liên quan đến việc điều hướng bố cục Stadium trong khi đối phó can thiệp của Team Yell; hoàn thành các phần bắt buộc và đánh bại các trainer chen ngang để gặp Raihan."
+        "text": "Thắng ba trận đánh đôi tại Vault. Các huấn luyện viên lần lượt dùng đội mưa, nắng và mưa đá. Quay lại sân vận động để đấu Raihan."
       },
       {
         "heading": "Gym Leader Raihan",
-        "text": "Raihan dẫn đội hình hệ Rồng và Dynamax Pokémon chủ lực trong trận đấu. Chiêu hệ Băng là đáp án kinh điển vì Rồng yếu trước Băng; độ phủ hệ Tiên cũng giúp chống chiêu Rồng. Đây là Huy hiệu cuối cùng trước Champion Cup."
+        "text": "Raihan cũng đấu đôi, mở màn bằng Gigalith cấp 46 và Flygon cấp 47. Ông còn dùng Sandaconda cấp 46 và Gigantamax Duraludon cấp 48. Mang Ice cho Flygon và Ground hoặc Fighting cho Duraludon."
       },
       {
         "heading": "Mở khóa Huy hiệu thứ tám",
-        "text": "Với đủ tám Huy hiệu, Thử thách Gym hoàn thành và Champion Cup mở ra. Đi đến Wyndon qua Route 10 cho vòng bán kết Liên đoàn."
+        "text": "Dragon Badge gỡ giới hạn cấp bắt Pokémon. Bạn cũng nhận Dragon Uniform và TM99 Breaking Swipe. Đi tàu từ Hammerlocke đến White Hill Station rồi qua Route 10 tới Wyndon."
       },
       {
         "heading": "Danh sách kiểm tra",
@@ -491,7 +500,9 @@
     ],
     "references": [
       "https://www.serebii.net/swordshield/gyms.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://www.youtube.com/watch?v=XTOv35AlVGA",
+      "https://www.youtube.com/watch?v=Nv2VNPa1ha0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -584,12 +595,12 @@
     "description": "Sau khi trở thành Champion, chinh chiến Battle Tower, săn Pokémon hiếm trong Max Raid dens và hướng tới Pokédex Galar hoàn chỉnh.",
     "sections": [
       {
-        "heading": "Battle Tower",
-        "text": "Vào Battle Tower ở Wyndon sau phần danh đề. Đăng ký ba Pokémon cho trận đơn hoặc bốn cho trận đôi, hoặc dùng đội thuê nếu chưa có đội phù hợp. Kiếm BP và đối phó Gigantamax Charizard của Leon ở các mốc thăng hạng. Sảnh tháp có Type: Null và dịch vụ Hyper Training."
+        "heading": "Battle Tower và chức năng Judge",
+        "text": "Vào Battle Tower ở Wyndon sau phần danh đề. Chọn ba Pokémon cho Singles hoặc bốn cho Doubles, hoặc dùng đội thuê. Thắng Leon lần đầu và đạt Rank 4 để mở chức năng Judge xem IV trong Pokémon Boxes."
       },
       {
         "heading": "Zamazenta và Slumbering Weald",
-        "text": "Nhận Master Ball từ Giáo sư Magnolia tại nhà, rồi quay lại bàn thờ trong Slumbering Weald để đấu với Hop và thử trả lại báu vật. Theo nhiệm vụ của Sordward và Shielbert qua các sân vận động tới Hammerlocke. Thắng Shielbert, trấn áp Zacian và bắt Zamazenta."
+        "text": "Nhận Master Ball từ Giáo sư Magnolia tại nhà. Đấu Hop ở bệ thờ Slumbering Weald rồi thắng Shielbert khi hai anh em xuất hiện. Ghé phòng thí nghiệm Sonia tại Wedgehurst. Xử lý các vụ Dynamax lần lượt ở Turffield, Hulbury và Motostoke. Quay lại phòng thí nghiệm rồi đấu hai anh em cùng Hop. Xử lý các vụ còn lại ở Stow-on-Side, Ballonlea, Circhester và Hammerlocke. Tại Ballonlea, đấu Bede. Tại Circhester, đấu Froslass. Trở lại Hammerlocke, thắng Shielbert, khuất phục Zacian và bắt Zamazenta. Quay về Slumbering Weald để đấu trận cuối với Hop và Zacian."
       },
       {
         "heading": "Max Raid dens",
@@ -610,6 +621,10 @@
       {
         "heading": "Danh sách kiểm tra",
         "text": "Vào Battle Tower và leo hạng, gặp Zamazenta, farm Max Raid dens hằng ngày, săn độc quyền phiên bản qua raid hoặc trao đổi, và hướng tới hoàn thành Pokédex."
+      },
+      {
+        "heading": "Quà sau phần danh đề",
+        "text": "Gặp nhân viên đứng cạnh Type: Null ở Battle Tower để nhận Type: Null và các Memory. Kiểm tra phòng Leon tại nhà Hop để nhận Charmander. Hoàn thành 400 mục của Galar Pokédex gốc rồi gặp đạo diễn game tại Hotel Ionia ở Circhester để nhận Shiny Charm."
       }
     ],
     "references": [
@@ -620,7 +635,11 @@
       "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/",
       "https://www.serebii.net/swordshield/championcup.shtml",
       "https://pokemondb.net/sword-shield/exclusive",
-      "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071"
+      "https://gamefaqs.gamespot.com/switch/211388-pokemon-shield/faqs/78071",
+      "https://bulbapedia.bulbagarden.net/wiki/Battle_Tower_%28Galar%29",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Sword_and_Shield",
+      "https://bulbapedia.bulbagarden.net/wiki/Circhester",
+      "https://www.youtube.com/watch?v=Nv2VNPa1ha0"
     ],
     "verifiedOn": "2026-12-02"
   }

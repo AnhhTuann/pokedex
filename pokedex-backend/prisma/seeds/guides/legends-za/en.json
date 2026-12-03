@@ -141,11 +141,11 @@
       },
       {
         "heading": "The Secrets of Mega Evolution (Mission 10)",
-        "text": "In Mission 10, battle your teammate to practise Mega Evolving Absol with the Mega Ring and Absolite. At Quasartico Inc., Vinnie sets up a special promotion match. Earn a Challenger’s Ticket through battles to face him."
+        "text": "In Mission 10, put Absol in the party and equip Absolite before battling Urbain or Taunie. Winning the practice battle is optional. Then meet Vinnie at the battle court and earn 6,000 Ticket Points in Battle Zones for your Challenger’s Ticket."
       },
       {
         "heading": "Reaching Rank F — Vinnie",
-        "text": "Vinnie grants you a significant rank boost, letting you skip several intermediate ranks straight to Rank F. Your qualifying opponent at Rank F is Vinnie himself. This fight is a milestone: it unlocks the Rogue Mega Evolution incidents as official Team MZ work and introduces the pattern that repeats for the rest of the story — Vinnie reports a rogue, your team splits up, and you calm each one down."
+        "text": "Use the Challenger’s Ticket to face Vinnie. Winning promotes you straight to Rank F. Visit the Quasartico Inc. office to hear Vinnie’s briefing and unlock the next Rogue Mega Evolution missions."
       },
       {
         "heading": "Checklist",
@@ -154,11 +154,13 @@
     ],
     "references": [
       "https://www.serebii.net/legendsz-a/mainmissions/thesecretsofmegaevolution.shtml",
-      "https://advent.serebii.net/legendsz-a/mainmissions/chasethatmysteriouspokemon.shtml",
       "https://www.serebii.net/legendsz-a/mainmissions.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A",
       "https://playtested.guide/pokemon-legends-z-a/guides/story-walkthrough/",
-      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/"
+      "https://pokemongohub.net/post/guide/legends-z-a-all-main-missions/",
+      "https://pokequery.com/games/legends-za/walkthrough",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Z-A/Part_10",
+      "https://www.youtube.com/watch?v=yWUuNkqa7ZE"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -451,7 +453,7 @@
     "sections": [
       {
         "heading": "Zone basics",
-        "text": "Wild Zones are the only places wild Pokémon appear in Legends: Z-A — there are no routes or caves in the traditional sense. Zones unlock as you progress through main missions: the first zone opens with Mission 3, several more with Missions 5 and 10, another batch with Mission 15, and later zones come online deeper into the story. There are around twenty zones in total covering varied biomes."
+        "text": "Wild Zones are areas set aside for encounters, and wild Pokémon can also appear elsewhere in Lumiose. Use the map to see which of the 20 zones are open as the story progresses."
       },
       {
         "heading": "Catching mechanics",
@@ -463,21 +465,23 @@
       },
       {
         "heading": "Species highlights by unlock wave",
-        "text": "Early zones (1-6, unlocked around missions 3-5) feature species like Fletchling, Bunnelby, Pidgey, Weedle, Mareep, Scatterbug, Pichu, Budew, Magikarp, Patrat, Binacle and Staryu. Mid-game zones (7-10, around mission 10) add Kadabra, Sableye, Mawile, Slowpoke, Staryu, Carvanha, Tynamo and others. Later zones (11+, around mission 15) bring Slowbro, Gyarados, Stunfisk, Furfrou, Delibird, Snorunt and more. Consult a Wild Zone checklist to track which species you've registered."
+        "text": "Use the zone’s map and inspect the available paths instead of assuming all encounters are at street level. For Kalos starters, check Froakie in Wild Zone 16, Chespin in Wild Zone 17 and Fennekin in Wild Zone 18."
       },
       {
         "heading": "Missables and extras",
-        "text": "Wild Zone 20 is notable: it is where the other two starter Johto Pokémon (the ones you didn't pick) can be found, letting you complete your starter trio. Some gift Pokémon cannot be Shiny, but the same species caught in Wild Zones are not shiny-locked — a useful tip for collectors."
+        "text": "After opening Wild Zone 20 in the post-game, look for Chikorita, Tepig and Totodile as well as the Kanto first partners. Tepig is from Unova, while Chikorita and Totodile are from Johto."
       },
       {
         "heading": "Checklist",
-        "text": "Learn each zone's biome, prioritize Alphas for items, catch the two unused starters in Wild Zone 20, and use zones to level your team between story fights."
+        "text": "Use the map to track open zones, add optional Alpha encounters as needed, and return to Wild Zone 20 after the post-game objectives open it."
       }
     ],
     "references": [
       "https://www.serebii.net/legendsz-a/wildzones.shtml",
       "https://pokemondb.net/legends-z-a/missions",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A",
+      "https://www.youtube.com/watch?v=FIY3__XyKnA",
+      "https://www.youtube.com/watch?v=VDZDHWxum18"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -490,11 +494,11 @@
     "sections": [
       {
         "heading": "Side mission system",
-        "text": "Side missions are optional quests marked by a blue exclamation icon on the map, distinct from the yellow-hexagon main missions. A few unlock at a time as the story progresses, and there are over two hundred of them in the base game. They typically involve catching specific Pokémon, helping residents, or small errand chains, and reward items, Poké Balls and Pokédex progress."
+        "text": "Watch for side missions on the city map. The base game includes numbered missions 1–119 and the extra EX1–EX2 missions. Several early side missions are prerequisites of the main story. Mega Dimension adds a separate set of side missions."
       },
       {
         "heading": "Starter-related side content",
-        "text": "Completing three specific side missions after Mission 6 rewards you with the Kalos first partner Pokémon — Chespin, Fennekin and Froakie — one of each. These species also appear in Wild Zones, where they are not locked. Together with the unused Johto starters in Wild Zone 20, this lets you collect every early-game starter line in one save."
+        "text": "Use Side Missions 007 (A Feisty Chespin), 008 (Get Well, Fennekin) and 009 (A Challenge from Froakie) for the Kalos first partners. They also have wild encounters in Wild Zones 17, 18 and 16, respectively."
       },
       {
         "heading": "Team MZ and Hotel Z",
@@ -510,13 +514,15 @@
       },
       {
         "heading": "Checklist",
-        "text": "Clear side missions as they appear, do the three starter side missions after Mission 6, visit Hotel Z often, and talk to every new character you meet in the royale circuit."
+        "text": "Check open requests after each story milestone, prioritize the three Kalos first-partner missions if you want their rewards, and return to Hotel Z to continue the main story."
       }
     ],
     "references": [
       "https://pokemondb.net/legends-z-a/missions",
       "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
-      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/"
+      "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
+      "https://www.youtube.com/watch?v=VDZDHWxum18",
+      "https://www.youtube.com/watch?v=KfPPmPZe2lQ"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -529,7 +535,7 @@
     "sections": [
       {
         "heading": "The mechanics",
-        "text": "Mega Evolution returned in Legends: Z-A after Generation VI. To Mega Evolve a Pokémon you need three things: a Mega Ring (received early in the story), a Mega Stone for that species, and a sufficient bond with the Pokémon. In real-time battles, Mega Evolving powers up your Pokémon mid-fight — essential for the Rogue Mega boss encounters."
+        "text": "Use a Mega Ring with its Key Stone for an eligible Pokémon holding its matching Mega Stone. In battle, build the Mega Power gauge and activate Mega Evolution when available. Against Rogue Pokémon, collect Mega Power orbs as they appear."
       },
       {
         "heading": "Where Mega Stones come from",
@@ -545,13 +551,14 @@
       },
       {
         "heading": "Checklist",
-        "text": "Keep the Mega Ring upgraded/available, collect every stone from rogue missions, hunt additional stones in the city and Wild Zones, and practice Mega Evolving in friendly battles before boss fights."
+        "text": "Collect compatible Mega Stones, equip the stone on your chosen Pokémon and practice building Mega Power before the next Rogue encounter."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Legends:_Z-A",
       "https://www.pokemon-france.com/en/guides/pokemon-legends-z-a/",
-      "https://legends.pokemon.com/en-us/dlc"
+      "https://legends.pokemon.com/en-us/dlc",
+      "https://legends.pokemon.com/en-au/mega-pokemon"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -591,7 +598,7 @@
       },
       {
         "heading": "Side missions and Mega Stones",
-        "text": "The base-game side missions are numbered 1–119 plus EX1 and EX2. Mega Dimension adds 120–200 plus EX3. Use the mission log and look for new requests as the story advances. Track Mega Stones alongside their compatible Pokémon, including stones awarded by the Rogue Mega battles."
+        "text": "The base game has side missions 1–119 plus EX1 and EX2. After the main story, claim Diancite via Mystery Gift and visit the Looker Bureau for EX1, Shine Bright like a Gemstone. Claim Mewtwonite X and Y via Mystery Gift for EX2, Project M, and head to the Lysandre Labs. Mega Dimension adds side missions 120–200 plus EX3."
       },
       {
         "heading": "Repeatable activities",
@@ -602,7 +609,9 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A",
       "https://www.serebii.net/legendsz-a/hyperspacepokedex.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)",
-      "https://www.serebii.net/legendsz-a/z-aroyale.shtml"
+      "https://www.serebii.net/legendsz-a/z-aroyale.shtml",
+      "https://legends.pokemon.com/en-us/news/get-diancie",
+      "https://legends.pokemon.com/en-ca/news/get-mewtwo-and-mewtonite-stones"
     ],
     "verifiedOn": "2026-12-02"
   }

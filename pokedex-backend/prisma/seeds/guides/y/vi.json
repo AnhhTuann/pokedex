@@ -319,19 +319,19 @@
     "language": "vi",
     "order": 9,
     "chapterTitle": "Chương 9: Dendemille Town, Frost Cavern và Psychic Badge",
-    "description": "Vượt Route 17 đầy tuyết qua Frost Cavern đến Dendemille Town, nhặt vật phẩm trên các đố băng, rồi thắng Gym hệ Siêu tâm thiên văn của Olympia ở Anistar City.",
+    "description": "Đến Dendemille qua Route 15, giúp Abomasnow trong Frost Cavern, cưỡi Mamoswine qua Route 17 rồi thách đấu Olympia tại Anistar.",
     "sections": [
       {
-        "heading": "Route 17 — Dendemille Town",
-        "text": "Phía bắc Laverre City, Route 17 là tuyến đường đóng băng dẫn đến Dendemille Town. Một con Mamoswine trên cầu gần thị trấn từ chối nhúc nhích cho đến khi bạn điều tra Frost Cavern phía bắc; giúp nó xong, nó có thể cho đi nhờ qua vùng tuyết sâu."
+        "heading": "Dendemille Town và Route 17",
+        "text": "Từ Laverre đi về phía đông theo Route 15 tới Dendemille. Lối phía bắc dẫn đến Frost Cavern; đường tuyết phía đông nối Dendemille với Anistar. Mamoswine sẽ chở bạn qua Route 17 sau khi bạn giải quyết sự cố trong hang."
       },
       {
         "heading": "Đố băng trong Frost Cavern",
-        "text": "Frost Cavern là hang động đố trượt băng kéo dài nhiều tầng. Trượt trên các mảng băng để tới vật phẩm ẩn gồm Ice Heal, Ice Rock, Never-Melt Ice và nhiều Potion. Hang cũng có Pokémon hệ Băng và Nước hoang; mang theo Pokémon kháng hoặc đánh trung lập với chúng."
+        "text": "Trượt qua băng đến nơi chạm trán Team Flare. Thắng Mable rồi nói chuyện với Abomasnow bị cô ta đe dọa để nhận Abomasite. Về Dendemille và cưỡi Mamoswine vượt tuyết sâu đến Anistar."
       },
       {
         "heading": "Dịch vụ ở Dendemille Town",
-        "text": "Dendemille Town có Madam Reminder (đổi Nature của Pokémon bằng một Heart Scale) và Move Deleter, hai dịch vụ hữu ích tùy chọn. Thị trấn nối tiếp về phía đông đến Anistar City."
+        "text": "Madam Reminder dạy lại các chiêu phù hợp để đổi lấy Heart Scale; Move Deleter có thể xóa chiêu, kể cả HM. Có thể gặp cả hai trong cốt truyện."
       },
       {
         "heading": "Anistar City",
@@ -339,7 +339,7 @@
       },
       {
         "heading": "Anistar Gym — Olympia",
-        "text": "Gym Leader Olympia điều hành Gym hệ Siêu tâm trong một nhà thiên văn. Điều hướng các khu trưng bày tinh tú trong khi đấu trainer, rồi đối mặt Olympia: Sigilyph cấp 44, Slowking cấp 45 và Meowstic cấp 48. Đòn hệ Bóng tối, Ma và Bug gây siêu hiệu quả; Meowstic của cô ấy biết Calm Mind, nên cân nhắc Pokémon hệ Bóng tối hoặc phá trạng thái. TM04 Calm Mind là phần thưởng của cô ấy."
+        "text": "Olympia dùng Sigilyph cấp 44, Slowking cấp 45 và Meowstic cấp 48. Chuẩn bị đòn hệ Bóng tối hoặc Ma; Meowstic có thể dùng Calm Mind. Thắng để nhận Huy hiệu Psychic và TM04 Calm Mind."
       },
       {
         "heading": "Checklist và bước tiếp theo",
@@ -347,11 +347,10 @@
       }
     ],
     "references": [
-      "https://serebii.net/xy/gyms.shtml",
-      "https://pokemondb.net/x-y/gymleaders-elitefour",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_10"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Olympia"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "y",
@@ -361,38 +360,41 @@
     "description": "Xâm nhập Lysandre Labs dưới Lumiose City bằng mật khẩu, đánh xuyên pháo đài Team Flare ở Geosenge Town, bắt Yveltal thức tỉnh, và đối đầu Lysandre.",
     "sections": [
       {
-        "heading": "Lysandre Café",
-        "text": "Bắt đầu tại Lysandre Café trong Magenta Plaza, Lumiose City — địa điểm tụ tập nổi tiếng của Team Flare. Đánh bại hai grunt Team Flare bên trong để biết mật khẩu cửa bí mật: 'open sesame'. Quay lại tủ sứ ở cuối tường, đọc mật khẩu, và tủ trượt đi để lộ lối vào Lysandre Labs. Tích trữ Revive và vật phẩm hồi phục trước — các tầng lab cực kỳ khó."
+        "heading": "Vào Lysandre Labs",
+        "text": "Sau Psychic Badge, trở lại Lysandre Café tại Magenta Plaza. Thắng hai Grunt cải trang rồi kiểm tra tủ ở cuối quán để vào Lysandre Labs. Đánh bại Mienfoo và Murkrow cấp 45, Pyroar cấp 47 và Gyarados cấp 49 của Lysandre."
       },
       {
-        "heading": "Các tầng Lysandre Labs",
-        "text": "Labs trải dài ba tầng hầm với warp panel, đố xoay và trận đấu với nhà khoa học. Các nhà bảo vệ Kalos cũng đang tìm một người rất cao mà Team Flare truy lùng; họ đưa bạn ba Revive. Sâu hơn, các nhà khoa học Celosia và Bryony tiết lộ kế hoạch: điện bị đánh cắp sẽ tiếp nhiên cho vũ khí tối thượng, và những viên đá cổ trên Route 10 sẽ hút sức mạnh từ các Pokémon chôn ở đó."
+        "heading": "Mable và Elevator Key",
+        "text": "Theo các ô xoay và ô dịch chuyển ở B1F. Thắng Houndoom cấp 46 và Weavile cấp 48 của Mable để nhận Elevator Key. Dùng chìa tại thang máy giữa tầng để gặp AZ ở B2F rồi xuống B3F."
       },
       {
-        "heading": "Vật phẩm quan trọng trong labs",
-        "text": "Tìm kỹ để lấy Black Glasses, Rare Candy và tài liệu nghiên cứu về lịch sử đen tối của Kalos — labs thưởng cho việc khám phá kỹ lưỡng bằng vật phẩm mạnh và lore phong phú."
+        "heading": "Xerosic và hai nút",
+        "text": "Đánh bại Crobat và Malamar của Xerosic. Nút đỏ khai hỏa vũ khí, còn nút xanh dùng để ngăn vũ khí. Nếu chọn nút xanh, Xerosic vẫn kích hoạt từ xa. Sau khi vũ khí trồi lên, tới Geosenge Town."
       },
       {
-        "heading": "Geosenge Town — Team Flare Secret HQ",
-        "text": "Sau các tầng lab, quay lại Team Flare Secret HQ ở Geosenge Town. Chiến đấu xuyên qua các tầng grunt và nhà khoa học, hiểu rõ quy mô kế hoạch của Lysandre: đánh thức một sức mạnh cổ xưa và tái tạo Kalos theo hình ảnh của Team Flare."
+        "heading": "Geosenge và căn cứ Team Flare",
+        "text": "Vào căn cứ mật của Team Flare qua lối đá phía tây bắc Geosenge. Thắng Lysandre lần nữa. Lần này hắn dùng Mienshao, Honchkrow, Pyroar và Gyarados. Xuống dưới cùng đối thủ của bạn và đánh bại các Grunt cùng Admin."
       },
       {
         "heading": "Bắt Yveltal",
-        "text": "Ở sâu trong HQ, thần thú được đánh thức và tấn công. Trong Pokémon Y đây là Yveltal cấp 50 — hệ Bóng tối/Hệ Bay với Dark Aura. Bạn phải bắt nó để đi tiếp; nếu bị đánh bại nó sẽ xuất hiện lại, nên không mất vĩnh viễn. Mang theo Ultra Ball, Master Ball (nhận ở Poké Ball Factory) và đòn gây trạng thái để tăng tỉ lệ bắt."
+        "text": "Thắng các Admin ở phòng sâu nhất rồi lưu game trước khi tiếp cận Yveltal cấp 50 (hệ Bóng tối/Bay). Bạn cần bắt nó để đi tiếp. Nếu lỡ hạ nó, tương tác lại để thử lần nữa. Hạ HP, gây trạng thái bất lợi rồi ném Ultra Ball hoặc Timer Ball."
       },
       {
-        "heading": "Đánh bại Lysandre và kết thúc truyện",
-        "text": "Sau khi bắt Yveltal, đối đầu Lysandre trong trận cuối của cốt truyện chính. Đánh bại Team Flare kết thúc phần truyện chính; diễu hành ở Lumiose City và trận cuối với AZ khép lại phần credits."
+        "heading": "Mega Gyarados và đường đi tiếp",
+        "text": "Thắng Mienshao và Honchkrow cấp 49, Pyroar cấp 51 và Gyarados cấp 53 cầm Gyaradosite của Lysandre. Khi Mega Evolution, Gyarados chuyển từ hệ Nước/Bay sang Nước/Bóng tối. Sau khi căn cứ sập, gặp AZ bên ngoài rồi trở lại Anistar và đi Route 18 về Couriway Town. Gym thứ tám và Pokémon League vẫn ở phía trước."
       },
       {
         "heading": "Checklist và bước tiếp theo",
-        "text": "Checklist: đã mở Lysandre Labs bằng 'open sesame', dọn labs và Geosenge HQ, bắt Yveltal cấp 50, đánh bại Lysandre. Huy hiệu Gym thứ tám ở Snowbelle City vẫn cần trước Pokémon League — đi về phía bắc qua Couriway Town."
+        "text": "Dùng Elevator Key của Mable, qua B2F và B3F, bắt Yveltal rồi thắng Mega Gyarados. Mục tiêu kế tiếp là Iceberg Badge."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_11",
       "https://dexvoyage.com/walkthrough/x-y/12-lysandre-labs-team-flare-secret-hq/",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
+      "https://www.youtube.com/watch?v=kjxeOofJyAo",
+      "https://www.serebii.net/xy/teamflare.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_X_and_Y/Part_11"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -580,7 +582,7 @@
     "sections": [
       {
         "heading": "Đã bắt: Yveltal",
-        "text": "Trong Pokémon Y bạn đã bắt Yveltal tại Team Flare Secret HQ trong cốt truyện. Xerneas là độc quyền của Pokémon X — người chơi Y không thể lấy nó hợp lệ trong game."
+        "text": "Cuộc chạm trán trong cốt truyện tại Team Flare Secret HQ cho bạn Yveltal cấp 50 trong Pokémon Y. Ở Pokémon X, cuộc chạm trán tương ứng cho Xerneas. Nếu muốn sở hữu cả hai trong một bản lưu, hãy chuẩn bị trao đổi."
       },
       {
         "heading": "Zygarde trong Terminus Cave",
@@ -588,29 +590,32 @@
       },
       {
         "heading": "Mewtwo trong Unknown Dungeon",
-        "text": "Bay đến Snowbelle City và lướt ngược dòng sông qua Winding Woods của Route 20 đến Pokémon Village. Người đàn ông từng chắn cửa hang Unknown Dungeon đã rời đi, và bên trong là một Mewtwo đơn độc cấp 70. Sau khi bắt, sàn nơi nó đứng sẽ cho Mega Stone của phiên bản — trong Pokémon Y là Mewtwonite Y."
+        "text": "Từ Snowbelle City, đi bộ qua Route 20 tới Pokémon Village. Sau giải đấu, dùng Surf để đến Unknown Dungeon khi lối vào đã mở. Bắt Mewtwo cấp 70 trong hang để nhận Mewtwonite Y."
       },
       {
         "heading": "Chim thần thoại",
-        "text": "Một trong ba chim Kanto lang thang khắp Kalos sau credits, tùy khởi đầu của bạn: Articuno nếu chọn Chespin, Zapdos nếu Fennekin, Moltres nếu Froakie. Nó tự động bỏ chạy khỏi trận đấu; mỗi lần bạn tìm thấy đều tính vào ngưỡng (khoảng mười lần). Sau đủ số lần nó rút về Sea Spirit's Den ở Laverre City, nơi bạn có thể đấu và bắt nó ở cấp 70. Nếu đánh bại nó sẽ quay lại lang thang — hãy lưu game trước khi đấu."
+        "text": "Sau giải đấu và cuộc gặp với Sycamore ở ga Lumiose, tìm chim lang thang trong cỏ. Chọn Chespin sẽ gặp Articuno, Fennekin gặp Zapdos, còn Froakie gặp Moltres. Lần gặp đầu ghi nhận nó trong Pokédex, nơi bạn có thể theo dõi khu vực hiện tại. Sau mười lần gặp nữa, dùng Surf từ Route 12 vào Azure Bay để đến Sea Spirit’s Den. Hãy lưu game trước khi đấu với chim cấp 70 tại đó."
       },
       {
-        "heading": "Thần thú hệ Beasts và Friend Safari",
-        "text": "Các beast như Raikou, Entei và Suicune, cùng một số chim, có thể xuất hiện trong Friend Safari tùy friend code của bạn — đây là cách đáng tin nhất để săn thần thú hệ Beasts ở Kalos. Pokémon Friend Safari có thuộc tính cố định theo từng bạn bè và có thể shiny-lock tùy người bạn; nhớ reset hằng ngày."
+        "heading": "Friend Safari và Pokémon từ các bản khác",
+        "text": "Friend Safari ở Kiloude City cho gặp các Pokémon hoang dã thông thường tùy theo bạn bè đã đăng ký. Raikou, Entei và Suicune nằm ngoài danh sách Friend Safari của X/Y. Hãy chuẩn bị trao đổi hoặc chuyển từ bản khác nếu muốn sở hữu chúng tại Kalos."
       },
       {
         "heading": "Tình trạng Mythical Pokémon",
-        "text": "Mythical của Kalos — Diancie, Hoopa và Volcanion — chỉ được phát qua sự kiện Mystery Gift giới hạn, và khi dịch vụ trực tuyến 3DS kết thúc thì không còn lấy mới hợp lệ. Bất kỳ Pokémon sự kiện nào đã nhận vẫn dùng và trao đổi được. Các Mythical thế hệ trước (Victini, Keldeo, Meloetta, Genesect) cũng phụ thuộc phân phối cũ hoặc chuyển từ máy khác."
+        "text": "Diancie, Hoopa và Volcanion từng được phát qua sự kiện có thời hạn. Chúng không có địa điểm bắt thông thường trong X hoặc Y. Bạn vẫn có thể dùng hoặc trao đổi cục bộ Pokémon đã nhận trong đợt phân phối cũ."
       },
       {
         "heading": "Checklist",
-        "text": "Checklist: Zygarde (Terminus Cave), Mewtwo + Mewtwonite Y (Unknown Dungeon), một chim thần thoại qua Sea Spirit's Den, các beast qua Friend Safari. Nhớ độc quyền phiên bản để trao đổi: các dòng độc quyền của Y gồm Shellder/Cloyster, Omanyte/Omastar, Kabuto/Kabutops, Heracross, dòng Larvitar, Electrike/Manectric, Purrloin/Liepard, Throh, Spritzee/Aromatisse, Skrelp/Dragalge; Mega Stone độc quyền Y gồm Aggronite, Heracronite và Houndoominite."
+        "text": "Sau giải đấu, bắt Zygarde và Mewtwo rồi theo dõi chim lang thang của bản lưu tới Sea Spirit’s Den. Nếu muốn trao đổi Pokémon độc quyền bản Y, ví dụ có Skrelp, Spritzee và Heracross. Sau khi nâng cấp Mega Ring, tìm Aggronite, Heracronite và Houndoominite từ 20:00 đến 21:00."
       }
     ],
     "references": [
       "https://www.serebii.net/xy/legendary.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_17",
-      "https://serebii.net/xy/exclusives.shtml"
+      "https://serebii.net/xy/exclusives.shtml",
+      "https://www.youtube.com/watch?v=wMPIAQB06to",
+      "https://www.youtube.com/watch?v=m--MQOOvk_U",
+      "https://assets.pokemon.com/assets/cms2-en-uk/pdf/video-game/pokemon-xy/MegaStoneGuide_LowRez.pdf"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -635,11 +640,11 @@
       },
       {
         "heading": "Snowbelle City — Punky",
-        "text": "Trong ngôi nhà cực tây bắc của Snowbelle City, một người phụ nữ tên Punky trao đổi Bisharp của bà biệt danh Pierce (cấp 50) lấy một Jigglypuff. Đây là bổ sung mạnh cho hậu game."
+        "text": "Punky sống ở căn nhà xa nhất về phía tây bắc Snowbelle City. Bà đổi Bisharp Pierce cấp 50 lấy Jigglypuff, có thể bắt ở Route 20 hoặc Pokémon Village. Bạn có thể đổi khi đến Snowbelle City."
       },
       {
         "heading": "Khách sạn luân phiên",
-        "text": "Sáu khách sạn Kalos (trừ khách sạn sang trọng Hotel Richissime) luân phiên cùng các vị khách mỗi ngày. Nói chuyện với cùng một vị khách trong ba ngày riêng biệt, đến ngày thứ tư họ sẽ đưa phần thưởng: Hiker Caveat cuối cùng trao đổi một Magikarp lấy Gyarados; Maid Elena trao đổi một Eevee cầm Rare Candy lấy bất kỳ Pokémon nào; Waiter tặng một Rage Candy Bar; Madame tặng một Lava Cookie; và Backpacker tặng một Strange Souvenir."
+        "text": "Khách lưu trú thay đổi theo ngày. Nói chuyện với cùng một người trong ba ngày khác nhau rồi gặp lại người đó vào ngày thứ tư. Caveat đổi Magikarp Carpe Diem cấp 5 lấy Gyarados. Elena đổi Eevee Stevie cấp 5 cầm Rare Candy lấy bất kỳ Pokémon đủ điều kiện nào."
       },
       {
         "heading": "Hậu game: Shauna",
@@ -657,7 +662,8 @@
     "references": [
       "https://serebii.net/xy/ingametrade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
-      "https://bulbapedia.bulbagarden.net/wiki/Kalos_hotels"
+      "https://bulbapedia.bulbagarden.net/wiki/Kalos_hotels",
+      "https://www.youtube.com/watch?v=V35X7B83vJw"
     ],
     "verifiedOn": "2026-12-02"
   }

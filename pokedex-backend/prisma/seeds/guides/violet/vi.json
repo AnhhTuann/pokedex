@@ -3,38 +3,25 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 1,
-    "chapterTitle": "Mở đầu: Cabo Poco và Pokémon khởi đầu",
-    "description": "Bắt đầu tại Cabo Poco, gặp Nemona và đối thủ Kieran, chọn Pokémon khởi đầu và bước đầu tiến về Uva Academy ở Mesagoza.",
+    "chapterTitle": "Cabo Poco và đường đến Los Platos",
+    "description": "Cabo Poco và đường đến Los Platos.",
     "sections": [
       {
-        "heading": "Khởi đầu tại Cabo Poco",
-        "text": "Câu chuyện mở đầu ở Cabo Poco, một thị trấn ven biển nhỏ thuộc Nam Tỉnh (Khu vực Một) của vùng Paldea. Nhà của bạn nằm trên mũi đất, và phần hướng dẫn dạy các thao tác cơ bản: di chuyển bằng cần trái, chạy, mở menu và xem Map trên điện thoại. Dành vài phút đi quanh thị trấn để nhặt các Poké Ball phát sáng đánh dấu trên bản đồ, trong đó có một Potion và vài vật phẩm khác phía sau nhà."
+        "heading": "Chọn bạn đồng hành",
+        "text": "Theo Giám đốc Clavell đến nhà Nemona rồi chọn Sprigatito, Fuecoco hoặc Quaxly. Gặp Nemona ở sân đấu cạnh bãi biển và thắng trận đầu. Cô chọn Pokémon khởi đầu có hệ yếu trước lựa chọn của bạn."
       },
       {
-        "heading": "Ba Pokémon khởi đầu",
-        "text": "Học viện cấp cho mỗi tân sinh viên một trong ba Pokémon: Sprigatito hệ Cỏ, Fuecoco hệ Lửa hoặc Quaxly hệ Nước. Nemona — chủ tịch hội học sinh và học sinh từng đạt hạng Champion — xuất hiện tại nhà bạn và cho bạn một trận đấu miễn phí với Pokémon khởi đầu của cô ấy để thử sức lựa chọn. Hãy chọn hệ hợp với phong cách chiến đấu của bạn; cả ba đều tiến hóa thành những Pokémon mạnh, còn Pokémon độc quyền phiên bản ở nơi khác quan trọng hơn nhiều so với việc chọn starter."
+        "heading": "Poco Path và Inlet Grotto",
+        "text": "Theo Nemona lên Poco Path và học cách bắt Pokémon. Khi tiếng kêu dẫn bạn xuống vách đá, cho Miraidon ăn sandwich rồi theo nó qua Inlet Grotto."
       },
       {
-        "heading": "Các trận đấu với Kieran",
-        "text": "Kieran, bạn cùng lớp kiêm đối thủ của bạn, thách đấu bạn tại những điểm cố định dọc đường. Hãy coi các trận này như mốc lên cấp: cậu ấy dùng logic starter tương tự bạn và các Pokémon cấp thấp, nên đừng ngại hồi máu tại Pokémon Center hoặc dùng potion. Thắng cũng mang lại vật phẩm và giúp cốt truyện tiến triển."
-      },
-      {
-        "heading": "Nhà máy Poké Ball và đường phía bắc",
-        "text": "Phía nam nhà bạn, Nhà máy Poké Ball giới thiệu về Poké Ball sản xuất hàng loạt cùng một nhiệm vụ giao hàng trả thưởng. Phía bắc Cabo Poco, Poco Path leo lên Los Platos và phần còn lại của Nam Tỉnh (Khu vực Một). Nói chuyện với mọi NPC trên đường: nhiều người tặng Berry, Ball và thuốc men giúp bạn khởi đầu thuận lợi."
-      },
-      {
-        "heading": "Đến Uva Academy",
-        "text": "Khi đã quen chiến đấu, đi về phía bắc qua Nam Tỉnh (Khu vực Một) đến Mesagoza và Uva Academy. Cảnh cổng giới thiệu các học sinh khác và khép lại phần mở đầu. Hãy đảm bảo đội hình đạt khoảng cấp 5 trở lên trước khi vào thị trấn, vì khu vực hoang dã phía bắc Cabo Poco có Pokémon mạnh hơn đáng kể."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Chọn một starter và đặt biệt danh nếu thích, thắng cả hai trận đấu với Kieran trên đường, nhặt hết Poké Ball ở Cabo Poco, và đến Uva Academy với đội hình ít nhất hai đến ba Pokémon. File save được tạo ngay từ đầu nên bạn cứ thoải mái thử nghiệm."
+        "heading": "Ngọn hải đăng và Arven",
+        "text": "Đấu Arven và Skwovet cấp 5 của cậu ấy bên ngoài ngọn hải đăng. Nhận Poké Ball của Miraidon từ Arven rồi tiếp tục tới Los Platos cùng Nemona."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet/Part_1",
-      "https://www.pokemon.com/us/pokedex/",
-      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-gym-order-which-path-should-i-do-first"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.pokemon.com/uk/pokemon-video-games/pokemon-scarlet-and-pokemon-violet"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [
@@ -65,38 +52,25 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 2,
-    "chapterTitle": "Nam Tỉnh (Khu vực Một): Bước đầu và đối thủ",
-    "description": "Khám phá thế giới mở Paldea trước và trong những ngày đầu đi học: trainer, vật phẩm, mở khóa flying taxi và cảm giác chiến đấu tự do đầu tiên.",
+    "chapterTitle": "Los Platos và cổng Mesagoza",
+    "description": "Los Platos và cổng Mesagoza.",
     "sections": [
       {
-        "heading": "Tự do thế giới mở",
-        "text": "Khác với các game Pokémon trước, Scarlet và Violet thả bạn vào Paldea gần như không có cổng chặn. Sau phần mở đầu bạn có thể đi lại tự do trong Nam Tỉnh (Khu vực Một), chiến đấu với bất kỳ trainer nào phát hiện bạn, và đánh dấu điểm đến trên Map. Ưu tiên lên cấp đội hình đến khoảng 10–15 trước khi tiến về phòng gym đầu tiên."
+        "heading": "Los Platos",
+        "text": "Tại Pokémon Center đầu tiên ở Los Platos, Nemona giới thiệu cách hồi phục và các quầy dịch vụ. Dùng bản đồ để bay về các địa điểm có biểu tượng lông vũ khi đã mở điểm đến."
       },
       {
-        "heading": "Khu vực hoang dã và vật phẩm",
-        "text": "Nam Tỉnh (Khu vực Một) có Los Platos, nhiều tháp canh, hải đăng Poco Path Lighthouse và các Poké Ball rải rác. Các hố đào lấp lánh trên mặt đất — bạn có thể tìm bằng Pokémon có Ability như Pickup hoặc lệnh đào — thường giấu đá tiến hóa và TM phù hợp với hệ sinh vật vùng này. Hãy nói chuyện với cô gái trẻ gần hải đăng và dân địa phương để nhận quà phụ."
+        "heading": "Cầu vào thành phố",
+        "text": "Theo đường về phía bắc qua South Province (Area One). Hồi phục rồi đấu Nemona tại cổng Mesagoza. Cô Terastallize Pawmi trong trận."
       },
       {
-        "heading": "Gặp nhóm Team Riggings sớm",
-        "text": "Bạn sẽ gặp băng đảng lừa đảo Team Riggings ngay từ sớm, hoạt động gần lối vào phía nam. Bạn có thể chiến đấu hoặc đi qua tùy theo điểm kích hoạt cốt truyện; dù sao game cũng giới thiệu sự tồn tại của Team Star — tổ chức đối đầu mà bạn sẽ đối mặt khắp Paldea."
-      },
-      {
-        "heading": "Flying taxi và dịch chuyển nhanh",
-        "text": "Khi đến Mesagoza, nói chuyện với nhân viên ga để mở khóa dịch vụ Flying Taxi giữa các Pokémon Center — thứ cực kỳ cần thiết cho những chuyến đi dài giữa các phòng gym. Tại Nam Tỉnh (Khu vực Một), cổng Mesagoza là cửa ngõ chính phía bắc; hải đăng và tháp canh là tùy chọn nhưng giấu vật phẩm hữu ích và Tera raid den về sau."
-      },
-      {
-        "heading": "Gặp Pokémon độc quyền phiên bản",
-        "text": "Người chơi Violet sẽ bắt đầu gặp gia đình Paradox tương lai độc quyền của bản này (Iron Treads, Iron Bundle, Iron Hands, Iron Jugulis, Iron Moth, Iron Thorns) ở các khu vực cuối game như Area Zero, còn những Pokémon hệ Quá khứ như Great Tusk và Scream Tail độc quyền Scarlet sẽ không xuất hiện ở khu vực chính của bản bạn. Hãy ghi nhớ các dạng Paradox bạn gặp trên bản đồ khi khám phá; một số rất hiếm và gắn với thời tiết hoặc địa hình cụ thể."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Đến Mesagoza/Uva Academy, mở khóa Flying Taxi, quét hết Poké Ball ở Cabo Poco và Los Platos, và luôn hồi máu đội hình giữa các chuỗi trainer. Save thường xuyên — thế giới mở khiến bạn dễ lạc vào khu vực cấp cao hơn dự kiến."
+        "heading": "Gặp Team Star",
+        "text": "Trong Mesagoza, lên bậc thang về phía Uva Academy. Giúp học sinh đeo ba lô Eevee khi Team Star gây sự. Nemona cho bạn Tera Orb trên bậc thang. Dùng nó trong trận tiếp theo rồi vào học viện."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet/Part_2",
-      "https://www.serebii.net/scarletviolet/",
-      "https://game8.co/games/Pokemon-Scarlet-Violet/archives/378417"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.pokemon.com/uk/pokemon-video-games/pokemon-scarlet-and-pokemon-violet"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -104,38 +78,25 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 3,
-    "chapterTitle": "Uva Academy: Cuộc săn kho báu bắt đầu",
-    "description": "Nhập học tại Uva Academy ở Mesagoza, nhận nhiệm vụ Treasure Hunt và hiểu cách Victory Road, Path of Legends và Starfall Street liên kết với nhau.",
+    "chapterTitle": "Học viện và Treasure Hunt",
+    "description": "Học viện và Treasure Hunt.",
     "sections": [
       {
-        "heading": "Nhập học tại Uva Academy",
-        "text": "Khi đến Mesagoza, bạn đăng ký tại Uva Academy (Naranja Academy là trường tương ứng của bản Scarlet; câu chuyện trường kia xuất hiện trên truyền hình trong game). Hiệu trưởng Clavell giới thiệu cấu trúc lớp học: học sinh theo ba dự án nghiên cứu độc lập — Victory Road (phòng gym và Paldea League), Path of Legends (Treasures of Ruin và Titan), và Starfall Street (Team Star). Cả ba đều mở ngay từ đầu và có thể làm theo thứ tự bất kỳ."
+        "heading": "Các cuộc gặp mở đầu",
+        "text": "Nói với Nemona trong Staff Room về Victory Road. Gặp Arven tại Cafeteria để mở Path of Legends. Cassiopeia liên lạc về năm căn cứ Team Star. Theo các sự kiện mở đầu rồi nghỉ tại phòng ký túc khi được hướng dẫn."
       },
       {
-        "heading": "Nhiệm vụ Treasure Hunt",
-        "text": "Đầu năm học, Clavell công bố dự án lớp Treasure Hunt: đi khắp Paldea, thử thách phòng gym, giúp đỡ mọi người và tìm 'kho báu' trải nghiệm của riêng mình. Nemona hoàn thành dự án của mình trước và đạt hạng Champion, trở thành đối thủ chính đồng thời hướng dẫn bạn; cô cũng chia sẻ vị trí các Gym trên Map của bạn."
+        "heading": "Treasure Hunt",
+        "text": "Dự buổi tập trung của Clavell tại sân trường. Ra ngoài học viện, theo cuộc trò chuyện cùng Nemona và Arven rồi cưỡi Miraidon. Các mục tiêu Gym, Titan và Team Star đã có thể thực hiện."
       },
       {
-        "heading": "Điện thoại và Map",
-        "text": "Rotom Phone là công cụ trung tâm. Map app cho phép đặt marker điểm đến tùy ý, xem tiến độ huy hiệu Gym, kiểm tra Tera Raid den và dịch chuyển nhanh giữa các Pokémon Center đã khám phá. Hãy thói quen đánh dấu mục tiêu tiếp theo — Paldea rất lớn và dễ bị lạc."
-      },
-      {
-        "heading": "Badge quest giải thích",
-        "text": "Khác các game trước, huy hiệu Gym không chỉ lấy bằng cách đánh bại Gym Leader mà còn phải hoàn thành 'badge quest' — nhiệm vụ nghiên cứu riêng của họ ở đâu đó trong Paldea. Các quest là việc vặt ngắn (lấy vật phẩm, dọn chướng ngại, chụp ảnh...) và mở khóa khi bạn đến lãnh thổ gym tương ứng. Bạn phải xong nhiệm vụ trước khi được tham gia Gym Test."
-      },
-      {
-        "heading": "NPC học viện quan trọng",
-        "text": "Nemona là đối thủ của bạn và sẽ đấu với bạn nhiều lần; Kieran là đối thủ cùng lớp có questline riêng; cô Raifort dạy lớp History về sau mở khóa các shrine của Treasures of Ruin; giáo sư Sada và các nhà nghiên cứu ở lab học viện liên quan đến Area Zero. Coi các sự kiện học viện là sợi dây nối ba tuyến truyện."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Tham dự lễ khai giảng, xong các điều kiện badge quest của phòng gym đầu tiên, đánh dấu Map cho Cortondo và khu vực Mesagoza, và tích trữ potion cùng Poké Ball phù hợp cho đội hình cấp 10–20."
+        "heading": "Chọn lộ trình",
+        "text": "Đội của các thủ lĩnh có cấp cố định. Chọn mục tiêu hợp với đội hình. Cortondo ở phía tây và Stony Cliff Titan ở phía đông là hai mục tiêu đầu phù hợp. Cần hoàn thành cả ba tuyến trước đoạn kết Area Zero."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet/Part_3",
-      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-gym-order-which-path-should-i-do-first",
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.pokemon.com/uk/pokemon-video-games/pokemon-scarlet-and-pokemon-violet"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -143,34 +104,21 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 4,
-    "chapterTitle": "Victory Road I: Huy hiệu Gym Cortondo",
-    "description": "Hoàn thành badge quest và Gym Test của Katy tại Cortondo để lấy Huy hiệu Bọ — phòng gym đầu tiên nên đánh theo thứ tự khuyến nghị.",
+    "chapterTitle": "Gym Cortondo: Katy",
+    "description": "Gym Cortondo: Katy.",
     "sections": [
       {
-        "heading": "Vì sao bắt đầu từ Cortondo",
-        "text": "Tám Gym Leader của Paldea chiến đấu ở cấp cố định và gym không tự điều chỉnh theo tiến độ, nên thứ tự khuyến nghị chạy từ thấp đến cao. Gym Cortondo (Gym Leader Katy, hệ Bọ) là gym thấp nhất, khoảng cấp 14–15 — huy hiệu đầu tiên tốt cho đội hình quanh cấp 10–14."
+        "heading": "Thử thách Olive Roll",
+        "text": "Rời Mesagoza qua cổng tây rồi đi qua South Province (Area Two) đến Cortondo. Đăng ký tại Gym và tới sân có dấu chỉ đường. Đẩy quả ô liu lớn vào đích qua các lối trống giữa rào rồi quay lại quầy lễ tân."
       },
       {
-        "heading": "Đến Cortondo",
-        "text": "Cortondo (thị trấn Cercle) nằm phía tây Mesagoza thuộc Nam Tỉnh (Khu vực Hai), gần Vườn Ô liu Lớn. Từ Mesagoza đi về hướng tây vào Nam Tỉnh (Khu vực Hai); thị trấn nằm giữa những đồi ô liu và một cối xay gió. Nếu đã mở Flying Taxi thì bay tới Pokémon Center gần nhất."
-      },
-      {
-        "heading": "Badge quest của Katy",
-        "text": "Trước khi thử thách Katy, bạn phải hoàn thành nhiệm vụ nghiên cứu của cô ấy tại Cortondo. Làm theo marker trên Map; thường là thu thập nguyên liệu hoặc quan sát Pokémon quanh đồi ô liu. Quest ngắn và không thể thất bại — xong là mở khóa Gym Test."
-      },
-      {
-        "heading": "Gym Test và trận đấu",
-        "text": "Gym Test của Cortondo đưa bạn qua một thử thách ngắn trong sảnh gym (thường liên quan yếu tố hệ Bọ). Sau đó bạn đối đầu trực tiếp Katy. Đội của cô thiên hệ Bọ và Thường, một số Pokémon có thể có Tera Type khác hệ tự nhiên. Chiêu hệ Lửa, Bay và Đá là câu trả lời mạnh; đội hình cấp 14–16 sẽ thắng thoải mái."
-      },
-      {
-        "heading": "Phần thưởng và bước tiếp",
-        "text": "Chiến thắng nhận Huy hiệu Bọ và vật phẩm thưởng. Với một huy hiệu trong túi, điểm dừng khuyến nghị tiếp theo là Titan Stony Cliff cho Path of Legends hoặc Gym Artazon cho Victory Road — cả hai độ khó tương đương. Kiểm tra Map để xem marker badge quest tiếp theo."
+        "heading": "Katy và phần thưởng",
+        "text": "Katy dùng Nymble và Tarountula cấp 14, rồi Terastallize Teddiursa cấp 15 thành hệ Bug. Dùng chiêu Fire, Flying hoặc Rock. Thắng nhận huy hiệu Gym và TM021 Pounce."
       }
     ],
     "references": [
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
-      "https://bulbapedia.bulbagarden.net/wiki/Paldea"
+      "https://www.youtube.com/watch?v=Mc0uB4-hAk8",
+      "https://www.youtube.com/watch?v=dZjJOXCYRug"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -178,34 +126,25 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 5,
-    "chapterTitle": "Path of Legends I: Titan Vách Đá",
-    "description": "Thu hồi Herba Mystica đầu tiên và đối đầu Titan Vách Đá tại Nam Tỉnh (Khu vực Ba) — khởi đầu của Path of Legends.",
+    "chapterTitle": "Klawf, Stony Cliff Titan",
+    "description": "Klawf, Stony Cliff Titan.",
     "sections": [
       {
-        "heading": "Path of Legends là gì",
-        "text": "Path of Legends là tuyến truyện về các Treasures of Ruin — bốn Pokémon huyền thoại phụ bị phong ấn sau tai nạn phòng thí nghiệm của Arven và mẹ cậu ấy, giáo sư Sada. Mỗi Treasure (Wo-Chien, Chien-Pao, Ting-Lu, Chi-Yu) từng bị một 'Titan' khổng lồ đánh bại; Titan hấp thụ năng lượng Herba Mystica của chúng. Để làm suy yếu một Treasure, bạn phải đánh bại Titan canh giữ nó trước."
+        "heading": "Trận Titan đầu tiên",
+        "text": "Theo đường hẻm núi phía đông Mesagoza tại South Province (Area Three) và tiếp cận Klawf khổng lồ trên vách đá. Dùng chiêu Water, Grass, Fighting, Ground hoặc Steel để đánh hệ Rock."
       },
       {
-        "heading": "Herba Mystica đầu tiên",
-        "text": "Mục tiêu đầu tiên là lấy Herba Mystica cho Shrine Grasswither (phong ấn của Wo-Chien). Điểm nhặt nằm ở Nam Tỉnh (Khu vực Ba), đến được bằng cách đi về phía đông từ Cortondo qua phía nam Paldea. Làm theo biểu tượng/nhiệm vụ chỉ Herba Mystica đầu tiên dọc đường; marker quest dẫn bạn rất chính xác."
+        "heading": "Trận thứ hai và phần thưởng",
+        "text": "Klawf rút về hang để ăn Herba Mystica. Đuổi theo rồi đấu cùng Arven. Sau hai trận, chia sandwich để mở Dash cho Miraidon."
       },
       {
-        "heading": "Titan Vách Đá",
-        "text": "Khi đã có Herba Mystica, Titan sẽ thức tỉnh. Titan Vách Đá là boss hệ Đá gặp gần vách đá Nam Tỉnh (Khu vực Ba), chiến đấu khoảng cấp 16. Bạn đánh bại nó trong trận đấu — chưa thể bắt — và nó nhường sức mạnh để suy yếu Wo-Chien về sau. Hãy dự trữ vật phẩm hồi phục trước."
-      },
-      {
-        "heading": "Mở khóa gì",
-        "text": "Đánh bại Titan đánh dấu điểm yếu của Shrine Grasswither trên Map và đẩy cốt truyện Arven — cậu bắt đầu xuất hiện rải rác khắp Paldea. Giờ bạn đã nắm được vòng lặp cho cả năm Titan: tìm Herba Mystica → đánh Titan → suy yếu Treasure of Ruin. Bốn Herba Mystica còn lại rải ở Tây, Đông và Bắc Tỉnh."
-      },
-      {
-        "heading": "Lưu ý bản Violet",
-        "text": "Các Titan và Treasures of Ruin giống hệt nhau ở hai phiên bản; chỉ Pokémon Paradox trên bản đồ mới khác nhau. Bản thân Wo-Chien là hệ Cỏ/Hắc Ám và có thể bắt ở post-game khi shrine được giải phong — xem chương post-game để biết vị trí các cọc."
+        "heading": "Quay lại nếu muốn",
+        "text": "Quay lại điểm gặp sau để đấu và bắt Pokémon từng là Titan. Bốn đền mở bằng cọc là mục tiêu riêng."
       }
     ],
     "references": [
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://game8.co/games/Pokemon-Scarlet-Violet/archives/378417",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.youtube.com/watch?v=5bWlyACYCrc"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -213,34 +152,21 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 6,
-    "chapterTitle": "Victory Road II: Huy hiệu Gym Artazon",
-    "description": "Hoàn thành badge quest và Gym Test của Brassius tại Artazon để lấy Huy hiệu Cỏ — phòng gym thứ hai theo thứ tự khuyến nghị.",
+    "chapterTitle": "Gym Artazon: Brassius",
+    "description": "Gym Artazon: Brassius.",
     "sections": [
       {
-        "heading": "Artazon và Brassius",
-        "text": "Artazon (thị trấn Bowl) nằm phía đông Mesagoza, dễ nhận ra nhờ cối xay gió, trong Nam Tỉnh (Khu vực Một) sau hẻm núi. Gym Leader Brassius có đội thiên hệ Cỏ và Đá ở khoảng cấp 16–18 — hãy mang chiêu hệ Lửa, Băng, Bay hoặc Bọ. Đây là gym dễ thứ hai sau Cortondo."
+        "heading": "Tìm Sunflora",
+        "text": "Đi tiếp về phía đông qua South Province (Area Three) đến Artazon. Đăng ký tại Gym rồi nói chuyện với nhân viên ngoài Sunflora Lawn. Tìm mười Sunflora quanh thị trấn và dẫn chúng về bãi cỏ. Một số sẽ chạy hoặc thách đấu."
       },
       {
-        "heading": "Badge quest",
-        "text": "Nhiệm vụ nghiên cứu của Brassius xoay quanh cối xay gió và cánh đồng quanh Artazon. Hoàn thành việc ông ấy nhờ theo marker quest, rồi quay lại gặp ông để mở Gym Test. Như mọi gym, quest không thể bỏ lỡ — cứ làm theo mục tiêu và pin trên Map."
-      },
-      {
-        "heading": "Gym Test",
-        "text": "Gym Test là một thử thách ngắn trong sảnh gym. Một số thử yêu cầu tương tác vật thể hoặc sắp xếp bước đúng; giao diện Gym Test hướng dẫn rõ ràng và bạn có thể rời đi thử lại tự do. Sau test, đấu Brassius theo kiểu thường và nhận Huy hiệu Cỏ cùng phần thưởng TM."
-      },
-      {
-        "heading": "Tùy chọn: Titan Trời Mở gần đó",
-        "text": "Phía nam Artazon, Titan Trời Mở (hệ Bay) canh giữ khu vực Herba Mystica thứ hai. Nếu đội hình khoảng cấp 18–20 bạn có thể đánh luôn cho Path of Legends; nếu chưa thì quay lại sau — Titan không biến mất."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Ra khỏi Mesagoza về hướng đông, đến Artazon, hoàn thành quest của Brassius, qua Gym Test, thắng trận huy hiệu. Với Huy hiệu Bọ + Cỏ, bạn có thể tiến về Levincia hoặc tiếp tục Path of Legends phía nam Cortondo."
+        "heading": "Brassius và phần thưởng",
+        "text": "Brassius dùng Petilil và Smoliv cấp 16, sau đó là Sudowoodo cấp 17 có Tera Grass. Khi nó Terastallize, dùng Fire, Flying, Ice, Poison hoặc Bug. Thắng nhận huy hiệu Gym và TM020 Trailblaze."
       }
     ],
     "references": [
-      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://bulbapedia.bulbagarden.net/wiki/Paldea"
+      "https://www.youtube.com/watch?v=Mc0uB4-hAk8",
+      "https://www.youtube.com/watch?v=dZjJOXCYRug"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -248,34 +174,21 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 7,
-    "chapterTitle": "Titan Trời Mở và Đội Bóng tối của Team Star",
-    "description": "Đối đầu Titan Trời Mở và bắt đầu Starfall Street bằng cách dọn chướng ngại Đội Bóng tối của Team Star ở Nam Tỉnh (Khu vực Hai).",
+    "chapterTitle": "Open Sky Titan và đội Segin",
+    "description": "Open Sky Titan và đội Segin.",
     "sections": [
       {
-        "heading": "Titan Trời Mở",
-        "text": "Herba Mystica thứ hai dẫn tới Titan Trời Mở, boss hệ Bay gặp quanh Nam Tỉnh (Khu vực Hai) / gần đường phía nam Artazon. Nó chiến đấu khoảng cấp 19. Hãy mang chiêu hệ Điện, Băng hoặc Đá; trạng thái bất lợi cũng hữu ích. Chiến thắng đẩy Path of Legends và đánh dấu điểm yếu của Treasure of Ruin tiếp theo."
+        "heading": "Bombirdier tại West Province",
+        "text": "Đến ngọn đồi ở West Province (Area One), né đá lăn và tiếp cận Bombirdier hệ Flying/Dark. Sau trận đầu, đuổi theo và thắng cùng Arven. Chia sandwich để mở khả năng bơi cho Miraidon."
       },
       {
-        "heading": "Starfall Street bắt đầu",
-        "text": "Starfall Street là tuyến truyện thứ ba: Team Star, một băng đảng tự xưng 'tổ chức thanh niên nổi loạn', đã phong tỏa nhiều khu vực Paldea và đánh bất kỳ ai đe dọa địa bàn. Bạn gặp các thành viên Team Star qua căn cứ và yêu cầu của họ, làm việc cho họ trước khi đối đầu boss mỗi đội."
-      },
-      {
-        "heading": "Đội Bóng tối của Team Star",
-        "text": "Đội Bóng tối hoạt động ở Nam Tỉnh (Khu vực Hai), gần Vườn Ô liu Lớn / phía nam đường vào Mesagoza. Hoàn thành các nhiệm vụ của đội — gồm theo dấu hàng trộm, giao vật phẩm, hoặc đấu thành viên — rồi đánh bại boss đội để dọn chướng ngại. Boss khoảng cấp 20–21."
-      },
-      {
-        "heading": "Cassiopeia phá án",
-        "text": "Một học sinh học viện mang danh 'Cassiopeia' (không liên quan nhân vật Elite Four cùng tên — trùng hợp đặt tên) trà trộn vào Team Star làm nội gián và cung cấp quyền truy cập Star Base cùng bối cảnh cốt truyện. Nhận yêu cầu của cô ấy để tiến triển các questline đội."
-      },
-      {
-        "heading": "Mở khóa",
-        "text": "Dọn Đội Bóng tối mở các tuyến đường phía nam/đông và góp phần vào phần trăm hoàn thành cốt truyện. Star Base ở Tây Tỉnh (Khu vực Một) trở thành hub cho nhiệm vụ Team Star; ghé thăm mỗi khi marker đội xuất hiện trên Map."
+        "heading": "Đội Segin và Giacomo",
+        "text": "Tìm căn cứ đội Dark tại West Province (Area One). Thắng người gác, xếp Pokémon phù hợp vào ba ô đầu rồi dùng Let’s Go hạ 30 Pokémon trong mười phút. Giacomo dùng Pawniard và Segin Starmobile trong cùng một trận. Thắng nhận TM062 Foul Play."
       }
     ],
     "references": [
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://www.nintendolife.com/guides/pokemon-scarlet-and-violet-gym-order-which-path-should-i-do-first",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.youtube.com/watch?v=5bWlyACYCrc"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -283,34 +196,21 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 8,
-    "chapterTitle": "Victory Road III: Huy hiệu Gym Levincia",
-    "description": "Đi về phía đông đến Levincia, hoàn thành badge quest và Gym Test của Iono để lấy Huy hiệu Điện — phòng gym thứ ba theo thứ tự khuyến nghị.",
+    "chapterTitle": "Gym Levincia: Iono",
+    "description": "Gym Levincia: Iono.",
     "sections": [
       {
-        "heading": "Levincia (Hakkō City)",
-        "text": "Levincia là thành phố lớn của Đông Tỉnh (Khu vực Một), phía đông Mesagoza. Nơi đây có Gym hệ Điện, tòa nhà Paldea League (khóa đến khi đủ huy hiệu), Pokémon Center lớn và cửa hàng. Đường đến đó băng qua Đông Tỉnh (Khu vực Một) với Pokémon hoang dã mạnh hơn — hãy lên cấp đội hình tới ~20+ trước."
+        "heading": "Tìm Mr. Walksabout",
+        "text": "Đăng ký tại Gym Levincia. Trong buổi phát trực tiếp của Iono, tìm Giám đốc Clavell trong khung máy quay ở cả ba lượt và đấu các đối thủ khi được yêu cầu."
       },
       {
-        "heading": "Badge quest của Iono",
-        "text": "Gym Leader Iono, cựu thần tượng, yêu cầu nhiệm vụ nghiên cứu trước Gym Test — liên quan thu thập vật phẩm quanh Levincia và Đông Tỉnh. Làm theo marker quest; nhiệm vụ dạng lấy đồ khá đơn giản. Xong thì quay lại gặp Iono."
-      },
-      {
-        "heading": "Gym Test và trận đấu",
-        "text": "Gym Test của Levincia là thử thách nhịp/đố vui theo nhịp nhấn nút — cứ từ từ, sai không bị phạt. Đội của Iono hệ Điện ở cấp 23–24 và đòn đánh khá mạnh; hệ Đất là đáp án kinh điển, đội hình được luyện tốt sẽ xử lý được. Thắng để nhận Huy hiệu Điện."
-      },
-      {
-        "heading": "Lưu ý chướng ngại Team Star",
-        "text": "Đội Hỏa của Team Star chặn tuyến phía bắc dẫn tới Đông Tỉnh (Khu vực Ba) cho đến khi bị dọn — nhưng bạn vẫn đến Levincia và đấu Iono trước được. Thứ tự khuyến nghị đặt Đội Hỏa ngay sau Levincia vì nó mở đường tiến xa hơn."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Đến Levincia, xong quest của Iono, qua Gym Test nhịp, thắng trận huy hiệu. Giờ bạn có hướng đi phía nam tới Cascarrafa hoặc làm nhiệm vụ Đội Hỏa của Team Star phía bắc."
+        "heading": "Iono và phần thưởng",
+        "text": "Iono dùng Wattrel, Bellibolt, Luxio và Mismagius có Tera Electric. Hệ Flying của Wattrel và Levitate của Mismagius vô hiệu Ground, nên mang chiêu thuộc hệ khác. Thắng nhận huy hiệu Gym và TM048 Volt Switch."
       }
     ],
     "references": [
-      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://www.pokemon.com/us/"
+      "https://www.youtube.com/watch?v=Mc0uB4-hAk8",
+      "https://www.youtube.com/watch?v=dZjJOXCYRug"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -318,34 +218,21 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 9,
-    "chapterTitle": "Titan Thép Ẩn và Đội Lửa của Team Star",
-    "description": "Thử thách titan thép canh giữ Herba Mystica thứ ba, rồi dọn chướng ngại Đội Lửa của Team Star phía bắc Levincia.",
+    "chapterTitle": "Lurking Steel Titan và đội Schedar",
+    "description": "Lurking Steel Titan và đội Schedar.",
     "sections": [
       {
-        "heading": "Titan Thép Ẩn",
-        "text": "Herba Mystica thứ ba nằm ở Đông Tỉnh (Khu vực Ba), phía sau chướng ngại Đội Lửa của Team Star. Trước khi tới titan bạn phải dọn Đội Lửa (mục dưới), nên lên kế hoạch: Gym Levincia → Đội Lửa → rồi titan. Titan Thép Ẩn chiến đấu khoảng cấp 28 và là hệ Thép; mang chiêu hệ Lửa hoặc Đất."
+        "heading": "Orthworm và nhảy cao",
+        "text": "Tìm Orthworm ở East Province (Area Three) rồi đuổi theo khi nó trốn xuống đất. Dùng Fire hoặc Fighting vì Earth Eater hồi máu khi trúng Ground. Sau trận đầu, theo nó vào đường hầm và thắng cùng Arven. Chia sandwich để mở nhảy cao."
       },
       {
-        "heading": "Đội Lửa của Team Star",
-        "text": "Đội Lửa chặn đường phía bắc từ Levincia vào Đông Tỉnh (Khu vực Ba). Nhiệm vụ của họ nặng về chiến đấu: đánh bại thành viên, thu hồi vật phẩm trộm, cuối cùng đối đầu boss đội khoảng cấp 26–27. Dọn xong họ mở các đường núi phía đông và khu vực Titan Thép Ẩn."
-      },
-      {
-        "heading": "Làm việc với Team Star",
-        "text": "Bạn tương tác với Team Star qua các yêu cầu ở Star Base và tại địa bàn đội. Có nhiệm vụ là làm ơn (giao vật phẩm), có nhiệm vụ là chiến đấu. Boss đội mới là trận chính; làm xong mọi nhiệm vụ của đội để kích hoạt trận boss."
-      },
-      {
-        "heading": "Các beat cốt truyện",
-        "text": "Đoạn này đẩy cả Path of Legends (Arven ngày càng nghi ngờ Team Star) và Starfall Street (lộ diện thủ lĩnh các đội, 'Top Star', có liên hệ với Giovanni của Team Rocket — twist lớn của Scarlet/Violet). Nemona có thể xuất hiện đấu bạn trong các đoạn này."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Thắng boss Đội Lửa, lấy Herba Mystica thứ ba ở Đông Tỉnh (Khu vực Ba), đánh bại Titan Thép Ẩn, rồi quay lại Star Base hoặc học viện ghi nhận tiến độ. Bước khuyến nghị tiếp: Gym Cascarrafa phía nam."
+        "heading": "Đội Schedar và Mela",
+        "text": "Căn cứ đội Fire nằm tại East Province (Area One). Thắng người gác và Star Barrage, rồi hạ Torkoal và Schedar Starmobile của Mela. Dùng Water, Rock hoặc Ground và lưu ý nắng làm yếu sát thương Water. Thắng nhận TM038 Flame Charge."
       }
     ],
     "references": [
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet",
-      "https://www.serebii.net/scarletviolet/"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.youtube.com/watch?v=5bWlyACYCrc"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -353,34 +240,21 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 10,
-    "chapterTitle": "Victory Road IV: Huy hiệu Gym Cascarrafa",
-    "description": "Vượt Sa mạc Asado đến Cascarrafa, hoàn thành badge quest và Gym Test của Kofu để lấy Huy hiệu Nước.",
+    "chapterTitle": "Gym Cascarrafa: Kofu",
+    "description": "Gym Cascarrafa: Kofu.",
     "sections": [
       {
-        "heading": "Vượt Sa mạc Asado",
-        "text": "Cascarrafa (thị trấn Carafe) nằm ở tây nam Paldea, sau Sa mạc Asado. Nhiệt sa mạc làm cạn máu đội hình — chú ý thời tiết và hồi máu tại Pokémon Center ở Porto Marinada (tiền đồn phía tây sa mạc) trước khi lao vào đoạn cuối. Đường từ Levincia xuống phía nam hoặc từ Cortondo sang phía đông đều được; Porto Marinada là điểm trung chuyển hữu ích."
+        "heading": "Giao ví cho Kofu",
+        "text": "Đến Cascarrafa cạnh Asado Desert. Nhân viên Gym đưa ví Kofu sau khi ông vội bỏ đi. Theo ông đến chợ Porto Marinada, thắng học viên rồi trả ví."
       },
       {
-        "heading": "Badge quest của Kofu",
-        "text": "Gym Leader Kofu điều hành gym hệ Nước. Nhiệm vụ nghiên cứu của ông quanh khu vực Cascarrafa — làm theo marker quest qua thành phố và các cồn cát lân cận. Xong thì mở khóa Gym Test."
-      },
-      {
-        "heading": "Gym Test và trận đấu",
-        "text": "Gym Test Cascarrafa là thử thách đi qua ngắn trong các sảnh ngập nước của gym — đơn giản và không thể kẹt. Đội của Kofu hệ Nước ở cấp 29–30; Điện và Cỏ là khắc chế kinh điển. Đội hình khoảng cấp 27–32 sẽ thắng thoải mái. Thắng để nhận Huy hiệu Nước."
-      },
-      {
-        "heading": "Điểm phụ: Tagtree Thicket",
-        "text": "Tùy chọn: Tagtree Thicket, khu rừng phía đông Cascarrafa, chứa Pokémon hiếm và một hang động ẩn — điểm lên cấp tốt trước các gym phương bắc khó hơn."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Vượt Sa mạc Asado (qua Porto Marinada nếu cần), đến Cascarrafa, xong quest của Kofu, qua Gym Test, nhận Huy hiệu Nước. Đã có bốn huy hiệu; các gym còn lại ở phía tây và cực bắc."
+        "heading": "Thắng đấu giá",
+        "text": "Dùng 50.000 Pokédollar Kofu đưa để thắng cuộc đấu giá rong biển. Sau đó về Gym Cascarrafa. Kofu dùng Veluza, Wugtrio và Crabominable có Tera Water. Dùng Electric hoặc Grass, thắng nhận huy hiệu Gym và TM022 Chilling Water."
       }
     ],
     "references": [
-      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Scarlet_and_Violet"
+      "https://www.youtube.com/watch?v=Mc0uB4-hAk8",
+      "https://www.youtube.com/watch?v=dZjJOXCYRug"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -388,30 +262,27 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 11,
-    "chapterTitle": "Đội Độc của Team Star và Huy hiệu Medali",
-    "description": "Dọn Đội Độc của Team Star ở Tây Tỉnh (Khu vực Hai), rồi lấy Huy hiệu Thường tại Medali — giai đoạn giữa và cuối Paldea.",
+    "chapterTitle": "Đội Navi và Gym Medali",
+    "description": "Đội Navi và Gym Medali.",
     "sections": [
       {
-        "heading": "Đội Độc của Team Star",
-        "text": "Đội Độc hoạt động ở Tây Tỉnh (Khu vực Hai), quanh Tagtree Thicket / các tuyến phía tây ở khoảng cấp 32–33. Nhiệm vụ theo cùng khuôn mẫu: làm ơn, dọn thành viên, rồi đánh boss đội. Dọn họ là điều kiện hoàn thành Starfall Street và mở các tuyến núi phía tây."
+        "heading": "Đội Navi và Atticus",
+        "text": "Tại Tagtree Thicket, vượt cổng và Star Barrage của đội Poison. Atticus dùng Skuntank, Muk, Revavroom và Navi Starmobile. Chiêu Ground hữu ích trước đội này. Chuẩn bị xử lý trạng thái độc và lưu ý Toxic Debris của Starmobile. Thắng nhận TM102 Gunk Shot."
       },
       {
-        "heading": "Medali (Chanpuru Town)",
-        "text": "Medali nằm ở Tây Tỉnh (Khu vực Hai), phía đông địa bàn Đội Độc. Gym Leader Larry có đội thiên hệ Thường ở cấp 35–36. Hãy mang chiêu hệ Hệ chiến đấu — Thường yếu trước Hệ chiến đấu — và đề phòng Tera Type lật hệ trên một số Pokémon của ông."
+        "heading": "Món bí mật",
+        "text": "Tại Treasure Eatery ở Medali, gọi cơm nắm nướng, phần vừa, nướng giòn kiểu Fire Blast, thêm chanh. Các thí sinh và khách quen của nhà hàng cho manh mối."
       },
       {
-        "heading": "Badge quest của Larry",
-        "text": "Như mọi gym, Larry có nhiệm vụ nghiên cứu trước Gym Test. Medali là thị trấn nhỏ; khu vực quest ở ngay gần đó. Hoàn thành, qua Gym Test, và nhận Huy hiệu Thường cùng TM thưởng."
-      },
-      {
-        "heading": "Kiểm tra tiến độ",
-        "text": "Lúc này bạn nên có 4–5 huy hiệu và đội hình khoảng cấp 30–40. Các gym còn lại (Montenevera, Alfornada, Glaseado) ở vùng tuyết tây bắc và cần vượt chướng ngại Đội Tiên của Team Star. Titan Quaking Earth và False Dragon cũng còn phía trước trong Path of Legends."
+        "heading": "Larry và phần thưởng",
+        "text": "Larry dùng Komala, Dudunsparce và Staraptor có Tera Normal. Chiêu Fighting khắc chế đội Normal nhưng hãy để ý chiêu Flying của Staraptor. Thắng nhận huy hiệu Gym và TM025 Facade."
       }
     ],
     "references": [
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
-      "https://bulbapedia.bulbagarden.net/wiki/Paldea"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.youtube.com/watch?v=5bWlyACYCrc",
+      "https://www.youtube.com/watch?v=Mc0uB4-hAk8",
+      "https://www.youtube.com/watch?v=dZjJOXCYRug"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -419,34 +290,21 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 12,
-    "chapterTitle": "Victory Road V–VI: Huy hiệu Montenevera và Alfornada",
-    "description": "Tiến vào vùng tuyết tây bắc: Huy hiệu U linh của Ryme tại Montenevera và Huy hiệu Siêu năng của Tulip tại Alfornada, cùng Titan Đất Rung.",
+    "chapterTitle": "Gym Montenevera và Alfornada",
+    "description": "Gym Montenevera và Alfornada.",
     "sections": [
       {
-        "heading": "Vùng tuyết tây bắc",
-        "text": "Montenevera (thị trấn Fridge) và Alfornada (thị trấn Bake) nằm ở vùng tuyết của Tây/Bắc Tỉnh, đến được sau khi vượt chướng ngại Đội Tiên của Team Star. Titan Đất Rung (hệ Đất, ~cấp 44) canh giữ Herba Mystica thứ tư ở khu vực này — đánh nó cho Path of Legends trước hoặc xen giữa các lần đánh gym."
+        "heading": "Ryme tại Montenevera",
+        "text": "Tại thị trấn trên núi Montenevera, đăng ký ở Gym rồi thắng ba trận đánh đôi trên sân khấu. Ryme cũng đấu đôi với Banette, Mimikyu, Houndstone và Toxtricity có Tera Ghost. Thắng nhận huy hiệu Gym và TM114 Shadow Ball."
       },
       {
-        "heading": "Huy hiệu U linh của Ryme (Montenevera)",
-        "text": "Gym Leader Ryme có đội thiên hệ U linh ở cấp 41–42. Badge quest và Gym Test của cô ở Montenevera; U linh yếu trước hệ Bóng tối và Thường — hãy đảm bảo có chiêu khắc chế. Các trận tuyết đánh rất đau; hồi máu giữa các trận."
-      },
-      {
-        "heading": "Huy hiệu Siêu năng của Tulip (Alfornada)",
-        "text": "Gym Leader Tulip có đội thiên hệ Siêu năng ở cấp 44–45 tại Alfornada. Chiêu hệ Bóng tối là đáp án then chốt; một Pokémon hệ Bóng tối quét sân rất hiệu quả. Hai gym nằm gần nhau — hãy làm liền mạch."
-      },
-      {
-        "heading": "Titan Đất Rung",
-        "text": "Herba Mystica thứ tư nằm ở vùng cực bắc (gần Montenevera/hướng Glaseado). Titan Đất Rung hệ Đất khoảng cấp 44; chiêu Bay, Cỏ, Băng, Nước đều tốt. Đánh bại để suy yếu Treasure của Shrine Groundblight (Ting-Lu)."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Dọn Đội Tiên nếu nó chặn đường, đến Montenevera và Alfornada, hoàn thành hai badge quest và Gym Test, và hạ Titan Đất Rung. Sáu huy hiệu cộng một titan — chỉ còn Glaseado và titan/đội cuối cùng."
+        "heading": "Tulip tại Alfornada",
+        "text": "Đi riêng tới Alfornada ở phía tây nam qua Alfornada Cavern. Đăng ký rồi làm theo hiệu lệnh của Dendra trong Emotional Spectrum Practice và thắng các huấn luyện viên thử thách. Tulip dùng Farigiraf, Gardevoir, Espathra và Florges có Tera Psychic. Thắng nhận huy hiệu Gym và TM120 Psychic."
       }
     ],
     "references": [
-      "https://www.polygon.com/pokemon-scarlet-violet-guide/23462559/badge-order-progression-gym-leader-titan-pokemon-team-star-levels/",
-      "https://www.digitaltrends.com/gaming/pokemon-scarlet-and-violet-gym-leader-guide-best-order-leveling-and-team-tips/",
-      "https://bulbapedia.bulbagarden.net/wiki/Paldea"
+      "https://www.youtube.com/watch?v=Mc0uB4-hAk8",
+      "https://www.youtube.com/watch?v=dZjJOXCYRug"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -454,26 +312,31 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 13,
-    "chapterTitle": "Victory Road VII & Kết thúc Path of Legends",
-    "description": "Nhận Huy hiệu Băng cuối cùng tại núi Glaseado và đánh bại Titan Rồng Giả — gym cuối cùng và titan cuối cùng của bản game gốc.",
+    "chapterTitle": "Gym Glaseado và hai Titan cuối",
+    "description": "Gym Glaseado và hai Titan cuối.",
     "sections": [
       {
-        "heading": "Glaseado Gym",
-        "text": "Đến Glaseado Gym trên núi và hoàn thành Snow Slope Run. Grusha dùng Pokémon hệ Ice và Terastallize Altaria thành hệ Ice. Nếu đây là huy hiệu thứ tám, tới League qua đường phía tây bắc Mesagoza khi sẵn sàng."
+        "heading": "Gym Glaseado",
+        "text": "Vượt Snow Slope Run rồi về Gym. Grusha dùng Frosmoth, Beartic, Cetitan và Altaria có Tera Ice. Thắng nhận huy hiệu Gym và TM124 Ice Spinner. Khi đủ tám huy hiệu, rời Mesagoza theo đường tây bắc đến Pokémon League."
+      },
+      {
+        "heading": "Quaking Earth Titan",
+        "text": "Tìm Iron Treads ở Asado Desert. Đuổi theo sau trận đầu và thắng trận thứ hai cùng Arven. Sandwich mở khả năng lượn cho Miraidon."
       },
       {
         "heading": "False Dragon Titan",
-        "text": "Đến đảo ở Casseroya Lake và tương tác với Tatsugiri lớn nói “Taitaaan!”. Đấu Dondozo, theo nó đến bờ rồi đấu lượt thứ hai cùng Arven. Tatsugiri mới là đối thủ cuối. Sandwich lần này mở khả năng leo vách cho Miraidon."
+        "text": "Tại Casseroya Lake, tương tác với Tatsugiri lớn kêu “Taitaaan!” để gặp Dondozo. Đuổi theo sau trận đầu, hạ nó cùng Arven rồi thắng Tatsugiri. Sandwich cuối mở khả năng leo vách đá."
       },
       {
-        "heading": "Chốt Path of Legends",
-        "text": "Gặp Arven tại Poco Path Lighthouse và thắng trận với đội của cậu ấy để hoàn thành tuyến Titan. The Way Home yêu cầu hoàn thành cả Path of Legends, Victory Road và Starfall Street."
+        "heading": "Kết thúc Path of Legends",
+        "text": "Gặp Arven tại Poco Path Lighthouse và thắng đội hình đầy đủ của cậu. Hoàn thành hai tuyến còn lại trước khi đến Zero Gate."
       }
     ],
     "references": [
-      "https://www.serebii.net/scarletviolet/gyms.shtml",
-      "https://www.serebii.net/scarletviolet/pathoflegends.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.youtube.com/watch?v=5bWlyACYCrc",
+      "https://www.youtube.com/watch?v=Mc0uB4-hAk8",
+      "https://www.youtube.com/watch?v=dZjJOXCYRug"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -481,29 +344,29 @@
     "gameVersion": "violet",
     "language": "vi",
     "order": 14,
-    "chapterTitle": "Hồi kết Starfall Street: Ortega, Eri và Cassiopeia",
-    "description": "Vượt qua hai căn cứ cuối, rồi đấu Clavell và Cassiopeia tại Uva Academy.",
+    "chapterTitle": "Ortega, Eri và đoạn kết Starfall Street",
+    "description": "Ortega, Eri và đoạn kết Starfall Street.",
     "sections": [
       {
         "heading": "Đội Ruchbah và Ortega",
-        "text": "Đến căn cứ đội Fairy tại North Province (Area Three). Thắng Harrison ngoài cổng, rồi dùng ba Pokémon đứng đầu đội trong chế độ Let’s Go để thắng 30 Pokémon trước khi hết giờ. Ortega dùng Azumarill, Wigglytuff, Dachsbun và Ruchbah Starmobile. Chuẩn bị chiêu Steel hoặc Poison và lưu ý Well-Baked Body của Dachsbun nếu dùng chiêu Fire."
+        "text": "Tại căn cứ Fairy ở North Province (Area Three), thắng Harrison rồi hoàn thành Star Barrage. Ortega dùng Azumarill, Wigglytuff, Dachsbun và Ruchbah Starmobile. Mang chiêu Steel hoặc Poison. Thắng nhận TM079 Dazzling Gleam."
       },
       {
         "heading": "Đội Caph và Eri",
-        "text": "Đến North Province (Area Two). Sau Star Barrage, đấu Toxicroak, Passimian, Lucario, Annihilape và Caph Starmobile của Eri. Chuẩn bị đối phó các hệ phụ. Stamina của Starmobile tăng Defense khi trúng đòn, nên ưu tiên các đòn đặc biệt nếu phù hợp."
+        "text": "Tại căn cứ Fighting ở North Province (Area Two), hoàn thành Star Barrage. Eri dùng Toxicroak, Passimian, Lucario, Annihilape và Caph Starmobile. Cân nhắc dùng chiêu đặc công để đối phó Stamina của Starmobile. Thắng nhận TM167 Close Combat."
       },
       {
-        "heading": "Hai trận ở Uva Academy",
-        "text": "Khi đã xong cả năm căn cứ, về Mesagoza. Đấu Clavell ngoài Uva Academy. Dùng bảng chọn trong học viện để tới Schoolyard vào ban đêm, nơi Penny tiết lộ mình là Cassiopeia. Thắng sáu dạng tiến hóa của Eevee, kết thúc với Sylveon Tera Fairy."
+        "heading": "Clavell và Cassiopeia",
+        "text": "Sau năm căn cứ, đấu Clavell bên ngoài Uva Academy. Ban đêm, chọn Schoolyard ở bảng điều khiển trong học viện. Thắng sáu dạng tiến hóa Eevee của Penny, gồm Sylveon có Tera Fairy."
       },
       {
-        "heading": "Hoàn tất Starfall Street",
-        "text": "Sau cảnh ở sân trường, theo lời mời của Clavell tới Director’s Office, rồi gặp Penny ở bậc thềm học viện. Hoàn thành Victory Road và Path of Legends nếu còn thiếu trước khi tới Zero Gate. Danh đề cuối xuất hiện sau The Way Home."
+        "heading": "Kết thúc Starfall Street",
+        "text": "Đến Director’s Office rồi gặp Penny tại bậc thang học viện để nhận TM169 Draco Meteor. Các căn cứ Team Star trở thành trung tâm huấn luyện. Hoàn thành Victory Road và Path of Legends trước The Way Home."
       }
     ],
     "references": [
-      "https://www.serebii.net/scarletviolet/starfallstreet.shtml",
-      "https://www.serebii.net/scarletviolet/thewayhome.shtml"
+      "https://www.youtube.com/watch?v=1DLEewileEo",
+      "https://www.youtube.com/watch?v=5bWlyACYCrc"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -512,7 +375,7 @@
     "language": "vi",
     "order": 15,
     "chapterTitle": "Liên minh Pokémon Paldea: Champion Assessment",
-    "description": "Vượt phỏng vấn của Rika, đánh bại Elite Four theo thứ tự, thắng Geeta và Nemona để đạt Champion Rank.",
+    "description": "Qua phỏng vấn của Rika và hạ Elite Four cùng Geeta để đạt Champion Rank, rồi thắng Nemona để hoàn tất Victory Road.",
     "sections": [
       {
         "heading": "Đường đến Pokémon League",
@@ -534,7 +397,8 @@
     "references": [
       "https://www.serebii.net/scarletviolet/elitefour.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_(Paldea)",
-      "https://www.serebii.net/scarletviolet/victoryroad.shtml"
+      "https://www.serebii.net/scarletviolet/victoryroad.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Scarlet_and_Violet"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -563,7 +427,7 @@
       },
       {
         "heading": "Tái khám phá Area Zero và Tera Raids",
-        "text": "Trở lại Area Zero để bắt các Paradox Pokémon của phiên bản và Miraidon cấp 72 trên gờ đất ở tầng sâu nhất. Đây là cá thể riêng với Pokémon cưỡi. Sau khi thắng Academy Ace Tournament, làm các Tera Raid cấp cao cho đến cuộc gọi mở raid sáu sao của Jacq. Raid bảy sao xuất hiện theo sự kiện."
+        "text": "Trở lại Area Zero để bắt các Paradox Pokémon của phiên bản và Miraidon cấp 72 trên gờ đất ở tầng sâu nhất. Đây là cá thể riêng với Pokémon cưỡi. Sau khi thắng Academy Ace Tournament lần đầu, nghe cuộc gọi của Jacq. Thắng mười raid từ bốn sao trở lên rồi nghe cuộc gọi thứ hai để mở raid sáu sao. Raid bảy sao xuất hiện theo sự kiện."
       },
       {
         "heading": "Checklist",
@@ -575,7 +439,8 @@
       "https://www.serebii.net/scarletviolet/academyacetournament.shtml",
       "https://www.serebii.net/scarletviolet/teraraidbattles.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Area_Zero",
-      "https://bulbapedia.bulbagarden.net/wiki/Treasures_of_Ruin"
+      "https://bulbapedia.bulbagarden.net/wiki/Treasures_of_Ruin",
+      "https://game8.jp/pokemon-sv/469422"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [

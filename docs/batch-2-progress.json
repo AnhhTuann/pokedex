@@ -38249,6 +38249,1188 @@
         "dlcLocalizedPositions": 44
       },
       "report": "docs/walkthrough-final-validation.json"
+    },
+    "independentAudit": {
+      "date": "2026-12-03",
+      "complete": false,
+      "batch7Started": false,
+      "recommendation": "NOT READY FOR BATCH 7",
+      "artifactDirectory": "~/.local/state/pokedex-batch2d-preview/resume-20261203",
+      "dataVerificationPlans": [
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/alpha-sapphire-en-update.json",
+          "sha256": "425505c0261a825f9f5a942e5bd1877a9ed94cf413461af109fc19d053690ad1",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/alpha-sapphire-vi-update.json",
+          "sha256": "dcc34904f64802cececc0028330e973c9716c28712a3b72ecf0317f74a409dda",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-insert-v1",
+          "file": "plans/blue-japan-en-insert.json",
+          "sha256": "37419fa4c92f5e0e396e6345a209b85ef25a21131bdd5835046d4531f04b325d",
+          "positions": 15
+        },
+        {
+          "kind": "walkthrough-reviewed-insert-v1",
+          "file": "plans/blue-japan-vi-insert.json",
+          "sha256": "9cd8d75aa9efc3f5d12e4ae0bb141df8dc52949dbe1226cad4cecf44c8bc0d47",
+          "positions": 15
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/brilliant-diamond-en-update.json",
+          "sha256": "c9a7fffa40b9bd1c8fe8340ea2d5861e60ece273f64abdf73d058f72d318326b",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/brilliant-diamond-vi-update.json",
+          "sha256": "35901d732b0108b4f9cbe8812cec08a7b037e16cc130653cfe1e464390dce7f1",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/diamond-en-update.json",
+          "sha256": "353f7df3ecd97c8f99716e2b51269eaf9ebdfc6ea6c56c09c04c8e3bc222b359",
+          "positions": 16
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/diamond-vi-update.json",
+          "sha256": "239ceff2b1d70d31117de6086a5a786fdc87e6c7a86b3828246bf3ce39470d1a",
+          "positions": 16
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/emerald-en-update.json",
+          "sha256": "b4601d8fc2ff3ebe85e3437d1d96a91a99c7a20bfb8bde4b69c37fedabb03178",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/emerald-vi-update.json",
+          "sha256": "a325452827777edc14737275ad058b9b7c07f7f1d35d225ca7c43f2c4148b4ed",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-insert-v1",
+          "file": "plans/green-en-insert.json",
+          "sha256": "bf3257c712eb13d3f77e0d630b8020283168688422277ba4cb525cd937c84b3e",
+          "positions": 15
+        },
+        {
+          "kind": "walkthrough-reviewed-insert-v1",
+          "file": "plans/green-vi-insert.json",
+          "sha256": "d2d618c4ef6231ce030425da38bfca5cefb9519340d8499fd5936a8270ca5a2b",
+          "positions": 15
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/legends-arceus-en-update.json",
+          "sha256": "bdcfbaad2c9a8ccc0fd3e4195324903be004dcbe1d1f2ced61cc106b364e7804",
+          "positions": 7
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/legends-arceus-vi-update.json",
+          "sha256": "e54171e172894bc1dfcbef170eb430274ea252d7c33468e965df37da974d9d3e",
+          "positions": 7
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/legends-za-en-update.json",
+          "sha256": "ed4272f5d72f59cd909e983b0adcfb753736844008a9ec201262336661e94201",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/legends-za-vi-update.json",
+          "sha256": "e02b16c1e6e4460ff2d07ea105660c71d319b3f1d6fe34432dbfd58f4b184fc4",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/legends-za-mega-dimension-en-update.json",
+          "sha256": "da06ebd61337dca8b7d26d7e5535a465507a843351f978a3eef19a1709d7b7db",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/legends-za-mega-dimension-vi-update.json",
+          "sha256": "10d097a8ee05fa375c20a6ba4c6e823db50cf8585bbb0fd7a12d0784ae19d8e3",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/lets-go-eevee-en-update.json",
+          "sha256": "bf5b2879a602b31838c0e49b772f30187e9e435d95d9eafdd64716718a80369c",
+          "positions": 10
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/lets-go-eevee-vi-update.json",
+          "sha256": "e810ab64f7363e5aaeedd44809246633b43457a9913b1e1ba8482bd68726b7ee",
+          "positions": 10
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/lets-go-pikachu-en-update.json",
+          "sha256": "f2d0654ec19cfdce7c05dc33c3cfba8d76018b82f712fb841082b4c4164003d0",
+          "positions": 10
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/lets-go-pikachu-vi-update.json",
+          "sha256": "d5df09d0c2fcc9db7f3eae3943ac3a79dc3d92d2e15526198b8b3cd7d2ba67f8",
+          "positions": 10
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/pearl-en-update.json",
+          "sha256": "585a65f19e4d5b830d71a2075d7a2304772aa18d0afa2d2579eb0c756cac1311",
+          "positions": 16
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/pearl-vi-update.json",
+          "sha256": "f337e8bf9051f372ced5864b6830f725cbfe5de69e975d1a9939fa3e79631435",
+          "positions": 16
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/ruby-en-update.json",
+          "sha256": "3df535441f0a8be6000e6904a6708a84f94e9655aa1d8c0e68f970e71b4817a7",
+          "positions": 10
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/ruby-vi-update.json",
+          "sha256": "ade8054da8f5294c1f7a28d3c1b40ef99049073e1fd9dd404912edea3491285e",
+          "positions": 10
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/sapphire-en-update.json",
+          "sha256": "927ff30aafab74e5c6aac5b040f1924df06b293dfd7109ccd456465656b8e8b7",
+          "positions": 13
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/sapphire-vi-update.json",
+          "sha256": "3fd08d8105ada8f7eafc727a87678e98fb5bb1197ab709f96ad8104b56fd35f2",
+          "positions": 13
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/scarlet-en-update.json",
+          "sha256": "7e40627d30548e781fa3c380cc03245a10cf95eeb76beab8e1cf07f3106fba1e",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/scarlet-vi-update.json",
+          "sha256": "aeb21ecc1e59c54ed562d1d9768d0a36def20e303d465edfb99baffbf9254256",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/scarlet-violet-indigo-disk-en-update.json",
+          "sha256": "d96adfc04f36439ccd80fb64d0c0eb5329c994c0d04b8287d5bf3053178cccd9",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/scarlet-violet-indigo-disk-vi-update.json",
+          "sha256": "2d9e89e2c66f2292b0d97e4351df8e8994b69baee1d52047abeb22cf1ee61e39",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/scarlet-violet-teal-mask-en-update.json",
+          "sha256": "807eba8d6d3fc57fbaba44e9020619e2e0838e6f9035d3e319dfb0547d780950",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/scarlet-violet-teal-mask-vi-update.json",
+          "sha256": "b44ef963fafae30bfd81af7ca75cf08d1d56b88d78bba0bc9ad0c1098ef9b3b1",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/shield-en-update.json",
+          "sha256": "0e11a1d17f65586191510245a37e92dbca0f9cef7de9584f4ad68c34536f726d",
+          "positions": 5
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/shield-vi-update.json",
+          "sha256": "91b79eaaf982f1339b6094de039f9d067bd8292225c0b71846f8d83d7d456d94",
+          "positions": 5
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/shining-pearl-en-update.json",
+          "sha256": "2ac904d02c7ba4f3951067292cc28b4b522ab5b3d79139b6344a1fb9868bd9af",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/shining-pearl-vi-update.json",
+          "sha256": "9e8160804125f07b67778d5b444819f74c69b575e2aae23d4dd6da769a7607fa",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/sword-en-update.json",
+          "sha256": "3ca8130d6ec15e69f6b6128be12f850daf40ca2d3f73f9b25a164f09d625891c",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/sword-vi-update.json",
+          "sha256": "ba1310d0aa460ee898b549cfea379eb7bff62e5d2f334460a5c2ba53c5ae4f62",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/sword-shield-crown-tundra-en-update.json",
+          "sha256": "e2aef5f2956afc57579701b1592dcee0435e3ba8e80e37b90dab08105c3a5acd",
+          "positions": 2
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/sword-shield-crown-tundra-vi-update.json",
+          "sha256": "e6d7e2f6c6fdc4d3ac3d2e5f373702efa092d1ea056c56902dabfc413a641393",
+          "positions": 2
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/sword-shield-isle-of-armor-en-update.json",
+          "sha256": "01c9deec55a6dbceb2b78575a6408e90c5b9a2d16928229542b47a316cd5999e",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/sword-shield-isle-of-armor-vi-update.json",
+          "sha256": "9ada08e87339e910d25f12d3d805ee8c2ad8c78a6b07179ade0f857f61b4ca99",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/ultra-moon-en-update.json",
+          "sha256": "81ea7f09722705819ffb9072cbb4d758f510b2353007f66e3883f6434d8041a5",
+          "positions": 3
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/ultra-moon-vi-update.json",
+          "sha256": "b838316d41271e2cf2d54d9c41ffdf10bed72d089ccafd857dcf691ff2d3449d",
+          "positions": 3
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/white-2-en-update.json",
+          "sha256": "7d167b984e5542e6bff2bdfcd21c6d9db8fcd4645592d584d74c4757864db6fe",
+          "positions": 2
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/white-2-vi-update.json",
+          "sha256": "b1c1ca7a1eaf5b15f691622bd778089d284df3eb4336f736a5153efd440729fd",
+          "positions": 2
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/x-en-update.json",
+          "sha256": "73423879c88abc4940173ffa533e638d65c848da5db976254c333ef1eaa4abef",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/x-vi-update.json",
+          "sha256": "7c5778cf40ed112eb1060432c557f22128f4a8f474261d30fcb919838408b185",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/y-en-update.json",
+          "sha256": "30fda5167f3c80967f10186bcc30e6818d6bd82fbea067467df7facc33920a00",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "plans/y-vi-update.json",
+          "sha256": "c75ee9060098a52a133b06d949e179aee5bd54f605f8045f9d6f725a076db395",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/blue-en-update.json",
+          "sha256": "a8e0aba03cd7e8e68ab8e4ef55d5f060a192ca51cb743698abba362c81e04f4a",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/blue-vi-update.json",
+          "sha256": "0079f1c122c7c5a57216e659ec5853868e92a97b5a9e1058cddd450834efee12",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/emerald-en-update.json",
+          "sha256": "18b8befc434a0265c62d2577e46879a437caa84129f9ca19e06ef826ed5d288e",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/emerald-vi-update.json",
+          "sha256": "f4242de75b6047a93b0c60981a70483df89f8c3ebad269e7213f50d99c773bcb",
+          "positions": 1
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/omega-ruby-en-update.json",
+          "sha256": "22005de49239edc17ead62122fdcc2b739cc465e3c47a671155a68b801223266",
+          "positions": 7
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/omega-ruby-vi-update.json",
+          "sha256": "da137549b37f50cb6fa2d76b599d954728bcf31799f368dd120acb382a6ad432",
+          "positions": 7
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/platinum-en-update.json",
+          "sha256": "08d6ccc71a07fa63f1b98fcff989e65fa799db7cffa2e20771a927532ba53200",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/platinum-vi-update.json",
+          "sha256": "b7c43d8e58336499efb776e6f13ac996a3d5e4b159996b0b1ade23ca67d93c99",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/red-en-update.json",
+          "sha256": "393db6f9e91cb79dfab14c0d51655caba2a1aeb2ce12f3d03dfd6de364bbfdff",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/red-vi-update.json",
+          "sha256": "2a6f3af6d4ececf485c167152d3666ca9233142cf26d46ddca6d8007be7c6e7a",
+          "positions": 4
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/yellow-en-update.json",
+          "sha256": "db2efa8298e6d44494d99820f3deaacfac772ca5f1376608b4215fa84056174a",
+          "positions": 6
+        },
+        {
+          "kind": "walkthrough-reviewed-update-v1",
+          "file": "supplemental/plans/yellow-vi-update.json",
+          "sha256": "08089cbe929b1be0dd27cfac97c60c1ee2cd231ab074350f49361fd466b659c6",
+          "positions": 6
+        },
+        {
+          "sha256": "6c7cda9773787c8c9ee092d7b53a2dacea24fe002af8d72d309f66edd2a033a8",
+          "file": "alpha-sapphire-en-update.json"
+        },
+        {
+          "sha256": "8ab474c1ed5c13424dae980b0916a4bd8d1d6f976b6b991cf7109224ec6287bf",
+          "file": "alpha-sapphire-vi-update.json"
+        },
+        {
+          "sha256": "227ebbec57e11168ef8abddbf9d25822f96c45b53dc8469371c53eae9e884202",
+          "file": "black-en-update.json"
+        },
+        {
+          "sha256": "42fcf5fb8313d9c86c99a1cc125f71f2850fe3e3da27284895b02b721f391ff2",
+          "file": "black-vi-update.json"
+        },
+        {
+          "sha256": "658022fc5f2f0434dc8d28d8e452c3436c9278c5a357a1ca61c59b5a301f4683",
+          "file": "black-2-en-update.json"
+        },
+        {
+          "sha256": "e1607e42c844f31d3da03bfe3acb2daa54fd838aebd91eb1f2a7ae0b4b36659d",
+          "file": "black-2-vi-update.json"
+        },
+        {
+          "sha256": "0c76c4a102db784ba5f8e41183b76d93d0adc03884d498b77ec6b0b7ca571c85",
+          "file": "brilliant-diamond-en-update.json"
+        },
+        {
+          "sha256": "5a6f929de767b7f49144af3ee9c0907478379fa6a5eb1736c4c48c2ea785df54",
+          "file": "brilliant-diamond-vi-update.json"
+        },
+        {
+          "sha256": "dcfcbf57dfd3ff8985943d29204267b54b06daa55786315bfad806fafa6c66a6",
+          "file": "crystal-en-update.json"
+        },
+        {
+          "sha256": "705efc50540de0e0375d4492fc9dc97f119d0768cff2edb22581fc1f0b3d57a5",
+          "file": "crystal-vi-update.json"
+        },
+        {
+          "sha256": "f13a6f6f282a916b28b9c14891cc359768b1bfe523cbde604579742a53f2f896",
+          "file": "firered-en-update.json"
+        },
+        {
+          "sha256": "f917430df75b3e24c3c874802fb2e4c38fdb8bd0e211707ff433d4e78263e76f",
+          "file": "firered-vi-update.json"
+        },
+        {
+          "sha256": "61dbb07b096b360560c964d199ef7871a9d1ac61d1622a5f48eaed71d6c7ca7e",
+          "file": "gold-en-update.json"
+        },
+        {
+          "sha256": "1404106c9a133af8198d5584eca1aafdccf3bf72899c14c5becece6bab533755",
+          "file": "gold-vi-update.json"
+        },
+        {
+          "sha256": "01a785771f6a1d50f6943332d3de6c394d5911090ae9f929542b97fdfcc631cb",
+          "file": "heartgold-en-update.json"
+        },
+        {
+          "sha256": "f0d29b73c99dfe1d5bdb7753cc966b27caa8a9f605f2955e4c337363917dfa1f",
+          "file": "heartgold-vi-update.json"
+        },
+        {
+          "sha256": "33400d179ec32c14ade48e7b31690543b930ea239a484b1d51a81f25f8232761",
+          "file": "leafgreen-en-update.json"
+        },
+        {
+          "sha256": "6d76461ac8e0ed74ea71224f510c75b23843b71ba9993d70c82aa45ccab0acc2",
+          "file": "leafgreen-vi-update.json"
+        },
+        {
+          "sha256": "ddcae5540c27e0489e857c1f4eed62bb39b4c771915b2352c777ef5eb2cd44cb",
+          "file": "legends-arceus-en-update.json"
+        },
+        {
+          "sha256": "20baea7da8bd9e32689a62e2d1ec29b833efe5112f7ac4f63880adb59bf6f0e1",
+          "file": "legends-arceus-vi-update.json"
+        },
+        {
+          "sha256": "2750fc353ff4b954725c127e66bbfc7a801babcb4da8de00585b0853a2ac457a",
+          "file": "legends-za-en-update.json"
+        },
+        {
+          "sha256": "c4c3853e5d87b9928543b893720306f14faf1d68043682a8ea123b3e68846d2a",
+          "file": "legends-za-vi-update.json"
+        },
+        {
+          "sha256": "fe28c5685ea2fde93b5f746c05a488c93beeb016c332e8f37cf6f0b67dfead28",
+          "file": "lets-go-eevee-en-update.json"
+        },
+        {
+          "sha256": "c59219a930587ec294a6f7220427b98643c476b8d0f8df63f18aaf643d8c09b1",
+          "file": "lets-go-eevee-vi-update.json"
+        },
+        {
+          "sha256": "8d5744badda71e0cc640910514c34ad72f9612c899901bdeb5cc8786f93b4179",
+          "file": "lets-go-pikachu-en-update.json"
+        },
+        {
+          "sha256": "d96c90a59f8367893a30b727288dd49b553c1fb2fad925a90dcdb56beace4258",
+          "file": "lets-go-pikachu-vi-update.json"
+        },
+        {
+          "sha256": "aeb0b7095a58fc5d7d1a2e16c2dca489000fbf23346be91a69d4777a7c292653",
+          "file": "moon-en-update.json"
+        },
+        {
+          "sha256": "5f80687e58f603b0be71a0ba7d59e5f5a9ee2f52e864d72f1fca3711fe12270b",
+          "file": "moon-vi-update.json"
+        },
+        {
+          "sha256": "7e7741cd44e212ed8e4cdc03932a9304effd838ca88ae1782326f74458e889dd",
+          "file": "omega-ruby-en-update.json"
+        },
+        {
+          "sha256": "ae14e648a51af923129e7b19542cf1034a5438c7f77bbeffdecf0e985a574ebb",
+          "file": "omega-ruby-vi-update.json"
+        },
+        {
+          "sha256": "214168a0dd6a1f31b58bddd62a43f4db58900c47eaf9087eaf46785ece22ef8f",
+          "file": "scarlet-en-update.json"
+        },
+        {
+          "sha256": "40dd8925cec2c14aebe306d246d6052f64267e59ba2c699a64d54492f3147f5d",
+          "file": "scarlet-vi-update.json"
+        },
+        {
+          "sha256": "18d26c4ad4f65d6de78b1c30416c5d4aa4cd1cdd1054010e97e8b2d14aa1b61f",
+          "file": "scarlet-violet-indigo-disk-en-update.json"
+        },
+        {
+          "sha256": "dcbe4ad87aabebbc5b4649969c26a772a5e61e4574bdd257492a815dabede2f0",
+          "file": "scarlet-violet-indigo-disk-vi-update.json"
+        },
+        {
+          "sha256": "40e38f999f9b3e3b036b9683f02b12246a757b8c83219a2bc9c5581e46e00b1c",
+          "file": "shield-en-update.json"
+        },
+        {
+          "sha256": "d02b476c376ddc9afeecee46af942944a1f4b6609cd4836a2603533c0dfbb5a9",
+          "file": "shield-vi-update.json"
+        },
+        {
+          "sha256": "e335e2b6ebd50f91a88a6cae4eb257ed796bcf35269c9f9e79478798a07fcb95",
+          "file": "shining-pearl-en-update.json"
+        },
+        {
+          "sha256": "ac6a6fb152d79a93dd82aa426d9943ecd893db6bda7095f92c499cc07ce0bbf2",
+          "file": "shining-pearl-vi-update.json"
+        },
+        {
+          "sha256": "6faa982e0c0247b4248c4c6d385c23845c7e665891be39399bc3768ed15ca382",
+          "file": "silver-en-update.json"
+        },
+        {
+          "sha256": "2083117b153c78af40720a775ef9a006556f354a490899abb799a017afa7c142",
+          "file": "silver-vi-update.json"
+        },
+        {
+          "sha256": "cd3562b909c5f8dddf84dc8c794c8e3823ed492cfa68375e0e78f28313830795",
+          "file": "soulsilver-en-update.json"
+        },
+        {
+          "sha256": "2e65bbd5ab4c33d51c38735d50e8778058ceb1592dc71574fb6bd98286103957",
+          "file": "soulsilver-vi-update.json"
+        },
+        {
+          "sha256": "c3f745559c1dcb238f1a393e786070120b30d0c6c2952eb8496bdfca6b148956",
+          "file": "sun-en-update.json"
+        },
+        {
+          "sha256": "ecaecf8744da315c1fa6f909d51254a199189840a3b68df039a7a8d78e9782c4",
+          "file": "sun-vi-update.json"
+        },
+        {
+          "sha256": "0552ab1ff00833adf0b3c4500c69ad9ff718982bdf9450f890dbb2035566b600",
+          "file": "sword-en-update.json"
+        },
+        {
+          "sha256": "e7848136068a2d2329c500c4a30b1a899b956e7ef09b007722a077213dc278e7",
+          "file": "sword-vi-update.json"
+        },
+        {
+          "sha256": "3e958a7769ce13079d9b6a089438e350856de2265ef93779190bff194f7584f1",
+          "file": "sword-shield-crown-tundra-en-update.json"
+        },
+        {
+          "sha256": "3cb046a6c27138f1d0027f015ada5edf4208b0fac0af04e1c2fcb23f10f2d133",
+          "file": "sword-shield-crown-tundra-vi-update.json"
+        },
+        {
+          "sha256": "c55f87cc08d4a2b6574840fc7092a6e3e00ae8b0e42562f4b1da93bd71a66d54",
+          "file": "sword-shield-isle-of-armor-en-update.json"
+        },
+        {
+          "sha256": "e0afa98f4c469320c2964fc32986342fc37a3df842ace92d4d3ff52c487771c1",
+          "file": "sword-shield-isle-of-armor-vi-update.json"
+        },
+        {
+          "sha256": "487032b4d1b64ecf55ea6c0364cae7ec796b956733c8a66cb35bcfce8485e47b",
+          "file": "ultra-moon-en-update.json"
+        },
+        {
+          "sha256": "f2f9a322093c39e77e264dd303b4e788fa483b51f6edfc37175bcc22a0ebf9f1",
+          "file": "ultra-moon-vi-update.json"
+        },
+        {
+          "sha256": "ded5206ff4cafc93e70e3c12be7b5f8a5ec48941893f94632d73f6361e8e4782",
+          "file": "ultra-sun-en-update.json"
+        },
+        {
+          "sha256": "0be7d1df9b88f07a015babf1b955e9883f05806e18eb3606041e22a23753ca56",
+          "file": "ultra-sun-vi-update.json"
+        },
+        {
+          "sha256": "bd7193946d2c07443932b8a158a16f31d6e8912b7f77bc65e59a22cd2de9fbba",
+          "file": "violet-en-update.json"
+        },
+        {
+          "sha256": "bf9c692da2de7a7744dfb59ae805c7f762ff2cf3e295178b4ca59cf78da82cf4",
+          "file": "violet-vi-update.json"
+        },
+        {
+          "sha256": "5d0ce744c728eaf4b2ef4b5dcdebb96c0c33d17fb9429a81e57a98d8f28a30dc",
+          "file": "white-en-update.json"
+        },
+        {
+          "sha256": "da0067f80c7e3996bd45f85bc7c02021c3b31f85fcd7e78a96eef3e5a5fe5620",
+          "file": "white-vi-update.json"
+        },
+        {
+          "sha256": "1199fe6499f8045d32dec129ce52d962309a30573f03c15c9c506db74075c7a5",
+          "file": "white-2-en-update.json"
+        },
+        {
+          "sha256": "3635b6e49fc4759e6df1e87c913e37f507f285e5d329a4b41f87f761267cfec9",
+          "file": "white-2-vi-update.json"
+        },
+        {
+          "sha256": "24de9ffecd9d0ee14cccbfebeaaacb9da61e8c580008b74401e6f7fffc42f4ff",
+          "file": "x-en-update.json"
+        },
+        {
+          "sha256": "07aca4bf498684d5d2e3de93527099f5dafcb0b08d97368a1b3a3b06711ed34e",
+          "file": "x-vi-update.json"
+        },
+        {
+          "sha256": "13e2efac9a100e0d8e1d9a81eccd4a6a5ada1408e467e143079e97596133b92b",
+          "file": "y-en-update.json"
+        },
+        {
+          "sha256": "68d1cc4642ad85d59de4a9a5c1e94b08aa641369472d870cc44781f0ae5637e4",
+          "file": "y-vi-update.json"
+        },
+        {
+          "sha256": "585f71dcf8e524f8caf5096b8b7911ff91edd81718de462ef1cbd2148c8be6b9",
+          "file": "legends-arceus-en-update.json"
+        },
+        {
+          "sha256": "247b2a3e5e9ff314715d923bf7d56541f7d2a0566735393b87d230718b4c0461",
+          "file": "legends-arceus-vi-update.json"
+        },
+        {
+          "sha256": "ec925ec7a98c7cd85fe43a08bae52581734b09badee87e96849105b576b1e0d6",
+          "file": "ultra-moon-en-update.json"
+        },
+        {
+          "sha256": "472b581ae9caa8b0d7b4243d6d49846ffdc829eee895a9c43f4aa2af894d5087",
+          "file": "ultra-moon-vi-update.json"
+        },
+        {
+          "sha256": "71aa629cc0a595332b05b0e64a4d4ed077238c786b5980c17e67f185d4c96aa6",
+          "file": "brilliant-diamond-en-update.json"
+        },
+        {
+          "sha256": "3576f99aea775f3d61cb04f5f5cd3604d588f1076e6cc3ef9dc728086bf5353d",
+          "file": "brilliant-diamond-vi-update.json"
+        },
+        {
+          "sha256": "78f2d12e5e8d3dc3d802ae3def2b5f424f87f3c27b575a47c250b512cb3a9a85",
+          "file": "legends-za-mega-dimension-en-update.json"
+        },
+        {
+          "sha256": "30b3a41573db1f6395195abd9d3406a69bcb321785d89b49f87c7acd6bd9f411",
+          "file": "legends-za-mega-dimension-vi-update.json"
+        },
+        {
+          "sha256": "388ebd0f6834e32d725b35d1b3c61176bf16fabf2f9b4c120ea3efc1dbb21adb",
+          "file": "moon-en-update.json"
+        },
+        {
+          "sha256": "d7641932fa05cdff2a1fc13b4a4160f4af8032bd415a81702546f25fe01e4fea",
+          "file": "moon-vi-update.json"
+        },
+        {
+          "sha256": "dcbb37f635f69669738d5160680d7b0a8a78e7251830bd7b488847946e80ca81",
+          "file": "scarlet-violet-indigo-disk-en-update.json"
+        },
+        {
+          "sha256": "13e7ca08256fcf0f908dca4026b60a61fefdc090070ae089f566467b79ee6670",
+          "file": "scarlet-violet-indigo-disk-vi-update.json"
+        },
+        {
+          "sha256": "560060cfd9d093575c9dff98344db03300feca9ff8a9f83f59d7e052f5317123",
+          "file": "scarlet-violet-mochi-mayhem-en-update.json"
+        },
+        {
+          "sha256": "264fed154baa4c1596108ecabb7e29f8b7ad6172d587da8c9dbacfa0100fa885",
+          "file": "scarlet-violet-mochi-mayhem-vi-update.json"
+        },
+        {
+          "sha256": "2de4680686ac0c29cf86f2f85699599847a0dd70f8f2305ea13b2edba77a7379",
+          "file": "scarlet-violet-teal-mask-en-update.json"
+        },
+        {
+          "sha256": "887e91954c221a9bd573b80417f0906e583364907a4eee94ec51433a61e9fa74",
+          "file": "scarlet-violet-teal-mask-vi-update.json"
+        },
+        {
+          "sha256": "49185af3552d48b13055f5aecbbffefc6e5b052baefa978e6e0cbaddb0a8f002",
+          "file": "shining-pearl-en-update.json"
+        },
+        {
+          "sha256": "b5409d785e9486adc318541cf6f1d68521f30a0b4c2e6961c21c134b224f6841",
+          "file": "shining-pearl-vi-update.json"
+        },
+        {
+          "sha256": "be66ef4610171f9a1d0d69096f83588a5e0065b017c840e0a4a42c0dbac4f4ae",
+          "file": "sun-en-update.json"
+        },
+        {
+          "sha256": "014ae5e7dc5f8f6351956367108a0c12bfc17efb82ace8b54650ca581c2b5193",
+          "file": "sun-vi-update.json"
+        },
+        {
+          "sha256": "1c22651c720b0dcf6d5be2442b555d4311eea21893db854654a294748323ec73",
+          "file": "ultra-moon-en-update.json"
+        },
+        {
+          "sha256": "929a92b5635438f3382f17a19b2b07477016b14be2788e66329d7820a9c4c4e7",
+          "file": "ultra-moon-vi-update.json"
+        },
+        {
+          "sha256": "a1b8c6b7e1bc4f3d2b2236eba14655376a319072539ccd2e1ccb2e2306310ceb",
+          "file": "ultra-sun-en-update.json"
+        },
+        {
+          "sha256": "6866580f9e20053d5dd01dd627ca481824cfd179ab0e6138d3714f95705c4b42",
+          "file": "ultra-sun-vi-update.json"
+        },
+        {
+          "sha256": "ed08b5f7837f203f0edd3716877998d6e1b958e6dcf7c1ba0143270630d51c10",
+          "file": "x-en-update.json"
+        },
+        {
+          "sha256": "45752d4164e8e157723cfc6ab81ccbfc44ba1afa6a0de592efa2254add8f79cf",
+          "file": "x-vi-update.json"
+        },
+        {
+          "sha256": "3db5c6e5327cb916040b6d1dfec13ba706d2a49c174503e2d3db1365cd1ce120",
+          "file": "y-en-update.json"
+        },
+        {
+          "sha256": "5ad186426924d6ad60976996c2e887a49f1672b47482d19642c6aa76c6e49368",
+          "file": "y-vi-update.json"
+        },
+        {
+          "sha256": "33cd51e924d4e8a4098c72e387d44f50f5a55b965eb2f845b2fa67f6f0770e92",
+          "file": "black-2-en-update.json"
+        },
+        {
+          "sha256": "6054161722d6aa95a7e0db4acbc70a99aa08547209cf6b9b4da5ba7f447efe7d",
+          "file": "black-2-vi-update.json"
+        },
+        {
+          "sha256": "2e9f29381a99dc865992b12de701ce7066ca7de77385002f49b0b504765ec20a",
+          "file": "legends-arceus-en-update.json"
+        },
+        {
+          "sha256": "0cdc913b554600035c6282a1e191c3c868d23fcd14a30542f4d96e4573c0e1fa",
+          "file": "legends-arceus-vi-update.json"
+        },
+        {
+          "sha256": "63d8bcb9241922784feb523b5588d87cfb0063745a704e9e941fc246f8c5a143",
+          "file": "lets-go-eevee-en-update.json"
+        },
+        {
+          "sha256": "60d0ac4a170fa292353392fc4792d68cfc0560574f5c6587ddf80fc2c1f9fc72",
+          "file": "lets-go-eevee-vi-update.json"
+        },
+        {
+          "sha256": "52b01615d05a23774058a1836e338526c6419ef8f8704a6b732155978aae6800",
+          "file": "lets-go-pikachu-en-update.json"
+        },
+        {
+          "sha256": "a6dd6c958502bbdfa00c2c4ec21bfdbbd6d703c9dc7c68964e97f47265fca20e",
+          "file": "lets-go-pikachu-vi-update.json"
+        },
+        {
+          "sha256": "6d7a32a9ad3d38f0fafd73510187e562f683c24b9b85e57a4d950565740b2652",
+          "file": "ruby-en-update.json"
+        },
+        {
+          "sha256": "8842809e703ad9dbef4e3815f812f3657bbaacddd1b319665537f7f5482b4d6b",
+          "file": "ruby-vi-update.json"
+        },
+        {
+          "sha256": "57f9aa17ab196a658cb924da264bf930fd6214fe07f85d3895cdffc28f8cc880",
+          "file": "white-en-update.json"
+        },
+        {
+          "sha256": "f6d2e33e4afe2e963a5cacdcaa8753ab8f858d2cf7a0ce252776989f31b7194c",
+          "file": "white-vi-update.json"
+        },
+        {
+          "sha256": "fc2eb80b39fc56375535748ada50fedac4554a01502b9b0c091d5a70f79bb39e",
+          "file": "white-2-en-update.json"
+        },
+        {
+          "sha256": "c5bd362906daf74a827a67e44f91bae06cf81e2088bd3520c4620a700e6f1b54",
+          "file": "white-2-vi-update.json"
+        },
+        {
+          "sha256": "28d64c4036a23bca4f000f84e25e02685c9e8caf64cf29f871bf62f8fbfcd062",
+          "file": "alpha-sapphire-en-update.json"
+        },
+        {
+          "sha256": "ede1d385aface7110af9843c8f0f1a43e3ebaaa0b7d2b4b45a93225247c62008",
+          "file": "alpha-sapphire-vi-update.json"
+        },
+        {
+          "sha256": "06ffd83f5777d6e60a9757545e159d1d866447c531ba67f9f57ce80bcc6ab6ab",
+          "file": "crystal-en-update.json"
+        },
+        {
+          "sha256": "70b3a7c6608dd9fcb77cfed39eedd30d0d5753359b50d20816cc49bf5bad259d",
+          "file": "crystal-vi-update.json"
+        },
+        {
+          "sha256": "89f77aa5a4733b451510126674ea2c3cd7dc0674fbf52a190d9686248ee73afd",
+          "file": "gold-en-update.json"
+        },
+        {
+          "sha256": "1bff4ace5a09d5157236f795b7d6e7657eeb5f5bd347a637f1d6a6579cd24360",
+          "file": "gold-vi-update.json"
+        },
+        {
+          "sha256": "8c6f08ac5508c817aaf2c5ec565319e0a41ede2fadbb990aedfb9e63a18c4b02",
+          "file": "legends-za-en-update.json"
+        },
+        {
+          "sha256": "3e516f6ad0dfa555cc3112a4f823860ef9e9befce55a8c75467ccc9e9caae009",
+          "file": "legends-za-vi-update.json"
+        },
+        {
+          "sha256": "5effbb649823b00477a7d540209e5523070b0813d3492f7acfa66870fdcb74a6",
+          "file": "legends-za-mega-dimension-en-update.json"
+        },
+        {
+          "sha256": "0953d0906eddd3345f44e0ec890849063807c79a558a3302129eb1490cb7d562",
+          "file": "legends-za-mega-dimension-vi-update.json"
+        },
+        {
+          "sha256": "af372d353e1bba56535517c67a1959381d5a80d0634f4fb72a2999ca964550ca",
+          "file": "omega-ruby-en-update.json"
+        },
+        {
+          "sha256": "d1117e31f6c1e0889cede4fe0bd8bd9241d2af4b3807bbee5897d508b6127b19",
+          "file": "omega-ruby-vi-update.json"
+        },
+        {
+          "sha256": "f6389f5e21108140263afc82ad36bd8c8f821f22e3a61964950ff761b784b680",
+          "file": "ruby-en-update.json"
+        },
+        {
+          "sha256": "fdede6e718d50b43aed142f86e6909df5efc481f71647890208758088853a904",
+          "file": "ruby-vi-update.json"
+        },
+        {
+          "sha256": "90e5752a3cf234f71da16f2d4471057dae5a61b95a3b710d30503eab18cc7efc",
+          "file": "sapphire-en-update.json"
+        },
+        {
+          "sha256": "4788f4d07c25945cc2436907827d0815444a9e8f56a4c936794af1b3e9dcaac5",
+          "file": "sapphire-vi-update.json"
+        },
+        {
+          "sha256": "6bd86b2591fdd039f403c413a8524475169e65aefacd41cf45d5acdbb9768af8",
+          "file": "scarlet-en-update.json"
+        },
+        {
+          "sha256": "f9ca5117950965687b357bb740056e4cf3d6c668571b63992dca78d39d3360de",
+          "file": "scarlet-vi-update.json"
+        },
+        {
+          "sha256": "99c3725ee17b5e375f04fefa56033493e0c56b193197e71a8d1663d886bdf745",
+          "file": "silver-en-update.json"
+        },
+        {
+          "sha256": "bb9c1206bef63a62da555fd00a3bc13401a686ff42ccf49d84d8bdd37222cf53",
+          "file": "silver-vi-update.json"
+        },
+        {
+          "sha256": "ba7907097b6d8ad7ef4f99615d77eeaba819da8a54dd7a277837c2e90ecb6ec2",
+          "file": "sword-shield-crown-tundra-en-update.json"
+        },
+        {
+          "sha256": "c1c065c62609bdfcc9d0a305c7ae0839379ae203c4a964ddfd3061f84376ded0",
+          "file": "sword-shield-crown-tundra-vi-update.json"
+        },
+        {
+          "sha256": "8536fdb73888022b1c51b9276541297893716b536a6cadf2c04b47906621ef8c",
+          "file": "violet-en-update.json"
+        },
+        {
+          "sha256": "81c47e0b4dd1cb8284abba8dc664b515ce97e1d98b780669690796392371113d",
+          "file": "violet-vi-update.json"
+        },
+        {
+          "sha256": "67908d34d697c9cba6f01d23aea8836af81131ed141426f4ef445e56106c6261",
+          "file": "brilliant-diamond-en-update.json"
+        },
+        {
+          "sha256": "f699965411e8ae524e139035bbb3379b616db4680be42598e6813a73248786a8",
+          "file": "brilliant-diamond-vi-update.json"
+        },
+        {
+          "sha256": "f7df0db6c308396cb48b9426c31c1717398631b3c6ce4e02fc8a84c7e11b085a",
+          "file": "lets-go-eevee-en-update.json"
+        },
+        {
+          "sha256": "ee0d8b54a11288f8ae8dab5252d34a9a7c3229362d1a2c52cee4507ef0625b1a",
+          "file": "lets-go-eevee-vi-update.json"
+        },
+        {
+          "sha256": "6576a7cd174e0e4b4ee66feebd5522210a984f2aa965c76057688bcea86920e3",
+          "file": "lets-go-pikachu-en-update.json"
+        },
+        {
+          "sha256": "fda2fa407a43727ac9bfd2344e6736d7f01bd32e4e235e5d7adfd5a6db8c557e",
+          "file": "lets-go-pikachu-vi-update.json"
+        },
+        {
+          "sha256": "b8cc4d14185152fa010df4a90a9c5841cb5dbd71db8977fe3f84599142a14a36",
+          "file": "shining-pearl-en-update.json"
+        },
+        {
+          "sha256": "67ad9aa50cd1a65e0f7fe50be54ae0cdc28cad3dc168ebfd0b03694bd5eafd08",
+          "file": "shining-pearl-vi-update.json"
+        },
+        {
+          "sha256": "42ce2d0c2a55d0e8fc1bb42ea275f14c752373d1617f4fc0f79df927fd16c136",
+          "file": "ultra-moon-en-update.json"
+        },
+        {
+          "sha256": "00948ce744f8eb110fbb0584c78e708474deb6dc7e5c852d64c74e50da62c7d2",
+          "file": "ultra-moon-vi-update.json"
+        },
+        {
+          "sha256": "0cf32893607618ae98cbe10ced5a068f5211aa7e3aa4aeff34b9f81ee799be6f",
+          "file": "ultra-sun-en-update.json"
+        },
+        {
+          "sha256": "9d69c7ec3e4f4935197c8fecf47ecb30dba8d55cede11213d855e9ebcbb2a298",
+          "file": "ultra-sun-vi-update.json"
+        },
+        {
+          "sha256": "3a736447e3c19b423c012b9d4ea5c29ce0e8827ec547855dd66d8c30bcbaea9c",
+          "file": "x-en-update.json"
+        },
+        {
+          "sha256": "4d196fcc28f29244c5976a361dfbb93dbe9aa53abc1a51cf79ed8a6c4f4f0d80",
+          "file": "x-vi-update.json"
+        },
+        {
+          "sha256": "a296290be1cdc3d35c6a73050f52f01ba2f2103f082022346d402b3a55c711f5",
+          "file": "y-en-update.json"
+        },
+        {
+          "sha256": "3b245f2ab890995e41417dc85865fb249cebd140a75cf222b86ffd3afa0454ee",
+          "file": "y-vi-update.json"
+        },
+        {
+          "sha256": "199fd6639257e8c2e6cde85e4745e0d827ebc46ad05bd7c11629aa7c0d41d833",
+          "file": "blue-en-update.json"
+        },
+        {
+          "sha256": "70a8284d15a4ea4293dfc10ba8fba45ca4a40fe1d0b528fc4f902f842c46b9aa",
+          "file": "blue-vi-update.json"
+        },
+        {
+          "sha256": "772e8be8c843992c19725c5f5964f7b1cbceb0cb658970bad6495207fc8ddbb3",
+          "file": "blue-japan-en-update.json"
+        },
+        {
+          "sha256": "6609070ef5bf72e6b852690722cc5c5c610a74fdf1a2ca9b157a04d4d0bf51c4",
+          "file": "blue-japan-vi-update.json"
+        },
+        {
+          "sha256": "7979eda23a4f603f2a40ca3a7bef221a0eb9ffc768382a9c97a46f55fe7ae180",
+          "file": "green-en-update.json"
+        },
+        {
+          "sha256": "3e951c0439f28a59e62f079a50d0b6ee67a00b800c10edfed00def0dbaa39f87",
+          "file": "green-vi-update.json"
+        },
+        {
+          "sha256": "720dc190be6f2a697480a57af769020b22a36ecd27d909186ea4fe960272bec6",
+          "file": "lets-go-eevee-en-update.json"
+        },
+        {
+          "sha256": "5f3b5a90dbb636e43126b2c64ee47f3ef760d3d24e82b0e31908bb7a2e39e4be",
+          "file": "lets-go-eevee-vi-update.json"
+        },
+        {
+          "sha256": "510a7d4ee985cfce845cdebf97b9e5db41e24ef49b8285735736e3afd169d804",
+          "file": "lets-go-pikachu-en-update.json"
+        },
+        {
+          "sha256": "cc1bc36373ecd37057a8fdab961c37cc0e6dc47f5ed3e323857f47e942bddf12",
+          "file": "lets-go-pikachu-vi-update.json"
+        },
+        {
+          "sha256": "3c392ccdc586a0d98dac05e14c0659314e51d2fd34fff49e6ada8bf5ff2d5ef2",
+          "file": "red-en-update.json"
+        },
+        {
+          "sha256": "ed708448e36215bb0e3dfabcfa3930455d255d1f31e09b4e8d00b675c3169632",
+          "file": "red-vi-update.json"
+        },
+        {
+          "sha256": "e145413249ad2fe8847ab391a9508a01f5207edb40ce7c0f499999c2f6ca2b75",
+          "file": "yellow-en-update.json"
+        },
+        {
+          "sha256": "68e6e762fbbfd21c662e3d5f3f0a028e397a27a0f79f8962f2159f6d88e38c30",
+          "file": "yellow-vi-update.json"
+        }
+      ],
+      "status": {
+        "pending-independent": 934,
+        "targeted-facts-corrected": 214,
+        "new-primary-source-partial": 60,
+        "checkpoint-imported-facts-pending": 50,
+        "editorial-blocked": 6,
+        "reference-repaired-facts-pending": 26
+      },
+      "historicalTargeted": 250,
+      "historicalTargetedHashMatches": 230,
+      "seeds": {
+        "en": 645,
+        "vi": 639
+      },
+      "baseGames": 40,
+      "dlcScopes": 6,
+      "previewMatches": 1284,
+      "previewRows": 1296,
+      "previewPositions": 1290,
+      "cmsRows": 795,
+      "cmsPositions": 789,
+      "referenceCount": 1197,
+      "entityReferences": 2592,
+      "artworkFiles": 202,
+      "issues": [],
+      "repeatedTextGroups": 65,
+      "receiptStatus": {
+        "match": 297,
+        "reviewed-update": 216,
+        "rolled-back": 9
+      },
+      "sectionCountParityGaps": [],
+      "previewMissingOrDifferent": [],
+      "qa": {
+        "browser": {
+          "localizedScopes": 92,
+          "chapterChecks": 556,
+          "uniqueChapterChecks": 546,
+          "targetedChapterChecks": 350,
+          "failures": 0
+        },
+        "plans": 64,
+        "updated": 290,
+        "inserted": 60,
+        "changesOnReplay": 0,
+        "applicationWrites": 0,
+        "tests": {
+          "backendUnit": "31/31",
+          "httpIntegration": "1/1",
+          "importRollback": "2/2",
+          "frontendUnit": "13/13"
+        },
+        "previewTarget": "127.0.0.1:55439/pokedex_security_test",
+        "previewSha256": "1f3b4bb87410f2b9ae81ff2f9f26247facbc9266a105e5721a4dda5015ae0ca7",
+        "applicationSha256": "4ce72039dbb0c4221cf7bec5476131f4ed7eca9506a314ce23e2753556fc69cb",
+        "sourceHttpStatus": {
+          "200": 1108,
+          "0": 12,
+          "403": 32,
+          "202": 1,
+          "400": 2,
+          "503": 1,
+          "429": 41
+        },
+        "editorDecisions": [
+          "gold-vi-12-13",
+          "silver-vi-12-13",
+          "crystal-vi-12-13",
+          "sword-vi-en-6-9"
+        ],
+        "pending": [
+          "chapter-factual-acceptance",
+          "optional-and-postgame-completeness",
+          "reference-response-followup"
+        ]
+      }
+    },
+    "acceptanceFastTrack": {
+      "statuses": {
+        "Pending review": 1040,
+        "Reviewed with unresolved issues": 186,
+        "Accepted": 50,
+        "Blocked by editorial decision": 14
+      },
+      "seedPositions": 1284,
+      "totalPositions": 1290,
+      "previewSynchronized": 1284,
+      "correctedThisPhase": 216,
+      "plans": 68,
+      "remainingOfOriginal934": {
+        "Pending review": 738,
+        "Reviewed with unresolved issues": 154,
+        "Accepted": 34,
+        "Blocked by editorial decision": 8
+      },
+      "applicationWrites": 0,
+      "ledger": "~/.local/state/pokedex-batch2d-preview/fast-acceptance/per-chapter-final.json",
+      "previewRows": 1296,
+      "applicationRowsVerified": 795,
+      "applicationSha256": "4ce72039dbb0c4221cf7bec5476131f4ed7eca9506a314ce23e2753556fc69cb",
+      "stateDirectories": [
+        "fast-acceptance",
+        "fast-acceptance-supplement"
+      ],
+      "batch7Ready": false,
+      "batch7Started": false,
+      "previewSha256": "51056d945ff52c65fcfa8b77c0dc529b57c0a240cd45472046febf05880529e2",
+      "qa": {
+        "backendUnit": "31/31",
+        "httpIntegration": "1/1",
+        "importRollback": "2/2",
+        "frontendUnit": "13/13",
+        "chromiumUniquePositions": 347,
+        "chromiumChangedPositions": 216,
+        "chromiumInitialTimeoutsResolved": 5,
+        "previewReplayChanges": 0
+      }
+    },
+    "riskBasedAcceptance": {
+      "statuses": {
+        "Pending review": 810,
+        "Reviewed with unresolved issues": 310,
+        "Accepted": 156,
+        "Blocked by editorial decision": 14
+      },
+      "corrected": 154,
+      "previewSynchronized": 1284,
+      "positions": 1290,
+      "plans": 92,
+      "workerEvidencePositions": 242,
+      "rejectedEvidence": [],
+      "mainStoryMarkers": 810,
+      "scopes": 46,
+      "localizedScopes": 92,
+      "previewRows": 1296,
+      "applicationWrites": 0,
+      "fullFactualAcceptance": false,
+      "batch7Started": false,
+      "batch7Ready": false,
+      "developmentReadiness": "Đạt để tiếp tục phát triển trên preview cô lập. Các đoạn tuyến chính chưa được kiểm sâu và 14 vị trí biên tập vẫn giới hạn phạm vi sử dụng.",
+      "chromiumUniquePositions": 324,
+      "chromiumChangedPositions": 154,
+      "newBuildAndTests": {
+        "backendUnit": "31/31",
+        "httpIntegration": "1/1",
+        "importRollback": "2/2",
+        "frontendUnit": "13/13"
+      },
+      "ledger": "/home/tuan/.local/state/pokedex-batch2d-preview/bulk-acceptance/per-chapter.json"
     }
   },
   "continuation": {

@@ -356,34 +356,37 @@
     "description": "Storm the Lysandre Labs, stop the ultimate weapon, infiltrate Team Flare's Secret HQ beneath Geosenge Town, and capture Xerneas.",
     "sections": [
       {
-        "heading": "The secret passage beneath the café",
-        "text": "Back in Lumiose City, the Lysandre Café's waiters are Team Flare Grunts — defeat them, then push the shelf at the back of the café to reveal the Labs' entrance. In the basement, Lysandre himself challenges you with Mienfoo, Murkrow, Pyroar and a level 49 Gyarados, then sends you after the Lift Key that opens the elevator deeper down. Sina and Dexio join you with 3 Revives."
+        "heading": "Enter Lysandre Labs",
+        "text": "After the Psychic Badge, return to Lysandre Café in Magenta Plaza. Defeat the disguised Grunts and inspect the cabinet at the back to enter Lysandre Labs. Beat Lysandre’s Lv. 45 Mienfoo and Murkrow, Lv. 47 Pyroar and Lv. 49 Gyarados."
       },
       {
-        "heading": "The Labs and AZ's cell",
-        "text": "The first basement is a maze of teleporters and spinning arrow tiles surrounding the locked elevator. Four scientists guard the surrounding rooms — Aliana (Mightyena/Druddigon), Mable (Manectric/Drapion), Bryony (Liepard/Bisharp) and Celosia (Houndoom/Weavile); Celosia drops the Lift Key in the east office, and a Grunt gives TM12 Taunt in the dormitory. On the second basement, you meet AZ in his cell, who reveals the legend of a king, a lost Floette, and a machine built to bring it back — now weaponized by Lysandre."
+        "heading": "Mable and the Elevator Key",
+        "text": "Take the spinner tiles and warp pads through B1F. Defeat Mable and her Lv. 46 Houndoom and Lv. 48 Weavile for the Elevator Key. Use it on the central elevator to visit AZ on B2F, then continue to B3F."
       },
       {
-        "heading": "Xerosic and the two buttons",
-        "text": "On the third basement, Xerosic commands Crobat and Malamar — Malamar's Contrary ability makes Superpower strengthen it, but any Bug move hits four times super effectively. Before you stand two giant buttons: red activates the ultimate weapon, blue dooms it. Either way, Xerosic triggers it remotely — a gigantic crystal flower erupts from the ground in Geosenge Town, and Team Flare's HQ opens beneath the town."
+        "heading": "Xerosic and the buttons",
+        "text": "Defeat Xerosic’s Crobat and Malamar. The red button fires the weapon, while the blue button is meant to stop it. Xerosic triggers it remotely if you choose blue. After it rises, go to Geosenge Town."
       },
       {
-        "heading": "Team Flare Secret HQ",
-        "text": "Fly to Geosenge Town and enter the HQ through the crater in the northwest. Lysandre battles you again — same team, levels up. Your rival joins for Double Battles through the corridors against Dark-heavy Admins and Grunts; Fighting and Fairy moves shine. At the heart of the complex, Xerneas is held prisoner at level 50, its Fairy Aura empowering every Fairy move on the field and Geomancy charging three stats."
+        "heading": "Geosenge and Team Flare’s HQ",
+        "text": "Enter Team Flare’s Secret HQ through the rocky entrance northwest of Geosenge. Defeat Lysandre again; he now has Mienshao, Honchkrow, Pyroar and Gyarados. Follow your rival downstairs and fight through the Grunts and Admins."
       },
       {
-        "heading": "Catching Xerneas",
-        "text": "Save before the encounter, weaken it with resisted hits, then sleep or paralyze it and throw Ultra Balls or Timer Balls — it is catchable without the Master Ball, and if it faints it reappears immediately. As X's mascot, Xerneas is a superb addition: Fairy STAB plus near-universal coverage makes it a top-tier attacker for the rest of the game and the post-game legendaries."
+        "heading": "Catch Xerneas",
+        "text": "Clear the Admins in the deepest chamber, then save before approaching Lv. 50 Xerneas (Fairy). You must catch it to continue. If you knock it out, interact again to retry. Lower its HP, inflict a status condition and throw Ultra Balls or Timer Balls."
       },
       {
-        "heading": "Mega Gyarados and the crater",
-        "text": "Defeating the wild Xerneas does not end it — Lysandre returns wearing a Mega Ring, fielding Mienshao, Honchkrow, Pyroar and a level 53 Gyarados holding Gyaradosite. Mega Gyarados becomes Water/Dark with Mold Breaker, losing its Flying type and becoming immune to Psychic. After Lysandre falls, the weapon's remaining energy destroys the HQ itself, leaving a crater in Geosenge Town; AZ is freed and his Floette finally returns. Professor Sycamore calls — Route 18 and the road to the eighth badge are open."
+        "heading": "Mega Gyarados and the way out",
+        "text": "Defeat Lysandre’s Lv. 49 Mienshao and Honchkrow, Lv. 51 Pyroar and Lv. 53 Gyarados holding Gyaradosite. It changes from Water/Flying to Water/Dark when it Mega Evolves. After the HQ collapses, speak to AZ outside, then return to Anistar and take Route 18 toward Couriway Town. The eighth Gym and the Pokémon League are still ahead."
       }
     ],
     "references": [
       "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-26/",
       "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/walkthrough-27/",
-      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/team-flare/"
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/team-flare/",
+      "https://www.youtube.com/watch?v=kjxeOofJyAo",
+      "https://www.serebii.net/xy/teamflare.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_X_and_Y/Part_11"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -515,11 +518,11 @@
     "sections": [
       {
         "heading": "The five HMs",
-        "text": "HM01 Cut comes from the Parfum Palace butler after the Furfrou reunion; it clears small trees across Kalos. HM02 Fly is given by Professor Sycamore at Coumarine City's Coastal Station after the Plant Badge; it returns you to any visited town. HM03 Surf is handed over by your rival leaving Shalour City after the Rumble Badge. HM04 Strength is Grant's consolation prize atop Cyllage's cycling track after the Cliff Badge. HM05 Waterfall is Shauna's reward after the three friend battles on Route 19 — the last HM, unlocking every waterfall and leftover item. Only the Move Deleter in Dendemille Town can remove an HM move, so assign them to one or two 'carrier' Pokémon."
+        "text": "Find Cut in the Parfum Palace garden maze. Sycamore gives Fly at Coumarine’s seaside station; the rival gives Surf after Shalour Gym and the Tower of Mastery. Grant gives Strength in Cyllage, and Shauna gives Waterfall after the battles on Route 19."
       },
       {
         "heading": "TMs that never wear out",
-        "text": "Generation VI TMs are single-use but teach the move to your entire party — one copy is enough. Must-haves during the adventure: TM24 Thunderbolt (Clemont), TM13 Ice Beam (Wulfric), TM35 Flamethrower (Anistar time slots), TM98 Power-Up Punch (Korrina), TM99 Dazzling Gleam (Valerie), TM94 Rock Smash, TM65 Shadow Claw and TM74 Gyro Ball on the west coast, and TM89 U-turn in Couriway. Many TMs are sold at Pokémon Centers for 10,000-90,000 Poké Dollars; a further set is exchanged for BP at the Battle Maison desk after the League."
+        "text": "Generation VI TMs are reusable. Important examples include TM24 Thunderbolt from Clemont, TM99 Dazzling Gleam from Valerie and TM13 Ice Beam from Wulfric."
       },
       {
         "heading": "Key held items",
@@ -527,19 +530,19 @@
       },
       {
         "heading": "Progression systems",
-        "text": "Three systems define Gen VI training: Pokémon-Amie raises affection (needed for Soothe Bell and evolution stones like King's Rock and Reaper Cloth), Super Training lets you minigame your way to raised individual stats, and O-Powers — granted around town and at the Castle Inn — temporarily boost stats like accuracy, critical capture or experience gain. The Exp. Share shares all experience and can be toggled if it makes the game too easy."
+        "text": "Pokémon-Amie raises affection and allows an Eevee that knows a Fairy-type move to evolve into Sylveon. Super Training raises effort values. O-Powers provide temporary bonuses, and Exp. Share can be toggled in the Bag."
       },
       {
         "heading": "Breeding and the Day Care",
-        "text": "The Route 7 Day Care produces Eggs; the Destiny Knot passes down natures and, at high friendship, IVs. Everstone from Geosenge Town locks natures, and Masuda-method breeding (trading with a foreign-language game) yields Shinies — very relevant for the Friend Safari's bonus odds. Rosa/blueberry-style held items like the Silk Scarf, Black Sludge and various Berries round out defensive and status sets."
+        "text": "Leave compatible Pokémon at the Route 7 Day Care to obtain Eggs. A parent holding an Everstone passes down its Nature. A parent holding a Destiny Knot makes the Egg inherit five IVs from the parents. Breeding Pokémon from games of different languages increases the chance of hatching a Shiny."
       }
     ],
     "references": [
-      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/tm-hm/",
-      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/battle-maison/",
-      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/battle-chateau/"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_HM_locations_(Generation_VI)",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_breeding",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon-Amie"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "x",
@@ -550,33 +553,39 @@
     "sections": [
       {
         "heading": "Zygarde in Terminus Cave",
-        "text": "After the League, the Trainer blocking Terminus Cave on Route 18 steps aside. Descend to the bottom: Zygarde waits at level 70 in its 50% Forme — Dragon/Ground, guardian of the ecosystem. The cave's dead ends also hide the Adamant, Lustrous and Griseous Orbs (held items that empower corresponding move types) plus a Big Nugget."
+        "text": "After entering the Hall of Fame, travel into Terminus Cave from Route 18 and pass the trainer who guards the deepest chamber. Zygarde waits there at Lv. 70 in its 50% Forme, a Dragon/Ground Pokémon. Check the side passages for the Adamant, Lustrous and Griseous Orbs."
       },
       {
         "heading": "Mewtwo in the Unknown Dungeon",
-        "text": "In Pokémon Village, a man guards a cave until you become Champion — surf over and enter the single-chamber Unknown Dungeon, a nod to Cerulean Cave. Mewtwo stands at level 70 in the middle. After catching it, its version's Mega Stone appears where it stood: Mewtwonite X in Pokémon X (Fighting-type Mega Mewtwo) or Mewtwonite Y in Y — the other requires trading. An Oval Stone hides on a stalagmite."
+        "text": "Walk through Route 20 into Pokémon Village, then Surf to the Unknown Dungeon after the League. Inside, catch the Lv. 70 Mewtwo to receive Mewtwonite X. Mega Mewtwo X is Psychic/Fighting. The other stone comes from Pokémon Y via trade."
       },
       {
         "heading": "The roaming legendary bird",
-        "text": "The Kanto bird you receive depends on your starter: Articuno for Chespin, Zapdos for Fenneken, Moltres for Froakie. It roams Kalos's tall grass and flees on sight — after ten such encounters (the first appearance doesn't count), it settles in Azure Bay's Sea Spirit's Den at level 70. Fly between towns and grind grass; it always runs, so just count encounters."
+        "text": "After the League and the meeting with Sycamore in Lumiose Station, find the roaming bird in the grass. Chespin leads to Articuno, Fennekin to Zapdos and Froakie to Moltres. The first encounter registers it in the Pokédex, where you can follow its current area. After ten more sightings, Surf from Route 12 into Azure Bay to reach the Sea Spirit’s Den. Save before battling the Lv. 70 bird there."
       },
       {
         "heading": "Ultra-rare wild encounters",
-        "text": "Beyond the legendaries: Zoroark rarely hides in Route 20's grass; ground shadows in Victory Road ambush Fearow and Skarmory but very rarely Hydreigon; Rotom appears only from Lost Hotel trash cans on Tuesdays; wild Abomasnow appears rarely under Route 17's mount; and a Super-size Pumpkaboo pays a Big Nugget in Dendemille Town. Horde Encounters — five Pokémon at once — are triggered by Honey and give huge experience."
+        "text": "For optional catches, look for Zoroark in Route 20’s flowers, Hydreigon in flying encounters in Victory Road and Rotom in shaking trash cans at the Lost Hotel on Tuesdays."
       },
       {
         "heading": "Fossils and version-exclusive stones",
-        "text": "Rock Smash in Glittering Cave and post-League caves yields fossils: Omanyte/Kabuto lines, Lileep/Anorith, Cranidos/Shieldon, Tirtouga/Archen, Tyrunt/Amaura, and — version-locked — Root and Claw fossils in X versus Dome and Helix fossils in Y. Revive them all at Ambrette Town's Fossil Lab. The upgraded Mega Ring's 8-9 p.m. stones include X-exclusive Manectite, Pinsirite and Tyranitarite where Y gets Houndoominite, Heracronite and Aggronite."
+        "text": "At the story visit to Glittering Cave, choose Jaw Fossil for Tyrunt or Sail Fossil for Amaura. After the Hall of Fame, smash rocks in the cave’s back room for Old Amber and additional fossils. Both versions yield Skull, Armor, Cover and Plume Fossils, while X adds Root and Claw and Y adds Dome and Helix. Revive them at the Ambrette Town Fossil Lab. After upgrading the Mega Ring, look for timed Mega Stones from 8 to 9 p.m.: X has Manectite, Pinsirite and Tyranitarite, and Y has Houndoominite, Heracronite and Aggronite."
       },
       {
         "heading": "Gift and one-time Pokémon checklist",
-        "text": "Don't miss: Lapras on Route 12, Lucario with Lucarionite from the Tower of Mastery, Snorlax's single pre-League chance on Route 7 (it returns after League wins if missed), Shauna's evolved starter trade in Vaniville Town after Champion, and Diantha's Ralts holding Gardevoirite at Café Soleil. The three Mythical Pokémon — Diancie, Hoopa, Volcanion — were event distributions only and cannot be obtained in-game."
+        "text": "On Route 12 you can receive a Lapras. Korrina offers Lucario holding Lucarionite at the Tower of Mastery. After the League, Shauna offers an unevolved Kalos starter at your home and Diantha offers a Ralts holding Gardevoirite at Café Soleil. Diancie, Hoopa and Volcanion came from separate limited distributions rather than these encounters."
       }
     ],
     "references": [
       "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/solution-34/",
       "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/legendary-mythical/",
-      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/gift-unique-pokemon/"
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/gift-unique-pokemon/",
+      "https://www.youtube.com/watch?v=wMPIAQB06to",
+      "https://www.youtube.com/watch?v=m--MQOOvk_U",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_17",
+      "https://assets.pokemon.com/assets/cms2-en-uk/pdf/video-game/pokemon-xy/MegaStoneGuide_LowRez.pdf",
+      "https://bulbapedia.bulbagarden.net/wiki/Fossil_Pokemon",
+      "https://mave.me/xy/"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -589,29 +598,30 @@
     "sections": [
       {
         "heading": "How NPC trades work",
-        "text": "Kalos residents offer one-time trades: you give a specific Pokémon and receive theirs — complete with a nickname and the original Trainer's name and ID. Traded Pokémon cannot be traded again or released. Plan ahead: some requests are for Pokémon that only appear in certain areas or after certain badges."
+        "text": "In-game trades exchange one eligible Pokémon for the NPC’s fixed offer. Check the requested species before visiting. Each listed NPC offer is limited to one trade per save."
       },
       {
         "heading": "Early-game trades",
-        "text": "Santalune City: a Hiker in the house southwest of the fountain trades his Farfetch'd Quacklin' for a Bunnelby — do it early, Quacklin' has max Speed IVs. Cyllage City: in the Pokémon Center, Farris trades a level 20 Steelix Thumper for a Luvdisc, which you can fish right there with the Old Rod. Snowbelle City: Punky in the northwestern house trades a level 50 Bisharp Pierce for a Jigglypuff found on Route 20 or 29 — bring one."
+        "text": "Cliff in the southwesternmost Santalune City house gives Farfetch’d Quacklin’ (Lv. 10, perfect Speed IV) for Bunnelby. Farris in Cyllage City’s Pokémon Center gives Steelix Thumper (Lv. 20) for Luvdisc, which you can fish for with an Old Rod. Punky in the northwesternmost Snowbelle City house gives Bisharp Pierce (Lv. 50) for Jigglypuff, which you can catch on Route 20 or in Pokémon Village."
       },
       {
         "heading": "Post-Champion trades",
-        "text": "Vaniville Town: after becoming Champion, Shauna appears outside your house and trades an unevolved Kanto starter for any Pokémon — she gives the one your own starter is strong against (Froakie if you picked Chespin, Chespin if Fennekin, Fennekin if Froakie). Lumiose City: after Champion, Diantha appears at Café Soleil and trades a level 5 Ralts holding Gardevoirite for any Pokémon — an extremely valuable trade for Mega Gardevoir."
+        "text": "After becoming Champion, speak to Shauna outside your home in Vaniville Town. She gives her Kalos starter’s unevolved form for any eligible Pokémon: Froakie if you chose Chespin, Chespin if you chose Fennekin, or Fennekin if you chose Froakie. Diantha in Café Soleil on Lumiose City’s Southern Boulevard gives a Lv. 5 Ralts holding Gardevoirite for any eligible Pokémon."
       },
       {
         "heading": "The hotel trades",
-        "text": "In the Kalos hotels (Camphrier Town's Castle Inn and Coumarine's Pier Hotel), passing guests offer trades after several days of conversation. A Hiker named Caveat trades a level 5 Magikarp Carpe Diem for a Gyarados — bring a strong one. A Maid named Elena trades a level 5 Eevee Stevie holding a Rare Candy for any Pokémon. Both appear repeatedly, so talk to them daily until the trade triggers."
+        "text": "Hotel guests rotate. Speak to Caveat or Elena on three separate days and speak to that guest again on a fourth day to unlock their trade. Caveat offers Lv. 5 Magikarp Carpe Diem for Gyarados. Elena offers Lv. 5 Eevee Stevie holding a Rare Candy for any eligible Pokémon."
       },
       {
         "heading": "Version note and tips",
-        "text": "The trade list is identical in X and Y — no version exclusives among the traded Pokémon themselves. Priorities for completionists: Diantha's Gardevoirite Ralts and Shauna's free starter are the two post-game must-dos; the rest can wait until you have spare commons like Bunnelby, Luvdisc and Jigglypuff. The hotel trades require patience — check in daily."
+        "text": "Both versions use this same trade list. Keep a spare Bunnelby, Luvdisc and Jigglypuff if you want the town trades. Return after the League for Shauna and Diantha, and start tracking the hotel guests early if you want both of their trades."
       }
     ],
     "references": [
       "https://www.serebii.net/xy/ingametrade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
-      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/gift-unique-pokemon/"
+      "https://www.pokemon-france.com/en/guides/pokemon-x-and-y/gift-unique-pokemon/",
+      "https://www.youtube.com/watch?v=V35X7B83vJw"
     ],
     "verifiedOn": "2026-12-02"
   }

@@ -40,7 +40,7 @@
       },
       {
         "heading": "Main objective",
-        "text": "At Coastal Plaza, answer Lacey’s five Pokémon identification questions. In the Polar Biome, beat Drayton’s three trial opponents using Pokémon you caught yourself in the Terarium. After that trial, you can return to your regular team for Drayton’s own battle."
+        "text": "At Coastal Plaza, answer Lacey’s five Pokémon identification questions. In the Polar Biome, beat Drayton’s three trial opponents using Pokémon you caught yourself in the Terarium. After that trial, you can return to your regular team for Drayton’s own battle. Catch trial Pokémon in ordinary Terarium encounters yourself. Traded Pokémon and catches from Tera Raid Battles are ineligible. Crispin, Amarys and Lacey charge 50 BP each. Drayton’s trial is free."
       },
       {
         "heading": "Before moving on",
@@ -51,7 +51,8 @@
       "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
       "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
       "https://www.youtube.com/watch?v=3ODyCFBZSDk",
-      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk",
+      "https://bulbapedia.bulbagarden.net/wiki/Elite_Trial"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -64,7 +65,7 @@
     "sections": [
       {
         "heading": "Start here",
-        "text": "Challenge Kieran at Blueberry Academy after clearing all four trials. After winning the Double Battle, meet Briar and join the expedition into Area Zero. Take the Indigo Disk to the Zero Lab and activate the elevator for the Area Zero Underdepths."
+        "text": "After all four Elite Four wins, challenge Kieran in a Double Battle at Blueberry Academy. After the win, follow the story to meet Geeta and obtain the Indigo Disk. Join Briar’s expedition at Area Zero and use the disk in Zero Lab to activate the elevator to the Underdepths."
       },
       {
         "heading": "Main objective",
@@ -72,7 +73,7 @@
       },
       {
         "heading": "Before moving on",
-        "text": "Use Terastallization when the encounter allows it to help break the final shield. Catch Terapagos when prompted, then watch the concluding scenes.",
+        "text": "In the Stellar Terapagos battle, use damaging moves to charge your Tera Orb, then Terastallize to deal more damage through the shields. Expect three shields. Kieran joins for the final part. After defeating Terapagos, catch it when the game prompts you and watch the conclusion.",
         "entities": [
           {
             "kind": "pokemon",
@@ -88,7 +89,9 @@
       "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
       "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
       "https://www.youtube.com/watch?v=3ODyCFBZSDk",
-      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-indigo-disk/",
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero_Underdepths"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -110,6 +113,18 @@
       {
         "heading": "Before moving on",
         "text": "Once Terapagos is caught and the other prerequisites are met, continue with Mochi Mayhem in Kitakami. The side activities described here are optional for the DLC story clear."
+      },
+      {
+        "heading": "Perrin’s Area Zero photos",
+        "text": "Complete Perrin’s Bloodmoon Ursaluna quest in Kitakami and register 200 species in the Blueberry Pokédex. Speak to her at Savanna Rest Area 1 for photos that reveal two encounters in Area Zero. Find Gouging Fire and Raging Bolt in Scarlet, or Iron Boulder and Iron Crown in Violet."
+      },
+      {
+        "heading": "Meloetta in the Coastal Biome",
+        "text": "Find the small swirl of leaves in the Coastal Biome. Spin clockwise in place for at least ten seconds, open the camera and switch to the Sepia filter. Wait for the music to change, then look around through the camera for Meloetta and approach it to battle."
+      },
+      {
+        "heading": "League Club coaches and Cyrano",
+        "text": "Use the League Club Room computer after the story to invite coaches for 200 BP each. A coach can offer a trade after three visits. After ten club trades, unlock the secret-boss request at the computer and challenge Cyrano. Win to trade for his shiny Blitzle."
       }
     ],
     "references": [
@@ -117,7 +132,10 @@
       "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
       "https://www.youtube.com/watch?v=3ODyCFBZSDk",
       "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk",
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-indigo-disk/"
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-indigo-disk/",
+      "https://www.youtube.com/watch?v=vyx6fj50ytU",
+      "https://www.youtube.com/watch?v=9GoR13kevT8",
+      "https://bulbapedia.bulbagarden.net/wiki/League_Club_Room"
     ],
     "verifiedOn": "2026-12-02"
   }

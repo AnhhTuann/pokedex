@@ -550,30 +550,31 @@
     "description": "Nơi tìm Regis, Regigigas, Cresselia và các huyền thoại hệ tự nhiên trong Black - và vì sao Zekrom cần trao đổi.",
     "sections": [
       {
-        "heading": "Regis và Regigigas",
-        "text": "Khác với Pokémon Black 2, bản Black gốc không thể bắt Regirock, Regice, Registeel hay Regigigas trong Unova - chúng chỉ có qua trao đổi trong phiên bản này, thường đến từ game cũ qua Pal Park hoặc phân phối sự kiện. Nếu bạn có save Pokémon Diamond, Pearl hay Platinum, chuyển các Regis là cách chủ định; nếu không chúng vẫn là Pokémon sự kiện."
+        "heading": "Cách có các Regis",
+        "text": "Regirock, Regice, Registeel và Regigigas không có điểm gặp hoang dã trong Black. Dùng trao đổi hoặc Poké Transfer từ bản Thế hệ IV tương thích."
       },
       {
         "heading": "Cresselia",
-        "text": "Cresselia là sự kiện phân phối trong Generation V và không xuất hiện hoang dã trong Black. Không có sự kiện thì phải trao đổi hoặc chuyển từ game khác. Nó quan trọng vì là chìa khóa đến Regis ở game khác, dù trong Black chuỗi đó không tồn tại trong game."
+        "text": "Cresselia không có điểm gặp hoang dã trong Black. Điểm gặp trên Marvelous Bridge thuộc Black 2 và White 2."
       },
       {
         "heading": "Các lực lượng tự nhiên",
-        "text": "Sau phần credit, Tornadus lang thang ở các route phía đông - trong Black nó xuất hiện khi quay lại Route 7. Thundurus là độc quyền bản White, nên trong Black cần trao đổi với người chơi White. Đưa Tornadus và Thundurus đến Abundant Shrine trên Route 14 để kích hoạt Landorus - thành viên cuối của bộ ba; vì Thundurus cần trao đổi, Landorus trong Black thực tế cũng vậy."
+        "text": "Sau huy hiệu thứ tám, ghé ngôi nhà trên Route 7 để Tornadus cấp 40 bắt đầu đi lang thang ở Unova. Sau cốt truyện, mang Tornadus do bạn bắt và Thundurus nhận qua trao đổi đến Abundant Shrine trên Route 14. Đặt cả hai trong đội để gặp Landorus cấp 70."
       },
       {
         "heading": "Kyurem và Giant Chasm",
-        "text": "Kyurem chờ trong Giant Chasm ở đông Unova, mở được sau khi mở khóa hậu game. Đây là trận hệ Rồng/Đất mạnh quanh cấp 70. Các dạng Black và White Kyurem có qua DNA Splicers sau này, nhưng dạng gốc là mục tiêu chính ở đây."
+        "text": "Vào Giant Chasm ở phía đông Unova sau cốt truyện. Tới ao trong miệng hố để kích hoạt cảnh đóng băng, rồi đi qua tuyết đến hang trong. Kyurem hệ Dragon/Ice chờ ở cấp 75. DNA Splicers và hợp thể Kyurem là tính năng của hai bản nối tiếp."
       },
       {
         "heading": "Zekrom trong Black",
-        "text": "Zekrom là độc quyền bản White và không thể bắt trong Black bằng bất kỳ cách nào trong game - Zekrom của N ở Dragonspiral Tower bị khóa cốt truyện và không bắt được. Để sở hữu Zekrom trên máy Black bạn phải trao đổi từ người chơi White, qua link trade hoặc tiện ích Entralink. Rồng của bạn là Reshiram; hãy coi Zekrom là mục tiêu trao đổi."
+        "text": "N đánh thức Zekrom tại Dragonspiral Tower rồi dùng nó đấu với bạn ở N’s Castle. Pokémon cốt truyện của bạn là Reshiram. Để có Zekrom trong Black, dùng trao đổi với bản tương thích."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
       "https://bulbapedia.bulbagarden.net/wiki/Dragon_Stones",
-      "https://bulbapedia.bulbagarden.net/wiki/Regigigas_(Pok%C3%A9mon)"
+      "https://bulbapedia.bulbagarden.net/wiki/Regigigas_(Pok%C3%A9mon)",
+      "https://www.youtube.com/watch?v=OH0VKIfdA7M"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [
@@ -658,33 +659,34 @@
     "sections": [
       {
         "heading": "Victini và Liberty Pass",
-        "text": "Victini gắn với Liberty Pass - item sự kiện được phát cho máy Black và White năm 2011. Có pass, hãy đi phà từ bến phía tây Castelia City đến Liberty Garden, đánh bại grunt Team Plasma giữ đảo, và gặp Victini bên trong bức tượng trung tâm. Pass không còn được phát nữa, nên trên hầu hết máy Victini thực tế không thể có mà không trao đổi."
+        "text": "Nếu đã có Liberty Pass từ sự kiện cũ, lên tàu tại Liberty Pier ở Castelia City. Thắng Team Plasma ở Liberty Garden rồi vào phòng bên dưới hải đăng để gặp Victini cấp 15. Vé gốc được phát qua sự kiện."
       },
       {
         "heading": "Bộ ba Kiếm sĩ có thể bắt",
-        "text": "Trái với các game cũ, Cobalion, Terrakion và Virizion THỰC SỰ có thể có trong Black hậu game: Cobalion chờ trong Mistralton Cave (cần Surf), sau đó Terrakion xuất hiện ở Victory Road và Virizion ở Rumination Field trong Pinwheel Forest - cả hai chỉ sau khi bạn đã gặp Cobalion. Ngoài ra còn săn được: Musharna hàng tuần ở tầng hầm Dreamyard, Darmanitan ở Desert Resort với Rage Candy Bar, Zoroark ở Lostlorn Forest nếu mang theo thú Shiny chuyển từ Gen IV, và Volcarona sâu trong Relic Castle sau phần credit."
+        "text": "Dùng Surf và Strength đến chỗ Cobalion trong Mistralton Cave. Tương tác với nó mở các điểm gặp Terrakion ở Victory Road và Virizion ở Pinwheel Forest. Có thể đi bắt khi các khu vực tương ứng mở trong cốt truyện. Sau phần kết, tìm Volcarona ở Relic Castle hoặc Musharna vào thứ Sáu tại tầng hầm Dreamyard."
       },
       {
         "heading": "Thần thoại sự kiện thực sự",
-        "text": "Jirachi, Deoxys, Darkrai, Shaymin, Arceus, Manaphy và các thần thoại khác không bao giờ xuất hiện hoang dã ở Unova - chúng chỉ tồn tại qua phân phối trước đây hoặc chuyển từ game cũ (Pal Park, Poke Transfer, Pokemon Bank). Hãy coi chúng là mục tiêu sưu tầm chứ không phải mục tiêu walkthrough."
+        "text": "Pokémon huyền ảo từ các thế hệ trước có thể đến từ trao đổi tương thích hoặc chuyển từ bản phù hợp bằng Poké Transfer. Cốt truyện Thế hệ V không có điểm gặp hoang dã cho Jirachi, Deoxys, Darkrai, Shaymin, Arceus hoặc Manaphy."
       },
       {
         "heading": "Những gì bạn CÓ THỂ bắt",
-        "text": "Các huyền thoại có hợp lệ trong Black là Reshiram (cốt truyện), Tornadus (hậu game phía đông), Kyurem (Giant Chasm), Landorus (Abundant Shrine với Thundurus qua trao đổi), bộ ba Kiếm sĩ, Victini (chỉ khi có Liberty Pass) và Zekrom (chỉ qua trao đổi)."
+        "text": "Các điểm gặp trực tiếp trong Black gồm Reshiram, Tornadus, Kyurem và bộ ba Swords of Justice. Landorus cần cặp Pokémon lang thang, còn Victini cần Liberty Pass từ sự kiện cũ. Có thể nhận Zekrom qua trao đổi tương thích."
       },
       {
         "heading": "Lưu ý về sự kiện",
-        "text": "Huyền thoại qua sự kiện hoặc trao đổi thường đến ở cấp cố định với tính cách và Original Trainer cố định, không thể Shiny, và có thể không nghe lệnh trên mức huy hiệu của bạn. Kiểm tra màn hình tóm tắt trước khi đầu tư - một Zekrom trao đổi cấp 50 sẽ phớt lờ bạn cho đến khi bạn có Legend Badge cho mức phục tùng tối đa."
+        "text": "Các đợt phát cũ khác nhau về cấp, nature và khả năng Shiny. Kiểm tra hồ sơ từng đợt phát và giới hạn nghe lệnh theo huy hiệu trước khi dùng Pokémon nhận được."
       },
       {
         "heading": "Danh sách kiểm tra",
-        "text": "Ưu tiên: hoàn thành National Dex để mở Battle Subway, bắt Tornadus sớm (nó giới hạn phiên bản), trao đổi Zekrom nếu muốn cả hai rồng, và coi mọi thần thoại là phần thưởng chứ không phải kỳ vọng."
+        "text": "Theo dấu và bắt Tornadus sau sự kiện Route 7. Hoàn thành cốt truyện để mở Giant Chasm và các tuyến phía đông rồi sắp xếp trao đổi giữa hai phiên bản."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
       "https://bulbapedia.bulbagarden.net/wiki/Victini_(Pok%C3%A9mon)",
-      "https://www.thonky.com/pokemon-black-white/catching-victini-liberty-island"
+      "https://www.thonky.com/pokemon-black-white/catching-victini-liberty-island",
+      "https://www.youtube.com/watch?v=OH0VKIfdA7M"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [
@@ -727,7 +729,7 @@
     "sections": [
       {
         "heading": "Cách NPC trade hoạt động",
-        "text": "Khác với trade người chơi, NPC trade cho Pokémon nhận được cấp, Original Trainer, tính cách, bộ chiêu và đôi khi held item cố định - chúng không theo cấp của Pokémon bạn đưa. Pokémon nhận qua trade có thể không nghe lệnh trên mức phục tùng huy hiệu hiện tại, nên đừng mong Rotom cấp 60 nghe lời trước cuối game. Vài trade có thể tái đấu với NPC."
+        "text": "Pokémon nhận từ trao đổi NPC có dữ liệu cố định. Kiểm tra loài NPC yêu cầu và giới hạn nghe lệnh theo huy hiệu trước khi đổi."
       },
       {
         "heading": "Nacrene City - Petilil đổi Cottonee",
@@ -735,7 +737,7 @@
       },
       {
         "heading": "Driftveil City - Basculin đổi Minccino",
-        "text": "Ở Driftveil, một ngôi nhà cách Pokémon Center hai căn đổi Basculin sọc đỏ tên Redeye (cấp 25) lấy Minccino của bạn. Dạng sọc xanh là phần thưởng bản White, nên người chơi Black nhận dạng đỏ ở đây. Minccino khá phổ biến ở các route gần."
+        "text": "Tìm Kyle trong căn nhà lớn phía đông nam Pokémon Center của Driftveil City. Đưa Minccino để nhận Redeye, Basculin sọc đỏ cấp 25 cầm Sitrus Berry. Trong White, giao dịch này cho dạng sọc xanh. Sau phần danh đề cuối game, Kyle cho tái đấu nếu bạn đã đổi."
       },
       {
         "heading": "Route 7 - Emolga đổi Boldore",
@@ -743,7 +745,7 @@
       },
       {
         "heading": "Route 15 - Rotom đổi Ditto",
-        "text": "Hậu game trên Route 15 ở đông Unova, đổi bất kỳ Ditto nào lấy Rotom cấp 60 tên Eeks cầm Max Elixir. Rotom vốn không thể có hợp lệ trong Black nếu không trade, và đây là nguồn sớm nhất. Hãy chuẩn bị - nó đến cấp 60 và sẽ phớt lờ bạn cho đến khi huy hiệu cho phép."
+        "text": "Sau cốt truyện chính, gặp nhà khoa học Lillian trong xe kéo phía tây Poké Transfer Lab ở Route 15. Đưa Ditto để nhận Eeks, Rotom cấp 60 có Levitate và cầm Max Elixir."
       },
       {
         "heading": "Undella Town - Munchlax đổi Cinccino",
@@ -751,13 +753,16 @@
       },
       {
         "heading": "Danh sách kiểm tra trade",
-        "text": "Trước khi trade: hãy lai tạo hoặc nuôi Pokémon dự phòng để đưa, lưu ý Pokémon nhận giữ tính cách cố định, và nhớ vài con có thể tái đấu với NPC. Năm trade bao gồm Petilil, Basculin, Emolga, Rotom và Munchlax - cùng nhau chúng lấp gần hết khoảng trống độc quyền phiên bản của Black."
+        "text": "Năm loài nhận qua trao đổi là Petilil, Basculin sọc đỏ, Emolga, Rotom và Munchlax. Kiểm mùa trước khi đến Undella."
       }
     ],
     "references": [
       "https://www.serebii.net/blackwhite/trade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/In-game_trade",
-      "https://pokemondb.net/pokebase/61171/pokemon-b-w-special-trades"
+      "https://pokemondb.net/pokebase/61171/pokemon-b-w-special-trades",
+      "https://www.youtube.com/watch?v=qe7VItSeZPM",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
+      "https://www.youtube.com/watch?v=llhU9Q3y2-U"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [

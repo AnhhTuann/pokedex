@@ -441,37 +441,36 @@
     "language": "vi",
     "order": 12,
     "chapterTitle": "Chương 12: Ba hồ và Mount Coronet",
-    "description": "Hoàn thành Trial ở Lake Verity, Valor và Acuity, theo Red Chain đến Ancient Retreat, chọn bộ tộc ở đỉnh núi, và đối mặt mưu đồ Origin Ball của Volo.",
+    "description": "Sau khi rời Jubilife Village, chọn Adaman hoặc Irida ở Ancient Retreat rồi hoàn thành các thử thách ở hồ để nhận Red Chain.",
     "sections": [
       {
-        "heading": "Sudden Changes",
-        "text": "Sau khi dẹp cuồng Avalugg, trở về Jubilife Village và báo cáo với Chỉ huy Kamado. Khủng hoảng thời không dẫn đến việc bạn bị trục xuất, rồi mới đến các thử thách ở hồ; Volo chưa bị lộ là phản diện cuối game ở đây. Cuộc đối đầu với Volo và Giratina thuộc nhiệm vụ Plate hậu game."
+        "heading": "Bị trục xuất và đến Ancient Retreat",
+        "text": "Quay về báo cáo sau khi trấn an Avalugg. Khi Kamado yêu cầu bạn rời Jubilife Village, theo cốt truyện đến lúc Volo đưa bạn gặp Cogita tại Ancient Retreat. Chọn Adaman hoặc Irida đồng hành tại đây. Bạn có thể làm ba thử thách ở hồ theo thứ tự tùy ý."
       },
       {
-        "heading": "Các Trial của những hồ",
-        "text": "Sau khi bị trục xuất, các thử thách ở hồ bắt đầu thành những nhiệm vụ riêng: Verity (Mesprit), Valor (Azelf), rồi Acuity (Uxie). Mỗi hang có cuộc chạm trán và thử thách riêng; đây không phải ba trận boss theo hệ nguyên tố. Hoàn thành cả ba để lấy vật phẩm của các hộ vệ hồ, dùng rèn Red Chain."
+        "heading": "Lake Verity",
+        "text": "Dùng Arc Phone mở hang rồi đánh bại hoặc bắt Alpha Hisuian Goodra. Trả lời các câu hỏi của Mesprit để nhận Mesprit’s Plume. Các lựa chọn trả lời đều cho phép đi tiếp."
       },
       {
-        "heading": "Red Chain và Ancient Retreat",
-        "text": "Mang Mesprit’s Plume, Azelf’s Fang và Uxie’s Claw từ các thử thách ở hồ đến gặp Cogita tại Ancient Retreat. Những vật phẩm này được dùng để rèn Red Chain. Red Chain không phải dấu vết để lần theo qua các vùng; sau khi rèn xong, trở lại Jubilife và tiếp tục nhiệm vụ tại Temple of Sinnoh."
+        "heading": "Lake Valor",
+        "text": "Đánh bại hoặc bắt Alpha Overqwil. Tiếp tục ném balm và chọn tiếp tục khi được hỏi. Azelf trao Azelf’s Fang sau khi bạn kiên trì."
       },
       {
-        "heading": "Chọn bộ tộc ở đỉnh núi",
-        "text": "Tại Temple of Sinnoh, chọn Adaman hoặc Irida đi cùng bạn. Lựa chọn này quyết định bạn gặp Dialga hay Palkia trước; bạn không gia nhập cả bộ tộc và lựa chọn không thay đổi trình tự nhiệm vụ tổng thể."
+        "heading": "Lake Acuity",
+        "text": "Đánh bại hoặc bắt Alpha Hisuian Zoroark. Nhập 60131 khi Uxie hỏi số mắt của Combee, Zubat, Unown, Magneton và Dusclops. Bạn nhận Uxie’s Claw."
       },
       {
-        "heading": "Volo và Origin Ball",
-        "text": "Cao trào tại Temple trong cốt truyện chính không phải trận đấu với Volo. Dùng Red Chain để bắt almighty Sinnoh đầu tiên; sau khi bắt được, Pokémon còn lại xuất hiện. Ở nhiệm vụ tiếp theo, lấy Origin Ore và dùng nó tạo Origin Ball cho cuộc chạm trán huyền thoại thứ hai. Volo lộ diện, trận đấu đội sáu Pokémon, các trận với Giratina và Plate cuối cùng đều là sự kiện hậu game trong nhiệm vụ Plate."
-      },
-      {
-        "heading": "Checklist và nội dung tiếp theo",
-        "text": "Checklist: hoàn thành cả ba lake trial, lần theo Red Chain đến Ancient Retreat, chọn bộ tộc của mình, và sống sót qua đối đầu trên đỉnh. Tiếp theo: Temple of Sinnoh, kết cục của Volo, đoạn credits và thế giới hậu truyện mở ra sau đó."
+        "heading": "Tạo Red Chain",
+        "text": "Sau ba thử thách, theo Volo đến Shrouded Ruins. Ba Pokémon hộ vệ dùng các vật phẩm đã trao để tạo Red Chain. Trở về Jubilife và chuẩn bị đến Temple of Sinnoh."
       }
     ],
     "references": [
       "https://www.pokemon-france.com/en/guides/legends-pokemon-arceus/walkthrough-summary/",
       "https://www.neoseeker.com/pokemon-legends-arceus/walkthrough",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends:_Arceus",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends%3A_Arceus/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Legends%3A_Arceus/Part_11",
+      "https://www.youtube.com/watch?v=L9ohi-B3vDI"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -484,11 +483,11 @@
     "sections": [
       {
         "heading": "Temple of Sinnoh",
-        "text": "Leo Mount Coronet và đối đầu Commander Kamado tại đền. Mang Poké Ball để bắt Pokémon huyền thoại đầu tiên. Nếu chọn Adaman ở Ancient Retreat, bạn bắt Dialga trước. Nếu chọn Irida, bạn bắt Palkia trước."
+        "text": "Mang Red Chain tới Mount Coronet trong nhiệm vụ 17. Đấu với Beni ở Stone Portal: Mismagius và Sneasler cấp 59, Gardevoir và Gallade cấp 60. Trên đỉnh núi, đánh bại đội của Kamado gồm Braviary dạng Hisui, Golem và Clefable cấp 61 cùng Snorlax cấp 62. Sau đó, mang Red Chain lên bệ trong đền để bắt Pokémon huyền thoại thứ nhất ở cấp 65. Nếu đã chọn Adaman tại Ancient Retreat, bạn bắt Dialga trước. Nếu đã chọn Irida, bạn bắt Palkia trước."
       },
       {
         "heading": "Origin Ball",
-        "text": "Rút lui khi Pokémon huyền thoại thứ hai xuất hiện. Theo nhiệm vụ 18 tới Primeval Grotto, đánh bại nhóm Miss Fortune để lấy Origin Ore, rồi báo Professor Laventon để chế tạo Origin Ball. Chuẩn bị trở lại đền."
+        "text": "Rút về làng Jubilife sau khi Pokémon huyền thoại thứ hai xuất hiện. Theo Lian tới Primeval Grotto trong nhiệm vụ 18 và đánh bại Rhydon cấp 61 cùng Gengar cấp 62 của Charm để Lian lấy Origin Ore. Mang quặng về Galaxy Hall ở làng Jubilife để Akari hoặc Rei chế tạo Origin Ball."
       },
       {
         "heading": "Trấn an Pokémon huyền thoại thứ hai",
@@ -501,7 +500,10 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
-      "https://www.serebii.net/legendsarceus/missions.shtml"
+      "https://www.serebii.net/legendsarceus/missions.shtml",
+      "https://www.youtube.com/watch?v=WnQIgbhYIZs",
+      "https://www.youtube.com/watch?v=L7qoEAPzseo",
+      "https://www.serebii.net/legendsarceus/missions/thecounterpart.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -518,11 +520,11 @@
       },
       {
         "heading": "Volo và Giratina",
-        "text": "Sau khi thu thập các Plate còn lại, tới Temple of Sinnoh làm nhiệm vụ 26. Chuẩn bị đối phó sáu Pokémon của Volo và hai dạng Giratina qua các trận liên tiếp. Sau đó, theo Request 91 để bắt Giratina trong cuộc gặp riêng tại Turnback Cave ở Cobalt Coastlands."
+        "text": "Sau các nhiệm vụ tìm Plate, mang ba miếng Wood đến cho Cogita ở Ancient Retreat để nhận Pixie Plate. Gặp Volo tại Celestica Ruins rồi tới Temple of Sinnoh làm nhiệm vụ 26. Volo mở đầu với Spiritomb, sau đó còn có Roserade, Togekiss, Arcanine dạng Hisui, Lucario và Garchomp, tất cả đều cấp 68. Tiếp đó, Giratina lần lượt chiến đấu ở Altered Forme và Origin Forme. Thắng cả ba lượt để nhận Spooky Plate và Azure Flute. Về làng Jubilife, nhận Request 91 của Laventon rồi tới Turnback Cave ở Cobalt Coastlands bắt Giratina."
       },
       {
         "heading": "Incarnate Forces of Hisui",
-        "text": "Trong Request 94, tìm Tornadus ở Alabaster Icelands lúc bão tuyết, Thundurus ở Cobalt Coastlands lúc giông và Landorus ở Ramanas Island thuộc Obsidian Fieldlands. Cho Cogita xem ba mục Pokédex ở mức nghiên cứu 10, rồi tìm Enamorus tại Scarlet Bog thuộc Crimson Mirelands."
+        "text": "Trong Request 94, tìm Tornadus ở Alabaster Icelands lúc bão tuyết, Thundurus ở Cobalt Coastlands lúc giông và Landorus ở Ramanas Island thuộc Obsidian Fieldlands. Cho Cogita xem ba mục Pokédex ở mức nghiên cứu 10, rồi tìm Enamorus tại Scarlet Bog thuộc Crimson Mirelands. Để bắt đầu yêu cầu, gặp Cogita ở Galaxy Hall sau trận Volo. Sau khi bắt Enamorus, nâng mục Pokédex của nó lên mức nghiên cứu 10 rồi báo lại cho Cogita ở Ancient Retreat để nhận Reveal Glass."
       },
       {
         "heading": "The Deified Pokémon",
@@ -532,7 +534,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
       "https://legends.arceus.pokemon.com/en-us/shop/bonus-3/",
-      "https://www.serebii.net/legendsarceus/missions.shtml"
+      "https://www.serebii.net/legendsarceus/missions.shtml",
+      "https://www.youtube.com/watch?v=yXDVi2HsWow",
+      "https://www.youtube.com/watch?v=nl9v4d4MQoY",
+      "https://bulbapedia.bulbagarden.net/wiki/Volo/Quotes"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -553,16 +558,18 @@
       },
       {
         "heading": "Hoàn tất khảo sát và thử các thử thách",
-        "text": "Theo các cuộc điều tra tới Request 101 ở Alabaster Icelands rồi Request 102, Daybreak. Kiểm tra Training Grounds ở Jubilife để thử Path of Solitude và Path of Tenacity. Có thể tái đấu với các Noble tại đấu trường của chúng."
+        "text": "Theo Mai qua các Request 96–101. Trong mỗi đợt khảo sát theo vùng, hãy xử lý ba nhóm có đánh dấu bằng cách bắt hoặc đánh bại toàn bộ Pokémon trong từng nhóm, rồi báo lại cho Mai. Request 102, Daybreak, tự hoàn thành sau Request 101 và thưởng một Dawn Stone, một Seed of Mastery và ba Exp. Candy XL. Gặp Ingo ở Training Grounds tại làng Jubilife để thử Path of Solitude bằng một Pokémon hoặc đấu liên tiếp với các đối thủ trong Path of Tenacity. Có thể tái đấu Noble tại các đấu trường của chúng."
       },
       {
         "heading": "Checklist",
-        "text": "Hoàn thành Request 102 để kết thúc cốt truyện Daybreak. Kiểm tra nhật ký để nhận yêu cầu bổ sung rồi quay lại các outbreak để bắt loài còn thiếu hoặc làm nghiên cứu. Sau khi gặp Arceus, có thể thử thêm Eternal Battle Reverie."
+        "text": "Sau Request 102, quay lại các outbreak để bắt loài còn thiếu hoặc làm nghiên cứu. Sau khi đã bắt cả Arceus, đi ngủ trong phòng của mình ở làng Jubilife để bắt đầu Eternal Battle Reverie."
       }
     ],
     "references": [
       "https://legends.arceus.pokemon.com/en-us/update/",
-      "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)"
+      "https://bulbapedia.bulbagarden.net/wiki/Task_(Legends:_Arceus)",
+      "https://www.nintendo.com/au/support/articles/how-to-update-pokemon-legends-arceus/",
+      "https://altissimo1.github.io/Supplementary-Series/Legends/Legends-Arceus/requests.html"
     ],
     "verifiedOn": "2026-12-02"
   },

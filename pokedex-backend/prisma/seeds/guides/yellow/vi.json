@@ -61,7 +61,7 @@
       },
       {
         "heading": "1. Chuẩn bị tại Viridian",
-        "text": "Mua Poké Ball và Antidote. Route 22 ở phía tây có trận đối thủ tùy chọn trước huy hiệu. Hồi phục trước nếu muốn đấu. Có thể tìm thêm một Pokémon ở tuyến này để chuẩn bị vào rừng."
+        "text": "Mua Poké Ball và Antidote. Route 22 ở phía tây có trận đối thủ tùy chọn trước huy hiệu. Hồi phục trước nếu muốn đấu. Nếu thua ở phòng thí nghiệm, Eevee sẽ tiến hóa thành Vaporeon. Nếu thắng ở phòng thí nghiệm rồi thắng tiếp trên Route 22, Eevee sẽ thành Jolteon. Nếu thắng ở phòng thí nghiệm rồi thua hoặc bỏ qua Route 22, Eevee sẽ thành Flareon. Có thể tìm thêm một Pokémon ở tuyến này để chuẩn bị vào rừng."
       },
       {
         "heading": "2. Qua Route 2 và Viridian Forest",
@@ -94,9 +94,11 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_2",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_3"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_3",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/OaksLab.asm",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/Route22.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -230,7 +232,7 @@
       },
       {
         "heading": "2. Giúp thuyền trưởng",
-        "text": "Trình S.S. Ticket tại bến Vermilion. Lên tàu và dùng cầu thang tới hành lang trên. Đối thủ chặn bạn trước cabin thuyền trưởng. Hồi phục trước khi đến hành lang và chuẩn bị cách khắc chế starter của đối thủ hoặc Eevee. Thắng rồi nói chuyện và xoa lưng cho thuyền trưởng để nhận HM01 Cut. Hãy đấu hoặc nhặt đồ tùy chọn trong các cabin trước khi xuống tàu, vì tàu rời bến sau khi bạn ra ngoài với Cut."
+        "text": "Trình S.S. Ticket tại bến Vermilion. Lên tàu và dùng cầu thang tới hành lang trên. Đối thủ chặn bạn trước cabin thuyền trưởng. Hồi phục trước khi đến hành lang và chuẩn bị đối phó Eevee cấp 20, cùng Spearow cấp 19, Rattata cấp 16 và Sandshrew cấp 18. Thắng rồi nói chuyện và xoa lưng cho thuyền trưởng để nhận HM01 Cut. Hãy đấu hoặc nhặt đồ tùy chọn trong các cabin trước khi xuống tàu, vì tàu rời bến sau khi bạn ra ngoài với Cut."
       },
       {
         "heading": "3. Giành Thunder Badge",
@@ -270,9 +272,10 @@
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_6",
-      "https://www.serebii.net/yellow/gift.shtml"
+      "https://www.serebii.net/yellow/gift.shtml",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/trainers/parties.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -346,11 +349,11 @@
       },
       {
         "heading": "1. Đột nhập Game Corner",
-        "text": "Đánh Rocket cạnh áp phích rồi bấm công tắc phía sau. Xuống tầng hầm 2, dùng ô xoay tới thang xuống tầng hầm 3 và theo lối trong xuống tầng hầm 4 tìm lính giữ Lift Key. Hạ hắn để lấy chìa. Trong Red/Blue, nói chuyện lại để hắn làm rơi chìa. Quay về thang máy tầng hầm 2 rồi xuống tầng hầm 4. Trong Yellow, Jessie và James canh phòng Giovanni rồi lại chặn bạn trên đỉnh Pokémon Tower. Giovanni dùng Onix cấp 25, Rhyhorn cấp 24 và Persian cấp 29. Dùng Nước hoặc Cỏ với hai con đầu, Giác đấu với con cuối. Nhặt Silph Scope trước khi rời căn cứ."
+        "text": "Đánh Rocket cạnh áp phích rồi bấm công tắc phía sau. Xuống tầng hầm 2, dùng ô xoay tới thang xuống tầng hầm 3 và theo lối trong xuống tầng hầm 4 tìm lính giữ Lift Key. Hạ hắn rồi nhặt chìa khóa rơi sau trận. Quay về thang máy tầng hầm 2 rồi xuống tầng hầm 4. Trong Yellow, Jessie và James canh phòng Giovanni rồi lại chặn bạn trên đỉnh Pokémon Tower. Giovanni dùng Onix cấp 25, Rhyhorn cấp 24 và Persian cấp 29. Dùng Nước hoặc Cỏ với hai con đầu, Giác đấu với con cuối. Nhặt Silph Scope trước khi rời căn cứ."
       },
       {
         "heading": "2. Leo Pokémon Tower",
-        "text": "Về Lavender và vào tháp mang theo Scope. Đấu đối thủ và các Channeler trên đường lên. Có thể dùng vùng hồi phục trong tháp. Hồn ma canh cầu thang cuối là Marowak cấp 30. Hạ nó bằng Nước hoặc Cỏ; không thể bắt nó. Lên tầng cuối hạ Rocket rồi gặp Mr. Fuji. Ông đưa bạn về nhà và trao Poké Flute."
+        "text": "Về Lavender và vào tháp mang theo Scope. Đấu đối thủ và các Channeler trên đường lên. Có thể dùng vùng hồi phục trong tháp. Hồn ma canh cầu thang cuối là Marowak cấp 30. Hạ nó bằng Nước hoặc Cỏ; không thể bắt nó. Lên tầng cuối hạ Rocket rồi gặp Mr. Fuji. Ông đưa bạn về nhà ông. Nói chuyện lại với ông ở đó để nhận Poké Flute."
       },
       {
         "heading": "3. Đánh thức Snorlax",
@@ -387,9 +390,12 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_9",
       "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_trio",
-      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout"
+      "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_Hideout",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/RocketHideoutB4F.asm",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/PokemonTower7F.asm",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/MrFujisHouse.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -458,7 +464,7 @@
       },
       {
         "heading": "2. Qua các phòng dịch chuyển",
-        "text": "Mở phòng khóa ở giữa tầng 3 rồi dịch chuyển lên tầng 7. Đối thủ dùng Sandslash, Cloyster, Magneton, Kadabra và dạng tiến hóa Eevee tùy kết quả các trận đầu. Chuẩn bị cách khắc chế hệ Đất, Nước và dạng Eevee tương ứng. Có thể nhận Lapras từ nhân viên, rồi dùng ô còn lại lên tầng 11. Đánh bại Jessie và James với Arbok, Meowth và Weezing đều cấp 31."
+        "text": "Mở phòng khóa ở giữa tầng 3 rồi dịch chuyển lên tầng 7. Đối thủ luôn dùng Sandslash cấp 38 và Kadabra cấp 35. Nếu có Jolteon cấp 40, đối thủ mang Ninetales cấp 35 và Cloyster cấp 37. Nếu có Flareon cấp 40, đội gồm Cloyster cấp 35 và Magneton cấp 37. Nếu có Vaporeon cấp 40, đội gồm Magneton cấp 35 và Ninetales cấp 37. Có thể nhận Lapras từ nhân viên, rồi dùng ô còn lại lên tầng 11. Đánh bại Jessie và James với Arbok, Meowth và Weezing đều cấp 31."
       },
       {
         "heading": "3. Cứu chủ tịch",
@@ -499,9 +505,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_10",
       "https://www.serebii.net/yellow/Walkthrough/35-silph.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Sabrina"
+      "https://bulbapedia.bulbagarden.net/wiki/Sabrina",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/trainers/parties.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -698,7 +705,7 @@
       },
       {
         "heading": "4. Trao đổi theo phiên bản",
-        "text": "Đổi Clefairy lấy Mr. Mime ở Route 2 và Lickitung lấy Dugtrio tại cổng Route 11. Nếu muốn Farfetch’d, tìm trên Route 12 và 13. Pokémon đem đổi sẽ rời đội. Hãy chuẩn bị Pokémon thay thế nếu muốn đổi thành viên đang dùng.",
+        "text": "Đổi Clefairy lấy Mr. Mime ở Route 2 và Lickitung lấy Dugtrio tại cổng Route 11. Nếu muốn Farfetch’d, tìm trên Route 12 và 13. Tại nhà ga Underground Path phía Route 5, đổi Cubone lấy Machoke. Ở cổng Route 18, đổi Tangela lấy Parasect. Tại Cinnabar Lab, đổi Kangaskhan lấy Muk trong phòng hóa thạch, hoặc đổi Golduck lấy Rhydon và Growlithe lấy Dewgong trong phòng trao đổi. Pokémon đem đổi sẽ rời đội. Hãy chuẩn bị Pokémon thay thế nếu muốn đổi thành viên đang dùng.",
         "entities": [
           {
             "kind": "pokemon",
@@ -725,9 +732,10 @@
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trades",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_7",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Yellow/Part_11",
-      "https://bulbapedia.bulbagarden.net/wiki/HM"
+      "https://bulbapedia.bulbagarden.net/wiki/HM",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/events/trades.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "yellow",
@@ -804,7 +812,7 @@
       },
       {
         "heading": "2. Bổ sung qua trao đổi",
-        "text": "Kiểm số loài đã bắt rồi kết nối trao đổi loài độc quyền, starter còn thiếu và các dạng tiến hóa qua trao đổi. Kadabra, Machoke, Graveler và Haunter tiến hóa khi đổi. Có thể đổi lại để cả hai người đăng ký dạng tiến hóa. Muốn lấy Porygon, mang Coin Case đến Celadon Game Corner rồi đổi đủ xu tại Prize Exchange bên cạnh."
+        "text": "Kiểm số loài đã bắt rồi kết nối trao đổi loài độc quyền, starter còn thiếu và các dạng tiến hóa qua trao đổi. Kadabra, Machoke, Graveler và Haunter tiến hóa khi đổi. Có thể đổi lại để cả hai người đăng ký dạng tiến hóa. Lấy Coin Case tại quán ăn ở Celadon, rồi đổi 9.999 xu để nhận Porygon ở Prize Exchange gần đó."
       },
       {
         "heading": "3. Lấy các vật phẩm hữu ích",
@@ -845,8 +853,10 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Condominiums",
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
-      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability"
+      "https://bulbapedia.bulbagarden.net/wiki/Pokemon_availability",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/data/events/prizes.asm",
+      "https://github.com/pret/pokeyellow/blob/b452f2ab07185075140061c5084ab866d5e4a794/scripts/CeladonDiner.asm"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   }
 ]

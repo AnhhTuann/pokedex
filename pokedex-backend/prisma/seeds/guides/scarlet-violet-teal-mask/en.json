@@ -37,7 +37,7 @@
     "sections": [
       {
         "heading": "Festival at Kitakami Hall",
-        "text": "Follow Kieran to the Festival of Masks at Kitakami Hall. Play the Ogre Oustin’ introduction, then investigate with Carmine. The ogre drops its mask. Bring the mask to Carmine’s grandfather and listen to his account before continuing the photo assignment. Before leaving for the festival, beat Carmine by the mask shed. Ogre Oustin’ awards the Exp. Charm after your first attempt."
+        "text": "Before the festival, battle Carmine by the mask shed. Follow Kieran to the Festival of Masks at Kitakami Hall and try Ogre Oustin’ to receive the Exp. Charm. Speak with Carmine when the ogre drops its mask, then show the mask to her grandfather Yukito the following day."
       },
       {
         "heading": "Main objective",
@@ -45,7 +45,7 @@
       },
       {
         "heading": "Loyalty Plaza and the shrine",
-        "text": "Return to the village and follow the objective to Loyalty Plaza. After the Loyal Three awaken, go to Kitakami Hall and find out where the other masks went. Bring the Crystal Cluster to Carmine’s house first, then defeat Kieran at the plaza to reclaim the Teal Mask."
+        "text": "Take the Crystal Cluster back to Yukito at Carmine’s house. Kieran has taken the Teal Mask: go to Loyalty Plaza and defeat him to get it back. Only after the battle do the Loyal Three awaken. Follow them to Kitakami Hall to learn what happened to the other masks."
       }
     ],
     "references": [
@@ -53,7 +53,10 @@
       "https://www.pokemon.com/us/pokedex/1017",
       "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
       "https://www.youtube.com/watch?v=vusyxAqEPqo",
-      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/"
+      "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Teal_Mask",
+      "https://www.youtube.com/watch?v=_CW_CdefyJk",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-teal-mask/"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -70,7 +73,7 @@
       },
       {
         "heading": "Main objective",
-        "text": "Follow Ogerpon to the Dreaded Den and beat Kieran. Ogerpon uses all four masks in the ensuing encounter. Prepare to handle Fire, Water, and Rock alongside its Grass typing, then catch Ogerpon when the game prompts you.",
+        "text": "After retrieving all three masks, return to Mossui Town to meet Kieran and the villagers. Escort Ogerpon back to the Dreaded Den and beat Kieran. Ogerpon uses all four masks in the ensuing encounter. Prepare to handle Fire, Water and Rock alongside her Grass typing, then catch Ogerpon when the game prompts you.",
         "entities": [
           {
             "kind": "pokemon",
@@ -84,6 +87,14 @@
       {
         "heading": "The last battle and Kitakami Pokédex",
         "text": "Complete the remaining village scenes, including the closing battle with Carmine. Then revisit the Loyal Three locations to catch them, retry Ogre Oustin’, or look for Perrin’s photography request. Catching the Loyal Three is separate from the story battles. Have Ogerpon in your party for Carmine’s battle at Loyalty Plaza. For Kitakami Pokédex completion, Scarlet has Gligar and Cramorant, while Violet has Aipom and Morpeko. Trade for the other edition’s Pokémon when needed."
+      },
+      {
+        "heading": "Perrin and Bloodmoon Ursaluna",
+        "text": "Register 150 species in the Kitakami Pokédex, then speak to Perrin in Mossui Town. Follow her to the Timeless Woods, take photos of ten Pokémon during the night survey, then defeat and catch Bloodmoon Ursaluna when prompted."
+      },
+      {
+        "heading": "Kitakami Ogre Clan",
+        "text": "Get clues from Muramasa near the entrance to Kitakami Hall. Defeat the seven mask-wearing trainers around Kitakami in any order and return to collect your rewards. Muramasa then reveals himself as the eighth trainer. Defeat him for an Ability Patch."
       }
     ],
     "references": [
@@ -92,7 +103,12 @@
       "https://www.pokemon.com/uk/news/using-the-camera-app-in-the-hidden-treasure-of-area-zero-part-1-the-teal-mask",
       "https://www.youtube.com/watch?v=vusyxAqEPqo",
       "https://pokejungle.net/pokemon-scarlet-violet-dlc/teal-mask-story-walkthrough/",
-      "https://bulbapedia.bulbagarden.net/wiki/Game-exclusive_Pokemon"
+      "https://bulbapedia.bulbagarden.net/wiki/Game-exclusive_Pokemon",
+      "https://www.youtube.com/watch?v=vyx6fj50ytU",
+      "https://www.youtube.com/watch?v=5grmeS0_wyQ",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Teal_Mask",
+      "https://www.youtube.com/watch?v=_CW_CdefyJk",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-teal-mask/"
     ],
     "verifiedOn": "2026-12-02"
   }

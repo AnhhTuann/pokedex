@@ -44,16 +44,16 @@
     "description": "Sửa tượng, trồng loại cà rốt phù hợp và đưa Calyrex gặp lại chiến mã.",
     "sections": [
       {
-        "heading": "Bắt đầu",
-        "text": "Lấy Wooden Crown tại căn cứ của Peony và đặt lên tượng ở Freezington. Theo Calyrex sau sự kiện ở tượng rồi hỏi dân làng và thị trưởng theo yêu cầu của nó. Một dân làng đổi Carrot Seeds lấy tám Dynite Ore."
+        "heading": "Khôi phục tượng và tìm Carrot Seeds",
+        "text": "Đặt Wooden Crown lấy từ căn cứ Peony lên tượng ở Freezington. Đấu với Calyrex rồi hỏi dân làng về nó. Tìm thị trưởng ở Giant’s Bed và quay lại nhà ông. Đọc sách Hardy Crops for the Tundra rồi nói chuyện với Calyrex. Đổi tám Dynite Ore lấy Carrot Seeds với người đàn ông cạnh các chậu rau ở Freezington."
       },
       {
         "heading": "Mục tiêu chính",
         "text": "Trồng ở Snowslide Slope để có Iceroot Carrot và Glastrier, hoặc tại Old Cemetery để có Shaderoot Carrot và Spectrier. Cả hai phiên bản đều có lựa chọn này. Trở về Freezington khi chiến mã tấn công và đánh bại nó để lấy một túm bờm."
       },
       {
-        "heading": "Trước khi đi tiếp",
-        "text": "Theo hội thoại với Calyrex và thị trưởng để nhận Reins of Unity. Đặt cà rốt tại Crown Shrine rồi chuẩn bị bắt Calyrex khi đã cưỡi chiến mã. Hoàn thành tuyến Champion của game gốc nếu trò chơi chưa cho bắt. Báo lại manh mối đã hoàn thành cho Peony.",
+        "heading": "Reins of Unity và Crown Shrine",
+        "text": "Đưa túm bờm cho Calyrex xem rồi nhận Radiant Petal. Gặp thị trưởng và Peony để làm Reins of Unity. Ở Crown Shrine, đặt cà rốt vào giỏ ở chuồng. Bắt Calyrex cưỡi chiến mã sau khi trở thành Champion rồi báo lại cho Peony.",
         "entities": [
           {
             "kind": "item",
@@ -76,7 +76,9 @@
       "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
       "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
       "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:The_Crown_Tundra/Part_2",
+      "https://www.youtube.com/watch?v=5kWNvCfmUkI"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -89,7 +91,7 @@
     "sections": [
       {
         "heading": "Bắt đầu",
-        "text": "Huýt sáo ở cửa Iron Ruins để gặp Registeel. Cho Pokémon đầu đội giữ Everstone để mở Rock Peak Ruins gặp Regirock. Đặt Cryogonal đầu đội để mở Iceberg Ruins gặp Regice. Trong mỗi tàn tích, thắp các ô sàn rồi tương tác với tượng.",
+        "text": "Huýt sáo ở cửa Iron Ruins để gặp Registeel. Cho Pokémon đầu đội giữ Everstone để mở Rock Peak Ruins gặp Regirock. Đặt Cryogonal đầu đội để mở Iceberg Ruins gặp Regice. Trong mỗi tàn tích, thắp các ô sàn rồi tương tác với tượng. Nếu lỡ hạ Regi trong đền, thắp lại các ô sàn theo mẫu rồi tương tác với tượng lần nữa.",
         "entities": [
           {
             "kind": "item",
@@ -129,7 +131,8 @@
       "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
       "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
       "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://www.smogon.com/ingame/guides/swsh_shiny_hunt"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -150,7 +153,7 @@
       },
       {
         "heading": "Trước khi đi tiếp",
-        "text": "Bắt cả ba và báo manh mối về bộ ba chim cho Peony. Chúng đều xuất hiện trong Sword và Shield, với các hệ khác dạng gốc."
+        "text": "Bắt cả ba và báo manh mối về bộ ba chim cho Peony. Chúng đều xuất hiện trong Sword và Shield, với các hệ khác dạng gốc. Nếu lỡ hạ một con chim, tìm lại nó trong vùng của nó. Nó sẽ xuất hiện lại."
       }
     ],
     "references": [
@@ -158,7 +161,8 @@
       "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
       "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
       "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Roaming_Pok%C3%A9mon"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -170,16 +174,20 @@
     "description": "Kết thúc chuyến thám hiểm và quay lại Max Lair để săn thêm.",
     "sections": [
       {
-        "heading": "Bắt đầu",
-        "text": "Sau khi báo ba manh mối, kiểm tra manh mối bị bỏ lại trong nhà Peony ở Freezington rồi mang tới cho ông tại Max Lair để mở cuộc săn Ultra Beast. Kiểm tra phiên bản áp dụng cho từng tuyến Dynamax Adventure. Có thể tham gia phòng do người chơi phiên bản kia mở để tiếp cận tuyến bản mình thiếu."
+        "heading": "Manh mối thứ tư của Peony và Ultra Beast",
+        "text": "Sau khi báo đủ ba manh mối, nhặt manh mối trong nhà Peony ở Freezington và cho ông xem ở Max Lair để mở Ultra Beast trong Dynamax Adventures. Sau khi bắt năm Ultra Beast qua các lượt thám hiểm, bạn nhận Poipole. Có thể tham gia phòng của người chơi bản kia để đi tuyến độc quyền bản đó. Ví dụ, tuyến Ho-Oh có sẵn trong Sword còn tuyến Lugia có sẵn trong Shield. Vào phòng của người có tuyến còn lại và nhờ nhà khoa học lưu vị trí để có thể thử lại. Khi đã giữ một Pokémon huyền thoại hoặc Ultra Beast ở cuối tuyến, bạn không thể giữ thêm một con cùng loài từ Adventure trên tệp lưu ấy."
       },
       {
-        "heading": "Mục tiêu chính",
-        "text": "Khi khám phá tùy chọn, thu thập dấu chân cho Sonia để gặp Cobalion, Terrakion và Virizion. Đưa cả ba vào đội và nấu curry gần điểm có dấu trên đảo nhỏ ở Ballimere Lake để gặp Keldeo."
+        "heading": "Dấu chân Sonia điều tra và Keldeo",
+        "text": "Sau khi trở thành Champion, tìm dấu chân gần căn cứ Freezington. Thu thập 50 cặp dấu cho từng Pokémon Cobalion, Terrakion và Virizion rồi báo với Sonia. Bắt cả ba và cho Sonia xem. Đưa cả ba vào đội rồi nấu curry cạnh nồi có dấu trên đảo nhỏ ở Ballimere Lake để dụ Keldeo."
       },
       {
-        "heading": "Trước khi đi tiếp",
-        "text": "Kiểm tra Wyndon để tham gia Galarian Star Tournament sau khi xong cốt truyện game gốc và bản mở rộng. Theo dõi riêng các mốc báo cáo thám hiểm, cuộc săn tùy chọn và giải đấu."
+        "heading": "Galarian Star Tournament",
+        "text": "Hoàn thành hậu truyện game gốc cùng cốt truyện Isle of Armor và Crown Tundra. Khi Leon gọi, tới Wyndon Stadium để cùng một đồng đội tham dự giải đấu đôi."
+      },
+      {
+        "heading": "Cosmog và Galarian Slowking",
+        "text": "Sau khi bảo vệ Freezington khỏi Glastrier hoặc Spectrier, gặp bà cụ chăm sóc Cosmog để nhận Pokémon này. Để có Galarian Slowking, tìm NPC trong Roaring-Sea Caves đổi 15 Galarica Twig lấy Galarica Wreath rồi dùng vòng lên Galarian Slowpoke."
       }
     ],
     "references": [
@@ -187,7 +195,11 @@
       "https://www.pokemon.com/us/features/remember-the-region-galar-spotlight",
       "https://www.pokemon.com/uk/features/tips-to-catch-legendary-pokemon-in-the-crown-tundras-max-lair",
       "https://bulbapedia.bulbagarden.net/wiki/The_Crown_Tundra",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Sword_and_Shield",
+      "https://bulbapedia.bulbagarden.net/wiki/Galarian_Star_Tournament",
+      "https://bulbapedia.bulbagarden.net/wiki/Roaring-Sea_Caves",
+      "https://bulbapedia.bulbagarden.net/wiki/Dynamax_Adventure"
     ],
     "verifiedOn": "2026-12-02"
   }

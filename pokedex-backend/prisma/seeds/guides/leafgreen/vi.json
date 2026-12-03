@@ -2898,7 +2898,7 @@
       },
       {
         "heading": "3. Pokémon đi lang thang ở Kanto",
-        "text": "Sau khi dẹp Team Rocket trên Five Island, một Pokémon cấp 50 đi lang thang ở Kanto. Chọn Bulbasaur ban đầu gặp Entei, chọn Charmander gặp Suicune, chọn Squirtle gặp Raikou. Khi đã nhìn thấy lần đầu, có thể dùng mục khu vực của Pokédex để theo dấu, vì Pokémon đổi địa điểm khi bạn đổi khu. Ở bản GBA gốc, Roar của Entei hoặc Raikou có thể làm mất cuộc gặp vĩnh viễn. Nếu còn Master Ball, ném ngay là một cách tránh rủi ro này.",
+        "text": "Trả Sapphire cho Celio để hoàn thành Network Machine. Sau đó, một Pokémon cấp 50 đi lang thang ở Kanto. Chọn Bulbasaur ban đầu gặp Entei, chọn Charmander gặp Suicune, chọn Squirtle gặp Raikou. Khi đã nhìn thấy lần đầu, có thể dùng mục khu vực của Pokédex để theo dấu, vì Pokémon đổi địa điểm khi bạn đổi khu. Ở bản GBA gốc, Roar của Entei hoặc Raikou có thể làm mất cuộc gặp vĩnh viễn. Nếu còn Master Ball, ném ngay là một cách tránh rủi ro này.",
         "entities": [
           {
             "kind": "item",
@@ -2930,8 +2930,8 @@
         ]
       },
       {
-        "heading": "4. Đảo chỉ mở bằng vé sự kiện",
-        "text": "MysticTicket cho phép đi Navel Rock, nơi gặp Lugia và Ho-Oh cấp 70. AuroraTicket cho phép đi Birth Island, nơi giải câu đố tam giác để gặp Deoxys cấp 30. FireRed dùng Attack Forme, LeafGreen dùng Defense Forme. Kiểm tra vé hợp lệ trong bản phát hành đang chơi. Hai vé từng được phân phối qua sự kiện và nằm ngoài phần thưởng cốt truyện thường."
+        "heading": "4. Đảo mở bằng vé theo hệ máy",
+        "text": "Trong các bản Game Boy Advance gốc, MysticTicket và AuroraTicket được phát qua sự kiện. Trong bản Nintendo Switch, hai vé xuất hiện trong Túi sau khi vào Hall of Fame với ít nhất một Pokémon lần đầu nhận Champion Ribbon. Lấy Rainbow Pass qua nhiệm vụ của Celio rồi lên phà ở Vermilion. MysticTicket mở đường đến Navel Rock để gặp Lugia và Ho-Oh (cùng cấp 70). AuroraTicket mở đường đến Birth Island. Giải câu đố tam giác để đấu Deoxys cấp 30. Sau khi bắt, Deoxys ở dạng Attack trong FireRed và dạng Defense trong LeafGreen."
       },
       {
         "heading": "Checklist",
@@ -2941,7 +2941,17 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
-      "https://www.dittobase.com/firered-and-leafgreen/version-exclusives"
+      "https://www.dittobase.com/firered-and-leafgreen/version-exclusives",
+      "https://www.youtube.com/watch?v=YQ4K23g3fn0",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Hall_of_Fame",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/OneIsland_PokemonCenter_1F/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/src/roamer.c",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/CeladonCity_Condominiums_RoofRoom/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/SilphCo_7F/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/SaffronCity_Dojo/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/src/data/wild_encounters.json",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/CeladonCity_GameCorner_PrizeRoom/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/VermilionCity/scripts.inc"
     ],
     "verifiedOn": "2026-12-01"
   },

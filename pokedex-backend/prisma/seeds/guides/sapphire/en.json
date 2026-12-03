@@ -4,317 +4,238 @@
     "language": "en",
     "order": 1,
     "chapterTitle": "Littleroot Town and the Journey Begins",
-    "description": "Choose your starter in Littleroot Town, beat your rival on Route 101, and head north through Oldale Town toward Petalburg City.",
+    "description": "Set the clock upstairs, visit your neighbor, then leave town north. On Route 101, pick Treecko, Torchic or Mudkip from Professor Birch’s bag and save him from a wild Poochyena.",
     "sections": [
       {
-        "heading": "Starting in Littleroot Town",
-        "text": "Begin the game in Littleroot Town, a quiet village in southwest Hoenn. Explore the house, meet your mother, and head to the lab to receive a Starter Pokémon: Treecko, Torchic, or Mudkip. Each evolves into strong Grass-, Fire-, or Water-type Pokémon later, so pick the one you like best. Your rival appears outside the lab and challenges you to a short battle you can win with your new partner."
+        "heading": "Arrival",
+        "text": "Set the clock upstairs, visit your neighbor, then leave town north. On Route 101, pick Treecko, Torchic or Mudkip from Professor Birch’s bag and save him from a wild Poochyena."
       },
       {
-        "heading": "Route 101 and Oldale Town",
-        "text": "Leave town north onto Route 101, a tall grass route with low-level wild Pokémon. Follow the path to Oldale Town, where an old man explains the Hoenn region and the town's museum-like atmosphere. Route 102 continues north with another patch of tall grass before reaching Petalburg City."
+        "heading": "What to do",
+        "text": "Continue north through Oldale to Route 103 and battle your rival. Return to Birch’s lab for the Pokédex and Poké Balls, then leave via Oldale’s west exit onto Route 102. Lotad can be found there in Sapphire."
       },
       {
-        "heading": "Petalburg City and First Goals",
-        "text": "Petalburg City is your first real hub: a Pokémon Center, a Poké Mart, and two gyms (one belonging to Norman, your father). Head to the Petalburg Woods to the east — a large forest maze with tall grass and trainers. In Sapphire, watch for the version-exclusive Lotad line among the wild encounters."
-      },
-      {
-        "heading": "Team Aqua Foreshadowing",
-        "text": "Team Aqua, the villainous group that wants to expand the seas using Kyogre, makes early appearances across Hoenn. Grunts may challenge you on routes; defeating them is optional but gives experience. Keep an eye on suspicious Team Aqua members — they are the main antagonists of the Sapphire storyline."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: receive a starter, defeat your rival, reach Petalburg City, stock up on Potions at the Poké Mart. Next, enter Petalburg Woods heading east toward Rustboro City for your first Gym Badge."
+        "heading": "Continue",
+        "text": "At Petalburg Gym, meet Norman and help Wally catch his first Pokémon. Leave west toward Route 104 and head north into Petalburg Woods."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire",
-      "https://www.serebii.net/rubysapphire/"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_2"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 2,
-    "chapterTitle": "Petalburg Woods and the Stone Badge",
-    "description": "Cross Petalburg Woods, reach Rustboro City, and earn the Stone Badge from Roxanne while the Devon Goods theft begins.",
+    "chapterTitle": "Roxanne’s Stone Badge and the Devon Goods",
+    "description": "Head north through Petalburg Woods and defeat the Team Aqua grunt threatening a Devon researcher. Continue through the northern part of Route 104 to Rustboro. Pick up HM01 Cut from the Cutter’s house.",
     "sections": [
       {
-        "heading": "Petalburg Woods",
-        "text": "Petalburg Woods is a large forest maze east of Petalburg City with several exit points. Take the northern exits carefully — trainers and wild Pokémon get stronger deeper in. The exit toward Rustboro City is on the east side of the woods. The woods also contain an optional event involving a sleeping Pokémon deep inside that you can return to once you have Surf."
+        "heading": "Arrival",
+        "text": "Head north through Petalburg Woods and defeat the Team Aqua grunt threatening a Devon researcher. Continue through the northern part of Route 104 to Rustboro. Pick up HM01 Cut from the Cutter’s house."
       },
       {
-        "heading": "Rustboro City and Roxanne's Gym",
-        "text": "Rustboro City is a small industrial town. The Gym, led by Roxanne, is a series of rock platforms with walls you must navigate carefully to avoid Rock-type Pokémon. Roxanne's team is built around Rock-types such as Geodude and Nosepass, so Water-, Grass-, or Fighting-type moves work well. Defeating her awards the Stone Badge and unlocks HM01 Cut outside of battle."
+        "heading": "What to do",
+        "text": "Roxanne uses Geodude Lv. 14 and Nosepass Lv. 15. Grass or Water moves work well. Win the Stone Badge to use Cut outside battle and receive TM39 Rock Tomb."
       },
       {
-        "heading": "The Devon Goods Theft",
-        "text": "After the badge fight, a Devon Goods researcher from Petalburg Woods arrives upset: Team Aqua has stolen the Devon Goods — important machine parts Captain Stern needs. Your mission is to recover them. Ask around; an old man named Mr. Briney on Route 116 mentions the thieves took a Wingull named Peeko hostage and went into the Rusturf Tunnel."
-      },
-      {
-        "heading": "Rusturf Tunnel Rescue",
-        "text": "The Rusturf Tunnel on Route 116 is a cave with water sections. Without Surf you must take the upper route around the water, following the path carefully through the tunnels. At the deepest point you confront a Team Aqua grunt, defeat him, and recover the Devon Goods. You also rescue Peeko, Mr. Briney's Wingull, who is a useful Surf companion later."
-      },
-      {
-        "heading": "Return to Slateport",
-        "text": "Bring the Devon Goods to Captain Stern. Slateport City on Route 109 is a port town with a harbor, the Oceanic Museum, and an undersea-themed layout. Delivering the parts lets you travel by ferry to Dewford Town to the north — your gateway to more of Hoenn."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: earn the Stone Badge, defeat Roxanne, recover the Devon Goods, rescue Peeko in Rusturf Tunnel, deliver parts to Captain Stern in Slateport. Next: take the ferry to Dewford Town for Brawly's Knuckle Badge."
+        "heading": "Continue",
+        "text": "Chase the thief east along Route 116 into Rusturf Tunnel. Recover the Devon Goods and rescue Peeko, then return to Devon in Rustboro for the delivery to Captain Stern and the Letter for Steven. Visit Mr. Briney’s cottage on southern Route 104 and sail to Dewford first."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_2",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_3"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 3,
-    "chapterTitle": "Dewford Town, Granite Cave and the Knuckle Badge",
-    "description": "Take the ferry to Dewford Town, explore Granite Cave, and defeat Brawly for the Knuckle Badge.",
+    "chapterTitle": "Dewford, Granite Cave and the Knuckle Badge",
+    "description": "From Dewford, follow Route 106 northwest to Granite Cave. Talk to the Hiker for HM05 Flash. Follow the ladders through the dark floors and give the Letter to Steven; he gives TM47 Steel Wing. Sableye appears here in Sapphire.",
     "sections": [
       {
-        "heading": "Dewford Town",
-        "text": "Dewford Town is a small harbor town reached by ferry from Slateport. It has a Poké Center, a Poké Mart, and a Shipyard. The local Gym is run by Brawly, a young Fighting-type specialist. Before challenging him, you can visit the Granite Cave on Route 116 to the south for rare items and a version-exclusive encounter."
+        "heading": "Arrival",
+        "text": "From Dewford, follow Route 106 northwest to Granite Cave. Talk to the Hiker for HM05 Flash. Follow the ladders through the dark floors and give the Letter to Steven; he gives TM47 Steel Wing. Sableye appears here in Sapphire."
       },
       {
-        "heading": "Granite Cave",
-        "text": "Granite Cave is a rocky cavern south of Dewford Town with boulders blocking paths — you will need Strength later to move some of them. Inside, wild Pokémon are stronger than on routes; in Sapphire, Sableye is the version-exclusive find here instead of Ruby's Mawile. Dig carefully for items and rare Pokémon along the walls."
+        "heading": "What to do",
+        "text": "Brawly uses Machop Lv. 17 and Makuhita Lv. 18. Defeating Gym Trainers expands the lit area. Flying or Psychic attacks help. The Knuckle Badge enables Flash outside battle; Brawly gives TM08 Bulk Up."
       },
       {
-        "heading": "Brawly's Gym",
-        "text": "Brawly's Dewford Gym is straightforward: a series of small rooms with trainers ending in Brawly himself. His team is Fighting-type only, led by Makuhita and Machop around level 17-18. Flying-, Psychic-, or Fairy-style counters work well; a strong Normal or Flying Pokémon also handles him. Winning grants the Knuckle Badge, allowing Pokémon up to level 30 to obey without a Badge and unlocking HM04 Flash outside battle."
-      },
-      {
-        "heading": "Route 117 and Route 118",
-        "text": "Route 117 runs west from Dewford with trainers and wild encounters, connecting toward Route 105 near Petalburg. Route 118, the long southern route, eventually leads toward the-weathered areas around Lavaridge once you return that way. For now, head back to Slateport and then south toward Mauville City on Route 110."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: reach Dewford Town by ferry, optionally explore Granite Cave, defeat Brawly for the Knuckle Badge. Next: head south from Slateport through Route 110 to Mauville City for Wattson's Dynamo Badge."
+        "heading": "Continue",
+        "text": "Return to Mr. Briney at the dock and sail to Slateport via Route 109 to deliver the Devon Goods."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_4",
-      "https://www.serebii.net/rubysapphire/gyms.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_4"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 4,
-    "chapterTitle": "Mauville City, Fiery Path and the Dynamo Badge",
-    "description": "Cross the Fiery Path to Mauville City and earn Wattson's Dynamo Badge in the ruined power plant gym.",
+    "chapterTitle": "Slateport, Mauville and Wattson’s Dynamo Badge",
+    "description": "In Slateport Shipyard, speak with Dock, then find Captain Stern upstairs at the Oceanic Museum. Defeat the Team Aqua grunts and hand over the Devon Goods.",
     "sections": [
       {
-        "heading": "Route 110 and Route 111",
-        "text": "South of Slateport, Route 110 leads to Route 111, a large route with tall grass and trainers. It splits into northern and southern sections connected by the Fiery Path. Train here if needed — wild levels rise along this stretch. Team Aqua grunts also appear more frequently in Sapphire's mid-game routes."
+        "heading": "Arrival",
+        "text": "In Slateport Shipyard, speak with Dock, then find Captain Stern upstairs at the Oceanic Museum. Defeat the Team Aqua grunts and hand over the Devon Goods."
       },
       {
-        "heading": "Fiery Path",
-        "text": "Fiery Path is a short volcanic cave connecting Route 111 north and south. It contains mostly Fire- and Rock-type wild Pokémon, so a Water- or Ground-type lead is useful. The path is linear with trainers to beat along the way — bring a balanced team and potions."
+        "heading": "What to do",
+        "text": "Head north on Route 110 and defeat your rival, who gives the Itemfinder. At Mauville, collect HM06 Rock Smash, choose a bike at Rydel’s shop and defeat Wally outside the Gym."
       },
       {
-        "heading": "Mauville City",
-        "text": "Mauville City is a powered-down industrial city built around a ruined power plant. Its layout is maze-like with many trainers. The Gym is inside the old power station, where Wattson, a young Electric-type specialist, awaits. Stock up at the Poké Mart before entering — trainers inside the city are strong."
-      },
-      {
-        "heading": "Wattson's Gym",
-        "text": "Wattson's gym features Electric-type trainers on a dark maze-like floor with generators. His team includes Magnemite, Voltorb, and Magneton around level 20-23. Ground-type Pokémon are the classic counter; a strong Ground move one-shots most of his team. Winning awards the Dynamo Badge, which raises your party's Speed stat."
-      },
-      {
-        "heading": "Route 112 and Route 113",
-        "text": "North of Mauville, Route 112 leads through desert-like terrain toward Route 113 and the Weather Institute area. Route 113 has a desert section with special encounters. From here you can head west back toward the Verdanturf path or continue exploring the central routes toward Lavaridge."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: cross the Fiery Path, reach Mauville City, defeat Wattson for the Dynamo Badge. Next: head toward Lavaridge Town via Route 114/115 area to challenge Flannery — or detour through Petalburg for Norman's Balance Badge first if you prefer Surf access."
+        "heading": "Continue",
+        "text": "Toggle the electric barriers and defeat Wattson’s Magnemite Lv. 22, Voltorb Lv. 20 and Magneton Lv. 23. Ground moves work well. He awards the Dynamo Badge and TM34 Shock Wave. Rock Smash now works outside battle. Head north to Route 111."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_5",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_6"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 5,
     "chapterTitle": "Meteor Falls, Mt. Chimney and the Heat Badge",
-    "description": "Journey through Route 114 to Meteor Falls and Lavaridge Town, stop Team Aqua's meteorite scheme, and earn the Heat Badge.",
+    "description": "From Mauville go north on Route 111 and turn west onto Route 112. Pass through Fiery Path, continue along Routes 111 and 113 to Fallarbor, then go southwest on Route 114 to Meteor Falls. Team Aqua takes the meteorite and heads for Mt. Chimney.",
     "sections": [
       {
-        "heading": "Route 114 and Route 115",
-        "text": "Route 114 runs from the Mauville area west through scenic terrain to Route 115, which contains the southern route toward Lavaridge Town. In Sapphire, Route 114 trainers use Seviper instead of Ruby's Zangoose — a hint that Team Aqua influences the local fauna. Watch for strong wild Pokémon and headbutt trees on Route 115."
+        "heading": "Arrival",
+        "text": "From Mauville go north on Route 111 and turn west onto Route 112. Pass through Fiery Path, continue along Routes 111 and 113 to Fallarbor, then go southwest on Route 114 to Meteor Falls. Team Aqua takes the meteorite and heads for Mt. Chimney."
       },
       {
-        "heading": "Meteor Falls and the Meteorite",
-        "text": "Meteor Falls is a cave filled with rocky terrain where a meteorite crashed long ago. Inside you meet Professor Cozmo, who studies the rock. Team Aqua wants the meteorite to manipulate Mt. Chimney's eruption — in Sapphire their goal is to stop the eruption and flood the crater, helping Kyogre emerge. You will need the meteorite itself later in the story."
+        "heading": "What to do",
+        "text": "Return to Route 112 and ride the cable car. Fight through the summit to face Archie. Retrieve the Meteorite from the machine if you want to return it to Professor Cozmo. Descend Jagged Pass to Lavaridge."
       },
       {
-        "heading": "Lavaridge Town and Flannery",
-        "text": "Lavaridge Town sits beside Mt. Chimney, a volcano plugged by Team Aqua activity. The Gym is straightforward with Fire-type trainers ending in Flannery. Her team of Slugma and Torkoal around level 26-28 is weak to Water and Ground moves. Winning the Heat Badge raises the defense stat of your Pokémon that holds it."
-      },
-      {
-        "heading": "Mt. Chimney Summit",
-        "text": "After the Heat Badge, climb Mt. Chimney. At the top, Team Aqua and Team Magma members fight each other while both leaders appear. In Sapphire, admin Matt leads Aqua's attempt; battle through grunts to reach the leader. Team Magma's Maxie appears as an ally in this version and may assist you. Defeating the Aqua leader stops the meteorite plot and calms the volcano."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: cross Routes 114-115, explore Meteor Falls, earn the Heat Badge from Flannery, climb Mt. Chimney and defeat the Team Aqua leader. Next: return to Petalburg City for Norman's Balance Badge — the fifth and pivotal badge that unlocks Surf."
+        "heading": "Continue",
+        "text": "Navigate the sand-pit passages in Lavaridge Gym. Flannery uses two Slugma at Lv. 26 and a Torkoal at Lv. 28. Win the Heat Badge and TM50 Overheat, then receive the Go-Goggles from your rival outside. Return to Petalburg for Norman."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_8",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_9",
-      "https://www.serebii.net/rubysapphire/teamaquamagma.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_9"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 6,
-    "chapterTitle": "Petalburg Gym and the Balance Badge",
-    "description": "Defeat your father Norman at Petalburg Gym for the Balance Badge, unlocking Surf for the open sea.",
+    "chapterTitle": "Norman’s Balance Badge and Surf",
+    "description": "Return to Petalburg after earning four badges. Choose rooms in Norman’s Gym according to their battle effects and make your way to the last room.",
     "sections": [
       {
-        "heading": "Returning to Petalburg",
-        "text": "With the Heat Badge earned, return to Petalburg City from the north via Route 104/105. The Balance Badge is the story's pivot point: it is required before you can challenge Norman, and winning it unlocks HM03 Surf, opening ocean routes and new areas. Train your team to around level 25-30 first — Norman's Slaking is strong."
+        "heading": "Arrival",
+        "text": "Return to Petalburg after earning four badges. Choose rooms in Norman’s Gym according to their battle effects and make your way to the last room."
       },
       {
-        "heading": "Norman's Gym",
-        "text": "Norman, your father and the Gym Leader, uses only Normal-type Pokémon: Vigoroth and Slaking around levels 28-31. Fighting moves are super effective against Normal-types, so a strong Fighting Pokémon or a high-level attacker works well. Winning the Balance Badge raises your Pokémon's Defense stat."
+        "heading": "What to do",
+        "text": "Norman uses Slaking Lv. 28, Vigoroth Lv. 30 and Slaking Lv. 31. Fighting coverage helps. On turns when Slaking loafs around, heal or set up. Norman awards the Balance Badge and TM42 Facade."
       },
       {
-        "heading": "Surf Unlocked",
-        "text": "After the badge, you can use HM03 Surf (obtained earlier via a Sailor on Route 105/106 — pick it up if you haven't). Surf lets you cross water routes, reach new towns like Lilycove City and Route 124, and access the Rusturf Tunnel's lower water path. This dramatically expands where you can go."
-      },
-      {
-        "heading": "New Routes Open",
-        "text": "With Surf, head south from Petalburg to Route 105/106 and Route 118, or east toward Route 111's northern section. The ocean also connects to Route 124 and Lilycove City — the next major story hub where Team Aqua's hideout sits."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: earn the Balance Badge from Norman, obtain HM03 Surf, use Surf to reach Route 124 and Lilycove City. Next: challenge Winona at Fortree City for the Feather Badge, then head to the Weather Institute and Mt. Pyre."
+        "heading": "Continue",
+        "text": "Talk to Wally’s father next door for HM03 Surf. Return to Mauville and cross the water east on Route 118, then head north on Route 119 toward the Weather Institute."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_10",
-      "https://www.serebii.net/rubysapphire/gyms.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_10"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 7,
-    "chapterTitle": "Fortree City, Weather Institute and the Feather Badge",
-    "description": "Win the Feather Badge from Winona, then stop Team Aqua's raid on the Weather Institute and the orb theft at Mt. Pyre.",
+    "chapterTitle": "Weather Institute, Fortree and the Feather Badge",
+    "description": "Follow Route 119 and defeat Team Aqua inside the Weather Institute. Receive Castform from the scientists with room in your party. Cross the bridge and beat your rival for HM02 Fly.",
     "sections": [
       {
-        "heading": "Lilycove City and Team Aqua Hideout",
-        "text": "Reach Lilycove City by surfing Route 124 — a coastal town with a harbor. Team Aqua's hideout is on the northeast edge of town; their grunts may block entry until they steal the submarine at Slateport. Inside are warp panels, a water channel, and an admin battle with Matt. A Master Ball sits in Maxie's office area — grab it before leaving, as the hideout becomes inaccessible later."
+        "heading": "Arrival",
+        "text": "Follow Route 119 and defeat Team Aqua inside the Weather Institute. Receive Castform from the scientists with room in your party. Cross the bridge and beat your rival for HM02 Fly."
       },
       {
-        "heading": "Fortree City",
-        "text": "Fortree City is a walled city on Route 121 reached via the Safari Zone or northern routes. It has a Poké Center and the Gym of Winona, a Flying-type specialist. Her team includes Swellow, Pelipper, Skarmory, and Altaria around level 31-33. Electric- or Ice-type moves work well. The Feather Badge is awarded after defeating her."
+        "heading": "What to do",
+        "text": "Pass through Fortree to Route 120. Steven gives you the Devon Scope after revealing a Kecleon on the bridge. Backtrack and use the Scope on the invisible Kecleon blocking Fortree Gym."
       },
       {
-        "heading": "Weather Institute Raid",
-        "text": "On Route 119 stands the Weather Institute, which controls Hoenn's weather. Team Aqua raids it in Sapphire to steal the Blue Orb — the orb tied to Kyogre. After the raid, the institute's scientist explains the orb's importance and directs you to Mt. Pyre on Route 122 to retrieve the stolen orb."
-      },
-      {
-        "heading": "Mt. Pyre",
-        "text": "Mt. Pyre is a dark cave on Route 122 where Team Aqua has taken the Blue Orb. Navigate its maze of ghosts and shadows — wild Pokémon here are strong. At the summit you battle Aqua grunts and admin Matt, then leader Archie himself, who uses Sharpedo around level 25. Defeating Archie recovers the Blue Orb and foils this stage of Team Aqua's plan."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: reach Lilycove and explore the Team Aqua Hideout for the Master Ball, earn the Feather Badge from Winona, recover the Blue Orb from Mt. Pyre by defeating Archie. Next: head to Mossdeep City — Steven's submarine base — to get HM07 Dive and challenge Tate & Liza."
+        "heading": "Continue",
+        "text": "Winona uses Swellow Lv. 31, Pelipper Lv. 30, Skarmory Lv. 32 and Altaria Lv. 33. Bring Electric moves for Pelipper, Fire for Skarmory and Ice for Altaria. She awards the Feather Badge, enabling Fly outside battle, and TM40 Aerial Ace. Continue toward Route 121."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_11",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_12",
-      "https://bulbapedia.bulbagarden.net/wiki/Team_Aqua_Hideout"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_12"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 8,
-    "chapterTitle": "Mossdeep City and the Mind Badge",
-    "description": "Reach Mossdeep City, get HM07 Dive from Steven, and defeat Tate & Liza for the Mind Badge.",
+    "chapterTitle": "Mt. Pyre, Team Aqua Hideout and the Mind Badge",
+    "description": "Surf south from Route 121 onto Route 122 and climb Mt. Pyre. Archie leaves with the Red Orb; the elders entrust you with the Blue Orb. Go to Slateport Harbor and see Team Aqua steal Captain Stern’s submarine.",
     "sections": [
       {
-        "heading": "Mossdeep City",
-        "text": "Mossdeep City is a high-tech city on Route 125/127 reached from Lilycove via Route 124. It is the home of the Mossdeep Space Center and Steven's house. Captain Stern's stolen submarine was last seen near Sootopolis — Team Aqua used it to reach the Seafloor Cavern. Explore the city and visit Steven's house at the northwestern edge."
+        "heading": "Arrival",
+        "text": "Surf south from Route 121 onto Route 122 and climb Mt. Pyre. Archie leaves with the Red Orb; the elders entrust you with the Blue Orb. Go to Slateport Harbor and see Team Aqua steal Captain Stern’s submarine."
       },
       {
-        "heading": "HM07 Dive",
-        "text": "Steven, the Champion-in-waiting, lives in Mossdeep. Speak to him at his house and he gives you HM07 Dive along with the technical know-how to use it. Dive lets you enter underwater entrances on routes like Route 128, leading to the Seafloor Cavern — the site of Kyogre's slumber."
+        "heading": "What to do",
+        "text": "Enter the Aqua Hideout by the water at northeast Lilycove. Use the warp panels to find the Master Ball before you leave. Defeat the admin near the submarine dock; once the submarine departs, Surf east along Route 124 to Mossdeep."
       },
       {
-        "heading": "Tate & Liza's Gym",
-        "text": "The Mossdeep Gym is a double battle against Tate and Liza, Psychic-type specialists. Their team includes Lunatone and Solrock around level 42 — note that in Sapphire, Lunatone is the version-exclusive Pokémon here while Ruby has Solrock more prominently. Dark- and Ghost-type moves hit hard. The puzzle involves conveyor belts you must ride; the badge is the Mind Badge."
-      },
-      {
-        "heading": "Route 125-128 Preparation",
-        "text": "After the Mind Badge, train your team to around level 40+ before the endgame. Route 125 leads to Route 126/127 connecting to Sootopolis, while Route 128 runs south along the coast with Dive spots. The Seafloor Cavern entrance is on Route 128 — dive down to reach it."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: reach Mossdeep City, get HM07 Dive from Steven, defeat Tate & Liza for the Mind Badge, prepare for the Seafloor Cavern dive. Next: dive at Route 128 into the Seafloor Cavern to confront Kyogre — Team Aqua's final scheme."
+        "heading": "Continue",
+        "text": "Use the Gym’s directional tiles to reach Tate and Liza. Their double-battle team is Lunatone and Solrock, both Lv. 42. Win the Mind Badge and TM04 Calm Mind. Get HM08 Dive from Steven’s house, then head south toward Route 128."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_15",
-      "https://www.serebii.net/rubysapphire/gyms.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_14"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 9,
-    "chapterTitle": "Kyogre Awakened and the Rain Badge",
-    "description": "Dive into the Seafloor Cavern, stop Kyogre's rampage, and earn Wallace's Rain Badge in Sootopolis.",
+    "chapterTitle": "Kyogre, the Cave of Origin and Wallace’s Rain Badge",
+    "description": "Use Dive to reach Seafloor Cavern, face Team Aqua, and earn the Rain Badge in Sootopolis.",
     "sections": [
       {
-        "heading": "The Seafloor Cavern",
-        "text": "Dive into the Seafloor Cavern on Route 128. The cave is a maze requiring Rock Smash to break cracked rocks and Strength for boulders. At the deepest chamber, Team Aqua's submarine is parked and leader Archie attempts to control the sleeping Kyogre with the stolen Blue Orb. The Pokémon does not respond — instead it awakens and rampages, causing extremely harsh rain across Hoenn."
+        "heading": "Seafloor Cavern",
+        "text": "Dive into the dark water on Route 128 and surface inside the cavern. Bring Rock Smash and Strength for the puzzles. At the end, battle Archie; the Red Orb awakens Kyogre, which leaves the cavern."
       },
       {
-        "heading": "Kyogre Battle",
-        "text": "Kyogre is a level 45 Water-type with massive bulk and powerful special attacks. It is catchable — weaken it carefully and use Ultra Balls or Dusk Balls for better odds. If you defeat it, you can return later via the Cave of Origin to try catching it. Electric- and Grass-type moves are its natural counters."
+        "heading": "Cave of Origin",
+        "text": "Dive at Route 126 and surface inside Sootopolis. Follow Steven and Wallace’s directions to the Cave of Origin. Pick up HM07 Waterfall on the way down and save before battling level 45 Kyogre. Use Ultra Balls or Timer Balls if you plan to catch it."
       },
       {
-        "heading": "Sootopolis City",
-        "text": "With Kyogre gone, weather returns to normal. Head to Sootopolis City on Route 126 — a city that was locked by rain until the legendary was dealt with. Wallace, the final Gym Leader, awaits in the city gym. His team is Water-type around level 40-43, including Whiscash, Sealeo, and Milotic. Electric- and Grass-types counter him well."
+        "heading": "Wallace’s Gym",
+        "text": "Cross each ice tile once in each puzzle to reveal the next staircase. Wallace uses Luvdisc Lv. 40, Whiscash Lv. 42, Sealeo Lv. 40, Seaking Lv. 42 and Milotic Lv. 43. Use Grass against Whiscash, which is immune to Electric attacks. The Rain Badge enables Waterfall outside battle; Wallace also gives TM03 Water Pulse."
       },
       {
-        "heading": "Wallace's Rain Badge",
-        "text": "Defeating Wallace awards the Rain Badge — the eighth and final Hoenn badge. With all eight badges, you can challenge the Elite Four in Ever Grande City. He also has optional gifts and dialogue worth checking before leaving Sootopolis."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: dive into Seafloor Cavern, battle or capture Kyogre, reach Sootopolis City, defeat Wallace for the Rain Badge. Next: travel to Ever Grande City and challenge the Elite Four and Champion Steven."
+        "heading": "Next destination",
+        "text": "Surf to Route 128’s eastern end, climb the waterfall to Ever Grande City and heal before Victory Road."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_16",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_17",
-      "https://bulbapedia.bulbagarden.net/wiki/Seafloor_Cavern"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_17"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
@@ -325,11 +246,11 @@
     "sections": [
       {
         "heading": "Ever Grande City",
-        "text": "Ever Grande City is Hoenn's largest city, home to the Pokémon League building. With all eight badges, enter the League and prepare a balanced team — the Elite Four covers all types. Stock up on healing items and TMs before entering; there is no Pokémon Center between battles."
+        "text": "Surf east from Route 128, climb the falls to Ever Grande City and heal. Bring Surf, Strength and Rock Smash for Victory Road. Flash helps with the dark basement. Near the exit on 1F, Wally challenges you with Altaria Lv. 44, Delcatty Lv. 43, Roselia Lv. 44, Magneton Lv. 41 and Gardevoir Lv. 45. Use Ice against Altaria and Ground against Magneton. Prepare for Gardevoir’s Calm Mind."
       },
       {
         "heading": "Elite Four",
-        "text": "The Hoenn Elite Four consists of Sidney (Dark), Phoebe (Ghost), Glacia (Ice), and Drake (Dragon). Their teams are strong — train to around level 45-50. Sidney's Dark-types are weak to Fighting and Fairy-style counters; Phoebe's Ghost-types fear Dark moves; Glacia's Ice-types melt to Fire; Drake's Dragon-types fear Ice. Bring coverage moves for each."
+        "text": "Sidney specializes in Dark, Phoebe in Ghost, Glacia in Ice, and Drake in Dragon. Bring Fighting coverage for Sidney, Dark coverage for Phoebe and Ice coverage for Drake."
       },
       {
         "heading": "Champion Steven",
@@ -337,95 +258,85 @@
       },
       {
         "heading": "Post-Champion Unlocks",
-        "text": "After becoming Champion, new areas open: the Battle Frontier in the northeast of the city, the Battle Tower specifically for single battles, and roaming legendaries appear in the wild. The Hall of Fame records your team — you can continue playing freely or challenge the Frontier for rare items and Pokémon."
+        "text": "After the Hall of Fame, Norman gives you an S.S. Ticket. Use it to visit the Battle Tower; the TV report at home starts the Latias hunt."
       },
       {
         "heading": "Checklist and Next Steps",
-        "text": "Checklist: reach Ever Grande City with all 8 badges, defeat the Elite Four, defeat Champion Steven, view the Hall of Fame. Next: explore post-game content — Battle Tower, roaming Latios (Sapphire-exclusive), Birth Island Deoxys, and the Mirage Island secrets."
+        "text": "Clear Victory Road and defeat the Elite Four and Steven. After the credits, look for Latias and explore Sky Pillar and the Battle Tower."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_18",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_19"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_23",
+      "https://github.com/pret/pokeruby/blob/5784633ce4ef7ade1a7f2d2d0c288e3d5e6cdd7f/data/maps/VictoryRoad_1F/map.json",
+      "https://github.com/pret/pokeruby/blob/5784633ce4ef7ade1a7f2d2d0c288e3d5e6cdd7f/data/maps/VictoryRoad_1F/scripts.inc",
+      "https://github.com/pret/pokeruby/blob/5784633ce4ef7ade1a7f2d2d0c288e3d5e6cdd7f/src/data/trainer_parties.h"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 11,
-    "chapterTitle": "Roaming Legendaries and Hidden Secrets",
-    "description": "Hunt the roaming Latios, find Deoxys on Birth Island, and uncover Mirage Island and other post-game mysteries.",
+    "chapterTitle": "Rayquaza, the Regis, Latias and Mirage Island",
+    "description": "Track the roaming Pokémon, solve Hoenn’s Braille puzzles and reach the top of Sky Pillar.",
     "sections": [
       {
-        "heading": "Roaming Latios",
-        "text": "After becoming Champion, Latios — the Sapphire-exclusive legendary bird — roams Hoenn's routes in a static encounter that changes location periodically. Check route maps or use a Poké Radar? (not in GBA) — simply visit different routes to find it. It is level 50 and can be caught with patience. Latias, its Ruby counterpart, is not available in Sapphire except via event."
-      },
-      {
-        "heading": "Southern Island and the Eon Ticket",
-        "text": "Southern Island is a small island south of Route 134, accessible only with the Eon Ticket — an event distribution item not normally obtainable in-game. Without the ticket, you cannot reach it legitimately. It is where the other Eon (Latias in Sapphire) would appear if you had the ticket."
-      },
-      {
-        "heading": "Birth Island and Deoxys",
-        "text": "Birth Island is a small island northeast of Route 130, accessible by surfing. It houses Deoxys in its crater — a Psychic-type legendary that changes forme based on how it is obtained. In Ruby/Sapphire it appears as a static encounter you can battle and catch. This is one of the few way to obtain Deoxys without events."
-      },
-      {
-        "heading": "Mirage Island",
-        "text": "Mirage Island appears randomly on Route 130 — surf daily until you find it. It is home to wild Clamperl and other rare Pokémon. A Clamperl holding DeepSeaScale or DeepSeaTooth can evolve into Relicanth when traded, which can then evolve into the ancient Rayquaza via the Sky Pillar after the Hall of Fame."
-      },
-      {
         "heading": "Sky Pillar",
-        "text": "Sky Pillar is a tower on Route 134 accessible only after becoming Champion. At its summit waits Rayquaza at level 70 — one of the strongest legendaries in the game. It requires Surf and Fly to reach and is a true post-game challenge."
+        "text": "After becoming Champion, Surf east from Pacifidlog to the opening on Route 131. Ride the Mach Bike over cracked floors and save before the level 70 Rayquaza encounter."
       },
       {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: become Champion, hunt roaming Latios, visit Birth Island for Deoxys, find Mirage Island on Route 130, climb Sky Pillar for Rayquaza. Next: challenge the Battle Frontier or complete remaining HMs and trades."
+        "heading": "Sealed Chamber",
+        "text": "Ride the currents to Route 134, Dive and resurface at the underwater Braille. Use Dig at the back wall, then read the second chamber’s inscription with Relicanth first and Wailord last. Desert Ruins on Route 111 requires two steps right, two down and Strength; Island Cave on Route 105 requires waiting two minutes after reading; Ancient Tomb on Route 120 requires Fly from the center. Each Regi is level 40."
+      },
+      {
+        "heading": "Roaming Latias",
+        "text": "The TV report after the credits releases level 40 Latias onto Hoenn’s routes. Once seen, track it with the Pokédex; it ordinarily flees, so bring a fast Pokémon with a trapping move. With the event Eon Ticket, Southern Island instead offers a separate level 50 encounter with Latios."
+      },
+      {
+        "heading": "Mirage Island and Shoal Cave",
+        "text": "Ask the man in Pacifidlog whether Mirage Island is visible. It appears on Route 130 on days when an eligible Pokémon is in your party; it has wild Wynaut and a Liechi Berry. On Route 125, revisit Shoal Cave at high and low tide to collect four Shoal Salts and four Shoal Shells for a Shell Bell. The low-tide ice room has wild Snorunt."
+      },
+      {
+        "heading": "Other rare Pokémon",
+        "text": "The Weather Institute gives Castform after you drive out the villain team. Fish for Feebas on Route 119; seek Relicanth and Clamperl in underwater seaweed instead of Shoal Cave."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_20",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_21",
-      "https://bulbapedia.bulbagarden.net/wiki/Version-exclusive_Pok%C3%A9mon"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_23",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Ruby_and_Sapphire"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
     "language": "en",
     "order": 12,
-    "chapterTitle": "Battle Frontier and Post-Game Rewards",
-    "description": "Challenge the Battle Frontier facilities in Ever Grande City for rare items, Pokémon, and Frontier Points.",
+    "chapterTitle": "Battle Tower and post-game facilities",
+    "description": "Claim the S.S. Ticket, board the S.S. Tidal and challenge the Battle Tower.",
     "sections": [
       {
-        "heading": "Battle Frontier Overview",
-        "text": "The Battle Frontier is a post-game facility in northeast Ever Grande City with multiple challenge facilities: the Battle Tower (single battles), Battle Dome (double battles), Battle Palace (type-themed), Battle Pyramid (dungeon), Battle Arena (3v3), and Battle Factory (rental teams). Each awards Frontier Points (BP) exchangeable for rare items."
+        "heading": "S.S. Ticket and S.S. Tidal",
+        "text": "After the credits, speak with Norman downstairs at home to receive the S.S. Ticket. Board at Slateport or Lilycove. Once the Battle Tower is available as a destination, select it at either port."
       },
       {
         "heading": "Battle Tower",
-        "text": "The Battle Tower is the main single-battle facility. Win streaks earn BP and unlock higher-level opponents. Rare prizes include TMs, Hold Items, and sometimes Pokémon themselves. It is the most straightforward Frontier facility and a good place to test your team."
+        "text": "Enter three eligible Pokémon in either the Level 50 or Level 100 challenge. Fight seven Trainers in a set; completing sets awards prizes and extends your streak. Higher streaks can earn held items and the Victory Ribbon."
       },
       {
-        "heading": "Battle Dome and Battle Palace",
-        "text": "The Battle Dome focuses on double battles — bring a balanced pair. The Battle Palace assigns you a type theme and challenges you with that type's specialists. Both award BP and rare items on streak milestones."
-      },
-      {
-        "heading": "Battle Pyramid, Arena and Factory",
-        "text": "The Battle Pyramid is a dungeon facility with wild encounters and a goal to reach the top. The Battle Arena pits three of your Pokémon against three opponents. The Battle Factory gives you a rental team of six and challenges you to win with it — a fun constraint."
-      },
-      {
-        "heading": "Frontier Points and Prizes",
-        "text": "Frontier Points (BP) are earned from all facilities and spent at the Frontier exchange for items like Rare Candies, TMs, evolution stones, and held items. The exchange stock rotates; check back after building BP. Some rare prizes include Pokémon themselves at high BP costs."
-      },
-      {
-        "heading": "Checklist and Next Steps",
-        "text": "Checklist: become Champion, enter the Battle Frontier, challenge facilities for BP, exchange BP for rare items. Next: finish remaining HMs, complete in-game trades, and hunt version exclusives."
+        "heading": "Optional stops",
+        "text": "Check the S.S. Tidal cabins for Trainers and TM49 Snatch, or explore the ship’s lower deck for Leftovers. Visit the Day Care on Route 117 for leveling and breeding."
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_22",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_23"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_23",
+      "https://bulbapedia.bulbagarden.net/wiki/Battle_Tower_(Generation_III)"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "sapphire",
@@ -436,23 +347,23 @@
     "sections": [
       {
         "heading": "HM Guide",
-        "text": "Hoenn has eight HMs: HM01 Cut (Rustboro badge), HM02 Fly (Fortree City), HM03 Surf (Norman badge), HM04 Flash (Brawly badge), HM05 Rock Smash (Wattson badge), HM06 Waterfall (Fortree City), HM07 Dive (Steven in Mossdeep), HM08 Rock Climb (Fortree City). Some HMs are found in towns, not just badge rewards — check Fortree thoroughly."
+        "text": "HM01 Cut: Cutter’s house in Rustboro (Stone Badge). HM02 Fly: rival on Route 119 (Feather). HM03 Surf: Wally’s father in Petalburg after beating Norman (Balance). HM04 Strength: reunite the couple in Rusturf Tunnel by using Rock Smash (Heat). HM05 Flash: Hiker at Granite Cave’s entrance (Knuckle). HM06 Rock Smash: Mauville’s Rock Smash Dude (Dynamo). HM07 Waterfall: Cave of Origin (Rain). HM08 Dive: Steven’s house in Mossdeep (Mind)."
       },
       {
         "heading": "Field Move Usage",
-        "text": "Use Cut to clear small trees blocking paths, Surf to cross water, Strength to push boulders, Dive to enter underwater caves, Rock Climb to scale cliffs, Fly to fast-travel between visited towns, Waterfall to ascend waterfalls, and Flash to light dark caves. Some field moves require specific badges, so revisit earlier areas once you earn new badges."
+        "text": "Use Cut on small trees, Surf to cross water, Strength to push boulders, Rock Smash on cracked rocks, Dive on dark water, Fly to visited destinations, Waterfall on waterfalls and Flash in dark caves."
       },
       {
         "heading": "In-Game Trades",
-        "text": "Several NPCs offer in-game trades for version exclusives or evolved forms: at Lilycove City trade for a Zigzagoon/Linoone line; at Slateport trade for Plusle/Minun; at Fallarbor Town trade for Skitty/Delcatty; and on Route 110 or nearby trade for other pairs. These are one-time trades — choose carefully."
+        "text": "In Rustboro, trade Slakoth for Makuhita holding X Attack; in Fortree, trade Pikachu for Skitty holding Glitter Mail; in Pacifidlog, trade Bellossom for Corsola holding Tropic Mail."
       },
       {
         "heading": "Quest Items and Key Items",
-        "text": "Important key items include the Devon Goods (Story), the meteorite (Meteor Falls), the Blue Orb (Mt. Pyre), the submarine parts (Slateport), the Eon Ticket (event only), and the Shoal items for Relicanth. Keep quest items in your bag — they are essential for story progression and some post-game content."
+        "text": "Deliver the Devon Goods and follow Team Aqua’s stolen submarine from Slateport to the Lilycove hideout. Collect the Master Ball there before the hideout closes. The Eon Ticket is an event item for Southern Island."
       },
       {
         "heading": "Version Exclusives Checklist",
-        "text": "Sapphire exclusives to complete the Hoenn Pokédex: Lotad line (Route 102/114), Sableye (Granite Cave), Seviper (Route 114), Lunatone (Meteor Falls), and Kyogre (Cave of Origin/Seafloor Cavern). Trade with Ruby players for Seedot line, Mawile, Zangoose, Solrock, Groudon, and Latias."
+        "text": "Sapphire has the Lotad line, Sableye, Seviper, Lunatone, story Kyogre and roaming Latias. Look to Ruby for Seedot’s line, Mawile, Zangoose, Solrock, Groudon and roaming Latios."
       },
       {
         "heading": "Checklist and Completion",
@@ -460,9 +371,11 @@
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire",
-      "https://www.serebii.net/rubysapphire/"
+      "https://bulbapedia.bulbagarden.net/wiki/In-game_trade",
+      "https://bulbapedia.bulbagarden.net/wiki/HM",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ruby_and_Sapphire/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Secret_Base"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   }
 ]

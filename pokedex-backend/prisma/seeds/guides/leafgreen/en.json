@@ -2898,7 +2898,7 @@
       },
       {
         "heading": "3. The Kanto roamer",
-        "text": "After defeating Team Rocket on Five Island, one level 50 Pokémon roams Kanto. A Bulbasaur starter gives you Entei, Charmander gives you Suicune, and Squirtle gives you Raikou. Once you have seen it, use the Pokédex area display to track it as you change routes. On the original GBA releases, Entei or Raikou can disappear permanently if it escapes using Roar. An immediate Master Ball is one way to avoid that risk.",
+        "text": "Return the Sapphire to Celio and finish the Network Machine. Afterward, one level 50 Pokémon roams Kanto. A Bulbasaur starter gives you Entei, Charmander gives you Suicune, and Squirtle gives you Raikou. Once you have seen it, use the Pokédex area display to track it as you change routes. On the original GBA releases, Entei or Raikou can disappear permanently if it escapes using Roar. An immediate Master Ball is one way to avoid that risk.",
         "entities": [
           {
             "kind": "item",
@@ -2930,8 +2930,8 @@
         ]
       },
       {
-        "heading": "4. Event-ticket islands",
-        "text": "A MysticTicket opens travel to Navel Rock for level 70 Lugia and Ho-Oh. An AuroraTicket opens Birth Island, where the triangle puzzle leads to level 30 Deoxys. FireRed uses Attack Forme and LeafGreen uses Defense Forme. Check for a valid ticket in your release. These tickets were distributed through events and sit outside the normal story rewards."
+        "heading": "4. Ticket islands by release",
+        "text": "On the original Game Boy Advance releases, MysticTicket and AuroraTicket came from distributions. In the Nintendo Switch release, they are added to the Bag after entering the Hall of Fame with at least one Pokémon earning its first Champion Ribbon. Obtain the Rainbow Pass in Celio’s quest and use the ferry at Vermilion. MysticTicket leads to Navel Rock for Lugia and Ho-Oh (both Lv. 70). AuroraTicket leads to Birth Island, where the triangle puzzle opens a battle with Deoxys Lv. 30. Once caught, Deoxys takes Attack Forme in FireRed and Defense Forme in LeafGreen."
       },
       {
         "heading": "Completion checklist",
@@ -2941,7 +2941,17 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_FireRed_and_LeafGreen",
       "https://bulbapedia.bulbagarden.net/wiki/Celadon_Game_Corner",
-      "https://www.dittobase.com/firered-and-leafgreen/version-exclusives"
+      "https://www.dittobase.com/firered-and-leafgreen/version-exclusives",
+      "https://www.youtube.com/watch?v=YQ4K23g3fn0",
+      "https://bulbapedia.bulbagarden.net/wiki/The_Hall_of_Fame",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/OneIsland_PokemonCenter_1F/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/src/roamer.c",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/CeladonCity_Condominiums_RoofRoom/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/SilphCo_7F/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/SaffronCity_Dojo/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/src/data/wild_encounters.json",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/CeladonCity_GameCorner_PrizeRoom/scripts.inc",
+      "https://github.com/pret/pokefirered/blob/master/data/maps/VermilionCity/scripts.inc"
     ],
     "verifiedOn": "2026-12-01"
   },

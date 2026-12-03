@@ -550,30 +550,31 @@
     "description": "Where to find the Regis, Regigigas, Cresselia and the forces-of-nature legendaries in Black - and why Zekrom needs a trade.",
     "sections": [
       {
-        "heading": "The Regis and Regigigas",
-        "text": "Unlike Pokemon Black 2, the original Black cannot catch Regirock, Regice, Registeel or Regigigas in Unova - they are trade-only in this version, typically arriving from earlier games via Pal Park or from event distributions. If you own Pokemon Diamond, Pearl or Platinum saves, transferring the Regis is the intended route; otherwise they remain event-trade Pokemon."
+        "heading": "Getting the Regis",
+        "text": "Regirock, Regice, Registeel and Regigigas have no wild encounters in Black. Use a trade or Poké Transfer from an eligible Generation IV game."
       },
       {
         "heading": "Cresselia",
-        "text": "Cresselia was an event distribution in Generation V and is not found wild in Black. Without the event it must come from trading or transferring. It matters because it is the key to the Regis in other games, though in Black that chain simply does not exist in-game."
+        "text": "Cresselia has no wild encounter in Black. Marvelous Bridge is its encounter site in Black 2 and White 2, a separate pair of games."
       },
       {
         "heading": "The forces of nature",
-        "text": "After the credits, Tornadus roams the eastern routes - in Black it appears on Route 7's revisit. Thundurus is a White Version exclusive, so in Black it requires trading with a White owner. Bring Tornadus and Thundurus together at the Abundant Shrine on Route 14 to trigger Landorus, the trio's final member; since Thundurus needs a trade, Landorus effectively does too in Black."
+        "text": "After the eighth Badge, visit the house on Route 7 to release Tornadus (Lv. 40), which then roams Unova. After the story, bring your own Tornadus and a Thundurus obtained by trade to Abundant Shrine on Route 14. Put both in your party to trigger Landorus (Lv. 70)."
       },
       {
         "heading": "Kyurem and the Giant Chasm",
-        "text": "Kyurem waits in the Giant Chasm in eastern Unova, accessible after the post-game unlock. It is a strong Dragon/Ground-type fight around level 70. The Black and White Kyurem formes exist via DNA Splicers later, but the base form is the main catch here."
+        "text": "Enter Giant Chasm in eastern Unova after the story. Reach the pond in the crater to trigger the freeze, then follow the snow to the inner cave. Kyurem is Dragon/Ice and waits at Lv. 75. DNA Splicers and Kyurem fusion are features of the sequels."
       },
       {
         "heading": "Zekrom in Black",
-        "text": "Zekrom is a White Version exclusive and cannot be caught in Black by any in-game method - N's Zekrom at Dragonspiral Tower is story-locked and cannot be captured. To own Zekrom on a Black cart you must trade it from a White Version player, either by link trade or the Entralink facility. Your own dragon is Reshiram; treat Zekrom as the trading goal."
+        "text": "N first awakens Zekrom at Dragonspiral Tower and battles you with it in N’s Castle. Your story Pokémon is Reshiram. Obtain Zekrom in Black through a compatible trade."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
       "https://bulbapedia.bulbagarden.net/wiki/Dragon_Stones",
-      "https://bulbapedia.bulbagarden.net/wiki/Regigigas_(Pok%C3%A9mon)"
+      "https://bulbapedia.bulbagarden.net/wiki/Regigigas_(Pok%C3%A9mon)",
+      "https://www.youtube.com/watch?v=OH0VKIfdA7M"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [
@@ -658,33 +659,34 @@
     "sections": [
       {
         "heading": "Victini and the Liberty Pass",
-        "text": "Victini is tied to the Liberty Pass, an event item distributed to Black and White carts in 2011. With the pass, take the ferry from Castelia City's west pier to Liberty Garden, defeat the Team Plasma grunts holding the island, and meet Victini inside the central statue. The pass is no longer distributed, so on most carts Victini is effectively unobtainable without trading."
+        "text": "With the historical Liberty Pass, board the ferry at Liberty Pier in Castelia City. Defeat Team Plasma at Liberty Garden and enter the room beneath the lighthouse to encounter Victini (Lv. 15). The original pass was distributed by event."
       },
       {
         "heading": "The Swords of Justice are catchable",
-        "text": "Contrary to older games, the Cobalion, Terrakion and Virizion beasts ARE obtainable in Black post-game: Cobalion waits in Mistralton Cave (needs Surf), then Terrakion appears in Victory Road and Virizion in Pinwheel Forest's Rumination Field - both only after you have encountered Cobalion. Also huntable: weekly Musharna in the Dreamyard basement, Darmanitan at Desert Resort with Rage Candy Bars, Zoroark in Lostlorn Forest if you bring a Shiny beast transferred from Gen IV, and Volcarona deep in Relic Castle after the credits."
+        "text": "With Surf and Strength, reach Cobalion in Mistralton Cave. Interacting with it opens the encounters with Terrakion at Victory Road and Virizion at Pinwheel Forest. These can be pursued as the required areas open during the story. After the credits, explore Relic Castle for Volcarona or the Dreamyard basement for Friday’s Musharna."
       },
       {
         "heading": "True event mythicals",
-        "text": "Jirachi, Deoxys, Darkrai, Shaymin, Arceus, Manaphy and the other mythicals never appear in Unova's wilds - they only exist via past distributions or transfers from older games (Pal Park, Poke Transfer, Pokemon Bank). Treat them as collector goals rather than walkthrough targets."
+        "text": "Mythical Pokémon from earlier generations can come from compatible trades or eligible transfers via Poké Transfer. The Generation V story does not provide wild encounters with Jirachi, Deoxys, Darkrai, Shaymin, Arceus or Manaphy."
       },
       {
         "heading": "What you CAN catch",
-        "text": "Your legitimately obtainable legends in Black are Reshiram (story), Tornadus (eastern post-game), Kyurem (Giant Chasm), Landorus (Abundant Shrine with traded Thundurus), the three Swords of Justice, Victini (only with the Liberty Pass) and trade-only Zekrom."
+        "text": "Black’s cartridge encounters include Reshiram, Tornadus, Kyurem and the Swords of Justice. Landorus needs a pair of roamers and Victini needs the historical Liberty Pass. Get Zekrom through a compatible trade."
       },
       {
         "heading": "Event caveats",
-        "text": "Event and traded legendaries often arrive at fixed levels with fixed natures and Original Trainers, cannot be Shiny, and may disobey commands above your badge level. Check the summary screen before investing - a traded Zekrom at level 50 will ignore orders until you earn the Legend Badge's full obedience."
+        "text": "Historical distributions vary in level, nature and Shiny eligibility. Check each distribution’s record and your badge obedience limit before using a received Pokémon."
       },
       {
         "heading": "Checklist",
-        "text": "Prioritize: finish the National Dex for Battle Subway unlocks, catch Tornadus early (it is version-limited), trade for Zekrom if you want both dragons, and treat every mythical as a bonus rather than an expectation."
+        "text": "Catch Tornadus when you can track it after the Route 7 event. Complete the story to open Giant Chasm and the eastern routes, then organize any cross-version trades."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
       "https://bulbapedia.bulbagarden.net/wiki/Victini_(Pok%C3%A9mon)",
-      "https://www.thonky.com/pokemon-black-white/catching-victini-liberty-island"
+      "https://www.thonky.com/pokemon-black-white/catching-victini-liberty-island",
+      "https://www.youtube.com/watch?v=OH0VKIfdA7M"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [
@@ -727,7 +729,7 @@
     "sections": [
       {
         "heading": "How NPC trades work",
-        "text": "Unlike player trades, NPC trades give the received Pokemon a fixed level, Original Trainer, nature, moveset and sometimes held item - they do not scale to what you offer. Traded Pokemon may refuse commands above your current badge obedience level, so do not expect a level 60 Rotom to obey before late game. Several trades can be battled again by the trader."
+        "text": "NPC trades have fixed received Pokémon. Before trading, confirm the requested species and consider your badge obedience limit."
       },
       {
         "heading": "Nacrene City - Petilil for Cottonee",
@@ -735,7 +737,7 @@
       },
       {
         "heading": "Driftveil City - Basculin for Minccino",
-        "text": "In Driftveil, a house two buildings from the Pokemon Center trades a Red-Striped Basculin named Redeye (level 25) for your Minccino. The Blue-Striped form is the White Version reward, so Black players get the red form here. Minccino is common on nearby routes."
+        "text": "Find Kyle in the large house southeast of Driftveil City’s Pokémon Center. Give him Minccino for Redeye, a Lv. 25 Red-Striped Basculin holding a Sitrus Berry. In White, this trade instead gives the Blue-Striped form. After the credits, Kyle offers a rematch if you traded."
       },
       {
         "heading": "Route 7 - Emolga for Boldore",
@@ -743,7 +745,7 @@
       },
       {
         "heading": "Route 15 - Rotom for Ditto",
-        "text": "Post-game on Route 15 in eastern Unova, trade any Ditto for a level 60 Rotom named Eeks holding a Max Elixir. Rotom is otherwise unavailable without trading in Black, and this is the earliest legitimate source. Come prepared - it arrives at level 60 and will ignore you until your badges allow it."
+        "text": "After the main story, visit Scientist Lillian in the trailer west of the Poké Transfer Lab on Route 15. Give her Ditto in exchange for Eeks, a Lv. 60 Rotom with Levitate and a Max Elixir."
       },
       {
         "heading": "Undella Town - Munchlax for Cinccino",
@@ -751,13 +753,16 @@
       },
       {
         "heading": "Trading checklist",
-        "text": "Before trading: breed or raise spare Pokemon to offer, note that traded Pokemon keep their fixed nature, and remember several can be rebattled by the NPC for rematches. The five trades cover Petilil, Basculin, Emolga, Rotom and Munchlax - together they close most of Black's version-exclusive gaps."
+        "text": "The five trade targets are Petilil, Red-Striped Basculin, Emolga, Rotom and Munchlax. Check the season before going to Undella."
       }
     ],
     "references": [
       "https://www.serebii.net/blackwhite/trade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/In-game_trade",
-      "https://pokemondb.net/pokebase/61171/pokemon-b-w-special-trades"
+      "https://pokemondb.net/pokebase/61171/pokemon-b-w-special-trades",
+      "https://www.youtube.com/watch?v=qe7VItSeZPM",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
+      "https://www.youtube.com/watch?v=llhU9Q3y2-U"
     ],
     "verifiedOn": "2026-12-02",
     "entities": [

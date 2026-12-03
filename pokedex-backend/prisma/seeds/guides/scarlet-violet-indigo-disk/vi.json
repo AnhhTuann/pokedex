@@ -40,7 +40,7 @@
       },
       {
         "heading": "Mục tiêu chính",
-        "text": "Ở Coastal Plaza, trả lời năm câu nhận diện Pokémon của Lacey. Trong Polar Biome, thắng ba đối thủ thử thách của Drayton bằng Pokémon do bạn tự bắt trong Terarium. Sau thử thách, có thể dùng lại đội thường để đấu với chính Drayton."
+        "text": "Ở Coastal Plaza, trả lời năm câu nhận diện Pokémon của Lacey. Trong Polar Biome, thắng ba đối thủ thử thách của Drayton bằng Pokémon do bạn tự bắt trong Terarium. Sau thử thách, có thể dùng lại đội thường để đấu với chính Drayton. Hãy tự bắt Pokémon cho thử thách ở các cuộc gặp thường trong Terarium. Pokémon trao đổi và Pokémon bắt trong Tera Raid Battle đều không hợp lệ. Crispin, Amarys và Lacey mỗi người thu 50 BP. Thử thách của Drayton miễn phí."
       },
       {
         "heading": "Trước khi đi tiếp",
@@ -51,7 +51,8 @@
       "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
       "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
       "https://www.youtube.com/watch?v=3ODyCFBZSDk",
-      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk",
+      "https://bulbapedia.bulbagarden.net/wiki/Elite_Trial"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -64,7 +65,7 @@
     "sections": [
       {
         "heading": "Bắt đầu",
-        "text": "Thách đấu Kieran tại Blueberry Academy sau khi qua đủ bốn thử thách. Sau khi thắng Double Battle, gặp Briar và gia nhập đoàn thám hiểm Area Zero. Mang Indigo Disk đến Zero Lab rồi kích hoạt thang máy xuống Area Zero Underdepths."
+        "text": "Sau khi thắng đủ bốn thành viên Elite Four, thách đấu Kieran trong trận đôi tại Blueberry Academy. Sau chiến thắng, theo cốt truyện gặp Geeta và nhận Indigo Disk. Gia nhập đoàn thám hiểm của Briar tại Area Zero rồi dùng đĩa trong Zero Lab để bật thang máy xuống Underdepths."
       },
       {
         "heading": "Mục tiêu chính",
@@ -72,7 +73,7 @@
       },
       {
         "heading": "Trước khi đi tiếp",
-        "text": "Dùng Terastallization khi trận đấu cho phép để góp phần phá lá chắn cuối. Bắt Terapagos khi được nhắc rồi xem các cảnh kết thúc.",
+        "text": "Trong trận với Stellar Terapagos, dùng chiêu gây sát thương để nạp Tera Orb, sau đó Terastallize để gây thêm sát thương xuyên lá chắn. Trận có ba lớp lá chắn. Kieran tham gia ở đoạn cuối. Sau khi thắng Terapagos, bắt nó khi trò chơi nhắc rồi xem cảnh kết thúc.",
         "entities": [
           {
             "kind": "pokemon",
@@ -88,7 +89,9 @@
       "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62860/",
       "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
       "https://www.youtube.com/watch?v=3ODyCFBZSDk",
-      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk"
+      "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk",
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-indigo-disk/",
+      "https://bulbapedia.bulbagarden.net/wiki/Area_Zero_Underdepths"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -110,6 +113,18 @@
       {
         "heading": "Trước khi đi tiếp",
         "text": "Khi đã bắt Terapagos và đáp ứng các điều kiện khác, tiếp tục Mochi Mayhem tại Kitakami. Các hoạt động phụ ở đây là tùy chọn đối với việc hoàn thành cốt truyện DLC."
+      },
+      {
+        "heading": "Ảnh Area Zero của Perrin",
+        "text": "Hoàn thành nhiệm vụ Bloodmoon Ursaluna của Perrin ở Kitakami và đăng ký 200 loài trong Pokédex Blueberry. Gặp cô tại Savanna Rest Area 1 để xem ảnh chỉ vị trí hai Pokémon ở Area Zero. Scarlet có Gouging Fire và Raging Bolt, còn Violet có Iron Boulder và Iron Crown."
+      },
+      {
+        "heading": "Meloetta tại Coastal Biome",
+        "text": "Tìm xoáy lá nhỏ ở Coastal Biome. Xoay tại chỗ theo chiều kim đồng hồ ít nhất mười giây, rồi mở máy ảnh và chọn bộ lọc Sepia. Chờ nhạc đổi, lia máy ảnh tìm Meloetta rồi đến gần để đấu."
+      },
+      {
+        "heading": "Huấn luyện viên League Club và Cyrano",
+        "text": "Sau cốt truyện, dùng máy tính trong League Club Room để mời huấn luyện viên, mỗi lượt tốn 200 BP. Một huấn luyện viên có thể đề nghị trao đổi sau ba lượt ghé. Sau mười lượt trao đổi ở câu lạc bộ, mở yêu cầu đấu trùm bí mật tại máy tính rồi thách đấu Cyrano. Thắng để đổi lấy Blitzle shiny của ông."
       }
     ],
     "references": [
@@ -117,7 +132,10 @@
       "https://press.pokemon.com/en-NZ/NEW-WAYS-TO-PLAY-AND-MORE-EXCITING-DETAILS-ANNOUNCED-FOR-THE-HIDDEN-TR",
       "https://www.youtube.com/watch?v=3ODyCFBZSDk",
       "https://bulbapedia.bulbagarden.net/wiki/The_Indigo_Disk",
-      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-indigo-disk/"
+      "https://www.pokeballinsider.com/pokemon-scarlet-violet-walkthrough/the-indigo-disk/",
+      "https://www.youtube.com/watch?v=vyx6fj50ytU",
+      "https://www.youtube.com/watch?v=9GoR13kevT8",
+      "https://bulbapedia.bulbagarden.net/wiki/League_Club_Room"
     ],
     "verifiedOn": "2026-12-02"
   }

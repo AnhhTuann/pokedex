@@ -97,30 +97,34 @@
         "text": "The Wild Area is a vast open zone connecting Motostoke, Wedgehurst, and Hammerlocke, with free camera control and tall grass everywhere. Pokémon you can catch are capped by your highest badge level, so come back as you earn more badges. Max Raid dens dot the landscape."
       },
       {
-        "heading": "West to Turffield",
-        "text": "From Motostoke take Route 3 west to the Galar Mine, cross to Route 4, and continue north into Turffield - a modern city built around its stadium. Alternatively, use the Galarian train network to reach nearby towns quickly."
+        "heading": "Motostoke to Turffield",
+        "text": "Register at Motostoke Stadium and attend the opening ceremony. Leave west on Route 3, pass through Galar Mine and continue along Route 4 to Turffield."
       },
       {
-        "heading": "Milo's Gym Challenge",
-        "text": "Milo is the Grass-type Gym Leader at Turffield Stadium. Grass is weak to Fire, Flying, Poison, Bug, and Ice moves, so bring a strong Fire- or Flying-type. Milo can Dynamax his Eldegoss, so be ready to Dynamax one of your own."
+        "heading": "Milo’s mission and battle",
+        "text": "Herd the Wooloo through the gates and avoid the Yamper that scatter them. Milo uses Gossifleur Lv. 19 and Dynamaxes Eldegoss Lv. 20. Fire or Flying moves are useful against both."
       },
       {
-        "heading": "Rewards",
-        "text": "Defeating Milo earns the Grass Badge, a Grass uniform, a TM, and raises your catch level cap to around level 25. You can now challenge the next Gym."
+        "heading": "Grass Badge rewards",
+        "text": "Win the Grass Badge, Grass Uniform and TM10 Magical Leaf. You can catch wild Pokémon up to Lv. 25. Take Route 5 east to Hulbury."
       },
       {
-        "heading": "World Championship qualifier",
-        "text": "Turffield Stadium also hosts the Pokémon World Championships qualifier, where you battle a fellow Galarian trainer. This is optional but a good test of your team before harder Gyms."
+        "heading": "Optional: the Turffield riddle",
+        "text": "After meeting Sonia at the viewing point, ask the nearby girl about the standing-stone riddle. Inspect the Grass, Water and Fire stones in that order to obtain the Expert Belt."
       },
       {
-        "heading": "Optional: the Galar Mine",
-        "text": "The Galar Mine on Route 3 contains fossils you can excavate for old Pokémon - optional side content worth a detour if you like collecting."
+        "heading": "Optional: fossils later on",
+        "text": "The Digging Duo near the Wild Area Nursery can dig up fossils for Watts. Take compatible fossil halves to Cara Liss on Route 6 to revive a Pokémon."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_3",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
-      "https://www.gamerguides.com/pokemon-sword-and-shield/guide/intro-and-gameplay/traveling-in-galar/the-wild-area"
+      "https://www.gamerguides.com/pokemon-sword-and-shield/guide/intro-and-gameplay/traveling-in-galar/the-wild-area",
+      "https://bulbapedia.bulbagarden.net/wiki/Milo",
+      "https://bulbapedia.bulbagarden.net/wiki/Turffield",
+      "https://bulbapedia.bulbagarden.net/wiki/Digging_Duo",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_TR_locations_%28Generation_VIII%29"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -133,19 +137,19 @@
     "sections": [
       {
         "heading": "Getting to Hulbury",
-        "text": "Hulbury lies east of Turffield along Route 5. The route also hosts a Pokémon Nursery, useful later for breeding eggs. Travel by route or take the train between towns as you prefer."
+        "text": "Leave Turffield by Route 5 and pass the Pokémon Nursery. Help the doctor on the bridge by defeating the Team Yell grunts to receive the Rotom Bike, then continue east to Hulbury."
       },
       {
-        "heading": "Nessa's Gym Challenge",
-        "text": "Nessa is the Water-type Gym Leader at Hulbury Stadium. Her team is built around Water types including Drednaw, a Water/Rock Pokémon that is weak to Grass - Grass moves hit it super effectively. Electric types also work well."
+        "heading": "Find Nessa and redirect the water",
+        "text": "Talk to Nessa at the lighthouse to open the challenge. In the Gym, use the colored switches to redirect water jets and create a route to the finish."
       },
       {
-        "heading": "Strategy notes",
-        "text": "By now your team should be strong enough to out-level her. Watch for her Dynamax - she can Dynamax Drednaw for a big stat boost, so Dynamax your own counter and strike the Water/Rock typing for maximum damage."
+        "heading": "Nessa’s team",
+        "text": "Nessa uses Goldeen Lv. 22, Arrokuda Lv. 23 and Dynamax Drednaw Lv. 24. Grass is especially effective against Drednaw’s Water/Rock typing."
       },
       {
-        "heading": "Rewards",
-        "text": "Winning earns the Water Badge, a Water uniform, a TM, and raises your catch cap to around level 30, letting you catch stronger Wild Area Pokémon."
+        "heading": "Water Badge and the route onward",
+        "text": "Win the Water Badge, Water Uniform and TM36 Whirlpool. You can now catch wild Pokémon up to Lv. 30. Meet Rose at the seafood restaurant, then leave via Galar Mine No. 2."
       },
       {
         "heading": "Story texture",
@@ -155,7 +159,10 @@
     "references": [
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://game8.co/games/pokemon-sword-shield/archives/272802",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://bulbapedia.bulbagarden.net/wiki/Hulbury_Stadium",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_TR_locations_%28Generation_VIII%29",
+      "https://www.youtube.com/watch?v=Nv2VNPa1ha0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -167,30 +174,32 @@
     "description": "Return west to Motostoke for Kabu's Fire-type Gym Challenge, with the Galar Mine and Route 3 as your path.",
     "sections": [
       {
-        "heading": "Back to Motostoke",
-        "text": "Motostoke is Galar's industrial heartland in the west. From Turffield you can reach it via the Galar Mine and Route 3, or simply ride the train back - the Galarian rail network connects every major town."
+        "heading": "Galar Mine No. 2 and Motostoke",
+        "text": "After Hulbury, enter Galar Mine No. 2, battle Bede, and join Hop against Team Yell. Find Kabu at the far end, then travel through Motostoke Outskirts and rest at the Budew Drop Inn before challenging the Gym."
       },
       {
-        "heading": "Kabu's Gym Challenge",
-        "text": "Kabu is the Fire-type Gym Leader at Motostoke Stadium, guarding the badge near the energy processing plant. His team is pure Fire, so Water, Rock, and Ground moves hit hard. Electric and Grass resistances matter less here - just hit the weakness."
+        "heading": "Motostoke’s Gym mission",
+        "text": "Reach five points in encounters against Vulpix, Litwick and Sizzlipede. Catching the wild Pokémon earns two points and defeating it earns one. The other Gym Trainer can interfere during each encounter."
       },
       {
-        "heading": "Dynamax watch",
-        "text": "Like other leaders, Kabu can Dynamax a Fire-type for a nasty boost. Bring a bulky Water or Rock Pokémon to absorb hits, then Dynamax to answer."
+        "heading": "Kabu’s team and the Fire Badge",
+        "text": "Kabu uses Ninetales Lv. 25, Arcanine Lv. 25 and Gigantamax Centiskorch Lv. 27. Rock hits Centiskorch especially hard. Victory rewards you with the Fire Badge, Fire Uniform and TM38 Will-O-Wisp. The catch cap becomes Lv. 35."
       },
       {
-        "heading": "Rewards",
-        "text": "The Fire Badge, a Fire uniform, a TM, and another raise to your Wild Area catch cap. Three badges down, five to go."
+        "heading": "Next stop: Hammerlocke",
+        "text": "Exit Motostoke for the Wild Area and head north to Hammerlocke. From there follow Route 6 to Stow-on-Side, site of the fourth Gym."
       },
       {
-        "heading": "Team Yell tensions",
-        "text": "Team Yell activity continues around Motostoke and its outskirts. Expect run-ins with their members who try to disrupt Gym Challenges - they serve the mysterious chairman tied to Macro Cosmos."
+        "heading": "Rest before the northern route",
+        "text": "Heal and restock in Motostoke before crossing the Wild Area."
       }
     ],
     "references": [
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://game8.co/games/pokemon-sword-shield/archives/272802",
-      "https://bulbapedia.bulbagarden.net/wiki/Galar_Route_3"
+      "https://bulbapedia.bulbagarden.net/wiki/Galar_Route_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Motostoke_Stadium",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_8"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -390,7 +399,7 @@
       },
       {
         "heading": "Semifinal: Marnie",
-        "text": "Marnie opens the semifinals with Gigantamax Grimmsnarl. Plan for dual Dark/Fairy typing with Steel, Poison or Fairy moves and save your Dynamax for when it can break through her last Pokémon."
+        "text": "Marnie opens with Liepard, not Grimmsnarl. Defeat her Liepard, Toxicroak, Scrafty and Morpeko before facing her Gigantamax Grimmsnarl. Steel or Poison moves help against her Dark/Fairy ace."
       },
       {
         "heading": "Semifinal: Hop",
@@ -398,7 +407,7 @@
       },
       {
         "heading": "Rose Tower detour",
-        "text": "After the semifinals, Leon fails to show for a planned dinner and is traced to Rose Tower, headquarters of Macro Cosmos. Vice-president Oleana hides the lift key; with help from Piers, Marnie, and even Team Yell you fight through Macro Cosmos staff in multi battles to reach the top."
+        "text": "After the hotel scene, follow Piers and Marnie to find and beat the League Staff member with the monorail key as he changes hiding spots. Once the key is recovered, take the monorail to Rose Tower. Fight alongside Hop in the elevator and defeat Oleana at the top."
       },
       {
         "heading": "The finals",
@@ -414,7 +423,10 @@
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
       "https://www.serebii.net/swordshield/marnie.shtml",
       "https://www.serebii.net/swordshield/hop.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_16"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_16",
+      "https://www.youtube.com/watch?v=U1CeBtc83PE",
+      "https://www.youtube.com/watch?v=C8uLqBPTp9g",
+      "https://www.youtube.com/watch?v=l9jFqrtfLPg"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -475,7 +487,7 @@
       },
       {
         "heading": "Revisiting the Weald",
-        "text": "Return to the altar in the Slumbering Weald, battle Hop and attempt to return the relics. Sordward and Shielbert intervene. Follow Sonia’s Power Spot investigation, respond to the Dynamax attacks at stadiums and return to Hammerlocke’s Energy Plant."
+        "text": "Return to the Slumbering Weald altar, battle Hop and defeat Sordward after the brothers intervene. Visit Sonia’s lab in Wedgehurst. Stop the Dynamax incidents at Turffield, Hulbury and then Motostoke. Return to the lab and fight the brothers with Hop. Resolve the remaining incidents at Stow-on-Side, Ballonlea, Circhester and Hammerlocke. At Ballonlea, fight Bede in place of a Dynamax Pokémon. In Circhester you face Gigalith."
       },
       {
         "heading": "Catching Zacian",
@@ -493,7 +505,8 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Slumbering_Weald",
       "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/",
-      "https://bulbapedia.bulbagarden.net/wiki/Hop"
+      "https://bulbapedia.bulbagarden.net/wiki/Hop",
+      "https://www.youtube.com/watch?v=Nv2VNPa1ha0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -505,8 +518,8 @@
     "description": "Rose Tower becomes the Battle Tower: ranked single and double battles for BP, the Type:Null gift, and endgame training services.",
     "sections": [
       {
-        "heading": "Unlocking the tower",
-        "text": "After becoming Champion and finishing the story, Rose Tower in Wyndon is renovated into the Battle Tower by Leon. Register at the desk inside for single or double ranked battles using your own team or rentals."
+        "heading": "Battle Tower and the IV Judge",
+        "text": "Enter Wyndon’s Battle Tower after the credits. Take three Pokémon into Singles or four into Doubles, or try a rental team. Beat Leon for the first time and reach Rank 4 to unlock the IV Judge in your Pokémon Boxes."
       },
       {
         "heading": "Type:Null and its Memories",
@@ -533,7 +546,8 @@
       "https://www.serebii.net/swordshield/battletower.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_25",
       "https://www.thonky.com/pokemon-sword-shield/post-game",
-      "https://www.inverse.com/article/61328-pokemon-sword-shield-battle-tower-guide-team-type-null-leon-hyper-training"
+      "https://www.inverse.com/article/61328-pokemon-sword-shield-battle-tower-guide-team-type-null-leon-hyper-training",
+      "https://bulbapedia.bulbagarden.net/wiki/Battle_Tower_%28Galar%29"
     ],
     "verifiedOn": "2026-12-02"
   },

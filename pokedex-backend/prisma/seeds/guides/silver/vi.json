@@ -80,7 +80,7 @@
       },
       {
         "heading": "Trứng Togepi và lối ra phía nam",
-        "text": "Sau trận, chừa một chỗ trống trong đội rồi gặp trợ lý Elm tại Pokémon Center để nhận trứng nở thành Togepi. Nếu muốn, đổi Bellsprout lấy Onix với NPC trong thành phố. Sau khi có huy hiệu, đi xuống Route 32 hướng tới Union Cave."
+        "text": "Sau trận, chừa một chỗ trống trong đội rồi gặp trợ lý Elm tại Pokémon Center để nhận trứng nở thành Togepi. Nếu muốn, đổi Bellsprout lấy Onix với NPC trong thành phố. Người ở đầu bắc Route 32 kiểm tra cả Zephyr Badge lẫn việc bạn đã nhận trứng. Khi đủ hai điều kiện, gặp anh để nhận Miracle Seed rồi đi về nam tới Union Cave."
       },
       {
         "heading": "Checklist",
@@ -91,7 +91,9 @@
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/VioletGym.asm",
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/SproutTower3F.asm",
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/VioletPokecenter1F.asm",
-      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm"
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/data/trainers/parties.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/Route32.asm#L45-L85",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/VioletPokecenter1F.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -202,7 +204,7 @@
       },
       {
         "heading": "Vượt biển",
-        "text": "Mang theo Pokémon biết Surf. Vượt Route 40–41 đến Cianwood rồi ghé hiệu thuốc lấy SecretPotion. Nếu cần Strength để đẩy đá trong Gym của Chuck, lấy HM04 Strength từ thủy thủ ở Olivine Café."
+        "text": "Mang theo Pokémon biết Surf. Vượt Route 40–41 đến Cianwood rồi ghé hiệu thuốc lấy SecretPotion. Trước khi rời Olivine, lấy HM04 Strength từ thủy thủ trong quán café và dạy cho Pokémon tương thích. Plain Badge cho phép dùng chiêu ngoài trận. Dùng Strength dọn các tảng đá chắn đường tới Chuck."
       },
       {
         "heading": "Chuck và Fly",
@@ -215,7 +217,10 @@
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineCafe.asm",
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodPharmacy.asm",
       "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodGym.asm",
-      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodCity.asm"
+      "https://raw.githubusercontent.com/pret/pokegold/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodCity.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/CianwoodGym.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/OlivineCafe.asm",
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/engine/events/overworld.asm"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -393,7 +398,7 @@
       },
       {
         "heading": "Raikou, Entei và Suicune",
-        "text": "Xuống tầng hầm Burned Tower và tiến đến chỗ ba thần thú để chúng tản ra khắp Johto. Chúng đổi tuyến đường khi bạn di chuyển. Sau lần chạm trán đầu tiên, tra mục Area trong Pokédex. Chuẩn bị Pokémon nhanh có Mean Look hoặc chiêu khác giúp giữ mục tiêu khỏi bỏ chạy."
+        "text": "Tiến đến ba thần thú dưới tầng hầm Burned Tower để cả ba tản ra Johto ở cấp 40. Chúng đổi tuyến đường khi bạn di chuyển. Sau lần chạm trán đầu tiên, tra mục Area trong Pokédex. Chuẩn bị Pokémon nhanh có Mean Look hoặc chiêu khác giúp giữ mục tiêu khỏi bỏ chạy."
       },
       {
         "heading": "26 dạng Unown",
@@ -407,7 +412,11 @@
       "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/WhirlIslandLugiaChamber.asm",
       "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/BurnedTowerB1F.asm",
       "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/maps/RuinsOfAlphResearchCenter.asm",
-      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/constants/pokemon_constants.asm"
+      "https://github.com/pret/pokegold/blob/5141f8d2348550609e7a9d181fb4c82007254805/constants/pokemon_constants.asm",
+      "https://github.com/pret/pokegold/blob/master/maps/TinTowerRoof.asm",
+      "https://github.com/pret/pokegold/blob/master/maps/WhirlIslandLugiaChamber.asm",
+      "https://github.com/pret/pokegold/blob/master/maps/BurnedTowerB1F.asm",
+      "https://github.com/pret/pokegold/blob/master/engine/overworld/wildmons.asm"
     ],
     "verifiedOn": "2026-12-02"
   },

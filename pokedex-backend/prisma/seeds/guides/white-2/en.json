@@ -170,7 +170,7 @@
     "references": [
       "https://www.thonky.com/pokemon-black-2-white-2/nimbasa-gym-elesa",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_2_and_White_2",
-      "https://www.thonky.com/pokemon-black-2-white-2/desert-resort"
+      "https://www.thonky.com/pokemon-black-2-white-2/journey-to-nimbasa"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -309,7 +309,7 @@
     ],
     "references": [
       "https://www.thonky.com/pokemon-black-2-white-2/humilau-gym-marlon",
-      "https://www.thonky.com/pokemon-black-2-white-2/marine-tube",
+      "https://www.thonky.com/pokemon-black-2-white-2/humilau-city",
       "https://www.thonky.com/pokemon-black-2-white-2/seaside-cave"
     ],
     "verifiedOn": "2026-12-02"
@@ -349,34 +349,40 @@
     "gameVersion": "white-2",
     "language": "en",
     "order": 11,
-    "chapterTitle": "Giant Chasm Showdown — Black Kyurem Awakened",
-    "description": "Enter the Giant Chasm via Route 22, face Colress and the fused Black Kyurem, claim the DNA Splicers, and learn to fuse Kyurem with Zekrom for your own Black Kyurem.",
+    "chapterTitle": "Giant Chasm: White Kyurem and Ghetsis",
+    "description": "Board the Plasma Frigate in Giant Chasm, defeat White Kyurem and Ghetsis, then take Route 23 to Victory Road.",
     "sections": [
       {
-        "heading": "Giant Chasm Entrance",
-        "text": "From Humilau City, take Route 22 to the northwest corner where the Giant Chasm entrance waits. The chasm is a massive canyon where Kyurem's power is concentrated — the air crackles with energy, and the walls show evidence of Kyurem's frozen form. This is the climax of the Black 2/White 2 story."
+        "heading": "Return to Giant Chasm",
+        "text": "After the Plasma Frigate leaves Route 21, return through Humilau City and Route 22. Inside Giant Chasm, proceed into the crater forest and board the Plasma Frigate."
       },
       {
-        "heading": "Inside the Chasm",
-        "text": "The Giant Chasm is a multi-level dungeon filled with strong wild Pokémon and Team Plasma remnants. Push through the depths to reach the inner chamber where the final confrontation awaits. The chasm's layout forces you through several battles before you can reach the heart of the facility."
+        "heading": "Plasma Frigate and Colress",
+        "text": "On this visit in White 2, use the pipe routes and red switches to reach the warp panels. Activate four barrier switches through the warp rooms, then cross the opened barrier to the command area. Use the warp panel to reach Colress."
       },
       {
-        "heading": "Colress and Black Kyurem",
-        "text": "Deep in the chasm, you face Colress — the scientist who has been observing Kyurem — and then the fused Black Kyurem itself, a Level 70 dragon that combines Kyurem's power with Zekrom's. This is the strongest story battle in the game; bring your best team with Dragon, Ice, and Fighting coverage. After defeating it, Colress gives you the DNA Splicers needed to fuse Kyurem yourself."
+        "heading": "White Kyurem at level 55",
+        "text": "After beating Colress, return to the command area and use the other warp panel. Deal with the Shadow Triad, leave the ship and enter the cave on the north side of the forest. N arrives with Reshiram. Ghetsis fuses Kyurem with N’s dragon. Defeat Lv. 55 White Kyurem with Fighting, Rock, Steel or Dragon moves. Poké Balls cannot be used here."
       },
       {
-        "heading": "Fusing Black Kyurem",
-        "text": "With the DNA Splicers, you can fuse your own Kyurem with Zekrom to create Black Kyurem — the version-appropriate fusion for White 2. In Black 2, the fusion is with Reshiram to create White Kyurem. To fuse, have Kyurem in your party (not holding an item) and use the DNA Splicers from your bag. Zekrom is the Black 2 version exclusive, but White 2 players can obtain it via the Pokémon Dream Radar or by trading from Black 2 owners."
+        "heading": "Ghetsis",
+        "text": "After the dragons separate, Ghetsis challenges you. In Normal Mode he uses Cofagrigus, Seismitoad, Eelektross, Drapion and Toxicroak at level 50, plus Hydreigon at level 52 holding a Life Orb. Grass hits Seismitoad hard, and Eelektross has Levitate."
       },
       {
-        "heading": "After the Chasm",
-        "text": "With Kyurem secured and Black Kyurem created, the story is nearly complete. Head back through Route 22 to Route 23, then to Victory Road — the final dungeon before the Pokémon League. Your team should now be around Level 45–50, ready for the Elite Four and Champion."
+        "heading": "Continue to Victory Road",
+        "text": "After defeating Ghetsis, return through the crater and take the exit to Route 23. You can catch regular Kyurem and obtain the DNA Splicers in the postgame after catching Reshiram at Dragonspiral Tower."
       }
     ],
     "references": [
       "https://www.thonky.com/pokemon-black-2-white-2/giant-chasm",
       "https://www.thonky.com/pokemon-black-2-white-2/giant-chasm-2",
-      "https://bulbapedia.bulbagarden.net/wiki/Kyurem"
+      "https://bulbapedia.bulbagarden.net/wiki/Kyurem",
+      "https://www.youtube.com/watch?v=RM9Ov1AAx2U",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2/Part_14",
+      "https://www.youtube.com/watch?v=pQZx9E1rOtA",
+      "https://www.youtube.com/watch?v=tPCmIMe2IEA",
+      "https://bulbapedia.bulbagarden.net/wiki/Plasma_Frigate",
+      "https://www.serebii.net/pokearth/unova/plasmafrigate.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -549,11 +555,11 @@
     "sections": [
       {
         "heading": "Reshiram — White 2's Mascot Dragon",
-        "text": "Reshiram is the Dragon/Fire-type mascot of Pokémon White 2, exclusive to this version. It can be encountered in post-game content — the exact location varies but it is available without trading. Reshiram has the Truth Drive form and learns powerful moves like Blue Flare and Fusion Bolt."
+        "text": "After the Hall of Fame, follow Zoroark from Victory Road to N’s Castle. Defeat N to receive the Light Stone, then bring it to the top of Dragonspiral Tower. Catch Reshiram at Lv. 70. Return to Giant Chasm afterward for Kyurem and the DNA Splicers."
       },
       {
         "heading": "Zekrom — The Other Eon",
-        "text": "Zekrom is the Dragon/Electric-type mascot of Pokémon Black 2 and is not normally available in White 2. However, White 2 players can obtain it through the Pokémon Dream Radar (which can generate event Pokémon including version exclusives) or by trading from a Black 2 owner. Zekrom is required to fuse with Kyurem and create Black Kyurem in White 2."
+        "text": "Zekrom is Black 2’s version-exclusive story dragon. In White 2, obtain it by trade from a compatible game if you want to fuse Black Kyurem."
       },
       {
         "heading": "The Forces of Nature",
@@ -561,21 +567,23 @@
       },
       {
         "heading": "Regis and Lake Trio",
-        "text": "The Regis (Regirock, Regice, Registeel) are obtainable in post-game content via keys and unlockable areas. White 2 starts with the Iceberg Key for Regice; Registeel's Steel Head Key comes from catching Regirock in the Underground Ruins. The Lake Trio (Uxie, Mesprit, Azelf) are also available in post-game areas — explore the newly unlocked cities thoroughly."
+        "text": "Catch Regirock in the Underground Ruins via Clay Tunnel after the story to unlock the Iceberg Key for Regice. Obtain the Iron Key from Black 2 through Unova Link for Registeel. Bring all three to Twist Mountain for Regigigas. For the Lake Trio, first visit the Cave of Being on Route 20, then look for Uxie at Nacrene Museum, Mesprit atop Celestial Tower and Azelf on Route 23."
       },
       {
         "heading": "Other Rare Finds",
-        "text": "Additional rare encounters include: Cobalion, Terrakion, and Virizion (Swords of Justice) in post-game areas; Shaymin via events; Victini through special distributions; and various version-exclusive Pokémon like Rufflet/Braviary (White 2) versus Vullaby/Mandibuzz (Black 2), Petilil/Lilligant versus Cottonee/Whimsicott, and Solosis line versus Gothita line."
+        "text": "Cobalion on Route 13, Virizion on Route 11 and Terrakion on Route 22 are available at Lv. 45 during the story. In the Dreamyard after the story, pursue Latias in White 2; Black 2 has Latios."
       },
       {
         "heading": "Shiny Hunting Tips",
-        "text": "White 2 has several guaranteed shinies: the Dratini from Benga in the White Treehollow, and others through special events. For regular shiny hunting, use the DexNav (if available) or soft-reset methods on static encounters. The Poké Radar is not in Gen 5, so chain fishing or dex-based hunting are the primary methods."
+        "text": "After defeating Benga at White Treehollow, meet him at Alder’s house for a Shiny Dratini. See the required species in the Unova Pokédex, ask Professor Juniper for the Permit, then fly from Mistralton to Nature Preserve for the guaranteed Shiny Haxorus."
       }
     ],
     "references": [
       "https://pokemondb.net/black-white-2/exclusive",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions_2",
-      "https://www.thonky.com/pokemon-black-2-white-2/shiny-charm"
+      "https://www.thonky.com/pokemon-black-2-white-2/shiny-charm",
+      "https://www.youtube.com/watch?v=ni-zWczWjos",
+      "https://www.youtube.com/watch?v=e79OAGBDBYE"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -584,11 +592,11 @@
     "language": "en",
     "order": 17,
     "chapterTitle": "NPC Trades Guide",
-    "description": "Complete list of in-game trades in White 2 — seven trades available in both versions plus version-exclusive trades for Cottonee/Petilil and other rare Pokémon.",
+    "description": "NPC trades in White 2, including the Route 4 version trade, Diana’s two offers and the Dropped Item quest.",
     "sections": [
       {
         "heading": "Route 4 — Version Exclusive Trade",
-        "text": "On Route 4 in White 2 only, a trainer in the ruins of a large house will trade you a Cottonee nicknamed Fluffee for a Petilil. Fluffee has the Prankster ability — a Black 2 exclusive with Hidden Ability. In Black 2, the trade is reversed: you give Cottonee and receive Petilil."
+        "text": "At Route 4, offer Petilil to receive Cottonee. In Black 2, the same trade goes in the opposite direction."
       },
       {
         "heading": "Route 7 — Gigalith for Emolga",
@@ -607,18 +615,22 @@
         "text": "In the southwesternmost house in Accumula Town (post-game area), Lass Diana offers two trades: first an Ambipom nicknamed Ambidexter (Level 40) for an Excadrill, then after defeating her an Alakazam nicknamed Beardy (Level 40) for a Hippowdon. Both are post-game exclusive trades."
       },
       {
-        "heading": "FunFest Mission Trades",
-        "text": "In Nimbasa City, Yancy and Curtis offer special trades during FunFest missions — these accept any Pokémon and branch on player gender. They are time-limited events and may not be available in all regions."
+        "heading": "Yancy and Curtis: The Daily Traders",
+        "text": "Find the Dropped Item in Nimbasa City and answer calls at the marked locations until you can return it at the Ferris wheel. Continue contacting the owner with the Xtransceiver and, after the League, call after the day changes to arrange the trade at the Ferris wheel. A male protagonist meets Yancy and a female protagonist meets Curtis. They offer a rotating Pokémon with its Hidden Ability for any eligible Pokémon, once per day."
       },
       {
         "heading": "Trade Tips",
-        "text": "Most in-game trades are one-time offers — choose carefully which Pokémon to give. The traded Pokémon cannot be traded again and have fixed OT/Nature. Some trades give Pokémon with Hidden Abilities (like Fluffee's Prankster). Always check the level and moveset before committing — a badly timed trade could cost you a valuable team member."
+        "text": "Most NPC trades listed above are one-time offers. Check the received Pokémon’s level, ability and held item before committing, especially when giving away a member of your party."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_2_and_White_2",
       "https://www.serebii.net/black2white2/ingametrade.shtml",
-      "https://pokejungle.net/pokemon-black-2-white-2/version-differences/"
+      "https://pokejungle.net/pokemon-black-2-white-2/version-differences/",
+      "https://www.youtube.com/watch?v=sx5xk0L8ETQ",
+      "https://www.serebii.net/black2white2/droppeditem.shtml",
+      "https://github.com/fuddlesworth/pokebw2/tree/main/res/field/trades",
+      "https://www.youtube.com/watch?v=WJNv6unS1yQ"
     ],
     "verifiedOn": "2026-12-02"
   }

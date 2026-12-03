@@ -4,37 +4,34 @@
     "language": "en",
     "order": 1,
     "chapterTitle": "Arrival on Melemele Island and the Starter Choice",
-    "description": "Ultra Sun opens with a mysterious wormhole prologue, then a plane crash on Mahalo Trail. Rescue Cosmog (Nebby), settle in Hau'oli, and pick your Alolan starter.",
+    "description": "Leave your new home on Route 1, choose an Alolan starter, battle Hau and help Lillie rescue Nebby on Mahalo Trail.",
     "sections": [
       {
-        "heading": "Cold Open: The Escape Through the Wormhole",
-        "text": "Pokémon Ultra Sun begins with a cryptic prologue: a young girl and an unidentified, floating Pokémon are fleeing white-coated security guards on a futuristic island. Cornered, the Pokémon unleashes a burst of power that tears open a portal and whisks the pair away. The game's title card then appears. This sequence foreshadows the entire plot of Ultra Sun and Ultra Moon, which revolves around the mysterious Ultra Wormhole and the Legendary Pokémon Necrozma, so keep the imagery in mind as you play."
+        "heading": "Your new home",
+        "text": "After the introduction, your adventure begins at your new home on Melemele Island. Speak with Mom and collect your hat and Bag from the coat rack in your room before leaving."
       },
       {
-        "heading": "The Plane Crash on Mahalo Trail",
-        "text": "Three months after Professor Kukui's video call, you and your mother arrive in Alola by plane. The flight is intercepted by Team Skull grunts, forcing an emergency landing on Mahalo Trail on Melemele Island. During the chaos, a tiny Cosmog that was being smuggled by the grunts is knocked loose and tumbles into the grass — it bonds with you instantly. Rescuing this Pokémon, nicknamed Nebby, is the emotional thread of the whole story."
+        "heading": "Choose your partner on Route 1",
+        "text": "Follow Route 1 toward Iki Town. When a Yungoos approaches, three Pokémon drive it away. Kukui offers you Rowlet (Grass/Flying), Litten (Fire) or Popplio (Water). Choose before continuing toward town."
       },
       {
-        "heading": "Getting to Hau'oli and Iki Town",
-        "text": "Follow the trail markers west toward Iki Town, the first settlement on Melemele Island. Along Route 1 you will find wild Alolan Pokémon and your first trainers. Talk to every NPC — Alolans give out useful items and tips freely. From Route 1 you can also reach the beach areas and begin filling your Pokédex early."
+        "heading": "First battle with Hau",
+        "text": "Battle Hau before entering Iki Town. His level 5 partner is Popplio if you picked Rowlet, Rowlet if you picked Litten, or Litten if you picked Popplio. Kukui heals your partner first."
       },
       {
-        "heading": "Choosing Your Starter",
-        "text": "When you reach Iki Town, Professor Kukui and your mother arrange for the three Alolan starters to be delivered to your house: Rowlet (Grass), Litten (Fire), and Popplio (Water). Choose the one that fits your battle style — each evolves into a fully evolved form (Decidueye, Incineroar, or Primarina) with its own signature Z-Crystal later in the game."
+        "heading": "Rescue Nebby on Mahalo Trail",
+        "text": "Hala is away, so climb the steps north through Iki Town toward the Ruins of Conflict. Lillie asks you to help Nebby on the bridge. Defeat the level 4 Spearow, then continue across. Tapu Koko rescues you when the bridge breaks."
       },
       {
-        "heading": "Leaving on the Island Challenge",
-        "text": "Before you depart for the island challenge, make sure Nebby is in your party or PC — the story treats it as a companion throughout. Stock up on Poké Balls and Potions at the local shop, then set out from Iki Town toward Hau'oli City. The Island Challenge trial at Verdant Cavern awaits just north of the city."
-      },
-      {
-        "heading": "Ultra Sun Checklist",
-        "text": "Rescued Nebby on Mahalo Trail; chose starter; met Professor Kukui; reached Iki Town and Hau'oli City. Optional: catch a few early Route 1 Pokémon, talk to locals for items. Next stop: the first trial at Verdant Cavern and Ilima's Totem challenge."
+        "heading": "Return to Iki Town",
+        "text": "Lillie gives you the Sparkling Stone. Nebby stays with Lillie. Escort her back into Iki Town before returning home."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_1",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://www.serebii.net/ultrasunultramoon/",
+      "https://www.youtube.com/watch?v=8-pxJ5JqBqw"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -317,29 +314,37 @@
     "language": "en",
     "order": 10,
     "chapterTitle": "Grand Trial: Kahuna Nanu and the Aether Paradise Incident",
-    "description": "Defeat Kahuna Nanu to finish Ula'ula Island's grand trial, then witness Lusamine use Nebby to tear open an Ultra Wormhole at Aether Paradise.",
+    "description": "Pass Nanu’s grand trial in Malie City, rescue Lillie at Aether Paradise, then depart for Poni Island.",
     "sections": [
       {
         "heading": "Nanu's Grand Trial",
-        "text": "Kahuna Nanu, the Dark-type specialist of Ula'ula Island, holds her Grand Trial at Ula'ula Beach. Her team leans on Dark-type Pokémon and stall tactics designed to drag out unwary parties. This is a mid-40s battle — bring your strongest team, heal fully beforehand, and exploit Fighting- and Fairy-type coverage."
+        "text": "After Po Town, return to Aether House on Route 15. Defeat Gladion and learn that Lillie and Nebby are gone. Follow the group to Malie City for Nanu’s grand trial. He uses Lv. 43 Sableye and Krokorok and Lv. 44 Alolan Persian. Fairy hits Sableye super effectively, and special moves avoid Persian’s Fur Coat defense boost."
       },
       {
         "heading": "The Ula'ula Stamp",
-        "text": "Victory earns Ula'ula Island's grand-trial stamp and its signature Z-Crystal. With three islands' worth of stamps banked, only Poni Island remains — the wildest and most dangerous island, home to the game's final trials."
+        "text": "Win to receive Darkinium Z and the Ula’ula Trial Completion stamp. Pokémon up to Lv. 65 now obey. Sail with Gladion and Hau to Aether Paradise."
       },
       {
-        "heading": "The Aether Paradise Incident",
-        "text": "The story peaks at Aether Paradise: Lusamine reveals her plan to harness Ultra Wormhole energy, and in a shocking turn she uses Nebby — the Cosmog you rescued on Mahalo Trail — to tear open an Ultra Wormhole and steps through it, with Guzma in pursuit. The wormhole seals behind them. This single act unleashes Ultra Wormholes across Alola and sets up the entire Necrozma storyline."
+        "heading": "Faba and the Secret Labs",
+        "text": "From the docks, take the elevator up to 1F and beat Faba’s Lv. 43 Hypno. Take the unlocked elevator down to B2F. Gladion searches Secret Lab A; fight through the hall with Hau and investigate the files in Secret Lab B. Go back up to 1F after searching."
       },
       {
-        "heading": "What Unlocks Next",
-        "text": "With Lusamine gone and wormholes opening everywhere, the island challenge's final island — Poni — becomes the destination. Take the ferry or Mantine Surf route to Seafolk Village and prepare for the game's hardest trials and its most important story beats."
+        "heading": "Reach Lusamine’s mansion",
+        "text": "After Wicke heals your team, face the employees with Hau and win the second fight against Faba and an employee. Continue to the mansion, defeat Guzma outside, then defeat Dulse and their Lv. 47 Poipole inside. Lusamine waits deeper in the mansion with Lv. 47 Clefable, Lilligant, Lopunny, Milotic and Bewear."
+      },
+      {
+        "heading": "Leave for Poni Island",
+        "text": "After you defeat Lusamine, she and Guzma enter Ultra Space and Nebby is found as Cosmoem. Speak with Gladion outside the mansion for a Master Ball. The next day Gladion gives Lillie the Moon Flute and helps the pair of you leave from the docks for Seafolk Village on Poni Island."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_19",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_21",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://www.serebii.net/ultrasunultramoon/",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_21"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -410,33 +415,48 @@
     "language": "en",
     "order": 13,
     "chapterTitle": "The Altar of the Sunne: Solgaleo, Necrozma, and Ultra Necrozma",
-    "description": "Play the Sun Flute at the Altar of the Sunne, evolve Nebby into Solgaleo, survive Necrozma's fusion, and defeat Ultra Necrozma in Ultra Megalopolis.",
+    "description": "Play the flutes, defeat Necrozma in Ultra Megalopolis, collect Mina’s petals and defeat Kahuna Hapu before the Pokémon League.",
     "sections": [
       {
         "heading": "The Flute Ceremony",
-        "text": "At the Altar of the Sunne — Ultra Sun's counterpart to Ultra Moon's Altar of the Moone — you and Lillie play your flutes together (the Sun Flute in this version). A beam of light erupts from the altar, and Nebby is drawn into it, evolving into Solgaleo right before your eyes. This is the game's most spectacular cutscene."
+        "text": "At the Altar of the Sunne, play the Sun Flute beside Lillie, who plays the Moon Flute. Nebby evolves from Cosmoem into Solgaleo."
       },
       {
         "heading": "Necrozma's Fusion",
-        "text": "Before you can react, an Ultra Wormhole tears open above the altar. Lusamine and Guzma tumble out, followed by Necrozma — a floating, light-drinking Legendary. Necrozma immediately attacks Nebby, defeats it, and forcibly fuses with Solgaleo's power, creating Dusk Mane Necrozma (Psychic/Steel). You must fight it; losing doesn't stop it, but winning delays its escape."
+        "text": "Necrozma emerges after Lusamine and Guzma return. It fuses with Solgaleo into Dusk Mane Necrozma (Psychic/Steel). Defeat it at the altar to continue."
       },
       {
         "heading": "The Ride to Ultra Megalopolis",
-        "text": "With Alola's light draining away and Ultra Wormholes opening across the region, the Ultra Recon Squad lends you their own Solgaleo — the opposite of Ultra Moon's Lunala. You ride through the wormhole into Ultra Space, navigating warp holes to reach Ultra Megalopolis, the Recon Squad's homeworld."
+        "text": "The Ultra Recon Squad lends you Lunala for the first Ultra Warp Ride. Collect orange energy orbs, avoid blue obstacles, and enter the white wormhole to Ultra Megalopolis."
       },
       {
         "heading": "Megalo Tower: Ultra Necrozma",
-        "text": "At the top of Megalo Tower in Ultra Megalopolis, Necrozma undergoes Ultra Burst — a transformation that floods it with Z-Power and raises all its stats. This is the game's true final boss: a dragon of pure light with overwhelming power. Defeat it and light returns to Alola."
+        "text": "Climb Megalo Tower and defeat Lv. 60 Ultra Necrozma (Psychic/Dragon). Its aura boosts all five combat stats at the start, so plan around its high Speed and varied attacks. Return to Alola and accept Mina’s trial at Seafolk Village."
       },
       {
-        "heading": "Aftermath: Catching Solgaleo and Necrozma",
-        "text": "After the battle, Necrozma unfuses and vanishes — but it can be found later at Mount Lanakila on the Victory Road. Solgaleo itself can be caught on Mahalo Trail after you defeat the Elite Four, when Gladion reveals Lillie went there. Both are essential for the post-game N-Solarizer fusion system."
+        "heading": "Mina’s Trial: Collect the petals",
+        "text": "In Seafolk Village, defeat Mina’s Lv. 51 Mawile, Granbull and Ribombee to receive the Pink Petal. Fight Ilima in Hau’oli Cemetery for the Orange Petal. In Lush Jungle, defeat Mallow for the Green Petal and receive the Blue Petal from Lana. At Wela Volcano Park, fight Kiawe and Hiker David to collect the Red Petal. Fight Sophocles at Hokulani Observatory for the Yellow Petal. Nanu gives the Purple Petal at Aether House without a battle."
+      },
+      {
+        "heading": "Win the Totem battle",
+        "text": "Return to Mina with all seven petals. She makes a Rainbow Flower that attracts Lv. 55 Totem Ribombee, which can call Lv. 53 Blissey or Lv. 52 Pelipper. Win to earn Fairium Z."
+      },
+      {
+        "heading": "Hapu’s Grand Trial",
+        "text": "Take the boat from Seafolk Village to Exeggutor Island. Hapu uses Lv. 53 Golurk, Gastrodon and Flygon plus Lv. 54 Mudsdale. Win to receive Groundium Z and the Poni stamp. Pokémon up to Lv. 80 obey. Next, return to Tapu Village and head up Mount Lanakila."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_25",
       "https://bulbapedia.bulbagarden.net/wiki/Necrozma_(game)",
-      "https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon"
+      "https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.youtube.com/watch?v=GzRe-i01OME",
+      "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_25",
+      "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+      "https://www.youtube.com/watch?v=XXPhBLEquyo"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -457,17 +477,19 @@
       },
       {
         "heading": "Prepare for their types and team members",
-        "text": "Bring Fire or Fighting coverage for Molayne’s Steel team. Water or Grass can help against Rock, Dark against Ghost and Electric against much of Kahili’s team. Check each opponent’s secondary type before choosing your move."
+        "text": "On your first challenge, each member has four Lv. 56 Pokémon and one Lv. 57 ace holding a Z-Crystal. Molayne uses Klefki, Bisharp, Magnezone, Metagross and Alolan Dugtrio (Steelium Z). Olivia uses Armaldo, Cradily, Gigalith, Probopass and Midnight Form Lycanroc (Rockium Z). Acerola uses Banette, Drifblim, Dhelmise, Froslass and Palossand (Ghostium Z). Kahili uses Braviary, Hawlucha, Baile Style Oricorio, Mandibuzz and Toucannon (Flyinium Z)."
       },
       {
         "heading": "Win the title battle",
-        "text": "After all four wins, take the central path to the Champion’s throne. Hau appears to challenge you for the title. His roster varies with your choice of first partner. Win to become Alola’s first Champion."
+        "text": "After four wins, go through the central door to the throne. Challenge Hau’s Lv. 59 Alolan Raichu and Crabominable, Lv. 58 Tauros and Noivern, plus his two starter-dependent Pokémon. If you chose Rowlet, he uses Lv. 58 Flareon and Lv. 60 Primarina with Waterium Z. If you chose Litten, he uses Vaporeon and Decidueye with Grassium Z. If you chose Popplio, he uses Leafeon and Incineroar with Firium Z. Winning earns the Island Challenge Completion stamp, and Pokémon through Lv. 100 obey."
       }
     ],
     "references": [
       "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
-      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s"
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.serebii.net/ultrasunultramoon/elitefour.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -480,33 +502,37 @@
     "sections": [
       {
         "heading": "Catching Solgaleo",
-        "text": "After defeating the Elite Four, Gladion reveals that Lillie went to Mahalo Trail — the same beach where you rescued Nebby. There you can battle and catch Solgaleo. It is essential for creating Dusk Mane Necrozma with the N-Solarizer later."
+        "text": "After defeating Ilima in Mina’s trial, you can meet Lillie at Mahalo Trail on Melemele for the optional Lv. 60 Solgaleo encounter. You can also go there after the Gladion battle at Mount Lanakila."
       },
       {
         "heading": "Catching Necrozma",
-        "text": "Necrozma hides in a cave near Mount Lanakila on the Victory Road — look for an ice-covered rock with a hole leading into a chamber where Necrozma waits. Catching it lets you fuse it with Solgaleo via the N-Solarizer (gifted by Professor Colress) to create Ultra Sun's signature form, Dusk Mane Necrozma (Psychic/Steel). Ultra Moon players get Dawn Wings Necrozma (Psychic/Ghost) with Lunala instead."
+        "text": "Find Lv. 65 Necrozma in the open crater on Mount Lanakila on your way to the League. After catching it, Colress gives the N-Solarizer and N-Lunarizer for fusion with Solgaleo or Lunala."
       },
       {
         "heading": "The Guardians of Alola",
-        "text": "Four optional guardian quests await at the Ruins of Alola: Ruins of Conflict (Team Skull's remnants), Ruins of Abundance (a Totem rematch where you place a Z-Crystal for future challengers), Ruins of Life (the Ultra Wormhole/Necrozma thread), and Ruins of Hope (the Ultra Beast connection). Each rewards rare items and completes the Alola guardian storyline."
+        "text": "The four guardians wait at their ruins after the League: Tapu Koko at Ruins of Conflict on Melemele, Tapu Lele at Ruins of Life on Akala, Tapu Bulu at Ruins of Abundance on Ula’ula and Tapu Fini at Ruins of Hope on Poni. Each is Lv. 60."
       },
       {
         "heading": "Ultra Wormholes and Ultra Beasts",
-        "text": "With the story resolved, Ultra Wormholes open freely across Alola — fixed wormholes at the Seafolk Village Precinct plus rotating spawns. Entering them drops you into Ultra Space, where you ride Solgaleo through warp holes to hunt Ultra Beasts. Ultra Sun's exclusive UBs include Buzzwole, Kartana, and Blacephalon; common UBs include Nihilego, Poipole/Naganadel, Xurkitree, and Guzzlord."
+        "text": "Start Ultra Warp Ride from the altar on Poni Island to seek Ultra Beasts and other encounters. Ultra Sun has Buzzwole and Kartana in Ultra Space. Catch Blacephalon separately in Poni Grove after the League. Return to Ultra Megalopolis for the gift Poipole."
       },
       {
-        "heading": "Rotom Forms at the Altar",
-        "text": "The Altar of the Sunne gains new functionality post-game: operating its dial lets you reconfigure Rotom into its appliance forms (Heat, Wash, Frost, Fan, Mow). This is the only way to obtain all Rotom forms in Ultra Sun and Ultra Moon."
+        "heading": "Zygarde in Ultra Sun",
+        "text": "After the League, catch 50% Forme Zygarde at Resolution Cave. Return to the Route 16 trailer and battle Dexio for a 10% Forme and the Zygarde Cube with 40 Cells."
       },
       {
         "heading": "The Battle Tree",
-        "text": "At the end of Poni Gauntlet, the Battle Tree offers facilities including Battle Factory, Battle Arcade, Battle Maison, Battle Palace, and Battle Tower. Winning streaks earn BP for exclusive items — including the event Mega Stones. Defeat Red or Blue at the entrance to unlock the facilities, and reach a 20-win streak in Singles or Multi to earn the Kantonian Mega Stones."
+        "text": "Reach the Battle Tree through Poni Gauntlet and defeat either Red or Blue at the entrance. Inside, challenge Singles, Doubles or Multi to earn BP for items."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_29",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_32",
-      "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://www.youtube.com/watch?v=eU366jDTdkk",
+      "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Ultra_Sun_and_Ultra_Moon"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -519,7 +545,7 @@
     "sections": [
       {
         "heading": "Episode RR: Team Rainbow Rocket",
-        "text": "After becoming Champion and completing the Ultra Beast sidequest, Sophocles alerts you that Team Rainbow Rocket has taken over Festival Plaza and Aether Paradise. This post-game episode pits you against grunt battles, then a multi-battle against Faba, and finally the assembled forces of Team Rocket's leaders from previous games — Archie, Maxie, Cyrus, Lysandre, and Ghetsis — summoned from alternate worlds."
+        "text": "After becoming Champion, complete the Blacephalon assignment in Poni Grove. Return home, where Sophocles starts the Festival Plaza incident. Follow the episode to Aether Paradise, face the summoned leaders and reach Giovanni to conclude Episode RR."
       },
       {
         "heading": "The Eevee Trainers",
@@ -531,15 +557,15 @@
       },
       {
         "heading": "Poké Ride and Mantine Surf Recap",
-        "text": "The Ride Pager replaces HMs: Tauros Charge for speed and rock-smashing, Stoutland Search for hidden items, Lapras Paddle for surfing and fishing, Charizard Glide for aerial gaps, Sharpedo Jet for water-block destruction, and Ride Sharpedo for fast sea travel. Mantine Surf is the wave-riding minigame unlocked after Hala's grand trial — four courses of increasing difficulty between island beaches."
+        "text": "Use Tauros Charge to smash ground rocks, Stoutland Search to find hidden items, Lapras Paddle to cross water, Charizard Glide to fly to registered destinations, Mudsdale Gallop on rocky terrain, Sharpedo Jet to smash rocks in water, and Machamp Shove to push heavy blocks. Mantine Surf connects the island beaches and awards BP."
       },
       {
         "heading": "Ultra Sun Version Exclusives",
-        "text": "Ultra Sun-exclusive content includes: Solgaleo (vs Lunala), Dusk Mane Necrozma (vs Dawn Wings), the Altar of the Sunne, Lake of the Sunne, UB Blacephalon, Buzzwole, and Kartana, Totem-sized sticker rewards, and the Sun Flute. The opposite versions' exclusives require trading or a second playthrough."
+        "text": "Ultra Sun’s version-specific encounters include Solgaleo, Blacephalon, Buzzwole and Kartana. For Ultra Warp Ride, the Poni Island altar is the departure point."
       },
       {
         "heading": "Post-Game Checklist",
-        "text": "Ultra Sun completion checklist: all 7 stamps, Elite Four + Champion, Solgaleo + Necrozma caught, Dusk Mane Necrozma created, all Ultra Wormholes explored, version-exclusive UBs hunted (Buzzwole, Kartana, Blacephalon), Battle Tree streaks, Episode RR cleared, Eevee trainers defeated for Eevium Z, Rotom forms collected."
+        "text": "Check that the Poni Grove assignment and Episode RR are complete. Then return for missed Tapu, Zygarde and the Eevium Z challenge as desired."
       }
     ],
     "references": [

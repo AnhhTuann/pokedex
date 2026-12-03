@@ -3,38 +3,35 @@
     "gameVersion": "ultra-sun",
     "language": "vi",
     "order": 1,
-    "chapterTitle": "Đến Alola và giải cứu Cosmog",
-    "description": "Ultra Sun mở đầu bằng màn tiền truyện bí ẩn về siêu không gian, rồi vụ rơi máy bay trên Mahalo Trail. Cứu Cosmog (Nebby), đến Hau'oli và chọn hệ khởi đầu.",
+    "chapterTitle": "Đến Melemele và chọn Pokémon khởi đầu",
+    "description": "Rời nhà mới trên Route 1, chọn Pokémon khởi đầu Alola, đấu với Hau và giúp Lillie cứu Nebby trên Mahalo Trail.",
     "sections": [
       {
-        "heading": "Mở đầu: Trốn thoát qua siêu không gian",
-        "text": "Pokémon Ultra Sun bắt đầu bằng một đoạn tiền truyện khó hiểu: một cô gái trẻ và một Pokémon lơ lửng không rõ lai lịch đang chạy trốn đội vệ sĩ áo trắng trên một hòn đảo tương lai. Bị dồn vào chân tường, Pokémon đó phát ra luồng sức mạnh xé toạc một cánh cổng không gian và đưa cả hai biến mất. Ngay sau đó là logo game hiện lên. Đoạn này báo trước toàn bộ cốt truyện Ultra Sun và Ultra Moon xoay quanh Siêu Không Gian thần bí và Legendary Pokémon Necrozma, nên hãy ghi nhớ hình ảnh này khi chơi."
+        "heading": "Nhà mới trên Melemele",
+        "text": "Sau phần giới thiệu, bạn bắt đầu ở nhà mới trên đảo Melemele. Nói chuyện với mẹ rồi lấy mũ và túi đồ trên giá treo trong phòng trước khi ra ngoài."
       },
       {
-        "heading": "Vụ rơi máy bay trên Mahalo Trail",
-        "text": "Ba tháng sau cuộc gọi video của Giáo sư Kukui, bạn và mẹ đến Alola bằng máy bay. Chuyến bay bị bọn đảng Team Skull chặn đứng, buộc phải hạ cánh khẩn cấp trên Mahalo Trail thuộc đảo Melemele. Giữa lúc hỗn loạn, một Cosmog tí hon đang bị bọn đảng buôn lậu làm rơi ra và lăn xuống bụi cỏ — nó lập tức gắn bó với bạn. Cứu Pokémon này, biệt danh Nebby, là sợi chỉ đỏ cảm xúc xuyên suốt toàn bộ câu chuyện."
+        "heading": "Chọn bạn đồng hành trên Route 1",
+        "text": "Theo Route 1 về phía Iki Town. Khi một Yungoos tiến lại gần, ba Pokémon xuất hiện và đuổi nó đi. Kukui cho bạn chọn Rowlet (Cỏ/Bay), Litten (Lửa) hoặc Popplio (Nước) trước khi đi tiếp đến thị trấn."
       },
       {
-        "heading": "Đến Hau'oli và Iki Town",
-        "text": "Đi theo biển chỉ dẫn về phía tây đến Iki Town, khu định cư đầu tiên của đảo Melemele. Dọc Route 1 bạn sẽ gặp Pokémon hoang dã vùng Alola và những trainer đầu tiên. Hãy nói chuyện với mọi NPC — người dân Alola rất nhiệt tình và thường tặng vật phẩm hoặc gợi ý hữu ích. Từ Route 1 bạn cũng có thể ra bãi biển và bắt đầu hoàn thiện Pokédex sớm."
+        "heading": "Trận đầu tiên với Hau",
+        "text": "Đấu với Hau trước khi vào Iki Town. Pokémon cấp 5 của Hau là Popplio nếu bạn chọn Rowlet, Rowlet nếu bạn chọn Litten, hoặc Litten nếu bạn chọn Popplio. Kukui hồi phục Pokémon của bạn trước trận."
       },
       {
-        "heading": "Chọn Pokémon khởi đầu",
-        "text": "Khi đến Iki Town, Giáo sư Kukui và mẹ bạn sắp xếp ba Pokémon khởi đầu vùng Alola được giao đến nhà: Rowlet (Hệ Cỏ), Litten (Hệ Lửa) và Popplio (Hệ Nước). Hãy chọn con hợp với lối đánh của bạn — mỗi con sẽ tiến hóa thành dạng hoàn chỉnh (Decidueye, Incineroar hoặc Primarina) và có Z-Crystal riêng về sau."
+        "heading": "Cứu Nebby trên Mahalo Trail",
+        "text": "Hala đang đi vắng, nên hãy lên cầu thang ở phía bắc Iki Town để đến gần Ruins of Conflict. Lillie nhờ bạn giúp Nebby trên cầu. Đánh bại Spearow cấp 4 rồi đi tiếp qua cầu. Khi cầu gãy, Tapu Koko cứu bạn."
       },
       {
-        "heading": "Lên đường làm thử thách đảo",
-        "text": "Trước khi lên đường làm thử thách đảo, hãy chắc chắn Nebby đang ở trong đội hình hoặc PC — cốt truyện coi nó là người đồng hành suốt hành trình. Mua đầy đủ Poké Ball và Potion ở cửa hàng địa phương, rồi xuất phát từ Iki Town về phía Hau'oli City. Thử thách ở Verdant Cavern đang chờ ngay phía bắc thành phố."
-      },
-      {
-        "heading": "Checklist Ultra Sun",
-        "text": "Đã cứu Nebby trên Mahalo Trail; đã chọn Pokémon khởi đầu; đã gặp Giáo sư Kukui; đã đến Iki Town và Hau'oli City. Tùy chọn: bắt vài Pokémon đầu Route 1, nói chuyện với dân địa phương để nhận vật phẩm. Điểm đến tiếp theo: thử thách đầu tiên tại Verdant Cavern và trận Totem của Ilima."
+        "heading": "Quay về Iki Town",
+        "text": "Lillie trao cho bạn Sparkling Stone. Nebby ở lại với Lillie. Hộ tống cô về Iki Town trước khi về nhà."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_1",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://www.serebii.net/ultrasunultramoon/",
+      "https://www.youtube.com/watch?v=8-pxJ5JqBqw"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -317,29 +314,37 @@
     "language": "vi",
     "order": 10,
     "chapterTitle": "Đại thử thách: Kahuna Nanu và sự cố Aether Paradise",
-    "description": "Đánh bại Kahuna Nanu để hoàn thành đại thử thách đảo Ula'ula, rồi chứng kiến Lusamine dùng Nebby xé toạc Siêu Không Gian tại Aether Paradise.",
+    "description": "Vượt thử thách của Nanu tại Malie City, giải cứu Lillie ở Aether Paradise rồi lên đường tới đảo Poni.",
     "sections": [
       {
         "heading": "Đại thử thách của Nanu",
-        "text": "Kahuna Nanu, chuyên gia hệ Bóng tối của đảo Ula'ula, tổ chức đại thử thách tại Ula'ula Beach. Đội hình của bà nghiêng về Pokémon hệ Bóng và chiến thuật kéo dài trận đấu nhằm hãm hại đội hình thiếu chuẩn bị. Đây là trận khoảng giữa level 40 — hãy mang đội mạnh nhất, hồi đầy máu trước và khai thác chiêu hệ Đấu và Tiên."
+        "text": "Sau Po Town, trở lại Aether House ở Route 15. Thắng Gladion và nghe tin Lillie cùng Nebby đã biến mất. Theo cả nhóm tới Malie City để đấu thử thách của Nanu. Ông dùng Sableye và Krokorok cấp 43 cùng Persian dạng Alola cấp 44. Đòn Tiên hiệu quả trước Sableye, còn đòn đặc biệt tránh được lợi thế Phòng thủ do Fur Coat của Persian."
       },
       {
         "heading": "Tem Ula'ula",
-        "text": "Chiến thắng mang về tem đảo Ula'ula và Z-Crystal đặc trưng của nó. Với tem của ba đảo đã có, chỉ còn đảo Poni — đảo hoang dã và nguy hiểm nhất, nơi chứa các thử thách cuối cùng của game."
+        "text": "Thắng trận để nhận Darkinium Z và dấu Ula’ula Trial Completion. Pokémon đến cấp 65 sẽ nghe lời. Đi tàu cùng Gladion và Hau tới Aether Paradise."
       },
       {
-        "heading": "Sự cố tại Aether Paradise",
-        "text": "Cốt truyện lên đến cao trào tại Aether Paradise: Lusamine tiết lộ kế hoạch khai thác năng lượng Siêu Không Gian, và trong bước ngoặt gây sốc bà dùng Nebby — Cosmog bạn đã cứu trên Mahalo Trail — để xé toạc một Siêu Không Gian và bước qua, với Guzma truy đuổi phía sau. Cánh cổng khép lại sau lưng họ. Hành động này thả Siêu Không Gian tràn ngập Alola và dựng nên toàn bộ cốt truyện Necrozma."
+        "heading": "Faba và Secret Labs",
+        "text": "Từ bến tàu, lên 1F bằng thang máy rồi thắng Hypno cấp 43 của Faba. Dùng thang máy vừa mở để xuống B2F. Gladion tìm ở Secret Lab A. Hãy cùng Hau vượt qua hành lang và kiểm tra hồ sơ trong Secret Lab B. Xong thì quay lên 1F."
       },
       {
-        "heading": "Những gì mở ra tiếp theo",
-        "text": "Với Lusamine biến mất và siêu không gian mở khắp nơi, đảo thử thách cuối cùng — Poni — trở thành điểm đến. Đi phà hoặc lướt Mantine đến Seafolk Village và chuẩn bị cho các thử thách khó nhất cùng những beat cốt truyện quan trọng nhất của game."
+        "heading": "Tới dinh thự Lusamine",
+        "text": "Sau khi Wicke hồi phục đội, cùng Hau thắng các nhân viên rồi đấu Faba lần hai cùng một nhân viên. Tới dinh thự, hạ Guzma bên ngoài rồi vào trong đánh bại Poipole cấp 47 của Dulse. Lusamine chờ sâu trong dinh thự với Clefable, Lilligant, Lopunny, Milotic và Bewear cấp 47."
+      },
+      {
+        "heading": "Đi đảo Poni",
+        "text": "Sau khi bạn thắng Lusamine, bà cùng Guzma vào Ultra Space còn Nebby đã thành Cosmoem. Gặp Gladion ngoài dinh thự để nhận Master Ball. Sáng hôm sau, Gladion trao Moon Flute cho Lillie và giúp hai bạn rời bến tàu để tới Seafolk Village trên đảo Poni."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_19",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_21",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://www.serebii.net/ultrasunultramoon/",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_21"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -410,33 +415,48 @@
     "language": "vi",
     "order": 13,
     "chapterTitle": "Altar of the Sunne: Solgaleo, Necrozma và Ultra Necrozma",
-    "description": "Thổi Sun Flute tại Altar of the Sunne, tiến hóa Nebby thành Solgaleo, sống sót qua hợp thể Necrozma, và đánh bại Ultra Necrozma trong Ultra Megalopolis.",
+    "description": "Thổi sáo, đánh bại Necrozma ở Ultra Megalopolis, thu cánh hoa của Mina và thắng Kahuna Hapu trước Pokémon League.",
     "sections": [
       {
         "heading": "Nghi lễ thổi sáo",
-        "text": "Tại Altar of the Sunne — tương đương Altar of the Moone của Ultra Moon — bạn và Lillie cùng thổi sáo (Sun Flute trong phiên bản này). Một chùm sáng bắn ra từ tế đàn, và Nebby bị hút vào, tiến hóa thành Solgaleo ngay trước mắt hai người. Đây là cảnh cutscene hoành tráng nhất game."
+        "text": "Tại Altar of the Sunne, thổi Sun Flute cùng Lillie, người thổi Moon Flute. Nebby tiến hóa từ Cosmoem thành Solgaleo."
       },
       {
         "heading": "Hợp thể Necrozma",
-        "text": "Chưa kịp phản ứng, một Siêu Không Gian xé toạc trên tế đàn. Lusamine và Guzma rơi ra, tiếp theo là Necrozma — Legendary lơ lửng hút ánh sáng. Necrozma lập tức tấn công Nebby, đánh bại nó, và cưỡng ép hợp thể với sức mạnh Solgaleo, tạo ra Dusk Mane Necrozma (Hệ Siêu/Linh). Bạn phải chiến đấu với nó; thua không ngăn được nó, nhưng thắng sẽ trì hoãn nó trốn thoát."
+        "text": "Necrozma xuất hiện sau khi Lusamine và Guzma trở về. Nó hợp thể với Solgaleo thành Dusk Mane Necrozma (hệ Siêu linh/Thép). Đánh bại nó tại tế đàn để đi tiếp."
       },
       {
         "heading": "Chuyến đi đến Ultra Megalopolis",
-        "text": "Ánh sáng Alola cạn dần và Siêu Không Gian mở khắp nơi, Ultra Recon Squad cho bạn mượn Solgaleo của họ — đối lập với Lunala của Ultra Moon. Bạn cưỡi xuyên cánh cổng vào Siêu Không Gian, điều hướng các cổng xoáy để đến Ultra Megalopolis, quê hương của đội trinh sát."
+        "text": "Ultra Recon Squad cho bạn mượn Lunala làm Pokémon cưỡi trong chuyến Ultra Warp Ride đầu tiên. Nhặt quả cầu năng lượng cam, tránh chướng ngại màu xanh và vào cổng trắng dẫn tới Ultra Megalopolis."
       },
       {
         "heading": "Megalo Tower: Ultra Necrozma",
-        "text": "Trên đỉnh Megalo Tower ở Ultra Megalopolis, Necrozma trải qua Ultra Burst — biến hình được bơm đầy Z-Power và tăng toàn bộ chỉ số. Đây là trùm cuối thật sự của game: một con rồng ánh sáng thuần túy với sức mạnh áp đảo. Đánh bại nó và ánh sáng sẽ trở lại Alola."
+        "text": "Leo lên Megalo Tower và thắng Ultra Necrozma cấp 60 (hệ Siêu linh/Rồng). Hào quang tăng cả năm chỉ số chiến đấu khi vào trận, nên chuẩn bị đối phó Tốc độ cao và nhiều loại chiêu. Quay về Alola và nhận thử thách của Mina ở Seafolk Village."
       },
       {
-        "heading": "Hệ quả: Bắt Solgaleo và Necrozma",
-        "text": "Sau trận chiến, Necrozma tách hợp thể và biến mất — nhưng có thể tìm thấy nó sau tại Mount Lanakila trên Victory Road. Solgaleo có thể bắt ở Mahalo Trail sau khi đánh bại Elite Four, khi Gladion tiết lộ Lillie đã đến đó. Cả hai đều cần thiết cho hệ thống hợp thể N-Solarizer hậu game."
+        "heading": "Thử thách Mina: Thu thập cánh hoa",
+        "text": "Ở Seafolk Village, đánh bại Mawile, Granbull và Ribombee cấp 51 của Mina để nhận Pink Petal. Đấu Ilima ở Hau’oli Cemetery để lấy Orange Petal. Tại Lush Jungle, thắng Mallow để lấy Green Petal rồi nhận Blue Petal từ Lana. Tới Wela Volcano Park đấu với Kiawe và Hiker David để nhận Red Petal. Đấu Sophocles tại Hokulani Observatory để lấy Yellow Petal. Nanu trao Purple Petal tại Aether House mà không cần đấu."
+      },
+      {
+        "heading": "Thắng trận Totem",
+        "text": "Mang đủ bảy cánh hoa về cho Mina. Cô kết thành Rainbow Flower để dụ Totem Ribombee cấp 55, có thể gọi Blissey cấp 53 hoặc Pelipper cấp 52 hỗ trợ. Thắng trận để nhận Fairium Z."
+      },
+      {
+        "heading": "Grand Trial của Hapu",
+        "text": "Đi thuyền từ Seafolk Village đến Exeggutor Island. Đội Hapu có Golurk, Gastrodon và Flygon cấp 53 cùng Mudsdale cấp 54. Thắng trận để nhận Groundium Z và dấu Poni. Pokémon đến cấp 80 sẽ nghe lời. Sau đó, về Tapu Village và lên Mount Lanakila."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_25",
       "https://bulbapedia.bulbagarden.net/wiki/Necrozma_(game)",
-      "https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon"
+      "https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.youtube.com/watch?v=GzRe-i01OME",
+      "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_25",
+      "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+      "https://www.youtube.com/watch?v=XXPhBLEquyo"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -457,17 +477,19 @@
       },
       {
         "heading": "Chuẩn bị theo hệ và Pokémon cụ thể",
-        "text": "Chuẩn bị chiêu Lửa hoặc Giác đấu cho đội của Molayne. Chiêu Nước hoặc Cỏ có thể giúp trước đội hệ Đá. Chuẩn bị chiêu Bóng tối cho Pokémon hệ Ma và chiêu Điện cho phần lớn đội của Kahili. Kiểm tra hệ phụ khi chọn chiêu."
+        "text": "Lượt đầu, mỗi thành viên dùng bốn Pokémon cấp 56 và một Pokémon chủ lực cấp 57 cầm Z-Crystal. Molayne dùng Klefki, Bisharp, Magnezone, Metagross và Dugtrio dạng Alola (Steelium Z). Olivia dùng Armaldo, Cradily, Gigalith, Probopass và Lycanroc dạng Midnight (Rockium Z). Acerola dùng Banette, Drifblim, Dhelmise, Froslass và Palossand (Ghostium Z). Kahili dùng Braviary, Hawlucha, Oricorio dạng Baile, Mandibuzz và Toucannon (Flyinium Z)."
       },
       {
         "heading": "Trận tranh danh hiệu",
-        "text": "Thắng cả bốn người rồi đi qua lối giữa sảnh đến ghế vô địch. Hau xuất hiện để tranh danh hiệu. Đội của Hau thay đổi theo Pokémon khởi đầu bạn chọn. Thắng trận để trở thành Nhà vô địch Alola đầu tiên."
+        "text": "Sau bốn trận thắng, đi qua cửa giữa đến ngai. Đấu với Raichu dạng Alola và Crabominable cấp 59, Tauros và Noivern cấp 58, cùng hai Pokémon tùy theo bạn đồng hành ban đầu. Nếu bạn chọn Rowlet, Hau dùng Flareon cấp 58 và Primarina cấp 60 cầm Waterium Z. Nếu chọn Litten, Hau dùng Vaporeon và Decidueye cầm Grassium Z. Nếu chọn Popplio, Hau dùng Leafeon và Incineroar cầm Firium Z. Thắng trận để nhận dấu Island Challenge Completion. Pokémon đến cấp 100 sẽ nghe lời."
       }
     ],
     "references": [
       "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
-      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s"
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.serebii.net/ultrasunultramoon/elitefour.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -480,33 +502,37 @@
     "sections": [
       {
         "heading": "Bắt Solgaleo",
-        "text": "Sau khi đánh bại Elite Four, Gladion tiết lộ Lillie đã đến Mahalo Trail — cùng bãi biển nơi bạn cứu Nebby. Tại đó bạn có thể chiến đấu và bắt Solgaleo. Nó cần thiết để tạo Dusk Mane Necrozma bằng N-Solarizer về sau."
+        "text": "Sau khi thắng Ilima trong thử thách của Mina, bạn có thể gặp Lillie ở Mahalo Trail trên Melemele để bắt Solgaleo cấp 60. Bạn cũng có thể tới đó sau khi đấu Gladion ở Mount Lanakila."
       },
       {
         "heading": "Bắt Necrozma",
-        "text": "Necrozma ẩn trong hang động gần Mount Lanakila trên Victory Road — tìm tảng đá phủ băng có lỗ dẫn vào buồng nơi Necrozma chờ. Bắt được nó cho phép hợp thể với Solgaleo qua N-Solarizer (Giáo sư Colress tặng) để tạo dạng đặc trưng của Ultra Sun: Dusk Mane Necrozma (Hệ Siêu/Linh). Ultra Moon dùng Dawn Wings Necrozma (Hệ Siêu/Ma) với Lunala."
+        "text": "Tìm Necrozma cấp 65 trong miệng hố lộ thiên ở Mount Lanakila trên đường tới League. Sau khi bắt nó, Colress trao N-Solarizer và N-Lunarizer để hợp thể với Solgaleo hoặc Lunala."
       },
       {
         "heading": "Guardians of Alola",
-        "text": "Bốn nhiệm vụ thần hộ vệ tùy chọn chờ tại Ruins of Alola: Ruins of Conflict (tàn dư Team Skull), Ruins of Abundance (tái đấu Totem nơi bạn đặt Z-Crystal cho người thử sau), Ruins of Life (mạch Siêu Không Gian/Necrozma) và Ruins of Hope (liên hệ Ultra Beast). Mỗi nhiệm vụ thưởng vật phẩm hiếm và hoàn thiện cốt truyện thần hộ vệ Alola."
+        "text": "Bốn vị thần chờ tại các đền sau League: Tapu Koko ở Ruins of Conflict trên Melemele, Tapu Lele ở Ruins of Life trên Akala, Tapu Bulu ở Ruins of Abundance trên Ula’ula và Tapu Fini ở Ruins of Hope trên Poni. Cả bốn đều ở cấp 60."
       },
       {
         "heading": "Siêu Không Gian và Ultra Beast",
-        "text": "Khi cốt truyện kết thúc, Siêu Không Gian mở tự do khắp Alola — cổng cố định tại Precinct Seafolk Village cùng các điểm xuất hiện xoay vòng. Đi vào sẽ đưa bạn đến Ultra Space, nơi cưỡi Solgaleo qua các cổng xoáy để săn Ultra Beast. Ultra Beast độc quyền Ultra Sun gồm Buzzwole, Kartana và Blacephalon; UB chung gồm Nihilego, Poipole/Naganadel, Xurkitree và Guzzlord."
+        "text": "Bắt đầu Ultra Warp Ride tại tế đàn trên Poni để tìm Ultra Beast và các điểm gặp khác. Ultra Sun có Buzzwole và Kartana ở Ultra Space. Bắt Blacephalon riêng ở Poni Grove sau League. Trở lại Ultra Megalopolis để nhận Poipole."
       },
       {
-        "heading": "Dạng Rotom tại tế đàn",
-        "text": "Altar of the Sunne có thêm chức năng hậu game: thao tác núm xoay cho phép cấu hình lại Rotom thành các dạng thiết bị (Heat, Wash, Frost, Fan, Mow). Đây là cách duy nhất để có đủ mọi dạng Rotom trong Ultra Sun và Ultra Moon."
+        "heading": "Zygarde trong Ultra Sun",
+        "text": "Sau League, bắt Zygarde dạng 50% tại Resolution Cave. Trở lại xe trên Route 16 và đấu Dexio để nhận dạng 10% cùng Zygarde Cube có 40 Cell."
       },
       {
         "heading": "Battle Tree",
-        "text": "Ở cuối Poni Gauntlet, Battle Tree gồm các cơ sở như Battle Factory, Battle Arcade, Battle Maison, Battle Palace và Battle Tower. Chuỗi thắng liên tiếp đổi lấy BP để mua vật phẩm độc quyền — gồm cả các Mega Stone từng chỉ có qua sự kiện. Đánh bại Red hoặc Blue ở lối vào để mở các cơ sở, và đạt chuỗi 20 trận ở chế độ đơn hoặc đôi để nhận bộ Mega Stone Kanto."
+        "text": "Đi qua Poni Gauntlet tới Battle Tree và thắng Red hoặc Blue ở lối vào. Bên trong, thử Singles, Doubles hoặc Multi để kiếm BP đổi vật phẩm."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_29",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_32",
-      "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://www.youtube.com/watch?v=eU366jDTdkk",
+      "https://www.serebii.net/ultrasunultramoon/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pokémon_in_Pokémon_Ultra_Sun_and_Ultra_Moon"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -519,7 +545,7 @@
     "sections": [
       {
         "heading": "Episode RR: Team Rainbow Rocket",
-        "text": "Sau khi đăng quang Champion và hoàn thành nhiệm vụ Ultra Beast, Sophocles báo cho bạn biết Team Rainbow Rocket đã chiếm Festival Plaza và Aether Paradise. Tập hậu game này gồm các trận grunt, rồi trận đôi với Faba, và cuối cùng là lực lượng hợp nhất của các thủ lĩnh Team Rocket từ các game trước — Archie, Maxie, Cyrus, Lysandre và Ghetsis — được triệu hồi từ các thế giới song song."
+        "text": "Sau khi vô địch, hoàn thành nhiệm vụ Blacephalon tại Poni Grove. Về nhà để Sophocles mở sự kiện Festival Plaza. Theo nhiệm vụ đến Aether Paradise, đấu các thủ lĩnh được triệu hồi rồi gặp Giovanni để kết thúc Episode RR."
       },
       {
         "heading": "Thử thách tám trainer Eevee",
@@ -531,15 +557,15 @@
       },
       {
         "heading": "Tóm tắt Poké Ride và Mantine Surf",
-        "text": "Ride Pager thay thế HM: Tauros Charge để chạy nhanh và phá đá, Stoutland Search tìm vật phẩm ẩn, Lapras Paddle lướt sóng và câu cá, Charizard Glide vượt khe hở trên không, Sharpedo Jet phá khối nước, và Ride Sharpedo đi biển nhanh. Mantine Surf là minigame lướt sóng mở sau đại thử thách của Hala — bốn sân độ khó tăng dần giữa các bãi biển đảo."
+        "text": "Dùng Tauros Charge phá đá trên cạn, Stoutland Search tìm vật phẩm ẩn, Lapras Paddle vượt mặt nước, Charizard Glide bay đến địa điểm đã đăng ký, Mudsdale Gallop qua địa hình đá, Sharpedo Jet phá đá dưới nước và Machamp Shove đẩy khối đá nặng. Mantine Surf nối các bãi biển giữa đảo và thưởng BP."
       },
       {
         "heading": "Nội dung độc quyền Ultra Sun",
-        "text": "Nội dung độc quyền Ultra Sun gồm: Solgaleo (đối lập Lunala), Dusk Mane Necrozma (đối lập Dawn Wings), Altar of the Sunne, Lake of the Sunne, UB Blacephalon, Buzzwole và Kartana, các phần thưởng Totem cỡ lớn, và Sun Flute. Nội dung độc quyền của phiên bản kia cần trao đổi hoặc chơi lại."
+        "text": "Các điểm gặp riêng của Ultra Sun gồm Solgaleo, Blacephalon, Buzzwole và Kartana. Tế đàn trên Poni là nơi xuất phát Ultra Warp Ride."
       },
       {
         "heading": "Checklist hậu game",
-        "text": "Checklist hoàn thành Ultra Sun: đủ tem đảo, Elite Four + Champion, đã bắt Solgaleo + Necrozma, đã tạo Dusk Mane Necrozma, đã khám phá mọi Siêu Không Gian, săn UB độc quyền (Buzzwole, Kartana, Blacephalon), chuỗi Battle Tree, đã qua Episode RR, đánh bại tám trainer Eevee để nhận Eevium Z, đã thu thập các dạng Rotom."
+        "text": "Kiểm đã hoàn thành nhiệm vụ Poni Grove và Episode RR. Sau đó có thể quay lại tìm Tapu còn thiếu, Zygarde và thử thách Eevium Z."
       }
     ],
     "references": [

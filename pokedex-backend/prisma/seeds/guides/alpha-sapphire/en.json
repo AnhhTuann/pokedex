@@ -159,7 +159,7 @@
     "gameVersion": "alpha-sapphire",
     "language": "en",
     "order": 5,
-    "chapterTitle": "Crushing Maxie at Mt. Chimney & Flannery's Heat Badge",
+    "chapterTitle": "Defeating Archie at Mt. Chimney and earning the Heat Badge",
     "description": "Cross Routes 111-114 to rescue Professor Cozmo from Team Aqua, climb Mt. Chimney to defeat leader Archie, and earn the Heat Badge from Flannery in Lavaridge.",
     "sections": [
       {
@@ -196,7 +196,7 @@
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/07-mt-chimney-jagged-pass-lavaridge-flannery/",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_7"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "alpha-sapphire",
@@ -280,7 +280,7 @@
     "gameVersion": "alpha-sapphire",
     "language": "en",
     "order": 8,
-    "chapterTitle": "Storming Lilycove Magma Hideout & Tate & Liza's Mind Badge",
+    "chapterTitle": "The Lilycove Aqua Hideout and Mossdeep Mind Badge",
     "description": "Climb Mt. Pyre for the orbs, chase the stolen submarine to Lilycove, storm the Team Aqua Hideout for the Master Ball, then reach Mossdeep and beat Tate & Liza for the Mind Badge and HM07 Dive.",
     "sections": [
       {
@@ -289,11 +289,11 @@
       },
       {
         "heading": "The summit orb battle",
-        "text": "At the summit, defeat the grunts; the Team Aqua leader takes one orb and leaves while admin Matt stays behind to fight with a strong Sharpedo in Alpha Sapphire. Afterwards the elders give you the other orb — you end up keeping both orbs needed for Kyogre's Primal Reversion."
+        "text": "At the summit, Archie takes the Blue Orb and leaves for Slateport. Defeat Matt’s Lv. 38 Sharpedo and take the Red Orb from the couple guarding the orbs. Bring it with you to the Cave of Origin later."
       },
       {
         "heading": "Lilycove City - rival battle and Altarianite",
-        "text": "Fly to Slateport where two Team Aqua grunts steal the submarine at the harbor — Captain Stern ferries you to Lilycove City. On the stairs north of the Pokémon Center, your rival battles you with their strongest team yet (levels 37-39). Winning opens the north half of town: the department store and Move Deleter. In the house east of the Pokémon Center, show an Altaria to the man for Altarianite."
+        "text": "Return to Slateport Harbor and speak to Captain Stern during the interview. Follow him inside, defeat the two Aqua Grunts and see Team Aqua escape with the submarine. Go to Lilycove, battle your rival near the department store, then reach the hideout from the beach. You can show an Altaria to the man in the house east of the Pokémon Center for Altarianite."
       },
       {
         "heading": "The Team Aqua Hideout",
@@ -315,9 +315,13 @@
     "references": [
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/10-mt-pyre-slateport-harbor-lilycove-city/",
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/11-lilycove-hideout-mossdeep-city-tate-and-liza/",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_14"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_14",
+      "https://www.youtube.com/watch?v=A_KX4f2py7E",
+      "https://www.serebii.net/omegarubyalphasapphire/aquamagma.shtml",
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Colored_orbs"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "alpha-sapphire",
@@ -332,15 +336,15 @@
       },
       {
         "heading": "The final battle with Archie",
-        "text": "The last room of Seafloor Cavern holds the battle against Team Aqua's leader Archie — a team of Mightyena, Muk, Crobat, and Sharpedo. This is his final story confrontation. Afterwards Kyogre awakens, covering Hoenn in heavy rain."
+        "text": "Fight Archie in the deepest chamber. He uses Mightyena, Muk, Crobat and Sharpedo holding Sharpedonite. Sharpedo Mega Evolves in this battle. After winning, Archie awakens Kyogre with the Blue Orb and heavy rain spreads over Hoenn."
       },
       {
         "heading": "Reaching Sootopolis and the Cave of Origin",
-        "text": "Return north on Route 127, then northwest to Route 126 — Surf to the south of the central crater, dive, and surface inside Sootopolis City. Just before the Cave of Origin you receive the Aqua Suit (Magma Suit in Omega Ruby). Save first — there's an exit door if you're not ready."
+        "text": "Return to Route 127 and head northwest to Route 126. Dive on the south side of the central crater and surface inside Sootopolis. Equip the Aqua Suit and use the Red Orb from Mt. Pyre to approach Kyogre."
       },
       {
         "heading": "The Primal Kyogre battle",
-        "text": "Descend to the bottom of the Cave of Origin to meet Kyogre at level 45 — it automatically undergoes Primal Reversion as the battle begins (Primordial Sea replaces Drizzle). Kyogre can be caught, is coded to never be Shiny, and holds its orb after the fight — you keep both orbs. If you run or defeat it, it reappears after the credits."
+        "text": "Save before the Lv. 45 Primal Kyogre encounter. Primordial Sea nullifies damaging Fire moves. Catch or defeat it to progress. Afterward, Archie hands you the Blue Orb and Steven gives you the Eon Flute."
       },
       {
         "heading": "The Eon Flute and normalized weather",
@@ -358,7 +362,10 @@
     "references": [
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/12-seafloor-cavern-sootopolis-city-wallace/",
       "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Cave_of_Origin"
+      "https://bulbapedia.bulbagarden.net/wiki/Cave_of_Origin",
+      "https://www.youtube.com/watch?v=A_KX4f2py7E",
+      "https://www.serebii.net/omegarubyalphasapphire/aquamagma.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Colored_orbs"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -413,7 +420,7 @@
       },
       {
         "heading": "Entering the Hall of Fame",
-        "text": "After Steven falls, the coronation ceremony plays: your name is recorded in Hoenn's Hall of Fame and you earn the Champion title as the credits roll. The game does NOT end — you can keep hunting Pokémon, challenge the Battle Maison tower in Kiloude City, and explore all of Hoenn with 8 badges and every HM."
+        "text": "The Hall of Fame records your team after you defeat Steven. After the credits, return to your room in Littleroot to start the Delta Episode."
       },
       {
         "heading": "Mega Evolution is now open",
@@ -421,7 +428,7 @@
       },
       {
         "heading": "What opens after the Hall of Fame",
-        "text": "As Champion you can: rematch the Elite Four and Gym Leaders, access the Battle Maison in Kiloude City for rewards, and take on daily/weekly-style challenges. Most importantly, the Eon Flute is ready for Soaring, and the Delta Episode is about to begin."
+        "text": "After the credits, start the Delta Episode. Completing it unlocks the Battle Resort and its Battle Maison, and the Pokémon League has stronger rematch teams."
       },
       {
         "heading": "Checklist before the Delta Episode",
@@ -429,18 +436,17 @@
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/",
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/14-delta-episode/",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_25"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "alpha-sapphire",
     "language": "en",
     "order": 12,
     "chapterTitle": "The Delta Episode - Saving Earth, Rayquaza & Deoxys Space Showdown",
-    "description": "After the credits the Delta Episode begins: Team Aqua threatens Earth with a meteorite, you climb Sky Pillar to catch Rayquaza, fly into space to destroy the meteor, and face Deoxys.",
+    "description": "After the credits, a meteoroid threatens the planet. Follow Zinnia to Sky Pillar, catch Rayquaza and confront Deoxys in space.",
     "sections": [
       {
         "heading": "After the credits - 'To be continued'",
@@ -460,7 +466,7 @@
       },
       {
         "heading": "Sky Pillar and Rayquaza",
-        "text": "Wallace tells you to go to Sky Pillar and battles you at the Route 131 entrance. Climb the pillar while Zinnia recounts Draconid history. At the top, Rayquaza is summoned and devours the Meteorite — you MUST catch it at level 70 (if you run or defeat it, you must battle again until caught). Rayquaza learns Dragon Ascent, enabling Mega Evolution without a stone at full HP."
+        "text": "Battle Wallace at Sky Pillar’s entrance on Route 131, then climb the tower with Zinnia. Catch level 70 Rayquaza, teach it Dragon Ascent and defeat Zinnia before the flight into space. Dragon Ascent lets Rayquaza Mega Evolve without a Mega Stone."
       },
       {
         "heading": "Flying to space and Deoxys",
@@ -468,14 +474,15 @@
       },
       {
         "heading": "Rewards after the Delta Episode",
-        "text": "Back in Littleroot, Norman gives you the S.S. Ticket and your mother gives you Latiosite (Alpha Sapphire gets Latiosite; Omega Ruby gets Latiasite — matching each version's Eon). Birch on Route 101 then offers Johto starters, followed by Unova starters. This concludes the game's entire main story."
+        "text": "After the Delta Episode, receive the S.S. Ticket from Norman and take the ferry to the Battle Resort. Use the Battle Maison, then return to challenge the stronger Pokémon League teams. If you missed Deoxys, defeat the Elite Four and Champion again before returning to the top of Sky Pillar."
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/14-delta-episode/",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+      "https://bulbapedia.bulbagarden.net/wiki/Delta_Episode",
+      "https://www.serebii.net/omegarubyalphasapphire/deltaepisode.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "alpha-sapphire",
@@ -486,7 +493,7 @@
     "sections": [
       {
         "heading": "Unlocking Soaring",
-        "text": "After receiving the Eon Flute from Steven in the Cave of Origin, use it anytime to summon Latias (Latios in Omega Ruby) — it Mega Evolves and lets you fly. Important: Soaring works even if you don't own Latias/Latios and don't need the Mega Stone — only the Eon Flute matters."
+        "text": "Steven gives you the Eon Flute in Sootopolis City after dealing with Primal Kyogre in the Cave of Origin. The flute summons Mega Latias in Alpha Sapphire or Mega Latios in Omega Ruby to let you soar. Your Eon Pokémon does not need to be in the party."
       },
       {
         "heading": "How to fly and land",
@@ -502,7 +509,7 @@
       },
       {
         "heading": "Legendaries in the sky and on Mirage Spots",
-        "text": "Some legendaries only appear while Soaring with specific party requirements: south of Dewford, Dialga (Alpha Sapphire only) or Palkia (Omega Ruby only) appears with Uxie, Mesprit, and Azelf in your party; south of Route 131 has Landorus with Tornadus and Thundurus; Thundurus (Alpha Sapphire) appears with Castform; Giratina needs both Dialga and Palkia; Kyurem north of Mt. Chimney needs both Reshiram and Zekrom. Mirage Spot legendaries include Nameless Cavern's lake trio (needs 3 max-friendship Pokémon), Cresselia on Crescent Isle, Cobalion on Pathless Plain, and Entei on Trackless Forest during set hours."
+        "text": "Bring all three lake guardians to the rift south of Dewford to encounter Dialga in Alpha Sapphire or Palkia in Omega Ruby. Then bring both Dialga and Palkia for Giratina. Castform reveals the storm cloud near Fortree City for Thundurus in Alpha Sapphire. Bring both Tornadus and Thundurus into the cloud for Landorus. Both Reshiram and Zekrom unlock Gnarled Den and Kyurem. Bring three Pokémon with maximum friendship to Nameless Cavern or three Pokémon with fully trained EVs to Pathless Plain. Ho-Oh or Lugia unlocks Trackless Forest, and Cresselia is found on the rare daily Crescent Isle Mirage Spot."
       },
       {
         "heading": "Practical benefits of Soaring",
@@ -512,7 +519,9 @@
     "references": [
       "https://www.pokemon-france.com/en/jeux-video/rubis-omega-saphir-alpha/mirage-spots/",
       "https://www.serebii.net/pokearth/hoenn/soaringinthesky.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Soaring_in_the_sky"
+      "https://bulbapedia.bulbagarden.net/wiki/Soaring_in_the_sky",
+      "https://www.youtube.com/watch?v=9Lh1b2lFBMQ",
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -579,11 +588,11 @@
     "sections": [
       {
         "heading": "Primal Kyogre - Alpha Sapphire's mascot beast",
-        "text": "Kyogre is Sapphire's mascot and Alpha Sapphire's signature legend. It's catchable in the Cave of Origin (Sootopolis) at level 45 after the Primal Reversion battle — it enters battle already Primal but the caught specimen is regular Kyogre. To make it Primal Revert again it must hold the Blue Orb (the one Team Aqua used); you receive both the Red and Blue Orbs during the story. Kyogre can never be Shiny."
+        "text": "Encounter Lv. 45 Primal Kyogre in the Cave of Origin during the story. You can throw Poké Balls during that battle. Kyogre returns to its regular form after being caught. Let it hold the Blue Orb to trigger Primal Reversion in a later battle. The static Kyogre encounter in Alpha Sapphire is Shiny-locked."
       },
       {
         "heading": "Rayquaza - the super-ancient dragon",
-        "text": "Rayquaza has only one source: catch it during the Delta Episode atop Sky Pillar at level 70. It learns Dragon Ascent — the signature move enabling Mega Evolution into Mega Rayquaza WITHOUT a Mega Stone (requires knowing Dragon Ascent and full HP). If you run or defeat it, you must battle again until it's caught — don't give up mid-fight."
+        "text": "Catch Lv. 70 Rayquaza atop Sky Pillar during the Delta Episode. Zinnia teaches it Dragon Ascent after the capture. Knowing that move lets Rayquaza Mega Evolve without holding a Mega Stone. If you fail to catch it, battle it again to continue the story."
       },
       {
         "heading": "Latias - Alpha Sapphire's Eon",
@@ -591,15 +600,15 @@
       },
       {
         "heading": "Deoxys - the alien Pokémon",
-        "text": "Deoxys appears at the end of the Delta Episode after you use Rayquaza to destroy the meteorite in space. You may battle or catch it — and it has multiple forms (Normal, Attack, Defense, Speed) that change by location/conditions. It's the only legendary 'from beyond Earth' in the game."
+        "text": "Battle Lv. 80 Deoxys in space after destroying the meteoroid during the Delta Episode. If you do not catch it then, defeat the Pokémon League again after the episode and return to the top of Sky Pillar for another chance."
       },
       {
         "heading": "Soaring and Mirage Spot legendaries",
         "text": "Beyond the story, older-generation legendaries are huntable via Soaring: Dialga (Alpha Sapphire only) south of Dewford with the full lake trio Uxie/Mesprit/Azelf in your party; Thundurus (AS only) with Castform; Landorus with Tornadus + Thundurus; Giratina with Dialga + Palkia; Kyurem north of Mt. Chimney with Reshiram + Zekrom. Mirage Spot legends include Cresselia (Crescent Isle), Cobalion (Pathless Plain), Entei (Trackless Forest), and the Azelf/Mesprit/Uxie trio (Nameless Cavern needs 3 max-friendship Pokémon)."
       },
       {
-        "heading": "Event legendaries and Mythicals",
-        "text": "Some legendary Pokémon can't be caught in-game and only came via ended Mystery Gift events: Jirachi (2016 event), Mew, Celebi and others — check Pokémon Bank or any still-open distributions. Absol appears wild on Route 120 in Alpha Sapphire (not available the same way in Omega Ruby) — no event needed. Seviper and Lunatone are Alpha Sapphire version exclusives on Route 114/Meteor Falls."
+        "heading": "Lugia at Sea Mauville",
+        "text": "For Alpha Sapphire’s Sea Mauville legendary, find the Scanner in the submerged hold and bring it to Captain Stern in Slateport City to receive the Tidal Bell. Return underwater to Sea Mauville and use the portal to encounter Lv. 50 Lugia. Omega Ruby uses the Clear Bell and a portal on the deck for Ho-Oh."
       },
       {
         "heading": "Legendary hunting checklist",
@@ -609,7 +618,9 @@
     "references": [
       "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Primal_Reversion",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Soaring_Legendaries"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Soaring_Legendaries",
+      "https://www.youtube.com/watch?v=9Lh1b2lFBMQ",
+      "https://www.youtube.com/watch?v=804ZyK1mRLI"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -622,19 +633,19 @@
     "sections": [
       {
         "heading": "NPC trade overview",
-        "text": "Alpha Sapphire (and Omega Ruby) contains only 3 NPC trades in the entire game — far fewer than earlier generations. Each trade swaps one of your Pokémon for an NPC's. In Generation VI you CAN trade the Pokémon back to the NPC later — unlike Generations II-V. Received Pokémon nicknames cannot be changed."
+        "text": "Alpha Sapphire and Omega Ruby each have three NPC trades. Each takes a specific species in exchange for a Pokémon with a preset nickname, level and held item. Choose the individual you are willing to give away before confirming."
       },
       {
         "heading": "Trade 1: Slakoth → Makuhita (Rustboro)",
-        "text": "Location: Rustboro City, house directly next to Rustboro Gym. Boy Darrell (Japanese: Maureen) trades your Slakoth for Makuhita named 'Makit' at level 9, OT Darrell, Brave nature, holding X Attack, knowing Tackle/Focus Energy/Sand Attack/Arm Thrust. Slakoth is found fastest in Petalburg Woods (about 5% grass rate)."
+        "text": "Darrell lives next to Rustboro Gym. Give him a Slakoth from Petalburg Woods for Makit, a Lv. 9 Makuhita with Guts, a Brave nature and an X Attack. It knows Tackle, Focus Energy, Sand Attack and Arm Thrust."
       },
       {
         "heading": "Trade 2: Spinda → Skitty (Fortree)",
-        "text": "Location: Fortree City, treehouse directly right of the Pokémon Center. Girl Elyssa (Japanese: Yukipon) trades your Spinda for Skitty named 'Skitit' at level 30, Naughty nature, holding Magost Berry, knowing Copycat/Feint Attack/Charm/Wake-Up Slap. Spinda is common on Route 113 (about 60%)."
+        "text": "Find Elyssa in the treehouse by Fortree City’s Pokémon Center. Give her a Spinda from Route 113 for Skitit, a Lv. 30 Skitty with Cute Charm, a Naughty nature and a Magost Berry. It knows Copycat, Feint Attack, Charm and Wake-Up Slap."
       },
       {
         "heading": "Trade 3: Bellossom → Corsola (Pacifidlog)",
-        "text": "Location: Pacifidlog Town, southeast house by the Pokémon Center. Woman Lane (Japanese: Satochin) trades your Bellossom for Corsola named 'Coroso' at level 50, Calm nature, holding Heart Scale, knowing Power Gem/Mirror Coat/Earth Power/Flail. Bellossom evolves from Gloom via Sun Stone — wild Gloom appears on Routes 119, 120, 121, 123."
+        "text": "Visit Lane in the house south of the Pokémon Center in Pacifidlog Town. Give her Bellossom for Coroso, a Lv. 50 Corsola with Regenerator, a Calm nature and a Heart Scale. It knows Power Gem, Mirror Coat, Earth Power and Flail. Evolve Gloom with a Sun Stone to prepare Bellossom."
       },
       {
         "heading": "Pokémon you need to prepare",
@@ -642,13 +653,14 @@
       },
       {
         "heading": "Notes and tips",
-        "text": "With only 3 trades, don't rush — weigh whether each received Pokémon actually helps your team. Makuhita is weak but evolves into Hariyama; Skitty evolves into Delcatty; Corsola evolves into Cursola (uncommon). You can trade back anytime if you change your mind — Generation VI allows returning Pokémon to the NPC. Some trades have hidden requirements (e.g., talking to another NPC first) — speak with everyone in the house before trading."
+        "text": "Makuhita evolves into Hariyama and Skitty can evolve into Delcatty with a Moon Stone. The Corsola in this trade is the Hoenn form, which has no evolution in this game."
       }
     ],
     "references": [
       "https://oraswiki.com/misc-info/in-game-trades/",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire",
-      "https://www.serebii.net/omegarubyalphasapphire/ingametrade.shtml"
+      "https://www.serebii.net/omegarubyalphasapphire/ingametrade.shtml",
+      "https://www.youtube.com/watch?v=WEjw4MHBTc4"
     ],
     "verifiedOn": "2026-12-02"
   }

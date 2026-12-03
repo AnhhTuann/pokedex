@@ -3,7 +3,7 @@
     "gameVersion": "pearl",
     "language": "vi",
     "order": 1,
-    "chapterTitle": "Bình Minh Tuyết Phủ Tại Thị Trấn Twinleaf",
+    "chapterTitle": "Twinleaf và Pokémon khởi đầu ở Lake Verity",
     "description": "Bắt đầu hành trình tại thị trấn Twinleaf: đặt tên nhân vật và đối thủ, giải cứu Pokémon từ chiếc cặp bị bỏ quên ở Hồ Verity, chọn Pokémon khởi đầu và đến phòng thí nghiệm của Giáo sư Rowan tại Sandgem Town.",
     "sections": [
       {
@@ -19,18 +19,20 @@
         "text": "Tại Verity Lakefront, cùng Barry vào Hồ Verity. Rowan và trợ lý đi ngang qua, và một chiếc cặp bị bỏ lại. Hai con Starly hoang tấn công; một trong ba quả Poké Ball bên trong chứa Pokémon khởi đầu của bạn. Ở bản Pearl, ba lựa chọn là Chimchar (Hỏa), Piplup (Nước) và Turtwig (Cỏ). Lưu ý Chimchar đặc biệt quan trọng ở Pearl vì hệ Hỏa rất hiếm ở Sinnoh, còn Piplup giai đoạn đầu yếu hơn hai con kia. Bạn sẽ đánh ngay một trận với Starly hoang cấp 2 để chứng minh Pokémon hoạt động."
       },
       {
-        "heading": "Quay về Twinleaf và Sandgem Town",
-        "text": "Rowan xuất hiện và cho bạn giữ lại Pokémon sau một trận kiểm tra ngắn. Mẹ bạn tặng Đôi Giày Chạy Bộ, cho phép giữ nút B để chạy nhanh hơn. Quay lại Sandgem Town, đến phòng thí nghiệm của Giáo sư Rowan và nhận Pokédex Sinnoh. Rowan cho bạn giữ Pokémon khởi đầu; đối thủ rời đi theo mục tiêu riêng, và cuộc phiêu lưu tại Sinnoh chính thức bắt đầu."
+        "heading": "Sandgem và Route 202",
+        "text": "Đi về phía đông theo Route 201 đến Sandgem và gặp Rowan để lấy Pokédex. Trở về báo với mẹ về chuyến đi và nhận Parcel của Barry. Đi lên phía bắc từ Sandgem, nơi trợ lý của Rowan hướng dẫn bắt Pokémon và trao Poké Ball. Đi tiếp về phía bắc đến Jubilife."
       },
       {
-        "heading": "Danh sách việc cần làm và điều mở khóa tiếp theo",
-        "text": "Cần làm: đặt tên nhân vật và đối thủ, theo Barry đến Hồ Verity, chọn Pokémon khởi đầu và thắng trận Starly hoang, nhận Giày Chạy Bộ, đến Sandgem Town nhận Pokédex. Tiếp theo bạn đi về phía đông qua Route 202 đến Jubilife City, nơi nhiệm vụ Pokétch chặn tiến trình cho đến khi hoàn thành."
+        "heading": "Trước khi đến Jubilife",
+        "text": "Nhận Parcel của Barry khi trở về nhà sau lúc thăm phòng thí nghiệm. Giao vật phẩm ở Trainers’ School tại Jubilife trong chương 2."
       }
     ],
     "references": [
       "https://marriland.com/diamond-pearl/walkthrough/coal-badge/twinleaf-town/",
       "https://marriland.com/diamond-pearl/walkthrough/coal-badge/introduction/",
-      "https://pokemondb.net/diamond-pearl"
+      "https://pokemondb.net/diamond-pearl",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_1",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_2"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -42,8 +44,8 @@
     "description": "Vượt Route 202 vào Jubilife City, hoàn thành nhiệm vụ chú hề Pokétch, học Rock Smash tại Oreburgh Gate, khám phá mỏ và đánh bại thủ lĩnh Gym Roark để nhận Huy hiệu Coal.",
     "sections": [
       {
-        "heading": "Jubilife City và Pokétch",
-        "text": "Từ Sandgem Town đi Route 202 về phía đông vào Jubilife City. Giao Parcel mà Barry đang đợi tại Trainers' School (bên trong là Town Map, một cho bạn một cho Barry). Lối ra phía đông lên Route 203 bị chặn bởi người sáng tạo Pokétch: hãy tìm ba chú hề trốn quanh thành phố, trả lời câu hỏi đố và nhận Coupon 1-3 để được tặng Pokétch. Pokétch khởi đầu có Digital Watch, Calculator, Pedometer và Pokémon List; nhiều ứng dụng khác mở khóa dần trong game."
+        "heading": "Jubilife và Pokétch",
+        "text": "Giao Parcel cho Barry tại Trainers’ School. Lấy ba phiếu từ các chú hề rồi đổi với người phát triển Pokétch. Đi về phía đông qua Route 203, đấu Barry rồi qua Oreburgh Gate. Người đi bộ đường dài trong hang cho HM06 Rock Smash."
       },
       {
         "heading": "Món phụ ích trong Jubilife",
@@ -54,12 +56,12 @@
         "text": "Sau khi có Pokétch, đi về phía đông trên Route 203 (sẽ có trận với Barry khi rời khu vực), rồi lên phía bắc qua Oreburgh Gate. Một Hiker tặng bạn HM06 Rock Smash - dùng được trong trận đấu ngay, nhưng chỉ đập được đá vỡ trên đường sau khi có Huy hiệu Coal. Hãy kiểm tra các ngõ cụt trong hang động khi quay lại."
       },
       {
-        "heading": "Oreburgh City và mỏ Oreburgh",
-        "text": "Oreburgh City là thị trấn khai thác mỏ với dãy chung cư và Poké Mart. Thủ lĩnh Gym Roark không ở trong phòng Gym; ông đang ở trong mỏ Oreburgh, canh giữ bởi Grunt của Team Galactic. Đánh xuyên qua mỏ, đối phó với sự hiện diện của Galactic và đến chỗ Roark. Trao đổi tùy chọn: một cô gái đổi Abra của cô (mang Oran Berry) lấy Machop của bạn; Machop có thể bắt ở Route 207 phía tây bắc."
+        "heading": "Tìm Roark trong Oreburgh Mine",
+        "text": "Tìm Roark ở tầng dưới của Oreburgh Mine phía nam thị trấn. Nói với anh ấy bên tảng đá có thể đập vỡ để anh ấy trở lại Gym. Trong thị trấn có thể đổi Machop lấy Abra."
       },
       {
-        "heading": "Phòng Gym Oreburgh - Huy hiệu Coal",
-        "text": "Đánh bại đội hình hệ Đá của Roark trong phòng Gym Oreburgh để nhận Huy hiệu Coal. Huy hiệu cho phép dùng Rock Smash ngoài trận đấu với đá vỡ, mở các khu vực mới như Ravaged Path và nâng giới hạn Pokémon nghe lời. Sau đó quay lại Jubilife; ảnh hưởng của Team Galactic ngày càng lớn và con đường phía bắc dẫn về Floaroma Town."
+        "heading": "Roark và Coal Badge",
+        "text": "Đánh bại Geodude cấp 12, Onix cấp 12 và Cranidos cấp 14. Roark trao Coal Badge và TM76 Stealth Rock. Từ đây có thể dùng Rock Smash ngoài trận. Trở về Jubilife ở phía tây rồi đi lên bắc."
       },
       {
         "heading": "Danh sách việc cần làm",
@@ -69,7 +71,9 @@
     "references": [
       "https://marriland.com/diamond-pearl/walkthrough/coal-badge/jubilife-city/",
       "https://marriland.com/diamond-pearl/walkthrough/coal-badge/oreburgh-gate/",
-      "https://marriland.com/diamond-pearl/walkthrough/coal-badge/oreburgh-city/"
+      "https://marriland.com/diamond-pearl/walkthrough/coal-badge/oreburgh-city/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_4"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -78,33 +82,35 @@
     "language": "vi",
     "order": 3,
     "chapterTitle": "Thị trấn Floaroma & Giải cứu Valley Windworks",
-    "description": "Đi lên phía bắc qua Route 204 và Ravaged Path đến Floaroma Town, giải cứu người cha bị bắt cóc tại Valley Windworks khỏi tay Team Galactic và tìm hiểu về kho hàng Galactic ở Veilstone.",
+    "description": "Qua Ravaged Path, lấy Works Key ở Floaroma Meadow và giải cứu nhân viên Valley Windworks.",
     "sections": [
       {
-        "heading": "Route 204 và Ravaged Path",
-        "text": "Rời Oreburgh City đi về phía bắc dọc Route 204. Khả năng Rock Smash từ Huy hiệu Coal giờ mở các đá vỡ dọc đường, kể cả đường tắt qua Ravaged Path. Hãy chuẩn bị sẵn Potion khi gặp trainer và Pokémon hoang; ghé các thị trấn để hồi phục và mua đồ."
+        "heading": "Từ Jubilife đến Floaroma",
+        "text": "Từ Oreburgh đi về phía tây tới Jubilife, giúp Rowan và trợ lý đánh hai lính Galactic. Đi bắc theo Route 204, dùng Rock Smash qua Ravaged Path rồi đến Floaroma."
       },
       {
         "heading": "Thị trấn Floaroma",
         "text": "Floaroma Town là thị trấn nhỏ theo chủ đề hoa, có Poké Mart, Pokémon Center, nhà cửa và các cây mật hút Pokémon hoang khi bôi Honey. Nhiều NPC đưa lời khuyên và trao đổi; một cô gái ở đây liên quan đến sự cố Valley Windworks. Đây là nơi tốt để hồi phục và trữ đồ trước trận đối đầu với Galactic."
       },
       {
-        "heading": "Giải cứu Valley Windworks",
-        "text": "Phía tây nam thị trấn trên Route 205 là nhà máy điện gió Valley Windworks đã bị Team Galactic chiếm đóng. Đánh xuyên qua Grunt của Galactic, truy đuổi tàu ngầm của chúng và giải cứu người cha bị bắt cóc. Khi khu vực an toàn, tuyến đường bị chặn sẽ mở và Floaroma Meadow xuất hiện. Chú ý thông tin mà thành viên Galactic để lộ - Cipher Key liên quan đến kho hàng ở Veilstone sẽ có ích sau này."
+        "heading": "Valley Windworks và Works Key",
+        "text": "Phía đông Floaroma, gặp cô bé gần Route 205 và đánh lính canh Valley Windworks. Hắn khóa cửa từ bên trong. Trở về Floaroma và vào đồng cỏ ở góc tây bắc. Đánh hai lính Galactic để lấy Works Key và Honey."
       },
       {
-        "heading": "Sau sự việc và Route 205",
-        "text": "Sau khi Windworks được giải tỏa, khám phá Floaroma Meadow và bụi cỏ quanh đó để bắt Pokémon hoang (Buizel xuất hiện trên các route này). Quay lại qua Route 205 về phía Eterna Forest. Trữ đồ đầy đủ: chặng Eterna sắp tới có Cheryl, tòa nhà của Team Galactic tại Eterna và Huy hiệu thứ hai."
+        "heading": "Đánh bại Mars và cứu nhân viên",
+        "text": "Dùng Works Key mở Valley Windworks. Đánh lính Galactic và Tư lệnh Mars, đội của cô ta có Zubat cấp 14 và Purugly cấp 16. Cô bé đoàn tụ với cha. Team Galactic đã rời chốt phía bắc trên Route 205, vì vậy có thể đi đến Eterna Forest."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Vượt Ravaged Path bằng Rock Smash, đến Floaroma Town, hoàn thành nhiệm vụ giải cứu Valley Windworks, khám phá Floaroma Meadow, rồi đi về phía Eterna Forest trên Route 205."
+        "heading": "Điểm đến kế tiếp là Eterna Forest",
+        "text": "Khi nhân viên Windworks đã an toàn, qua cầu Route 205 rồi đi tiếp về phía bắc."
       }
     ],
     "references": [
       "https://marriland.com/diamond-pearl/walkthrough/",
       "https://www.supercheats.com/guides/pokemon-diamond/",
-      "https://pokemondb.net/diamond-pearl"
+      "https://pokemondb.net/diamond-pearl",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_4",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_5"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -113,7 +119,7 @@
     "language": "vi",
     "order": 4,
     "chapterTitle": "Huy hiệu Forest - Phòng Gym của Gardenia tại Eterna",
-    "description": "Vượt rừng Eterna cùng Cheryl, gặp Cynthia tại Eterna City, dọn sạch tòa nhà Team Galactic và đánh bại thủ lĩnh hệ Cỏ Gardenia để nhận Huy hiệu Forest.",
+    "description": "Qua Eterna Forest, nhận Cut, thắng Gardenia và cứu chủ cửa hàng xe đạp khỏi Team Galactic.",
     "sections": [
       {
         "heading": "Rừng Eterna và Cheryl",
@@ -124,26 +130,27 @@
         "text": "Qua cầu phía bắc rừng vào Eterna City, thủ phủ xe đạp của Sinnoh với bức tượng Palkia khổng lồ (Palkia là linh vật của bản Pearl; bản Diamond là Dialga). Cynthia chặn bạn gần lối ra phía bắc và tặng HM01 Cut. Lưu ý bạn chưa dùng được Cut ngoài trận đấu cho đến khi có Huy hiệu Forest. Lấy xe đạp từ nhân viên tiệm xe - rất cần cho Cycling Road sau này."
       },
       {
-        "heading": "Nhiệm vụ Eterna Gallery",
-        "text": "Tùy chọn nhưng liên quan cốt truyện: một cô gái ở Eterna Gallery nhờ bạn tìm người lạc trong đường hầm. Tìm được người đó và báo lại sẽ nhận được sự cảm kích của cô ấy; Gallery cũng gắn với các sự kiện địa phương."
+        "heading": "Gardenia và Forest Badge",
+        "text": "Tìm bốn huấn luyện viên ẩn trong Gym, rồi thắng Cherubi cấp 19, Turtwig cấp 19 và Roserade cấp 22 của Gardenia. Cô ấy trao Forest Badge và TM86 Grass Knot. Từ đây có thể dùng Cut ngoài trận."
       },
       {
-        "heading": "Tòa nhà Team Galactic tại Eterna",
-        "text": "Team Galactic đã phong tỏa tòa nhà bằng các bụi cây cần Cut. Sau các diễn biến cốt truyện tại đây, hãy đánh xuyên tòa nhà, đối đầu Tư lệnh Jupiter và đánh đuổi Galactic để phòng Gym mở lại cho bạn khiêu chiến."
+        "heading": "Giải cứu chủ cửa hàng xe đạp",
+        "text": "Dùng Cut chặt cây trước tòa nhà Galactic ở Eterna rồi lên gặp Jupiter. Thắng Zubat cấp 18 và Skuntank cấp 20 rồi gặp chủ cửa hàng vừa được cứu để nhận Bicycle. Dùng nút B để đổi giữa hai số xe."
       },
       {
-        "heading": "Phòng Gym Eterna - Huy hiệu Forest",
-        "text": "Phòng Gym Eterna là gym hệ Cỏ; trainer bị đánh bại sẽ để lại manh mối đến đối thủ tiếp theo - đánh hết tất cả để mở khiêu chiến Gardenia. Đánh bại đội hình hệ Cỏ của bà để nhận Huy hiệu Forest. Huy hiệu mở khóa Cut ngoài trận đấu (mảng Berry trong rừng Eterna, cây chắn ở Old Chateau...) và nâng giới hạn Pokémon nghe lời."
+        "heading": "Điểm dừng tùy chọn ở Eterna",
+        "text": "Nhận Explorer’s Kit từ Underground Man cạnh Pokémon Center. Sau khi có Cut, cũng có thể trở lại Eterna Forest để ghé Old Chateau."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Vượt rừng Eterna (có thể cùng Cheryl), nhận HM01 Cut từ Cynthia, dọn sạch tòa nhà Team Galactic, đánh bại Gardenia nhận Huy hiệu Forest và lấy xe đạp trước khi đi về phía đông."
+        "heading": "Điểm đến kế tiếp là Cycling Road",
+        "text": "Đi Bicycle về phía nam Eterna vào Route 206."
       }
     ],
     "references": [
       "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Eterna_City",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_6",
-      "https://marriland.com/diamond-pearl/walkthrough/"
+      "https://marriland.com/diamond-pearl/walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_7"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -152,33 +159,35 @@
     "language": "vi",
     "order": 5,
     "chapterTitle": "Con đường Cycling Road & Trái tim Hearthome City",
-    "description": "Đạp xe về phía đông trên Cycling Road (Route 206), khám phá Wayward Cave, vượt qua phần nam của Mt. Coronet và đến Hearthome City - thành phố lớn đầu tiên của Sinnoh với Amity Square và Pokéathlon.",
+    "description": "Đạp xe theo Cycling Road, qua nam Mt. Coronet và ghé Hearthome trên đường tới Solaceon.",
     "sections": [
       {
-        "heading": "Cycling Road (Route 206)",
-        "text": "Phía đông Eterna City, Cycling Road là con đường thẳng dài dành cho chiếc xe đạp mới; nhiều trainer nằm dọc đường và bạn có thể chiến hoặc tránh họ. Các đoạn trên và dưới nối với nhau qua Route 207. Pokémon hoang ở đây là các loài điển hình của Sinnoh; trữ Potion trước các chuỗi trainer."
+        "heading": "Route 206 và Wayward Cave",
+        "text": "Đạp xe từ Eterna về phía nam theo Cycling Road. Wayward Cave nằm bên dưới đường trên cao và có thể ghé tùy ý. Để đến Hearthome, qua Route 207 và lối phía nam của Mt. Coronet rồi đi về phía đông theo Route 208."
       },
       {
-        "heading": "Wayward Cave và Mt. Coronet (Nam)",
-        "text": "Wayward Cave cạnh đường chứa vật phẩm và Pokémon; về sau có khu vực bí mật sâu hơn. Phần nam của Mt. Coronet bị Team Galactic chặn một phần - bạn có thể đi qua tuyến đường phía dưới về Route 208. Hãy đề phòng Pokémon hoang mạnh và các trận trainer trong hệ hang động."
+        "heading": "Đường vòng tùy chọn qua hang",
+        "text": "Cửa chính của Wayward Cave nằm dưới Cycling Road. Có thể mang Flash để nhìn rõ hơn và tìm Mira ở khu phía đông bắc để dẫn cô ấy ra ngoài."
       },
       {
-        "heading": "Hearthome City - lần đầu đến",
-        "text": "Hearthome City là thành phố lớn đầu tiên của Sinnoh: Poké Mart, Pokémon Center, Department Store và không khí manh mối đặc trưng. Các địa điểm quan trọng gồm Amity Square (nơi Wayfarer có thể thưởng sau này) và Pokéathlon - minigame sân vận động tùy chọn có phần thưởng. Hãy hồi phục và trữ đồ ở đây; thành phố sẽ quan trọng trở lại vì phòng Gym của nó."
+        "heading": "Lần đầu đến Hearthome",
+        "text": "Gặp Buneary chạy lạc rồi đến Contest Hall. Fantina chưa nhận lời thách đấu. Vào trong gặp Keira và mẹ. Có thể ghé Amity Square để dạo cùng Pokémon phù hợp."
       },
       {
-        "heading": "Tiếp tục đến Solaceon",
-        "text": "Từ Hearthome, Route 209 dẫn về Solaceon Town (nhà của Pokémon Day Care và Solaceon Ruins), còn Route 210 phía nam có Lost Tower - nơi tìm HM04 Strength ở tầng 5, cần để đẩy tảng đá ở Mt. Coronet và nhiều nơi khác. Huy hiệu tiếp theo, Cobble, đang chờ tại Veilstone City qua Route 215."
+        "heading": "Route 209 và Lost Tower",
+        "text": "Đấu Barry trước khi rời Hearthome. Theo Route 209 đến Solaceon. Có thể ghé Lost Tower trên Route 209 để nhận sớm HM04 Strength từ một bà cụ trên tầng 5. Cần Mine Badge để dùng ngoài trận."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Đạp xe qua Cycling Road về phía đông, dọn Wayward Cave, vượt phần nam Mt. Coronet, đến Hearthome City, tùy chọn thử Pokéathlon và thăm Amity Square, rồi đi đến Solaceon Town."
+        "heading": "Điểm đến kế tiếp là Solaceon",
+        "text": "Đi tiếp về phía bắc theo Route 209 sau khi qua tháp."
       }
     ],
     "references": [
       "https://marriland.com/diamond-pearl/walkthrough/",
       "https://www.supercheats.com/guides/pokemon-diamond/",
-      "https://pokemondb.net/diamond-pearl"
+      "https://pokemondb.net/diamond-pearl",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_8"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -187,33 +196,35 @@
     "language": "vi",
     "order": 6,
     "chapterTitle": "Di tích Solaceon Ruins & Sự bành trướng của Team Galactic",
-    "description": "Khám phá thị trấn Solaceon và Day Care của nó, chui vào Solaceon Ruins tìm Unown và vật phẩm, đối phó với sự bành trướng của Team Galactic, rồi lên Route 215 vào Veilstone City.",
+    "description": "Khám phá Solaceon, ghé tàn tích Unown nếu muốn rồi theo Route 210 và 215 đến Veilstone.",
     "sections": [
       {
         "heading": "Thị trấn Solaceon",
-        "text": "Solaceon Town là thị trấn yên tĩnh với Pokémon Center, Poké Mart và Pokémon Day Care nơi bạn có thể gửi hai Pokémon tương thích để ấp trứng. Nhiều NPC gợi ý về lịch sử địa phương; điểm nhấn chính là Solaceon Ruins ở phía đông. Hoạt động của Team Galactic trong vùng báo trước những sự kiện lớn phía trước."
+        "text": "Hồi phục và mua thêm vật phẩm trong thị trấn. Pokémon Day Care có thể nuôi Pokémon và tạo trứng từ các cặp tương thích."
       },
       {
         "heading": "Solaceon Ruins",
-        "text": "Solaceon Ruins là hệ hang động cổ đại đầy Unown và Pokémon khác, vật phẩm rải rác khắp các phòng, cùng vài cuộc chạm trán với Team Galactic. Các phòng sâu thưởng cho sự khám phá; hãy mang một Pokémon chịu được nhiều hệ. Ruins cũng gắn với truyền thuyết về các vệ thần hồ nước - yếu tố quan trọng sau này tại Spear Pillar."
+        "text": "Đi qua các gờ đất phía đông thị trấn để đến tàn tích tùy chọn. Từ lối vào, lần lượt chọn các cầu thang trên phải, dưới trái, trên phải, trên trái, trên trái, dưới trái. Có thể gặp Unown và nhặt bốn vật phẩm ở phòng cuối, gồm Nugget và Mind Plate."
       },
       {
-        "heading": "Sự bành trướng của Team Galactic",
-        "text": "Đến thời điểm này Team Galactic kiểm soát các cơ sở then chốt khắp Sinnoh - tòa nhà Eterna đã được dọn sạch nhưng agent vẫn xuất hiện. Để ý Grunt và agent của Galactic ở các khu vực tùy chọn; một số giữ vật phẩm hữu ích. Cipher Key nhận được quanh Floaroma sẽ mở kho hàng Galactic ở Veilstone sau này."
+        "heading": "Unown và Ruin Maniac",
+        "text": "Bắt các dạng Unown khác nhau sẽ ảnh hưởng đến đường hầm phụ trên Route 214. Khi đủ 26 dạng chữ cái, trở lại gặp Ruin Maniac để vào phòng có hai dạng dấu câu."
       },
       {
-        "heading": "Route 215 đến Veilstone",
-        "text": "Route 215 nối Solaceon với Veilstone City, thành phố lớn nhất Sinnoh. Hãy đề phòng trainer mạnh và Pokémon hoang; hồi phục trước khi vào thành phố. Veilstone có Huy hiệu thứ ba, nhiều hoạt động phụ (Game Corner, Department Store) và phòng Gym của thủ lĩnh hệ Đấu Maylene."
+        "heading": "Route 210 và Route 215",
+        "text": "Rời Solaceon theo Route 210 về phía bắc. Đàn Psyduck chặn ngã rẽ gần Café Cabin. Rẽ đông vào Route 215 có mưa rồi đi tiếp đến Veilstone."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Đến Solaceon Town, gửi Pokémon ở Day Care nếu muốn, khám phá kỹ Solaceon Ruins, rồi lên Route 215 vào Veilstone City và chuẩn bị cho Huy hiệu Cobble."
+        "heading": "Điểm đến kế tiếp là Gym Veilstone",
+        "text": "Hồi phục và chuẩn bị đối đầu đội hệ Fighting của Maylene. Có thể trở lại Solaceon để ghé tàn tích hoặc Day Care sau."
       }
     ],
     "references": [
       "https://marriland.com/diamond-pearl/walkthrough/",
       "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough",
-      "https://pokemondb.net/diamond-pearl"
+      "https://pokemondb.net/diamond-pearl",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_9",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_11"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -222,33 +233,35 @@
     "language": "vi",
     "order": 7,
     "chapterTitle": "Huy hiệu Cobble - Phòng Gym của Maylene tại Veilstone",
-    "description": "Đánh xuyên các điểm hấp dẫn của Veilstone City, hạ gục lính gác kho hàng Galactic để lấy HM02 Fly, và đánh bại thủ lĩnh hệ Đấu Maylene để nhận Huy hiệu Cobble.",
+    "description": "Thắng để nhận Cobble Badge, giúp trợ lý Rowan lấy lại Pokédex rồi nhặt Fly.",
     "sections": [
       {
-        "heading": "Thị trấn Veilstone",
-        "text": "Veilstone City là thành phố lớn nhất Sinnoh: Poké Mart lớn, Pokémon Center, Department Store có quầy giảm giá, Game Corner và Veilstone Palace. Đây là trung tâm của các trainer - hãy cày cấp ở đây nếu đang yếu. Route 212 phía nam dẫn về Pastoria (cần cho Huy hiệu Fen), và khu vực mưa của Route 212 ẩn Pokémon hiếm gồm Scraggy."
+        "heading": "Dịch vụ ở Veilstone",
+        "text": "Hồi phục và mua đồ ở Department Store. Game Corner là hoạt động tùy chọn. Tuyến truyện tiếp tục qua Gym Maylene và một cuộc đối đầu ngắn ở kho Galactic."
       },
       {
-        "heading": "Kho hàng Galactic và HM02 Fly",
-        "text": "Dùng Cipher Key để vào kho hàng Team Galactic ở Veilstone. Đánh hai Grunt của Galactic (có đối thủ Dawn/Lucas hỗ trợ trong trận đôi) để dọn sạch; HM02 Fly nằm ngay trong lối vào, còn trong kho có thêm vật phẩm hữu ích. Fly dùng được ngoài trận đấu sau khi có Huy hiệu Cobble."
+        "heading": "Maylene và Cobble Badge",
+        "text": "Đẩy các vách ngăn trượt để tới chỗ Maylene. Đội của cô ấy có Meditite cấp 27, Machoke cấp 27 và Lucario cấp 30. Thắng để lấy Cobble Badge và TM60 Drain Punch. Huy hiệu cho phép dùng Fly ngoài trận."
       },
       {
-        "heading": "Phòng Gym Veilstone - Huy hiệu Cobble",
-        "text": "Thủ lĩnh Gym Maylene chuyên hệ Đấu; đội hình của bà thường gồm dòng Machop và Meditite. Đánh bại bà để nhận Huy hiệu Cobble. Ở Diamond và Pearl, Huy hiệu Cobble và Fen có thể đạt theo thứ tự bất kỳ, nhưng cần cả hai trước khi khiêu chiến được phòng Gym Hearthome lấy Huy hiệu Relic."
+        "heading": "Lấy lại Pokédex và nhận Fly",
+        "text": "Sau khi thắng Gym, giúp trợ lý Rowan đánh hai lính Galactic trước nhà kho. Nhặt HM02 Fly ngay phía trong cửa kho."
       },
       {
-        "heading": "Sau khi có Huy hiệu",
-        "text": "Có Huy hiệu Cobble, bạn dùng Fly để dịch chuyển nhanh giữa các thị trấn đã ghé và Pokémon nghe lời hơn. Mục tiêu lớn tiếp theo: Route 212 phía nam qua vùng mưa đến Pastoria City và Great Marsh cho Huy hiệu Fen - hoặc nếu đã làm Pastoria, quay lại hướng Hearthome qua Celestic Town."
+        "heading": "Đường đến Pastoria",
+        "text": "Rời Veilstone về phía nam theo Route 214 qua Valor Lakefront. Theo Route 213 về phía tây để đến Pastoria City, nơi có Gym hệ Water và Great Marsh."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Khám phá Veilstone City, dọn kho hàng Galactic lấy HM02 Fly, đánh bại Maylene nhận Huy hiệu Cobble, rồi chọn Route 212 phía nam đến Pastoria hoặc tiếp tục cốt truyện về Celestic/Hearthome."
+        "heading": "Trước khi rời đi",
+        "text": "Kiểm tra đã có Cobble Badge và HM02 Fly rồi lên đường đến Pastoria."
       }
     ],
     "references": [
       "https://www.smogon.com/ingame/guides/dp-tms",
       "https://marriland.com/diamond-pearl/walkthrough/",
-      "https://bulbapedia.bulbagarden.net/wiki/Badge_sequence"
+      "https://bulbapedia.bulbagarden.net/wiki/Badge_sequence",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_11"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -257,33 +270,36 @@
     "language": "vi",
     "order": 8,
     "chapterTitle": "Đầm lầy Pastoria Great Marsh & Huy hiệu Fen",
-    "description": "Đi Route 212 qua vùng mưa đến Pastoria City, chơi trò safari Great Marsh để bắt Pokémon, nhận HM05 Defog và đánh bại Crasher Wake để nhận Huy hiệu Fen.",
+    "description": "Thắng Crasher Wake tại Pastoria, đuổi theo lính Galactic tới Valor Lakefront và ghé Great Marsh để lấy Defog.",
     "sections": [
       {
-        "heading": "Route 212 và thị trấn Pastoria",
-        "text": "Phía nam Veilstone, Route 212 băng qua các khu vực mưa và đường đạp xe trước khi đến Pastoria City - thị trấn nghỉ dưỡng bên hồ Valor. Trữ sẵn Potion và thuốc giải trạng thái vì Pokémon hoang ở đây đánh mạnh và phòng Gym là hệ Nước. Pastoria có Poké Mart lớn, Pokémon Center và Great Marsh phía bắc thị trấn."
+        "heading": "Đường đến Pastoria",
+        "text": "Rời Veilstone về phía nam theo Route 214 qua Valor Lakefront. Theo Route 213 về phía tây để đến Pastoria City, nơi có Gym hệ Water và Great Marsh."
       },
       {
-        "heading": "Great Marsh",
-        "text": "Pastoria Great Marsh là khu vực kiểu Safari Zone: bạn trả tiền để được một số bước chân nhất định và số Safari Ball nhất định, không thể chiến Pokémon hoang mà phải ném Bait và Mud để dễ bắt hơn. Mỗi ngày có một 'Pokémon của ngày' hiếm, và Marsh là nơi duy nhất có một số Pokémon. Coi chừng số bước - hết bước là kết thúc lượt chơi."
+        "heading": "Great Marsh và HM05 Defog",
+        "text": "Trả phí để chơi Safari Game tùy chọn ở phía bắc Pastoria. Nói với NPC ngay bên trong đầm để nhận HM05 Defog. Dùng Safari Ball thay vì cử Pokémon ra đấu. Ống nhòm ở lầu trên nhà tiếp tân cho biết một số loài có thể gặp trong ngày."
       },
       {
-        "heading": "HM05 Defog và khám phá",
-        "text": "Một cậu bé ở lối vào Marsh tặng bạn HM05 Defog, dùng để xóa sương mù dày ngoài trận đấu - dùng được sau khi có Huy hiệu Fen. Lùng sục các khu vực khác nhau để bắt Pokémon hiếm; ống nhòm ở đài quan sát (giá 100) có thể gợi ý vị trí Pokémon của ngày. Đây là một trong những điểm săn tốt nhất Sinnoh."
+        "heading": "Crasher Wake và Fen Badge",
+        "text": "Bấm các công tắc để nâng hạ mực nước và tới gặp Crasher Wake. Ông ấy dùng Gyarados cấp 27, Quagsire cấp 27 và Floatzel cấp 30. Thắng để nhận Fen Badge và TM55 Brine. Huy hiệu cho phép dùng Defog ngoài trận."
       },
       {
-        "heading": "Phòng Gym Pastoria - Huy hiệu Fen",
-        "text": "Thủ lĩnh Gym Crasher Wake giấu mặt sau mặt nạ và chuyên Pokémon hệ Nước. Đánh bại đội hình của ông để nhận Huy hiệu Fen. Ở Diamond và Pearl, Cobble và Fen có thể đạt theo thứ tự bất kỳ, nhưng cần cả hai trước khi khiêu chiến phòng Gym Hearthome lấy Huy hiệu Relic."
+        "heading": "Tên lính Galactic bỏ chạy",
+        "text": "Nói với lính Galactic ngoài Great Marsh. Đuổi theo hắn về phía đông qua Route 213 đến Valor Lakefront rồi đánh bại hắn. Barry thách đấu bạn trên đường đuổi. Gặp Cynthia để nhận SecretPotion rồi trở lại chỗ Psyduck trên Route 210."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Đi Route 212 phía nam qua vùng mưa, đến Pastoria City, chơi trò safari Great Marsh (nhắm Pokémon của ngày), nhận HM05 Defog, đánh bại Crasher Wake nhận Huy hiệu Fen, rồi đến Celestic Town cho các sự kiện cốt truyện tại Ruins."
+        "heading": "Route 210 và Celestic",
+        "text": "Cho đàn Psyduck chặn Route 210 gần quán sữa dùng SecretPotion. Nhận Old Charm của Cynthia rồi đi theo đường sương mù về phía tây đến Celestic. Defog giúp nhìn rõ đường."
       }
     ],
     "references": [
       "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Pastoria_Great_Marsh",
       "https://marriland.com/diamond-pearl/walkthrough/",
-      "https://pokemondb.net/diamond-pearl/hms"
+      "https://pokemondb.net/diamond-pearl/hms",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_11",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_12",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_13"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -292,33 +308,34 @@
     "language": "vi",
     "order": 9,
     "chapterTitle": "Phòng Gym Hearthome & Huy hiệu Relic",
-    "description": "Quay lại Hearthome City, khám phá Celestic Town và Celestic Ruins nơi các vệ thần hồ nước xuất hiện, hoàn thành yêu cầu của bà nội Cynthia để nhận HM03 Surf, và đánh bại Fantina lấy Huy hiệu Relic.",
+    "description": "Giao Old Charm ở Celestic để nhận Surf, rồi thắng Fantina để dùng chiêu ngoài trận.",
     "sections": [
       {
-        "heading": "Celestic Town và Celestic Ruins",
-        "text": "Phía bắc Pastoria qua Route 213 là Celestic Town, cửa ngõ vào Celestic Ruins. Khám phá Ruins - ở bản Pearl, ảo cảnh nơi này báo trước Palkia (Diamond là Dialga). Ba vệ thần hồ nước Uxie, Mesprit và Azelf lần đầu xuất hiện, chuẩn bị cho cao trào tại Spear Pillar."
+        "heading": "Route 210 và Celestic",
+        "text": "Cho đàn Psyduck chặn Route 210 gần quán sữa dùng SecretPotion. Nhận Old Charm của Cynthia rồi đi theo đường sương mù về phía tây đến Celestic. Defog giúp nhìn rõ đường."
       },
       {
-        "heading": "Bà nội Cynthia và HM03 Surf",
-        "text": "Ở Celestic Town, bà nội Cynthia nhờ giúp đỡ (yêu cầu Old Charm). Hoàn thành việc này và bà tặng HM03 Surf, cho phép lướt sóng sau khi có Huy hiệu Relic. Điều này mở đường sang các vùng nước sâu hơn và về hướng Canalave."
+        "heading": "Nhận HM03 Surf",
+        "text": "Thắng lính Galactic ngoài tàn tích ở Celestic rồi giao Old Charm cho bà của Cynthia. Xem tranh tường bên trong rồi nhận HM03 Surf từ bà. Cần Relic Badge để dùng ngoài trận."
       },
       {
-        "heading": "Quay lại Hearthome",
-        "text": "Trở về Hearthome City. Thủ lĩnh Gym Fantina chuyên hệ Ma; đội hình của cô có mối đe dọa dòng Gengar, nên hãy mang khắc chế hệ Bóng tối hoặc Tâm linh. Cần cả Huy hiệu Cobble và Fen trước khi khiêu chiến cô ấy."
+        "heading": "Fantina và Relic Badge",
+        "text": "Trở lại Hearthome sau sự kiện Celestic. Chọn cửa theo đáp án phép tính trong Gym hoặc đấu huấn luyện viên ở các cửa sai. Fantina dùng Drifblim cấp 32, Gengar cấp 34 và Mismagius cấp 36. Thắng để nhận Relic Badge và TM65 Shadow Claw."
       },
       {
-        "heading": "Huy hiệu Relic và những gì mở khóa",
-        "text": "Đánh bại Fantina để nhận Huy hiệu Relic. Surf dùng được ngoài trận đấu, mở ra Canalave City, Iron Island và các tuyến đường ven hồ. Với tổng cộng năm Huy hiệu, bạn giờ có thể khiêu chiến Huy hiệu Mine ở Canalave - và cốt truyện đẩy bạn đến kế hoạch của Team Galactic tại Spear Pillar."
+        "heading": "Relic Badge và Surf ngoài trận",
+        "text": "Có Relic Badge, bạn có thể dùng Surf để vượt qua vùng nước. Hãy dạy cho Pokémon tương thích trước khi đi Canalave."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Đến Celestic Town, khám phá Celestic Ruins và gặp các vệ thần hồ nước, hoàn thành yêu cầu của bà nội Cynthia lấy HM03 Surf, quay lại Hearthome City và đánh bại Fantina nhận Huy hiệu Relic."
+        "heading": "Điểm đến kế tiếp là Route 218",
+        "text": "Dạy Surf rồi vượt Route 218 ở phía tây Jubilife. Mine Badge ở Canalave cho phép dùng Strength ngoài trận."
       }
     ],
     "references": [
       "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough",
       "https://pokemondb.net/diamond-pearl/hms",
-      "https://marriland.com/diamond-pearl/walkthrough/"
+      "https://marriland.com/diamond-pearl/walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_13"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -327,33 +344,34 @@
     "language": "vi",
     "order": 10,
     "chapterTitle": "Thành phố cảng Canalave & Phòng Gym của Byron",
-    "description": "Lướt sóng đến Canalave City, khám phá Iron Island để lấy HM04 Strength và Pokémon hiếm, rồi đánh bại thủ lĩnh hệ Thép/Đá Byron để nhận Huy hiệu Mine.",
+    "description": "Dùng Surf đến Canalave, thắng Byron rồi gặp Rowan ở thư viện. Nếu ghé Iron Island, bạn có thể nhận trứng Riolu.",
     "sections": [
       {
-        "heading": "Route 218 và thị trấn Canalave",
-        "text": "Có Surf, vượt qua vùng biển từ Celestic/Pastoria đến Canalave City - thị trấn cảng của Sinnoh. Nơi này có Poké Mart lớn, Pokémon Center, thư viện với dịch vụ dạy chiêu thức, và phòng Gym lấy Huy hiệu Mine. Bờ biển Route 218 và khu cảng có Pokémon hệ Nước; hãy trữ đồ trước phòng Gym."
+        "heading": "Dùng Surf đến Canalave",
+        "text": "Từ Jubilife đi tây tới Route 218 rồi dùng Surf băng qua để tới Canalave. Có thể ghé Move Deleter tại đây. Hãy hồi phục trước vì Barry thách đấu trên cầu thành phố."
       },
       {
-        "heading": "Iron Island",
-        "text": "Iron Island là hòn đảo nhỏ phía nam Canalave, đến bằng thuyền; trên đảo có Pokémon hoang dòng Togepi và nội dung hậu Huy hiệu quan trọng. Ở Diamond/Pearl, HM04 Strength thực ra nằm trên tầng 5 của Lost Tower (bà lão ở đó) - hãy lấy khi quay lại Hearthome; nó cho phép đẩy tảng đá ở Mt. Coronet và Victory Road."
+        "heading": "Tùy chọn: Iron Island và Riley",
+        "text": "Đi thuyền từ Canalave đến Iron Island. Theo Riley qua hầm mỏ và đánh lính Galactic. Riley tặng trứng Riolu nếu đội còn chỗ. Trong Diamond và Pearl, HM04 Strength lấy ở Lost Tower trên Route 209."
       },
       {
-        "heading": "Phòng Gym Canalave - Huy hiệu Mine",
-        "text": "Thủ lĩnh Gym Byron dùng Pokémon hệ Thép và Đá. Đánh bại ông để nhận Huy hiệu Mine, mở khóa Strength ngoài trận đấu. Move Deleter cũng có sẵn ở Canalave City khoảng giai đoạn này - rất cần để xóa các chiêu HM không muốn giữ."
+        "heading": "Byron và Mine Badge",
+        "text": "Dùng thang nâng trong Gym để gặp Byron rồi thắng Bronzor cấp 36, Steelix cấp 36 và Bastiodon cấp 39. Ông trao Mine Badge để dùng Strength ngoài trận và TM91 Flash Cannon."
       },
       {
-        "heading": "Thư viện Canalave và nội dung phụ",
-        "text": "Thư viện Canalave có các move tutor và khu mua sắm giá rẻ; hãy xem các dịch vụ giúp cải thiện đội hình. Các khu vực tùy chọn quanh các hồ (Valor, Verity, Acuity) giấu vật phẩm và Pokémon - một số cần Surf hoặc HM ngoài trận mà bạn đã có."
+        "heading": "Gặp Rowan tại thư viện",
+        "text": "Sau khi thắng Gym, theo Barry lên tầng cao nhất của thư viện Canalave. Cuộc họp dẫn bạn đến Lake Valor và mở điều tra các hồ ở chương 11."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Lướt sóng đến Canalave City, lấy HM04 Strength từ Lost Tower tầng 5 nếu chưa có, khám phá Iron Island, đánh bại Byron nhận Huy hiệu Mine, tìm hiểu Move Deleter, rồi đi lên phía bắc về hướng các hồ và Snowpoint."
+        "heading": "Chuẩn bị đến các hồ",
+        "text": "Hồi phục và mua vật phẩm trước khi đến Lake Valor. Nếu chưa có HM04 Strength, ghé Lost Tower trước khi vào phần bắc Mt. Coronet ở chặng sau."
       }
     ],
     "references": [
       "https://pokemondb.net/diamond-pearl/hms",
       "https://www.smogon.com/ingame/guides/dp-tms",
-      "https://marriland.com/diamond-pearl/walkthrough/"
+      "https://marriland.com/diamond-pearl/walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_14"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -362,33 +380,36 @@
     "language": "vi",
     "order": 11,
     "chapterTitle": "Thảm họa tại Ba Hồ Linh Thiêng & Huy hiệu Icicle",
-    "description": "Tiến lên phía bắc qua Route 217 và các tuyến đường ven hồ, đánh Team Galactic tại kho hàng Lake Acuity, rồi đánh bại thủ lĩnh hệ Băng Candice ở Snowpoint City lấy Huy hiệu Icicle.",
+    "description": "Điều tra Lake Valor và Lake Verity, thắng Candice ở Snowpoint và lần theo manh mối Galactic tại Lake Acuity.",
     "sections": [
       {
-        "heading": "Route 217 và các hồ",
-        "text": "Phía bắc Canalave, Route 217 nối vùng các hồ; HM08 Rock Climb nằm gần nhà hiker trên route này và dùng được sau khi có Huy hiệu Icicle. Bờ các hồ Valor, Verity và Acuity có vật phẩm và Pokémon hiếm - các vệ thần hồ nước huyền thoại gắn liền với những vùng nước này."
+        "heading": "Thư viện Canalave và Lake Valor",
+        "text": "Sau khi có Mine Badge, gặp Rowan, Barry và trợ lý của Rowan trên tầng cao nhất của thư viện Canalave. Sau vụ nổ, đến Lake Valor và đánh Tư lệnh Saturn trong Valor Cavern."
       },
       {
-        "heading": "Sự cố vệ thần hồ nước",
-        "text": "Khi bạn vượt Mt. Coronet phía bắc về hướng Snowpoint, các vệ thần Uxie, Mesprit và Azelf tấn công - Team Galactic đang thao túng sự kiện. Bạn bị cuốn đi và phải tập hợp lại; đây là khoảnh khắc 'thảm họa hồ nước' đẩy bạn đến Acuity và kho hàng Galactic. Hãy hồi phục và chuẩn bị đội hình mạnh."
+        "heading": "Lake Verity và Tư lệnh Mars",
+        "text": "Trở về Lake Verity gần Twinleaf để giúp Rowan và trợ lý của ông. Đánh Mars tại đó rồi lên đường qua vùng núi phía bắc."
       },
       {
-        "heading": "Lake Acuity và kho hàng Galactic",
-        "text": "Bờ tây Lake Acuity có kho hàng Team Galactic, bị khóa cho đến khi dùng Cipher Key. Bên trong, đánh lính gác rồi đến tổng bộ Galactic ở Veilstone (vào qua thành phố) - dọn các cơ sở này là tiến trình cốt truyện bắt buộc trước Spear Pillar. Trữ vật phẩm đầy đủ; các trận ở đây thuộc hàng khó nhất trước Elite Four."
+        "heading": "Mt. Coronet và Route 216–217",
+        "text": "Vào phần bắc Mt. Coronet từ Route 211. Mang Strength và cân nhắc Defog để xua sương. Qua Route 216 và 217, nhặt HM08 Rock Climb ở phía đông bắc nhà người đi bộ đường dài rồi đến Snowpoint City."
       },
       {
-        "heading": "Thị trấn Snowpoint và Huy hiệu Icicle",
-        "text": "Snowpoint City là thị trấn nghỉ dưỡng mùa đông; thủ lĩnh Gym Candice dùng Pokémon hệ Băng (đội hình thường gồm các mối đe dọa như Abomasnow và Froslass). Đánh bại cô để nhận Huy hiệu Icicle, mở khóa Rock Climb ngoài trận đấu - cần cho Victory Road và đỉnh Mt. Coronet."
+        "heading": "Candice và Icicle Badge",
+        "text": "Trượt trên băng để phá các quả cầu tuyết chặn lối. Candice dùng Snover cấp 38, Sneasel cấp 38, Medicham cấp 40 và Abomasnow cấp 42. Bạn nhận Icicle Badge và TM72 Avalanche. Huy hiệu cho phép dùng Rock Climb ngoài trận."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Đi Route 217 lên phía bắc, sống sót qua sự cố vệ thần hồ nước, dọn kho hàng Galactic ở Lake Acuity và tổng bộ Galactic ở Veilstone, đến Snowpoint City, lấy HM08 Rock Climb trên Route 217 và đánh bại Candice nhận Huy hiệu Icicle."
+        "heading": "Lake Acuity và manh mối tiếp theo",
+        "text": "Trở lại Acuity Lakefront rồi vào Lake Acuity. Jupiter đã thắng Barry và trở về trụ sở Galactic ở Veilstone. Hãy tới thành phố đó."
       }
     ],
     "references": [
       "https://www.supercheats.com/guides/pokemon-diamond/mt-coronet-spear-pillar",
       "https://pokemondb.net/diamond-pearl/hms",
-      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough"
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_15",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_16",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_17"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -396,38 +417,41 @@
     "gameVersion": "pearl",
     "language": "vi",
     "order": 12,
-    "chapterTitle": "Đột kích Tổng bộ Galactic & Palkia triệu hồi tại Spear Pillar",
-    "description": "Đánh chiếm tổng bộ Team Galactic ở Veilstone, leo Mt. Coronet đến Spear Pillar, chiến cùng Mars, Jupiter và Cyrus khi các vệ thần hồ nước can thiệp, và đối mặt Palkia - linh vật của bản Pearl.",
+    "chapterTitle": "Trụ sở Veilstone, Palkia tại Spear Pillar",
+    "description": "Giải thoát các vệ thần hồ ở Veilstone, đối mặt Palkia trên Mt. Coronet rồi đến Sunyshore.",
     "sections": [
       {
-        "heading": "Tổng bộ Team Galactic ở Veilstone",
-        "text": "Sau khi có tiến trình cốt truyện, xâm nhập tổng bộ Team Galactic ở Veilstone - căn cứ nhiều tầng dưới lòng thành phố. Đánh xuyên qua Grunt và Tư lệnh đến lõi; cuộc đột kích này là bước bắt buộc của cốt truyện, mang lại vật phẩm hữu ích và tiến triển đến trận đối đầu Cyrus tại Spear Pillar."
+        "heading": "Đột kích trụ sở Galactic ở Veilstone",
+        "text": "Nói với lính Galactic ngoài trụ sở và nhặt Storage Key hắn đánh rơi. Vào kho Galactic, lấy Galactic Key bên trong rồi dùng nó tại trụ sở. Đánh bại Cyrus để nhận Master Ball, thắng Saturn rồi bấm nút trên máy để thả các vệ thần hồ."
       },
       {
-        "heading": "Mt. Coronet phía bắc và Spear Pillar",
-        "text": "Quay lại phần bắc của Mt. Coronet và leo lên Spear Pillar - đỉnh núi. Đường đi được lính Galactic canh giữ; hãy trữ đồ và đảm bảo đội hình chịu được đối thủ mạnh - đây là hành trình tiếp cận cao trào của game."
+        "heading": "Leo Mt. Coronet",
+        "text": "Vào nam Mt. Coronet từ Route 207 hoặc 208. Dùng Surf, Rock Climb và Strength khi leo núi. Đi tiếp qua các hang trên cao và vùng tuyết bên ngoài để đến Spear Pillar."
       },
       {
-        "heading": "Các trận đánh Tư lệnh",
-        "text": "Tại trụ đá bạn đối đầu trận đôi với Tư lệnh Mars và Jupiter, có đối thủ hỗ trợ, rồi trận đơn tái đấu với trùm Team Galactic Cyrus. Hãy lưu game và hồi phục trước - đây là những trận cốt truyện khó nhất game."
+        "heading": "Các trận ở Spear Pillar",
+        "text": "Sau khi thắng lính gác, cùng Barry đấu Mars và Jupiter. Khi các vệ thần hồ ngăn nghi lễ, hãy đấu Cyrus một mình."
       },
       {
-        "heading": "Palkia và các vệ thần hồ nước",
-        "text": "Cyrus định khống chế Pokémon của không gian. Ở Pokémon Pearl, Palkia (hệ Nước/Long, người tạo ra không gian) thức tỉnh - bản Diamond là Dialga. Các vệ thần hồ nước Uxie, Mesprit và Azelf can thiệp, phá vỡ Red Chain trói buộc linh thú. Chiến với Palkia; bạn có thể bắt, đánh bại hoặc bỏ chạy - nếu đánh bại, có thể quay lại sau."
+        "heading": "Palkia và Lustrous Orb",
+        "text": "Lưu game trước khi tiếp cận Palkia cấp 47. Sau khi xử lý cuộc chạm trán, nhặt Lustrous Orb phía sau. Lối chặn ở Route 222 đã được dỡ."
       },
       {
-        "heading": "Sau sự việc",
-        "text": "Nếu bắt được Palkia, hãy nhận Lustrous Orb (người chơi Diamond được Adamant Orb) để tăng sức mạnh. Các vệ thần hồ nước sau đó phân tán về hồ của chúng - Uxie về Lake Acuity, Azelf về Lake Valor, Mesprit lang thang khắp Sinnoh - tất cả đều bắt được sau. Đi đến Sunyshore City lấy Huy hiệu Beacon, rồi Victory Road và Pokémon League."
+        "heading": "Route 222 và Sunyshore",
+        "text": "Đi về phía đông theo Route 222 từ Valor Lakefront. Ở Sunyshore, gặp Flint rồi đến Vista Lighthouse nói chuyện để Volkner trở về Gym."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Dọn tổng bộ Galactic ở Veilstone, leo Mt. Coronet phía bắc đến Spear Pillar, đánh bại Mars/Jupiter và Cyrus, quyết định có bắt Palkia hay không và nhận Lustrous Orb, rồi đến Sunyshore City."
+        "heading": "Điểm đến kế tiếp là Gym Sunyshore",
+        "text": "Hồi phục ở Sunyshore và chuẩn bị đối đầu Volkner. Chương 13 hướng dẫn lấy Beacon Badge, Waterfall và đến League."
       }
     ],
     "references": [
       "https://www.supercheats.com/guides/pokemon-diamond/mt-coronet-spear-pillar",
       "https://www.psypokes.com/dp/walkthrough.php?part=8",
-      "https://pokemondb.net/diamond-pearl/exclusive"
+      "https://pokemondb.net/diamond-pearl/exclusive",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_17",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_18",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_19"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -436,33 +460,36 @@
     "language": "vi",
     "order": 13,
     "chapterTitle": "Con đường Victory Road, Tứ Đại Thiên Vương & Nhà Vô Địch Cynthia",
-    "description": "Lấy Huy hiệu Beacon từ Volkner ở Sunyshore, vượt Victory Road bằng các HM ngoài trận, rồi đánh bại đối thủ, Tứ Đại Thiên Vương và Nhà Vô Địch Cynthia để trở thành nhà vô địch Sinnoh.",
+    "description": "Vượt Victory Road rồi thắng Barry, Tứ Đại Thiên Vương và nhà vô địch Cynthia.",
     "sections": [
       {
-        "heading": "Thị trấn Sunyshore và Huy hiệu Beacon",
-        "text": "Sau Spear Pillar, đi đến Sunyshore City qua Route 222. Thủ lĩnh Gym Volkner dùng Pokémon hệ Điện; đánh bại ông để nhận Huy hiệu Beacon, mở khóa HM07 Waterfall (do Jasmine tặng trên bãi biển sau đó). Waterfall cần cho đoạn cuối Victory Road và nhiều lối thoát hang động."
+        "heading": "Sunyshore và Beacon Badge",
+        "text": "Dùng các nút màu để xoay lối đi trong Gym. Volkner có Raichu, Ambipom, Octillery và Luxray. Thắng để nhận Beacon Badge và TM57 Charge Beam, rồi gặp Jasmine ở bãi biển phía bắc để lấy HM07 Waterfall."
       },
       {
         "heading": "Victory Road",
-        "text": "Route 223 dẫn từ Sunyshore đến Pokémon League; Victory Road là hành trình dài thử thách trước Tứ Đại Thiên Vương. Hãy mang đội hình đã hồi đầy và đủ cấp - đảm bảo có HM ngoài trận nơi cần thiết: đoạn Rock Climb, tảng đá Strength và thác Waterfall ở lối ra. Pokémon hoang ở đây rất mạnh; nên cày cấp trước."
+        "text": "Dùng Surf đi về phía bắc theo Route 223 rồi vượt thác để đến Pokémon Center và cửa hang Victory Road. Trong hang cần Rock Climb, Rock Smash, Strength, Surf và Waterfall. Hồi phục tại League trước khi đấu Barry hoặc qua cửa kiểm tra huy hiệu."
       },
       {
         "heading": "Tứ Đại Thiên Vương",
-        "text": "Trong tòa nhà Pokémon League, đối thủ sẽ chiến với bạn trước, rồi Tứ Đại Thiên Vương theo thứ tự: Aaron (Côn trùng), Bertha (Đất), Flint (Hỏa) và Lucian (Tâm linh). Hãy mang khắc chế hệ - đội Đất và Hỏa đánh rất đau, còn Pokémon hệ Tâm linh của Lucian sợ hệ Bóng tối và Ma. Hồi phục giữa các trận bằng tiện ích trong tòa nhà."
+        "text": "Lần lượt đấu Aaron, Bertha, Flint và Lucian. Pokémon chủ lực của họ là Drapion, Hippowdon, Infernape và Bronzong. Mang đồ hồi phục và phục hồi PP vì phải hoàn thành chuỗi trận mà không quay lại Pokémon Center."
       },
       {
         "heading": "Nhà vô địch Cynthia",
-        "text": "Sau Tứ Đại Thiên Vương, Cynthia chờ bạn với tư cách Nhà Vô Địch Sinnoh. Đội hình của cô thường gồm Garchomp, Roserade, Lucario và Milotic ở cấp cao - một trong những đội vô địch mạnh nhất series. Đánh bại cô để trở thành Nhà Vô Địch và xem phần kết; xung đột chính đã giải quyết nhưng Sinnoh mở ra khám phá hậu game."
+        "text": "Cynthia dùng Spiritomb, Roserade, Gastrodon, Lucario, Milotic và Garchomp. Dành một chiêu Ice để đối phó Garchomp cấp 66 và cân nhắc chiêu Grass để đánh Gastrodon. Thắng Cynthia để vào Hall of Fame."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Đánh bại Volkner lấy Huy hiệu Beacon và HM07 Waterfall, dọn Victory Road, thắng trận đối thủ và cả bốn Thiên Vương, đánh bại Cynthia, rồi quay về Sandgem Town để bắt đầu các nội dung hậu game."
+        "heading": "Sau phần danh đề",
+        "text": "Trở lại Sandgem khi đã gặp đủ 150 Pokémon theo yêu cầu của Sinnoh Pokédex. Rowan và Oak giúp mở National Pokédex và Pal Park. Đi phà từ Snowpoint đến Fight Area."
       }
     ],
     "references": [
       "https://pokedream.com/games/diamondpearl/walkthrough/18-pokemonleague.php",
       "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Victory_Road",
-      "https://pokemondb.net/diamond-pearl"
+      "https://pokemondb.net/diamond-pearl",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_19",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_21"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -471,7 +498,7 @@
     "language": "vi",
     "order": 14,
     "chapterTitle": "Bí mật Pokémon Siêu Hiếm & Huyền Thoại (Hậu game)",
-    "description": "Các linh thú và bí mật hậu game của Pearl: Pokémon độc quyền phiên bản, Giratina dạng Origin trong Turnback Cave, các vệ thần hồ nước, Regis và Regigigas, trứng Manaphy và Phione, cùng các Pokémon huyền thoại chỉ qua sự kiện.",
+    "description": "Tìm Giratina, các vệ thần hồ, Regigigas, Heatran, Cresselia, Rotom và Manaphy trong bản Pearl nguyên bản.",
     "sections": [
       {
         "heading": "Pokémon độc quyền phiên bản",
@@ -479,29 +506,40 @@
       },
       {
         "heading": "Giratina trong Turnback Cave",
-        "text": "Sau các sự kiện Spear Pillar, Turnback Cave ở phần bắc Mt. Coronet nối sâu vào trong núi và là nơi có Giratina dạng Origin - Pokémon vặn xoắn không gian. Hãy mang kế hoạch chịu hệ Bóng tối/Ma; đây là một trong những linh thú tùy chọn khó nhất của Pearl."
+        "text": "Khi có National Pokédex, theo Spring Path từ Route 214 đến Sendoff Spring rồi dùng Rock Climb để vào Turnback Cave. Qua ba phòng có cột trước khi đi vào đủ 30 phòng để gặp Giratina cấp 70 dạng Altered Forme."
       },
       {
-        "heading": "Vệ thần hồ nước và các Regis",
-        "text": "Uxie chờ ở Lake Acuity, Azelf ở Lake Valor và Mesprit lang thang khắp Sinnoh - cả ba đều bắt được hậu game. Các Regis: Regirock ở Route 206 (cần Huy hiệu Relic để đẩy tảng đá), Regice trong hang Route 217 (cần Huy hiệu Icicle) và Registeel ở Route 228. Bắt đủ ba con, sau đó có thể khiêu chiến Regigigas trong Snowpoint Temple."
+        "heading": "Các vệ thần hồ",
+        "text": "Sau Spear Pillar, dùng Surf đến hang ở Lake Acuity và Lake Valor để gặp Uxie và Azelf, cả hai cấp 50. Gặp Mesprit trong Verity Cavern để Pokémon cấp 50 này đi lang thang. Theo dấu bằng Marking Map của Pokétch."
       },
       {
-        "heading": "Trứng Manaphy và Phione",
-        "text": "Trao đổi với một NPC cụ thể sẽ nhận Trứng Manaphy; ấp ra Manaphy - loài không thể sinh sản, thay vào đó việc lai tạo sẽ cho trứng Phione. Trứng này là nội dung thời Diamond/Pearl, có sẵn qua trao đổi trong game."
+        "heading": "Manaphy và Phione",
+        "text": "Trên thiết bị tương thích, chuyển trứng Manaphy từ Pokémon Ranger sau khi hoàn thành nhiệm vụ tương ứng. Nhận và ấp trứng trong Diamond hoặc Pearl, sau đó ghép Manaphy với Ditto để nhận trứng Phione. Phione không tiến hóa."
       },
       {
-        "heading": "Pokémon huyền thoại chỉ qua sự kiện và vắng mặt",
-        "text": "Jirachi (qua sự kiện Wish Egg), Arceus, Darkrai, Shaymin và Heatran không thể bắt bình thường trong Pearl - nội dung chính của Darkrai/Shaymin/Heatran thuộc Platinum, còn Rotom/Cresselia ở D/P là vật phẩm phát sự kiện. Đừng mong nội dung Stark Mountain trong Pearl."
+        "heading": "Regigigas tại Snowpoint Temple",
+        "text": "Sau khi có National Pokédex, đưa Regirock, Regice và Registeel nhận qua chuyển hoặc trao đổi Pokémon vào Snowpoint Temple. Đủ ba Pokémon sẽ đánh thức Regigigas cấp 70."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Trao đổi lấy Pokémon độc quyền Diamond, bắt Giratina trong Turnback Cave, bắt Uxie/Azelf và tìm Mesprit, sưu tập các Regis để gặp Regigigas, nhận trứng Manaphy và lai tạo Phione."
+        "heading": "Heatran tại Stark Mountain",
+        "text": "Khám phá Stark Mountain cùng Buck. Khi cậu ấy lấy Magma Stone, ghé nhà ông của Buck ở Survival Area và nói chuyện với Buck ở đó. Trở lại phòng đặt đá để gặp Heatran cấp 70."
+      },
+      {
+        "heading": "Cresselia và Lunar Wing",
+        "text": "Thăm đứa trẻ bị bệnh của thủy thủ ở Canalave rồi đi tàu tới Fullmoon Island. Cresselia bỏ đi và để lại Lunar Wing. Mang vật phẩm về cho đứa trẻ rồi theo dõi Cresselia cấp 50 khắp Sinnoh bằng Marking Map."
+      },
+      {
+        "heading": "Rotom và các cuộc gặp lịch sử qua sự kiện",
+        "text": "Khi có National Pokédex, vào Old Chateau ban đêm và kiểm tra TV trên lầu để gặp Rotom cấp 15. Diamond và Pearl nguyên bản không được phát hành chính thức các vật phẩm mở cuộc gặp Darkrai, Shaymin hoặc Arceus."
       }
     ],
     "references": [
       "https://pokemondb.net/diamond-pearl/exclusive",
-      "https://marriland.com/diamond-pearl/walkthrough/post-game/",
-      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough"
+      "https://strategywiki.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl/Walkthrough",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_25",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_28",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_29",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Diamond_and_Pearl"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -509,38 +547,42 @@
     "gameVersion": "pearl",
     "language": "vi",
     "order": 15,
-    "chapterTitle": "Hậu game, Battle Tower & Vườn Cúp Chiến Thắng",
-    "description": "Hậu game Sinnoh: National Dex qua Pal Park và PokéRadar, Route 219-221, Trophy Garden, săn sâu ở Great Marsh, và Battle Frontier với năm cơ sở.",
+    "chapterTitle": "Battle Tower hậu game, Pal Park và sự kiện hằng ngày",
+    "description": "Mở National Pokédex rồi khám phá Battle Zone, Pal Park và Trophy Garden.",
     "sections": [
       {
-        "heading": "National Dex, Pal Park và PokéRadar",
-        "text": "Sau khi đánh bại Elite Four và gặp đủ 150 mục Pokédex Sinnoh (bà lão ở Celestic Town có thể cho xem hình linh thú độc quyền phiên bản nếu cần), quay về gặp Giáo sư Rowan ở Sandgem Town. Giáo sư Oak xuất hiện và tặng National Dex, mở khóa Pal Park (chuyển Pokémon từ game GBA qua khe DS) và PokéRadar để tìm gặp Pokémon hiếm trong bụi cỏ."
+        "heading": "Battle Zone và Battle Tower",
+        "text": "Sau khi vào Hall of Fame, đi phà từ Snowpoint đến Fight Area rồi vào Battle Park. Battle Tower có các lượt gồm bảy trận và thưởng BP để đổi quà. Pokémon trên cấp 50 được hạ xuống cấp 50 và không được dùng trùng vật phẩm cầm tay."
       },
       {
-        "heading": "Route 219-221 và khu vực hậu game",
-        "text": "Các route mới mở ra hậu game với thêm Pokémon hoang; khám phá để bắt loài không có sớm. Sinnoh Underground cũng cho phép đào tìm vật phẩm, sphere và hóa thạch."
+        "heading": "National Pokédex và Poké Radar",
+        "text": "Sau khi vào Hall of Fame và gặp đủ 150 Pokémon theo yêu cầu của Sinnoh Pokédex, đến phòng thí nghiệm của Rowan tại Sandgem. Bà của Cynthia ở Celestic có thể cho bạn xem mục Pokédex của linh vật bản còn lại. Nhận National Pokédex và Poké Radar, rồi dùng Radar để nối chuỗi gặp Pokémon ở bãi cỏ phù hợp."
+      },
+      {
+        "heading": "Pal Park trên Route 221",
+        "text": "Đến Route 221 qua Route 219 và 220. Trên máy Nintendo DS tương thích có khe GBA, chuyển sáu Pokémon mỗi lượt từ băng thế hệ III phù hợp rồi bắt lại trong Catching Show. Diamond và Pearl giới hạn một lượt mỗi ngày cho mỗi băng nguồn."
+      },
+      {
+        "heading": "Các tuyến đường Battle Zone",
+        "text": "Trở lại Fight Area với National Pokédex. Route 225 dẫn tới Survival Area, Route 226 và 227 dẫn tới Stark Mountain. Route 228 và 229 dẫn tới Resort Area, còn Route 230 nối ngược về phía tây."
       },
       {
         "heading": "Trophy Garden",
-        "text": "Sau Game Corner ở Veilstone, Trophy Garden trao Pokémon dựa trên Game Coin của bạn; đội hình thay đổi theo ngày và khác nhau giữa bản Diamond và Pearl. Kiếm Game Coin ở máy đánh bạc Game Corner để sưu tập cư dân của nó."
+        "text": "Ghé Pokémon Mansion trên Route 212. Sau khi mở National Pokédex, hỏi ông Backlot về loài Pokémon đặc biệt được thêm vào Trophy Garden. Cả loài mới nhất và loài được thêm ngay trước đó đều có thể xuất hiện."
       },
       {
-        "heading": "Battle Frontier",
-        "text": "Ở Snowpoint City, Battle Frontier gồm năm cơ sở - Battle Tower, Battle Arcade, Battle Factory, Battle Hall và Battle Castle - nơi bạn chiến với trainer AI để lấy Battle Point. Đổi BP lấy vật phẩm, TM và move tutor, đồng thời leo hạng từng cơ sở. Đây là thử thách hậu game chính của Pearl."
-      },
-      {
-        "heading": "Great Marsh và Fight Area",
-        "text": "Quay lại Pastoria Great Marsh cho các lượt safari sâu hơn và Pokémon của ngày; Fight Area gần đó có các trận trainer tùy chọn. Cả hai đều thưởng cho việc quay lại nhiều lần với Pokémon hiếm."
-      },
-      {
-        "heading": "Danh sách việc cần làm",
-        "text": "Lấy National Dex từ Rowan/Oak, dùng Pal Park và PokéRadar, khám phá route hậu game và Underground, ghé Trophy Garden, leo hạng Battle Frontier và quay lại Great Marsh."
+        "heading": "Các hoạt động có thể lặp lại",
+        "text": "Thử xổ số hằng ngày tại Jubilife TV, dùng ống nhòm ở Pastoria Great Marsh để xem Pokémon xuất hiện luân phiên và dùng Vs. Seeker ngoài trời gần huấn luyện viên phù hợp để tái đấu."
       }
     ],
     "references": [
       "https://pokemondb.net/diamond-pearl",
-      "https://marriland.com/diamond-pearl/walkthrough/post-game/",
-      "https://gamefaqs.gamespot.com/ds/925602-pokemon-pearl-version/faqs/54062"
+      "https://gamefaqs.gamespot.com/ds/925602-pokemon-pearl-version/faqs/54062",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_13",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_22",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_23",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_24",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl/Part_26"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -552,30 +594,32 @@
     "description": "Chương tham khảo cho Pearl: vị trí và Huy hiệu cần của từng HM, bốn giao dịch NPC, vật phẩm chính như các app Pokétch, và mẹo xây đội hình.",
     "sections": [
       {
-        "heading": "Vị trí HM và Huy hiệu yêu cầu",
-        "text": "HM01 Cut: Cynthia ở Eterna City (cần Huy hiệu Forest để dùng ngoài trận). HM02 Fly: kho hàng Galactic ở Veilstone sau khi đánh bại hai Grunt (cần Huy hiệu Cobble). HM03 Surf: bà nội Cynthia ở Celestic Town sau khi hoàn thành yêu cầu của bà (cần Huy hiệu Relic). HM04 Strength: bà lão ở tầng 5 Lost Tower trong D/P (cần Huy hiệu Mine). HM05 Defog: cậu bé ở lối vào Great Marsh (cần Huy hiệu Fen). HM06 Rock Smash: Hiker ở Oreburgh Gate (cần Huy hiệu Coal). HM07 Waterfall: Jasmine ở Sunyshore sau khi đánh bại Volkner (cần Huy hiệu Beacon). HM08 Rock Climb: Route 217 gần nhà hiker (cần Huy hiệu Icicle)."
+        "heading": "Vị trí HM và huy hiệu cần có",
+        "text": "Cut: Cynthia ở Eterna, Forest Badge. Fly: cửa kho Galactic sau khi giúp trợ lý Rowan, Cobble Badge. Surf: bà của Cynthia ở Celestic, Relic Badge. Strength: tầng 5 Lost Tower, Mine Badge. Defog: Great Marsh, Fen Badge. Rock Smash: Oreburgh Gate, Coal Badge. Waterfall: Jasmine trên bãi biển Sunyshore, Beacon Badge. Rock Climb: gần nhà người đi bộ đường dài ở Route 217, Icicle Badge."
       },
       {
         "heading": "Trao đổi trong game",
         "text": "Có bốn giao dịch NPC trong Pearl: Oreburgh City - đổi Machop lấy Abra (mang Oran Berry); Eterna City - đổi Buizel lấy Chatot; Snowpoint City - đổi Medicham lấy Haunter (nó giữ Everstone, hãy tháo trước khi trao đổi tiếp nếu muốn Gengar); Sea Route 226 - đổi Finneon lấy Magikarp. Pokémon nhận qua trao đổi được cộng kinh nghiệm nhưng có thể không nghe lệnh nếu thiếu Huy hiệu."
       },
       {
-        "heading": "Pokétch và vật phẩm chính",
-        "text": "Pokétch (từ nhiệm vụ chú hề ở Jubilife) có tổng cộng 25 app - nổi bật gồm Dowsing Machine (tìm vật phẩm), Berry Searcher, Marking Map, Chain Counter, Day Care Checker và bộ đếm bước chân. Vật phẩm chính khác: Town Map và Running Shoes (đầu game), Parcel (Jubilife), Cipher Key (kho hàng Galactic), và Move Deleter ở Canalave City để xóa chiêu HM."
+        "heading": "Vật phẩm nhiệm vụ và dịch vụ",
+        "text": "Nhận Explorer’s Kit ở Eterna, tìm đồ ẩn bằng Dowsing Machine của Pokétch và dùng Vs. Seeker để tái đấu với huấn luyện viên đủ điều kiện ngoài trời. Gặp Move Deleter ở Canalave để xóa chiêu HM hoặc Move Reminder ở Pastoria để học lại chiêu bằng Heart Scale."
       },
       {
         "heading": "Mẹo đội hình và tiến trình",
         "text": "Khắc chế hệ quan trọng hơn cấp độ: hãy có đáp án cho Đá/Đất (Bay, Nước, Cỏ), Hỏa (Nước, Đất) và Tâm linh (Bóng tối, Ma). Dạy chiêu HM cho một 'bạn HM' như Bidoof/Bibarel thay vì Pokémon chính, và dùng Move Deleter khi đã mở khóa. Pokémon độc quyền Pearl - đặc biệt dòng Spheal và Bagon - rất đáng bắt cho National Dex."
       },
       {
-        "heading": "Danh sách việc cần làm",
-        "text": "Thu thập đủ tám HM ở vị trí đã liệt kê, hoàn thành bốn giao dịch NPC, sưu tầm app Pokétch, ghé Move Deleter, và duy trì đội hình cân bằng cho Victory Road và Battle Frontier."
+        "heading": "Sau khi kiểm tra chiêu ngoài trận",
+        "text": "Battle Tower tùy chọn nằm ở Fight Area. Chuẩn bị chiêu ngoài trận cho Victory Road riêng với đội dùng trong Battle Tower."
       }
     ],
     "references": [
       "https://pokemondb.net/diamond-pearl/hms",
       "https://www.smogon.com/ingame/guides/dp-tms",
-      "https://www.pokemon-france.com/en/guides/diamond-pearl-platinum/gift-unique-pokemon/"
+      "https://www.pokemon-france.com/en/guides/diamond-pearl-platinum/gift-unique-pokemon/",
+      "https://bulbapedia.bulbagarden.net/wiki/HM",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Diamond,_Pearl,_and_Platinum"
     ],
     "verifiedOn": "2026-12-02"
   }

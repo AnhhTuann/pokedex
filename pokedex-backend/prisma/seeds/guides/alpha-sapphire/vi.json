@@ -159,7 +159,7 @@
     "gameVersion": "alpha-sapphire",
     "language": "vi",
     "order": 5,
-    "chapterTitle": "Đánh bại Maxie tại Chimney Mountain & Heat Badge",
+    "chapterTitle": "Đánh bại Archie tại Mt. Chimney và nhận Huy hiệu Heat",
     "description": "Vượt Route 111-114 cứu Professor Cozmo khỏi tay Team Aqua, leo Mt. Chimney đánh bại thủ lĩnh Archie và nhận Heat Badge từ Flannery tại Lavaridge.",
     "sections": [
       {
@@ -196,7 +196,7 @@
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/07-mt-chimney-jagged-pass-lavaridge-flannery/",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_7"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "alpha-sapphire",
@@ -280,7 +280,7 @@
     "gameVersion": "alpha-sapphire",
     "language": "vi",
     "order": 8,
-    "chapterTitle": "Đột kích căn cứ địa Magma Hideout & Mind Badge",
+    "chapterTitle": "Căn cứ Aqua tại Lilycove và Huy hiệu Mind ở Mossdeep",
     "description": "Leo Mt. Pyre lấy orb, đuổi theo tàu ngầm đến Lilycove, xông vào Team Aqua Hideout lấy Master Ball, rồi đến Mossdeep đánh Tate & Liza nhận Mind Badge và HM07 Dive.",
     "sections": [
       {
@@ -289,11 +289,11 @@
       },
       {
         "heading": "Đỉnh Mt. Pyre - trận orb",
-        "text": "Trên đỉnh đánh các grunt; thủ lĩnh Team Aqua lấy một orb và rời đi, admin Matt ở.<|sep|>in Alpha Sapphire tặng một Sharpedo cấp cao. Sau trận, các trưởng lão trao bạn orb còn lại — cả hai orb đều cần cho Primal Reversion của Kyogre."
+        "text": "Trên đỉnh núi, Archie lấy Blue Orb rồi đi Slateport. Thắng Sharpedo cấp 38 của Matt rồi nhận Red Orb từ đôi vợ chồng trông coi hai viên ngọc. Hãy giữ nó để mang đến Cave of Origin sau này."
       },
       {
         "heading": "Lilycove City - trận đối thủ và Altarianite",
-        "text": "Fly đến Slateport, hai grunt Team Aqua trộm tàu ngầm ở bến cảng — Captain Stern đưa bạn đến Lilycove City. Trên bậc thang phía bắc Pokémon Center, đối thủ đấu với đội mạnh nhất từ trước đến nay (Pokémon cấp 37-39). Thắng mở nửa bắc thành phố: cửa hàng bách hóa và Move Deleter. Trong ngôi nhà phía đông Pokémon Center, đưa Altaria cho người đàn ông để nhận Altarianite."
+        "text": "Về Slateport Harbor và gặp Captain Stern đang trả lời phỏng vấn. Theo ông vào trong, thắng hai Aqua Grunt và chứng kiến Team Aqua cướp tàu ngầm. Tới Lilycove, đấu đối thủ của bạn gần bách hóa rồi từ bãi biển đi tới căn cứ. Có thể cho người đàn ông trong nhà phía đông Pokémon Center xem Altaria để nhận Altarianite."
       },
       {
         "heading": "Team Aqua Hideout",
@@ -315,9 +315,13 @@
     "references": [
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/10-mt-pyre-slateport-harbor-lilycove-city/",
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/11-lilycove-hideout-mossdeep-city-tate-and-liza/",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_14"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_14",
+      "https://www.youtube.com/watch?v=A_KX4f2py7E",
+      "https://www.serebii.net/omegarubyalphasapphire/aquamagma.shtml",
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Colored_orbs"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "alpha-sapphire",
@@ -332,15 +336,15 @@
       },
       {
         "heading": "Trận cuối với Archie",
-        "text": "Phòng cuối Seafloor Cavern là trận với thủ lĩnh Archie của Team Aqua — đội hình gồm các Pokémon mạnh như Mightyena, Muk, Crobat và Sharpedo. Đây là lần cuối đối đầu hắn trong cốt truyện chính. Sau trận, Kyogre thức tỉnh gây mưa lớn khắp Hoenn."
+        "text": "Đấu Archie trong phòng sâu nhất. Hắn dùng Mightyena, Muk, Crobat và Sharpedo cầm Sharpedonite. Sharpedo Mega Evolution trong trận này. Sau khi bạn thắng, Archie dùng Blue Orb đánh thức Kyogre và mưa lớn bao phủ Hoenn."
       },
       {
         "heading": "Đến Sootopolis và Cave of Origin",
-        "text": "Quay lại Route 127, rồi tây bắc đến Route 126 — Surf đến phía nam miệng núi lửa trung tâm, Dive rồi nổi lên trong Sootopolis City. Ngay trước Cave of Origin, bạn được tặng Aqua Suit (bản Alpha Sapphire; Omega Ruby là Magma Suit). Hãy SAVE trước khi vào — có cửa quay ra nếu chưa sẵn sàng."
+        "text": "Quay về Route 127 rồi đi về phía tây bắc tới Route 126. Lặn ở phía nam miệng núi lửa rồi nổi lên trong Sootopolis. Mặc Aqua Suit và dùng Red Orb từ Mt. Pyre để tiếp cận Kyogre."
       },
       {
         "heading": "Trận Primal Kyogre",
-        "text": "Xuống đáy Cave of Origin gặp Kyogre cấp 45 — nó tự động Primal Revert ngay khi vào trận (khả năng Primordial Sea thay cho Drizzle). Kyogre có thể bắt được, không bao giờ shiny, và cầm orb sau trận — bạn nhận được orb dùng cho Primal Reversion cùng orb kia từ Archie nên giữ được cả hai. Nếu bỏ chạy hoặc đánh bại nó sẽ xuất hiện lại sau credits."
+        "text": "Lưu game trước cuộc gặp Primal Kyogre cấp 45. Primordial Sea vô hiệu hóa chiêu Lửa gây sát thương. Bắt hoặc đánh bại nó để đi tiếp. Sau đó, Archie trao Blue Orb và Steven trao Eon Flute."
       },
       {
         "heading": "Eon Flute và thời tiết trở lại",
@@ -358,7 +362,10 @@
     "references": [
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/12-seafloor-cavern-sootopolis-city-wallace/",
       "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Cave_of_Origin"
+      "https://bulbapedia.bulbagarden.net/wiki/Cave_of_Origin",
+      "https://www.youtube.com/watch?v=A_KX4f2py7E",
+      "https://www.serebii.net/omegarubyalphasapphire/aquamagma.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Colored_orbs"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -413,7 +420,7 @@
       },
       {
         "heading": "Bước vào Hall of Fame",
-        "text": "Sau khi Steven gục, lễ đăng quang diễn ra: bạn được ghi tên vào Hall of Fame Hoenn, nhận danh hiệu Champion và xem đoạn credits. Từ đây game không kết thúc — bạn có thể tiếp tục săn Pokémon, làm Battle Maison và khám phá toàn bộ Hoenn với đủ 8 huy hiệu và mọi HM."
+        "text": "Hall of Fame ghi danh đội sau khi bạn thắng Steven. Sau danh đề, trở lại phòng tại Littleroot để bắt đầu Delta Episode."
       },
       {
         "heading": "Mega Evolution giờ đã mở",
@@ -421,7 +428,7 @@
       },
       {
         "heading": "Những gì mở ra sau Hall of Fame",
-        "text": "Sau khi là Champion: có thể thách đấu lại Elite Four và các gym leader, truy cập Battle Maison (tháp đấu ở Kiloude City) để nhận phần thưởng, làm Daily/Weekly challenges qua Pokémon-Amie? — lưu ý một số tính năng StreetPass cần kết nối. Quan trọng nhất: Eon Flute đã có sẵn để bay lượn, và Delta Episode sắp bắt đầu."
+        "text": "Sau danh đề, bắt đầu Delta Episode. Hoàn thành phần này để mở Battle Resort và Battle Maison tại đó, đồng thời có thể đấu lại các đội mạnh hơn ở Pokémon League."
       },
       {
         "heading": "Checklist trước Delta Episode",
@@ -429,18 +436,17 @@
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/",
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/14-delta-episode/",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_25"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "alpha-sapphire",
     "language": "vi",
     "order": 12,
     "chapterTitle": "Chương Delta - Cứu thế giới, Rayquaza & Deoxys xuất thế",
-    "description": "Sau credits, Delta Episode bắt đầu: Team Aqua đe dọa Trái Đất bằng thiên thạch, bạn leo Sky Pillar bắt Rayquaza bay ra vũ trụ tiêu diệt thiên thạch và đối đầu Deoxys.",
+    "description": "Sau danh đề, một thiên thạch đe dọa hành tinh. Theo Zinnia tới Sky Pillar, bắt Rayquaza và đối đầu Deoxys ngoài không gian.",
     "sections": [
       {
         "heading": "Sau credits - 'To be continued'",
@@ -460,7 +466,7 @@
       },
       {
         "heading": "Sky Pillar và Rayquaza",
-        "text": "Wallace bảo bạn đến Sky Pillar và đấu với ông ở lối vào Route 131. Leo trụ trong khi Zinnia kể lịch sử Draconids. Trên đỉnh, Rayquaza được triệu hồi và ăn thiên thạch — bạn PHẢI bắt nó ở cấp 70 (nếu bỏ chạy hoặc đánh bại, phải đấu lại). Rayquaza học Dragon Ascent — chiêu cho phép Mega Tiến hóa không cần stone khi đầy HP."
+        "text": "Đấu Wallace ở lối vào Sky Pillar trên Route 131 rồi leo tháp cùng Zinnia. Bắt Rayquaza cấp 70, dạy Dragon Ascent và thắng Zinnia trước chuyến bay vào không gian. Dragon Ascent cho phép Rayquaza Mega Tiến hóa mà không cần Mega Stone."
       },
       {
         "heading": "Bay vào vũ trụ và Deoxys",
@@ -468,14 +474,15 @@
       },
       {
         "heading": "Phần thưởng sau Delta Episode",
-        "text": "Về Littleroot, Norman tặng S.S. Ticket và mẹ bạn tặng Latiosite (ở Alpha Sapphire; Omega Ruby nhận Latiasite — vì Eon đi kèm mỗi bản là Latias/Latios tương ứng). Birch trên Route 101 mở bán starter Johto rồi Unova như quà tham quan. Đây là toàn bộ nội dung cốt truyện chính của game."
+        "text": "Sau Delta Episode, nhận S.S. Ticket từ Norman rồi đi phà đến Battle Resort. Thử sức ở Battle Maison, rồi trở lại thách đấu các đội Pokémon League mạnh hơn. Nếu chưa bắt Deoxys, đánh bại Tứ Đại Thiên Vương và Nhà vô địch lần nữa trước khi quay lại đỉnh Sky Pillar."
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/14-delta-episode/",
-      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+      "https://bulbapedia.bulbagarden.net/wiki/Delta_Episode",
+      "https://www.serebii.net/omegarubyalphasapphire/deltaepisode.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "alpha-sapphire",
@@ -486,7 +493,7 @@
     "sections": [
       {
         "heading": "Mở khóa Soaring",
-        "text": "Sau khi nhận Eon Flute từ Steven ở Cave of Origin, dùng nó bất cứ lúc nào để triệu hồi Latias (ở Alpha Sapphire; Omega Ruby là Latios) — Pokémon sẽ Mega Tiến hóa và cho bạn bay. Quan trọng: Soaring hoạt động kể cả khi bạn không sở hữu Latias/Latios trong game và không cần cầm Mega Stone — chỉ cần Eon Flute."
+        "text": "Steven tặng Eon Flute tại Sootopolis City sau khi xử lý Primal Kyogre ở Cave of Origin. Sáo gọi Mega Latias trong Alpha Sapphire hoặc Mega Latios trong Omega Ruby để bay lượn. Bạn không cần để Pokémon Eon trong đội."
       },
       {
         "heading": "Cách bay và hạ cánh",
@@ -502,7 +509,7 @@
       },
       {
         "heading": "Legendary trên không và Mirage Spot",
-        "text": "Một số legendary chỉ gặp khi Soaring với điều kiện đội hình cụ thể: phía nam Dewford có Dialga (chỉ Alpha Sapphire) hoặc Palkia (chỉ Omega Ruby) khi đội có Uxie, Mesprit, Azelf; phía nam Route 131 có Landorus khi có Tornadus và Thundurus; Thundurus (Alpha Sapphire) khi có Castform; Giratina khi có cả Dialga và Palkia; Kyurem phía bắc Mt. Chimney khi có cả Reshiram và Zekrom. Ngoài ra Mirage Spot legendary: Nameless Cavern (ba hồ nước) cần 3 Pokémon friendship max; Crescent Isle có Cresselia; Pathless Plain có Cobalion; Trackless Forest có Entei vào khung giờ nhất định."
+        "text": "Mang cả ba hộ vệ hồ tới khe nứt phía nam Dewford để gặp Dialga trong Alpha Sapphire hoặc Palkia trong Omega Ruby. Sau đó mang cả Dialga và Palkia để gặp Giratina. Castform làm lộ đám mây gần Fortree City để gặp Thundurus trong Alpha Sapphire. Đưa cả Tornadus và Thundurus vào đám mây để gặp Landorus. Có cả Reshiram và Zekrom để mở Gnarled Den và gặp Kyurem. Mang ba Pokémon có tình bạn tối đa tới Nameless Cavern hoặc ba Pokémon đã luyện tối đa EV tới Pathless Plain. Ho-Oh hoặc Lugia mở Trackless Forest, còn Cresselia ở Mirage Spot hằng ngày hiếm Crescent Isle."
       },
       {
         "heading": "Lợi ích thực tế của Soaring",
@@ -512,7 +519,9 @@
     "references": [
       "https://www.pokemon-france.com/en/jeux-video/rubis-omega-saphir-alpha/mirage-spots/",
       "https://www.serebii.net/pokearth/hoenn/soaringinthesky.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Soaring_in_the_sky"
+      "https://bulbapedia.bulbagarden.net/wiki/Soaring_in_the_sky",
+      "https://www.youtube.com/watch?v=9Lh1b2lFBMQ",
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -579,11 +588,11 @@
     "sections": [
       {
         "heading": "Primal Kyogre - thần thú của Alpha Sapphire",
-        "text": "Kyogre là mascot của Sapphire và cũng là huyền thoại chính của Alpha Sapphire. Bắt được ở Cave of Origin (Sootopolis) cấp 45 sau trận Primal Reversion — nó vào trận đã là Primal form nhưng specimen bắt được là Kyogre thường. Để nó Primal Revert lại cần cầm Blue Orb (orb Team Aqua dùng đánh thức nó); bạn nhận được cả Red Orb lẫn Blue Orb trong cốt truyện. Kyogre không bao giờ shiny."
+        "text": "Gặp Primal Kyogre cấp 45 ở Cave of Origin trong cốt truyện. Có thể ném Poké Ball ngay trong trận này. Kyogre trở về dạng thường sau khi bắt. Cho nó cầm Blue Orb để kích hoạt Primal Reversion trong trận sau. Kyogre ở lần gặp cố định trong Alpha Sapphire không thể là Shiny."
       },
       {
         "heading": "Rayquaza - rồng siêu cổ đại",
-        "text": "Rayquaza chỉ có một cách duy nhất: bắt trong Delta Episode trên đỉnh Sky Pillar ở cấp 70. Nó học Dragon Ascent — chiêu đặc biệt cho phép Mega Tiến hóa thành Mega Rayquaza KHÔNG cần Mega Stone (chỉ cần biết Dragon Ascent và đầy HP). Nếu bỏ chạy hoặc đánh bại nó sẽ phải đấu lại đến khi bắt được — đừng bỏ cuộc giữa trận."
+        "text": "Bắt Rayquaza cấp 70 trên đỉnh Sky Pillar trong Delta Episode. Zinnia dạy Dragon Ascent cho nó sau khi bắt. Biết chiêu này cho phép Rayquaza Mega Evolve mà không cần cầm Mega Stone. Nếu chưa bắt được, hãy đấu lại để tiếp tục cốt truyện."
       },
       {
         "heading": "Latias - Eon của Alpha Sapphire",
@@ -591,15 +600,15 @@
       },
       {
         "heading": "Deoxys - Pokémon ngoài hành tinh",
-        "text": "Deoxys xuất hiện ở cuối Delta Episode sau khi bạn dùng Rayquaza phá hủy thiên thạch trong không gian. Nó có thể chiến đấu hoặc bắt — và có nhiều dạng hình thái (Normal, Attack, Defense, Speed) thay đổi theo khu vực/điều kiện. Đây là Pokémon huyền thoại duy nhất 'đến từ ngoài Trái Đất' trong game."
+        "text": "Đấu Deoxys cấp 80 ngoài không gian sau khi phá hủy thiên thạch trong Delta Episode. Nếu chưa bắt được ở đó, hãy vô địch Pokémon League lần nữa sau tập truyện rồi trở lại đỉnh Sky Pillar để gặp lại."
       },
       {
         "heading": "Legendary qua Soaring và Mirage Spot",
         "text": "Không chỉ trong cốt truyện, Hoenn có cả hệ legendary thế hệ trước săn qua Soaring: Dialga (chỉ Alpha Sapphire) phía nam Dewford với đủ bộ ba hồ nước Uxie/Mesprit/Azelf trong đội; Thundurus (chỉ Alpha Sapphire) với Castform; Landorus với Tornadus+Thundurus; Giratina với Dialga+Palkia; Kyurem phía bắc Mt. Chimney với Reshiram+Zekrom. Mirage Spot có Cresselia (Crescent Isle), Cobalion (Pathless Plain), Entei (Trackless Forest), và bộ ba Azelf/Mesprit/Uxie (Nameless Cavern cần 3 Pokémon friendship max)."
       },
       {
-        "heading": "Event legendary và Mythical",
-        "text": "Một số Pokémon huyền thoại không thể bắt trong game mà chỉ qua Mystery Gift/event đã kết thúc: Jirachi (event 2016), Mew, Celebi... Kiểm tra Pokémon Box/Bank hoặc các distribution còn mở nếu muốn — phần lớn đã ngừng. Absol xuất hiện hoang dã ở Route 120 trong Alpha Sapphire (bản Omega Ruby không có hoặc khác vị trí) — may mắn là không cần event. Seviper và Lunatone là version exclusive của AS ở Route 114/Meteor Falls."
+        "heading": "Lugia tại Sea Mauville",
+        "text": "Để gặp Pokémon huyền thoại ở Sea Mauville trong Alpha Sapphire, tìm Scanner ở khoang ngập nước rồi mang cho Captain Stern tại Slateport City để lấy Tidal Bell. Trở lại phần chìm của Sea Mauville và dùng cổng để gặp Lugia cấp 50. Trong Omega Ruby, Clear Bell và cổng trên boong dẫn tới Ho-Oh."
       },
       {
         "heading": "Checklist săn legendary",
@@ -609,7 +618,9 @@
     "references": [
       "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Primal_Reversion",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Soaring_Legendaries"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Soaring_Legendaries",
+      "https://www.youtube.com/watch?v=9Lh1b2lFBMQ",
+      "https://www.youtube.com/watch?v=804ZyK1mRLI"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -622,19 +633,19 @@
     "sections": [
       {
         "heading": "Tổng quan NPC trade",
-        "text": "Alpha Sapphire (và Omega Ruby) chỉ có 3 giao dịch với NPC trong toàn bộ game — ít hơn nhiều so với các thế hệ trước. Mỗi trade đổi một Pokémon bạn đang có lấy Pokémon của NPC. Trong Generation VI, bạn CÓ THỂ trade ngược lại cho NPC để lấy Pokémon của bạn về — tính năng này khác với Gen II-V. Nickname của Pokémon nhận được không thể đổi."
+        "text": "Alpha Sapphire và Omega Ruby mỗi bản có ba giao dịch NPC. Mỗi giao dịch yêu cầu đúng loài và cho Pokémon có biệt danh, cấp độ và vật phẩm cầm cố định. Hãy chọn cá thể bạn muốn đưa đi trước khi xác nhận."
       },
       {
         "heading": "Trade 1: Slakoth → Makuhita (Rustboro)",
-        "text": "Vị trí: Rustboro City, ngôi nhà ngay cạnh Rustboro Gym. Cậu bé Darrell (tiếng Nhật: Maureen) đổi Slakoth của bạn lấy Makuhita tên 'Makit' cấp 9, OT Darrell, tính cách Brave, cầm X Attack, biết Tackle/Focus Energy/Sand Attack/Arm Thrust. Slakoth tìm nhanh nhất ở Petalburg Woods (tỷ lệ khoảng 5% trong bụi cỏ)."
+        "text": "Darrell sống cạnh Rustboro Gym. Đưa Slakoth bắt ở Petalburg Woods để nhận Makit, Makuhita cấp 9 có Guts, tính cách Brave và cầm X Attack. Nó biết Tackle, Focus Energy, Sand Attack và Arm Thrust."
       },
       {
         "heading": "Trade 2: Spinda → Skitty (Fortree)",
-        "text": "Vị trí: Fortree City, treehouse ngay bên phải Pokémon Center. Cô gái Elyssa (tiếng Nhật: Yukipon) đổi Spinda của bạn lấy Skitty tên 'Skitit' cấp 30, tính cách Naughty, cầm Magost Berry, biết Copycat/Feint Attack/Charm/Wake-Up Slap. Spinda xuất hiện thường xuyên ở Route 113 (khoảng 60%)."
+        "text": "Gặp Elyssa trong căn nhà trên cây cạnh Pokémon Center ở Fortree City. Đưa Spinda bắt ở Route 113 để nhận Skitit, Skitty cấp 30 có Cute Charm, tính cách Naughty và cầm Magost Berry. Nó biết Copycat, Feint Attack, Charm và Wake-Up Slap."
       },
       {
         "heading": "Trade 3: Bellossom → Corsola (Pacifidlog)",
-        "text": "Vị trí: Pacifidlog Town, ngôi nhà phía đông nam Pokémon Center. Bà Lane (tiếng Nhật: Satochin) đổi Bellossom của bạn lấy Corsola tên 'Coroso' cấp 50, tính cách Calm, cầm Heart Scale, biết Power Gem/Mirror Coat/Earth Power/Flail. Bellossom tiến hóa từ Gloom bằng Sun Stone — Gloom hoang dã ở Route 119, 120, 121, 123."
+        "text": "Gặp Lane trong căn nhà phía nam Pokémon Center ở Pacifidlog Town. Đưa Bellossom để nhận Coroso, Corsola cấp 50 có Regenerator, tính cách Calm và cầm Heart Scale. Nó biết Power Gem, Mirror Coat, Earth Power và Flail. Dùng Sun Stone tiến hóa Gloom để chuẩn bị Bellossom."
       },
       {
         "heading": "Pokémon cần chuẩn bị",
@@ -642,13 +653,14 @@
       },
       {
         "heading": "Lưu ý và mẹo",
-        "text": "Vì chỉ có 3 trade, đừng vội vàng trade ngay khi gặp — hãy cân nhắc xem Pokémon nhận được có thực sự hữu ích không. Makuhita khá yếu nhưng tiến hóa thành Hariyama mạnh; Skitty tiến hóa thành Delcatty; Corsola tiến hóa thành Cursola (không phổ biến). Có thể trade lại bất cứ lúc nào nếu đổi ý — Gen VI cho phép trả Pokémon về cho NPC. Một số trade có yêu cầu ẩn (ví dụ phải nói chuyện với người khác trước) — hãy nói chuyện với mọi NPC trong nhà trước khi trade."
+        "text": "Makuhita tiến hóa thành Hariyama và Skitty có thể tiến hóa thành Delcatty bằng Moon Stone. Corsola trong giao dịch là dạng Hoenn và không tiến hóa trong bản này."
       }
     ],
     "references": [
       "https://oraswiki.com/misc-info/in-game-trades/",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire",
-      "https://www.serebii.net/omegarubyalphasapphire/ingametrade.shtml"
+      "https://www.serebii.net/omegarubyalphasapphire/ingametrade.shtml",
+      "https://www.youtube.com/watch?v=WEjw4MHBTc4"
     ],
     "verifiedOn": "2026-12-02"
   }

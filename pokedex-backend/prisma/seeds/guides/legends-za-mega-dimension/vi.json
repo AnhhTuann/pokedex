@@ -16,7 +16,7 @@
       },
       {
         "heading": "Trước khi đi tiếp",
-        "text": "Hoàn thành khảo sát đầu, đấu Korrina theo nhiệm vụ và đánh bại Rogue Mega Absol Z. Kiểm tra danh sách Hyperspace Missions để tìm sự kiện tiếp theo tại Hotel Z trước khi đi khảo sát mới."
+        "text": "Hoàn thành khảo sát đầu, đấu Korrina theo nhiệm vụ và đánh bại Rogue Mega Absol Z. Kiểm tra danh sách Hyperspace Missions để tìm sự kiện tiếp theo tại Hotel Z trước khi đi khảo sát mới. Sau khi thắng, bắt Absol để hoàn thành mục tiêu và nhận Absolite Z."
       }
     ],
     "references": [
@@ -41,7 +41,7 @@
       },
       {
         "heading": "Mục tiêu chính",
-        "text": "Ở Mission 4, đi cùng Ansha và Korrina đến bảo tàng và Café Soleil. Kiểm tra phòng chiến lược ở Mission 5. Ở Mission 6, quay lại khảo sát và thắng Rogue Mega Tatsugiri. Khi trở về Hotel Z, đến thăm Naveen để xong Mission 7."
+        "text": "Ở Mission 4, đi cùng Ansha và Korrina đến bảo tàng và Café Soleil. Kiểm tra phòng chiến lược ở Mission 5. Ở Mission 6, quay lại khảo sát và thắng Rogue Mega Tatsugiri. Khi trở về Hotel Z, đến thăm Naveen để xong Mission 7. Bắt Staraptor sau trận của nó và bắt Tatsugiri sau trận tiếp theo. Cả hai lượt bắt đều là mục tiêu khảo sát."
       },
       {
         "heading": "Trước khi đi tiếp",
@@ -52,7 +52,8 @@
       "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
       "https://legends.pokemon.com/en-us/news/new_allies",
       "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
-      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -65,11 +66,11 @@
     "sections": [
       {
         "heading": "Bắt đầu",
-        "text": "Dùng các dấu nhiệm vụ mới để xong khảo sát Mission 8 và thắng Rogue Mega Meowstic. Tiếp tục khảo sát Mission 9 và đấu Rogue Mega Heatran. Sau đó trở lại Hotel Z và kiểm tra Lida trong Mayhem at Midnight."
+        "text": "Dùng các dấu nhiệm vụ mới để xong khảo sát Mission 8 và thắng Rogue Mega Meowstic. Tiếp tục khảo sát Mission 9 và đấu Rogue Mega Heatran. Sau đó trở lại Hotel Z và kiểm tra Lida trong Mayhem at Midnight. Bắt Meowstic và Heatran sau từng trận để hoàn thành các lượt khảo sát."
       },
       {
         "heading": "Mục tiêu chính",
-        "text": "Hoàn thành khảo sát cuối rồi theo chỉ dẫn cốt truyện vào vùng biến dạng của Darkrai. Khi đấu Rogue Mega Darkrai, quan sát chuỗi tấn công và rời vùng báo hiệu trước khi cho Pokémon quay lại. Bắt Darkrai sau trận rồi xem đoạn kết.",
+        "text": "Trong Nhiệm vụ Hyperspace 11, tích 50.000 điểm khảo sát. Dùng công thức của Corbeau và Philippe cùng Épice Noire để làm Bad Dreams Cruller, rồi mang bánh đến Prism Tower để mở vùng biến dạng. Đấu với Darkrai dạng thường trước rồi đến dạng Rogue Mega. Tránh vùng báo đòn và thu Pokémon đang buồn ngủ về trước khi Bad Dreams của Darkrai rút HP. Sau trận đấu, bắt Darkrai và nhận Mega Stone của nó.",
         "entities": [
           {
             "kind": "pokemon",
@@ -89,7 +90,9 @@
       "https://legends.pokemon.com/en-gb/news/mega-dimension-launch",
       "https://legends.pokemon.com/en-us/news/new_allies",
       "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
-      "https://www.youtube.com/watch?v=LQYL7Wpk7rc"
+      "https://www.youtube.com/watch?v=LQYL7Wpk7rc",
+      "https://www.serebii.net/legendsz-a/hyperspacemissions/hyperspacelumiosesurveyno.6.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -122,7 +125,7 @@
       },
       {
         "heading": "Mục tiêu chính",
-        "text": "Tiếp tục nghiên cứu Rayquaza rồi dùng công thức Delta Old-Fashioned Donut của Ansha cho vùng biến dạng emerald. Chuẩn bị cho cả hai giai đoạn trận Rayquaza và tiếp tục di chuyển khi lốc xoáy xuất hiện. Bắt Rayquaza rồi báo lại Ansha tại Hotel Z.",
+        "text": "Sau khi bắt cả Groudon và Kyogre, lên sân thượng Hotel Z cùng Ansha để làm lộ cổng. Tích 100.000 điểm khảo sát để nhận công thức Delta Old-Fashioned Donut, rồi dùng bánh để đến chỗ Rayquaza. Chuẩn bị cho cả hai giai đoạn và tiếp tục di chuyển khi lốc xoáy xuất hiện. Bắt Rayquaza rồi báo lại với Ansha tại Hotel Z.",
         "entities": [
           {
             "kind": "pokemon",
@@ -136,6 +139,14 @@
       {
         "heading": "Trước khi đi tiếp",
         "text": "Kiểm tra Hyperspace Missions 12–14 rồi tiếp tục hoàn thiện Hyperspace Pokédex, thu thập Mega Stone hoặc làm nhiệm vụ phụ. Các hoạt động này vẫn tiếp tục được sau khi câu chuyện của Ansha kết thúc."
+      },
+      {
+        "heading": "Pokémon huyền ảo trong nhiệm vụ phụ 191–196",
+        "text": "Kiểm tra danh sách nhiệm vụ phụ sau cốt truyện DLC. Nhiệm vụ 191 và 192 dẫn đến Genesect và Marshadow. Nhiệm vụ 193, Dreams of Meltan, có cả Meltan và Melmetal. Làm nhiệm vụ 194–196 để gặp Volcanion, Magearna và Hoopa. Theo dấu của từng nhiệm vụ để tới điểm gặp."
+      },
+      {
+        "heading": "EX3: Raging Lightning",
+        "text": "Hoàn thành The Greatest Gift cùng nhiệm vụ Diancie và Mewtwo (EX1 và EX2). Lấy Popping Candy rồi đưa cho Ansha xem để làm Plasma-Glazed Donut. Theo nhiệm vụ EX3 để đấu Rogue Mega Zeraora. Thắng trận để bắt Zeraora và nhận Zeraorite."
       }
     ],
     "references": [
@@ -143,7 +154,9 @@
       "https://legends.pokemon.com/en-us/news/new_allies",
       "https://www.serebii.net/legendsz-a/hyperspacemissions.shtml",
       "https://www.youtube.com/watch?v=LQYL7Wpk7rc",
-      "https://www.serebii.net/legendsz-a/hyperspacemissions/thegreatestgift.shtml"
+      "https://www.serebii.net/legendsz-a/hyperspacemissions/thegreatestgift.shtml",
+      "https://www.youtube.com/watch?v=KfPPmPZe2lQ",
+      "https://www.youtube.com/watch?v=OyLnnOwKKdU"
     ],
     "verifiedOn": "2026-12-02"
   }

@@ -365,38 +365,40 @@
     "gameVersion": "black-2",
     "language": "en",
     "order": 11,
-    "chapterTitle": "Giant Chasm: Ghetsis and Black Kyurem Awakened",
-    "description": "Fight through Neo Team Plasma in Giant Chasm, watch Kyurem absorb N's dragon, defeat Ghetsis's six-Pokémon team, and receive HM05 Waterfall.",
+    "chapterTitle": "Giant Chasm: Black Kyurem and Ghetsis",
+    "description": "Board the Plasma Frigate in Giant Chasm, defeat Black Kyurem and Ghetsis, then take Route 23 to Victory Road.",
     "sections": [
       {
-        "heading": "Giant Chasm",
-        "text": "Giant Chasm is a forested crater where the Plasma Frigate docks. Fight through waves of Neo Team Plasma grunts in the woods — bring Fighting and Ice coverage plus plenty of healing, because the climactic battles hit hard."
+        "heading": "Return to Giant Chasm",
+        "text": "After the Plasma Frigate leaves Route 21, return through Humilau City and Route 22. Inside Giant Chasm, proceed into the crater forest and board the Plasma Frigate."
       },
       {
-        "heading": "Kyurem and the Two Dragons",
-        "text": "Midway through the chasm, the story reaches its peak: the legendary dragon Kyurem is present, and N's dragon (Zekrom in Black 2, Reshiram in White 2) appears. Kyurem absorbs N's dragon into itself — Black Kyurem in Black 2 — and attacks. You cannot catch Kyurem during the story; it is a scripted event."
+        "heading": "Plasma Frigate and Colress",
+        "text": "On this visit in Black 2, use the switches to move the pipes and reach the Grunts in the side passages. Defeat the Grunt with the Plasma Card, then speak to other Grunts for password clues. Use the card and enter the password at the barrier terminal. Cross to the command area, then use the warp panel to reach Colress."
       },
       {
-        "heading": "The N Battle",
-        "text": "N, the teenage plasma researcher who has been guiding Neo Team Plasma, steps in to fight you with their full team. Treat this as a major boss fight — heal before it and bring your strongest six."
+        "heading": "Black Kyurem at level 55",
+        "text": "After beating Colress, return to the command area and use the other warp panel. Deal with the Shadow Triad, leave the ship and enter the cave on the north side of the forest. N arrives with Zekrom. Ghetsis fuses Kyurem with N’s dragon. Defeat Lv. 55 Black Kyurem with Fighting, Rock, Steel or Dragon moves. Poké Balls cannot be used here."
       },
       {
-        "heading": "Gym Leader Ghetsis",
-        "text": "The final boss is Ghetsis, the mysterious chairman of Team Plasma. His Normal Mode team runs six Pokémon up to Level 52: Cofagrigus, Seismitoad (Water/Ground — only Grass hits it super-effectively), Eelektross (Levitate makes it immune to Ground), Drapion, Toxicroak, and a Life Orb-holding Hydreigon as the ace. Plan coverage for every typing — Hydreigon's Life Orb makes it the biggest threat."
+        "heading": "Ghetsis",
+        "text": "After the dragons separate, Ghetsis challenges you. In Normal Mode he uses Cofagrigus, Seismitoad, Eelektross, Drapion and Toxicroak at level 50, plus Hydreigon at level 52 holding a Life Orb. Grass hits Seismitoad hard, and Eelektross has Levitate."
       },
       {
-        "heading": "Victory and HM05 Waterfall",
-        "text": "After Ghetsis falls, Neo Team Plasma collapses and the chasm calms. At the entrance to Victory Road, N gives you HM05 Waterfall before parting ways. The story chapter ends here — you have all eight badges and the road to the League is open."
-      },
-      {
-        "heading": "What Unlocks Next",
-        "text": "Head to Route 23 and Victory Road. Inside Victory Road, Hugh stops you for one last story battle before you challenge the Elite Four and Champion Iris."
+        "heading": "Continue to Victory Road",
+        "text": "After defeating Ghetsis, return through the crater and take the exit to Route 23. You can catch regular Kyurem and obtain the DNA Splicers in the postgame after catching Zekrom at Dragonspiral Tower."
       }
     ],
     "references": [
       "https://pokemonblack2.org/walkthrough/humilau-city/",
       "https://www.serebii.net/black2white2/gyms.shtml",
-      "https://www.thonky.com/pokemon-black-2-white-2/"
+      "https://www.thonky.com/pokemon-black-2-white-2/",
+      "https://www.youtube.com/watch?v=dQEUj8OOT4k",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2/Part_14",
+      "https://www.youtube.com/watch?v=pQZx9E1rOtA",
+      "https://www.youtube.com/watch?v=tPCmIMe2IEA",
+      "https://bulbapedia.bulbagarden.net/wiki/Plasma_Frigate",
+      "https://www.serebii.net/pokearth/unova/plasmafrigate.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -483,7 +485,7 @@
     "sections": [
       {
         "heading": "Alder and the Black Tower",
-        "text": "The first post-game stop is Floccesy Town, where Professor Juniper's colleague Alder challenges you. Beat him and he opens the Black Tower (White 2 gets White Treehollow instead) — a ten-area battle facility where enemy levels rise as you climb. Clear all ten areas and Benga gives you a guaranteed shiny Gible (White 2 players get a shiny Dratini)."
+        "text": "After the Hall of Fame, battle Alder in Floccesy Town to open Black Tower. Clear its ten areas and defeat Benga in Area 10. Find him afterward at Alder’s house in Floccesy Town to receive a Shiny Gible."
       },
       {
         "heading": "N's Castle and Zekrom",
@@ -499,13 +501,15 @@
       },
       {
         "heading": "More Post-Game Goals",
-        "text": "Beyond the legendaries: win the World Leaders Tournament ten times to unlock the Champions Tournament (where Red appears), raise Join Avenue to high rank for shop discounts, finish Pokéstar's post-game films, complete the National Pokédex for the Shiny Charm from Cedric and Professor Juniper, and fill the Unova Pokédex to earn the Nature Preserve permit and a shiny Haxorus."
+        "text": "At the Pokémon World Tournament, win the World Leaders Tournament ten times to unlock the Champions Tournament. Register the required Unova Pokédex species as seen and ask Professor Juniper for the Permit, then fly from Mistralton to the Nature Preserve to encounter Shiny Haxorus. The Shiny Charm instead requires the National Pokédex catch milestone."
       }
     ],
     "references": [
       "https://pokemonblack2.org/post-game/",
       "https://pokemonblack2.org/version-differences/",
-      "https://www.serebii.net/black2white2/ingametrade.shtml"
+      "https://www.serebii.net/black2white2/ingametrade.shtml",
+      "https://www.youtube.com/watch?v=e79OAGBDBYE",
+      "https://www.youtube.com/watch?v=ni-zWczWjos"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -534,7 +538,7 @@
       },
       {
         "heading": "HM05 Waterfall",
-        "text": "Waterfall is given by N at the Victory Road entrance after defeating Ghetsis. It is mandatory for Victory Road's waterfall sections and the main story's final stretch."
+        "text": "N gives Waterfall at the Victory Road entrance. Teach it for routes and optional items behind waterfalls."
       },
       {
         "heading": "HM06 Dive",
@@ -542,11 +546,11 @@
       },
       {
         "heading": "Not an HM: Rock Smash and Flash",
-        "text": "Unlike earlier generations, Rock Smash is a TM (TM94) in Black 2 and White 2, not an HM — useful for ore and cracked rocks. Flash is TM70 from Mode Street in Castelia and is required to see inside dark caves like Mistralton Cave."
+        "text": "Rock Smash is TM94 in these games. Flash is TM70, given by a man in Castelia’s narrow alley. Flash illuminates dark caves such as Mistralton Cave."
       },
       {
         "heading": "Essential Competitive Items",
-        "text": "For competitive play the important items fall into a few groups. Held items: Life Orb, Choice Specs/Band/Scarf, Expert Belt, Assault Vest, Focus Sash, Eviolite and Prism Scale for unevolved/Pokémon holding them, type-boosting Gems, Air Balloon, Big Root, and Silk Scarf. Battle items: X Attack/Defense/Special Attack/Special Defense/Speed, Dire Hit, Guard Spec, and Full Restore for emergencies. Support items: vitamins (HP Up, Protein, Calcium, Iron, Zinc, Carbos, PP Up/Max), Rare Candies, Heart Scales for the Move Reminder, and EXP Share. Sources include the Poké Mart, the Battle Company, Join Avenue shops, Pokéstar Studios prizes, and Pickup ability finds."
+        "text": "For held items, check the Battle Subway or Pokémon World Tournament BP shops for options such as Choice items and Life Orb. Eviolite aids eligible Pokémon that can evolve, and Prism Scale evolves Feebas when held during a trade. Check the Move Reminder for moves relearned in exchange for Heart Scales."
       }
     ],
     "references": [
@@ -569,7 +573,7 @@
       },
       {
         "heading": "Swords of Justice",
-        "text": "The three Swords of Justice stand in plain sight during the post-game: Cobalion on Route 13, Terrakion on Route 22, and Virizion on Route 11 — all around Level 45. You walk past them during the main story; they only trigger after the credits."
+        "text": "Cobalion on Route 13, Virizion on Route 11 and Terrakion on Route 22 can be battled during the main story at Lv. 45. Prepare when first passing through these routes."
       },
       {
         "heading": "The Lake Trio",
@@ -591,7 +595,8 @@
     "references": [
       "https://pokemonblack2.org/post-game/",
       "https://pokemonblack2.org/version-differences/",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Black_2_and_White_2",
+      "https://www.youtube.com/watch?v=ni-zWczWjos"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -616,25 +621,28 @@
       },
       {
         "heading": "Route 15: Rotom for Ditto",
-        "text": "In a caravan on Route 15, a trainer named Lillian trades you her Level 60 Rotom (Levitate, Max Elixir, Calm) for a Ditto — the same trade as in Black and White. Rotom is a strong all-rounder, and the traded copy cannot be shiny."
+        "text": "Visit Scientist Lillian in the trailer west of the Poké Transfer Lab on Route 15. Give her Ditto for Bucky, a Lv. 60 Rotom with Levitate, a Calm Nature and a Max Elixir."
       },
       {
         "heading": "Accumula Town: Diana's Two Trades",
-        "text": "In the southernmost building of Accumula Town, Diana trades you a Level 40 Ambipom (Pickup, Sitrus Berry, Jolly) for an Excadrill. After that trade she offers a second one: a Level 40 Alakazam (Synchronize, Lum Berry, Timid) for a Hippowdon. Diana is battleable after each trade, so you can re-challenge her."
+        "text": "In Accumula Town’s southwesternmost house, Diana first offers Lv. 40 Ambipom Ambidexter for Excadrill. Defeat her in the battle that follows to unlock her second offer, Lv. 40 Alakazam Beardy for Hippowdon. She can battle you again after the second exchange."
       },
       {
         "heading": "Yancy and Curtis: The Daily Traders",
-        "text": "The biggest trades are the daily exchanges with Yancy (if you are male) or Curtis (if you are female). The quest is long: find the Dropped Item in Nimbasa City, return it after about ten area-specific calls via the Xtransceiver, reach 30 calls, meet them at the Nimbasa Ferris wheel around call 50, then wait a day and call again to unlock trading. Once unlocked, they offer a rotating list of Level 50 Pokémon — Meowth, Wobbuffet, Ralts, Shieldon, Rhyhorn, Shellos, Mawile, Spiritomb, Snorlax, Teddiursa, Spinda, and Togepi for Yancy; Mankey, Wobbuffet, Ralts, Cranidos, Rhyhorn, Shellos, Sableye, Spiritomb, Snorlax, Phanpy, Spinda, and Togepi for Curtis — and accept any Pokémon you offer, once per day. Their Pokémon have fixed natures and held items."
+        "text": "Find the Dropped Item in Nimbasa City and answer calls at the marked locations until you can return it at the Ferris wheel. Continue contacting the owner with the Xtransceiver and, after the League, call after the day changes to arrange the trade at the Ferris wheel. A male protagonist meets Yancy and a female protagonist meets Curtis. They offer a rotating Pokémon with its Hidden Ability for any eligible Pokémon, once per day."
       },
       {
         "heading": "Notes",
-        "text": "Most NPC trades are one-time only and the received Pokémon cannot be shiny, though they do have set natures, abilities, and held items. The Yancy/Curtis trades repeat daily and are the only way to get some species without events or Dream Radar. Always deposit your traded-in Pokémon first if you want to keep it — trade-ins are gone for good."
+        "text": "The town and route trades are one-time offers. Save the Pokémon and remove any held item you want to keep before making an exchange."
       }
     ],
     "references": [
       "https://www.serebii.net/black2white2/ingametrade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_2_and_White_2",
-      "https://pokemonblack2.org/post-game/"
+      "https://pokemonblack2.org/post-game/",
+      "https://www.youtube.com/watch?v=sx5xk0L8ETQ",
+      "https://www.serebii.net/black2white2/droppeditem.shtml",
+      "https://github.com/fuddlesworth/pokebw2/tree/main/res/field/trades"
     ],
     "verifiedOn": "2026-12-02"
   }

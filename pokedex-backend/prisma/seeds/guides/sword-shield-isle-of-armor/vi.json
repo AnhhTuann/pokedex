@@ -93,7 +93,7 @@
     "sections": [
       {
         "heading": "Bắt đầu",
-        "text": "Giữ Kubfu trong đội và đến các điểm ngắm cảnh được võ đường đánh dấu. Nói với học viên tại mỗi điểm, rồi nhờ Mustard kiểm tra tình bạn. Hãy luyện Kubfu trước khi vào tháp vì Kubfu phải tự đấu."
+        "text": "Giữ Kubfu trong đội và đến các điểm ngắm cảnh được võ đường đánh dấu. Nói với học viên tại mỗi điểm, rồi nhờ Mustard kiểm tra tình bạn. Hãy luyện Kubfu trước khi vào tháp vì Kubfu phải tự đấu. Cấp đối thủ trong tháp thay đổi theo tiến độ cốt truyện. Nên luyện khoảng cấp 30 trước khi vô địch hoặc cấp 70 sau đó. Đây là các mốc chuẩn bị."
       },
       {
         "heading": "Mục tiêu chính",
@@ -123,7 +123,8 @@
       "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
       "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
       "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:The_Isle_of_Armor/Part_4"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -135,12 +136,12 @@
     "description": "Cùng Hop chuẩn bị Max Soup cho Urshifu và khép lại câu chuyện võ đường.",
     "sections": [
       {
-        "heading": "Bắt đầu",
-        "text": "Gặp Hop tại võ đường rồi cùng kiểm tra Forest of Focus. Đến Honeycalm Island và tương tác với cây lớn để mở trận raid Dynamax Vespiquen. Thắng Vespiquen để nhận Max Honey."
+        "heading": "Tìm Max Honey cùng Hop",
+        "text": "Gặp Hop tại võ đường rồi theo cậu ấy đến Forest of Focus. Giúp Petilil gặp lại Lilligant, sau đó theo Hop tìm hiểu về Applin. Qua các sự kiện này, đi tới Honeycalm Island và lắc cây lớn giữa đảo. Thắng Dynamax Vespiquen để nhận Max Honey."
       },
       {
-        "heading": "Mục tiêu chính",
-        "text": "Mang mật về. Max Soup dành cho Urshifu cần Max Honey bên cạnh Max Mushrooms. Nói chuyện với Mustard và đánh bại đội hình đầy đủ của ông tại sân đấu để kết thúc cốt truyện.",
+        "heading": "Trận cuối của Mustard và Max Soup",
+        "text": "Trở về Master Dojo. Có thể dùng một Max Honey và ba Max Mushroom để nấu Max Soup cho Urshifu. Thách đấu Mustard ở Battle Court. Ông Gigantamax Urshifu ở dạng còn lại so với lựa chọn của bạn. Thắng để nhận League Card hiếm của ông.",
         "entities": [
           {
             "kind": "item",
@@ -157,15 +158,30 @@
         ]
       },
       {
-        "heading": "Trước khi đi tiếp",
-        "text": "Sau trận cuối, có thể tìm Alolan Diglett ẩn trên đảo, dùng Watts nâng cấp võ đường qua Honey và hoàn thiện Pokédex Isle of Armor. Các hoạt động này tách biệt với việc hoàn thành cốt truyện."
+        "heading": "Hoạt động tùy chọn ở võ đường",
+        "text": "Sau trận cuối, nói với học viên ở Battle Court để tham gia Restricted Sparring và gặp Hyde để nhận Porygon. Có thể tái đấu Klara trong Sword hoặc Avery trong Shield. Đưa Hyde 500 Watts để mở riêng Cram-o-matic. Tặng Watts cho Honey để nâng cấp võ đường."
+      },
+      {
+        "heading": "Diglett và Galarian Slowpoke",
+        "text": "Gặp huấn luyện viên Diglett ở cầu tại Fields of Honor. Xem bảng cạnh ông ấy để biết mỗi khu còn bao nhiêu con ẩn. Khi tìm đủ 100 con, bạn nhận một Pokémon khởi đầu vùng Alola cùng hệ với bạn đồng hành ban đầu. Đưa tám Galarica Twig cho NPC ở Workout Sea để đổi Galarica Cuff rồi dùng lên Galarian Slowpoke để tiến hóa thành Galarian Slowbro. Tìm đủ 151 con để nhận Alolan Diglett của huấn luyện viên. Bảng cạnh ông theo dõi số còn lại ở từng khu. Xem video theo khu trong phần nguồn để tìm từng chỗ ẩn."
+      },
+      {
+        "heading": "Các mốc nâng cấp chính của Honey",
+        "text": "Watts được cộng dồn. Tặng 5.000 W để mở dịch vụ làm tóc, 20.000 W để dùng Rotomi và 100.000 W để nhận nguyên liệu. Máy bán vitamin có đủ các loại ở mốc 400.000 W. Mốc 800.000 W cho League Card của Honey, còn 1.000.000 W mở trận đấu với bà. Ở mốc 3.280.000 W, đi dạo với Honey tại Fields of Honor để nhận League Card hiếm của bà."
       }
     ],
     "references": [
       "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/Pokemon-Sword-or-Pokemon-Shield-Expansion-Pass-DLC-Is-Not-Appearing-1833572.html",
       "https://www.pokemon.com/uk/pokemon-news/celebrate-25-years-of-pokemon-with-memorable-moments-from-the-galar-region/",
       "https://bulbapedia.bulbagarden.net/wiki/The_Isle_of_Armor",
-      "https://swordshield.pokemon.com/en-au/expansionpass/features/"
+      "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:The_Isle_of_Armor/Part_7",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:The_Isle_of_Armor/Part_8",
+      "https://bulbapedia.bulbagarden.net/wiki/Fields_of_Honor",
+      "https://swordshield.pokemon.com/en-ca/expansionpass/features/",
+      "https://www.youtube.com/watch?v=L0P77LQhtjo",
+      "https://www.youtube.com/watch?v=baBgE2KTFLo",
+      "https://www.youtube.com/watch?v=j7vRGfYQQ5A"
     ],
     "verifiedOn": "2026-12-02"
   }

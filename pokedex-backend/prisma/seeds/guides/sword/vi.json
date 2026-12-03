@@ -97,30 +97,34 @@
         "text": "Wild Area là khu vực mở rộng lớn nối Motostoke, Wedgehurst và Hammerlocke, cho phép xoay camera tự do giữa cỏ cao. Cấp độ Pokémon bạn bắt được bị giới hạn theo huy hiệu cao nhất, nên hãy quay lại sau khi có thêm huy hiệu. Các hang Max Raid rải khắp khu vực."
       },
       {
-        "heading": "Đường tây đến Turffield",
-        "text": "Từ Motostoke đi Route 3 về phía tây đến Mỏ Galar, qua Route 4 và tiếp tục lên phía bắc vào Turffield - thành phố hiện đại lấy sân vận động làm trung tâm. Hoặc dùng tàu Galar đến các thị trấn gần đó cho nhanh."
+        "heading": "Từ Motostoke đến Turffield",
+        "text": "Đăng ký ở Motostoke Stadium và dự lễ khai mạc. Rời thành phố về phía tây qua Route 3, qua Galar Mine rồi theo Route 4 đến Turffield."
       },
       {
-        "heading": "Thử thách Gym của Milo",
-        "text": "Milo là Gym Leader hệ Cỏ tại sân vận động Turffield. Cỏ yếu trước Lửa, Bay, Độc, Bọ và Băng, nên hãy mang theo Pokémon hệ Lửa hoặc Bay mạnh. Milo có thể Dynamax con Eldegoss của mình, nên hãy sẵn sàng Dynamax Pokémon của bạn."
+        "heading": "Thử thách và trận đấu với Milo",
+        "text": "Lùa Wooloo qua các cổng và tránh Yamper khiến chúng chạy tản ra. Milo dùng Gossifleur cấp 19 và Dynamax Eldegoss cấp 20. Chiêu Fire hoặc Flying hiệu quả với cả hai."
       },
       {
-        "heading": "Phần thưởng",
-        "text": "Đánh bại Milo nhận Huy hiệu Cỏ, đồng phục hệ Cỏ, một TM, và giới hạn bắt Pokémon tăng lên khoảng cấp 25. Bạn có thể thử Gym tiếp theo."
+        "heading": "Phần thưởng Grass Badge",
+        "text": "Thắng để nhận Grass Badge, Grass Uniform và TM10 Magical Leaf. Bạn có thể bắt Pokémon hoang dã đến cấp 25. Theo Route 5 về phía đông tới Hulbury."
       },
       {
-        "heading": "Vòng loại World Championship",
-        "text": "Sân vận động Turffield còn tổ chức vòng loại Pokémon World Championships, nơi bạn đấu một huấn luyện viên Galar khác. Đây là nội dung tùy chọn nhưng là bài kiểm tra tốt trước các Gym khó hơn."
+        "heading": "Tùy chọn: câu đố Turffield",
+        "text": "Sau khi gặp Sonia ở điểm ngắm cảnh, hỏi cô bé gần đó về câu đố các cột đá. Kiểm tra đá theo thứ tự Grass, Water và Fire để nhận Expert Belt."
       },
       {
-        "heading": "Tùy chọn: Mỏ Galar",
-        "text": "Mỏ Galar trên Route 3 chứa hóa thạch bạn có thể khai quật để lấy Pokémon cổ - nội dung phụ đáng ghé nếu bạn thích sưu tầm."
+        "heading": "Tùy chọn: hóa thạch ở chặng sau",
+        "text": "Digging Duo gần Nursery ở Wild Area có thể đào hóa thạch để đổi lấy Watts. Mang các nửa hóa thạch tương thích tới Cara Liss trên Route 6 để hồi sinh Pokémon."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_3",
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
-      "https://www.gamerguides.com/pokemon-sword-and-shield/guide/intro-and-gameplay/traveling-in-galar/the-wild-area"
+      "https://www.gamerguides.com/pokemon-sword-and-shield/guide/intro-and-gameplay/traveling-in-galar/the-wild-area",
+      "https://bulbapedia.bulbagarden.net/wiki/Milo",
+      "https://bulbapedia.bulbagarden.net/wiki/Turffield",
+      "https://bulbapedia.bulbagarden.net/wiki/Digging_Duo",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_TR_locations_%28Generation_VIII%29"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -133,19 +137,19 @@
     "sections": [
       {
         "heading": "Đến Hulbury",
-        "text": "Hulbury nằm phía đông Turffield dọc Route 5. Tuyến đường này còn có một Pokémon Nursery hữu ích cho việc ấp trứng sau này. Bạn có thể đi bằng đường bộ hoặc tàu giữa các thị trấn tùy ý."
+        "text": "Rời Turffield theo Route 5 và đi qua Pokémon Nursery. Đánh bại lính Team Yell trên cầu để giúp bác sĩ và nhận Rotom Bike, rồi đi tiếp về phía đông đến Hulbury."
       },
       {
-        "heading": "Thử thách Gym của Nessa",
-        "text": "Nessa là Gym Leader hệ Nước tại sân vận động Hulbury. Đội hình của cô xoay quanh các Pokémon hệ Nước, trong đó có Drednaw - Pokémon hệ Nước/Đá yếu trước Cỏ, nên chiêu Cỏ gây siêu hiệu quả. Hệ Điện cũng rất tốt."
+        "heading": "Tìm Nessa và chuyển hướng dòng nước",
+        "text": "Nói với Nessa ở hải đăng để mở thử thách. Trong Gym, dùng các nút màu để chuyển hướng cột nước và mở đường tới đích."
       },
       {
-        "heading": "Lưu ý chiến thuật",
-        "text": "Đến lúc này đội bạn có thể đã mạnh hơn và cao cấp hơn. Coi chừng Dynamax - Nessa có thể Dynamax con Drednaw để tăng chỉ số mạnh, nên hãy Dynamax Pokémon khắc chế của mình và nhắm vào điểm yếu Nước/Đá."
+        "heading": "Đội của Nessa",
+        "text": "Nessa dùng Goldeen cấp 22, Arrokuda cấp 23 và Dynamax Drednaw cấp 24. Chiêu Grass đặc biệt hiệu quả với Drednaw hệ Water/Rock."
       },
       {
-        "heading": "Phần thưởng",
-        "text": "Chiến thắng nhận Huy hiệu Nước, đồng phục hệ Nước, một TM và giới hạn bắt tăng lên khoảng cấp 30, cho phép bắt Pokémon Wild Area mạnh hơn."
+        "heading": "Water Badge và đường đi tiếp",
+        "text": "Thắng để nhận Water Badge, Water Uniform và TM36 Whirlpool. Bạn có thể bắt Pokémon hoang dã đến cấp 30. Gặp Rose ở nhà hàng hải sản rồi đi qua Galar Mine số 2."
       },
       {
         "heading": "Cảm nhận câu chuyện",
@@ -155,7 +159,10 @@
     "references": [
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://game8.co/games/pokemon-sword-shield/archives/272802",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield",
+      "https://bulbapedia.bulbagarden.net/wiki/Hulbury_Stadium",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_TM_and_TR_locations_%28Generation_VIII%29",
+      "https://www.youtube.com/watch?v=Nv2VNPa1ha0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -167,30 +174,32 @@
     "description": "Quay về phía tây đến Motostoke cho thử thách Gym hệ Lửa của Kabu, qua Mỏ Galar và Route 3.",
     "sections": [
       {
-        "heading": "Trở lại Motostoke",
-        "text": "Motostoke là trung tâm công nghiệp phía tây của Galar. Từ Turffield bạn có thể đến đó qua Mỏ Galar và Route 3, hoặc đơn giản bắt tàu về - mạng lưới tàu Galar nối mọi thị trấn lớn."
+        "heading": "Galar Mine số 2 và Motostoke",
+        "text": "Sau Hulbury, vào Galar Mine số 2, đấu Bede rồi cùng Hop đánh Team Yell. Gặp Kabu ở cuối hang, qua Motostoke Outskirts và nghỉ ở Budew Drop Inn trước khi thách đấu Gym."
       },
       {
-        "heading": "Thử thách Gym của Kabu",
-        "text": "Kabu là Gym Leader hệ Lửa tại sân vận động Motostoke, trấn giữ huy hiệu cạnh nhà máy xử lý năng lượng. Đội của ông toàn hệ Lửa, nên chiêu Nước, Đá và Đất đánh rất mạnh. Điện và Cỏ kháng kém hơn - cứ nhắm vào điểm yếu là đủ."
+        "heading": "Thử thách Gym Motostoke",
+        "text": "Kiếm đủ năm điểm qua các trận gặp Vulpix, Litwick và Sizzlipede. Bắt Pokémon hoang dã được hai điểm, hạ gục được một điểm. Huấn luyện viên Gym đối thủ có thể can thiệp trong mỗi trận."
       },
       {
-        "heading": "Coi chừng Dynamax",
-        "text": "Như các leader khác, Kabu có thể Dynamax một Pokémon hệ Lửa để tăng sức mạnh đáng kể. Hãy mang theo Pokémon hệ Nước hoặc Đá trâu để hứng đòn, rồi Dynamax để đáp trả."
+        "heading": "Đội của Kabu và Fire Badge",
+        "text": "Kabu dùng Ninetales cấp 25, Arcanine cấp 25 và Gigantamax Centiskorch cấp 27. Chiêu Rock đặc biệt hiệu quả với Centiskorch. Thắng để nhận Fire Badge, Fire Uniform và TM38 Will-O-Wisp. Giới hạn cấp Pokémon bắt được tăng lên 35."
       },
       {
-        "heading": "Phần thưởng",
-        "text": "Huy hiệu Lửa, đồng phục hệ Lửa, một TM và giới hạn bắt Wild Area tăng thêm. Đã có ba huy hiệu, còn năm nữa."
+        "heading": "Điểm đến kế tiếp là Hammerlocke",
+        "text": "Rời Motostoke tới Wild Area rồi đi lên Hammerlocke. Từ đó theo Route 6 đến Stow-on-Side, nơi có Gym thứ tư."
       },
       {
-        "heading": "Căng thẳng với Team Yell",
-        "text": "Hoạt động của Team Yell vẫn tiếp diễn quanh Motostoke và vùng ngoại ô. Bạn sẽ chạm trán thành viên của họ khi họ cố phá rối các Thử thách Gym - họ phục vụ một chairman bí ẩn liên quan đến Macro Cosmos."
+        "heading": "Nghỉ ngơi trước khi đi về phía bắc",
+        "text": "Hồi phục và mua đồ ở Motostoke trước khi băng qua Wild Area."
       }
     ],
     "references": [
       "https://www.pokeballinsider.com/pokemon-sword-shield/gym-leaders/",
       "https://game8.co/games/pokemon-sword-shield/archives/272802",
-      "https://bulbapedia.bulbagarden.net/wiki/Galar_Route_3"
+      "https://bulbapedia.bulbagarden.net/wiki/Galar_Route_3",
+      "https://bulbapedia.bulbagarden.net/wiki/Motostoke_Stadium",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_8"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -390,7 +399,7 @@
       },
       {
         "heading": "Bán kết: Marnie",
-        "text": "Marnie mở đầu vòng bán kết và Gigantamax Grimmsnarl. Chuẩn bị chiêu Thép, Độc hoặc Tiên để đối phó Pokémon Bóng tối/Tiên, đồng thời giữ Dynamax đến lúc cần hạ Pokémon cuối của cô."
+        "text": "Marnie mở màn bằng Liepard. Hạ Liepard, Toxicroak, Scrafty và Morpeko rồi mới đối mặt Gigantamax Grimmsnarl. Chiêu Steel hoặc Poison hữu ích trước chủ lực hệ Dark/Fairy."
       },
       {
         "heading": "Bán kết: Hop",
@@ -398,7 +407,7 @@
       },
       {
         "heading": "Đoạn vòng Tháp Rose",
-        "text": "Sau bán kết, Leon không đến buổi tối đã hẹn và bị lần ra Tháp Rose - tổng bộ Macro Cosmos. Phó chủ tịch Oleana giấu chìa khóa thang máy; với sự giúp đỡ của Piers, Marnie và cả Team Yell, bạn đánh xuyên qua các nhân viên Macro Cosmos trong trận đôi để lên đỉnh."
+        "text": "Sau cảnh ở khách sạn, theo Piers và Marnie tìm và đánh bại nhân viên League giữ chìa khóa tàu qua các chỗ trốn. Lấy được chìa khóa thì đi tàu đến Rose Tower. Đấu cùng Hop trong thang máy rồi thắng Oleana trên đỉnh."
       },
       {
         "heading": "Chung kết",
@@ -414,7 +423,10 @@
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sword_and_Shield",
       "https://www.serebii.net/swordshield/marnie.shtml",
       "https://www.serebii.net/swordshield/hop.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_16"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_16",
+      "https://www.youtube.com/watch?v=U1CeBtc83PE",
+      "https://www.youtube.com/watch?v=C8uLqBPTp9g",
+      "https://www.youtube.com/watch?v=l9jFqrtfLPg"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -475,7 +487,7 @@
       },
       {
         "heading": "Quay lại Weald",
-        "text": "Quay lại bàn thờ trong Slumbering Weald, đấu với Hop rồi thử trả lại hai báu vật. Sordward và Shielbert can thiệp. Theo cuộc điều tra Power Spot của Sonia, dẹp các Pokémon Dynamax tại sân vận động rồi trở lại Energy Plant ở Hammerlocke."
+        "text": "Trở lại bệ thờ trong Slumbering Weald, đấu Hop rồi thắng Sordward khi hai anh em xuất hiện. Ghé phòng thí nghiệm của Sonia tại Wedgehurst. Xử lý các vụ Dynamax lần lượt tại Turffield, Hulbury và Motostoke. Trở lại phòng thí nghiệm rồi đấu hai anh em cùng Hop. Xử lý các vụ còn lại tại Stow-on-Side, Ballonlea, Circhester và Hammerlocke. Tại Ballonlea, đấu Bede thay cho Pokémon Dynamax. Tại Circhester, bạn gặp Gigalith."
       },
       {
         "heading": "Bắt Zacian",
@@ -493,7 +505,8 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Slumbering_Weald",
       "https://www.pokeballinsider.com/pokemon-sword-shield-walkthrough/post-game/",
-      "https://bulbapedia.bulbagarden.net/wiki/Hop"
+      "https://bulbapedia.bulbagarden.net/wiki/Hop",
+      "https://www.youtube.com/watch?v=Nv2VNPa1ha0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -505,8 +518,8 @@
     "description": "Tháp Rose trở thành Battle Tower: các trận đơn và đôi xếp hạng đổi BP, quà tặng Type:Null, và các dịch vụ rèn luyện cuối game.",
     "sections": [
       {
-        "heading": "Mở khóa tháp",
-        "text": "Sau khi trở thành Nhà vô địch và kết thúc câu chuyện, Tháp Rose ở Wyndon được Leon cải tạo thành Battle Tower. Đăng ký tại quầy bên trong để đấu đơn hoặc đôi xếp hạng bằng đội của bạn hoặc đội thuê."
+        "heading": "Battle Tower và chức năng Judge",
+        "text": "Vào Battle Tower ở Wyndon sau phần danh đề. Chọn ba Pokémon cho Singles hoặc bốn cho Doubles, hoặc dùng đội thuê. Thắng Leon lần đầu và đạt Rank 4 để mở chức năng Judge xem IV trong Pokémon Boxes."
       },
       {
         "heading": "Type:Null và các Memory",
@@ -533,7 +546,8 @@
       "https://www.serebii.net/swordshield/battletower.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sword_and_Shield/Part_25",
       "https://www.thonky.com/pokemon-sword-shield/post-game",
-      "https://www.inverse.com/article/61328-pokemon-sword-shield-battle-tower-guide-team-type-null-leon-hyper-training"
+      "https://www.inverse.com/article/61328-pokemon-sword-shield-battle-tower-guide-team-type-null-leon-hyper-training",
+      "https://bulbapedia.bulbagarden.net/wiki/Battle_Tower_%28Galar%29"
     ],
     "verifiedOn": "2026-12-02"
   },

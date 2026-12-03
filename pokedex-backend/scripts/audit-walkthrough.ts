@@ -69,7 +69,9 @@ async function main() {
       for (const [language, value] of Object.entries(languages as Record<string, unknown>)) scan(value, { gameVersion, language });
     }
 
+    const independentPlans = (manifest.independentAudit?.dataVerificationPlans ?? []) as { sha256: string }[];
     const relevant = new Set([...receipts.map(receipt => receipt.planSha256),
+      ...independentPlans.map(plan => plan.sha256),
       ...[...evidence.values()].flatMap(entries => entries.flatMap(entry => entry.planSha ?? []))]);
     const insertPlans = new Map<string, Map<number, Omit<Row, 'id'>>>();
     const reviewedUpdates = new Map<number, Omit<Row, 'id'>[]>();

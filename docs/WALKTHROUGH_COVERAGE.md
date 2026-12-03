@@ -1,5 +1,24 @@
 # Ma trận walkthrough
 
+## Độ phủ tuyến chính theo rủi ro
+
+Đã đối chiếu vị trí văn bản cho 810 mốc ở 40 game và sáu DLC, đủ 92 cặp phạm vi/ngôn ngữ. Ma trận gồm khóa chương chứa mốc và tách bằng chứng kiểm nội dung khỏi kết quả dò văn bản. 1,284 seed khớp preview. Chấp nhận đầy đủ 156 vị trí, 310 đã rà một phần, 810 chờ và 14 chờ quyết định biên tập. [Ledger và giới hạn](WALKTHROUGH_ACCEPTANCE_REPORT.md#audit-theo-rủi-ro)
+
+## Đối soát fast-track
+
+Giữ 40 game, sáu phạm vi DLC và 1.284 seed đã kiểm khớp preview. Sáu bài vi chờ chọn ở Johto vẫn nằm ngoài tập seed. Kiểm theo chương ghi nhận 50 vị trí Accepted, 186 đã rà còn chi tiết, 1.040 chờ rà và 14 chờ biên tập. [Số liệu và giới hạn nghiệm thu](WALKTHROUGH_ACCEPTANCE_REPORT.md#nghiệm-thu-fast-track)
+
+## Cập nhật ngày 2026-12-03
+
+| Phạm vi | Seed vi / en | Preview khớp seed vi / en | CMS ứng dụng vi / en |
+| --- | ---: | ---: | ---: |
+| 38 game trong bảng lịch sử và 6 DLC | 609 / 615 | 609 / 615 | 413 / 382 |
+| Green (Japan) | 15 / 15 | 15 / 15 | 0 / 0 |
+| Blue (Japan) | 15 / 15 | 15 / 15 | 0 / 0 |
+| Tổng 40 game và 6 DLC | 639 / 645 | 639 / 645 | 413 / 382 |
+
+Preview có 1.296 hàng tại 1.290 vị trí, gồm sáu cặp bài vi đồng vị trí chờ duyệt. Các hàng CMS ứng dụng giữ nguyên. Toàn bộ bảng dưới đây vẫn đúng về số lượng ở từng phạm vi cũ. Xem phân loại audit, nguồn, ID và hash theo từng vị trí trong `~/.local/state/pokedex-batch2d-preview/resume-20261203/per-chapter.json`. [Nghiệm thu và giới hạn](WALKTHROUGH_ACCEPTANCE_REPORT.md)
+
 ## Số liệu đối soát ngày 2026-12-02
 
 Có **1224 bản thảo duy nhất** khớp SHA xác minh lịch sử hoặc plan duyệt mới và khớp nội dung preview. Seed gồm **609 vi** và **615 en**. Trong đó **250 bản thảo** được rà soát dữ kiện theo mục tiêu trong đợt này, gồm 44 DLC. Các bản khác giữ bằng chứng từ đợt trước. Phạm vi tổng thể vẫn chờ duyệt thực tế theo từng chương.

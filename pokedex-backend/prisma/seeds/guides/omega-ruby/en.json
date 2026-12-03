@@ -283,11 +283,11 @@
       },
       {
         "heading": "The summit battle",
-        "text": "At the summit, Team Magma grunts fight you; the leader takes one orb and leaves while Magma Admin Courtney stays behind with a Camerupt (level 38 in Omega Ruby). The elders then give you the other orb."
+        "text": "At the summit, Maxie takes the Red Orb and leaves for Slateport. Defeat Courtney’s Lv. 38 Camerupt and take the Blue Orb from the couple guarding the orbs. Bring it with you to the Cave of Origin later."
       },
       {
         "heading": "The stolen submarine",
-        "text": "Fly back to Slateport. Near the Route 110 entrance Team Magma steals the submarine; two grunts attack you, and after the fight Captain Stern ferries you to Lilycove City, the port town across the sea."
+        "text": "Return to Slateport Harbor and speak to Captain Stern during the interview. Follow him inside, defeat the two Magma Grunts and see Team Magma escape with the submarine. Travel to Lilycove to find the Team Magma Hideout."
       },
       {
         "heading": "Rival battle and north Lilycove",
@@ -312,7 +312,11 @@
     ],
     "references": [
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/10-mt-pyre-slateport-harbor-lilycove-city/",
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/11-lilycove-hideout-mossdeep-city-tate-and-liza/"
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/11-lilycove-hideout-mossdeep-city-tate-and-liza/",
+      "https://www.youtube.com/watch?v=A_KX4f2py7E",
+      "https://www.serebii.net/omegarubyalphasapphire/aquamagma.shtml",
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Colored_orbs"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -337,7 +341,7 @@
       },
       {
         "heading": "Primal Groudon and the Cave of Origin",
-        "text": "After Maxie falls, Groudon awakens and Primal Reverts, covering Hoenn in harsh sunlight. Travel back north to Route 127, then northwest to Route 126; Surf to the south of the central crater, Dive, and surface inside Sootopolis City. Before the Cave of Origin you are given the Magma Suit (Omega Ruby; Aqua Suit in Alpha Sapphire). Descend to the bottom — save first, since a door leads back out if you are not ready. Battle and catch Primal Groudon at level 45; afterward you receive the orb used for Primal Reversion and Steven gives you the Eon Flute. The weather returns to normal."
+        "text": "Return to Route 127 and head northwest to Route 126. Dive on the south side of the central crater and surface inside Sootopolis. Equip the Magma Suit and use the Blue Orb from Mt. Pyre to approach Groudon. Save before the Lv. 45 Primal Groudon encounter. Desolate Land nullifies damaging Water moves, so choose a different attack to weaken it. Catch or defeat it to progress. Afterward, Maxie hands you the Red Orb and Steven gives you the Eon Flute."
       },
       {
         "heading": "Wallace's ice gym",
@@ -353,7 +357,11 @@
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/12-seafloor-cavern-sootopolis-city-wallace/"
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/12-seafloor-cavern-sootopolis-city-wallace/",
+      "https://www.youtube.com/watch?v=A_KX4f2py7E",
+      "https://www.serebii.net/omegarubyalphasapphire/aquamagma.shtml",
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Colored_orbs"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -366,15 +374,15 @@
     "sections": [
       {
         "heading": "Ever Grande City",
-        "text": "Use HM05 Waterfall to climb the giant waterfall north of Sootopolis City and reach Ever Grande City. Rest at the Pokémon Center at the top of the falls, then enter Victory Road to the north — the final dungeon before the Pokémon League."
+        "text": "Surf to the eastern edge of Route 128 and use HM05 Waterfall to reach Ever Grande City. Heal at the Pokémon Center and enter Victory Road to the north."
       },
       {
         "heading": "Victory Road",
-        "text": "Victory Road requires Surf, Strength and Waterfall along its floors, plus careful navigation through trainers. Valuable finds inside include TM29 Psychic, TM35 Flamethrower, TM81 X-Scissor and a Full Restore; the Dawn Stone is reserved for after the final battle."
+        "text": "Bring Surf and Strength to cross Victory Road. Use Waterfall for optional side routes and check the area beyond Wally for the exit to the Pokémon League."
       },
       {
         "heading": "Wally's final battle",
-        "text": "At the end of Victory Road, Wally blocks your path with his strongest team: Altaria, Delcatty, Roselia, Magneton and a Gallade that Mega Evolves mid-fight. After defeating him he gives you the Dawn Stone and opens the path to the Pokémon League."
+        "text": "Wally fields Altaria, Delcatty, Roselia and Magneton at level 46, and Mega Gallade at level 48. He gives you a Dawn Stone after you win. Heal again before entering the League."
       },
       {
         "heading": "The gauntlet begins",
@@ -382,7 +390,7 @@
       },
       {
         "heading": "Sidney, Phoebe, Glacia and Drake",
-        "text": "Fight the four Elite Four in order: Sidney the Dark-type specialist, Phoebe the Ghost-type specialist, Glacia's Ice/Water team, and Drake's Dragon-type team. Bring coverage for their themes — Fighting/Bug/Fairy for Dark and Dragon, Dark/Ghost/Steel for Ghost, Fire/Rock/Electric/Ice for Ice and Water, and Ice/Dragon/Fairy/Rock for Drake's dragons."
+        "text": "Fight Sidney (Dark), Phoebe (Ghost), Glacia (Ice) and Drake (Dragon) in order. Bring Fighting and Fairy coverage for Sidney, Dark or Ghost for Phoebe, and Ice or Fairy for Drake. Use Electric on Glacia’s Water/Ice Walrein and Fire or Steel on her pure Ice Pokémon."
       },
       {
         "heading": "Checkpoints and preparation",
@@ -390,9 +398,11 @@
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/"
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_21",
+      "https://www.serebii.net/omegarubyalphasapphire/wally.shtml"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "omega-ruby",
@@ -403,11 +413,11 @@
     "sections": [
       {
         "heading": "Steven's championship team",
-        "text": "Champion Steven Stone fields a diverse team built around Steel, Rock and Ground types — including Aron/Aggron, Claydol, Cradily and Armaldo — designed to test your type coverage. Ground moves threaten his Steel types; Ice and Fighting hit his Rock and Steel core."
+        "text": "Steven fields Skarmory, Claydol, Aggron, Cradily and Armaldo at level 57, followed by Metagross at level 59. Use Electric or Fire for Skarmory and Ground or Fighting for Aggron. Claydol’s Levitate blocks Ground attacks."
       },
       {
         "heading": "The Mega Metagross climax",
-        "text": "Steven's final Pokémon is Metagross holding Metagrossite; it Mega Evolves when its HP drops low, turning the end of the fight into a burst-damage race. This is the game's Mega Evolution showcase — your own Mega-capable starter or a strong neutral attacker often decides it."
+        "text": "Metagross holds Metagrossite and can Mega Evolve as soon as Steven sends it out. Fire, Ground, Ghost and Dark moves are super effective. Heal before fighting Steven and plan for its high Speed and Attack."
       },
       {
         "heading": "Hall of Fame and credits",
@@ -419,17 +429,19 @@
       },
       {
         "heading": "Post-game unlocks",
-        "text": "With the Hall of Fame registered, rematches at the Elite Four and Victory Road scale up in difficulty, and the Battle Resort opens as a post-game facility in Pacifidlog Town. You can also keep playing freely to complete your Pokédex — the National Pokédex was already upgraded via Professor Birch."
+        "text": "Begin the Delta Episode after the credits. Complete it for the S.S. Ticket to the Battle Resort and the stronger Pokémon League rematches. Professor Birch upgrades the Pokédex after the Cave of Origin events."
       },
       {
         "heading": "Checkpoints",
-        "text": "Champion status achieved. Key items held: Eon Flute, Mega Bracelet, Devon Scope, all eight HMs. The mandatory story is complete; chapters 12 onward cover the Delta Episode and post-game content."
+        "text": "After the first Hall of Fame, use Chapter 12 to follow the Delta Episode. Omega Ruby has seven HMs; Chapter 14 lists their sources and field-use requirements."
       }
     ],
     "references": [
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/"
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/13-victory-road-elite-four-steven/",
+      "https://www.serebii.net/elitefour.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_25"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "omega-ruby",
@@ -464,7 +476,7 @@
       },
       {
         "heading": "Deoxys in space",
-        "text": "Fly Rayquaza to space to destroy the asteroid; it Mega Evolves for the flight. From the remnants, Deoxys appears at level 80 and you may battle or catch it — note your Rayquaza starts the battle already Mega Evolved, so no other Pokémon can Mega Evolve that fight. Catching Deoxys is optional but recommended; it is a strong, rare catch."
+        "text": "Fly with Rayquaza to destroy the meteoroid. Deoxys appears at level 80 in space. If you fail to catch it here, beat the Elite Four and Champion again after the Delta Episode, then return to the top of Sky Pillar for another encounter."
       },
       {
         "heading": "Aftermath and rewards",
@@ -478,9 +490,10 @@
     "references": [
       "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/14-delta-episode/",
       "https://www.pokemon-france.com/en/guides/omega-ruby-alpha-sapphire/delta-episode/",
-      "https://www.gamerguides.com/pokemon-omega-ruby-alpha-sapphire/guide/walkthrough/post-credits-the-delta-episode/the-summoning"
+      "https://www.gamerguides.com/pokemon-omega-ruby-alpha-sapphire/guide/walkthrough/post-credits-the-delta-episode/the-summoning",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "omega-ruby",
@@ -507,11 +520,11 @@
       },
       {
         "heading": "Legendary portals in Mirage spots",
-        "text": "Some Mirage spots hide portals to legendaries, many gated by requirements: the Nameless Cavern near Sootopolis holds Uxie, Mesprit or Azelf on a time-of-day schedule and needs three max-Happiness party members; a rift south of Dewford Town leads to Dialga/Palkia (then Giratina with both); the Pathless Plain near Pacifidlog Town hosts the Forces of Nature on specific weekdays and needs three max-EV Pokémon; the Fabled Cave southeast of Mauville holds Reshiram (or Zekrom in Alpha Sapphire) with a level 100 party member; the Gnarled Den near Fallarbor leads to Kyurem — it requires both Reshiram and Zekrom in your party plus DNA Splicers found via the Dowsing Machine (Zekrom is Alpha Sapphire-exclusive, so trading is needed in Omega Ruby); the Crescent Isle daily mirage south of Ever Grande leads to Cresselia; and Scorched Slab opens to Heatran after you dealt with Primal Groudon."
+        "text": "Put three Pokémon at maximum friendship in your party to find the lake guardians in Nameless Cavern near Sootopolis at different hours. Bring all three guardians to the rift south of Dewford to meet Palkia in Omega Ruby. Bring both Palkia and Dialga to summon Giratina. Three Pokémon with fully trained EVs unlock Cobalion, Terrakion and Virizion at Pathless Plain near Pacifidlog Town on different weekdays. Castform reveals Tornadus in a cloud near Fortree City. Bring a Lv. 100 Pokémon to Fabled Cave for Reshiram, then have both Reshiram and Zekrom in the party to find Kyurem in Gnarled Den, where the Dowsing Machine locates the DNA Splicers. Cresselia appears on the rare daily Mirage Spot Crescent Isle."
       },
       {
         "heading": "The Eon Ticket and Latias",
-        "text": "After the Delta Episode you can receive the Eon Ticket through events or StreetPass. Show it to Norman in the Petalburg City Gym and he explains the ticket and takes you by ferry to Southern Island, where you can catch Latias — the Eon Pokémon exclusive to Alpha Sapphire — at level 30. The Soul Dew lies on the ground afterward."
+        "text": "If your save has received the event Eon Ticket, you can return to Southern Island after the story visit where Latios joins your team. Show Norman the ticket at Petalburg Gym and follow him to the ferry. Catch Latias at level 30, then pick up the Soul Dew."
       },
       {
         "heading": "Checkpoints",
@@ -521,9 +534,12 @@
     "references": [
       "https://www.serebii.net/omegarubyalphasapphire/soar.shtml",
       "https://www.gamerguides.com/pokemon-omega-ruby-alpha-sapphire/guide/walkthrough/new-horizons/soaring-in-hoenn",
-      "https://bulbapedia.bulbagarden.net/wiki/Mirage_spot"
+      "https://bulbapedia.bulbagarden.net/wiki/Mirage_spot",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Eon_Ticket",
+      "https://www.youtube.com/watch?v=9Lh1b2lFBMQ",
+      "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "omega-ruby",
@@ -542,11 +558,11 @@
       },
       {
         "heading": "The Battle Resort and Battle Points",
-        "text": "The Battle Resort is the post-game facility on Battle Island in Pacifidlog Town, unlocked after the Hall of Fame. Its Battle Maison and Battle Institute award Battle Points (BP) for winning streaks across Single, Double, Triple and Rotation formats. The Exchange Service Corner sells vitamins (HP Up, Protein, Iron, Calcium, Zinc, Carbos — 2 BP each), Power items like Power Bracer/Belt/Lens/Band/Anklet/Weight (16 BP), evolution items (Protector, Up-Grade, Dubious Disc, Electirizer, Magmarizer, Reaper Cloth, Whipped Dream, Sachet — 32 BP), Rare Candy (48 BP) and the Ability Capsule (200 BP). The right attendant sells held items: Flame Orb, Toxic Orb, Weakness Policy, White Herb, Red Card, Air Balloon, Assault Vest, Choice Band, Choice Scarf, Choice Specs, Focus Sash, Life Orb, Expert Belt and more for 16-48 BP."
+        "text": "After the Delta Episode, use the S.S. Ticket to reach the Battle Resort. Win battles in its Battle Maison to earn BP, then spend BP on held items, training items or move tutoring."
       },
       {
         "heading": "Move Tutors and other services",
-        "text": "Four Move Tutors at the Battle Resort teach moves your Pokémon cannot normally learn in Generation VI for BP — including elemental punches, Knock Off, Super Fang, Outrage, Superpower and more. The Lilycove department store has the Move Deleter, and a Move Tutor in Mauville (Lt. Surly) teaches level-up moves for a fee. Remember: the Move Reminder in every Pokémon Center teaches forgotten level-up moves for free."
+        "text": "Four Move Tutors west of the Battle Resort Pokémon Center exchange BP for moves. In Lilycove City, visit the Move Deleter’s house to remove moves, including HMs. In Fallarbor, the Move Reminder reteaches eligible moves for a Heart Scale."
       },
       {
         "heading": "Competitive staples",
@@ -554,15 +570,17 @@
       },
       {
         "heading": "DexNav tip",
-        "text": "The DexNav on your Pokédex Nav can search for specific Pokémon and even for hidden items in an area — extremely useful for completing the National Pokédex and hunting held items post-game."
+        "text": "Use DexNav to scan for Pokémon, including their possible held items, abilities and special moves. For hidden items on the ground, use the Dowsing Machine."
       }
     ],
     "references": [
       "https://www.serebii.net/omegarubyalphasapphire/battlemaison.shtml",
       "https://oraswiki.com/misc-info/shop-inventories/",
-      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/"
+      "https://dexvoyage.com/walkthrough/omega-ruby-alpha-sapphire/",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire/Part_25",
+      "https://www.serebii.net/omegarubyalphasapphire/movetutor.shtml"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "omega-ruby",
@@ -573,11 +591,11 @@
     "sections": [
       {
         "heading": "Story legendaries",
-        "text": "Primal Groudon is your story legendary, caught at level 45 in the Cave of Origin; he cannot be Shiny. If you knock him out or run after the main story, he reappears in the Cave of Origin the next time you enter the Hall of Fame. Kyogre is exclusive to Alpha Sapphire — in Omega Ruby you cannot obtain him without trading. Rayquaza is caught at level 70 during the Delta Episode at Sky Pillar with Dragon Ascent, letting him Mega Evolve without a stone; he can Mega Evolve without a stone. Deoxys appears at level 80 in space during the Delta Episode and can be caught; his other forms are changed with meteorites."
+        "text": "Catch Lv. 45 Primal Groudon during the Cave of Origin battle. If you defeat it or flee, win the Pokémon League to make it reappear. Kyogre is Alpha Sapphire’s version encounter. During the Delta Episode, catch Lv. 70 Rayquaza at Sky Pillar and battle Lv. 80 Deoxys in space. If you miss Deoxys, finish the episode, beat the League again and return to Sky Pillar."
       },
       {
         "heading": "The Regis and Regigigas",
-        "text": "Regirock, Regice and Registeel are found in the Desert Ruins in the Route 111 desert (post-Hall of Fame). With all three, Regigigas can be challenged in the Island Cave: bring the trio during the day, give Regice a nickname and a frozen held item (Castelia Cone, Snowball or Never-Melt Ice), and listen to the girl's stories in Pacifidlog Town's northeast house for the exact ritual."
+        "text": "In Route 134’s Sealed Chamber, use Dig and read the rear inscription with Relicanth first and Wailord last. From the inscription in Route 111’s Desert Ruins, go two steps right and two down, then use Strength for Regirock. In Route 105’s Island Cave, read the inscription and wait two minutes for Regice. Use Fly from the center of Route 120’s Ancient Tomb for Registeel. Once you have caught all three, return to Island Cave on a later day during daytime with all three in your party, including a nicknamed Regice holding a cold item such as Never-Melt Ice, to encounter Regigigas."
       },
       {
         "heading": "Ho-Oh, Heatran and the Eon duo",
@@ -589,7 +607,7 @@
       },
       {
         "heading": "Forces of Nature and weather trio",
-        "text": "Uxie, Mesprit and Azelf live in the Nameless Cavern near Sootopolis (time-of-day dependent, needs three max-Happiness party members). With all three in your party, a rift south of Dewford Town opens for Palkia (Omega Ruby) or Dialga; returning with both mascots summons Giratina. The Pathless Plain near Pacifidlog Town hosts Virizion, Cobalion and Terrakion on fixed weekdays with three max-EV Pokémon. Near Fortree City, a thundercloud appears with Castform for Tornadus and Thundurus, and Landorus follows once you have both."
+        "text": "Bring three Pokémon with maximum friendship to Nameless Cavern for Uxie, Mesprit and Azelf at different hours. With all three in your party, enter the rift for Palkia in Omega Ruby or Dialga in Alpha Sapphire. Return with both to meet Giratina. Bring three fully EV-trained Pokémon to Pathless Plain for Cobalion, Terrakion and Virizion on different days. A Castform in the party reveals the storm cloud for Tornadus in Omega Ruby or Thundurus in Alpha Sapphire. Enter with both to meet Landorus."
       },
       {
         "heading": "Mythicals and what is NOT in the game",
@@ -603,9 +621,10 @@
     "references": [
       "https://www.serebii.net/omegarubyalphasapphire/legendary.shtml",
       "https://pokemondb.net/omega-ruby-alpha-sapphire/exclusive",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire",
+      "https://www.youtube.com/watch?v=9Lh1b2lFBMQ"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "omega-ruby",
@@ -616,11 +635,11 @@
     "sections": [
       {
         "heading": "Overview",
-        "text": "Unlike the original Ruby and Sapphire, Omega Ruby and Alpha Sapphire contain only three NPC trades in the entire game. Each traded Pokémon arrives with a fixed nickname, nature, ability and held item, and traded Pokémon cannot be Shiny."
+        "text": "Omega Ruby and Alpha Sapphire each have three NPC trades. The traded Pokémon have fixed nicknames, abilities, natures and held items."
       },
       {
         "heading": "Trade 1: Darrell in Rustboro City",
-        "text": "Location: the house directly east of Rustboro Gym. Boy Darrell trades his Makuhita — nicknamed Makit, level 9, male, Brave nature, Guts ability, holding an X Attack — for any Slakoth. Slakoth is found in Petalburg Woods, so this trade is available very early; you can trade back a higher-level Slakoth if you prefer."
+        "text": "Visit Darrell in the house next to Rustboro Gym. Give him a Slakoth from Petalburg Woods for Makit, a Lv. 9 Makuhita with Guts, a Brave nature and an X Attack."
       },
       {
         "heading": "Trade 2: Elyssa in Fortree City",
@@ -628,22 +647,24 @@
       },
       {
         "heading": "Trade 3: Lane in Pacifidlog Town",
-        "text": "Location: the southeast house in Pacifidlog Town, south of the Pokémon Center. Woman Lane trades her Corsola — nicknamed Coroso, level 50, female, Calm nature, Regenerator ability, holding a Heart Scale — for any Bellossom. Get Bellossom by evolving Gloom with a Sun Stone; wild Gloom appears on Routes 119-123 and a Sun Stone is given by a sailor on Space Center 1F in Mossdeep City."
+        "text": "Visit Lane in the house south of the Pokémon Center in Pacifidlog Town. Give her Bellossom for Coroso, a Lv. 50 Corsola with Regenerator, a Calm nature and a Heart Scale. Evolve Gloom with a Sun Stone to prepare Bellossom."
       },
       {
         "heading": "Why trade and what to expect",
-        "text": "The traded Pokémon have fixed beneficial natures and held items — the level-50 Corsola with Regenerator and Heart Scale is the standout. Because they cannot be Shiny and have fixed stats aside from IVs, breed or soft-reset for shinies instead."
+        "text": "The Pokémon from these three NPC trades are Shiny-locked. Corsola has Regenerator and holds a Heart Scale, while the early Makuhita can help against the Rock Gym."
       },
       {
         "heading": "Beyond NPC trades",
-        "text": "For more trading, use the game's Link features: direct trades with friends holding the opposite version cover version exclusives like Kyogre (Alpha Sapphire), Lugia, Dialga, Zekrom, Sableye, Seviper, Lunatone and Lotad lines. The Eon Ticket also lets you catch Latias on Southern Island to complete the Eon duo."
+        "text": "Use Link Trade for cross-version catches such as Kyogre, Lugia, Dialga, Zekrom, Sableye, Seviper and Lunatone from Alpha Sapphire. Omega Ruby has its own Southern Island encounter with Latias if your save has received the Eon Ticket."
       }
     ],
     "references": [
       "https://oraswiki.com/misc-info/in-game-trades/",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Omega_Ruby_and_Alpha_Sapphire",
-      "https://pokemondb.net/omega-ruby-alpha-sapphire/exclusive"
+      "https://pokemondb.net/omega-ruby-alpha-sapphire/exclusive",
+      "https://www.youtube.com/watch?v=WEjw4MHBTc4",
+      "https://www.serebii.net/omegarubyalphasapphire/ingametrade.shtml"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   }
 ]

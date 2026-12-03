@@ -1,0 +1,974 @@
+[
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 1,
+    "chapterTitle": "Pallet Town và Oak’s Parcel",
+    "description": "Nhận Pokémon đầu tiên, mang kiện hàng về cho Oak rồi lấy Pokédex.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Nhận Pokémon đầu tiên, mang kiện hàng về cho Oak rồi lấy Pokédex."
+      },
+      {
+        "heading": "1. Gặp Oak ở lối bắc",
+        "text": "Rời nhà rồi thử đi vào cỏ trên Route 1. Oak sẽ chặn bạn và dẫn về phòng thí nghiệm. Chọn Bulbasaur, Charmander hoặc Squirtle cấp 5. Đối thủ lấy starter khắc chế hệ của bạn. Dùng Tackle hoặc Scratch trong trận đầu; có thể lấy Potion từ PC ở phòng ngủ trước khi rời nhà.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "id": 1,
+            "key": "bulbasaur",
+            "label": "Bulbasaur",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 4,
+            "key": "charmander",
+            "label": "Charmander",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "id": 7,
+            "key": "squirtle",
+            "label": "Squirtle",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Lấy kiện hàng",
+        "text": "Từ Pallet đi bắc trên Route 1. Theo đường vòng qua các gờ và thảm cỏ để đến Viridian. Có thể gặp Pidgey hoặc Rattata trên cỏ. Vào Poké Mart nhận Oak’s Parcel; dùng Pokémon Center nếu cần hồi phục."
+      },
+      {
+        "heading": "3. Giao hàng và mở đường",
+        "text": "Đi về nam trên Route 1, nhảy qua các gờ hướng nam để rút ngắn đường. Giao kiện hàng tại phòng thí nghiệm để lấy Pokédex. Có thể ghé nhà đối thủ hỏi chị của cậu ấy để lấy Town Map. Trở lại Viridian mua Poké Ball."
+      },
+      {
+        "heading": "Phiên bản và tên trên bản đồ",
+        "text": "Hướng dẫn này dành cho Pocket Monsters Green (bản phát hành Nhật). Tên thị trấn, nhân vật và chiêu dùng ngoài trận dùng cách gọi tiếng Anh để dễ tra trong Pokédex."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã nhận starter, giao kiện hàng và lấy Pokédex. Có thể khám phá Route 22 ở phía tây trước khi đi về bắc tới Route 2 và Viridian Forest ở chương sau."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/OaksLab.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/ViridianMart.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/RedsHouse2F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/Route1.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 2,
+    "chapterTitle": "Viridian Forest và Boulder Badge của Brock",
+    "description": "Vượt rừng và giành huy hiệu đầu tiên ở Pewter.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Vượt rừng và giành huy hiệu đầu tiên ở Pewter."
+      },
+      {
+        "heading": "1. Chuẩn bị tại Viridian",
+        "text": "Mua Poké Ball và Antidote. Route 22 ở phía tây có trận đối thủ tùy chọn trước huy hiệu. Hồi phục trước nếu muốn đấu. Có thể tìm thêm một Pokémon ở tuyến này để chuẩn bị vào rừng."
+      },
+      {
+        "heading": "2. Qua Route 2 và Viridian Forest",
+        "text": "Rời Viridian về bắc qua cổng rừng. Từ cửa rừng, đi đông, men lên phía phải rồi vòng tây để tới lối lên cổng bắc. Đấu Bug Catcher dọc đường. Dùng Antidote nếu Poison Sting gây độc vì đi bộ vẫn làm mất HP. Caterpie và Metapod xuất hiện thường xuyên trong Green. Weedle và Kakuna hiếm hơn. Trên cỏ còn có Pikachu. Ra cổng bắc rồi tiếp tục đến Pewter."
+      },
+      {
+        "heading": "3. Thách đấu Brock",
+        "text": "Hồi phục và vào Pewter Gym. Brock dùng Geodude cấp 12 và Onix cấp 14, đều hệ Đá/Đất. Dùng Vine Whip của Bulbasaur hoặc Bubble của Squirtle để đánh vào điểm yếu. Nếu chọn Charmander, có thể luyện Butterfree đến cấp 12 để có Confusion. Khi Onix tích sát thương với Bide, cân nhắc dùng chiêu trạng thái hoặc chờ hết lượt tích trước khi tấn công lại. Thắng nhận Boulder Badge và TM34 Bide.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "geodude",
+            "id": 74,
+            "label": "Geodude",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "onix",
+            "id": 95,
+            "label": "Onix",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã đến Pewter và lấy Boulder Badge. Hồi phục rồi rời thành phố về phía đông qua Route 3 hướng tới Mt. Moon."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/PewterGym.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/ViridianForest.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/pokemon/evos_moves.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 3,
+    "chapterTitle": "Route 3, Mt. Moon và hai hóa thạch",
+    "description": "Qua Route 3, chọn một hóa thạch và tới Cerulean.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Qua Route 3, chọn một hóa thạch và tới Cerulean."
+      },
+      {
+        "heading": "1. Tới cửa hang",
+        "text": "Rời Pewter về đông sau khi có Boulder Badge. Đấu các trainer Route 3 rồi hồi phục tại Pokémon Center sát Mt. Moon. Có thể mua Magikarp ở đây nếu muốn; cần luyện thêm để tiến hóa thành Gyarados."
+      },
+      {
+        "heading": "2. Tìm phòng hóa thạch",
+        "text": "Ở tầng 1, theo hành lang vòng ngoài tới thang dẫn qua núi. Các thang trước dẫn tới nhánh nhặt đồ và đấu tùy chọn. Trong hang có thể gặp Zubat và Geodude. Xuống hành lang dưới và đấu các Grunt. Hạ Super Nerd canh hai hóa thạch và chọn một. Dome Fossil cho Kabuto, Helix Fossil cho Omanyte. Để đến Cinnabar sau này mới hồi sinh được."
+      },
+      {
+        "heading": "3. Ra đường đi Cerulean",
+        "text": "Sau khi chọn hóa thạch, theo thang ra Route 4. Team Rocket trong hang gồm các Grunt thông thường. Đi đông trên Route 4 và chỉ nhảy gờ khi sẵn sàng đi tiếp. Tới Cerulean rồi hồi phục."
+      },
+      {
+        "heading": "4. Thắng Misty",
+        "text": "Trong Cerulean Gym, đi trên lối bắc qua hồ và đấu tới chỗ Misty. Cô dùng Staryu cấp 18 và Starmie cấp 21. Chiêu Cỏ và Điện có lợi thế, nhưng Starmie nhanh và có BubbleBeam mạnh. Hồi phục giữa các trận. Thắng nhận Cascade Badge và TM11 BubbleBeam; có thể dùng Cut ngoài trận khi lấy được HM.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "staryu",
+            "id": 120,
+            "label": "Staryu",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "starmie",
+            "id": 121,
+            "label": "Starmie",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Bắt Sandshrew trước Cerulean",
+        "text": "Đến bãi cỏ Route 4 phía đông Mt. Moon, bạn có thể bắt Sandshrew. Nhảy qua gờ sẽ đưa bạn sang phía Cerulean cho tới khi mở được đường khác để quay lại.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "sandshrew",
+            "id": 27,
+            "label": "Sandshrew",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã chọn hóa thạch và lấy Cascade Badge. Chương sau qua Nugget Bridge giúp Bill trước khi đến Vermilion."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/MtMoonB2F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CeruleanGym.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/Route4.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 4,
+    "chapterTitle": "Bill, S.S. Anne và Thunder Badge",
+    "description": "Lấy S.S. Ticket từ Bill, học Cut trên tàu và đánh bại Lt. Surge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Lấy S.S. Ticket từ Bill, học Cut trên tàu và đánh bại Lt. Surge."
+      },
+      {
+        "heading": "1. Từ Cerulean tới Vermilion",
+        "text": "Hồi phục tại Cerulean rồi đi bắc và thắng đối thủ ở cầu. Hạ năm trainer Nugget Bridge, nhận Nugget rồi đánh tên Rocket tuyển người. Trên đầu cầu, rẽ đông qua Route 25 tới nhà Bill. Nói chuyện với Bill trong hình dạng Pokémon rồi dùng PC khi anh bước vào máy. Anh trao S.S. Ticket. Về Cerulean, đi qua căn nhà bị trộm và hạ Rocket trong sân sau để lấy TM28 Dig. Vòng quanh thành phố ra Route 5 rồi đi Underground Path tới Route 6 và Vermilion."
+      },
+      {
+        "heading": "2. Lấy Cut từ thuyền trưởng",
+        "text": "Trình S.S. Ticket tại bến Vermilion. Lên tàu và dùng cầu thang tới hành lang trên. Đối thủ chặn bạn trước cabin thuyền trưởng. Hồi phục trước khi đến hành lang và chuẩn bị cách khắc chế starter của đối thủ. Thắng rồi nói chuyện và xoa lưng cho thuyền trưởng để nhận HM01 Cut. Hãy đấu hoặc nhặt đồ tùy chọn trong các cabin trước khi xuống tàu, vì tàu rời bến sau khi bạn ra ngoài với Cut."
+      },
+      {
+        "heading": "3. Thắng Lt. Surge",
+        "text": "Dạy Cut rồi chặt cây trước Gym. Tìm công tắc đầu trong các thùng rác. Công tắc thứ hai nằm trong một thùng ngay liền kề. Chọn sai sẽ đặt lại khóa, nên cần tìm công tắc đầu lần nữa. Ông dùng Voltorb cấp 21, Pikachu cấp 18 và Raichu cấp 24. Diglett ở Diglett’s Cave miễn nhiễm Điện và có thể dùng Dig. Giữ đủ HP để chịu các đòn mạnh của Raichu. Thắng nhận Thunder Badge và TM24 Thunderbolt. Huy hiệu mở Fly khi tìm được HM.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "voltorb",
+            "id": 100,
+            "label": "Voltorb",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "pikachu",
+            "id": 25,
+            "label": "Pikachu",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "raichu",
+            "id": 26,
+            "label": "Raichu",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Các điểm ghé thêm ở Vermilion",
+        "text": "Đến Pokémon Fan Club và nghe chủ tịch kể chuyện để nhận Bike Voucher. Đổi phiếu ở Cerulean để lấy Bicycle. Fishing Guru trong nhà cạnh Pokémon Center cho Old Rod."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy vé, Cut và Thunder Badge. Tiếp theo chuẩn bị qua Rock Tunnel tới Celadon."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route24.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/BillsHouse.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/SSAnneCaptainsRoom.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/PokemonFanClub.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/BikeShop.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/VermilionOldRodHouse.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/VermilionGym.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 5,
+    "chapterTitle": "Rock Tunnel, Celadon và Erika",
+    "description": "Qua Rock Tunnel, tới Celadon rồi giành Rainbow Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Qua Rock Tunnel, tới Celadon rồi giành Rainbow Badge."
+      },
+      {
+        "heading": "1. Chuẩn bị qua hang",
+        "text": "Nếu muốn lấy Flash, đi từ Vermilion qua Diglett’s Cave tới Route 2. Dùng Cut khi cần rồi gặp trợ lý Oak để nhận HM05 sau khi bắt đủ mười loài. Từ Cerulean chặt cây phía đông thành phố, băng qua Route 9 và theo Route 10 tới Pokémon Center cạnh Rock Tunnel."
+      },
+      {
+        "heading": "2. Tới Celadon",
+        "text": "Vào Rock Tunnel và dùng Flash nếu có. Lần theo các hành lang nối thang, đổi tầng cho tới cửa nam. Mang Repel nếu muốn tránh các cuộc gặp trong hang như Zubat và Geodude, rồi hồi phục ở Lavender. Đi tây qua Route 8, dùng Underground Path ra Route 7 rồi vào Celadon. Có thể ghé Department Store hoặc vào cửa sau tòa nhà lớn để gặp Eevee."
+      },
+      {
+        "heading": "3. Thắng Erika",
+        "text": "Xuống nam Celadon và dùng Cut chặt cây chắn đường tới Gym. Lần theo hàng rào và đấu các trainer khi cần. Erika dùng Victreebel cấp 29, Tangela cấp 24 và Vileplume cấp 29. Dùng chiêu Lửa hoặc Bay với cả ba. Chuẩn bị đồ giải ngủ, tê liệt và độc. Thắng nhận Rainbow Badge và TM21 Mega Drain. Huy hiệu mở Strength ngoài trận khi có HM.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "victreebel",
+            "id": 71,
+            "label": "Victreebel",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "tangela",
+            "id": 114,
+            "label": "Tangela",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "vileplume",
+            "id": 45,
+            "label": "Vileplume",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã tới Celadon và lấy Rainbow Badge. Chương sau vào căn cứ Game Corner lấy Silph Scope rồi trở lại Lavender."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route2Gate.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CeladonGym.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CeladonMansionRoofHouse.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 6,
+    "chapterTitle": "Silph Scope, Pokémon Tower và Poké Flute",
+    "description": "Lấy Silph Scope ở Celadon, cứu Mr. Fuji và mở ít nhất một tuyến bị Snorlax chặn.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Lấy Silph Scope ở Celadon, cứu Mr. Fuji và mở ít nhất một tuyến bị Snorlax chặn."
+      },
+      {
+        "heading": "1. Đột nhập Game Corner",
+        "text": "Đánh Rocket cạnh áp phích rồi bấm công tắc phía sau. Xuống tầng hầm 2, dùng ô xoay tới thang xuống tầng hầm 3 và theo lối trong xuống tầng hầm 4 tìm lính giữ Lift Key. Sau khi thắng, nói chuyện lại với hắn để Lift Key xuất hiện rồi nhặt lên. Quay về thang máy tầng hầm 2 rồi xuống tầng hầm 4. Đánh bại cả hai lính Rocket canh cửa phòng Giovanni để mở lối vào. Giovanni dùng Onix cấp 25, Rhyhorn cấp 24 và Kangaskhan cấp 29. Dùng Nước hoặc Cỏ với hai con đầu, Giác đấu với con cuối. Nhặt Silph Scope trước khi rời căn cứ."
+      },
+      {
+        "heading": "2. Leo Pokémon Tower",
+        "text": "Về Lavender và vào tháp mang theo Scope. Đấu đối thủ và các Channeler trên đường lên. Có thể dùng vùng hồi phục trong tháp. Hồn ma canh cầu thang cuối là Marowak cấp 30. Hạ nó bằng Nước hoặc Cỏ; không thể bắt nó. Lên tầng cuối hạ Rocket rồi gặp Mr. Fuji. Ông đưa bạn về nhà ông. Nói chuyện lại với ông ở đó để nhận Poké Flute."
+      },
+      {
+        "heading": "3. Đánh thức Snorlax",
+        "text": "Mang sáo tới Route 16 phía tây Celadon hoặc cầu Route 12 phía nam Lavender. Lưu rồi dùng sáo cạnh Snorlax cấp 30. Hạ HP nếu muốn bắt, hoặc đánh bại để mở đường. Route 16 dẫn đến Cycling Road cần Bicycle. Nhánh Route 12 đi tiếp qua Route 13–15.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "marowak",
+            "id": 105,
+            "label": "Marowak",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "snorlax",
+            "id": 143,
+            "label": "Snorlax",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "kangaskhan",
+            "id": 115,
+            "label": "Kangaskhan",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy Scope và Flute, cứu Fuji và mở một đường tới Fuchsia. Chương sau vào Safari Zone rồi đấu Koga."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/RocketHideoutB4F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/PokemonTower6F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/MrFujisHouse.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/PokemonTower7F.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 7,
+    "chapterTitle": "Fuchsia, Safari Zone và Soul Badge của Koga",
+    "description": "Tới Fuchsia, lấy Surf và Gold Teeth của quản lý Safari rồi giành Soul Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Tới Fuchsia, lấy Surf và Gold Teeth của quản lý Safari rồi giành Soul Badge."
+      },
+      {
+        "heading": "1. Vào Fuchsia",
+        "text": "Mang Bicycle đi về nam qua Cycling Road từ Route 16, hoặc đi Route 12 dọc bờ biển rồi rẽ tây qua Route 15. Hồi phục và tới cổng Safari Zone phía bắc thành phố. Mỗi lượt vào có giới hạn bước và được cấp Safari Ball."
+      },
+      {
+        "heading": "2. Nhận Surf và Strength",
+        "text": "Từ khu vào, đi đông sang Area 1 rồi theo các lối cao đến cửa tiếp. Qua Area 2 bằng các gờ và cầu thang để đến Area 3. Nhặt Gold Teeth gần đó rồi đi tiếp về tây tới Secret House lấy HM03 Surf. Ra ngoài trả răng cho quản lý ở nhà phía đông nam để nhận HM04 Strength. Tìm Pinsir ở khu trung tâm hoặc khu đông, Kangaskhan ở khu đông hoặc khu tây, và Tauros ở khu bắc hoặc khu tây. Chansey có thể xuất hiện ở khu trung tâm hoặc khu bắc. Trong Safari dùng lựa chọn trên menu thay cho các đòn đánh thông thường."
+      },
+      {
+        "heading": "3. Thắng Koga",
+        "text": "Men theo các cạnh trong Gym Fuchsia để tìm khe giữa các vách vô hình. Các ô có chấm hẹp đánh dấu phần bị chắn. Koga dùng hai Koffing cấp 37, Muk cấp 39 và Weezing cấp 43. Trong Generation I, chiêu Đất và Tâm linh hiệu quả với cả bốn. Đề phòng Selfdestruct và độc. Thắng nhận Soul Badge và TM06 Toxic. Dạy Surf để di chuyển trên nước vì huy hiệu đã mở quyền dùng ngoài trận.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "koffing",
+            "id": 109,
+            "label": "Koffing",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "muk",
+            "id": 89,
+            "label": "Muk",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "weezing",
+            "id": 110,
+            "label": "Weezing",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy Surf, Strength và thắng Koga. Tiếp theo vào Saffron và giải phóng Silph Co. trước khi thách đấu Sabrina."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/SafariZoneGate.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/SafariZoneSecretHouse.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/WardensHouse.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/FuchsiaGym.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/SafariZoneWest.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 8,
+    "chapterTitle": "Silph Co., Saffron Gym và Sabrina",
+    "description": "Qua cổng Saffron, cứu chủ tịch Silph và giành Marsh Badge.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Qua cổng Saffron, cứu chủ tịch Silph và giành Marsh Badge."
+      },
+      {
+        "heading": "1. Mở cổng",
+        "text": "Mua Fresh Water, Soda Pop hoặc Lemonade từ máy bán hàng trên mái Celadon Department Store. Đưa một chai cho lính gác. Đi tới Silph Co. ở trung tâm Saffron."
+      },
+      {
+        "heading": "2. Lấy Card Key và tới phòng chủ tịch",
+        "text": "Dùng thang máy tới tầng 5 rồi tìm ở hành lang phía nam, về phía đông tên Rocket. Nếu đường bị chắn, bước lên ô dịch chuyển gần đó rồi quay lại ngay để vòng qua. Nhặt Card Key. Ở tầng 3, mở phòng khóa ở giữa và dùng ô dịch chuyển lên tầng 7. Thắng đối thủ rồi nói chuyện với nhân viên nếu muốn nhận Lapras. Dùng ô còn lại lên tầng 11 và mở phòng chủ tịch."
+      },
+      {
+        "heading": "3. Đánh bại Giovanni",
+        "text": "Hắn dùng Nidorino cấp 37, Kangaskhan cấp 35, Rhyhorn cấp 37 và Nidoqueen cấp 41. Chiêu Đất có ích trước Pokémon hệ Độc, Nước đánh mạnh Rhyhorn và Giác đấu hiệu quả với Kangaskhan. Sau trận, gặp chủ tịch để lấy Master Ball."
+      },
+      {
+        "heading": "4. Thắng Sabrina",
+        "text": "Vào Saffron Gym sau khi giải phóng Silph Co. Dùng các ô dịch chuyển ở góc phòng. Liên tục chọn ô ngay phía trên hoặc dưới ô vừa tới để đi qua các phòng đến Sabrina. Cô dùng Kadabra cấp 38, Mr. Mime cấp 37, Venomoth cấp 38 và Alakazam cấp 43. Dùng đòn vật lý mạnh đánh vào Defense thấp của Kadabra và Alakazam, đồng thời đề phòng Recover. Dùng Lửa hoặc Bay với Venomoth. Thắng nhận Marsh Badge và TM46 Psywave.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "alakazam",
+            "id": 65,
+            "label": "Alakazam",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "id": 131,
+            "label": "Lapras",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoqueen",
+            "id": 31,
+            "label": "Nidoqueen",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Tùy chọn: Fighting Dojo",
+        "text": "Vào võ đường cạnh Saffron Gym rồi đấu với các huấn luyện viên hệ Giác đấu. Võ sư dùng Hitmonlee và Hitmonchan, đều cấp 37. Thắng xong, chọn một trong hai Pokémon sau lưng ông. Muốn có con còn lại thì cần trao đổi.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "hitmonlee",
+            "id": 106,
+            "label": "Hitmonlee",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "hitmonchan",
+            "id": 107,
+            "label": "Hitmonchan",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã mở Saffron, cứu Silph, lấy Master Ball và thắng Sabrina. Tiếp theo dùng Surf tới Cinnabar và khám phá Pokémon Mansion."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/SilphCo5F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/maps/objects/SilphCo3F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/SilphCo7F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/SilphCo11F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/SaffronGym.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/FightingDojo.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 9,
+    "chapterTitle": "Pokémon Mansion và Volcano Badge của Blaine",
+    "description": "Đến đảo, tìm Secret Key và thắng Blaine.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Đến đảo, tìm Secret Key và thắng Blaine."
+      },
+      {
+        "heading": "1. Dùng Surf tới Cinnabar",
+        "text": "Từ Pallet Town, dùng Surf xuống nam trên Route 21. Cũng có thể đi từ Fuchsia qua Route 19 và qua Seafoam Islands trên Route 20. Hồi phục tại Cinnabar. Ở Pokémon Lab, gửi hóa thạch hoặc Old Amber cho nhà khoa học, bước ra ngoài rồi quay lại nhận Pokémon hồi sinh."
+      },
+      {
+        "heading": "2. Tìm Secret Key",
+        "text": "Vào Pokémon Mansion. Gạt công tắc trên tượng để mở đường, leo tới tầng 3 rồi nhảy qua khoảng trống lớn xuống khu dưới. Dùng cầu thang gần đó xuống tầng hầm. Gạt các tượng ở tầng hầm để mở lối tới phòng chứa Secret Key. Khi gặp cửa đóng, quay lại tượng vừa dùng và đổi trạng thái. Có thể dùng Escape Rope để ra nhanh hơn."
+      },
+      {
+        "heading": "3. Thắng Blaine",
+        "text": "Dùng chìa mở Gym. Trả lời đúng ở máy đố để mở cửa, hoặc đấu trainer để qua. Blaine dùng Growlithe cấp 42, Ponyta cấp 40, Rapidash cấp 42 và Arcanine cấp 47. Dùng Surf hoặc chiêu Nước mạnh. Chiêu Đá và Đất cũng hữu ích. Đề phòng Fire Spin của Rapidash và Fire Blast của Arcanine. Thắng nhận Volcano Badge và TM38 Fire Blast.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rapidash",
+            "id": 78,
+            "label": "Rapidash",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "arcanine",
+            "id": 59,
+            "label": "Arcanine",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Pokémon trong biệt thự",
+        "text": "Ở tầng 1 có thể gặp Vulpix, Grimer và Koffing hiếm hơn."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy Secret Key và thắng Blaine. Quay về Viridian để đấu Gym cuối."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/maps/objects/PokemonMansion3F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/maps/objects/PokemonMansionB1F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/PokemonMansion1F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CinnabarLabFossilRoom.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CinnabarGym.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 10,
+    "chapterTitle": "Viridian Gym và trận đối thủ cuối ở Route 22",
+    "description": "Thắng Giovanni để lấy Earth Badge, đấu lại đối thủ rồi tới Victory Road.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Thắng Giovanni để lấy Earth Badge, đấu lại đối thủ rồi tới Victory Road."
+      },
+      {
+        "heading": "1. Vào Viridian Gym",
+        "text": "Về Viridian sau khi đủ bảy huy hiệu. Vào Gym và theo các ô xoay. Quan sát điểm dừng của mỗi mũi tên trước khi bước lên, rồi dùng lối ngoài và các ô dừng để vòng tới Giovanni."
+      },
+      {
+        "heading": "2. Giành Earth Badge",
+        "text": "Giovanni dùng Rhyhorn cấp 45, Dugtrio cấp 42, Nidoqueen cấp 44, Nidoking cấp 45 và Rhydon cấp 50. Dùng Nước hoặc Cỏ với Rhydon và Tâm linh với Nidoqueen, Nidoking. Chuẩn bị chiêu Nước cho Dugtrio và tránh để nó đánh trước khi Pokémon của bạn còn ít HP. Thắng nhận Earth Badge và TM27 Fissure."
+      },
+      {
+        "heading": "3. Quay lại Route 22",
+        "text": "Hồi phục rồi đi về tây từ Viridian. Đối thủ chặn bạn trước cổng. Chuẩn bị đối phó đội đa hệ cùng dạng tiến hóa cuối của starter khắc chế bạn. Sau trận, trình huy hiệu trên Route 23 và dùng Surf qua vùng nước. Mang Strength cho Victory Road.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "rhydon",
+            "id": 112,
+            "label": "Rhydon",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "nidoqueen",
+            "id": 31,
+            "label": "Nidoqueen",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dugtrio",
+            "id": 51,
+            "label": "Dugtrio",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã lấy đủ tám huy hiệu, thắng đối thủ tại Route 22 và tới Victory Road. Chương sau qua hang tới Indigo Plateau."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/ViridianGym.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route22.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route23.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 11,
+    "chapterTitle": "Victory Road và Indigo League",
+    "description": "Qua Victory Road, lần lượt thắng Elite Four rồi đánh bại Nhà vô địch.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Qua Victory Road, lần lượt thắng Elite Four rồi đánh bại Nhà vô địch."
+      },
+      {
+        "heading": "1. Mở rào trong hang",
+        "text": "Từ Route 23 vào Victory Road với Strength. Đẩy tảng đá lên nút tròn để hạ rào cản. Trên tầng cao, đẩy đá xuống lỗ rồi nhảy theo, sau đó đẩy lên nút tầng dưới để mở lối ra. Có thể rẽ đi gặp Moltres trong hang. Ra ngoài, đi bắc tới Indigo Plateau. Hồi phục và mua vật phẩm trước khi vào League."
+      },
+      {
+        "heading": "2. Đấu Lorelei và Bruno",
+        "text": "Dùng Điện với Dewgong, Cloyster, Slowbro và Lapras của Lorelei. Chuẩn bị Lửa hoặc đòn vật lý mạnh riêng cho Jynx. Với Bruno, dùng Nước hoặc Cỏ lên hai Onix, Tâm linh hoặc Bay với Hitmonchan, Hitmonlee và Machamp. Tiết kiệm PP và hồi phục giữa các phòng."
+      },
+      {
+        "heading": "3. Đấu Agatha và Lance",
+        "text": "Agatha có hai Gengar, Haunter, Golbat và Arbok. Dùng Tâm linh để khắc chế hệ Độc. Mang Awakening hoặc Full Heal để xử lý Hypnosis, tránh chiêu Thường với các Pokémon Ma. Chúng chưa có Levitate trong Generation I nên vẫn trúng Đất. Gặp Lance, dùng Điện với Gyarados và Băng với hai Dragonair cùng Dragonite cấp 62. Aerodactyl nhanh và yếu trước Nước. Hyper Beam có thể bỏ lượt nạp nếu hạ đối thủ trong các bản này."
+      },
+      {
+        "heading": "4. Thắng Nhà vô địch",
+        "text": "Pidgeot, Alakazam và Rhydon luôn xuất hiện. Ba vị trí còn lại tùy starter bạn chọn, trong đó có Venusaur, Charizard hoặc Blastoise cấp 65. Dùng Điện cho Pidgeot, Nước hoặc Cỏ cho Rhydon. Giữ một phương án khắc chế starter của đối thủ. Hồi phục trước khi vào. Chiến thắng ghi danh đội vào Hall of Fame và mở Cerulean Cave.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "lapras",
+            "id": 131,
+            "label": "Lapras",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "dragonite",
+            "id": 149,
+            "label": "Dragonite",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "alakazam",
+            "id": 65,
+            "label": "Alakazam",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Kiểm tra đội cuối của đối thủ",
+        "text": "Nhà vô địch luôn mở đầu bằng Pidgeot cấp 61, rồi dùng Alakazam cấp 59 và Rhydon cấp 61. Nếu chọn Charmander, ba con cuối là Arcanine cấp 61, Exeggutor cấp 63 và Blastoise cấp 65. Chọn Squirtle sẽ gặp Gyarados cấp 61, Arcanine cấp 63 và Venusaur cấp 65. Chọn Bulbasaur sẽ gặp Exeggutor cấp 61, Gyarados cấp 63 và Charizard cấp 65."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã qua Victory Road, thắng đủ năm đối thủ và ghi danh đội. Tiếp theo có thể khám phá các cuộc gặp tùy chọn và Cerulean Cave."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/VictoryRoad2F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/VictoryRoad3F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/trainers/parties.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/ChampionsRoom.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CeruleanCity.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 12,
+    "chapterTitle": "Chim huyền thoại, Cerulean Cave và Mewtwo",
+    "description": "Tìm ba chim huyền thoại và khám phá hang mở sau League.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Tìm ba chim huyền thoại và khám phá hang mở sau League."
+      },
+      {
+        "heading": "1. Tìm bộ ba chim",
+        "text": "Cả ba đều cấp 50. Tại Seafoam Islands, dùng Strength đẩy đá xuống lỗ để chặn dòng nước rồi dùng Surf tới gờ có Articuno. Để gặp Zapdos, dùng Surf theo dòng nước phía nam Pokémon Center Route 10 tới Power Plant rồi đi đến cuối nhà máy. Moltres ở một nhánh trong Victory Road. Lưu ngay trước từng con; mang Ultra Ball và vật phẩm hồi phục."
+      },
+      {
+        "heading": "2. Vào Cerulean Cave",
+        "text": "Sau khi vào Hall of Fame, qua Nugget Bridge ở bắc Cerulean rồi tới bờ tây. Dùng Surf đi nam tới cửa hang. Mang Pokémon biết Surf, thuốc hồi phục và Repel nếu cần, rồi đi theo lộ trình đúng phiên bản ở dưới."
+      },
+      {
+        "heading": "Tìm đường trong bố cục hang gốc",
+        "text": "Green dùng bố cục hang của Red/Green bản Nhật. Theo các đoạn đường bộ và đường nước ở tầng 1 tới thang giữa hang lên tầng 2, rồi vòng qua mê cung để tìm thang phía tây bắc quay xuống tầng 1. Từ chỗ xuống tách biệt ở tây bắc, đi nam tới thang xuống tầng hầm ở mép tây. Bệ Mewtwo nằm ở phía tây của tầng hầm. Nửa đông có thể nhặt Ultra Ball và Max Revive."
+      },
+      {
+        "heading": "3. Đối mặt Mewtwo",
+        "text": "Lưu trước khi tiếp cận Mewtwo cấp 70. Mewtwo nhanh, có thể hồi HP và đánh đặc biệt mạnh. Dùng Master Ball nếu còn giữ, hoặc hạ HP, gây ngủ hay tê liệt rồi ném Ultra Ball. Lưu lại sau khi bắt.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "articuno",
+            "id": 144,
+            "label": "Articuno",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "zapdos",
+            "id": 145,
+            "label": "Zapdos",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "mewtwo",
+            "id": 150,
+            "label": "Mewtwo",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Hoàn tất các cuộc gặp tùy chọn muốn làm rồi về thành phố sắp xếp đội. Các chương sau trình bày HM, trao đổi và mục tiêu sưu tập còn lại."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/maps/objects/SeafoamIslandsB4F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/maps/objects/PowerPlant.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/maps/objects/VictoryRoad2F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/maps/objects/CeruleanCave1F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/maps/objects/CeruleanCaveB1F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/maps/CeruleanCave2F.blk",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/maps/CeruleanCaveB1F.blk"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 13,
+    "chapterTitle": "HM, vật phẩm mở đường và trao đổi ở Kanto",
+    "description": "Lấy các HM còn thiếu và chọn trao đổi để bổ sung đội hoặc Pokédex.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Lấy các HM còn thiếu và chọn trao đổi để bổ sung đội hoặc Pokédex."
+      },
+      {
+        "heading": "1. Tìm Cut và Fly",
+        "text": "Nhận HM01 Cut từ thuyền trưởng S.S. Anne. Cascade Badge cho phép dùng ngoài trận. Muốn lấy HM02 Fly, rời Celadon về tây ra Route 16, chặt cây để đi lối trên qua nhà gác rồi vào căn nhà khuất. Dùng Fly ngoài trận khi có Thunder Badge."
+      },
+      {
+        "heading": "2. Nhận Surf, Strength và Flash",
+        "text": "Đến Secret House ở khu sâu trong Safari Zone để nhận HM03 Surf, cần Soul Badge để dùng ngoài trận. Nhặt Gold Teeth trong cùng khu rồi trả cho quản lý ở Fuchsia để nhận HM04 Strength, cần Rainbow Badge. Trợ lý Oak ở cổng Route 2 trao HM05 Flash khi Pokédex ghi đã bắt mười loài. Boulder Badge mở quyền dùng Flash."
+      },
+      {
+        "heading": "3. Rà các vật phẩm quan trọng",
+        "text": "Kiểm phiếu Bicycle từ Pokémon Fan Club, Poké Flute từ Mr. Fuji và Secret Key từ Pokémon Mansion. Đổi Bike Voucher tại cửa hàng Cerulean. Generation I không có Move Deleter, vì vậy cần chọn kỹ Pokémon học từng HM."
+      },
+      {
+        "heading": "4. Đổi với NPC đầu game",
+        "text": "Nhà trên Route 2: Abra → Mr. Mime. Cerulean: Poliwhirl → Jynx. Vermilion: Spearow → Farfetch’d. Nhà ga Underground Path phía Route 5: Nidoran♀ → Nidoran♂.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "farfetchd",
+            "id": 83,
+            "label": "Farfetch’d",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "jynx",
+            "id": 124,
+            "label": "Jynx",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "lickitung",
+            "id": 108,
+            "label": "Lickitung",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "5. Đổi với NPC cuối game",
+        "text": "Tầng trên trạm Route 11: Nidorino → Nidorina. Tầng trên trạm Route 18: Slowbro → Lickitung. Tại Cinnabar Lab, đổi Ponyta → Seel trong phòng hóa thạch. Trong phòng trao đổi, đổi Raichu → Electrode và Venonat → Tangela."
+      },
+      {
+        "heading": "6. Lấy các cần câu",
+        "text": "Lấy Old Rod từ Fishing Guru ở Vermilion. Người câu cá cạnh ao ở Fuchsia cho Good Rod, còn người trong căn nhà trên Route 12 cho Super Rod. Thử cả ba ở chỗ có nước vì mỗi cần có nhóm Pokémon riêng."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã kiểm HM và vật phẩm cần cho tuyến sắp đi, rồi thực hiện trao đổi muốn làm. Chương sau rà các Pokémon hiếm và khác biệt phiên bản."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/events/trades.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route2Gate.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route16FlyHouse.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CinnabarLabTradeRoom.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route11Gate2F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/FuchsiaGoodRodHouse.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route12SuperRodHouse.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 14,
+    "chapterTitle": "Pokémon hiếm và giải thưởng Game Corner",
+    "description": "Lên kế hoạch bắt Pokémon hiếm, chọn cuộc trao đổi theo phiên bản và đổi xu lấy thưởng tại Celadon.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Lên kế hoạch bắt Pokémon hiếm, chọn cuộc trao đổi theo phiên bản và đổi xu lấy thưởng tại Celadon."
+      },
+      {
+        "heading": "1. Chọn mục tiêu hiếm",
+        "text": "Bắt Sandshrew trên Route 4, Vulpix trên Route 8 và Ditto hoang dã ở Cerulean Cave. Green có Pinsir trong Safari Zone. Muốn có Scyther, hãy đổi với bản tương thích. Có thể đổi lấy Lickitung ở trạm Route 18. Lưu trước khi đánh thức Snorlax cấp 30 trên Route 12 hoặc 16.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "pinsir",
+            "id": 127,
+            "label": "Pinsir",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "tauros",
+            "id": 128,
+            "label": "Tauros",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "2. Đổi xu lấy Pokémon",
+        "text": "Lấy Coin Case ở quán ăn Celadon. Tại quầy Prize Exchange, số xu cần đổi cho từng Pokémon là Abra 120, Clefairy 750, Nidorino 1.200, Pinsir 2.500, Dratini 4.600 và Porygon 6.500.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "porygon",
+            "id": 137,
+            "label": "Porygon",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "3. Chọn giải thưởng TM",
+        "text": "Quầy thứ ba đổi TM23 Dragon Rage với giá 3.300 xu, TM15 Hyper Beam với giá 5.500 và TM50 Substitute với giá 7.700. Nếu còn thiếu Porygon trong Pokédex, hãy giữ đủ xu để đổi."
+      },
+      {
+        "heading": "Checklist",
+        "text": "Bắt và đổi những Pokémon còn thiếu, rồi xem chương 15 để nhận bằng Pokédex và các phần thưởng tùy chọn."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/SafariZoneEast.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/SafariZoneNorth.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/SafariZoneWest.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/CeruleanCaveB1F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/SeafoamIslandsB2F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/SeafoamIslandsB4F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/wild/maps/Route8.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/events/prizes.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/events/trades.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  },
+  {
+    "gameVersion": "green",
+    "language": "vi",
+    "order": 15,
+    "chapterTitle": "Hậu truyện Kanto và bằng Pokédex",
+    "description": "Dùng bản lưu Hall of Fame để hoàn tất các cuộc bắt, tiến hóa trao đổi và nhận bằng Pokédex.",
+    "sections": [
+      {
+        "heading": "Mục tiêu",
+        "text": "Dùng bản lưu Hall of Fame để hoàn tất các cuộc bắt, tiến hóa trao đổi và nhận bằng Pokédex."
+      },
+      {
+        "heading": "1. Hoàn thành các cuộc bắt cuối",
+        "text": "Quay lại Cerulean Cave nếu còn Mewtwo. Kiểm Seafoam Islands, Power Plant và Victory Road nếu còn chim huyền thoại. Trở lại Cinnabar Lab nếu chưa hồi sinh hóa thạch hoặc Old Amber. Bạn chỉ chọn được một trong hai hóa thạch tại Mt. Moon, nên loài còn lại cần trao đổi."
+      },
+      {
+        "heading": "2. Bổ sung qua trao đổi",
+        "text": "Kiểm số loài đã bắt rồi kết nối với băng Nhật tương thích để trao đổi loài độc quyền, starter còn thiếu và các dạng tiến hóa qua trao đổi. Kadabra, Machoke, Graveler và Haunter tiến hóa khi đổi. Có thể đổi lại để cả hai người đăng ký dạng tiến hóa. Muốn lấy Porygon, mang Coin Case đến Celadon Game Corner rồi đổi đủ xu tại Prize Exchange bên cạnh."
+      },
+      {
+        "heading": "3. Lấy các vật phẩm hữu ích",
+        "text": "Nếu còn thiếu, gặp trợ lý Oak tại cổng Route 11 để nhận Itemfinder khi đã bắt 30 loài, và ở cổng Route 15 để nhận Exp. All khi đã bắt 50 loài. Bổ sung đồ tại Celadon trước khi đấu lại League. Có thể trở lại League để thử đội khác."
+      },
+      {
+        "heading": "4. Nhận bằng",
+        "text": "Khi Pokédex ghi nhận đã bắt 150 loài, gặp nhà thiết kế Game Freak trên tầng 3 của Celadon Mansion để nhận bằng. Game đếm số loài đã bắt. Bạn có thể đạt mốc với 150 loài gốc mà không cần Mew. Giữ bản lưu Hall of Fame để tiếp tục sưu tầm.",
+        "entities": [
+          {
+            "kind": "pokemon",
+            "key": "porygon",
+            "id": 137,
+            "label": "Porygon",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "gengar",
+            "id": 94,
+            "label": "Gengar",
+            "artwork": true
+          },
+          {
+            "kind": "pokemon",
+            "key": "machamp",
+            "id": 68,
+            "label": "Machamp",
+            "artwork": true
+          }
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "text": "Đã kiểm mục đã bắt, hoàn tất trao đổi muốn làm và gặp nhà phát triển. Đây là chương cuối của hướng dẫn phiên bản này."
+      }
+    ],
+    "references": [
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CeladonMansion3F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/CeladonDiner.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route11Gate2F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/scripts/Route15Gate2F.asm",
+      "https://github.com/Narishma-gb/pokegreen/blob/953f41b34108621b2bf13c3b1e53abfc9c3e5aec/data/events/prizes.asm"
+    ],
+    "verifiedOn": "2026-12-03"
+  }
+]

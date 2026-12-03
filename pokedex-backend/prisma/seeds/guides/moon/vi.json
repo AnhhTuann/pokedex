@@ -404,7 +404,7 @@
       },
       {
         "heading": "Đối đầu Lusamine",
-        "text": "Đi theo đường đến Lusamine. Bà hợp nhất với Nihilego rồi thách đấu bằng đội Pokémon. Chuẩn bị đối phó Clefable, Lilligant, Mismagius, Milotic và Bewear. Dùng đội có nhiều hệ tấn công và hồi phục khi cần. Sau khi bạn thắng, Lunala tách Lusamine khỏi Nihilego."
+        "text": "Theo lối đi qua Guzma rồi đối mặt Lusamine. Sau khi hợp thể với Nihilego, bà đấu bằng Clefable, Lilligant, Mismagius, Milotic và Bewear cấp 50. Mỗi Pokémon được tăng một chỉ số đầu trận. Chuẩn bị đối phó Moonblast của Clefable và Recover của Milotic. Thắng trận để Nebby tách Lusamine khỏi Nihilego."
       },
       {
         "heading": "Bắt Lunala và đi đến League",
@@ -414,7 +414,9 @@
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
       "https://www.youtube.com/watch?v=QZ1999uoI0A",
-      "https://www.youtube.com/watch?v=xeHDZKBUXjs"
+      "https://www.youtube.com/watch?v=xeHDZKBUXjs",
+      "https://www.youtube.com/watch?v=5uiwnl9KmX0",
+      "https://www.serebii.net/sunmoon/aetherfoundation.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -458,33 +460,35 @@
     "sections": [
       {
         "heading": "Các Tapu Guardians",
-        "text": "Bốn vị thần hộ mệnh của các đảo có thể thách đấu post-game: Tapu Koko trên Đảo Melemele, Tapu Lulu gần Seafolk Village trên Đảo Poni, Tapu Bulu trong Blush Mountain trên Đảo Ula'ula và Tapu Fini trên bờ biển Poni. Mỗi vị là trận static cực mạnh gắn với chủ đề Z-Crystal của đảo; mang đội đầy đủ và dự kiến trận cấp legendary."
+        "text": "Bốn vị thần chờ tại các đền sau League: Tapu Koko ở Ruins of Conflict trên Melemele, Tapu Lele ở Ruins of Life trên Akala, Tapu Bulu ở Ruins of Abundance trên Ula’ula và Tapu Fini ở Ruins of Hope trên Poni. Cả bốn đều ở cấp 60."
       },
       {
-        "heading": "Ultra Wormhole và Ultra Beast",
-        "text": "Các Ultra Wormhole rải rác khắp Alola dẫn đến phiên bản đảo tối đen nơi Ultra Beast lang thang. Trong Pokémon Moon, các wormhole then chốt chứa Ultra Beast độc quyền theo version: Pheromosa trong Verdant Cavern (Melemele) và Celesteela ở khu Haina Desert/Malie Garden, trong khi Nihilego và Guzzlord xuất hiện ở wormhole các đảo khác. Poipole cũng là quà tặng đặc biệt sau khi hoàn thành cốt truyện — có thể tiến hóa thành Naganadel qua trao đổi."
+        "heading": "Looker và các nhiệm vụ Ultra Beast",
+        "text": "Sau League, theo Enigmatic Card đến nhà nghỉ Route 8. Gặp Looker và Anabel rồi đến Aether Paradise lấy Beast Ball. Hoàn thành từng nhiệm vụ và báo cáo để nhận nhiệm vụ tiếp: Nihilego, Buzzwole hoặc Pheromosa tùy bản, Xurkitree, Kartana hoặc Celesteela tùy bản, rồi Guzzlord tại Resolution Cave. Pheromosa và Celesteela là hai mục tiêu độc quyền Moon."
       },
       {
         "heading": "Cosmog qua thế giới song song",
-        "text": "Sau khi làm champion, một khe nứt mở ra tại Altar of the Moone. Với Lunala trong đội vào ban ngày (đồng hồ Moon bị đảo ngược), bạn có thể vào thế giới song song — nơi ngày/đêm đảo ngược và Pokémon hoang khác. Tại Lake of the Moone, bạn nhận một Cosmog level 5; nó tiến hóa thành Cosmoem ở level 43 rồi thành Lunala khác, giúp hoàn thành Pokédex."
+        "text": "Sau League, mang Lunala tới Altar of the Moone khi đồng hồ trong game là ban ngày. Qua cổng đến thế giới đảo ngược rồi ghé hồ bên kia Ula’ula Meadow để nhận Cosmog."
       },
       {
-        "heading": "Zygarde và Resolution Cave",
-        "text": "Các Zygarde Cell được giấu khắp Alola, với vài cell trong Resolution Cave ở Poni Meadow — địa điểm bắt buộc trong cốt truyện nay có thể khám phá post-game. Thu thập đủ cell để lắp ráp Zygarde — legendary dragon của trật tự — ở dạng Cube hoặc Complete."
+        "heading": "Zygarde và Type: Null",
+        "text": "Nhận Zygarde Cube ở Heahea City rồi thu thập Cell và Core khắp Alola. Dùng Reassembly Unit trong xe tại Route 16. Sau League, gặp Gladion tại Aether Paradise để nhận Type: Null, loài tiến hóa khi có độ thân thiết cao."
       },
       {
         "heading": "Hóa thạch và Pokémon độc quyền",
-        "text": "Konikoni City trên Đảo Ula'ula bán hóa thạch — trong Pokémon Moon, Armor Fossil (Shieldon) và Plume Fossil (Archen) là lựa chọn độc quyền Moon, có thể phục hồi thành Shieldon/Bastiodon và Archen/Archeops tại phòng thí nghiệm hóa thạch gần đó. Nhớ các độc quyền khác của Moon: Alolan Sandshrew, Petilil, Vullaby, Oranguru, Drampa và các Ultra Beast Pheromosa cùng Celesteela."
+        "text": "Trong Moon, mua Armor Fossil và Plume Fossil ở Konikoni City trên Akala. Mang đến Fossil Restoration Center trên Route 8 để nhận Shieldon và Archen. Moon cũng có Alolan Sandshrew, Petilil, Vullaby, Oranguru và Drampa."
       },
       {
         "heading": "Battle Tree",
-        "text": "Battle Tree trên Đảo Poni là biên giới chiến đấu của Alola: bảy cơ sở chiến đấu khó dần kết thúc bằng Battle Tower đầy thử thách. Chiến thắng nhận BP để đổi vật phẩm hiếm, và thứ hạng cao có thể thưởng một Pikachu đặc biệt. Đây là bài test tối thượng cho đội post-game của bạn."
+        "text": "Đi qua Poni Gauntlet tới Battle Tree và thắng Red hoặc Blue ở lối vào. Bên trong, thử Singles, Doubles hoặc Multi để kiếm BP đổi vật phẩm."
       }
     ],
     "references": [
       "https://serebii.net/sunmoon/legendary.shtml",
       "https://serebii.net/sunmoon/altworld.shtml",
-      "https://serebii.net/sunmoon/exclusives.shtml"
+      "https://serebii.net/sunmoon/exclusives.shtml",
+      "https://www.youtube.com/watch?v=eU366jDTdkk",
+      "https://www.youtube.com/watch?v=TbYg6j2VpP0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -497,19 +501,19 @@
     "sections": [
       {
         "heading": "Cách Z-Move hoạt động",
-        "text": "Ở Alola, Pokémon dùng Z-Power thay cho Mega Evolution hay Zygarde Power. Mỗi trận một lần, Pokémon cầm Z-Crystal có thể biến chiêu thành Z-Move — chiêu sát thương hủy diệt hoặc hiệu ứng status mạnh tùy loại crystal. Z-Move chạy bằng Z-Power tích lũy qua chiến đấu. Mỗi trial chữ ký trao một Z-Crystal riêng (Normalium Z, Waterium Z, Firium Z, Grassium Z, Electrium Z, Ghostium Z, Dragonium Z), và các crystal khác có thể mua hoặc kiếm khắp Alola."
+        "text": "Mỗi trận, dùng Z-Ring và Z-Crystal đang cầm để cường hóa một chiêu tương thích. Z-Crystal theo hệ yêu cầu chiêu cùng hệ. Z-Crystal riêng có thể yêu cầu đúng Pokémon và chiêu."
       },
       {
         "heading": "Tìm thêm Z-Crystal",
-        "text": "Ngoài bảy crystal từ trial, các Z-Crystal bổ sung — gồm Pikashunium Z, crystal riêng cho Pokémon cụ thể và crystal các hệ — được giấu trong thế giới hoặc bán ở cửa hàng về sau. Kiểm tra các tầng trên của Thrifty Megamart, cơ sở Aether Paradise và phần thưởng side-quest; bản đồ Rotom Dex thường đánh dấu điểm quan tâm. Mỗi Z-Crystal phải gán cho Pokémon cùng hệ để kích hoạt Z-Move."
+        "text": "Ngoài phần thưởng thử thách, hãy khám phá để tìm các Z-Crystal tùy chọn. Sau League, đánh bại tám huấn luyện viên dùng dạng tiến hóa Eevee cho Kagetora rồi thắng chính ông tại Thrifty Megamart ở Royal Avenue để nhận Eevium Z."
       },
       {
         "heading": "Mega Stones ở Alola",
-        "text": "Mega Evolution vẫn tồn tại trong Sun và Moon qua các Mega Stone hiếm — gồm các viên như Gengarite và Lucarionite — không phải vật phẩm nhặt thường. Trong bản gốc chúng chủ yếu gắn với sự kiện đặc biệt và vài thời điểm cốt truyện; hãy săn chúng qua Battle Tree, sự kiện Festival Plaza hoặc trao đổi. Coi chúng là vật sưu tầm danh giá hơn là tiến trình chính."
+        "text": "Sau League, gặp Dexio và Sina trên Ancient Poni Path. Thắng Dexio để nhận Key Stone và Alakazite, rồi dùng BP ở Battle Tree để mua các viên đá trong danh mục. Một số viên từng được phân phối riêng."
       },
       {
         "heading": "Giao dịch NPC",
-        "text": "Alola có các giao dịch NPC trao đổi Pokémon mang đậm chất version lấy đối tác độc đáo — ví dụ đổi một số Pokémon chưa tiến hóa lấy bản tiến hóa không có trong tự nhiên. Ở Moon, lưu ý giao dịch liên quan Pokémon độc quyền (như Alolan Sandshrew hay Drampa) yêu cầu bạn đã sở hữu chúng; kiểm tra Rotom Dex và hội thoại dân làng để biết ưu đãi giao dịch khi tiến triển."
+        "text": "Bốn trao đổi NPC thông thường là Spearow → Machop tại Pokémon Center Route 2, Lillipup → Bounsweet tại Pokémon Center Route 5, Haunter → Alolan Graveler tại Pokémon Center Tapu Village, và Bewear → Talonflame tại Poni Gauntlet. Haunter và Graveler tiến hóa sau giao dịch."
       },
       {
         "heading": "Lưu ý đảo ngược thời gian",
@@ -517,13 +521,14 @@
       },
       {
         "heading": "Ôn lại Poké Ride",
-        "text": "Các mount Ride Pager mở khóa dần: Tauros Charge (phá đá) từ Hala, Lapras Paddle (lướt nước) từ trial của Lana, Charizard Glide (bay) từ Kiawe, Stoutland Search (đánh hơi đồ) từ trang trại Mallow, Mudsdale Gallop (địa hình đá) từ side quest của Hapu và Sharpedo Jet (lướt nhanh/phá đá) từ Grimsley trên Route 15. Mantine Surf giữa các đảo chỉ có trong Pokémon Ultra Sun và Ultra Moon — trong Sun/Moon bạn di chuyển bằng phà và Charizard Glide."
+        "text": "Dùng Tauros Charge phá đá trên cạn, Stoutland Search tìm vật phẩm ẩn, Lapras Paddle vượt mặt nước, Charizard Glide bay đến địa điểm đã đăng ký, Mudsdale Gallop qua địa hình đá, Sharpedo Jet phá đá dưới nước và Machamp Shove đẩy khối đá nặng."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Sun_and_Moon",
       "https://www.serebii.net/sunmoon/exclusives.shtml",
-      "https://bulbapedia.bulbagarden.net/wiki/Mantine_Surf"
+      "https://bulbapedia.bulbagarden.net/wiki/Mantine_Surf",
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Sun_and_Moon"
     ],
     "verifiedOn": "2026-12-02"
   }

@@ -319,19 +319,19 @@
     "language": "en",
     "order": 9,
     "chapterTitle": "Chapter 9: Dendemille Town, Frost Cavern and the Psychic Badge",
-    "description": "Cross Route 17's snowy Frost Cavern to Dendemille Town, find items on the ice puzzles, then beat Olympia's planetarium Psychic Gym in Anistar City.",
+    "description": "Reach Dendemille via Route 15, help Abomasnow in Frost Cavern, ride Mamoswine through Route 17, then challenge Olympia in Anistar.",
     "sections": [
       {
-        "heading": "Route 17 — Dendemille Town",
-        "text": "North of Laverre City, Route 17 is a snowbound route leading to Dendemille Town. A Mamoswine on a bridge near town refuses to move until you investigate the Frost Cavern to the north; help it and it may offer rides through the deep snow."
+        "heading": "Dendemille Town and Route 17",
+        "text": "Travel east from Laverre on Route 15 to Dendemille Town. The passage north leads to Frost Cavern; the snowy route to the east connects Dendemille with Anistar. Mamoswine will carry you across Route 17 after you resolve the trouble in the cavern."
       },
       {
         "heading": "Frost Cavern ice puzzles",
-        "text": "Frost Cavern is a cave of ice puzzles spanning multiple floors. Slide on ice patches to reach hidden items including an Ice Heal, an Ice Rock, a Never-Melt Ice and various Potions. The cave also contains wild Ice- and Water-types; bring Pokémon that resist or hit them neutrally."
+        "text": "Slide across the ice to reach the Team Flare confrontation. Defeat Mable, then speak with the Abomasnow she was threatening for Abomasite. Return to Dendemille and ride Mamoswine through the deep snow to Anistar."
       },
       {
         "heading": "Dendemille Town services",
-        "text": "Dendemille Town offers the Madam Reminder (which can change a Pokémon's Nature for a Heart Scale) and the Move Deleter, both post-game/optional utility services worth knowing about. The town connects onward toward Anistar City to the east."
+        "text": "Madam Reminder reteaches eligible moves for a Heart Scale; the Move Deleter can remove moves, including HMs. Both are available during the story."
       },
       {
         "heading": "Anistar City",
@@ -339,7 +339,7 @@
       },
       {
         "heading": "Anistar Gym — Olympia",
-        "text": "Gym Leader Olympia runs a Psychic-type Gym inside a planetarium. Navigate the star-field exhibits while battling trainers, then face Olympia: Sigilyph at level 44, Slowking at level 45 and Meowstic at level 48. Dark-, Ghost- and Bug-type moves hit super effectively; her Meowstic knows Calm Mind, so consider a Dark-type attacker or status disruption. TM04 Calm Mind is her reward."
+        "text": "Olympia uses Sigilyph Lv. 44, Slowking Lv. 45 and Meowstic Lv. 48. Bring Dark or Ghost moves; her Meowstic can use Calm Mind. Win for the Psychic Badge and TM04 Calm Mind."
       },
       {
         "heading": "Checklist and next step",
@@ -347,11 +347,10 @@
       }
     ],
     "references": [
-      "https://serebii.net/xy/gyms.shtml",
-      "https://pokemondb.net/x-y/gymleaders-elitefour",
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_10"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_10",
+      "https://bulbapedia.bulbagarden.net/wiki/Olympia"
     ],
-    "verifiedOn": "2026-12-02"
+    "verifiedOn": "2026-12-03"
   },
   {
     "gameVersion": "y",
@@ -361,38 +360,41 @@
     "description": "Infiltrate Lysandre Labs beneath Lumiose City using the password, fight through Geosenge Town's Team Flare fortress, capture the awakened Yveltal, and face Lysandre.",
     "sections": [
       {
-        "heading": "Lysandre Café",
-        "text": "Start in Lumiose City's Magenta Plaza at Lysandre Café, a known Team Flare hangout. Defeat the two Team Flare grunts inside to learn the secret door's password: 'open sesame'. Return to the china cabinet at the far wall, recite the password, and the cabinet slides away to reveal the entrance to Lysandre Labs. Stock up on Revives and healing items first — the labs are brutal."
+        "heading": "Enter Lysandre Labs",
+        "text": "After the Psychic Badge, return to Lysandre Café in Magenta Plaza. Defeat the disguised Grunts and inspect the cabinet at the back to enter Lysandre Labs. Beat Lysandre’s Lv. 45 Mienfoo and Murkrow, Lv. 47 Pyroar and Lv. 49 Gyarados."
       },
       {
-        "heading": "Lysandre Labs floors",
-        "text": "The labs span three basement floors with warp panels, spinner puzzles and scientist battles. Defenders of Kalos are also searching here for a very tall person Team Flare is hunting; they hand you three Revives. Farther in, scientists Celosia and Bryony reveal the plan: stolen electricity fuels an ultimate weapon, and the ancient stones on Route 10 will siphon power from the Pokémon buried there."
+        "heading": "Mable and the Elevator Key",
+        "text": "Take the spinner tiles and warp pads through B1F. Defeat Mable and her Lv. 46 Houndoom and Lv. 48 Weavile for the Elevator Key. Use it on the central elevator to visit AZ on B2F, then continue to B3F."
       },
       {
-        "heading": "Key items in the labs",
-        "text": "Search thoroughly for the Black Glasses, Rare Candies and research documents detailing Kalos' dark history — the labs reward thorough exploration with strong items and lore."
+        "heading": "Xerosic and the buttons",
+        "text": "Defeat Xerosic’s Crobat and Malamar. The red button fires the weapon, while the blue button is meant to stop it. Xerosic triggers it remotely if you choose blue. After it rises, go to Geosenge Town."
       },
       {
-        "heading": "Geosenge Town — Team Flare Secret HQ",
-        "text": "After the labs, travel back to Geosenge Town's Team Flare Secret HQ. Fight upward through the facility's floors of grunts and scientists, learning the full scope of Lysandre's plan to awaken an ancient force and remake Kalos in Team Flare's image."
+        "heading": "Geosenge and Team Flare’s HQ",
+        "text": "Enter Team Flare’s Secret HQ through the rocky entrance northwest of Geosenge. Defeat Lysandre again; he now has Mienshao, Honchkrow, Pyroar and Gyarados. Follow your rival downstairs and fight through the Grunts and Admins."
       },
       {
-        "heading": "Capturing Yveltal",
-        "text": "At the HQ's depths, the legendary Pokémon is awakened and attacks. In Pokémon Y this is Yveltal at level 50 — a Dark/Flying-type with Dark Aura. You must capture it to proceed; if it is defeated it respawns, so you cannot lose it permanently. Bring Ultra Balls, a Master Ball (earned at the Poké Ball Factory) and status moves to raise catch rates."
+        "heading": "Catch Yveltal",
+        "text": "Clear the Admins in the deepest chamber, then save before approaching Lv. 50 Yveltal (Dark/Flying). You must catch it to continue. If you knock it out, interact again to retry. Lower its HP, inflict a status condition and throw Ultra Balls or Timer Balls."
       },
       {
-        "heading": "Lysandre's defeat and story end",
-        "text": "After capturing Yveltal, face Lysandre in the final battle of the main story. Defeating Team Flare concludes the main questline; a parade in Lumiose City and a final battle against AZ close the credits sequence."
+        "heading": "Mega Gyarados and the way out",
+        "text": "Defeat Lysandre’s Lv. 49 Mienshao and Honchkrow, Lv. 51 Pyroar and Lv. 53 Gyarados holding Gyaradosite. It changes from Water/Flying to Water/Dark when it Mega Evolves. After the HQ collapses, speak to AZ outside, then return to Anistar and take Route 18 toward Couriway Town. The eighth Gym and the Pokémon League are still ahead."
       },
       {
         "heading": "Checklist and next step",
-        "text": "Checklist: unlocked Lysandre Labs with 'open sesame', cleared the labs and Geosenge HQ, captured Yveltal Lv50, defeated Lysandre. The eighth Gym Badge in Snowbelle City is still required before the Pokémon League — head north via Couriway Town."
+        "text": "Use the Elevator Key from Mable, clear B2F and B3F, catch Yveltal, and defeat Mega Gyarados. Continue to the Iceberg Badge next."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_11",
       "https://dexvoyage.com/walkthrough/x-y/12-lysandre-labs-team-flare-secret-hq/",
-      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y"
+      "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
+      "https://www.youtube.com/watch?v=kjxeOofJyAo",
+      "https://www.serebii.net/xy/teamflare.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_X_and_Y/Part_11"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -580,7 +582,7 @@
     "sections": [
       {
         "heading": "Already caught: Yveltal",
-        "text": "In Pokémon Y you captured Yveltal at Team Flare's Secret HQ during the story. Xerneas is exclusive to Pokémon X — Y players cannot obtain it legitimately in-game."
+        "text": "The story encounter at Team Flare’s Secret HQ gives you Lv. 50 Yveltal in Pokémon Y. The corresponding encounter gives Xerneas in Pokémon X. Plan a trade if you want the other mascot in the same save."
       },
       {
         "heading": "Zygarde in Terminus Cave",
@@ -588,29 +590,32 @@
       },
       {
         "heading": "Mewtwo in the Unknown Dungeon",
-        "text": "Fly to Snowbelle City and surf upriver through Route 20's Winding Woods to Pokémon Village. The man who blocked the Unknown Dungeon cave has left, and inside waits a solitary Mewtwo at level 70. After catching it, the floor where it stood yields your version's Mega Stone — in Pokémon Y, Mewtwonite Y."
+        "text": "Walk from Snowbelle City through Route 20 to Pokémon Village. After the League, use Surf to reach the unguarded Unknown Dungeon. Catch the Lv. 70 Mewtwo inside to receive Mewtwonite Y."
       },
       {
         "heading": "The legendary bird",
-        "text": "One Kanto bird roams Kalos after the credits, determined by your starter: Articuno if you chose Chespin, Zapdos if Fennekin, Moltres if Froakie. It flees from battle automatically; each time you find it counts toward a threshold (roughly ten sightings). After enough sightings it retreats to the Sea Spirit's Den in Laverre City, where you can finally battle and catch it at level 70. If you defeat it, it resumes roaming — save before fighting."
+        "text": "After the League and the meeting with Sycamore in Lumiose Station, find the roaming bird in the grass. Chespin leads to Articuno, Fennekin to Zapdos and Froakie to Moltres. The first encounter registers it in the Pokédex, where you can follow its current area. After ten more sightings, Surf from Route 12 into Azure Bay to reach the Sea Spirit’s Den. Save before battling the Lv. 70 bird there."
       },
       {
-        "heading": "Legendary beasts and Friend Safari",
-        "text": "Beasts like Raikou, Entei and Suicune, along with some birds, can appear in the Friend Safari depending on your friend's friend code — they are the most reliable way to hunt pseudo-legendary beasts in Kalos. Friend Safari Pokémon have fixed attributes per friend and can be shiny-locked or not depending on the friend; check the daily reset."
+        "heading": "Friend Safari and Pokémon from other games",
+        "text": "The Friend Safari in Kiloude City gives ordinary wild Pokémon based on registered friends. Raikou, Entei and Suicune are outside the X/Y Friend Safari roster. Plan to trade or transfer if you wish to collect them in Kalos."
       },
       {
         "heading": "Mythical Pokémon status",
-        "text": "Kalos Mythicals — Diancie, Hoopa and Volcanion — were distributed only through limited-time Mystery Gift events, and with the 3DS online services ended, they can no longer be obtained legitimately. Any already-received event Pokémon remains usable and tradable locally. Other Mythicals from earlier generations (Victini, Keldeo, Meloetta, Genesect) similarly depend on past distributions or transfers."
+        "text": "Diancie, Hoopa and Volcanion were distributed in limited events. They have no regular catch locations in X or Y. A Pokémon already received from a historical distribution can still be used or traded locally."
       },
       {
         "heading": "Checklist",
-        "text": "Checklist: Zygarde (Terminus Cave), Mewtwo + Mewtwonite Y (Unknown Dungeon), one legendary bird via Sea Spirit's Den, beasts via Friend Safari. Version exclusives to remember for trading: Y-exclusive lines include Shellder/Cloyster, Omanyte/Omastar, Kabuto/Kabutops, Heracross, Larvitar line, Electrike/Manectric, Purrloin/Liepard, Throh, Spritzee/Aromatisse, Skrelp/Dragalge; Y-exclusive Mega Stones include Aggronite, Heracronite and Houndoominite."
+        "text": "After the League, catch Zygarde and Mewtwo, then track your one roaming bird to Sea Spirit’s Den. For version trades, use Pokémon Y’s examples like Skrelp, Spritzee and Heracross. After upgrading the Mega Ring, find the exclusive Mega Stones Aggronite, Heracronite and Houndoominite between 8 and 9 p.m."
       }
     ],
     "references": [
       "https://www.serebii.net/xy/legendary.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_X_and_Y/Part_17",
-      "https://serebii.net/xy/exclusives.shtml"
+      "https://serebii.net/xy/exclusives.shtml",
+      "https://www.youtube.com/watch?v=wMPIAQB06to",
+      "https://www.youtube.com/watch?v=m--MQOOvk_U",
+      "https://assets.pokemon.com/assets/cms2-en-uk/pdf/video-game/pokemon-xy/MegaStoneGuide_LowRez.pdf"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -635,11 +640,11 @@
       },
       {
         "heading": "Snowbelle City — Punky",
-        "text": "In the northwesternmost house of Snowbelle City, a woman named Punky trades her Bisharp nicknamed Pierce (level 50) for a Jigglypuff. This is a strong post-game addition."
+        "text": "Punky lives in the northwesternmost house of Snowbelle City. She offers Lv. 50 Bisharp Pierce for a Jigglypuff, which you can catch on Route 20 or in Pokémon Village. The trade is available when you reach Snowbelle City."
       },
       {
         "heading": "Rotating hotel guests",
-        "text": "Six Kalos hotels (all except the luxury Hotel Richissime) rotate the same guests daily. Speak to the same guest on three separate days and on the fourth they offer rewards: the Hiker Caveat eventually trades a Magikarp for a Gyarados; the Maid Elena trades an Eevee holding a Rare Candy for any Pokémon; the Waiter gives a Rage Candy Bar; the Madame gives a Lava Cookie; and the Backpacker gives a Strange Souvenir."
+        "text": "Hotel guests rotate. Speak to the same guest on three separate days and return to them on a fourth day. Caveat offers Lv. 5 Magikarp Carpe Diem for Gyarados. Elena offers Lv. 5 Eevee Stevie holding a Rare Candy for any eligible Pokémon."
       },
       {
         "heading": "Post-game: Shauna",
@@ -657,7 +662,8 @@
     "references": [
       "https://serebii.net/xy/ingametrade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_X_and_Y",
-      "https://bulbapedia.bulbagarden.net/wiki/Kalos_hotels"
+      "https://bulbapedia.bulbagarden.net/wiki/Kalos_hotels",
+      "https://www.youtube.com/watch?v=V35X7B83vJw"
     ],
     "verifiedOn": "2026-12-02"
   }

@@ -1,5 +1,17 @@
 # Báo cáo tổng kết Walkthrough
 
+## Kết quả audit theo rủi ro
+
+154 vị trí cập nhật, 164 lượt cập nhật trong 92 plan. Chạy lại từng lô tại checkpoint tương ứng cho 0 thay đổi. 1,284 seed khớp preview. 154/154 vị trí sửa trong 324 vị trí duy nhất kiểm trên Chromium. CMS ứng dụng giữ 795 hàng và SHA-256 của bản xuất trước.
+
+Đạt để tiếp tục phát triển trên preview cô lập. Các đoạn tuyến chính chưa được kiểm sâu và 14 vị trí biên tập vẫn giới hạn phạm vi sử dụng. Nghiệm thu đầy đủ và xuất bản còn mở. [Bảng quyết định chủ dự án](WALKTHROUGH_CMS_CONFLICTS.md#bảng-quyết-định-dành-cho-chủ-dự-án)
+
+## Kết quả fast-track
+
+Đã nhập 216 cập nhật qua 68 plan, không phát sinh vị trí mới. Chạy lại các lô tạo 0 thay đổi. Preview có 1.296 hàng tại 1.290 vị trí, trong đó 1.284 vị trí seed khớp. CMS ứng dụng có 795 hàng cùng SHA so với bản chụp trước. Số lần ghi CMS ứng dụng là 0.
+
+Nghiệm thu nội dung ghi nhận 50 Accepted, 186 đã rà còn chi tiết, 1.040 chờ rà và 14 chờ quyết định biên tập. Trạng thái xuất bản vẫn chờ phê duyệt riêng. **NOT READY FOR BATCH 7.** [Nghiệm thu](WALKTHROUGH_ACCEPTANCE_REPORT.md) · [Bảng quyết định](WALKTHROUGH_CMS_CONFLICTS.md) · [QA](WALKTHROUGH_FINAL_QA.md)
+
 Ngày đối soát 2026-12-02. Walkthrough hỗ trợ 38 game và sáu scope DLC. Các dữ kiện và các vị trí dưới đây đã được kiểm hoặc sửa trên preview. Trạng thái hoàn tất toàn bộ vẫn mở vì còn quyết định biên tập và các chương chưa được kiểm dữ kiện độc lập trong đợt này.
 
 ## Đối soát số lượng
@@ -42,3 +54,9 @@ Chương khớp SHA xác minh được tính một lần theo game, ngôn ngữ 
 | Duyệt CMS ứng dụng | Biên tập viên duyệt bài và phê duyệt thay đổi theo ID hoặc vị trí; chỉ preview đã nhận nội dung. |
 
 Plan, snapshot, bảng ánh xạ, biên nhận, log và ảnh Chromium nằm ngoài Git trong `~/.local/state/pokedex-batch2d-preview/finalization/`. Tệp [WALKTHROUGH_CMS_CONFLICTS.md](WALKTHROUGH_CMS_CONFLICTS.md) chứa danh sách ID, SHA gốc và quyết định cần duyệt. Tệp [WALKTHROUGH_DLC_SUPPORT.md](WALKTHROUGH_DLC_SUPPORT.md) mô tả định danh, API và giới hạn DLC. Kết quả build, test, ảnh và độ phủ Chromium ở [WALKTHROUGH_FINAL_QA.md](WALKTHROUGH_FINAL_QA.md).
+
+## Cập nhật ngày 2026-12-03
+
+Corpus hiện có 40 game và sáu DLC, với 639 seed vi và 645 seed en. Preview khớp toàn bộ 1.284 seed và giữ 12 hàng tại sáu vị trí biên tập trùng. 290 cập nhật và 60 chèn đi qua 64 plan. Chạy lại sau commit không tạo thay đổi. 795 hàng CMS ứng dụng khớp bản chụp đầu lượt và bản chụp lịch sử.
+
+Đã sửa dữ kiện theo mục tiêu ở 214 vị trí vi/en, bổ sung 60 vị trí Green và Blue Nhật, nhập 50 vị trí từ checkpoint và sửa nguồn ở 26 vị trí. Đây là các nhóm rời nhau trong lần nhập 350 vị trí. Báo cáo nghiệm thu ghi 934 vị trí còn chờ nghiệm thu độc lập trong lượt này, sáu vị trí vi chờ quyết định hợp nhất biên tập và thứ tự Sword chờ duyệt. [Nghiệm thu](WALKTHROUGH_ACCEPTANCE_REPORT.md) · [QA cuối](WALKTHROUGH_FINAL_QA.md)

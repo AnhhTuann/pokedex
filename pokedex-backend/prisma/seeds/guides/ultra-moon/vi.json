@@ -3,33 +3,34 @@
     "gameVersion": "ultra-moon",
     "language": "vi",
     "order": 1,
-    "chapterTitle": "Đến Melemele Island và lựa chọn Pokémon khởi đầu",
-    "description": "Ultra Moon mở đầu với Moon và Lillie bị mắc kẹt trên Melemele Island sau vụ rơi máy bay. Cứu Cosmog, chọn Pokémon khởi đầu và làm quen với vùng Alola.",
+    "chapterTitle": "Đến Melemele và chọn Pokémon khởi đầu",
+    "description": "Rời nhà mới trên Route 1, chọn Pokémon khởi đầu Alola, đấu với Hau và giúp Lillie cứu Nebby trên Mahalo Trail.",
     "sections": [
       {
-        "heading": "Mở đầu: Rơi máy bay trên Mahalo Trail",
-        "text": "Pokémon Ultra Moon bắt đầu với Moon và chị họ Lillie đi đến vùng Alola bằng máy bay. Chiếc máy bay rơi xuống Mahalo Trail trên Melemele Island, khiến hai người bị mắc kẹt với ít trang thiết bị. Trong vụ rơi, một Cosmog tí hon tên Nebby bị hất ra và theo về với người chơi. Khác với các Legendary khác, Nebby sẽ đồng hành cùng bạn suốt câu chuyện và là trung tâm cảm xúc của toàn bộ cốt truyện, vì vậy hãy giữ nó trong đội hình bất cứ khi nào có thể."
+        "heading": "Nhà mới trên Melemele",
+        "text": "Sau phần giới thiệu, bạn bắt đầu ở nhà mới trên đảo Melemele. Nói chuyện với mẹ rồi lấy mũ và túi đồ trên giá treo trong phòng trước khi ra ngoài."
       },
       {
-        "heading": "Đồng hồ bị đảo ngược",
-        "text": "Một đặc trưng của Ultra Moon là đồng hồ trong game chạy ngược 12 tiếng so với thế giới thực: khi bạn đang ban ngày thì ở Alola lại là ban đêm và ngược lại. Điều này ảnh hưởng đến việc một Rockruff hoang dã tiến hóa thành dạng nào và thời điểm cử hành nghi lễ tại tế đàn cuối game, vì vậy hãy tính toán thời gian khi ghé những điểm nhạy cảm."
+        "heading": "Chọn bạn đồng hành trên Route 1",
+        "text": "Theo Route 1 về phía Iki Town. Khi một Yungoos tiến lại gần, ba Pokémon xuất hiện và đuổi nó đi. Kukui cho bạn chọn Rowlet (Cỏ/Bay), Litten (Lửa) hoặc Popplio (Nước) trước khi đi tiếp đến thị trấn."
       },
       {
-        "heading": "Iki Town và Giáo sư Kukui",
-        "text": "Đi về phía tây dọc bờ biển đến Iki Town, khu định cư đầu tiên trên Melemele Island. Giáo sư Kukui giải thích về hệ thống thử thách trên đảo, các chức năng của Rotom trong Pokédex và sức mạnh Z-Power cho các Z-Move. Nói chuyện với mọi dân làng — NPC của Alola thường tặng Potion, Poke Ball hoặc gợi ý hữu ích. Một điểm dừng đáng chú ý là Alola Photo Club trên Melemele, nơi về sau sẽ mở khóa Mantine Surf."
+        "heading": "Trận đầu tiên với Hau",
+        "text": "Đấu với Hau trước khi vào Iki Town. Pokémon cấp 5 của Hau là Popplio nếu bạn chọn Rowlet, Rowlet nếu bạn chọn Litten, hoặc Litten nếu bạn chọn Popplio. Kukui hồi phục Pokémon của bạn trước trận."
       },
       {
-        "heading": "Chọn Pokémon khởi đầu",
-        "text": "Tại nhà của người chơi ở Iki Town, Kukui đưa ra ba Pokémon khởi đầu vùng Kanto được cách tân cho Alola: Rowlet (Cỏ), Litten (Lửa) và Popplio (Nước). Mỗi Pokémon tiến hóa thành dạng Alola riêng biệt và gắn với một Z-Crystal tương ứng sau này, vì vậy hãy chọn hệ bạn yêu thích. Pokémon khởi đầu thường là trụ cột đội hình, dù Pokémon hoang dã và trong thử thách ở Alola cũng có thể lấp đầy mọi chỗ trống."
+        "heading": "Cứu Nebby trên Mahalo Trail",
+        "text": "Hala đang đi vắng, nên hãy lên cầu thang ở phía bắc Iki Town để đến gần Ruins of Conflict. Lillie nhờ bạn giúp Nebby trên cầu. Đánh bại Spearow cấp 4 rồi đi tiếp qua cầu. Khi cầu gãy, Tapu Koko cứu bạn."
       },
       {
-        "heading": "Bước tiếp theo",
-        "text": "Khi đã có Pokémon khởi đầu và vài thành viên đội hình, điểm đến tiếp theo là Route 2 và Verdant Cavern ở phía đông đảo, nơi Trial Captain Ilima đang chờ. Hãy tích trữ vật phẩm hồi phục trước — thử thách đầu tiên giới thiệu Totem Pokémon, những cá thể được tăng sức mạnh đánh mạnh hơn Pokémon hoang dã thông thường."
+        "heading": "Quay về Iki Town",
+        "text": "Lillie trao cho bạn Sparkling Stone. Nebby ở lại với Lillie. Hộ tống cô về Iki Town trước khi về nhà. Đồng hồ trong Ultra Moon lệch 12 giờ so với đồng hồ máy."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_1",
-      "https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon"
+      "https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon",
+      "https://www.youtube.com/watch?v=8-pxJ5JqBqw"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -71,33 +72,31 @@
     "gameVersion": "ultra-moon",
     "language": "vi",
     "order": 3,
-    "chapterTitle": "Grand trial: Kahuna Hula và tem thử thách đầu tiên",
-    "description": "Đối đầu grand trial của Kahuna Hula trên Melemele Island, nhận tem thử thách đầu tiên và mở khóa Ride Pokémon cùng Mantine Surf.",
+    "chapterTitle": "Đại thử thách của Hala và Mantine Surf",
+    "description": "Đánh bại Hala tại Iki Town, mở Tauros Charge rồi cưỡi Mantine đến đảo Akala.",
     "sections": [
       {
-        "heading": "Grand trial",
-        "text": "Sau thử thách của Ilima, quay lại khu thử thách ở Route 4 nơi Kahuna Hula đang chờ. Grand trial của bà đưa người chơi vào trận chiến với đội hình Alola mạnh mẽ theo chủ đề hòn đảo; đội của bà được xây dựng quanh các chủ đề của đảo, vì vậy đội hình đa dạng và đã lên cấp là thiết yếu. Grand trial không có sự trợ giúp của trial guide — hãy hồi phục đầy đủ trước khi vào."
+        "heading": "Trở về Iki Town",
+        "text": "Sau các sự kiện trên Route 3, trở lại Iki Town và nói chuyện với Hala cạnh võ đài khi đã sẵn sàng cho đại thử thách Melemele."
       },
       {
-        "heading": "Tem thử thách đầu tiên",
-        "text": "Chiến thắng mang về Tem Thử thách Melemele, giúp tăng giới hạn cấp độ mà Pokémon hoang dã sẽ nghe lời người chơi. Với một tem đã có, còn hai hòn đảo nữa trước khi giải Alola Pokémon League mở ra."
+        "heading": "Đội hệ Đấu của Hala",
+        "text": "Hala dùng Machop và Makuhita cấp 15, cùng Crabrawler cấp 16. Hãy mang chiêu hệ Bay, Siêu Linh hoặc Tiên và chuẩn bị đối phó Z-Move hệ Đấu của Crabrawler."
       },
       {
-        "heading": "Ride Pager và Ride Pokémon",
-        "text": "Chiến thắng cũng mở khóa Ride Pager, cho phép triệu hồi Ride Pokémon như Lapras để đi nhanh và Sharpedo để rẽ gấp trên các tuyến đường thủy. Ride Pokémon giúp việc quay lại các hòn đảo và thị trấn nhanh hơn rất nhiều."
+        "heading": "Phần thưởng và Tauros Charge",
+        "text": "Hala trao Fightinium Z và dấu Melemele, giúp Pokémon đến cấp 35 nghe lời. Ông đưa Ride Pager và đăng ký Tauros. Dùng Tauros Charge để phá đá nứt."
       },
       {
-        "heading": "Mở khóa Mantine Surf",
-        "text": "Tính năng đặc trưng của Ultra Moon, Mantine Surf, sẽ khả dụng sau grand trial đầu tiên khi người chơi đã ghé Alola Photo Club trên Melemele. Tại Big Wave Beach gần Route 2, người chơi có thể cưỡi Mantine giữa các điểm lướt sóng quanh đảo, biểu diễn các động tác để kiếm BP và điểm số cao — một cách tuyệt vời để kiếm Battle Points sớm."
-      },
-      {
-        "heading": "Hướng đến Akala Island",
-        "text": "Sau khi thu tem, bắt phà từ Hau'oli City đến Akala Island — hòn đảo thứ hai với Heahea City, các tuyến đường đẹp mắt Route 4-6 và thử thách Brooklet Hill của Trial Captain Lana. Hãy lên cấp và tích trữ vật phẩm hồi phục — độ khó các hòn đảo tăng dần."
+        "heading": "Photo Club và Big Wave Beach",
+        "text": "Ghé Alola Photo Club tại Hau’oli City. Sau khi gặp Hau, đến Big Wave Beach từ Route 2 và dùng Mantine Surf để sang Heahea Beach trên đảo Akala."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Mantine_Surf",
-      "https://www.pokemon-france.com/en/guides/ultra-sun-ultra-moon/"
+      "https://www.pokemon-france.com/en/guides/ultra-sun-ultra-moon/",
+      "https://www.youtube.com/watch?v=yzU-lgj8oKM",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_5"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -105,33 +104,31 @@
     "gameVersion": "ultra-moon",
     "language": "vi",
     "order": 4,
-    "chapterTitle": "Akala Island: Thử thách Brooklet Hill của Lana và Totem Wishiwashi",
-    "description": "Đến Akala Island, hoàn thành thử thách Brooklet Hill của Lana và đánh bại Totem Wishiwashi canh giữ thác nước.",
+    "chapterTitle": "Thử thách Brooklet Hill của Lana và Totem Araquanid",
+    "description": "Đi qua Akala đến Brooklet Hill, cưỡi Lapras kiểm tra các hồ nước và đánh bại Totem Araquanid.",
     "sections": [
       {
-        "heading": "Đến Akala Island",
-        "text": "Bắt phà tại Hau'oli City trên Melemele Island để đến Akala Island, hòn đảo lớn thứ hai ở Alola. Trung tâm của đảo là Heahea City, một thị trấn nghỉ dưỡng với Pokemon Center, cửa hàng và lối vào thuận tiện đến các thử thách và điểm Mantine Surf."
+        "heading": "Đến Brooklet Hill",
+        "text": "Từ Heahea Beach, đi qua Heahea City, Route 4, Paniola Town và Paniola Ranch để đến Route 5. Gặp Lana ở lối vào Brooklet Hill và theo cô đến hồ."
       },
       {
-        "heading": "Trial Captain Lana",
-        "text": "Lana, captain hệ Nước, tổ chức thử thách tại Brooklet Hill — ngọn đồi phía đông bắc Heahea City. Cô thách đấu người chơi trước khi thử thách bắt đầu; đội hình của cô nghiêng về Pokémon hệ Nước, nên câu trả lời hệ Điện và Cỏ rất hữu ích."
+        "heading": "Kiểm tra các điểm nước động",
+        "text": "Lana đăng ký Lapras Paddle vào Ride Pager. Cưỡi Lapras đến các điểm nước động và đánh bại một Wishiwashi ở mỗi hồ. Bạn cũng có thể gặp Dewpider ở những điểm này. Tiếp tục đi xuống Totem’s Den."
       },
       {
-        "heading": "Brooklet Hill và Totem Wishiwashi",
-        "text": "Thử thách đưa người chơi lên Brooklet Hill qua cỏ cao và khu vực ao nước đến thác nước. Trên đỉnh, Totem Wishiwashi — một Wishiwashi School form khổng lồ — canh giữ khu vực. Dạng School của Wishiwashi đánh rất mạnh và có thể gọi đồng minh, nên đây là bước nhảy về độ khó so với Verdant Cavern; hãy đến với Revive và một Pokémon hệ Nước hoặc Điện đủ mạnh."
+        "heading": "Totem Araquanid",
+        "text": "Đánh bại Araquanid hệ Nước/Bọ cấp 20. Hào quang tăng tốc độ, còn mưa và Water Bubble tăng sức mạnh các đòn hệ Nước. Hãy thử chiêu hệ Điện, Bay hoặc Đá. Nó có thể gọi Dewpider hoặc Masquerain hỗ trợ."
       },
       {
-        "heading": "Tiến độ tem đảo",
-        "text": "Đánh bại Totem hoàn thành thử thách đảo của Lana. Khác với Melemele, grand trial của Akala thuộc về Kahuna Olivia, sẽ khả dụng sau khi người chơi hoàn thành các thử thách khác trên đảo — Wela Volcano Park và Lush Jungle."
-      },
-      {
-        "heading": "Bước tiếp theo",
-        "text": "Phần còn lại của Akala Island có hai địa điểm thử thách: thử thách hệ Lửa của Kiawe tại Wela Volcano Park và thử thách hệ Cỏ của Mallow tại Lush Jungle. Cả hai đều bắt buộc cho grand trial của Kahuna Olivia và để nâng giới hạn nghe lời."
+        "heading": "Nhận phần thưởng",
+        "text": "Lana trao Waterium Z, Fishing Rod và mười Dive Ball. Đi tiếp qua Route 6 về phía Royal Avenue và thử thách của Kiawe tại Wela Volcano Park."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://www.serebii.net/ultrasunultramoon/",
+      "https://www.youtube.com/watch?v=RpEGU1pLXSg",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_8"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -164,8 +161,7 @@
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
-      "https://pokemondb.net/ultra-sun-ultra-moon/islands"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -241,33 +237,31 @@
     "gameVersion": "ultra-moon",
     "language": "vi",
     "order": 8,
-    "chapterTitle": "Thử thách Abandoned Pokémon Center của Acerola và Totem Mimikyu",
-    "description": "Hoàn thành thử thách của Trial Captain Acerola tại Abandoned Pokémon Center, đánh bại Totem Mimikyu và nhận Ghostium Z.",
+    "chapterTitle": "Thử thách Thrifty Megamart của Acerola và Totem Mimikyu",
+    "description": "Theo Acerola đến siêu thị Thrifty Megamart bỏ hoang trên Route 14, chụp ảnh Pokémon hệ Ma và đánh bại Totem Mimikyu.",
     "sections": [
       {
-        "heading": "Abandoned Pokémon Center",
-        "text": "Abandoned Pokémon Center nằm trên bờ biển phía bắc Ula'ula Island, một cơ sở đổ nát đầy Pokémon hệ Ma. Trial Captain Acerola, chuyên gia hệ Ma, được tìm thấy ở đây sau một trận thách đấu; đội của cô gần như toàn bộ là Pokémon hệ Ma, vốn yếu trước hệ Bóng tối."
+        "heading": "Gặp Acerola trên Route 14",
+        "text": "Sau khi đến Aether House, đi xuống qua Tapu Village tới Route 14. Gặp Acerola ở cầu thang dẫn lên Thrifty Megamart bỏ hoang."
+      },
+      {
+        "heading": "Dùng Poké Finder",
+        "text": "Lần lượt kiểm tra băng chuyền, xe đẩy và búp bê Pokémon. Dùng Poké Finder chụp ảnh rồi đánh bại Gastly, Haunter và Gengar, đều ở cấp 30. Hãy từ chối rời đi khi người giống Acerola chặn cửa phòng phía sau."
       },
       {
         "heading": "Totem Mimikyu",
-        "text": "Thử thách của Acerola lên đến đỉnh điểm với trận đấu Totem Mimikyu — một Pokémon Ma/Hoa Tiên khổng lồ được bảo vệ bởi Disguise có thể đánh mạnh bất ngờ dù ngoại hình đáng yêu. Disguise của Mimikyu chặn đòn đánh đầu tiên mỗi trận, vì vậy hãy tính toán xung quanh điều đó. Đây là một trong những thử thách đảo khó hơn; một Pokémon hệ Bóng tối quét dọn rất được khuyến nghị."
+        "text": "Trong phòng sau, bật Poké Finder và quay lại để chụp Mimikyu. Đánh bại Totem hệ Ma/Tiên cấp 35. Disguise chặn đòn gây sát thương đầu tiên và hào quang tăng cả năm chỉ số chiến đấu. Đòn hệ Ma và Thép đánh siêu hiệu quả."
       },
       {
-        "heading": "Phần thưởng Ghostium Z",
-        "text": "Đánh bại Totem giúp người chơi nhận Ghostium Z, dùng cho các chiêu hệ Ma. Sau thử thách của Sophocles và Acerola, chỉ còn grand trial của Kahuna Nanu trên Ula'ula Island."
-      },
-      {
-        "heading": "Po Town và Team Skull",
-        "text": "Po Town, một thị trấn cảng nhỏ ở phía tây Ula'ula, là nơi đặt hideout kiên cố của Team Skull trong một trung tâm thương mại bỏ hoang. Cốt truyện đưa người chơi đến đó sau thử thách của Acerola; dọn sạch khu vực là bắt buộc và dẫn thẳng đến cuộc đối đầu với Team Skull Boss Guzma."
-      },
-      {
-        "heading": "Checklist",
-        "text": "Trước khi tấn công Po Town: hồi phục tại Pokemon Center ở Malie City, tích trữ Revive và vật phẩm trị trạng thái, và đảm bảo đội hình có thể đối phó với đối thủ hệ Bug và Bóng tối. Sau Po Town, grand trial của Nanu sẽ mở ra."
+        "heading": "Ghostium Z và Aether House",
+        "text": "Acerola thưởng Ghostium Z và mười Dusk Ball. Quay lại Aether House, nơi cuộc đụng độ tiếp theo với Team Skull dẫn bạn đến Po Town."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://www.serebii.net/ultrasunultramoon/",
+      "https://www.youtube.com/watch?v=WITjUWUIEsY",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_18"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -306,32 +300,36 @@
     "language": "vi",
     "order": 10,
     "chapterTitle": "Grand trial Nanu và sự hy sinh của Lusamine qua Wormhole",
-    "description": "Đối đầu grand trial hệ Bóng tối của Kahuna Nanu, rồi chứng kiến Lusamine mở Ultra Wormhole và hy sinh sức mạnh của Nebby.",
+    "description": "Vượt thử thách của Nanu tại Malie City, giải cứu Lillie ở Aether Paradise rồi lên đường tới đảo Poni.",
     "sections": [
       {
         "heading": "Grand trial hệ Bóng tối của Nanu",
-        "text": "Kahuna Nanu, chuyên gia hệ Bóng tối của Ula'ula Island, tổ chức Grand Trial tại Ula'ula Beach. Đội của bà nghiêng về Pokémon hệ Bóng tối và các thủ thuật trạng thái, nên câu trả lời hệ Fighting, Bug và Fairy rất có giá trị. Như mọi grand trial, hãy hồi phục đầy đủ trước — không có trial guide hỗ trợ."
+        "text": "Sau Po Town, trở lại Aether House ở Route 15. Thắng Gladion và nghe tin Lillie cùng Nebby đã biến mất. Theo cả nhóm tới Malie City để đấu thử thách của Nanu. Ông dùng Sableye và Krokorok cấp 43 cùng Persian dạng Alola cấp 44. Đòn Tiên hiệu quả trước Sableye, còn đòn đặc biệt tránh được lợi thế Phòng thủ do Fur Coat của Persian."
       },
       {
         "heading": "Tem Ula'ula",
-        "text": "Chiến thắng mang về Tem Thử thách Ula'ula, nâng giới hạn nghe lời và có thể trao một Z-Crystal liên quan đến hệ Ma hoặc Bóng tối. Với ba tem đã thu, chỉ còn Poni Island trước khi Alola Pokémon League mở ra."
+        "text": "Thắng trận để nhận Darkinium Z và dấu Ula’ula Trial Completion. Pokémon đến cấp 65 sẽ nghe lời. Đi tàu cùng Gladion và Hau tới Aether Paradise."
       },
       {
-        "heading": "Đối đầu trên Aether Paradise",
-        "text": "Cốt truyện lên đến đỉnh điểm trên Aether Paradise: kế hoạch của Lusamine dùng năng lượng Ultra Wormhole đi đến hồi kết, Nebby (Cosmog) được tiết lộ đã tiến hóa thành Cosmoem, và người chơi phải ngăn bà lại. Lusamine mở một Ultra Wormhole khổng lồ và đưa sức mạnh của Nebby — cùng chính bà — đi qua cùng Team Skull Boss Guzma. Các Ultra Beast từng lang thang khắp Alola giờ đã hoàn toàn tự do."
+        "heading": "Faba và Secret Labs",
+        "text": "Từ bến tàu, lên 1F bằng thang máy rồi thắng Hypno cấp 43 của Faba. Dùng thang máy vừa mở để xuống B2F. Gladion tìm ở Secret Lab A. Hãy cùng Hau vượt qua hành lang và kiểm tra hồ sơ trong Secret Lab B. Xong thì quay lên 1F."
       },
       {
-        "heading": "Biến đổi của Nebby",
-        "text": "Sau khi Lusamine rời đi, Nebby được phát hiện đã lặng lẽ tiến hóa thành Cosmoem — một dạng mà cả người chơi lẫn Lillie không ngờ tới. Các kahuna và guardian của Alola cảm nhận được sự xáo trộn và chuẩn bị cho những gì sắp đến. Điểm đến tiếp theo của người chơi là Poni Island, hòn đảo cuối cùng của Alola."
+        "heading": "Tới dinh thự Lusamine",
+        "text": "Sau khi Wicke hồi phục đội, cùng Hau thắng các nhân viên rồi đấu Faba lần hai cùng một nhân viên. Tới dinh thự, hạ Guzma bên ngoài rồi vào trong đánh bại Poipole cấp 47 của Soliera. Lusamine chờ sâu trong dinh thự với Clefable, Lilligant, Lopunny, Milotic và Bewear cấp 47."
       },
       {
-        "heading": "Bước tiếp theo",
-        "text": "Trên Poni Island, người chơi phải tìm chiếc sáo thứ hai — Moone Flute — trên Exeggutor Island, gặp kahuna mới Hapu và đến Altar of the Moone ở cuối Vast Poni Canyon."
+        "heading": "Đi đảo Poni",
+        "text": "Sau khi bạn thắng Lusamine, bà cùng Guzma vào Ultra Space còn Nebby đã thành Cosmoem. Gặp Gladion ngoài dinh thự để nhận Master Ball. Sáng hôm sau, Gladion trao Sun Flute cho Lillie và giúp hai bạn rời bến tàu để tới Seafolk Village trên đảo Poni."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
-      "https://www.serebii.net/ultrasunultramoon/"
+      "https://www.serebii.net/ultrasunultramoon/",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_20",
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pokémon_Ultra_Sun_and_Ultra_Moon/Part_21"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -364,8 +362,7 @@
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Poni_Island",
-      "https://www.serebii.net/ultrasunultramoon/poniisland.shtml"
+      "https://bulbapedia.bulbagarden.net/wiki/Poni_Island"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -394,8 +391,7 @@
       }
     ],
     "references": [
-      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_25",
-      "https://www.thonky.com/pokemon-ultra-sun-and-ultra-moon/"
+      "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon/Part_25"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -408,11 +404,11 @@
     "sections": [
       {
         "heading": "Chuyến đi qua Ultra Wormhole",
-        "text": "Sau trận đấu ở tế đàn, Solgaleo của Ultra Recon Squad — mascot của phiên bản đối lập do squad cung cấp — chở người chơi và Lillie qua Ultra Wormhole vào Ultra Space. Hành trình là kiểu cưỡi tàu ngắm cảnh qua đường hầm các quả cầu năng lượng; thu thập quả cầu cam để tăng tốc, tránh quả cầu xanh vì chúng làm chậm và có thể hút vào wormhole."
+        "text": "Sau trận tại tế đàn, Ultra Recon Squad cho bạn mượn Solgaleo. Cưỡi qua cổng màu trắng đến Ultra Megalopolis. Thu các quả cầu năng lượng cam để tăng tốc và tránh chướng ngại màu xanh."
       },
       {
         "heading": "Ultra Megalopolis",
-        "text": "Điểm đến là Ultra Megalopolis, một thành phố đổ nát, tối tăm làm quê hương của Ultra Recon Squad. Thành phố bị Ultra Beast và ảnh hưởng của Necrozma tàn phá. Người chơi phải vượt qua Megalo Tower để đối mặt với nguồn gốc bóng tối."
+        "text": "Theo đường từ Ultra Megalopolis đến Megalo Tower. Nói chuyện với đội trinh sát và chuẩn bị trận đánh trên đỉnh."
       },
       {
         "heading": "Ultra Necrozma",
@@ -420,7 +416,7 @@
       },
       {
         "heading": "Hậu quả",
-        "text": "Đánh bại Ultra Necrozma giải phóng Nebby khỏi hợp nhất và buộc nó rút lui. Ánh sáng trở lại Alola, các Ultra Wormhole đóng lại và các Ultra Beast từng tự do khắp vùng được khống chế. Chủ tịch Lusamine, sau khi sống sót qua wormhole của chính mình, tặng người chơi Beast Ball và cảm ơn vì đã cứu thế giới của bà."
+        "text": "Đánh bại Ultra Necrozma để giải thoát Nebby và trả lại ánh sáng cho Alola. Quay về Alola để tiếp tục thử thách đảo. Sau này có thể trở lại Ultra Megalopolis nhận Poipole hoặc cưỡi qua các cổng khác."
       },
       {
         "heading": "Bước tiếp theo",
@@ -429,7 +425,9 @@
     ],
     "references": [
       "https://www.serebii.net/ultrasunultramoon/ultraspace.shtml",
-      "https://samurai-gamers.com/pokemon-ultra-sun-and-moon/ultra-space-walkthrough/"
+      "https://samurai-gamers.com/pokemon-ultra-sun-and-moon/ultra-space-walkthrough/",
+      "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Ultra_Sun_and_Ultra_Moon",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -446,25 +444,29 @@
       },
       {
         "heading": "Thu thập cánh hoa",
-        "text": "Cuộc săn cánh hoa đưa người chơi khắp Alola để đánh bại các captain còn lại: Ilima tại Hau'oli Cemetery, Kiawe tại Wela Volcano Park, Sophocles tại Hokulani Observatory và những người khác. Đặc biệt ở Ultra Moon, Lana thay thế tại Lush Jungle và Kahuna Nanu tại Aether House cho một số vị trí của captain, vì vậy đội hình chính xác khác với Ultra Sun. Mỗi captain đều đề nghị đưa người chơi đến địa điểm tiếp theo."
+        "text": "Ở Seafolk Village, đánh bại Mawile, Granbull và Ribombee cấp 51 của Mina để nhận Pink Petal. Đấu Ilima ở Hau’oli Cemetery để lấy Orange Petal. Tại Lush Jungle, thắng Lana để lấy Blue Petal rồi nhận Green Petal từ Mallow. Tới Wela Volcano Park đấu với Kiawe và Hiker David để nhận Red Petal. Sophocles trao Yellow Petal tại Hokulani Observatory mà không cần đấu. Đấu với Nanu ở Aether House để lấy Purple Petal."
       },
       {
         "heading": "Rainbow Flower và Totem Ribombee",
-        "text": "Khi cả bảy cánh hoa được thu thập, Mina kết hợp chúng thành Rainbow Flower thu hút Totem Pokémon của thử thách — một Totem Ribombee được hỗ trợ bởi Blissey và Pelipper. Đánh bại nó hoàn thành thử thách của Mina và trao người chơi Fairium Z."
+        "text": "Mang đủ bảy cánh hoa về cho Mina. Cô kết thành Rainbow Flower để dụ Totem Ribombee cấp 55, có thể gọi Blissey cấp 53 hoặc Pelipper cấp 52 hỗ trợ. Thắng trận để nhận Fairium Z."
       },
       {
         "heading": "Grand trial của Hapu",
-        "text": "Sau khi thử thách của Mina hoàn tất, Kahuna Hapu — giờ là kahuna chính thức của Poni Island — thách đấu người chơi trong grand trial tại Exeggutor Island, sử dụng Z-Power Ring của mình. Đội của cô xây quanh Pokémon hệ Đất. Chiến thắng mang về Tem Thử thách Poni, tem thứ tư và cuối cùng, nâng giới hạn nghe lời lên mức tối đa."
+        "text": "Đi thuyền từ Seafolk Village đến Exeggutor Island. Đội Hapu có Golurk, Gastrodon và Flygon cấp 53 cùng Mudsdale cấp 54. Thắng trận để nhận Groundium Z và dấu Poni. Pokémon đến cấp 80 sẽ nghe lời. Sau đó, về Tapu Village và lên Mount Lanakila."
       },
       {
         "heading": "Checklist",
-        "text": "Trước grand trial của Hapu: hồi phục tại Seafolk Village, tích trữ vật phẩm hồi phục, và đảm bảo cả bốn tem thử thách đã được thu thập. Với tem thứ tư, Alola Pokémon League ở Hau'oli City chính thức mở ra."
+        "text": "Khi hoàn thành grand trial Poni, trở lại Tapu Village trên đảo Ula’ula và tiến đến Mount Lanakila để tới Pokémon League. Chuẩn bị đấu đối thủ và leo núi."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Island_challenge",
       "https://www.serebii.net/ultrasunultramoon/grandtrials.shtml",
-      "https://pokemondb.net/ultra-sun-ultra-moon/kahunas-elitefour"
+      "https://pokemondb.net/ultra-sun-ultra-moon/kahunas-elitefour",
+      "https://www.youtube.com/watch?v=d4otCgzGrzg",
+      "https://www.serebii.net/ultrasunultramoon/islandtrials.shtml",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.youtube.com/watch?v=GzRe-i01OME"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -485,17 +487,19 @@
       },
       {
         "heading": "Chuẩn bị theo hệ và Pokémon cụ thể",
-        "text": "Chuẩn bị chiêu Lửa hoặc Giác đấu cho đội của Molayne. Chiêu Nước hoặc Cỏ có thể giúp trước đội hệ Đá. Chuẩn bị chiêu Bóng tối cho Pokémon hệ Ma và chiêu Điện cho phần lớn đội của Kahili. Kiểm tra hệ phụ khi chọn chiêu."
+        "text": "Lượt đầu, mỗi thành viên dùng bốn Pokémon cấp 56 và một Pokémon chủ lực cấp 57 cầm Z-Crystal. Molayne dùng Klefki, Bisharp, Magnezone, Metagross và Dugtrio dạng Alola (Steelium Z). Olivia dùng Armaldo, Cradily, Gigalith, Probopass và Lycanroc dạng Midnight (Rockium Z). Acerola dùng Banette, Drifblim, Dhelmise, Froslass và Palossand (Ghostium Z). Kahili dùng Braviary, Hawlucha, Oricorio dạng Baile, Mandibuzz và Toucannon (Flyinium Z)."
       },
       {
         "heading": "Trận tranh danh hiệu",
-        "text": "Thắng cả bốn người rồi đi qua lối giữa sảnh đến ghế vô địch. Hau xuất hiện để tranh danh hiệu. Đội của Hau thay đổi theo Pokémon khởi đầu bạn chọn. Thắng trận để trở thành Nhà vô địch Alola đầu tiên."
+        "text": "Sau bốn trận thắng, đi qua cửa giữa đến ngai. Đấu với Raichu dạng Alola và Crabominable cấp 59, Tauros và Noivern cấp 58, cùng hai Pokémon tùy theo bạn đồng hành ban đầu. Nếu bạn chọn Rowlet, Hau dùng Flareon cấp 58 và Primarina cấp 60 cầm Waterium Z. Nếu chọn Litten, Hau dùng Vaporeon và Decidueye cầm Grassium Z. Nếu chọn Popplio, Hau dùng Leafeon và Incineroar cầm Firium Z. Thắng trận để nhận dấu Island Challenge Completion. Pokémon đến cấp 100 sẽ nghe lời."
       }
     ],
     "references": [
       "https://press.pokemon.com/en/MORE-NEW-POKEMON-AND-FEATURES-ANNOUNCED-FOR-POKEMON-SUN-AND-POKE-31958",
       "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_League_%28Alola%29",
-      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s"
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw&t=10492s",
+      "https://www.youtube.com/watch?v=yK8CBIS5vVw",
+      "https://www.serebii.net/ultrasunultramoon/elitefour.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },

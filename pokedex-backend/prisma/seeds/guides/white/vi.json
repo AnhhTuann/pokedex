@@ -323,29 +323,32 @@
     "sections": [
       {
         "heading": "Route 10 và cổng huy hiệu",
-        "text": "Route 10 là con đường cuối tới Pokémon League, kết thúc tại hàng loạt Badge Check Gate kiểm tra tám huy hiệu của bạn. Dọn các trainer địa phương, gồm thêm một trận cốt truyện với Cheren, và nhặt các vật phẩm trên route trước khi qua cổng. Bụi cỏ route có Pokémon Unova cấp cao hơn như dòng Rufflet và Vullaby, hữu ích để luyện cấp phút chót."
+        "text": "Từ Opelucid đi Route 10, thắng Cheren và qua tám cổng kiểm tra huy hiệu để tới Victory Road. Có thể gặp Rufflet ở đây trong White. Vullaby thuộc bản Black."
       },
       {
         "heading": "Victory Road",
-        "text": "Victory Road là đường đua hang động và vách đá dài dẫn tới lối vào Pokémon League. Nó chứa nhiều đường đi, trận trainer và kho vật phẩm; hãy dành thời gian khám phá các gờ bên để tìm vật phẩm thay vì vội ra lối thoát. Hồi phục tại Pokémon Center ngay trước hang và lưu game ở lối vào vì hang khá dài."
+        "text": "Leo qua hang và lối mòn vách đá của Victory Road. Hồi phục tại Pokémon Center khi đến Pokémon League."
       },
       {
         "heading": "Elite Four",
         "text": "Elite Four của Pokémon League có thể khiêu chiến theo thứ tự bất kỳ: đội hệ Ma của Shauntal (Cofagrigus, Jellicent, Golurk, Chandelure), hệ Bóng tối của Grimsley (Scrafty, Liepard, Krookodile, Bisharp), hệ Siêu năng của Caitlin (Reuniclus, Musharna, Sigilyph, Gothitelle), và hệ Đấu của Marshal (Throh, Sawk, Conkeldurr, Mienshao). Mỗi người có bốn Pokémon cấp 48-50 với ace cấp 50. Mang đội hình cân bằng khắc chế cả bốn hệ và hồi phục giữa các trận tại cơ sở của league."
       },
       {
-        "heading": "Nhà vô địch Alder",
-        "text": "Sau Elite Four, Nhà vô địch Unova Alder chờ như cánh cửa cuối cùng. Đội hình của ông là mạnh nhất cốt truyện chính, nên vào trận với đội hình đã hồi phục đầy đủ, cấp độ tốt và vật phẩm tốt nhất. Đánh bại Alder kích hoạt cao trào cốt truyện: N của Team Plasma đã chờ sẵn, và lâu đài anh ta dựng lên trở thành chiến trường tiếp theo."
+        "heading": "Alder và N",
+        "text": "Sau khi thắng bốn thành viên, tương tác với tượng ở giữa để vào phòng Nhà vô địch. N đã thắng Alder và dựng N’s Castle bao quanh League. Đi vào lâu đài. Trận đầu tiên của bạn với Alder diễn ra ở hậu truyện."
       },
       {
         "heading": "Lâu đài của N",
-        "text": "Lâu đài của N trỗi dậy trong Pokémon League, và bạn phải điều hướng qua các tầng để tới phòng ngai vàng. Lâu đài có vật phẩm và vài trận trainer, nhưng mục đích thật sự là cuộc đối đầu trên đỉnh. Lưu game trước mỗi lần chuyển tầng và giữ đội hình khỏe mạnh; trận trong phòng ngai là chuỗi đòi hỏi nhất của game."
+        "text": "Leo cầu thang trong lâu đài. Các Gym Leader xuất hiện để cản những Sage. Anthea có thể hồi phục đội ở tầng hai. Lên phòng ngai vàng ở tầng năm để đối đầu N."
       }
     ],
     "references": [
       "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-9-pokemon-league",
       "https://theroutepedia.com/pokemon-white/pokemon-league",
-      "https://gamefaqs.gamespot.com/ds/995081-pokemon-white-version/faqs/60956?page=3"
+      "https://gamefaqs.gamespot.com/ds/995081-pokemon-white-version/faqs/60956?page=3",
+      "https://www.pokemon-france.com/en/guides/black-and-white/walkthrough-28/",
+      "https://www.pokemon-france.com/en/guides/black-and-white/walkthrough-29/",
+      "https://www.supercheats.com/guides/pokemon-white/n-castle"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -358,7 +361,7 @@
     "sections": [
       {
         "heading": "Phòng ngai vàng",
-        "text": "Trong phòng ngai vàng của lâu đài N, N triệu hồi Pokémon truyền thuyết của riêng mình và Dark Stone của bạn kích hoạt, khiến Zekrom xuất hiện trước mặt. Ở Pokémon White, Zekrom là Pokémon hệ Rồng/Điện cấp 50 với ability Teravolt và các chiêu Fusion Bolt, Zen Headbutt, Slash và Dragonbreath. Bạn phải bắt nó để đi tiếp; bỏ chạy hoặc đánh hạ sẽ bắt phải đấu lại, nên làm yếu cẩn thận bằng sát thương không chí mạng và trạng thái."
+        "text": "Trong N’s Castle, N gọi Reshiram và Dark Stone của bạn đánh thức Zekrom cấp 50 (hệ Điện/Rồng), có Teravolt. Lưu game trước trận, hạ HP rồi dùng Poké Ball để bắt. Nếu đội và tất cả Box đều đầy, bạn vẫn có thể tiếp tục cốt truyện và Zekrom sẽ xuất hiện ở Dragonspiral Tower sau danh đề cuối."
       },
       {
         "heading": "Trận đấu với N",
@@ -366,11 +369,11 @@
       },
       {
         "heading": "Trận cuối Ghetsis",
-        "text": "Đánh bại N kích hoạt dạng thật của Ghetsis và trận boss cuối cùng của game. Đội hình của ông gồm Cofagrigus, Bouffalant, Seismitoad, Bisharp và Eelektross khoảng cấp 52, đỉnh là Hydreigon cấp 54. Đây là trận khó nhất cốt truyện chính; vào trận với đầy máu, vật phẩm tốt nhất và kế hoạch cho từng hệ. Thắng sẽ chấm dứt mối đe dọa của Team Plasma và chạy credits."
+        "text": "Sau N, đấu Ghetsis. Hắn dùng Cofagrigus, Bouffalant, Seismitoad, Bisharp và Eelektross cấp 52 cùng Hydreigon cấp 54. Đòn Cỏ đặc biệt hiệu quả trước Seismitoad. Eelektross có Levitate nên thường miễn nhiễm đòn Đất."
       },
       {
         "heading": "Sau credits",
-        "text": "Khi credits kết thúc, Giáo sư Juniper nâng cấp Pokédex của bạn lên National Pokédex, cho phép ghi nhận Pokémon từ các vùng khác. Phía đông Unova mở ra, gồm Route 11, khu vực Undella và White Forest độc quyền version. Các hoạt động hàng ngày, Battle Subway và Pass Powers của Entralink đều trở nên hữu ích hơn khi cốt truyện đã hoàn thành."
+        "text": "Sau danh đề cuối, Cedric Juniper nâng cấp Pokédex và Looker nhờ bạn tìm sáu Sage. Đông Unova mở ra, gồm White Forest. Hãy khám phá vùng đó hoặc trở lại League sau khi chuẩn bị đối đầu các đội mạnh hơn."
       },
       {
         "heading": "Tóm tắt cốt truyện",
@@ -380,7 +383,10 @@
     "references": [
       "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-9-pokemon-league",
       "https://www.pokeballinsider.com/pokemon-black-white/legendary-pokemon/",
-      "https://gamefaqs.gamespot.com/ds/995081-pokemon-white-version/faqs/60956?page=3"
+      "https://gamefaqs.gamespot.com/ds/995081-pokemon-white-version/faqs/60956?page=3",
+      "https://www.pokemon-france.com/en/guides/black-and-white/walkthrough-28/",
+      "https://www.pokemon-france.com/en/guides/black-and-white/walkthrough-29/",
+      "https://www.supercheats.com/guides/pokemon-white/n-castle"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -464,7 +470,7 @@
     "sections": [
       {
         "heading": "Cobalion, Terrakion, Virizion",
-        "text": "Swords of Justice là ba Pokémon truyền thuyết cấp 42 bị khóa sau nhau. Cobalion xuất hiện đầu tiên trong Guidance Chamber ở cuối Mistralton Cave, nơi cần Surf và Strength để tới. Sau khi bắt Cobalion, Terrakion mở ở Trial Chamber trong Victory Road và Virizion mở ở Rumination Field trong Pinwheel Forest. Mỗi con đều biết Sacred Sword và có ability Justified."
+        "text": "Gặp Cobalion cấp 42 ở Guidance Chamber trong Mistralton Cave. Mang Surf và Strength. Tương tác với Cobalion mở Terrakion ở Trial Chamber của Victory Road và Virizion ở Rumination Field của Pinwheel Forest; không cần bắt Cobalion để mở."
       },
       {
         "heading": "Thundurus, roamer của White",
@@ -472,11 +478,11 @@
       },
       {
         "heading": "Landorus tại Abundant Shrine",
-        "text": "Landorus là Pokémon hệ Đất/Bay cấp 70 chỉ tìm thấy tại Abundant Shrine ở phía đông Unova hậu game. Đền này yêu cầu cả Tornadus lẫn Thundurus trong đội hình hoặc PC, nhưng người chơi White không bắt được Tornadus tại chỗ, nên cần đổi với chủ sở hữu Black. Mang cả hai roamer, kích hoạt đền, và chuẩn bị cho trận đấu dài."
+        "text": "Sau cốt truyện, mang Thundurus do bạn bắt và Tornadus nhận qua trao đổi trong đội đến Abundant Shrine trên Route 14. Kiểm tra đền để gặp Landorus cấp 70."
       },
       {
         "heading": "Kyurem tại Giant Chasm",
-        "text": "Kyurem là Pokémon hệ Rồng/Băng cấp 75 tìm thấy tại Giant Chasm ở phía tây Unova hậu game. Vào miệng hố, kích hoạt gặp gỡ trên cánh đồng đóng băng, và đánh bại hoặc làm yếu trước khi bắt. Đây là một trong những truyền thuyết mạnh nhất game và là nền tảng đội hình cuối game."
+        "text": "Giant Chasm nằm ở phía đông Unova. Sau cốt truyện, tới ao trong miệng hố để kích hoạt cảnh đóng băng và mở đường đến Kyurem cấp 75, hệ Dragon/Ice."
       },
       {
         "heading": "Reshiram ở White",
@@ -486,7 +492,8 @@
     "references": [
       "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-14-legendaries-events",
       "https://www.pokeballinsider.com/pokemon-black-white/legendary-pokemon/",
-      "https://theroutepedia.com/pokemon-white/abundant-shrine"
+      "https://theroutepedia.com/pokemon-white/abundant-shrine",
+      "https://www.youtube.com/watch?v=OH0VKIfdA7M"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -499,19 +506,19 @@
     "sections": [
       {
         "heading": "Cơ bản Battle Subway",
-        "text": "Battle Subway nằm tại Nimbasa City và trở thành hoạt động hậu game lớn. Nó có sáu line thử thách: Single, Double, Multi và các bản Super cứng hơn. Mỗi set gồm bảy trận liên tiếp với AI có cấp độ scale theo tiến trình của bạn, và chuỗi thắng quyết định phần thưởng BP. Pokémon của Subway được scale về cấp cố định, lý tưởng để thử đội hình cạnh tranh."
+        "text": "Vào Gear Station ở Nimbasa City. Mỗi lượt có bảy trận và Pokémon tham gia được đặt ở cấp 50. Thắng một lượt để nhận BP. Thắng tuyến thường trước khi thử tuyến Super tương ứng."
       },
       {
         "heading": "Boss: Ingo và Emmet",
-        "text": "Ingo chỉ huy các line Single và Multi, còn Emmet chỉ huy Double và Super Double. Đánh bại Ingo ở trận 21 và Emmet ở trận 21 mở khóa các trận tái đấu Super-line ở trận 49, khó hơn đáng kể. Các trận Multi đưa bạn đối đầu cả hai boss cùng lúc ở các mốc sâu hơn. Đây là thử thách tối thượng của Subway và trả BP lớn."
+        "text": "Ingo là boss Singles và Emmet là boss Doubles. Cả hai xuất hiện cùng nhau ở các tuyến Multi. Mốc đấu boss là trận 21 ở tuyến thường và trận 49 ở tuyến Super tương ứng."
       },
       {
         "heading": "BP và cửa hàng vật phẩm",
-        "text": "Battle Point là tiền tệ của Subway, kiếm từ chuỗi trận và đánh giá Battle Institute. Cửa hàng của attendant bán vitamin giá 1 BP, Power item như Power Bracer, Power Belt, Power Lens, Power Band, Power Anklet và Power Weight giá 16 BP, các orb như Toxic Orb và Flame Orb, và TM giá 36-48 BP. Kho của attendant bên phải cũng có vật phẩm chiến đấu hữu ích, nên ưu tiên mua theo chiến thuật đội hình."
+        "text": "Dùng BP tại Exchange Service Corner trong Gear Station. Xem danh mục vật phẩm cầm tay, vật phẩm luyện chỉ số và TM ở các quầy để chọn mục tiêu."
       },
       {
         "heading": "Battle Institute",
-        "text": "Battle Institute có đánh giá năm trận thưởng BP và mở khóa các công cụ chuẩn bị cạnh tranh của Subway. Dùng nó để thử đội hình với đối thủ scale của game trước khi cam kết chuỗi dài. Viện cũng cung cấp thông tin về điều khoản và luật áp dụng cho trận Subway, khác với trận link chuẩn."
+        "text": "Battle Institute ở Nimbasa City là bài đánh giá riêng gồm năm trận. Dùng nơi này để luyện đội và xem thứ hạng. Thắng các lượt Subway để kiếm BP dùng tại Exchange Service Corner."
       },
       {
         "heading": "Mẹo xây đội",
@@ -521,7 +528,8 @@
     "references": [
       "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-13-battle-subway",
       "https://theroutepedia.com/pokemon-white/battle-subway",
-      "https://pokedexgenerator.com/walkthroughs/pokemon-black-white"
+      "https://pokedexgenerator.com/walkthroughs/pokemon-black-white",
+      "https://manuals.plus/m/402d35bb85c2a89dad7e4c49f4587b66cc3e24682b4ddc11bea554d8ce50c9ce.pdf#page=27"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -585,7 +593,7 @@
       },
       {
         "heading": "Route 15: Rotom",
-        "text": "Trong căn nhà đầu tiên trên Route 15, một cô gái tên Lillian đổi Rotom tên Eeks lấy Ditto. Eeks cấp 60, ability Levitate, nature Gentle và cầm Max Elixir. Rotom là Pokémon hệ Điện/Ma mạnh có thể đổi form bằng Reveal Glass, khiến đây là một trong những giao dịch giá trị nhất game."
+        "text": "Trên Route 15, đưa Ditto cho Lillian để nhận Eeks, Rotom cấp 60 cầm Max Elixir. Để đổi dạng Rotom, dùng các thiết bị trong phòng kho của Shopping Mall Nine trên Route 9."
       },
       {
         "heading": "Undella Town: Munchlax",
@@ -595,7 +603,11 @@
     "references": [
       "https://serebii.net/blackwhite/trade.shtml",
       "https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_trade_Pok%C3%A9mon_in_Pok%C3%A9mon_Black_and_White",
-      "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-12-systems"
+      "https://pokedexgenerator.com/walkthroughs/pokemon-black-white/phase-12-systems",
+      "https://www.youtube.com/watch?v=qe7VItSeZPM",
+      "https://www.serebii.net/blackwhite/trade.shtml",
+      "https://bulbapedia.bulbagarden.net/wiki/Rotom%27s_Room",
+      "https://www.youtube.com/watch?v=llhU9Q3y2-U"
     ],
     "verifiedOn": "2026-12-02"
   }

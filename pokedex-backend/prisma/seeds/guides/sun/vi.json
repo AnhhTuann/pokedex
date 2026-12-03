@@ -436,21 +436,23 @@
       },
       {
         "heading": "Hành trình qua Ultra Space",
-        "text": "Bạn cưỡi trên lưng Solgaleo bay qua Ultra Space — một hành trình nguy hiểm với nhiều Ultra Wormhole và Ultra Beasts xuất hiện. Solgaleo dẫn đường qua không gian, tránh các sinh vật khổng lồ. Đây là đoạn cutscene quan trọng trong câu chuyện, cho thấy sức mạnh của Solgaleo và mối liên hệ giữa nó với Nebby/Cosmog."
+        "text": "Theo Lillie qua cổng do Solgaleo mở. Khi tới Ultra Space, tiếp tục đi dọc lối phía trước."
       },
       {
-        "heading": "Hoàn thành Island Challenge",
-        "text": "Sau khi vượt qua Ultra Space, bạn trở về thế giới bình thường và Island Challenge hoàn thành. Bạn đã đánh bại cả bảy Totem Pokémon (Gumshoos, Wishiwashi, Salazzle, Lurantis, Vikavolt, Mimikyu, Kommo-o) và bốn đảo chủ. Giờ đây bạn có thể đến Alola Pokémon League tại đỉnh Mount Lanakila để trở thành nhà vô địch."
+        "heading": "Trận cuối với Lusamine",
+        "text": "Theo lối đi qua Guzma rồi đối mặt Lusamine. Sau khi hợp thể với Nihilego, bà đấu bằng Clefable, Lilligant, Mismagius, Milotic và Bewear cấp 50. Mỗi Pokémon được tăng một chỉ số đầu trận. Chuẩn bị đối phó Moonblast của Clefable và Recover của Milotic. Thắng trận để Nebby tách Lusamine khỏi Nihilego."
       },
       {
-        "heading": "Checklist chương 13",
-        "text": "Hoàn thành: đến Altar of the Sunne; chơi Sun Flute và Moon Flute; chứng kiến Nebby tiến hóa thành Solgaleo; cưỡi Solgaleo qua Ultra Space; hoàn thành Island Challenge. Bước tiếp: Alola Pokémon League và đăng quang vô địch."
+        "heading": "Bắt Solgaleo rồi đến League",
+        "text": "Trở lại tế đàn, lưu game rồi bắt Solgaleo cấp 55 khi nó thách đấu. Hệ Siêu linh/Thép giúp nó kháng nhiều chiêu, nên chọn cách hạ HP an toàn. Sau đó, từ Tapu Village đi Mount Lanakila để tới Alola Pokémon League."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_24",
       "https://bulbapedia.bulbagarden.net/wiki/Altar_of_the_Sunne",
-      "https://bulbapedia.bulbagarden.net/wiki/Solgaleo"
+      "https://bulbapedia.bulbagarden.net/wiki/Solgaleo",
+      "https://www.youtube.com/watch?v=5uiwnl9KmX0",
+      "https://www.serebii.net/sunmoon/aetherfoundation.shtml"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -494,33 +496,35 @@
     "sections": [
       {
         "heading": "Looker và Ultra Beasts",
-        "text": "Sau khi vô địch, bạn sẽ nhận được Enigmatic Card từ Looker — đặc vụ Interpol chuyên săn Ultra Beasts. Ông giao cho bạn Beast Ball (loại Ball đặc biệt hiệu quả chống Ultra Beasts) và các nhiệm vụ để bắt chúng. Có 7 Ultra Beasts trong Sun/Moon: Nihilego, Buzzwole (Sun exclusive), Pheromosa (Moon exclusive), Xurkitree, Celesteela (Moon), Kartana (Sun), và Guzzlord. Mỗi con xuất hiện ở địa điểm khác nhau với level cao (55-70) và kháng bắt rất tốt — cần chiến thuật sleep/paralyze và Beast Ball."
+        "text": "Sau League, theo Enigmatic Card đến nhà nghỉ Route 8. Gặp Looker và Anabel rồi đến Aether Paradise lấy Beast Ball. Hoàn thành từng nhiệm vụ và báo cáo để nhận nhiệm vụ tiếp: Nihilego, Buzzwole hoặc Pheromosa tùy bản, Xurkitree, Kartana hoặc Celesteela tùy bản, rồi Guzzlord tại Resolution Cave."
       },
       {
         "heading": "Tapu Guardians và Ruins",
-        "text": "Bốn Tapu guardians — Tapu Koko (Ruins of Conflict), Tapu Lele (Ruins of Life), Tapu Bulu (Ruins of Abundance), Tapu Fini (Ruins of Hope) — có thể bắt sau khi vô địch. Mỗi con ở level 60 trong khu vực ruins tương ứng, là Pokémon hệ hệ huyền thoại mạnh với chiêu Z-Move độc quyền (Nature's Madness, Guardian of Alola, Wood Hammer, Guardian of Alola...). Đây là những Pokémon bắt buộc cho đội hình cuối game."
+        "text": "Bốn vị thần chờ tại các đền sau League: Tapu Koko ở Ruins of Conflict trên Melemele, Tapu Lele ở Ruins of Life trên Akala, Tapu Bulu ở Ruins of Abundance trên Ula’ula và Tapu Fini ở Ruins of Hope trên Poni. Cả bốn đều ở cấp 60."
       },
       {
         "heading": "Zygarde và Type: Null",
-        "text": "Zygarde là Pokémon hệ Ground/Dragon có thể lắp ráp từ Zygarde Cells và Cores tìm thấy khắp Alola. Bạn cần Zygarde Cube (tìm thấy ở Poni Grove) và Reassembly Machine tại Route 16 trên Ula'ula để kết hợp. Type: Null là Pokémon hệ Normal có thể nhận từ Gladion tại Aether Paradise sau khi vô địch — nó có thể tiến hóa thành Silvally khi đủ friendship. Cả hai đều là lựa chọn đội hình post-game tuyệt vời."
+        "text": "Nhận Zygarde Cube ở Heahea City rồi thu thập Cell và Core khắp Alola. Dùng Reassembly Unit trong xe tại Route 16. Sau League, gặp Gladion tại Aether Paradise để nhận Type: Null, loài tiến hóa khi có độ thân thiết cao."
       },
       {
         "heading": "Cosmog thứ hai và Lake of the Sunne",
-        "text": "Sau khi vô địch, bạn có thể tìm thấy Cosmog thứ hai tại Lake of the Sunne — một hồ nước ở thế giới song song. Để đến đó, bạn cần đi qua Ultra Wormhole tại Altar of the Sunne — cánh cổng mà Solgaleo đã mở trong câu chuyện. Đây là cách duy nhất để có Cosmog thứ hai trong Sun/Moon (khác với Ultra Sun/Ultra Moon có cách khác)."
+        "text": "Sau League, vào ban đêm trong Sun mang Solgaleo tới Altar of the Sunne. Qua cổng sang thế giới đảo ngược rồi đến hồ bên kia Ula’ula Meadow để nhận Cosmog."
       },
       {
-        "heading": "Battle Tree và Battle Agency",
-        "text": "Battle Tree tại Poni Gauntlet là thử thách post-game khốc liệt với Red và Blue — hai trainer huyền thoại. Bạn có thể đấu Singles, Doubles hoặc Multi, nhận Battle Points (BP) để đổi vật phẩm và Mega Stones. Battle Agency tại Festival Plaza cho phép đấu với Pokémon mượn — thử thách chiến thuật khác biệt. Cả hai đều là cách hoàn thiện đội hình và thu thập tài nguyên post-game."
+        "heading": "Battle Tree",
+        "text": "Đi qua Poni Gauntlet tới Battle Tree và thắng Red hoặc Blue ở lối vào. Bên trong, thử Singles, Doubles hoặc Multi để kiếm BP đổi vật phẩm."
       },
       {
         "heading": "Checklist chương 15",
-        "text": "Hoàn thành: nhận Looker missions; bắt Ultra Beasts (Buzzwole, Kartana là Sun exclusive); bắt Tapu guardians; lắp ráp Zygarde; nhận Type: Null từ Gladion; tìm Cosmog thứ hai; thử thách Battle Tree và Battle Agency. Đây là chương mở ra vô vàn nội dung post-game cho người chơi muốn hoàn thiện Pokédex."
+        "text": "Hoàn thành nhiệm vụ Ultra Beast, thăm đền các Tapu, nhận Type: Null và Cosmog. Có thể thử duy trì chuỗi thắng ở Battle Tree."
       }
     ],
     "references": [
       "https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Sun_and_Moon/Part_26",
       "https://bulbapedia.bulbagarden.net/wiki/Ultra_Beast",
-      "https://bulbapedia.bulbagarden.net/wiki/Zygarde"
+      "https://bulbapedia.bulbagarden.net/wiki/Zygarde",
+      "https://www.youtube.com/watch?v=eU366jDTdkk",
+      "https://www.youtube.com/watch?v=TbYg6j2VpP0"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -536,24 +540,24 @@
         "text": "Z-Ring là thiết bị cho phép Pokémon sử dụng Z-Power — sức mạnh đặc biệt được giải phóng từ Z-Crystal. Mỗi Z-Crystal tương ứng một hệ (Normal, Water, Fire, Grass, Electric, Ghost, Dragon, Fairy, Ground) và mở khóa một Z-Move duy nhất (ví dụ Hydro Vortex cho Waterium Z, Inferno Overdrive cho Firium Z). Z-Move chỉ dùng được một lần mỗi trận và thay thế chiêu thường của Pokémon. Z-Crystal nhận được từ các Captain sau khi hoàn thành trial tương ứng."
       },
       {
-        "heading": "Danh sách Z-Crystals trong Sun",
-        "text": "Sun có 9 Z-Crystals chính: Normalium Z (Ilima - Verdant Cavern), Waterium Z (Lana - Brooklet Hill), Firium Z (Kiawe - Wela Volcano), Grassium Z (Mallow - Lush Jungle), Electrium Z (Sophocles - Hokulani Observatory), Ghostium Z (Acerola - Megamart), Dragonium Z (Totem Kommo-o - Vast Poni Canyon), Fairium Z (Mina - Poni Island), Groundium Z (Hapu - Grand Trial Poni). Mỗi Z-Crystal có Z-Move riêng — hãy thử nghiệm với Pokémon phù hợp hệ để tối ưu sát thương."
+        "heading": "Z-Crystal từ các thử thách",
+        "text": "Thưởng từ các thử thách gồm Normalium Z, Waterium Z, Firium Z, Grassium Z, Electrium Z, Ghostium Z và Dragonium Z. Hapu trao Groundium Z sau grand trial. Trong Sun, Mina trao Fairium Z tại Seafolk Village."
       },
       {
         "heading": "Mega Stones trong Sun",
-        "text": "Khác với các game trước, Sun/Moon không có Mega Evolution trong câu chuyện chính. Tuy nhiên, một số Mega Stones có thể nhận post-game: Alakazite từ Dexio tại Ancient Poni Path (sau khi đến Battle Tree), và các Mega Stones khác có thể mua bằng Battle Points tại Battle Tree hoặc nhận từ sự kiện. Lưu ý: Sun/Moon dùng hệ Z-Crystal thay vì Mega Evolution — đây là điểm khác biệt lớn của thế hệ VII."
+        "text": "Sau League, gặp Dexio và Sina trên Ancient Poni Path. Thắng Dexio để nhận Key Stone và Alakazite, rồi dùng BP ở Battle Tree để mua các viên đá trong danh mục. Một số viên từng được phân phối riêng."
       },
       {
         "heading": "NPC Trades — Danh sách đầy đủ",
-        "text": "Alola có 7 NPC trades quan trọng: (1) Spearow → Machop tại Route 2 Pokémon Center; (2) Lillipup → Bounsweet tại Route 5 Pokémon Center; (3) Zubat → Poliwhirl tại Konikoni City Pokémon Center; (4) Pancham → Happiny tại Sushi High Roller Malie City; (5) Haunter → Alolan Graveler (tự động tiến hóa thành Golem) tại Tapu Village Pokémon Center; (6) Granbull → Steenee tại Seafolk Village; (7) Bewear → Talonflame tại Poni Gauntlet trước Battle Tree. Mỗi trade đều cho Pokémon có chỉ số hoặc đặc tính riêng — nên thực hiện sớm để có lợi thế."
+        "text": "Bốn trao đổi NPC thông thường là Spearow → Machop tại Pokémon Center Route 2, Lillipup → Bounsweet tại Pokémon Center Route 5, Haunter → Alolan Graveler tại Pokémon Center Tapu Village, và Bewear → Talonflame tại Poni Gauntlet. Haunter và Graveler tiến hóa sau giao dịch."
       },
       {
         "heading": "Ride Pokémon và tiện ích",
-        "text": "Sau khi đánh bại Hala, bạn nhận Ride Pager cho phép triệu hồi Ride Pokémon: Tauros (đi đường nhanh), Stoutland (tìm vật phẩm), Lapras (lướt sóng), Charizard (bay), Mudsdale (đi đường núi), Sharpedo (lặn), Machamp (phá đá). Solgaleo cũng là Ride Pokémon sau khi triệu hồi. Đây là hệ thống thay thế HM truyền thống — không cần dạy chiêu field move nữa, chỉ cần đăng ký vào Ride Pager."
+        "text": "Dùng Tauros Charge phá đá trên cạn, Stoutland Search tìm vật phẩm ẩn, Lapras Paddle vượt mặt nước, Charizard Glide bay đến địa điểm đã đăng ký, Mudsdale Gallop qua địa hình đá, Sharpedo Jet phá đá dưới nước và Machamp Shove đẩy khối đá nặng."
       },
       {
         "heading": "Checklist chương 16",
-        "text": "Hoàn thành: hiểu hệ thống Z-Ring/Z-Crystal; biết cách nhận cả 9 Z-Crystals; biết vị trí Mega Stones post-game; hoàn thành tất cả 7 NPC trades; sử dụng Ride Pager hiệu quả. Đây là chương tổng kết giúp bạn tối ưu hóa hành trình và post-game của Sun."
+        "text": "Ghép từng Z-Crystal với chiêu tương thích, kiểm trận Dexio hậu truyện và theo dõi những trao đổi NPC hoặc Poké Ride còn thiếu."
       }
     ],
     "references": [

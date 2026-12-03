@@ -8,8 +8,17 @@ import { assetUrl } from '../../lib/apiConfig';
 import { GET_WALKTHROUGH_DLC_SCOPES, guideArt, guideText, safeGuideUrl, type GuideDlcScope, type GuideLanguage } from './guideData';
 import styles from '../../styles/features/Guide.module.scss';
 
-export const guideColor = (game: string) => VERSION_COLORS[game] || 'var(--secondary)';
-export const guideGames = GENERATION_VERSIONS.flatMap(group => group.rows.flatMap(row => row.games));
+const japaneseGuideGames = [
+  { name: 'green', label: 'Green (Japan)', colorVersion: 'leafgreen' },
+  { name: 'blue-japan', label: 'Blue (Japan)', colorVersion: 'blue' },
+];
+
+const japaneseGuide = (game: string) => japaneseGuideGames.find(option => option.name === game);
+export const guideColor = (game: string) => VERSION_COLORS[japaneseGuide(game)?.colorVersion ?? game] || 'var(--secondary)';
+export const guideGames = GENERATION_VERSIONS.flatMap((group, index) => [
+  ...group.rows.flatMap(row => row.games),
+  ...(index === 0 ? japaneseGuideGames : []),
+]);
 
 const noDlcScopes: GuideDlcScope[] = [];
 const gameLabel = (game: string) => guideGames.find(option => option.name === game)?.label ?? game;
@@ -65,7 +74,8 @@ export function GuideHero({ game, dlc, language, chapterCount, controls, editor 
   const labels = guideText[editor ? 'en' : language];
   const metadata = guideGames.find(option => option.name === game);
   const baseGame = dlc?.parentGames[0] ?? game;
-  const regionSlug = getRegionAndGame(baseGame).region.replace(/^(original|extended|updated|letsgo)-/, '').split('-')[0];
+  const regionVersion = japaneseGuide(baseGame) ? 'red' : baseGame;
+  const regionSlug = getRegionAndGame(regionVersion).region.replace(/^(original|extended|updated|letsgo)-/, '').split('-')[0];
   const region = dlc?.area ?? regionSlug.charAt(0).toUpperCase() + regionSlug.slice(1);
   const color = guideColor(baseGame);
   const [id, slug] = guideArt[game] ?? [];
@@ -82,7 +92,7 @@ export function GuideHero({ game, dlc, language, chapterCount, controls, editor 
       <div className={styles.gameMeta}>
         {dlc && <span>{editor ? `${dlc.label} · ` : ''}{parentLabel(dlc)}</span>}
         {metadata && editor && <span>{metadata.label}</span>}
-        {(metadata || dlc) && <><span>{labels.generation} {getGameGeneration(baseGame)}</span><span>{region}</span></>}
+        {(metadata || dlc) && <><span>{labels.generation} {getGameGeneration(regionVersion)}</span><span>{region}</span></>}
         {chapterCount != null && <span>{labels.chapter}{(editor || language === 'en') && chapterCount !== 1 ? 's' : ''} · {chapterCount}</span>}
       </div>
       {controls}

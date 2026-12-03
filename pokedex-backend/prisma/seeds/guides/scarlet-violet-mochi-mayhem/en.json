@@ -16,13 +16,15 @@
       },
       {
         "heading": "Before moving on",
-        "text": "Visit Kieran’s house in Mossui Town and follow the group to the Community Center. When Nemona goes out and does not return, find the TV remote, then leave the building with Kieran and defeat the two villagers outside in a Multi Battle."
+        "text": "Visit Kieran’s house and speak with Kieran or Nemona by the court outside the Community Center. After Carmine’s scene, go inside the center. When Nemona leaves, check the sparkle in the potted plant at the east end of the room for the TV remote. Leave with Kieran and defeat Shige (Ariados and Noctowl) and Aya (Salazzle and Victreebel) in a Multi Battle. All four opponents are level 79. Nemona heads toward Kitakami Hall."
       }
     ],
     "references": [
       "https://www.nintendo.com/au/news-and-articles/heres-how-to-play-the-epilogue-to-the-hidden-treasure-of-area-zero-dlc-for-pokemon-scarlet-or-pokemon/",
       "https://sv-news.pokemon.co.jp/en/page/171.html",
-      "https://www.serebii.net/scarletviolet/mochimayhem.shtml"
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml",
+      "https://www.youtube.com/watch?v=2eLIu8uEviE",
+      "https://www.thonky.com/pokemon-scarlet-violet/mochi-mayhem"
     ],
     "verifiedOn": "2026-12-02"
   },
@@ -39,7 +41,7 @@
       },
       {
         "heading": "Main objective",
-        "text": "Defeat Nemona while Kieran holds off the others. Her ace is the final evolution of her original starter choice, and the team changes with that choice in both Scarlet and Violet. Then challenge Pecharunt, a level 88 Poison/Ghost Pokémon. Prepare for Malignant Chain and Toxic, and catch it when the game gives you the guaranteed capture prompt.",
+        "text": "Defeat Nemona while Kieran holds off the villagers. She fields Lycanroc, Kommo-o, Goodra, Pawmot and a fifth Pokémon at level 86, plus her evolved starter at level 87. If you chose Sprigatito, she uses Ribombee and Quaquaval; if you chose Fuecoco, Milotic and Meowscarada; if you chose Quaxly, Dusknoir and Skeledirge. Then defeat Pecharunt, a level 88 Poison/Ghost boss with double HP, before the guaranteed capture prompt. Its Poison Puppeteer Ability confuses targets poisoned by its moves, including Toxic and Malignant Chain.",
         "entities": [
           {
             "kind": "pokemon",
@@ -70,7 +72,9 @@
     "references": [
       "https://www.nintendo.com/au/news-and-articles/heres-how-to-play-the-epilogue-to-the-hidden-treasure-of-area-zero-dlc-for-pokemon-scarlet-or-pokemon/",
       "https://sv-news.pokemon.co.jp/en/page/171.html",
-      "https://www.serebii.net/scarletviolet/mochimayhem.shtml"
+      "https://www.serebii.net/scarletviolet/mochimayhem.shtml",
+      "https://www.youtube.com/watch?v=2eLIu8uEviE",
+      "https://www.thonky.com/pokemon-scarlet-violet/mochi-mayhem"
     ],
     "verifiedOn": "2026-12-02"
   }
