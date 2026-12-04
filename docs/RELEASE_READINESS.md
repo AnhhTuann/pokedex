@@ -59,3 +59,11 @@ Các mục giữ quyền ghi của phần checklist đã được giải quyết
 1. Chốt revision đã kiểm, cấu hình cloud, backup đã thử phục hồi và phương án rollback trước cửa sổ bảo trì.
 2. Xác minh SQL/catalog theo đúng Neon branch và phê duyệt CMS riêng nếu có. Kiểm constraint và fingerprint sau thay đổi được duyệt. Chỉ bật các cờ đọc V2 sau khi schema và dữ liệu tương ứng sẵn sàng.
 3. Triển khai thủ công backend, chờ readiness và kiểm GraphQL, quyền truy cập, artwork qua HTTPS. Triển khai frontend cùng revision rồi kiểm deep link, luồng đăng nhập và route chính. Dùng artifact đã duyệt để rollback ứng dụng nếu smoke test thất bại.
+
+### Xác nhận thủ công trước push
+
+- [ ] **Vercel** — Tại team sở hữu frontend production, mở **Project → Settings → Git**. Kiểm repo `AnhhTuann/pokedex` và các project có thể deploy khi `main` thay đổi. Nếu còn liên kết có thể tự deploy, chọn **Disconnect** cho liên kết Git tương ứng. Giữ deployment đang phục vụ và domain. Chỉ nối lại khi được phép deploy. CLI trong phiên này không tìm thấy project hoặc deployment lịch sử trong team truy cập được. [Vercel Git](https://vercel.com/docs/git/vercel-for-github)
+- [ ] **Render** — Tại backend production, mở **Service → Settings → Auto-Deploy**, xác nhận repo/branch và chọn **Off** nếu bật. Ghi lại revision từ tab **Deploys** và giữ service đang chạy. Phiên này chưa có quyền vào dashboard Render. [Render Auto-Deploy](https://render.com/docs/deploys#configuring-auto-deploys)
+- [ ] **Sau push** — Fetch `origin/main`, so SHA với `main`, rồi đối chiếu tab **Deployments** trên Vercel và **Deploys** trên Render với revision trước push. Xác nhận không có deployment mới gắn với SHA vừa đẩy và revision đang phục vụ giữ nguyên.
+
+Preflight Git đã kiểm diff và lịch sử 23 commit V2. Gitleaks báo 52 kết quả `generic-api-key`, tất cả được đối chiếu là trường `key` chứa slug thực thể game trong seed Walkthrough. Không phát hiện thông tin xác thực trong phạm vi đã quét. Hai tài liệu được cập nhật sau QA, mã ứng dụng giữ đúng revision `c61e2da`. Chưa push hoặc kích hoạt deploy.

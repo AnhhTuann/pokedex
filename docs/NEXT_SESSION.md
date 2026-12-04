@@ -36,4 +36,4 @@ Giữ 14 vị trí CMS khóa và toàn bộ [backlog Walkthrough](WALKTHROUGH_MA
 
 Nhánh `feature/backend-security` nối tiếp `main` cục bộ. Worktree cô lập xác minh hợp nhất fast-forward và bản ứng viên Batch 1–9. Giữ các backlog trên cùng với báo cáo đồng bộ cuối. Xem [kết quả kiểm tra và checklist production](RELEASE_READINESS.md#cổng-push-và-triển-khai-production).
 
-Push `main` đang chờ xác nhận cấu hình Git deployment của Vercel và Render. Sau khi xác nhận các dịch vụ theo dõi `main` đã tắt tự triển khai hoặc đã ngắt liên kết, fetch lại, kiểm tra ancestry và đẩy bình thường. Deploy và migration production thực hiện trong đợt được duyệt riêng.
+Chủ dự án đã cho phép push `main`. Push vẫn chờ người có quyền dashboard kiểm tra và chặn tự deploy trên Vercel và Render theo checklist phát hành. Ghi lại SHA đang phục vụ và giữ các tích hợp ở chế độ thủ công cho đến khi có lệnh triển khai. Khi có xác nhận, fetch lại, kiểm diff và ancestry, push bình thường rồi so SHA và lịch sử deployment của cả hai host. Deploy và migration production thực hiện trong đợt được duyệt riêng.
