@@ -1,3 +1,4 @@
+import { catalogSearchMatches, pokemonDisplayName } from '../lib/displayName';
 import { useQuery } from '@apollo/client';
 import { Check, ChevronDown, CircleDot, Eye, MoreHorizontal, Sparkles } from 'lucide-react';
 import { memo, useMemo, useRef, useState } from 'react';
@@ -35,7 +36,7 @@ const TrackerCard = memo(function TrackerCard({ pokemon, caught, shiny, showShin
 }) {
   const toggleCaught = useCatchStore(state => state.toggleCaught);
   const toggleShiny = useCatchStore(state => state.toggleShiny);
-  const name = detailName(pokemon.name);
+  const name = pokemonDisplayName(pokemon.name);
   const form = formLabel(pokemon.name, pokemon.id, pokemon.speciesId);
   return <article className={styles.card} aria-label={name} data-caught={caught} data-shiny={shiny}
     style={{ '--tracker-type': getTypeBadgeColor(pokemon.types[0]) } as CSSProperties}>
@@ -83,7 +84,7 @@ export default function CatchTracker() {
     const term = catalogSearch(search);
     const dexNumber = search.trim().replace(/^#?0*/, '');
     return currentRecords.filter(pokemon => (!type || pokemon.types.includes(type))
-      && (pokemon.name.toLowerCase().includes(term) || (dexNumber && String(pokemon.speciesId || pokemon.id) === dexNumber))
+      && (catalogSearchMatches(pokemon.name, pokemonDisplayName(pokemon.name), search) || (dexNumber && String(pokemon.speciesId || pokemon.id) === dexNumber))
       && (mode === 'all' || (mode === 'caught' && caught.has(pokemon.id))
         || (mode === 'uncaught' && !caught.has(pokemon.id)) || (mode === 'shiny' && shiny.has(pokemon.id))));
   }, [currentRecords, search, type, mode, caught, shiny]);

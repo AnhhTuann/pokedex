@@ -1,3 +1,4 @@
+import { pokemonDisplayName, pokemonSearchTerm } from '../lib/displayName';
 import { useState } from 'react';
 import { useEditorState, type Editor } from '@tiptap/react';
 import { useQuery, gql } from '@apollo/client';
@@ -31,7 +32,7 @@ export default function EditorToolbar({ editor }: {editor: Editor | null}) {
   const [message, setMessage] = useState('');
   const search = useDebounce(value, 300);
   const { data, loading, error } = useQuery<{pokemonList: {results: Artwork[]}}>(GET_POKEMON_SUGGESTIONS, {
-    variables: {search}, skip: mode !== 'sprite',
+    variables: { search: pokemonSearchTerm(search) }, skip: mode !== 'sprite',
   });
   const items = useQuery<{getAllItems: {results: {id: number; name: string; spriteUrl?: string}[]}}>(GET_ITEM_SUGGESTIONS, {
     variables: {search}, skip: mode !== 'item',
@@ -113,7 +114,7 @@ export default function EditorToolbar({ editor }: {editor: Editor | null}) {
             results.map(pokemon => <button key={pokemon.id} type="button" aria-pressed={selected?.id === pokemon.id} disabled={!safeGuideUrl(pokemon.image, 'image')}
               onClick={() => setSelected(pokemon)}>
               {safeGuideUrl(pokemon.image, 'image') && <img src={assetUrl(pokemon.image)} alt="" loading="lazy" />}
-              <span>#{pokemon.id} · {pokemon.name}</span>
+              <span>#{pokemon.id} · {pokemonDisplayName(pokemon.name)}</span>
             </button>)}
         </div>}
         {message && <p role="alert">{message}</p>}

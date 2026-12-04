@@ -9,6 +9,7 @@ import {
 } from '../features/encyclopedia/Encyclopedia';
 import { catalogLimit, catalogSearch, cleanText } from '../features/encyclopedia/catalog';
 import { capitalizeSlug } from '../lib/utils';
+import { catalogDisplayName, catalogSearchMatches } from '../lib/displayName';
 import type { Item } from '../types';
 import styles from '../styles/pages/ItemDex.module.scss';
 
@@ -66,7 +67,7 @@ function ItemDetail({ item }: { item: Item }) {
       {prices.loading ? <p role="status">Loading prices…</p> : prices.error ? <p role="alert">Could not load prices.</p> :
         priceRows.length ? <ul className={ui.detailList}>{priceRows.map(row =>
           <li key={`${row.versionGroup}:${row.currency}`}>
-            <strong>{capitalizeSlug(row.versionGroup)}</strong>
+            <strong>{catalogDisplayName(row.versionGroup, 'game')}</strong>
             <p>Buy · {row.purchaseState === 'non-purchasable' ? 'Non-purchasable' : amount(row.purchasePrice, row.currency)} · Sell · {row.sellPrice == null ? 'Non-sellable' : amount(row.sellPrice, row.currency)}</p>
           </li>)}</ul> : <p>Purchase and sell prices are unknown for this item.</p>}
     </DetailSection>
@@ -90,7 +91,7 @@ export default function ItemDex() {
   const capped = Boolean(catalog && catalog.results.length < catalog.totalCount);
   const categories = useMemo(() => [...new Set((catalog?.results ?? []).flatMap(item => item.category ? [item.category] : []))].sort(), [catalog]);
   const filtered = useMemo(() => (catalog?.results ?? []).filter(item =>
-    item.name.toLowerCase().includes(catalogSearch(search)) && (!category || item.category === category),
+    catalogSearchMatches(item.name, catalogDisplayName(item.name, 'item'), search) && (!category || item.category === category),
   ), [catalog, search, category]);
   const rows = filtered.slice(0, limit);
 
@@ -111,7 +112,7 @@ export default function ItemDex() {
             {rows.map(item => <button type="button" key={item.id} aria-haspopup="dialog" className={`${ui.entry} ${styles.card}`} onClick={() => setSelected(item)}>
               <span className={styles.itemArt}><Sprite src={item.spriteUrl} fallback={ShoppingBag} pixel /></span>
               <span className={styles.itemText}>
-                <EntryHeading>{capitalizeSlug(item.name)}</EntryHeading>
+                <EntryHeading>{catalogDisplayName(item.name, 'item')}</EntryHeading>
                 {item.category && <Label>{capitalizeSlug(item.category)}</Label>}
                 <span className={ui.summary} title={cleanText(item.flavorText) ?? 'No game description recorded.'}>
                   {cleanText(item.flavorText) ?? 'No game description recorded.'}
@@ -122,7 +123,7 @@ export default function ItemDex() {
         </ResultTransition>
         {rows.length < filtered.length && <LoadMore onClick={() => setLimit(value => value + pageSize)} />}
       </CatalogState>}
-    <DetailDrawer accent="item" label="Item details" title={selected && capitalizeSlug(selected.name)} onClose={() => setSelected(undefined)}
+    <DetailDrawer accent="item" label="Item details" title={selected && catalogDisplayName(selected.name, 'item')} onClose={() => setSelected(undefined)}
       artwork={selected && <span className={styles.drawerSprite}><Sprite src={selected.spriteUrl} fallback={ShoppingBag} pixel /></span>}
       metadata={selected?.category && <Label>{capitalizeSlug(selected.category)}</Label>}>
       {selected && <ItemDetail key={selected.id} item={selected} />}

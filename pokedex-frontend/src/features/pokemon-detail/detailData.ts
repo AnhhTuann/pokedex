@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Move, PokemonListItem, PokemonVariety } from '../../types';
+import { catalogDisplayName } from '../../lib/displayName';
 
 export type VersionMoveProperties = {
   type: string | null; damageClass: string | null; power: number | null; pp: number | null;
@@ -84,9 +85,5 @@ export function usePokeResource<T>(path?: string) {
 }
 
 export function detailName(name: string) {
-  const mega = name.match(/^(.+)-mega(?:-([xy]))?$/i);
-  const gmax = name.match(/^(.+)-gmax$/i);
-  const text = mega ? `Mega ${mega[1]}${mega[2] ? ` ${mega[2].toUpperCase()}` : ''}`
-    : gmax ? `Gigantamax ${gmax[1]}` : name;
-  return text.replaceAll('-', ' ').replace(/\b[a-z]/g, letter => letter.toUpperCase());
+  return catalogDisplayName(name);
 }

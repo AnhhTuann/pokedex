@@ -1,3 +1,4 @@
+import { normalizeCatalogSearch } from '../lib/display-name.js';
 import { prisma } from '../db/prisma.js';
 
 export const moveService = {
@@ -13,7 +14,8 @@ export const moveService = {
       where.damageClass = { equals: damageClass.toLowerCase(), mode: 'insensitive' };
     }
     if (search) {
-      where.name = { contains: search, mode: 'insensitive' };
+      const slug = normalizeCatalogSearch(search);
+      where.OR = [search, slug].filter(Boolean).map(name => ({ name: { contains: name, mode: 'insensitive' } }));
     }
 
     const totalCount = await prisma.move.count({ where });

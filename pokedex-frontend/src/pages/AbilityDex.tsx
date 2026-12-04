@@ -9,7 +9,8 @@ import {
 } from '../features/encyclopedia/Encyclopedia';
 import { catalogSearch, cleanText, generationOptions } from '../features/encyclopedia/catalog';
 import { useDebounce } from '../hooks/useDebounce';
-import { capitalizeSlug, formatSpeciesId } from '../lib/utils';
+import { formatSpeciesId } from '../lib/utils';
+import { catalogDisplayName, catalogSearchMatches } from '../lib/displayName';
 import type { Ability } from '../types';
 import styles from '../styles/pages/AbilityDex.module.scss';
 
@@ -81,7 +82,7 @@ export default function AbilityDex() {
         <div className={ui.grid}>{list.map(ability => {
           const summary = cleanText(ability.shortEffect) ?? cleanText(ability.flavorText) ?? cleanText(ability.effect);
           return <button type="button" key={ability.id} className={`${ui.entry} ${styles.card}`} aria-haspopup="dialog" onClick={() => setSelected(ability)}>
-            <EntryHeading artwork={<EntryIcon icon={Zap} />}>{capitalizeSlug(ability.name)}</EntryHeading>
+            <EntryHeading artwork={<EntryIcon icon={Zap} />}>{catalogDisplayName(ability.name, 'ability')}</EntryHeading>
             <span className={summary ? ui.summary : styles.unavailable} title={summary ?? 'Description unavailable'}>
               {summary ?? 'Description unavailable'}
             </span>
@@ -95,13 +96,13 @@ export default function AbilityDex() {
       {pageFailure === scope && <CollectionState kind="error">Could not load more abilities.</CollectionState>}
       {list.length < total && <LoadMore loading={loading} onClick={() => void loadMore()} />}
     </CatalogState>
-    <DetailDrawer accent="ability" label="Ability details" title={selected && capitalizeSlug(selected.name)} artwork={<EntryIcon icon={Brain} />}
+    <DetailDrawer accent="ability" label="Ability details" title={selected && catalogDisplayName(selected.name, 'ability')} artwork={<EntryIcon icon={Brain} />}
       metadata={selected?.generation ? <Label>Generation {selected.generation}</Label> : undefined} onClose={() => setSelected(undefined)}>
       {selected && <>
         <AbilityText ability={selected} />
         <DetailSection title={`Associated Pokémon · ${selected.pokemons.length}`}>
           {selected.pokemons.length ? <ul className={ui.detailList}>{selected.pokemons.map(pokemon => <li key={pokemon.id} className={ui.detailRow}>
-            <Sprite src={pokemon.image} /><div><strong>{capitalizeSlug(pokemon.name)}</strong><span className={ui.badges}>{pokemon.types.map(type => <TypeBadge key={type} type={type} />)}</span></div>
+            <Sprite src={pokemon.image} /><div><strong>{catalogDisplayName(pokemon.name, 'pokemon')}</strong><span className={ui.badges}>{pokemon.types.map(type => <TypeBadge key={type} type={type} />)}</span></div>
             <span className={ui.muted}>{formatSpeciesId(pokemon.speciesId || pokemon.id)}</span>
           </li>)}</ul> : <p>No associated Pokémon are recorded.</p>}
         </DetailSection>

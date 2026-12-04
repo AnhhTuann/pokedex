@@ -1,3 +1,4 @@
+import { pokemonDisplayName } from '../lib/displayName';
 import { gql, useQuery } from '@apollo/client';
 import { ArrowLeftRight, ImageOff, X } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
@@ -57,7 +58,7 @@ function Profile({ pokemon, side, total, shiny, onOpen }: {
 }) {
   const reduced = useReducedMotion();
   const [failedSources, setFailedSources] = useState<string[]>([]);
-  const name = detailName(pokemon.name);
+  const name = pokemonDisplayName(pokemon.name);
   const form = formLabel(pokemon);
   const src = [shiny ? assetUrl(pokemon.shinyImage) : '', assetUrl(pokemon.image)]
     .find(url => url && !failedSources.includes(url));
@@ -183,7 +184,7 @@ function ComparisonFacts({ a, b }: { a: ComparisonPokemon; b: ComparisonPokemon 
     <section className={styles.panel}>
       <h2>Traits and matchups</h2>
       <table className={styles.factsTable}>
-        <thead><tr><th scope="col" data-side="a">{detailName(a.name)}</th><th scope="col">Trait</th><th scope="col" data-side="b">{detailName(b.name)}</th></tr></thead>
+        <thead><tr><th scope="col" data-side="a">{pokemonDisplayName(a.name)}</th><th scope="col">Trait</th><th scope="col" data-side="b">{pokemonDisplayName(b.name)}</th></tr></thead>
         <tbody>{facts.map(row => <tr key={row.label}><td>{row.a}</td><th scope="row">{row.label}</th><td>{row.b}</td></tr>)}</tbody>
       </table>
     </section>
@@ -203,7 +204,7 @@ function Comparison({ first, second, loading, error, onClose }: {
   const [detailId, setDetailId] = useState<number | null>(null);
   const [a, b] = swapped ? [second, first] : [first, second];
   const { rows, max, totalA, totalB } = comparePokemonStats(a?.stats ?? [], b?.stats ?? []);
-  const names: [string, string] = [a ? detailName(a.name) : 'Pokémon A', b ? detailName(b.name) : 'Pokémon B'];
+  const names: [string, string] = [a ? pokemonDisplayName(a.name) : 'Pokémon A', b ? pokemonDisplayName(b.name) : 'Pokémon B'];
 
   return (
     <>

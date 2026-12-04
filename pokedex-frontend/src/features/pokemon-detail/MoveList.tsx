@@ -1,3 +1,4 @@
+import { catalogDisplayName, catalogSearchMatches } from '../../lib/displayName';
 import { gql, useQuery } from '@apollo/client';
 import { useMemo, useState } from 'react';
 import { getTypeBadgeStyle } from '../../lib/utils';
@@ -58,7 +59,7 @@ export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions
   const availableMethods = [...new Set(versionMoves.flatMap(move => move.learnMethod ? [move.learnMethod] : []))];
   const method = availableMethods.includes(filter) ? filter : '';
   const shown = versionMoves.filter(move =>
-    (!method || move.learnMethod === method) && detailName(move.name).toLowerCase().includes(search.trim().toLowerCase()),
+    (!method || move.learnMethod === method) && catalogSearchMatches(move.name, catalogDisplayName(move.name, 'move'), search),
   ).sort((a, b) => (a.levelLearnedAt ?? 0) - (b.levelLearnedAt ?? 0) ||
     (a.sourceOrder ?? Infinity) - (b.sourceOrder ?? Infinity) || a.name.localeCompare(b.name));
 
@@ -68,20 +69,20 @@ export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions
         <h3>Learnset</h3>
         {!!choices.length && <select aria-label="Learnset game version" value={selected} onChange={event => onVersion(event.target.value)}>
           <option value="">All versions</option>
-          {choices.map(value => <option key={value} value={value}>{detailName(value)}</option>)}
+          {choices.map(value => <option key={value} value={value}>{catalogDisplayName(value, 'game')}</option>)}
         </select>}
       </div>
       {selected && (
         <p className={styles.muted} role="status">
-          {recordedMoves || group && metadata ? detailName(selected) : (stored.loading || versionResource.loading || metadataLoading)
-            ? 'Loading version learnset…' : `Version learnset unavailable for ${detailName(selected)}.`}
+          {recordedMoves || group && metadata ? catalogDisplayName(selected, 'game') : (stored.loading || versionResource.loading || metadataLoading)
+            ? 'Loading version learnset…' : `Version learnset unavailable for ${catalogDisplayName(selected, 'game')}.`}
         </p>
       )}
       <div className={styles.filters}>
         <input type="search" aria-label="Search moves" placeholder="Search moves" value={search} onChange={event => setSearch(event.target.value)} />
         <select aria-label="Learn method" value={method} onChange={event => setFilter(event.target.value)}>
           <option value="">All learn methods</option>
-          {availableMethods.map(value => <option key={value} value={value}>{methods[value] ?? detailName(value)}</option>)}
+          {availableMethods.map(value => <option key={value} value={value}>{methods[value] ?? catalogDisplayName(value, 'game')}</option>)}
         </select>
       </div>
       {shown.length ? (
@@ -96,11 +97,11 @@ export function MoveList({ pokemonId, moves, metadata, metadataLoading, versions
                   <td>
                     {move.description || move.effect ? (
                       <details>
-                        <summary>{detailName(move.name)}</summary>
+                        <summary>{catalogDisplayName(move.name, 'move')}</summary>
                         {move.description && <p>{move.description}</p>}
                         {move.effect && move.effect !== move.description && <p>{move.effect}</p>}
                       </details>
-                    ) : <strong>{detailName(move.name)}</strong>}
+                    ) : <strong>{catalogDisplayName(move.name, 'move')}</strong>}
                     {move.learnMethod && <small>{methods[move.learnMethod] ?? detailName(move.learnMethod)}{move.learnMethod === 'level-up' && move.levelLearnedAt != null && ` · Lv. ${move.levelLearnedAt}`}{move.enhancementLevel != null && ` · Enhancement Lv. ${move.enhancementLevel}`}</small>}
                   </td>
                   <td>{stats?.type ? <span className={styles.badge} style={getTypeBadgeStyle(stats.type)}>{stats.type}</span> : '—'}</td>

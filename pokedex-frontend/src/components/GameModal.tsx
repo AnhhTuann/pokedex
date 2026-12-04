@@ -1,3 +1,4 @@
+import { normalizeCatalogSearch, pokemonDisplayName } from '../lib/displayName';
 import { Dialog } from './common/Dialog';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
@@ -29,7 +30,7 @@ export default function GameModal({ onClose }: GameModalProps) {
   const handleGuess = (e: React.FormEvent) => {
     e.preventDefault();
     if (!pokemon) return;
-    if (guess.toLowerCase().trim() === pokemon.name.toLowerCase()) {
+    if ([pokemon.name, pokemonDisplayName(pokemon.name)].some(name => normalizeCatalogSearch(name) === normalizeCatalogSearch(guess))) {
       setRevealed(true); setStatus('won');
     } else {
       setStatus('lost');
@@ -73,7 +74,7 @@ export default function GameModal({ onClose }: GameModalProps) {
                 ) : !pokemon ? (
                   <div style={{ width: 40, height: 40, border: '3px solid var(--status-info)', borderTopColor: 'transparent', borderRadius: '50%', animation: 'spin 0.8s linear infinite' }}/>
                 ) : (
-                  <img src={assetUrl(pokemon.image)} alt={revealed ? pokemon.name : "Pokémon silhouette"}
+                  <img src={assetUrl(pokemon.image)} alt={revealed ? pokemonDisplayName(pokemon.name) : "Pokémon silhouette"}
                     className={styles.pokemonImage}
                     style={{ filter: revealed ? 'drop-shadow(0 6px 12px rgb(9 11 20 / 28%))' : 'brightness(0)' }}
                   />
@@ -81,7 +82,7 @@ export default function GameModal({ onClose }: GameModalProps) {
                 {revealed && pokemon && (
                   <motion.div initial={{ scale: 0, rotate: -15 }} animate={{ scale: 1, rotate: 10 }}
                     className={styles.revealedTag}>
-                    {pokemon.name}!
+                    {pokemonDisplayName(pokemon.name)}!
                   </motion.div>
                 )}
               </div>
@@ -122,7 +123,7 @@ export default function GameModal({ onClose }: GameModalProps) {
                     <>
                       <Frown size={48} color="var(--text-muted)"/>
                       <span className={styles.loserTitle}>Better luck next time!</span>
-                      <span className={styles.correctAnswer}>It was: {pokemon?.name}</span>
+                      <span className={styles.correctAnswer}>It was: {pokemon && pokemonDisplayName(pokemon.name)}</span>
                     </>
                   )}
                   <button onClick={newRound} className={styles.playAgainBtn}>

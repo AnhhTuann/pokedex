@@ -57,7 +57,7 @@ export async function readTeamGameEvidence(id: number, version: string, item?: s
       ORDER BY move.name
     `,
     item ? prisma.$queryRaw<{ keyItem: boolean; held: boolean }[]>`
-      SELECT COALESCE(i.pocket = 'key-items', false) AS "keyItem", EXISTS (
+      SELECT COALESCE(i.pocket IN ('key', 'key-items'), false) AS "keyItem", EXISTS (
         SELECT 1 FROM "ItemVersionHeldEvidence" WHERE "itemId" = i.id AND "versionName" = ${versionName}
       ) AS held FROM "Item" i WHERE i.name = ${item}
     ` : [],

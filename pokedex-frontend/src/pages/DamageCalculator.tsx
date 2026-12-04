@@ -5,12 +5,14 @@ import { motion, useReducedMotion } from 'motion/react';
 import { CloudSun, Copy, Shield, Sparkles, Swords } from 'lucide-react';
 import { Button } from '../components/common/Button';
 import { EncyclopediaHero, EncyclopediaPage, FilterSelect, Label, TypeBadge, encyclopediaStyles as ui } from '../features/encyclopedia/Encyclopedia';
-import { catalogSearch } from '../features/encyclopedia/catalog';
+import { pokemonDisplayName, pokemonSearchTerm } from '../lib/displayName';
+import { historicalVersions, type HistoricalVersion } from '../utils/historicalVersions';
+import { catalogDisplayName } from '../lib/displayName';
 import { detailName } from '../features/pokemon-detail/detailData';
 import { TrainerArt } from '../features/trainer-tools/TrainerTools';
 import { useDebounce } from '../hooks/useDebounce';
 import { useTeamStore } from '../lib/teamStore';
-import { calculateDamage, calculateActualHP, calculateActualOtherStat, getNatureModifier } from '../utils/damageCalc';
+import { calculateDamage, calculateActualHP, calculateActualOtherStat, getDefenseStat, getNatureModifier } from '../utils/damageCalc';
 import type { CalculatorPokemon, CalculatorMove, DamageResult, FieldState } from '../utils/damageCalc';
 import styles from '../styles/pages/DamageCalculator.module.scss';
 
@@ -32,6 +34,26 @@ const GET_POKEMON_CALC_DETAILS = gql`
     }
   }
 `;
+
+const HISTORICAL_ATTACKS = gql`
+  query HistoricalCalculatorAttacks($id: Int!, $version: String!) {
+    pokemonLearnset(id: $id, version: $version) {
+      name learnMethod versionProperties { type power damageClass }
+    }
+    teamGameEvidence(id: $id, version: $version) { moves abilities { name } }
+  }
+`;
+
+const HISTORICAL_DEFENDER = gql`
+  query HistoricalCalculatorDefender($id: Int!, $version: String!) {
+    teamGameEvidence(id: $id, version: $version) { moves abilities { name } }
+  }
+`;
+
+type HistoricalEvidence = {
+  teamGameEvidence: { moves: string[]; abilities: { name: string }[] };
+  pokemonLearnset?: { name: string; versionProperties: Omit<CalculatorMove, 'name'> | null }[] | null;
+};
 
 const NATURES = [
   'Hardy', 'Lonely', 'Brave', 'Adamant', 'Naughty',
@@ -79,13 +101,13 @@ interface AutoSuggestProps {
 
 function AutoSuggest({ label, value, options, loading, error, onSearchChange, onSelect, placeholder }: AutoSuggestProps) {
   const [isOpen, setIsOpen] = useState(false);
-  const [searchVal, setSearchVal] = useState(value ? detailName(value.name) : '');
+  const [searchVal, setSearchVal] = useState(value ? pokemonDisplayName(value.name) : '');
   const [activeIndex, setActiveIndex] = useState(-1);
   const inputId = useId();
   const listId = `${inputId}-options`;
 
   useEffect(() => {
-    setSearchVal(value ? detailName(value.name) : '');
+    setSearchVal(value ? pokemonDisplayName(value.name) : '');
   }, [value]);
 
   useEffect(() => {
@@ -94,7 +116,7 @@ function AutoSuggest({ label, value, options, loading, error, onSearchChange, on
 
   const choose = (item: SearchPokemon) => {
     onSelect(item);
-    setSearchVal(detailName(item.name));
+    setSearchVal(pokemonDisplayName(item.name));
     setIsOpen(false);
     setActiveIndex(-1);
   };
@@ -140,7 +162,7 @@ function AutoSuggest({ label, value, options, loading, error, onSearchChange, on
           setActiveIndex(-1);
         }}
         onFocus={() => setIsOpen(true)}
-        onBlur={() => { setIsOpen(false); setActiveIndex(-1); setSearchVal(value ? detailName(value.name) : ''); }}
+        onBlur={() => { setIsOpen(false); setActiveIndex(-1); setSearchVal(value ? pokemonDisplayName(value.name) : ''); }}
         onKeyDown={handleKeyDown}
       />
       {isOpen && (error || loading || !options.length) && <p className={styles.suggestState} role={error ? 'alert' : 'status'}>
@@ -160,7 +182,7 @@ function AutoSuggest({ label, value, options, loading, error, onSearchChange, on
               onClick={() => choose(opt)}
             >
               <img src={assetUrl(opt.image)} className={styles.suggestAvatar} alt="" />
-              <span>{detailName(opt.name)}</span>
+              <span>{pokemonDisplayName(opt.name)}</span>
             </li>
           ))}
         </ul>
@@ -299,6 +321,7 @@ interface ConfigurationProps {
   ability: string; setAbility: (value: string) => void;
   evs: Record<string, number>; setEv: (stat: string, value: number) => void;
   ivs: Record<string, number>; setIv: (stat: string, value: number) => void;
+  itemOptions?: readonly string[];
   move?: CalculatorMove | null;
   setMove?: (move: CalculatorMove | null) => void;
 }
@@ -332,7 +355,7 @@ function PokemonConfiguration(props: ConfigurationProps) {
         {pokemon?.abilities?.map(value => <option key={value} value={value}>{detailName(value)}</option>)}
       </FilterSelect>
       <FilterSelect label="Held item" value={props.item} onChange={props.setItem}>
-        {ITEMS.map(value => <option key={value}>{value}</option>)}
+        {(props.itemOptions ?? ITEMS).map(value => <option key={value}>{value}</option>)}
       </FilterSelect>
     </div>
     {props.setMove && pokemon && <FilterSelect label="Attack move" value={props.move?.name ?? ''}
@@ -364,7 +387,7 @@ function BattleProfile({ pokemon, level, side, shiny }: { pokemon: BattlePokemon
       animate={{ opacity: 1, scale: 1 }} transition={{ duration: reduced ? 0 : .25 }}>
       <TrainerArt image={pokemon?.image} shinyImage={shiny ? pokemon?.shinyImage : undefined} />
     </motion.div>
-    <h2>{pokemon ? detailName(pokemon.name) : 'Select Pokémon'}</h2>
+    <h2>{pokemon ? pokemonDisplayName(pokemon.name) : 'Select Pokémon'}</h2>
     {pokemon && <><div className={ui.badges}>{pokemon.types.map(type => <TypeBadge key={type} type={type} />)}</div>
       <span className={ui.muted}>Base stat total {Object.values(pokemon.baseStatsMap).reduce((total, stat) => total + stat, 0)}</span></>}
   </article>;
@@ -383,6 +406,7 @@ function DamageOutcome({ result, move, output }: { result: DamageResult | null; 
   const [copyStatus, setCopyStatus] = useState<{ output: string; status: 'copied' | 'error' }>();
   const copy = copyStatus?.output === output ? copyStatus.status : 'idle';
   if (!result || !move) return <section className={styles.panel}><h2>Damage result</h2><p className={ui.muted}>Select two Pokémon and an attack move to calculate damage.</p></section>;
+  if (result.unsupportedReason) return <section className={styles.panel}><h2>Damage result</h2><p className={ui.muted} role="status">{detailName(move.name)} · {result.unsupportedReason}</p></section>;
   const low = Math.max(0, result.defHP - result.maxDamage);
   const high = Math.max(0, result.defHP - result.minDamage);
   const lowRatio = low / result.defHP;
@@ -403,11 +427,11 @@ function DamageOutcome({ result, move, output }: { result: DamageResult | null; 
     </div>
     <div className={styles.healthLegend}><span>Guaranteed remaining</span><span>Roll-dependent</span><span>Guaranteed damage</span></div>
     <p className={styles.knockout}>{knockoutSummary(result)}</p>
-    <div className={styles.exportRow}><code>{output}</code>
+    {output && <div className={styles.exportRow}><code>{output}</code>
       <Button type="button" size="sm" variant="outline" onClick={async () => {
         try { await navigator.clipboard.writeText(output); setCopyStatus({ output, status: 'copied' }); } catch { setCopyStatus({ output, status: 'error' }); }
       }}><Copy size={14} aria-hidden="true" /> Copy Showdown</Button>
-    </div>
+    </div>}
     {copy !== 'idle' && <p role={copy === 'error' ? 'alert' : 'status'} className={ui.muted}>{copy === 'error' ? 'Could not copy result.' : 'Result copied.'}</p>}
   </section>;
 }
@@ -468,55 +492,114 @@ export default function DamageCalculator() {
   const defender = useCombatant(9);
   const [attackerSearch, setAttackerSearch] = useState('');
   const [defenderSearch, setDefenderSearch] = useState('');
-  const atkQuery = useDebounce(catalogSearch(attackerSearch), 180);
-  const defQuery = useDebounce(catalogSearch(defenderSearch), 180);
+  const atkQuery = useDebounce(pokemonSearchTerm(attackerSearch), 180);
+  const defQuery = useDebounce(pokemonSearchTerm(defenderSearch), 180);
   const attackOptions = useQuery<{ pokemonList: { results: SearchPokemon[] } }>(SEARCH_POKEMON_QUERY, { variables: { search: atkQuery } });
   const defenseOptions = useQuery<{ pokemonList: { results: SearchPokemon[] } }>(SEARCH_POKEMON_QUERY, { variables: { search: defQuery } });
   const [field, setField] = useState<FieldState>({ weather: 'None', terrain: 'None', reflect: false, lightScreen: false, critical: false });
-  const [choice, setChoice] = useState<{ id: number; move: CalculatorMove | null }>();
-  const attacks = attacker.pokemon?.moves ?? [];
-  const move = choice && choice.id === attacker.pokemon?.id ? choice.move
-    : attacks.find(candidate => candidate.damageClass !== 'status' && (candidate.power ?? 0) > 0) ?? attacks[0] ?? null;
-  const result = useMemo(() => attacker.model && defender.model && move ? calculateDamage(attacker.model, defender.model, move, field) : null,
-    [attacker.model, defender.model, move, field]);
-  const output = result && move && attacker.model && defender.model ? (() => {
+  const [version, setVersion] = useState<HistoricalVersion | ''>('');
+  const [historyEngine, setHistoryEngine] = useState<typeof import('../utils/historicalDamage')>();
+  const [historyEngineError, setHistoryEngineError] = useState(false);
+  const needsHistory = Boolean(version);
+  useEffect(() => {
+    if (!needsHistory || historyEngine) return;
+    let active = true;
+    setHistoryEngineError(false);
+    void import('../utils/historicalDamage').then(
+      engine => { if (active) setHistoryEngine(engine); },
+      () => { if (active) setHistoryEngineError(true); },
+    );
+    return () => { active = false; };
+  }, [needsHistory, historyEngine]);
+  const [choice, setChoice] = useState<{ id: number; version: string; move: CalculatorMove | null }>();
+  const attackHistory = useQuery<HistoricalEvidence>(HISTORICAL_ATTACKS, {
+    variables: { id: attacker.pokemon?.id, version }, skip: !version || !attacker.pokemon,
+  });
+  const defenseHistory = useQuery<HistoricalEvidence>(HISTORICAL_DEFENDER, {
+    variables: { id: defender.pokemon?.id, version }, skip: !version || !defender.pokemon,
+  });
+  const attacks = useMemo(() => {
+    if (!version) return attacker.pokemon?.moves ?? [];
+    const data = attackHistory.data;
+    if (!data || !historyEngine) return [];
+    const supported = new Set(data.teamGameEvidence.moves);
+    return (data.pokemonLearnset ?? []).flatMap(({ name, versionProperties }) =>
+      supported.has(name) && versionProperties?.type && versionProperties.damageClass ? [{ name, ...versionProperties }] : [])
+      .filter(move => historyEngine.historicalMoveSupported(version, move));
+  }, [version, attacker.pokemon, attackHistory.data, historyEngine]);
+  const itemOptions = version && historyEngine ? ITEMS.filter(item => historyEngine.historicalItemSupported(version, item)) : ITEMS;
+  const resolveCombatant = (side: typeof attacker, data?: HistoricalEvidence, moves?: CalculatorMove[]) => {
+    if (!version || !side.pokemon || !side.model) return side;
+    const profile = historyEngine?.historicalProfile(version, side.pokemon.name);
+    const evidence = data?.teamGameEvidence;
+    const abilities = [...new Set(evidence?.abilities.map(ability => ability.name) ?? [])];
+    const ability = abilities.includes(side.ability) ? side.ability : abilities[0] ?? '';
+    const item = itemOptions.includes(side.item) ? side.item : 'None';
+    return {
+      ...side, ability, item,
+      pokemon: { ...side.pokemon, abilities, moves, ...(profile && {
+        types: profile.types, baseStatsMap: profile.baseStats,
+        stats: Object.entries(profile.baseStats).map(([name, value]) => ({ name, value })),
+      }) },
+      model: profile && ability && evidence?.moves.length ? { ...side.model, ...profile, ability, item } : null,
+    };
+  };
+  const currentAttacker = resolveCombatant(attacker, attackHistory.data, attacks);
+  const currentDefender = resolveCombatant(defender, defenseHistory.data);
+  const move = choice && choice.id === attacker.pokemon?.id && choice.version === version
+    ? attacks.find(candidate => candidate.name === choice.move?.name) ?? null
+    : attacks.find(candidate => candidate.damageClass !== 'status' && (candidate.power ?? 0) > 1) ?? attacks[0] ?? null;
+  const result = currentAttacker.model && currentDefender.model && move
+    ? version ? historyEngine?.calculateHistoricalDamage(version, currentAttacker.model, currentDefender.model, move, field) ?? null
+      : calculateDamage(currentAttacker.model, currentDefender.model, move, field)
+    : null;
+  const output = !version && result && move && attacker.model && defender.model ? (() => {
     const physical = move.damageClass === 'physical';
     const attackStat = physical ? 'attack' : 'special-attack';
     const mod = getNatureModifier(attacker.nature, attackStat);
-    return `${attacker.evs[attackStat]}${mod > 1 ? '+' : mod < 1 ? '-' : ''} ${physical ? 'Atk' : 'SpA'} ${attacker.item !== 'None' ? `${attacker.item} ` : ''}${detailName(attacker.model.name)} ${detailName(move.name)} vs. ${defender.evs.hp} HP / ${defender.evs[physical ? 'defense' : 'special-defense']} ${physical ? 'Def' : 'SpD'} ${detailName(defender.model.name)}${field.weather !== 'None' ? ` in ${field.weather}` : ''}${field.critical ? ' (critical hit)' : ''}: ${result.minDamage}-${result.maxDamage} (${result.minPercent}%-${result.maxPercent}%) -- ${knockoutSummary(result)}`;
+    const defenseStat = getDefenseStat(move);
+    return `${attacker.evs[attackStat]}${mod > 1 ? '+' : mod < 1 ? '-' : ''} ${physical ? 'Atk' : 'SpA'} ${attacker.item !== 'None' ? `${attacker.item} ` : ''}${pokemonDisplayName(attacker.model.name)} ${detailName(move.name)} vs. ${defender.evs.hp} HP / ${defender.evs[defenseStat]} ${defenseStat === 'defense' ? 'Def' : 'SpD'} ${pokemonDisplayName(defender.model.name)}${field.weather !== 'None' ? ` in ${field.weather}` : ''}${field.critical ? ' (critical hit)' : ''}: ${result.minDamage}-${result.maxDamage} (${result.minPercent}%-${result.maxPercent}%) -- ${knockoutSummary(result)}`;
   })() : '';
 
   return <EncyclopediaPage accent="battle">
     <EncyclopediaHero eyebrow="Battle simulator" title="Damage Calculator"
       description="Compare two Pokémon, tune their builds and inspect the full damage range." unit="" icon={Swords} />
     <div className={styles.faceoff}>
-      <BattleProfile side="atk" pokemon={attacker.pokemon} level={attacker.level} shiny={shiny} />
+      <BattleProfile side="atk" pokemon={currentAttacker.pokemon} level={attacker.level} shiny={shiny} />
       <span className={styles.versus} aria-hidden="true">VS</span>
-      <BattleProfile side="def" pokemon={defender.pokemon} level={defender.level} shiny={shiny} />
+      <BattleProfile side="def" pokemon={currentDefender.pokemon} level={defender.level} shiny={shiny} />
     </div>
     <DamageOutcome result={result} move={move} output={output} />
+    {version && !result && (historyEngine || historyEngineError) && !attackHistory.loading && !defenseHistory.loading && <p role="status" className={ui.muted}>
+      {historyEngineError || attackHistory.error || defenseHistory.error ? 'Could not load version-specific battle data.' : 'No supported calculation for this selection. Choose Pokémon and a single-hit damaging move with data for this game.'}
+    </p>}
     <section className={styles.panel}>
       <h2><CloudSun size={19} aria-hidden="true" /> Battle conditions</h2>
       <div className={styles.field}>
+        <FilterSelect label="Battle game" value={version} onChange={value => setVersion(value as HistoricalVersion | '')}>
+          <option value="">Modern estimate</option>
+          {(Object.keys(historicalVersions) as HistoricalVersion[]).map(game =>
+            <option value={game} key={game}>{catalogDisplayName(game, 'game')}</option>)}
+        </FilterSelect>
         <FilterSelect label="Weather" value={field.weather} onChange={value => setField(prev => ({ ...prev, weather: value as FieldState['weather'] }))}>
           {['None', 'Rain', 'Sun', 'Sandstorm'].map(value => <option key={value}>{value}</option>)}
         </FilterSelect>
-        <FilterSelect label="Terrain" value={field.terrain} onChange={value => setField(prev => ({ ...prev, terrain: value as FieldState['terrain'] }))}>
+        {!version && <FilterSelect label="Terrain" value={field.terrain} onChange={value => setField(prev => ({ ...prev, terrain: value as FieldState['terrain'] }))}>
           {['None', 'Electric', 'Grassy', 'Misty', 'Psychic'].map(value => <option key={value}>{value}</option>)}
-        </FilterSelect>
+        </FilterSelect>}
         {([{ key:'reflect', label:'Reflect', Icon:Shield }, { key:'lightScreen', label:'Light Screen', Icon:Shield },
           { key:'critical', label:'Critical hit', Icon:Sparkles }] as const).map(({ key, label, Icon }) => <label key={key} className={styles.switch}>
           <input type="checkbox" checked={field[key]} onChange={event => setField(prev => ({ ...prev, [key]: event.target.checked }))} />
           <Icon size={15} aria-hidden="true" />{label}
         </label>)}
       </div>
-      <p className={ui.muted}>Terrain, Sandstorm and abilities are recorded as battle context. The current damage model applies Rain, Sun, screens, critical hits, burn and supported held items.</p>
+      <p className={ui.muted}>{version ? 'Historical singles estimate using version-group move and ability evidence. Multi-hit, context-dependent power, battle transformations, and abilities requiring extra battle state are outside this scope.' : 'Fixed-power singles estimate using modern stats and types. Terrain, abilities, Eviolite, survival effects, variable-power and fixed-damage mechanics, and battle transformations are outside this model.'}</p>
     </section>
     <div className={styles.configGrid}>
-      <PokemonConfiguration {...attacker} side="atk" options={attackOptions.data?.pokemonList.results ?? []}
+      <PokemonConfiguration {...currentAttacker} itemOptions={itemOptions} side="atk" options={attackOptions.data?.pokemonList.results ?? []}
         searchLoading={attackOptions.loading} searchError={!!attackOptions.error} onSearch={setAttackerSearch} move={move}
-        setMove={selected => attacker.pokemon && setChoice({ id: attacker.pokemon.id, move: selected })} />
-      <PokemonConfiguration {...defender} side="def" options={defenseOptions.data?.pokemonList.results ?? []}
+        setMove={selected => attacker.pokemon && setChoice({ id: attacker.pokemon.id, version, move: selected })} />
+      <PokemonConfiguration {...currentDefender} itemOptions={itemOptions} side="def" options={defenseOptions.data?.pokemonList.results ?? []}
         searchLoading={defenseOptions.loading} searchError={!!defenseOptions.error} onSearch={setDefenderSearch} />
     </div>
   </EncyclopediaPage>;

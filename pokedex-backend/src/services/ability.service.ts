@@ -1,3 +1,4 @@
+import { normalizeCatalogSearch } from '../lib/display-name.js';
 import { prisma } from '../db/prisma.js';
 
 export const abilityService = {
@@ -7,7 +8,8 @@ export const abilityService = {
       where.generation = gen;
     }
     if (search) {
-      where.name = { contains: search, mode: 'insensitive' };
+      const slug = normalizeCatalogSearch(search);
+      where.OR = [search, slug].filter(Boolean).map(name => ({ name: { contains: name, mode: 'insensitive' } }));
     }
 
     const totalCount = await prisma.ability.count({ where });

@@ -1,3 +1,4 @@
+import { catalogDisplayName } from '../../lib/displayName';
 import { gql, useQuery } from '@apollo/client';
 import { MapPin } from 'lucide-react';
 import { detailName } from './detailData';
@@ -60,17 +61,17 @@ export function LocationList({ id, versions, version, onVersion }: {
         <h3>Encounters</h3>
         {!!choices.length && <select aria-label="Encounter game version" value={selected} onChange={event => onVersion(event.target.value)}>
           <option value="">All versions</option>
-          {choices.map(value => <option key={value} value={value}>{detailName(value)}</option>)}
+          {choices.map(value => <option key={value} value={value}>{catalogDisplayName(value, 'game')}</option>)}
         </select>}
       </div>
       {areas.size > 0 ? <ul className={styles.locationList}>
         {[...areas].map(([area, slots]) => <li key={area}>
           <MapPin size={16} aria-hidden="true" />
           <details>
-            <summary>{detailName(area)}</summary>
+            <summary>{catalogDisplayName(area, 'location')}</summary>
             <div className={styles.encounterDetails}>
               <ul>{slots.map(slot => <li key={slot.id}>
-                {detailName(slot.versionName)} · {slot.method ? detailName(slot.method) : 'Method unrecorded'} · {encounterLevel(slot)} · {encounterRate(slot)}
+                {catalogDisplayName(slot.versionName, 'game')} · {slot.method ? detailName(slot.method) : 'Method unrecorded'} · {encounterLevel(slot)} · {encounterRate(slot)}
                 {slot.conditions == null ? <small>Conditions unrecorded</small>
                   : slot.conditions.length > 0 && <small>{slot.conditions.map(detailName).join(' · ')}</small>}
               </li>)}</ul>

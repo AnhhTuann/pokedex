@@ -77,7 +77,7 @@ test('colliding form IDs resolve separately from preserved Mega aliases', async 
     assert.equal(data.form.speciesId, parent);
     assert.equal(data.form.canonicalId, null);
     assert.ok(data.form.image.endsWith('/' + sourceId + '.png'));
-    assert.equal(data.form.shinyImage, null);
+    assert.ok(data.form.shinyImage?.endsWith(`/official-artwork/shiny/${sourceId}.png`));
     assert.ok(data.base.alternativeForms.some((form: { id: number; name: string }) => form.id === publicId && form.name === name));
     assert.equal(data.legacy.name, legacyName);
     assert.deepEqual(data.list.results, [{ id: publicId, name }]);
@@ -135,6 +135,7 @@ test('history distinguishes damage rules, form evolution and unknown availabilit
     gen4:moveVersionProperties(name:"bite",version:"platinum"){type damageClass categoryRule}
     cubone:pokemon(id:104){evolutionConditions{fromId toId sourceVersionGroup criteria{key value}}}
     yellow:teamGameEvidence(id:25,version:"yellow",item:"leftovers"){pokemon form abilityMechanic heldItem moves}
+    keyItem:teamGameEvidence(id:25,version:"platinum",item:"bicycle"){heldItem}
     emerald:teamGameEvidence(id:1,version:"emerald"){abilities{name slot hidden}}
     modern:teamGameEvidence(id:1,version:"scarlet"){pokemon abilities{name hidden}}
     oldGengar:teamGameEvidence(id:94,version:"emerald"){abilities{name}}
@@ -152,6 +153,7 @@ test('history distinguishes damage rules, form evolution and unknown availabilit
   assert.equal(data.yellow.form, 'supported');
   assert.equal(data.yellow.abilityMechanic, 'unsupported');
   assert.equal(data.yellow.heldItem, 'unsupported');
+  assert.equal(data.keyItem.heldItem, 'unsupported');
   assert.ok(data.yellow.moves.includes('thunderbolt'));
   assert.deepEqual(data.emerald.abilities, [{ name: 'overgrow', slot: 1, hidden: false }]);
   assert.equal(data.modern.pokemon, 'unknown');

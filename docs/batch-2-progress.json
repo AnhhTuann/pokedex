@@ -1,6 +1,124 @@
 {
   "checkedAt": "2026-11-30",
   "referenceRevision": "de6760be38b60a3024f1d9054330ff265f0dc619",
+  "batch7": {
+    "startedAt": "2026-12-03",
+    "status": "closed-for-continued-development",
+    "previewDatabase": "pokedex_security_test",
+    "previewPort": "127.0.0.1:55439",
+    "walkthroughBacklog": "docs/WALKTHROUGH_MAINTENANCE_BACKLOG.md",
+    "inventory": "docs/batch-7-data-inventory.json",
+    "applicationDatabaseWrites": 0,
+    "cmsPublicationApproved": false,
+    "latestCheckpoint": "2026-12-04",
+    "dexEntryRepair": {
+      "planSha256": "0e06e52b76de6cdf0f751ca1167d04f0636db0c7603a6260e2c40d712651e79d",
+      "beforeRows": 6995,
+      "afterRows": 6985,
+      "kalosCentralBefore": 163,
+      "kalosCentralAfter": 153,
+      "renumbered": 12,
+      "syntheticRemoved": 10,
+      "idempotent": true,
+      "rollbackVerified": true
+    },
+    "previewCounts": {
+      "Ability": 314,
+      "DexEntry": 6985,
+      "Encounter": 39067,
+      "Evolution": 484,
+      "Item": 2221,
+      "ItemVersionHeldEvidence": 1611,
+      "ItemVersionPrice": 291,
+      "Move": 834,
+      "MoveVersionProperties": 10015,
+      "Pokemon": 1354,
+      "PokemonAbilityAssignment": 21512,
+      "PokemonEvolutionCondition": 702,
+      "PokemonLegacyAlias": 3,
+      "PokemonMove": 80194,
+      "PokemonSourceIdentity": 10,
+      "PokemonVariety": 329,
+      "PokemonVersionedMove": 665810,
+      "SpecialMoveReference": 104,
+      "Team": 0,
+      "TeamSlot": 0,
+      "Type": 18,
+      "User": 0,
+      "UserPokemon": 0,
+      "VersionedEncounter": 117579,
+      "Walkthrough": 1296,
+      "WalkthroughInsertionReceipt": 522,
+      "_AbilityToPokemon": 2938,
+      "_PokemonToType": 2122
+    },
+    "reports": [
+      "docs/BATCH_7_REPORT.md",
+      "docs/BATCH_7_DATA_INVENTORY.md",
+      "docs/BATCH_7_DATA_COVERAGE.md",
+      "docs/BATCH_7_NORMALIZATION_REPORT.md",
+      "docs/BATCH_7_QA_REPORT.md"
+    ],
+    "batch8Approved": false,
+    "itemPocketRepair": {
+      "planSha256": "baeb6df49ff7e9a2beb6bbb3cd4ba020473c7ca93484f24fdaaf284b6e55bb4f",
+      "missingBefore": 2000,
+      "missingAfter": 0,
+      "idempotent": true,
+      "rollbackVerified": true
+    },
+    "qa": {
+      "backendUnitPassed": 31,
+      "frontendUnitPassed": 27,
+      "httpIntegrationPassed": 1,
+      "canonicalIntegrationPassed": 6,
+      "chromiumWidths": [
+        1440,
+        820,
+        390
+      ],
+      "uniqueArtworkUrlsDecoded": 4915
+    },
+    "finalization": {
+      "upstreamComparisonRevision": "5787c890a4d0650e4c624bf1d17e5e7286b4500c",
+      "sourceCsvUnchanged": [
+        "encounters",
+        "versions",
+        "pokemon_moves",
+        "pokemon_evolution"
+      ],
+      "artworkGenusPlanSha256": "387299fb400a96492defc4053c6c4a1ba3139bf232d377264192fe535af6f8d3",
+      "updatedPreviewRows": 4,
+      "remainingFormsMissingArtwork": 4,
+      "rollbackVerified": true,
+      "idempotent": true,
+      "historicalCalculatorVersions": [
+        "platinum",
+        "heartgold",
+        "soulsilver",
+        "black",
+        "white",
+        "black-2",
+        "white-2"
+      ],
+      "batch8Readiness": "ready-for-development-pending-owner-approval",
+      "maintenanceBacklog": "docs/BATCH_7_MAINTENANCE_BACKLOG.md"
+    },
+    "acceptance": {
+      "basis": "owner-approved-risk-based-development",
+      "criticalBlockersFound": 0,
+      "completeCoverageClaimed": false,
+      "applicationDatabaseWrites": 0,
+      "targetedPreviewChecks": {
+        "validatedForeignKeys": 29,
+        "unvalidatedForeignKeys": 0,
+        "dexEntries": 6985,
+        "itemPocketNulls": 0,
+        "versionedEncounters": 117579,
+        "versionedLearnsets": 665810
+      }
+    }
+  },
   "abilities": {
     "dryRunSha256": "fe768e95c1432a92eb20431384fe44d44324139c3b0f0b19eed389536f518b83",
     "catalogSha256": "74c3588ad48e08e54ff01f432899a4028c3e91508bbd53201df85e1f6b9e9ef3",
@@ -43766,6 +43884,272 @@
         ]
       },
       "gitDiffCheck": true
+    }
+  },
+  "batch8": {
+    "status": "isolated-rehearsal-verified",
+    "preparationApproved": true,
+    "applicationWritesApproved": false,
+    "applicationDatabaseWrites": 0,
+    "cmsPublicationApproved": false,
+    "batch9Started": false,
+    "applicationBeforeCounts": {
+      "Ability": 284,
+      "DexEntry": 6995,
+      "Encounter": 39067,
+      "Evolution": 485,
+      "Item": 2000,
+      "Move": 798,
+      "Pokemon": 1352,
+      "PokemonMove": 80194,
+      "PokemonVariety": 327,
+      "Team": 1,
+      "TeamSlot": 4,
+      "Type": 18,
+      "User": 2,
+      "UserPokemon": 0,
+      "Walkthrough": 795,
+      "_AbilityToPokemon": 2411,
+      "_PokemonToType": 2119,
+      "_prisma_migrations": 0
+    },
+    "previewSnapshotCounts": {
+      "Ability": 314,
+      "DexEntry": 6985,
+      "Encounter": 39067,
+      "Evolution": 484,
+      "Item": 2221,
+      "ItemVersionHeldEvidence": 1611,
+      "ItemVersionPrice": 291,
+      "Move": 834,
+      "MoveVersionProperties": 10015,
+      "Pokemon": 1354,
+      "PokemonAbilityAssignment": 21512,
+      "PokemonEvolutionCondition": 702,
+      "PokemonLegacyAlias": 3,
+      "PokemonMove": 80194,
+      "PokemonSourceIdentity": 10,
+      "PokemonVariety": 329,
+      "PokemonVersionedMove": 665810,
+      "SpecialMoveReference": 104,
+      "Team": 0,
+      "TeamSlot": 0,
+      "Type": 18,
+      "User": 0,
+      "UserPokemon": 0,
+      "VersionedEncounter": 117579,
+      "Walkthrough": 1296,
+      "WalkthroughInsertionReceipt": 522,
+      "_AbilityToPokemon": 2938,
+      "_PokemonToType": 2122
+    },
+    "rehearsalAfterCounts": {
+      "Ability": 314,
+      "DexEntry": 6995,
+      "Encounter": 39067,
+      "Evolution": 485,
+      "Item": 2221,
+      "ItemVersionHeldEvidence": 1611,
+      "ItemVersionPrice": 291,
+      "Move": 834,
+      "MoveVersionProperties": 10015,
+      "Pokemon": 1354,
+      "PokemonAbilityAssignment": 21512,
+      "PokemonEvolutionCondition": 702,
+      "PokemonLegacyAlias": 3,
+      "PokemonMove": 80194,
+      "PokemonSourceIdentity": 10,
+      "PokemonVariety": 329,
+      "PokemonVersionedMove": 665810,
+      "SpecialMoveReference": 104,
+      "Team": 1,
+      "TeamSlot": 4,
+      "Type": 18,
+      "User": 2,
+      "UserPokemon": 0,
+      "VersionedEncounter": 117579,
+      "Walkthrough": 795,
+      "_AbilityToPokemon": 2938,
+      "_PokemonToType": 2122,
+      "_prisma_migrations": 0
+    },
+    "catalog": {
+      "inserted": 818458,
+      "updated": 2308,
+      "rerunWrites": 0,
+      "rollbackVerified": true,
+      "versionedAndIdentityRows": 817637,
+      "retainedExtraDexEntries": 10,
+      "retainedExtraEvolutionEdges": 1
+    },
+    "cms": {
+      "drafts": 1284,
+      "updatesRehearsed": 50,
+      "insertsRehearsed": 106,
+      "maintenanceHolds": 1120,
+      "editorialHolds": 14,
+      "rollbackVerified": true,
+      "committedWrites": 0
+    },
+    "qa": {
+      "backendUnitPassed": 31,
+      "frontendUnitPassed": 27,
+      "canonicalIntegrationPassed": 6,
+      "httpIntegrationPassed": 1,
+      "validatedForeignKeys": 29,
+      "validUniqueIndexes": 44,
+      "chromiumWidths": [
+        1440,
+        820,
+        390
+      ]
+    },
+    "migrationReadiness": "isolated-rehearsal-passed-application-write-pending-approval",
+    "reports": [
+      "docs/BATCH_8_REPORT.md",
+      "docs/BATCH_8_MIGRATION_PLAN.md",
+      "docs/BATCH_8_BACKUP_ROLLBACK.md",
+      "docs/BATCH_8_CMS_SYNC_REPORT.md",
+      "docs/BATCH_8_QA_REPORT.md"
+    ]
+  },
+  "batch9": {
+    "status": "qa-verified-isolated",
+    "developmentReady": true,
+    "migrationRehearsalReady": true,
+    "productionReady": false,
+    "applicationDatabaseWrites": 0,
+    "cmsPublicationApproved": false,
+    "qa": {
+      "backendUnitPassed": 31,
+      "frontendUnitPassed": 27,
+      "httpIntegrationPassed": 1,
+      "canonicalClonePassed": 6,
+      "canonicalPreviewPassed": 6,
+      "chromiumRouteVisitsPassed": 90,
+      "chromiumWidths": [
+        1440,
+        820,
+        390
+      ],
+      "validatedForeignKeys": 29,
+      "auditAdvisories": 0,
+      "cloneFingerprintPreserved": true
+    },
+    "performance": {
+      "calculatorInitialChunkGzipKbBefore": 124.86,
+      "calculatorInitialChunkGzipKbAfter": 9.38
+    },
+    "reports": [
+      "docs/BATCH_9_REPORT.md",
+      "docs/BATCH_9_FUNCTIONAL_QA.md",
+      "docs/BATCH_9_PERFORMANCE_REPORT.md",
+      "docs/BATCH_9_SECURITY_REPORT.md",
+      "docs/RELEASE_READINESS.md"
+    ]
+  },
+  "finalSynchronization": {
+    "status": "application-synchronized-verified",
+    "target": "localhost:5432/pokedex",
+    "clusterSystemIdentifier": "7712339086252683298",
+    "databaseOid": 16384,
+    "maintenanceWindowConfirmed": true,
+    "applicationWritesAuthorized": true,
+    "cmsPublicationApproved": true,
+    "applicationCatalogWrites": 820777,
+    "applicationCmsWrites": 156,
+    "backupSha256": "564a0796dd6c740fe588dd85ce70e40c9a21902d918e6d7ec9c7431fdb21cb73",
+    "catalogSqlSha256": "1b8f97b87965562f2bc4bd92cd0bb8f8520893cb44a22092475a769583c516b1",
+    "catalogRehearsal": {
+      "inserts": 818458,
+      "updates": 2308,
+      "removedDexEntryIds": [
+        6997,
+        6998,
+        6999,
+        7000,
+        7001,
+        7002,
+        7003,
+        7004,
+        7005,
+        7007
+      ],
+      "removedEvolutionIds": [
+        262
+      ],
+      "guardBlockedRerun": true
+    },
+    "cms": {
+      "drafts": 1284,
+      "updates": 50,
+      "inserts": 106,
+      "editorialHolds": 14,
+      "sqlSha256": "965b77aa476ce04d7267e08d2c35e4eb885b041d3ab7bc0477a5364e4e086dc3",
+      "scopeSha256": "ea8c254d5eda25720f32fa354c215670693df01c269f370adaf36c7d7dd4a5ab",
+      "rollbackVerified": true
+    },
+    "report": "docs/FINAL_SYNCHRONIZATION_REPORT.md",
+    "maintenanceWindow": {
+      "start": "2026-12-04T12:56:48+07:00",
+      "end": "2026-12-04T13:56:48+07:00",
+      "connectionsRestored": "2026-12-04T12:59:41+07:00",
+      "exclusiveAccessVerified": true
+    },
+    "applicationResult": {
+      "catalogInserts": 818458,
+      "catalogUpdates": 2308,
+      "catalogDeletes": 11,
+      "cmsUpdates": 50,
+      "cmsInserts": 106,
+      "cmsReceipts": 106,
+      "cmsReplayWrites": 0,
+      "protectedCmsRowsVerified": 745,
+      "tableCounts": {
+        "Ability": 314,
+        "DexEntry": 6985,
+        "Encounter": 39067,
+        "Evolution": 484,
+        "Item": 2221,
+        "ItemVersionHeldEvidence": 1611,
+        "ItemVersionPrice": 291,
+        "Move": 834,
+        "MoveVersionProperties": 10015,
+        "Pokemon": 1354,
+        "PokemonAbilityAssignment": 21512,
+        "PokemonEvolutionCondition": 702,
+        "PokemonLegacyAlias": 3,
+        "PokemonMove": 80194,
+        "PokemonSourceIdentity": 10,
+        "PokemonVariety": 329,
+        "PokemonVersionedMove": 665810,
+        "SpecialMoveReference": 104,
+        "Team": 1,
+        "TeamSlot": 4,
+        "Type": 18,
+        "User": 2,
+        "UserPokemon": 0,
+        "VersionedEncounter": 117579,
+        "Walkthrough": 901,
+        "WalkthroughInsertionReceipt": 106,
+        "_AbilityToPokemon": 2938,
+        "_PokemonToType": 2122,
+        "_prisma_migrations": 0
+      }
+    },
+    "qa": {
+      "validatedForeignKeys": 29,
+      "backendUnitPassed": 31,
+      "frontendUnitPassed": 27,
+      "httpFixturePassed": 1,
+      "applicationCanonicalPassed": 6,
+      "browserWidths": [
+        1440,
+        820,
+        390
+      ],
+      "applicationReady": true,
+      "rollbackInvoked": false
     }
   }
 }

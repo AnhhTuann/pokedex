@@ -8,7 +8,7 @@ import {
   CatalogState, DetailDrawer, DetailSection, EncyclopediaHero, EncyclopediaPage, ResultTransition, EntryIcon, Label,
   Results, RowArrow, SearchInput, Sprite, TypeBadge, encyclopediaStyles as ui,
 } from '../features/encyclopedia/Encyclopedia';
-import { catalogSearch } from '../features/encyclopedia/catalog';
+import { catalogDisplayName, catalogSearchMatches, pokemonDisplayName } from '../lib/displayName';
 import { capitalizeSlug } from '../lib/utils';
 import type { PokemonListItem } from '../types';
 import { encounterLevel, encounterRate, type EncounterMetadata } from '../features/pokemon-detail/LocationList';
@@ -50,7 +50,7 @@ const areaKinds = [
 const other = { label: 'Other areas', icon: MapPin };
 
 function versionLabel(version: string) {
-  return GENERATION_VERSIONS.flatMap(group => group.rows.flatMap(row => row.games)).find(game => game.name === version)?.label ?? capitalizeSlug(version);
+  return GENERATION_VERSIONS.flatMap(group => group.rows.flatMap(row => row.games)).find(game => game.name === version)?.label ?? catalogDisplayName(version, 'game');
 }
 
 function Encounters({ location, version }: { location: string; version: string }) {
@@ -73,7 +73,7 @@ function Encounters({ location, version }: { location: string; version: string }
           const { pokemon, conditions } = encounter;
           return <li key={encounter.id} className={ui.detailRow}>
             <Sprite src={pokemon?.image} fallback={Icon} />
-            <div><strong>{pokemon ? capitalizeSlug(pokemon.name) : 'Pokémon unrecorded'}</strong>
+            <div><strong>{pokemon ? pokemonDisplayName(pokemon.name) : 'Pokémon unrecorded'}</strong>
               <span className={ui.badges}>
                 {pokemon?.types.map(type => <TypeBadge key={type} type={type} />)}
                 <Label>{encounterLevel(encounter)}</Label>
@@ -109,7 +109,7 @@ export default function LocationDex() {
     setReferenceArea(null);
     setSelected(undefined);
   }
-  const filtered = useMemo(() => locations.filter(name => name.toLowerCase().includes(catalogSearch(search))), [locations, search]);
+  const filtered = useMemo(() => locations.filter(name => catalogSearchMatches(name, catalogDisplayName(name, 'location'), search)), [locations, search]);
   const groups = new Map<string, string[]>();
   for (const location of filtered) {
     const words = location.toLowerCase().split('-');
@@ -136,13 +136,13 @@ export default function LocationDex() {
           <h2><Icon size={17} aria-hidden="true" />{label}</h2>
           <div className={ui.grid}>{groups.get(label)?.map(location => <button key={location} type="button"
             aria-haspopup="dialog" className={`${ui.entry} ${styles.location}`} onClick={() => setSelected({ name: location, version })}>
-            <EntryIcon icon={Icon} /><strong>{capitalizeSlug(location)}</strong><RowArrow />
+            <EntryIcon icon={Icon} /><strong>{catalogDisplayName(location, 'location')}</strong><RowArrow />
           </button>)}</div>
         </section>)}</div>
       </ResultTransition>
     </CatalogState>
     {selector && <GameVersionSelector version={version} extraVersions={extraVersions} onSelect={value => { setVersion(value); setSelector(false); closeArea(); }} onClose={() => setSelector(false)} allowAll={false} />}
-    <DetailDrawer accent="location" label="Encounter details" title={activeArea && capitalizeSlug(activeArea.name)} artwork={<EntryIcon icon={MapPin} />}
+    <DetailDrawer accent="location" label="Encounter details" title={activeArea && catalogDisplayName(activeArea.name, 'location')} artwork={<EntryIcon icon={MapPin} />}
       metadata={activeArea && <Label>{versionLabel(activeArea.version)}</Label>} onClose={closeArea}>
       {activeArea && <Encounters key={`${activeArea.version}:${activeArea.name}`} location={activeArea.name} version={activeArea.version} />}
     </DetailDrawer>

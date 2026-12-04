@@ -10,6 +10,7 @@ import { useMyPokedex } from "../lib/MyPokedexContext";
 import { useTeamStore } from "../lib/teamStore";
 import { assetUrl } from "../lib/apiConfig";
 import { cn, getTypeBadgeColor, getTypeBadgeStyle } from "../lib/utils";
+import { pokemonDisplayName } from "../lib/displayName";
 import styles from "../styles/components/PokeCard.module.scss";
 
 const typeIcons: Partial<Record<string, LucideIcon>> = {
@@ -31,18 +32,6 @@ const typeIcons: Partial<Record<string, LucideIcon>> = {
   steel: Anvil,
   fairy: Sparkles,
 };
-
-function formatDexName(name: string) {
-  const form = name.match(/^(.+)-(mega(?:-[xy])?|gmax)$/i);
-  if (!form) return name;
-
-  const [, species, suffix] = form;
-  const base = species.charAt(0).toUpperCase() + species.slice(1);
-  if (suffix.toLowerCase() === "gmax") return `Gigantamax ${base}`;
-
-  const branch = suffix.split("-")[1];
-  return branch ? `Mega ${base} ${branch.toUpperCase()}` : `Mega ${base}`;
-}
 
 interface PokeCardProps {
   pokemon: PokemonListItem;
@@ -70,10 +59,7 @@ export default function PokeCard({
   const isGigantamax = /(?:-gmax$|gigantamax)/.test(name);
   const isDexCard = variant === "dex";
   const artworkSize = isDexCard ? 146 : 116;
-  const displayName = isDexCard ? formatDexName(pokemon.name) :
-    pokemon.isMega && pokemon.name.startsWith("Mega ")
-      ? pokemon.name.replace("Mega ", "") + "-Mega"
-      : pokemon.name;
+  const displayName = pokemonDisplayName(pokemon.name);
 
   return (
     <article

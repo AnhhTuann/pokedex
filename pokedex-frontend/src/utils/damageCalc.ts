@@ -1,3 +1,4 @@
+import { catalogSearch } from '../features/encyclopedia/catalog';
 import { TYPE_CHART } from './typeMatchups';
 
 export interface NatureEffect {
@@ -54,6 +55,13 @@ export interface CalculatorMove {
   damageClass: string; // 'physical', 'special', 'status'
 }
 
+const DEFENSE_TARGETING_MOVES = new Set(['psyshock', 'psystrike', 'secret-sword']);
+
+export function getDefenseStat(move: CalculatorMove): 'defense' | 'special-defense' {
+  return move.damageClass === 'physical' || DEFENSE_TARGETING_MOVES.has(catalogSearch(move.name))
+    ? 'defense' : 'special-defense';
+}
+
 export interface FieldState {
   weather: 'None' | 'Rain' | 'Sun' | 'Sandstorm' | 'Hail';
   terrain: 'None' | 'Electric' | 'Grassy' | 'Misty' | 'Psychic';
@@ -70,7 +78,7 @@ export interface DamageResult {
   defHP: number;
   effectiveness: number;
   isStab: boolean;
-  koChanceText: string;
+  unsupportedReason?: string;
   rolls: number[];
 }
 
@@ -115,7 +123,10 @@ export const getFinalEffectiveness = (atkType: string, defTypes: string[]): numb
   return finalMult;
 };
 
-// Main mathematical formula engine
+// Modern damage modifiers round to nearest with exact halves rounded down.
+const roundModifier = (value: number) => Math.ceil(value - 0.5);
+
+// Fixed-power singles calculation for the modern stat and type model.
 export function calculateDamage(
   attacker: CalculatorPokemon,
   defender: CalculatorPokemon,
@@ -131,8 +142,14 @@ export function calculateDamage(
     defender.level
   );
 
-  // Status/Self-dealing or zero power moves check
-  if (move.damageClass === 'status' || movePower === 0) {
+  const statusMove = move.damageClass === 'status';
+  // The pinned move catalog uses 1 as a placeholder for context-dependent damage.
+  const unsupportedReason = !statusMove && (movePower <= 1
+    ? 'Damage formula requires a known fixed base power.'
+    : defender.item === 'Eviolite'
+      ? 'Eviolite requires evolution eligibility data.'
+      : undefined);
+  if (statusMove || unsupportedReason) {
     return {
       minDamage: 0,
       maxDamage: 0,
@@ -141,15 +158,15 @@ export function calculateDamage(
       defHP,
       effectiveness: 1,
       isStab: false,
-      koChanceText: 'No damage dealt (Status move)',
-      rolls: Array(16).fill(0)
+      unsupportedReason: unsupportedReason || undefined,
+      rolls: statusMove ? Array(16).fill(0) : []
     };
   }
 
   // Choose Attack & Defense parameters
   const isPhysical = move.damageClass === 'physical';
   const atkStatName = isPhysical ? 'attack' : 'special-attack';
-  const defStatName = isPhysical ? 'defense' : 'special-defense';
+  const defStatName = getDefenseStat(move);
 
   const rawAtk = calculateActualOtherStat(
     attacker.baseStats[atkStatName] || 50,
@@ -170,21 +187,21 @@ export function calculateDamage(
   // Apply attacker Item bonuses
   let finalAtk = rawAtk;
   if (isPhysical) {
-    if (attacker.item === 'Choice Band') finalAtk = Math.floor(finalAtk * 1.5);
+    if (attacker.item === 'Choice Band') finalAtk = roundModifier(finalAtk * 1.5);
     if (attacker.item === 'Light Ball' && attacker.name.toLowerCase().includes('pikachu')) finalAtk = Math.floor(finalAtk * 2.0);
     if (attacker.item === 'Thick Club' && (attacker.name.toLowerCase().includes('cubone') || attacker.name.toLowerCase().includes('marowak'))) finalAtk = Math.floor(finalAtk * 2.0);
   } else {
-    if (attacker.item === 'Choice Specs') finalAtk = Math.floor(finalAtk * 1.5);
+    if (attacker.item === 'Choice Specs') finalAtk = roundModifier(finalAtk * 1.5);
     if (attacker.item === 'Light Ball' && attacker.name.toLowerCase().includes('pikachu')) finalAtk = Math.floor(finalAtk * 2.0);
   }
 
   // Apply defender Item bonuses
   let finalDef = rawDef;
-  if (defender.item === 'Eviolite') {
-    finalDef = Math.floor(finalDef * 1.5);
-  }
-  if (!isPhysical && defender.item === 'Assault Vest') {
-    finalDef = Math.floor(finalDef * 1.5);
+  if (defStatName === 'special-defense') {
+    if (fieldState.weather === 'Sandstorm' && defender.types.some(type => type.toLowerCase() === 'rock')) {
+      finalDef = roundModifier(finalDef * 1.5);
+    }
+    if (defender.item === 'Assault Vest') finalDef = roundModifier(finalDef * 1.5);
   }
 
   // Core level base calculation
@@ -225,53 +242,27 @@ export function calculateDamage(
     if (!isPhysical && fieldState.lightScreen) screenMod = 0.5;
   }
 
-  // Competitive attacker item modifiers
-  let itemMod = 1.0;
-  if (attacker.item === 'Life Orb') itemMod = 1.3;
-  if (attacker.item === 'Expert Belt' && typeMod > 1.0) itemMod = 1.2;
-
-  // Combine static modifiers
-  const staticModifier = weatherMod * critMod * stabMod * typeMod * burnMod * screenMod * itemMod;
-
-  // Standard Pokemon mechanics utilizes 16 distinct random rolls from 85% to 100%
-  const rolls: number[] = [];
-  let ohkoRolls = 0;
-
-  for (let r = 85; r <= 100; r++) {
-    const rollDamage = Math.floor(baseDamage * staticModifier * (r / 100));
-    rolls.push(rollDamage);
-    if (rollDamage >= defHP) {
-      ohkoRolls++;
-    }
+  // Chain the final modifiers in 12-bit fixed point.
+  let finalModifier = screenMod * 4096;
+  if (attacker.item === 'Life Orb') finalModifier = Math.round(finalModifier * 5324 / 4096);
+  if (attacker.item === 'Expert Belt' && typeMod > 1.0) {
+    finalModifier = Math.round(finalModifier * 4915 / 4096);
   }
+
+  const adjustedBase = roundModifier(roundModifier(baseDamage * weatherMod) * critMod);
+  const rolls = Array.from({ length: 16 }, (_, index) => {
+    if (typeMod === 0) return 0;
+    const randomDamage = Math.floor(adjustedBase * (85 + index) / 100);
+    const typedDamage = Math.floor(roundModifier(randomDamage * stabMod) * typeMod);
+    const burnedDamage = Math.floor(typedDamage * burnMod);
+    return roundModifier(Math.max(1, burnedDamage * finalModifier / 4096));
+  });
 
   const minDamage = rolls[0];
   const maxDamage = rolls[rolls.length - 1];
 
   const minPercent = parseFloat(((minDamage / defHP) * 100).toFixed(1));
   const maxPercent = parseFloat(((maxDamage / defHP) * 100).toFixed(1));
-
-  // Determine standard competitive text chances
-  let koChanceText = '';
-  if (minPercent >= 100) {
-    koChanceText = 'guaranteed OHKO';
-  } else if (maxPercent < 100) {
-    if (minPercent >= 50) {
-      koChanceText = 'guaranteed 2HKO';
-    } else if (maxPercent >= 50) {
-      const rollsTo2HKO = rolls.filter(dmg => dmg * 2 >= defHP).length;
-      const chanceTo2HKO = parseFloat(((rollsTo2HKO / 16) * 100).toFixed(1));
-      koChanceText = `${chanceTo2HKO}% chance to 2HKO`;
-    } else if (minPercent >= 33.3) {
-      koChanceText = 'guaranteed 3HKO';
-    } else {
-      koChanceText = 'possible multi-turn KO';
-    }
-  } else {
-    // Some rolls kill, some don't (OHKO percentage chance)
-    const ohkoChance = parseFloat(((ohkoRolls / 16) * 100).toFixed(1));
-    koChanceText = `${ohkoChance}% chance to OHKO`;
-  }
 
   return {
     minDamage,
@@ -281,7 +272,6 @@ export function calculateDamage(
     defHP,
     effectiveness: typeMod,
     isStab,
-    koChanceText,
     rolls
   };
 }

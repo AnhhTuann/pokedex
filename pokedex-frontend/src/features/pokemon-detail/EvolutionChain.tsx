@@ -1,3 +1,4 @@
+import { catalogDisplayName, pokemonDisplayName } from '../../lib/displayName';
 import { ArrowRight } from 'lucide-react';
 import { assetUrl } from '../../lib/apiConfig';
 import { getTypeBadgeColor } from '../../lib/utils';
@@ -67,7 +68,7 @@ export function EvolutionChain({ conditions, evolutions, speciesId, currentId, s
       for (const condition of stored) {
         const label = describeStored(condition);
         const versions = groups.get(label) ?? new Set<string>();
-        versions.add(detailName(condition.sourceVersionGroup));
+        versions.add(catalogDisplayName(condition.sourceVersionGroup, 'game'));
         groups.set(label, versions);
       }
       return [...groups].map(([label, versions]) => `${label} · Source: ${[...versions].join(', ')}`);
@@ -86,7 +87,7 @@ export function EvolutionChain({ conditions, evolutions, speciesId, currentId, s
     <button type="button" className={styles.relatedCard} aria-current={evolution.id === currentId ? 'true' : undefined} disabled={!onSelect} onClick={() => onSelect?.(evolution.id)}
       style={{ borderColor: `color-mix(in srgb, ${getTypeBadgeColor(evolution.types[0])} 45%, var(--border-main))` }}>
       <img src={assetUrl(shiny && evolution.shinyImage ? evolution.shinyImage : evolution.image)} alt="" loading="lazy" />
-      <strong>{detailName(evolution.name)}</strong>
+      <strong>{pokemonDisplayName(evolution.name)}</strong>
     </button>
   );
 
@@ -118,7 +119,7 @@ export function EvolutionChain({ conditions, evolutions, speciesId, currentId, s
       {additional.size > 0 && <ul className={styles.locationList}>
         {[...additional].map(([edge, condition]) => <li key={edge}>
           <details>
-            <summary>{detailName(condition.fromName)} → {detailName(condition.toName)}</summary>
+            <summary>{pokemonDisplayName(condition.fromName)} → {pokemonDisplayName(condition.toName)}</summary>
             <div className={styles.encounterDetails}>
               {conditionsFor(condition.fromId, condition.toId, []).map((alternative, index) =>
                 <small key={alternative}>{index > 0 && 'or '}{alternative}</small>)}

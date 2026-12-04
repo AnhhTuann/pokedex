@@ -11,6 +11,7 @@ import {
 import { catalogLimit, catalogSearch, cleanText, generationOptions, sortMoveCatalog, type MoveSort } from '../features/encyclopedia/catalog';
 import { typeIcons } from '../features/encyclopedia/typeIcons';
 import { capitalizeSlug, getTypeBadgeColor } from '../lib/utils';
+import { catalogSearchMatches, catalogDisplayName } from '../lib/displayName';
 import type { VersionMoveProperties } from '../features/pokemon-detail/detailData';
 import type { Move } from '../types';
 import { TYPE_LIST } from '../utils/typeMatchups';
@@ -53,7 +54,7 @@ function SpecialMoveCatalog({ search }: { search: string }) {
     <summary>Special move reference</summary>
     <CatalogState loading={loading} error={!!error} empty={!entries.length} noun="reference moves">
       <ul className={ui.detailList}>{entries.map(move => <li key={move.sourceId} className={ui.detailRow}>
-        <strong>{capitalizeSlug(move.name)}</strong><Label>{capitalizeSlug(move.classification)}</Label>
+        <strong>{catalogDisplayName(move.name, 'move')}</strong><Label>{capitalizeSlug(move.classification)}</Label>
       </li>)}</ul>
     </CatalogState>
   </details>;
@@ -133,7 +134,7 @@ export default function MoveDex() {
   const catalog = data?.getAllMoves;
   const capped = Boolean(catalog && catalog.totalCount > catalog.results.length);
   const filtered = useMemo(() => sortMoveCatalog((catalog?.results ?? []).filter(move =>
-    move.name.toLowerCase().includes(catalogSearch(search)) && (!generation || move.generation === Number(generation))
+    catalogSearchMatches(move.name, catalogDisplayName(move.name, 'move'), search) && (!generation || move.generation === Number(generation))
       && (!type || move.type === type) && (!category || move.damageClass === category),
   ), sort), [catalog, search, generation, type, category, sort]);
   const rows = filtered.slice(0, limit);
@@ -164,7 +165,7 @@ export default function MoveDex() {
           {mode === 'grid' ? <div className={ui.grid}>
             {rows.map(move => <button type="button" key={move.name} className={ui.entry} aria-haspopup="dialog" onClick={() => setSelected(move)}
               style={{ '--entry-type': getTypeBadgeColor(move.type) } as CSSProperties}>
-              <EntryHeading artwork={<EntryIcon icon={typeIcons[move.type] ?? Flame} type={move.type} />}>{capitalizeSlug(move.name)}</EntryHeading>
+              <EntryHeading artwork={<EntryIcon icon={typeIcons[move.type] ?? Flame} type={move.type} />}>{catalogDisplayName(move.name, 'move')}</EntryHeading>
               <span className={ui.badges}><TypeBadge type={move.type} /><ClassBadge name={move.damageClass} /></span>
               <MoveStats move={move} inline />
             </button>)}
@@ -172,7 +173,7 @@ export default function MoveDex() {
             <table className={`${ui.table} ${styles.table}`}>
               <thead><tr>{['Move', 'Type', 'Category', 'Power', 'Accuracy', 'PP'].map(label => <th scope="col" key={label}>{label}</th>)}</tr></thead>
               <tbody>{rows.map(move => <tr key={move.name}>
-                <td><button type="button" aria-haspopup="dialog" onClick={() => setSelected(move)}>{capitalizeSlug(move.name)}</button></td>
+                <td><button type="button" aria-haspopup="dialog" onClick={() => setSelected(move)}>{catalogDisplayName(move.name, 'move')}</button></td>
                 <td><TypeBadge type={move.type} /></td><td><ClassBadge name={move.damageClass} /></td>
                 <td>{move.power ?? '—'}</td><td>{accuracy(move.accuracy)}</td><td>{move.pp ?? '—'}</td>
               </tr>)}</tbody>
@@ -182,7 +183,7 @@ export default function MoveDex() {
         {rows.length < filtered.length && <LoadMore onClick={() => setLimit(value => value + pageSize)} />}
       </CatalogState>}
     <SpecialMoveCatalog search={search} />
-    <DetailDrawer accent="move" label="Move details" title={selected && capitalizeSlug(selected.name)} onClose={() => setSelected(undefined)}
+    <DetailDrawer accent="move" label="Move details" title={selected && catalogDisplayName(selected.name, 'move')} onClose={() => setSelected(undefined)}
       artwork={selected && <EntryIcon icon={typeIcons[selected.type] ?? Flame} type={selected.type} />}
       metadata={selected && <><TypeBadge type={selected.type} /><ClassBadge name={selected.damageClass} />{selected.generation && <Label>Gen {selected.generation}</Label>}</>}>
       {selected && <><MoveStats move={selected} /><MoveText name={selected.name} /><MoveHistory key={selected.name} name={selected.name} /></>}

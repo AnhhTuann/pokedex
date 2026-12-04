@@ -1,3 +1,4 @@
+import { catalogDisplayName, pokemonDisplayName } from '../../lib/displayName';
 import { gql, useQuery } from '@apollo/client';
 import { ChevronLeft, ChevronRight, Heart, Plus, Ruler, Scale, Sparkles, X } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
@@ -10,7 +11,7 @@ import { useTeamStore } from '../../lib/teamStore';
 import { formatSpeciesId, getTypeBadgeColor, getTypeBadgeStyle } from '../../lib/utils';
 import { GET_POKEMON_DETAIL } from '../../services/graphql/pokemon.queries';
 import { calculateDamageTaken } from '../../utils/typeMatchups';
-import { detailName, usePokeResource, type DetailPokemon, type PokemonMetadata } from './detailData';
+import { usePokeResource, type DetailPokemon, type PokemonMetadata } from './detailData';
 import { EvolutionChain } from './EvolutionChain';
 import { LocationList } from './LocationList';
 import { MoveList } from './MoveList';
@@ -121,7 +122,7 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
   const evolutions = pokemon.evolutions ?? [];
   const speciesId = pokemon.speciesId || pokemon.id;
   const description = pokemon.description?.replace(/[\n\f]/g, ' ');
-  const name = detailName(pokemon.name);
+  const name = pokemonDisplayName(pokemon.name);
   const rawName = pokemon.name.toLowerCase();
   const formLabel = /(^mega\b|-mega(?:-|$))/.test(rawName) ? 'Mega'
     : /gigantamax|-gmax$/.test(rawName) ? 'Gigantamax'
@@ -211,7 +212,7 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
                     {[...abilities].map(([ability, hidden]) => {
                       const assignment = assignments.get(ability);
                       return <li key={ability} className={styles.ability} title={assignment?.shortEffect || assignment?.flavorText || undefined}>
-                        {detailName(ability)} {hidden !== undefined && <small>{hidden ? 'Hidden' : 'Standard'}{assignment && ` · ${assignment.slot}`}</small>}
+                        {catalogDisplayName(ability, 'ability')} {hidden !== undefined && <small>{hidden ? 'Hidden' : 'Standard'}{assignment && ` · ${assignment.slot}`}</small>}
                       </li>;
                     })}
                   </ul>
@@ -232,7 +233,7 @@ function ProfileContent({ pokemon, shiny, version, onVersion, onSelect }: {
                 {forms.map(form => <button key={form.id} type="button" className={styles.relatedCard} disabled={!onSelect}
                   onClick={() => onSelect?.(form.id)}>
                   <img src={assetUrl(shiny && form.shinyImage ? form.shinyImage : form.image)} alt="" loading="lazy" />
-                  <strong>{detailName(form.name)}</strong><small>{form.isMega ? 'Mega' : 'Alternate form'}</small>
+                  <strong>{pokemonDisplayName(form.name)}</strong><small>{form.isMega ? 'Mega' : 'Alternate form'}</small>
                 </button>)}
               </div>
             </section>}

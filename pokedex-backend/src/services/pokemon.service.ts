@@ -2,6 +2,7 @@ import { readEvolutionConditions } from './evolution-condition.service.js';
 import { readPokemonAbilityAssignments, readPokemonAliases, readPokemonSourceId } from './pokemon-identity.service.js';
 import { invalidInput } from '../lib/input.js';
 import { prisma } from '../db/prisma.js';
+import { normalizeCatalogSearch } from '../lib/display-name.js';
 
 const evolutionChainCache = new Map<number, any>();
 
@@ -191,8 +192,20 @@ export const pokemonService = {
       const number = Number(search);
       const numericSearch = Number.isInteger(number) && number >= 0 && number <= 2147483647;
       const canonical = !ids?.length ? aliases.find(row => row.legacyNumber === number)?.canonicalNumber : undefined;
+      const searchWords = search.toLowerCase().trim();
+      const searchSlug = normalizeCatalogSearch(searchWords);
+      const formSearchAliases = searchSlug
+        .replace(/^alolan-(.+)$/i, '$1-alola')
+        .replace(/^galarian-(.+)$/i, '$1-galar')
+        .replace(/^hisuian-(.+)$/i, '$1-hisui')
+        .replace(/^paldean-(.+)$/i, '$1-paldea')
+        .replace(/^gigantamax-(.+)$/i, '$1-gmax')
+        .replace(/^mega-(.+)-(x|y|z)$/i, '$1-mega-$2')
+        .replace(/^mega-(.+)$/i, '$1-mega');
       const searchOR = [
         { name: { contains: search.toLowerCase() } },
+        ...(searchSlug !== searchWords ? [{ name: { contains: searchSlug } }] : []),
+        ...(formSearchAliases !== searchSlug ? [{ name: { contains: formSearchAliases } }] : []),
         ...(numericSearch ? [{ pokedexNumber: canonical ?? number }, { speciesId: number }] : []),
       ];
       if (where.AND) {

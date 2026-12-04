@@ -1,31 +1,39 @@
-# Điểm tiếp tục Walkthrough
+# Điểm tiếp tục sau Batch 7
 
-## Checkpoint audit theo rủi ro
+## Checkpoint 2026-12-04
 
-Đạt để tiếp tục phát triển trên preview cô lập. Các đoạn tuyến chính chưa được kiểm sâu và 14 vị trí biên tập vẫn giới hạn phạm vi sử dụng. **NOT READY FOR BATCH 7.**
+Mốc phát triển đã nghiệm thu trên PostgreSQL preview `pokedex-batch2d-preview`, tại `127.0.0.1:55439/pokedex_security_test`. Dùng [báo cáo Batch 7](BATCH_7_REPORT.md), [coverage theo nguồn](BATCH_7_DATA_COVERAGE.md) và [manifest](batch-2-progress.json) để xác định phần việc còn lại.
 
-Đọc `per-chapter.json` và `maintenance-backlog.json` tại `~/.local/state/pokedex-batch2d-preview/bulk-acceptance`. Mốc hiện tại gồm 156 đã nghiệm thu, 310 đã rà một phần, 810 chờ rà, 0 cần sửa và 14 chờ quyết định biên tập. 154 vị trí sửa và 1,284 seed khớp preview. Tiếp tục từ các chi tiết và rủi ro đã ghi trong ledger. [Bảng quyết định chủ dự án](WALKTHROUGH_CMS_CONFLICTS.md#bảng-quyết-định-dành-cho-chủ-dự-án)
+Hồ sơ máy đọc, lệnh kiểm và log QA ở `~/.local/state/pokedex-batch2d-preview/batch7-20261204`. Snapshot và hồ sơ import Batch 2F đã xác minh nằm ở thư mục cha. Kiểm tra biên nhận trước mỗi lần apply và tiếp tục từ phần còn thiếu. [Quy trình nhập](DATA_SYNC.md)
 
-**NOT READY FOR BATCH 7.** Fast-track đã đồng bộ 216 cập nhật. Có 50 vị trí Accepted, 186 đã rà còn chi tiết, 1.040 chờ rà và 14 chờ biên tập. Dùng `~/.local/state/pokedex-batch2d-preview/fast-acceptance/per-chapter-final.json` làm điểm tiếp tục. Ưu tiên 738 vị trí chưa rà trong nhóm 934 ban đầu và đóng các điểm mở ở những bản đã sửa. Sáu quyết định Johto và một hoán vị Sword chờ chủ dự án. [Bảng quyết định](WALKTHROUGH_CMS_CONFLICTS.md#bảng-quyết-định-dành-cho-chủ-dự-án)
+Walkthrough đã được chủ dự án chấp nhận để tiếp tục phát triển trên preview. Backlog bảo lưu 310 vị trí rà một phần, 810 chờ rà, 14 chờ quyết định biên tập và 1.284 seed đã đồng bộ cho 40 game, 6 phạm vi DLC. Lượt này chỉ ghi nhận số hàng Walkthrough, không mở nội dung hay ledger từng chương. [Backlog Walkthrough](WALKTHROUGH_MAINTENANCE_BACKLOG.md)
 
-## Checkpoint trước fast-track
+Batch 8 cần chủ dự án phê duyệt.
 
-**NOT READY FOR BATCH 7.** Giữ phạm vi audit walkthrough. Lượt 2026-12-03 áp dụng 290 cập nhật và 60 chương mới vào PostgreSQL preview `pokedex-batch2d-preview` tại `127.0.0.1:55439/pokedex_security_test`. Preview có 1.296 hàng ở 1.290 vị trí. Đủ 1.284 seed vi/en khớp nội dung preview. Hai bản xuất chỉ đọc CMS ứng dụng cùng SHA-256 và cùng 795 hàng. [Báo cáo tổng kết](FULL_WALKTHROUGH_REPORT.md)
+## Lượt chốt Batch 7
 
-## Việc tiếp theo
+Ảnh shiny và genus đã áp dụng trên preview. Hồ sơ, plan đã kiểm và log mới ở `~/.local/state/pokedex-batch2d-preview/batch7-finalization`. Kiểm [backlog Batch 7](BATCH_7_MAINTENANCE_BACKLOG.md) và [QA lượt chốt](BATCH_7_QA_REPORT.md#xác-minh-lượt-chốt-batch-7) trước lần nhập tiếp theo. Batch 7 đã đóng để tiếp tục phát triển. Các giới hạn đã được chủ dự án chấp nhận hoãn. Batch 8 sẵn sàng tiếp nối sau khi chủ dự án phê duyệt bắt đầu.
 
-1. Mở `~/.local/state/pokedex-batch2d-preview/resume-20261203/per-chapter.json` và ưu tiên các chương chưa rà độc lập, sau đó đóng các chi tiết chưa đủ bằng chứng ở nhóm đã sửa theo mục tiêu. Tập trung hậu truyện, đội hình, phần thưởng, phiên bản, chất lượng bản dịch và các nhánh tùy chọn DLC liệt kê trong báo cáo nghiệm thu. [Nghiệm thu](WALKTHROUGH_ACCEPTANCE_REPORT.md)
-2. Biên tập viên duyệt bài chính Gold 249/254, Silver 547/549, Crystal 156/159 ở vi 12/13, rồi chọn cách duy trì truy cập bài đồng vị trí. Duyệt riêng thứ tự Sword 6–9. Bản thử giữ ID và đã trả lại savepoint. [Hồ sơ CMS](WALKTHROUGH_CMS_CONFLICTS.md)
-3. Tiếp tục đối chiếu độ chi tiết của Green và Blue Nhật theo nguồn đúng phiên bản, bắt đầu với encounter, vật phẩm và các cơ chế khác biệt. Các bài đã nhập vào preview và xuất hiện trong bộ chọn.
-4. Dùng plan theo SHA và đích đã xác minh cho mọi lần nhập tiếp theo. Lưu plan, bản chụp, kết quả chạy lại và hồ sơ khôi phục ngoài Git. Các thay đổi CMS ứng dụng cần phê duyệt riêng. [Quy trình nhập và hoàn tác](DATA_SYNC.md)
+## Batch 8 — Đã hoàn thành diễn tập cô lập
 
-Hồ sơ mới ở `~/.local/state/pokedex-batch2d-preview/resume-20261203`. Hồ sơ gốc ở `~/.local/state/pokedex-batch2d-preview/finalization`. Dùng `pokedex-backend/scripts/audit-walkthrough.ts` với cờ `POKEDEX_VERSIONED_ENCOUNTER_READS=1` và ba đối số là snapshot CMS chỉ đọc, snapshot biên nhận preview và thư mục state gốc chứa các plan. [Khởi động preview](LOCAL_DATA_PREVIEW.md)
+Chủ dự án đã cho phép chuẩn bị và diễn tập Batch 8. Backup, bản phục hồi, plan khóa SHA và log QA ở `~/.local/state/pokedex-batch8-rehearsal`. [Kết quả Batch 8](BATCH_8_REPORT.md)
 
-## Backlog Batch 7
+Catalog trên clone đối chiếu được theo khóa và chạy lại 0 thay đổi. CMS chỉ thử trong giao dịch hoàn tác. Hai chênh lệch giữ lại là 10 mục Kalos Central dư và cạnh Phione → Manaphy. Trước bước ghi ứng dụng cần chốt xử lý chênh lệch, xác nhận đích và cửa sổ ghi, backup mới, phê duyệt SQL/catalog và đường lui. CMS cần phê duyệt riêng. [Danh sách phê duyệt](BATCH_8_MIGRATION_PLAN.md#phê-duyệt-cần-có-trước-ghi-ứng-dụng)
 
-- Chuẩn hóa tên hiển thị trên toàn frontend cho mọi Pokémon và mọi dạng thay thế và đối chiếu tên chính thức cho dạng vùng, Mega, Gigantamax, Totem, cosplay, cap và dạng thay thế.
-- Bỏ dấu gạch nối do slug ở chỗ không thuộc tên chính thức. Giữ dấu gạch nối chính thức và bảo toàn toàn bộ ID, slug chuẩn, URL, đường dẫn ảnh và quan hệ cơ sở dữ liệu.
-- Rà tên hiển thị của Move, Ability, Item, Nature và Location.
-- Đối soát các thực thể catalog còn thiếu được ghi nhận trong audit walkthrough, dựa trên bằng chứng theo bản game.
+Batch 9 chờ chỉ đạo.
 
-Batch 7 chưa bắt đầu.
+## Batch 9 — QA đã xác minh
+
+Chế độ Calculator mặc định tải engine lịch sử khi cần. Hồ sơ QA ở `~/.local/state/pokedex-batch9`. Lượt cuối đạt trên preview, clone và fixture cô lập. Đủ điều kiện tiếp tục phát triển. Diễn tập migration đạt và quyền ghi thật vẫn chờ phê duyệt. Chưa đủ điều kiện production release. Dùng [checklist phát hành](RELEASE_READINESS.md) và [báo cáo Batch 9](BATCH_9_REPORT.md) cho quyết định tiếp theo.
+
+## Đồng bộ cuối — Đã xác minh trên ứng dụng
+
+Catalog và 156 vị trí CMS được duyệt đã đồng bộ vào `localhost:5432/pokedex`. Kết nối database trở lại bình thường lúc 12:59:41 ICT ngày 2026-12-04. API và Chromium trên ứng dụng đã đồng bộ đạt phạm vi kiểm. [Kết quả, SHA và đường lui](FINAL_SYNCHRONIZATION_REPORT.md)
+
+Giữ 14 vị trí CMS khóa và toàn bộ [backlog Walkthrough](WALKTHROUGH_MAINTENANCE_BACKLOG.md), [backlog Batch 7](BATCH_7_MAINTENANCE_BACKLOG.md). Đợt này chỉ áp dụng cho ứng dụng cục bộ. Các đích và phạm vi xuất bản khác cần phê duyệt riêng.
+
+## Hợp nhất Pokédex V2
+
+Nhánh `feature/backend-security` nối tiếp `main` cục bộ. Worktree cô lập xác minh hợp nhất fast-forward và bản ứng viên Batch 1–9. Giữ các backlog trên cùng với báo cáo đồng bộ cuối. Xem [kết quả kiểm tra và checklist production](RELEASE_READINESS.md#cổng-push-và-triển-khai-production).
+
+Push `main` đang chờ xác nhận cấu hình Git deployment của Vercel và Render. Sau khi xác nhận các dịch vụ theo dõi `main` đã tắt tự triển khai hoặc đã ngắt liên kết, fetch lại, kiểm tra ancestry và đẩy bình thường. Deploy và migration production thực hiện trong đợt được duyệt riêng.

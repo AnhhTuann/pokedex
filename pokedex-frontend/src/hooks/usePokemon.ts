@@ -1,3 +1,4 @@
+import { pokemonSearchTerm } from '../lib/displayName';
 import { useQuery } from '@apollo/client';
 import { GET_POKEMON_LIST, GET_POKEMON_DETAIL } from '../services/graphql/pokemon.queries';
 
@@ -15,7 +16,7 @@ export interface PokemonListParams {
 
 export function usePokemonList(params: PokemonListParams) {
   const { data, loading, error, refetch, fetchMore } = useQuery(GET_POKEMON_LIST, {
-    variables: params,
+    variables: { ...params, search: params.search === undefined ? undefined : pokemonSearchTerm(params.search) },
     notifyOnNetworkStatusChange: true, // Để loading state cập nhật mượt hơn khi fetchMore
   });
 

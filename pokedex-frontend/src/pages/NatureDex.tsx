@@ -1,3 +1,4 @@
+import { catalogDisplayName, pokemonDisplayName } from '../lib/displayName';
 import { Flower2, LayoutGrid, Table2 } from 'lucide-react';
 import { useState } from 'react';
 import {
@@ -49,8 +50,8 @@ const neutral = ['Hardy', 'Docile', 'Serious', 'Bashful', 'Quirky'];
 const modes = [{ value: 'cards', label: 'Cards', icon: LayoutGrid }, { value: 'matrix', label: 'Matrix', icon: Table2 }] as const;
 
 function NatureCard({ nature }: { nature: NatureItem }) {
-  return <article className={styles.card} aria-label={nature.name}>
-    <h2>{nature.name}</h2>
+  return <article className={styles.card} aria-label={catalogDisplayName(nature.name, 'nature')}>
+    <h2>{catalogDisplayName(nature.name, 'nature')}</h2>
     {nature.up && nature.down ? <>
       <dl className={styles.modifiers}>
         <div data-direction="up"><dt>{nature.up}</dt><dd>+10%</dd></div>
@@ -62,7 +63,7 @@ function NatureCard({ nature }: { nature: NatureItem }) {
     {nature.bestFor.length > 0 && <div className={styles.picks}>
       <small>Popular on</small>
       <ul>{nature.bestFor.map(pokemon => <li key={pokemon.id}>
-        <Sprite src={`/images/pokemon/normal/${pokemon.name.toLowerCase()}.webp`} />{pokemon.name}
+        <Sprite src={`/images/pokemon/normal/${pokemon.name.toLowerCase()}.webp`} />{pokemonDisplayName(pokemon.name)}
       </li>)}</ul>
     </div>}
   </article>;
@@ -77,7 +78,7 @@ function NatureMatrix({ matches }: { matches: Set<string> }) {
         {stats.map((down, col) => {
           const name = row === col ? neutral[row] : NATURES.find(nature => nature.up === up && nature.down === down)?.name;
           return <td key={down} data-neutral={row === col} data-matches={!!name && matches.has(name)}>
-            {name ?? '—'}{name && !matches.has(name) && <small>Outside filters</small>}
+            {name ? catalogDisplayName(name, 'nature') : '—'}{name && !matches.has(name) && <small>Outside filters</small>}
           </td>;
         })}
       </tr>)}</tbody>

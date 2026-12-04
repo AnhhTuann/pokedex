@@ -1,3 +1,4 @@
+import { pokemonDisplayName, pokemonSearchTerm } from '../lib/displayName';
 import { GENERATION_VERSIONS } from '../App';
 import { gql, useQuery } from '@apollo/client';
 import { Brain, Copy, Download, Plus, Shield, Sparkles, Swords, Upload, X, Zap } from 'lucide-react';
@@ -15,6 +16,7 @@ import { useDebounce } from '../hooks/useDebounce';
 import { isTeamMember, useTeamStore, type TeamMember } from '../lib/teamStore';
 import type { PokemonListItem } from '../types';
 import { TYPE_LIST, calculateDamageDealt, calculateDamageTaken } from '../utils/typeMatchups';
+import { canSelectMove, selectedMoveEvidence, type GameEvidence } from '../utils/teamLegality';
 import styles from '../styles/pages/TeamBuilder.module.scss';
 
 const GET_POKEMON_FOR_TEAM = gql`
@@ -43,7 +45,7 @@ const GET_TEAM_GAME_EVIDENCE = gql`
   }
 `;
 
-type Evidence = 'supported' | 'unsupported' | 'unknown';
+type Evidence = GameEvidence;
 type TeamEvidence = {
   pokemon: Evidence;
   form: Evidence;
@@ -53,11 +55,13 @@ type TeamEvidence = {
   heldItem: Evidence;
 };
 const evidenceLabel: Record<Evidence, string> = { supported: 'Supported', unsupported: 'Unsupported', unknown: 'Unknown' };
-const itemSlug = (item?: string | null) => item ? item.trim().toLowerCase().replace(/\s+/g, '-') : undefined;
+const itemSlug = (item?: string | null) => item ? catalogSearch(item) : undefined;
 
 function TeamGameStatus({ member, evidence, loading }: { member: TeamMember; evidence?: TeamEvidence; loading: boolean }) {
   if (loading) return <p className={ui.muted} role="status">Checking game data…</p>;
-  const ability = member.selectedAbility && evidence?.abilities.find(entry => entry.name === member.selectedAbility);
+  const moves = member.moves.filter(Boolean);
+  const moveNames = moves.map(move => move.name);
+  const ability = member.selectedAbility && evidence?.abilities.find(entry => catalogSearch(entry.name) === catalogSearch(member.selectedAbility ?? ''));
   const abilityState = evidence?.abilityMechanic === 'unsupported' ? 'unsupported' : ability ? 'supported' : 'unknown';
   return <section aria-label="Game compatibility">
     <div className={ui.badges}>
@@ -66,8 +70,8 @@ function TeamGameStatus({ member, evidence, loading }: { member: TeamMember; evi
       {(member.selectedAbility || abilityState === 'unsupported') &&
         <Label>{member.selectedAbility ? detailName(member.selectedAbility) : 'Abilities'} · {evidenceLabel[abilityState]}{ability && ` · ${ability.hidden ? 'Hidden' : `Slot ${ability.slot}`}`}</Label>}
       {member.selectedItem && <Label>{detailName(member.selectedItem)} · {evidenceLabel[evidence?.heldItem ?? 'unknown']}</Label>}
-      {member.moves.filter(Boolean).map((move, index) =>
-        <Label key={`${move.name}:${index}`}>{detailName(move.name)} · {evidence?.moves.includes(move.name) ? 'Supported' : 'Unknown'}</Label>)}
+      {moves.map((move, index) =>
+        <Label key={`${move.name}:${index}`}>{detailName(move.name)} · {evidenceLabel[selectedMoveEvidence(move.name, moveNames, evidence?.moves ?? [])]}</Label>)}
     </div>
   </section>;
 }
@@ -172,14 +176,16 @@ function TeamEditor({ member, version, onReplace, onRemove, onBuilt }: {
   const allAbilities = [...new Set([...(evidence?.abilities.map(entry => entry.name) ?? []), ...(member.allAbilities ?? [])])];
   const allMoves = useMemo(() => {
     const byName = new Map<string, TeamMember['moves'][number]>();
-    for (const move of member.allMoves ?? []) if (!byName.has(move.name)) byName.set(move.name, move);
-    for (const name of evidence?.moves ?? []) if (!byName.has(name)) byName.set(name, { name });
+    for (const move of [...(member.allMoves ?? []), ...(evidence?.moves ?? []).map(name => ({ name }))]) {
+      const key = catalogSearch(move.name);
+      if (!byName.has(key)) byName.set(key, move);
+    }
     return [...byName.values()];
   }, [member.allMoves, evidence]);
   const recAbilities = getRecommendedAbilities(member);
   const recItems = member.stats?.length ? getRecommendedItems(member) : [];
   const recNatures = member.stats?.length ? getRecommendedNatures(member) : [];
-  const name = detailName(member.name);
+  const name = pokemonDisplayName(member.name);
 
   function autoBuild() {
     updateMemberDetails(member.id, {
@@ -223,16 +229,17 @@ function TeamEditor({ member, version, onReplace, onRemove, onBuilt }: {
         <div className={styles.moves}>
           {Array.from({ length: 4 }, (_, index) => {
             const current = member.moves[index];
+            const selectedNames = Array.from(member.moves, move => move?.name ?? '');
             const options = current && !allMoves.some(move => move.name === current.name) ? [current, ...allMoves] : allMoves;
             return <FilterSelect key={index} label={`Move ${index + 1}`} value={current?.name ?? ''} onChange={value => {
               const moves = [...member.moves];
               const selected = allMoves.find(move => move.name === value);
-              if (selected) moves[index] = selected;
+              if (selected && canSelectMove(selected.name, selectedNames, index)) moves[index] = selected;
               else if (!value) moves.splice(index, 1);
               setMoves(member.id, moves.filter(Boolean));
             }}>
               <option value="">None</option>
-              {options.map(move => <option value={move.name} key={move.name}>{detailName(move.name)}</option>)}
+              {options.map(move => <option value={move.name} key={move.name} disabled={move.name !== current?.name && !canSelectMove(move.name, selectedNames, index)}>{detailName(move.name)}</option>)}
             </FilterSelect>;
           })}
         </div>
@@ -244,7 +251,7 @@ function TeamEditor({ member, version, onReplace, onRemove, onBuilt }: {
 function PokemonSelection({ selected, onChoose }: { selected: number[]; onChoose: (pokemon: PokemonListItem) => void }) {
   const [search, setSearch] = useState('');
   const [type, setType] = useState('');
-  const query = useDebounce(catalogSearch(search), 220);
+  const query = useDebounce(pokemonSearchTerm(search), 220);
   const { data, loading, error } = useQuery<{ pokemonList: { results: PokemonListItem[] } }>(GET_POKEMON_FOR_TEAM, {
     variables: { search: query, type: type || undefined },
   });
@@ -262,7 +269,7 @@ function PokemonSelection({ selected, onChoose }: { selected: number[]; onChoose
         const taken = selected.includes(pokemon.id);
         return <button type="button" disabled={taken} className={`${ui.entry} ${styles.selectorRow}`} key={pokemon.id} onClick={() => onChoose(pokemon)}>
           <span className={styles.selectorArt}><TrainerArt image={pokemon.image} /></span>
-          <span><EntryHeading>{detailName(pokemon.name)}</EntryHeading>
+          <span><EntryHeading>{pokemonDisplayName(pokemon.name)}</EntryHeading>
             <span className={ui.badges}>{pokemon.types.map(value => <TypeBadge key={value} type={value} />)}{taken && <Label>In team</Label>}</span>
           </span>
         </button>;
@@ -406,26 +413,26 @@ export default function TeamBuilder() {
       {Array.from({ length: 6 }, (_, index) => {
         const member = team[index];
         return <button type="button" className={styles.slot} key={index} aria-pressed={member ? member.id === active?.id : undefined}
-          aria-haspopup={member ? undefined : 'dialog'} title={member ? undefined : 'Adds to the next available slot'} aria-label={member ? `Slot ${index + 1}: ${detailName(member.name)}` : `Add Pokémon to slot ${index + 1}`}
+          aria-haspopup={member ? undefined : 'dialog'} title={member ? undefined : 'Adds to the next available slot'} aria-label={member ? `Slot ${index + 1}: ${pokemonDisplayName(member.name)}` : `Add Pokémon to slot ${index + 1}`}
           onClick={() => member ? setActiveId(member.id) : setSelection({})}>
           <small>Slot {index + 1}</small>
           <span className={styles.slotArt}>{member ? <TrainerArt image={member.image} />
             : <Plus size={22} aria-hidden="true" />}</span>
-          <strong>{member ? detailName(member.name) : 'Add Pokémon'}</strong>
+          <strong>{member ? pokemonDisplayName(member.name) : 'Add Pokémon'}</strong>
           <span className={ui.badges}>{member?.types.map(type => <TypeBadge key={type} type={type} />)}</span>
         </button>;
       })}
     </div>
     {active ? <ResultTransition identity={String(active.id)}>
       <TeamEditor member={active} version={selectedVersion} onReplace={() => setSelection({ replaceId: active.id })} onRemove={() => setRemove(active)}
-        onBuilt={() => setNotice({ text: `Auto-Build applied to ${detailName(active.name)}.` })} />
+        onBuilt={() => setNotice({ text: `Auto-Build applied to ${pokemonDisplayName(active.name)}.` })} />
     </ResultTransition> : <section className={styles.panel}><h2><Plus size={18} aria-hidden="true" /> Build setup</h2><p className={ui.muted}>Choose an empty slot to add your first Pokémon.</p></section>}
     <TeamAnalysis team={team} />
     <DetailDrawer accent="team" title={selection ? selection.replaceId ? 'Replace Pokémon' : `Add Pokémon · Slot ${team.length + 1}` : undefined}
       label="Select Pokémon" onClose={() => setSelection(undefined)} artwork={<Sparkles size={24} aria-hidden="true" />}>
       {selection && <PokemonSelection selected={team.map(member => member.id)} onChoose={choose} />}
     </DetailDrawer>
-    {remove && <ConfirmDialog title={`Remove ${detailName(remove.name)}?`} onClose={() => setRemove(undefined)} confirmLabel="Remove from draft" danger
+    {remove && <ConfirmDialog title={`Remove ${pokemonDisplayName(remove.name)}?`} onClose={() => setRemove(undefined)} confirmLabel="Remove from draft" danger
       onConfirm={() => { removeMember(remove.id); setRemove(undefined); }}>
       This removes the Pokémon and its build from the draft on this device.
     </ConfirmDialog>}

@@ -101,7 +101,7 @@ test('damage roll regression for STAB, partial resistance and Choice Band', () =
   assert.equal(result.effectiveness, 0.5);
   assert.equal(result.isStab, true);
   assert.equal(result.rolls.length, 16);
-  assert.equal(result.minDamage, 106);
+  assert.equal(result.minDamage, 105);
   assert.equal(result.maxDamage, 125);
   assert.equal(result.minDamage, result.rolls[0]);
   assert.equal(result.maxDamage, result.rolls[result.rolls.length - 1]);
@@ -119,4 +119,57 @@ test('immune matchup produces zero damage', () => {
   );
   assert.equal(result.effectiveness, 0);
   assert.equal(result.maxDamage, 0);
+});
+
+test('critical singles damage ignores screens and rounds before the random roll', () => {
+  const pokemon = makePokemon({ types: ['grass'] });
+  const move = { name: 'Tackle', type: 'normal', power: 50, damageClass: 'physical' };
+  const result = calculateDamage(pokemon, pokemon, move, { ...neutralField, critical: true, reflect: true });
+  assert.deepEqual(result.rolls, [56, 56, 57, 58, 58, 59, 60, 60, 61, 62, 62, 63, 64, 64, 65, 66]);
+});
+
+test('non-immune direct damage has a one-HP floor after damage modifiers', () => {
+  const attacker = makePokemon({ level: 1, status: 'Burned' });
+  const defender = makePokemon({ level: 100, types: ['water', 'rock'] });
+  const move = { name: 'Ember', type: 'fire', power: 40, damageClass: 'special' };
+  const result = calculateDamage(attacker, defender, move, { ...neutralField, weather: 'Rain', lightScreen: true });
+  assert.deepEqual(result.rolls, Array(16).fill(1));
+});
+
+test('fixed-damage and variable-power moves with missing power report unsupported', () => {
+  const pokemon = makePokemon({});
+  const result = calculateDamage(
+    pokemon,
+    pokemon,
+    { name: 'Seismic Toss', type: 'fighting', power: null, damageClass: 'physical' },
+    neutralField,
+  );
+  assert.match(result.unsupportedReason ?? '', /fixed base power/);
+  assert.deepEqual(result.rolls, []);
+});
+
+test('placeholder base power and Eviolite defender eligibility do not produce misleading damage', () => {
+  const attacker = makePokemon({});
+  const defender = makePokemon({ item: 'Eviolite' });
+  const move = { name: 'Ruination', type: 'dark', power: 1, damageClass: 'special' };
+  assert.match(calculateDamage(attacker, attacker, move, neutralField).unsupportedReason ?? '', /fixed base power/);
+  assert.match(calculateDamage(attacker, defender, { ...move, power: 50 }, neutralField).unsupportedReason ?? '', /evolution eligibility/);
+});
+
+test('a Rock defender gains special defense from sand without changing physical defense', () => {
+  const attacker = makePokemon({ types: ['grass'] });
+  const defender = makePokemon({ types: ['rock'] });
+  const move = { name: 'Pound', type: 'normal', power: 50, damageClass: 'physical' };
+  const field = { ...neutralField, weather: 'Sandstorm' } as const;
+  assert.equal(calculateDamage(attacker, defender, move, field).maxDamage, 22);
+  assert.equal(calculateDamage(attacker, defender, { ...move, name: 'Round', damageClass: 'special' }, field).maxDamage, 15);
+});
+
+test('Psyshock uses Defense while remaining a special attack for screens and item rules', () => {
+  const attacker = makePokemon({ item: 'Choice Specs', status: 'Burned' });
+  const defender = makePokemon({ item: 'Assault Vest', types: ['rock'], baseStats: { hp: 50, defense: 50, 'special-defense': 200 } });
+  const move = { name: 'Psyshock', type: 'psychic', power: 80, damageClass: 'special' };
+  const field = { ...neutralField, weather: 'Sandstorm', reflect: true } as const;
+  assert.equal(calculateDamage(attacker, defender, move, field).maxDamage, 102);
+  assert.equal(calculateDamage(attacker, defender, move, { ...field, lightScreen: true }).maxDamage, 51);
 });

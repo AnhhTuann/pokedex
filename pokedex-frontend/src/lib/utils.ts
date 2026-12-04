@@ -1,3 +1,4 @@
+import { catalogDisplayName } from './displayName';
 import { clsx, type ClassValue } from 'clsx';
 
 export function cn(...inputs: ClassValue[]) {
@@ -66,14 +67,6 @@ export const STAT_COLORS = [
   'var(--chart-speed)',
 ];
 
-/**
- * Capitalizes a dash-separated slug (e.g. "leaf-green" -> "Leaf Green")
- */
 export function capitalizeSlug(slug: string): string {
-  if (!slug) return '';
-  return slug
-    .split('-')
-    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-    .join(' ');
+  return catalogDisplayName(slug);
 }
-

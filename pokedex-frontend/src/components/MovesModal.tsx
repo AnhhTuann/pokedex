@@ -1,3 +1,4 @@
+import { catalogDisplayName, pokemonDisplayName } from '../lib/displayName';
 import { Dialog } from './common/Dialog';
 import React, { useState } from 'react';
 import { useQuery, gql } from '@apollo/client';
@@ -103,7 +104,7 @@ export default function MovesModal({ pokemonId, onClose }: MovesModalProps) {
               </div>
               <div className={styles.titleCol}>
                 <h2 className={styles.title}>
-                  {teamMember?.name} Moveset
+                  {teamMember && pokemonDisplayName(teamMember.name)} Moveset
                 </h2>
                 <span className={styles.subtitle}>Select up to 4 moves</span>
               </div>
@@ -130,7 +131,7 @@ export default function MovesModal({ pokemonId, onClose }: MovesModalProps) {
                   >
                     {m ? (
                       <>
-                        <span className={styles.draftMoveName}>{m.name.replace('-', ' ')}</span>
+                        <span className={styles.draftMoveName}>{catalogDisplayName(m.name, 'move')}</span>
                         <span className={styles.draftMoveType} style={{ color: getTypeForeground(m.type) }}>{m.type}</span>
                         <div className={styles.draftUnderline} style={{ background: moveColor }} />
                       </>
@@ -186,7 +187,7 @@ export default function MovesModal({ pokemonId, onClose }: MovesModalProps) {
                       <div className={styles.moveHeader}>
                         <div className={styles.moveTitleCol}>
                           <span className={styles.moveName}>
-                            {m.name.replace('-', ' ')}
+                            {catalogDisplayName(m.name, 'move')}
                             {isStab && <span className={styles.stabChip}>STAB</span>}
                           </span>
                           <span className={styles.typeChip} style={getTypeBadgeStyle(m.type)}>{m.type}</span>

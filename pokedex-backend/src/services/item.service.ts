@@ -1,10 +1,12 @@
+import { normalizeCatalogSearch } from '../lib/display-name.js';
 import { prisma } from '../db/prisma.js';
 
 export const itemService = {
   getAllItems: async ({ search = '', limit = 20, offset = 0 }: any) => {
     const where: any = {};
     if (search) {
-      where.name = { contains: search, mode: 'insensitive' };
+      const slug = normalizeCatalogSearch(search);
+      where.OR = [search, slug].filter(Boolean).map(name => ({ name: { contains: name, mode: 'insensitive' } }));
     }
 
     const totalCount = await prisma.item.count({ where });
